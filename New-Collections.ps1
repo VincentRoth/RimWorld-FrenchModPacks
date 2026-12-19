@@ -16,7 +16,8 @@
     Famille (prefixe FrenchPack_ facultatif), ex. Aoba.
 .PARAMETER Registry
     Au lieu d'une famille : collection des mods au francais embarque (Inventaire\Francais_embarque.csv), lignes de qualite
-    « bonne » hors du pack (colonne pack : exclu, retire, hors inventaire). Ecrit Collections\collection_FrEmbarque.js.
+    « bonne » hors du pack (colonne pack : exclu, retire, hors inventaire ; hors inventaire seulement a 95 % de couverture
+    ou plus, 12/12/2026). Ecrit Collections\collection_FrEmbarque.js.
     -Threshold n'a pas d'effet ; -Exclude et -GameVersion s'appliquent.
 .PARAMETER Threshold
     Seuil d'avancement en % (strictement superieur), 50 par defaut.
@@ -25,7 +26,8 @@
     haute version declaree inferieure (signale « repli »), comme Update-WorkshopIds.ps1. Les publications 1.6 d'un mod republie en 1.7 sont ecartees.
 .PARAMETER Exclude
     packageId a ne pas mettre dans la collection, pour un essai. Exclusions durables : Collections\Ajustements.csv
-    (packageId;action;workshopId;raison ; action « exclure », ou « id » = ID Workshop impose, ex. mod installe en copie locale).
+    (packageId;action;workshopId;raison ; action « exclure », ou « id » = ID Workshop impose, ex. mod installe en copie locale) ;
+    avec -Registry, action « inclure » = mod du registre retenu malgre le seuil de 95 %.
     Un mod garde entierement en anglais a dessein (ligne « * » de Inventaire\Textes_gardes.csv) est retenu quel que soit le seuil.
 .EXAMPLE
     .\New-Collections.ps1 -Family Aoba
@@ -49,9 +51,16 @@ if ($Registry) {
     $folder = 'Inventaire\Francais_embarque.csv'; $short = 'FrEmbarque'
     $reg = @(Import-Csv (Join-Path $root $folder) -Delimiter ';' -Encoding UTF8)
     $regMods = @(); $regIds = @{}
+    # Inclusions decidees par l'utilisateur malgre le seuil (Collections\Ajustements.csv, action « inclure »).
+    $inclWhy = @{}; $adj0 = Join-Path $root 'Collections\Ajustements.csv'
+    if (Test-Path $adj0) { Import-Csv $adj0 -Delimiter ';' -Encoding UTF8 | Where-Object { $_.action.Trim() -eq 'inclure' } | ForEach-Object { $inclWhy[$_.packageId.Trim().ToLowerInvariant()] = $_.raison } }
     foreach ($r in $reg) {
         if ($r.qualite -ne 'bonne') { continue }
         if ($r.pack -notmatch '^(exclu|retir|hors)') { $regNotes += "$($r.nom) : qualite bonne mais encore dans le pack ($($r.pack))"; continue }
+        # Hors inventaire : seuil de 95 % (decision du 12/12/2026), rien ne traduit le reste de ces mods.
+        # Les exclusions decidees (Exclusions.csv) restent retenues quelle que soit la couverture.
+        $cov = if ($r.couverture -match '^\s*(\d+)') { [int]$Matches[1] } else { -1 }
+        if ($r.pack -match '^hors' -and $cov -lt 95 -and -not $inclWhy.ContainsKey($r.packageId.ToLowerInvariant())) { $regNotes += "$($r.nom) : hors inventaire, couverture $($r.couverture) sous 95 %"; continue }
         $regMods += [pscustomobject]@{ packageId = $r.packageId; name = $r.nom }
         if ($r.workshop) { $regIds[$r.packageId.ToLowerInvariant()] = $r.workshop }
     }
@@ -73,7 +82,7 @@ if ($Registry) { foreach ($k in $regIds.Keys) { if (-not $ids[$k]) { $ids[$k] = 
 $wanted = @{}; foreach ($m in $fam[0].mods) { $wanted[$m.packageId.ToLowerInvariant()] = $true }
 $pubs = @{}
 $wsPath = 'C:\Program Files (x86)\Steam\steamapps\workshop\content\294100'
-foreach ($d in Get-ChildItem $wsPath -Directory) {
+foreach ($d in (@($wsPath, 'D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100') | Where-Object { Test-Path $_ } | ForEach-Object { Get-ChildItem $_ -Directory })) {   # workshop puis miroir SteamCMD
     $about = Join-Path $d.FullName 'About\About.xml'
     if (-not (Test-Path $about)) { continue }
     try { [xml]$x = Get-Content $about -Raw -Encoding UTF8 } catch { continue }
@@ -102,6 +111,7 @@ if (Test-Path $adjPath) {
         switch ($a.action.Trim()) {
             'exclure' { $exclWhy[$k] = $a.raison }
             'id'      { $forcedIds[$k] = $a.workshopId.Trim() }
+            'inclure' { }   # lu plus haut (-Registry)
             default   { Write-Warning "Ajustements.csv : action inconnue « $($a.action) » ($k)" }
         }
     }

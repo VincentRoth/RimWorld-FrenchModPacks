@@ -75,6 +75,7 @@ function Get-PreviewImage([string]$packageId) {
     }
     foreach ($ext in 'png', 'jpg', 'jpeg', 'gif') {
         $f = Join-Path $WorkshopPath "$wid\About\Preview.$ext"
+        if (-not (Test-Path $f)) { $f = Join-Path 'D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100' "$wid\About\Preview.$ext" }   # miroir SteamCMD
         if (Test-Path $f) {
             $bytes = [System.IO.File]::ReadAllBytes($f)
             $ms = New-Object System.IO.MemoryStream (, $bytes)

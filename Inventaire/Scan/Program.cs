@@ -3,7 +3,7 @@ using System.Text.RegularExpressions;
 using System.Xml;
 
 // Inventaire rapide (lecture seule) des mods installés : métadonnées, volume de texte estimé, français embarqué.
-// Lit ModsConfig.xml, le workshop et le dossier Mods du jeu ; n'écrit que le CSV passé en argument.
+// Lit ModsConfig.xml, le workshop et le dossier Mods du jeu (et le miroir SteamCMD, source « miroir », dossier = chemin complet) ; n'écrit que le CSV passé en argument.
 // Le volume est une estimation (≈ 0,8 x le nombre d'entrées de l'extracteur) : champs texte des defs/patchs + Keyed anglais.
 const string Game = @"C:\Program Files (x86)\Steam\steamapps\common\RimWorld";
 const string Workshop = @"C:\Program Files (x86)\Steam\steamapps\workshop\content\294100";
@@ -22,6 +22,10 @@ var activeIdx = active.Select((p, i) => (p, i)).GroupBy(x => x.p).ToDictionary(g
 var dirs = new List<(string dir, string src)>();
 foreach (var d in Directory.GetDirectories(Workshop)) dirs.Add((d, "workshop"));
 foreach (var d in Directory.GetDirectories(Path.Combine(Game, "Mods"))) dirs.Add((d, "local"));
+// Miroir SteamCMD (Update-Miroir.ps1) : source de repli, lu en dernier ; une copie dont le packageId est déjà installé est ignorée.
+const string Mirror = @"D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100";
+if (Directory.Exists(Mirror)) foreach (var d in Directory.GetDirectories(Mirror)) dirs.Add((d, "miroir"));
+var seenPid = new HashSet<string>();
 
 var labelish = new Regex("(label|desc|text|message|letter|title|string|verb|gerund|adjective|noun|report|tip|singular|plural|greeting|baseDesc|fixedName|chant|lyrics)", RegexOptions.IgnoreCase);
 var badName = new Regex("(path|tex|graphic|sound|class|tag|defname|key|color|shader|mask|icon|font|^li$)", RegexOptions.IgnoreCase);
@@ -42,6 +46,8 @@ foreach (var (dir, src) in dirs)
     var meta = ad.DocumentElement;
     string pid = meta.SelectSingleNode("packageId")?.InnerText.Trim().ToLowerInvariant() ?? "";
     if (pid == "") continue;
+    if (src == "miroir" && seenPid.Contains(pid)) continue;
+    if (src != "miroir") seenPid.Add(pid);
     string name = meta.SelectSingleNode("name")?.InnerText.Trim() ?? "";
     var authors = new List<string>();
     var a1 = meta.SelectSingleNode("author")?.InnerText.Trim(); if (!string.IsNullOrEmpty(a1)) authors.Add(a1);
@@ -165,7 +171,7 @@ foreach (var (dir, src) in dirs)
     if (frDirs.Count > 0 && defsT + keyedEn < 5) foreach (var x in ifActive.Concat(deps).Concat(la)) transFor.Add(x);
 
     bool isActive = activeIdx.TryGetValue(pid, out int ord);
-    sb.AppendLine(string.Join(";", new[]{ isActive ? "1" : "0", isActive ? ord.ToString() : "", pid, name, string.Join(", ", authors), src, Path.GetFileName(dir),
+    sb.AppendLine(string.Join(";", new[]{ isActive ? "1" : "0", isActive ? ord.ToString() : "", pid, name, string.Join(", ", authors), src, src == "miroir" ? dir : Path.GetFileName(dir),
         string.Join(",", deps), string.Join(",", la), string.Join(",", ifActive), dll.ToString(), defsT.ToString(), patchT.ToString(), keyedEn.ToString(), defInjEn.ToString(), total.ToString(),
         string.Join(" | ", frDirs.Distinct()), frKeyed.ToString(), frKeyedCommon.ToString(), frDefInj.ToString(), frDirs.Count > 0 ? cov.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) : "",
         string.Join(",", transFor), desc, versions }.Select(Q)));

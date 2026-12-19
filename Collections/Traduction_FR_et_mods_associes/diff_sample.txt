@@ -1,0 +1,248 @@
+﻿=== dubwise.dubsskylights
+[ThingDef|GlassPane.description]
+  INT: Une vitre de verre utilisée pour la fabrication de puits de lumière.
+  TRA: Un panneau de verre encadré utilisé pour la fabrication de puits de lumière.
+[Keyed|SunlightHeatsRoomTip]
+  INT: Les puits de lumière émettent de la chaleur lorsque le soleil brille
+  TRA: Les puits de lumière émettent de la chaleur lorsque le soleil brille.
+[Keyed|hideWindowsTip]
+  INT: Masquer les puits de lumière, n'oubliez pas qu'ils sont là !
+  TRA: Cacher le cadre des puits de lumière, ne pas oublier qu'ils sont là !
+=== ganja.dropinventory
+[Keyed|KB_Drop_Inventory_DropDescription]
+  INT: Dépose tout l'équipement non porté directement au sol.
+  TRA: Déposer tous les objets portés, non équipés, sur le sol.
+[Keyed|KB_Drop_Inventory_DropLabel]
+  INT: Déposer l'inventaire
+  TRA: Lâcher l'inventaire
+=== mlie.apexrimworldlegends
+[ThingDef|ARL_ChargeMinigun.description]
+  INT: Le minigun à charge de 40 mm (ou « 40 mil ») est un canon automatique polyvalent et anti-véhicule. Il s'agit d'un armement populaire et polyvalent souvent utilisé par les soldats de Glitterworld lors d'engagements à moye…
+  TRA: Le Minigun à impulsion 40 mm (ou "40 mil") est un canon automatique multi-usages/anti-véhicule. C'est un armement populaire et polyvalent souvent utilisé par les soldats du Glitterworld lors d'engagements à moyenne ou lo…
+[ThingDef|ARL_BattleRifle.description]
+  INT: Le Hemlok de série tire par rafales de deux coups. Bien que cela puisse constituer un inconvénient à courte portée, ce compromis a permis aux ingénieurs de Glitterworld de proposer une arme offrant un bon équilibre entre…
+  TRA: Le M1A3 Hemlok est un fusil de combat. La fabrication du M1A3 Hemlok tire une rafale à deux reprises. Bien que cela puisse être un handicap à courte portée, ce compromis a permis aux ingénieurs de Glitterworld de livrer …
+[ThingDef|ARL_MechanoidSniperRifle.description]
+  INT: Le Kraber tire une munition unique qui garantit un « tir mortel » contre des cibles de taille humaine. Cependant, il nécessite une grande maîtrise de l'anticipation, ce qui en fait une arme difficile à utiliser contre de…
+  TRA: Le mécanoïde Kraber .50 est un fusil de précision. Il tire un coup de feu unique qui garantit des résultats "un coup, un mort" contre des cibles à échelle humaine. Toutefois, il faut faire preuve d'un grand savoir-faire …
+=== mlie.areaunlocker
+[Keyed|Fluffy.AreaUnlocker.ChangeColour]
+  INT: Changer la couleur de la zone
+  TRA: Modifier la couleur
+[Keyed|Fluffy.AreaUnlocker.CopyArea]
+  INT: Copier la zone
+  TRA: Copier
+=== mlie.areaunlocker
+=== mlie.biosculptingplus
+[Keyed|BiosculpterBeautyCycleFailed]
+  INT: {PAWN_labelShort} est identique à ce qu'il était auparavant, y a-t-il eu un problème ?
+  TRA: {PAWN_labelShort} est le même qu'avant, quelque chose a t-il mal tourné ?
+[Keyed|BiosculpterImmunityCycleComplete_Fail]
+  INT: {PAWN_labelShort} est identique à ce qu'il était auparavant, y a-t-il eu un problème ?
+  TRA: {PAWN_labelShort} est le même qu'avant, quelque chose a t-il mal tourné ?
+[Keyed|BiosculpterVoiceFixCycleComplete_Fail]
+  INT: {PAWN_labelShort} est identique à ce qu'il était auparavant, y a-t-il eu un problème ?
+  TRA: {PAWN_labelShort} est le même qu'avant, quelque chose a t-il mal tourné ?
+=== mlie.centralizedclimatecontrol
+[ResearchProjectDef|BasicClimateControl.description]
+  INT: Utilisez un système de chauffage et de refroidissement central pour maintenir la circulation de l'air dans votre colonie.
+  TRA: Utiliser un système de chauffage et de refroidissement basique pour contrôler la température de l'air dans votre colonie.
+[Keyed|CentralizedClimateControl.Consumer.AirVentPlaceError]
+  INT: Doit placer l'évent d'air avec la cellule vide à l'avant
+  TRA: Les deux parties doivent être exposées à l’air pour qu’il passe à travers.
+[Keyed|CentralizedClimateControl.Producer.IntakeFanPlaceError]
+  INT: Doit placer le ventilateur d'admission avec les cellules vides qui l'entourent
+  TRA: Toutes les cellules autour du Ventilateur d'entrée doivent être dégagées.
+=== mlie.croprotation
+[Keyed|CropRotation.RequireResearchOngoingTT]
+  INT: REMARQUE : Pour modifier cette option, il ne faut pas qu'un jeu soit chargé.
+Pour faire pivoter automatiquement les cultures des champs, vous devez d'abord mener à bien des projets de recherche.
+  TRA: REMARQUE : Pour modifier cette option, vous devez revenir au menu principal.\n\nPour effectuer une rotation automatique des cultures dans les zones agricoles, vous devez d'abord mener à bien des projets de recherche.
+[Keyed|CropRotation.RequireThreeTT]
+  INT: Si l'on vérifie, seules les zones qui pratiquent la rotation entre trois cultures ou plus verront une augmentation de leur rendement. La rotation de deux cultures n'entraînera pas de baisse de rendement.
+  TRA: Si activé, seules les zones agricoles qui pratiquent une rotation de trois cultures ou plus bénéficieront d'une augmentation du rendement. La rotation de deux cultures n'entraînera pas une diminution du rendement.
+[Keyed|CropRotation.ChangeValueTT]
+  INT: Lors du calcul du rendement, il s'agit de la quantité ajoutée/supprimée par culture précédente plantée. Cette quantité est limitée par l'historique maximal défini ci-dessous.
+  TRA: Lors du calcul du rendement, le pourcentage ajouté/supprimé par la culture précédemment plantée est pris en compte. Cette quantité est limitée par l'historique maximum défini plus bas.
+=== mlie.expandedroofing
+[ResearchProjectDef|SolarRoofProduction.description]
+  INT: Les avancées dans les panneaux solaires vous permettent de construire des régulateurs solaires et des toitures solaires pour des solutions d'alimentation évolutives.
+  TRA: Les progrès réalisés dans le domaine des panneaux solaires vous permettent de construire des régulateurs et des toits solaires pour des solutions énergétiques évolutives.
+[Keyed|DesignatorAreaNoThickRoofDesc]
+  INT: Les colons supprimeront les toits dans cette zone (y compris les plafonds rocheux des montagnes).
+  TRA: Crée une zone dans laquelle les plafonds ne seront pas construits. Les colons vont aussi y retirer les plafonds existants (y compris les plafonds rocheux épais).
+[ResearchProjectDef|ThickStoneRoofProduction.description]
+  INT: Vous permet de construire des toits en pierre épaisse qui peuvent bloquer les capsules de débarquement.
+  TRA: Vous permet de construire des plafonds plafond rocheux (épais) qui peuvent bloquer les capsules de transport.
+=== mlie.largefactionbases
+[ThingDef|TrapIED_AntigrainWarhead_Large.description]
+  INT: Une ogive antigrains alimentée par de l'antimatière et reliée à un déclencheur tactile. Comme elle est cachée dans le terrain environnant, elle ne peut pas être placée à côté d'autres pièges. Les animaux peuvent les sent…
+  TRA: Une ogive à antimatière reliée à un déclencheur par contact. Comme il est camouflé dans le terrain environnant, il ne peut pas être placé à côté d'autres pièges. Les animaux peuvent le repérer lorsqu'ils sont calmes.
+[ThingDef|TrapIED_AntigrainWarhead_Large.label]
+  INT: Piège à ogive anti-grains IED
+  TRA: piège à antimatière improvisé
+=== mlie.lootboxes
+[Keyed|LootBoxes_SettingsAllowPsychicAmplifierSpawnDesc]
+  INT: Si true, le générateur de récompenses en jeu sera autorisé à générer librement un Psylink Neuroformer sur n'importe quelle caisse. Notez que le jeu a automatiquement un temps de recharge pour la vitesse à laquelle les ps…
+  TRA: Si activé, le générateur de récompenses en jeu sera autorisé à générer librement un Neuro-formateur de lien psychique dans n'importe quel coffre.\n\nRemarque : le jeu a automatiquement un temps de recharge pour la vitess…
+[Keyed|LootBoxes_SettingsUseIngameRewardsGeneratorDesc]
+  INT: Si true, le générateur de récompenses du jeu sera utilisé, sinon la table de récompenses intégrée sera utilisée. Notez que si c'est faux, la plupart des paramètres ici, à l'exception des spawns minimum et maximum, ne ser…
+  TRA: Si activé, le générateur de récompenses du jeu sera utilisé, sinon la table de récompenses intégrée sera utilisée.\n\nRemarque : si désactivé, la plupart des paramètres ici, à l'exception du nombre minimum et maximum d'a…
+[ThingDef|LootBoxGoldLarge.description]
+  INT: Une grande boîte à butin dorée. Réalisez tous vos rêves avec cette extraordinaire caisse de butin ! La plus grande chance d'obtenir les objets les plus beaux et les plus chers !
+  TRA: Un grand coffre à butin en or. Réalisez tous vos rêves avec cette extraordinaire caisse à butin ! La plus grande chance d'obtenir les objets les plus beaux et les plus chers !
+=== mlie.psreconditioningpod
+[ResearchProjectDef|PS_ReconPodResearch.description]
+  INT: De nouvelles avancées dans l'étude du plasteel ont permis de mettre au point une nouvelle technologie d'altération. Cette fois, ce n'est pas dans le corps, mais dans l'esprit. En combinant la manipulation des transmetteu…
+  TRA: De nouvelles avancées dans l'étude du plastacier ont donné lieu à une nouvelle technologie d'altération. Cette fois, pas dans le corps, mais dans l'esprit. Grâce à la combinaison de la manipulation de transmetteurs neuro…
+[ResearchProjectDef|PS_ReconPodNeuralCementResearch.description]
+  INT: En raison des plaintes croissantes des investisseurs, impliquant des émeutes liées à l'échec du conditionnement, les chercheurs ont été chargés de développer un moyen de rendre le conditionnement permanent. Le résultat :…
+  TRA: En raison des plaintes croissantes des investisseurs, impliquant des émeutes liées à l'échec du conditionnement, des chercheurs ont été chargés de développer un moyen de rendre le conditionnement permanent. Le résultat, …
+[ResearchProjectDef|PS_ReconPodConditionallResearch.description]
+  INT: En raison de son encombrement et de ses besoins en énergie, la nacelle de reconditionnement s'est avérée impossible à utiliser en transit. Une option plus portable était nécessaire pour ceux qui subissaient le conditionn…
+  TRA: En raison de son encombrement et de ses besoins en énergie, le caisson de reconditionnement s'est avéré impossible à utiliser en transit. Une option plus portable était nécessaire pour ceux qui subissaient un conditionne…
+=== mlie.pulsefireturret
+[ThingDef|PulsefireTwinCannon.description]
+  INT: Une tourelle avec deux canons sur le dessus qui tire automatiquement sur les ennemis proches et lointains. Elle a une chance d'exploser lorsqu'elle est endommagée. Peut être améliorée.
+
+Tourelle de défense de base pour l…
+  TRA: Une tourelle avec un canon jumelé qui tire automatiquement sur les ennemis proches et éloignés. Elle a une chance d'exploser lorsqu'elle est endommagée. Peut être améliorée.\n\nTourelle de défense de base pour les avant-…
+[ThingDef|PulsefireTurretGun.description]
+  INT: Une tourelle surmontée d'un fusil de sniper qui tire automatiquement sur les ennemis proches et lointains. Elle a une chance d'exploser lorsqu'elle est endommagée. Peut être améliorée.
+
+Tourelle de défense de base pour l…
+  TRA: Une tourelle équipée d'un fusil de sniper qui tire automatiquement sur les ennemis proches et éloignés. Elle a une chance d'exploser lorsqu'elle est endommagée. Peut être améliorée.\n\nTourelle de défense de base pour le…
+[ResearchProjectDef|PulsefireTech.description]
+  INT: Permet de fabriquer une tourelle puissante et précise pour les tirs à longue distance grâce à la technologie Pulsefire.
+  TRA: Vous apprend la construction d'une tourelle puissante et précise pour les tirs à longue portées grâce à la technologie Pulsefire.
+=== mlie.recipeicons
+[Keyed|RecipeIconsEnableTooltipDesc]
+  INT: Affichage d'une fenêtre contenant des informations détaillées sur la recette lors du survol d'une facture.
+  TRA: Afficher une fenêtre avec des informations détaillées sur la recette lorsque l'on passe la souris sur une tâche.
+[Keyed|RecipeIconsShowModDesc]
+  INT: Affiche le mod dont provient l'objet dans son infobulle.
+  TRA: Afficher le mod dont provient l'objet dans l'infobulle.
+[Keyed|RecipeIconsDisableSmallMenusName]
+  INT: Désactiver les petits menus flottants
+  TRA: Désactiver les menus flottants
+=== mlie.recipeicons
+[Keyed|RecipeIconsEnableTooltipDesc]
+  INT: Affichage d'une fenêtre contenant des informations détaillées sur la recette lors du survol d'une facture.
+  TRA: Afficher une fenêtre avec des informations de recette étendues lorsque vous survolez une tâche.
+[Keyed|RecipeIconsDisableSmallMenusDesc]
+  INT: Empêcher les menus de passer en mode réduit lorsqu'ils comportent trop d'éléments.
+  TRA: Empêche les menus de se réduire lorsqu'ils contiennent trop d'éléments.
+[Keyed|RecipeIconsDisableSmallMenusName]
+  INT: Désactiver les petits menus flottants
+  TRA: Désactiver la réduction des menus
+=== mlie.recyclethis
+[Keyed|DesignatorRecycleThingDesc]
+  INT: Recycler l'objet choisi pour en tirer des ressources de valeur. Si l'objet peut être fondu, il aura besoin d'un fondeur pour être recyclé, sinon il sera mis au rebut sur place.
+  TRA: Recycle l'objet choisi pour en extraire des ressources utiles. Nécessite un lieu d'assemblage, un établi de tissage ou une fonderie.
+[Keyed|DesignatorDestroyThingDesc]
+  INT: Brûle l'objet choisi dans le feu de camp le plus proche, le détruisant complètement. Nécessite un feu de camp ou une fonderie pour fonctionner.
+  TRA: Brûle l'objet choisi dans le feu de camp le plus proche, le détruisant complètement. Nécessite un feu de camp ou une fonderie.
+[WorkTypeDef|RecycleThis_Recycle.description]
+  INT: Faire de la mise au rebut, de la fonte et de la destruction de choses avec peu de compétences.
+  TRA: Effectuer des tâches peu qualifiées de recyclage, de fonte et de destruction d'objets.
+=== mlie.rimworldspartanfoundry
+[ThingDef|SF_ShockTrooperArmor.description]
+  INT: Une armure lourde et puissante. La combinaison du shock trooper est composée de plusieurs couches et matériaux différents. La couche intérieure de la sous-combinaison noire-grise est composée de Kevlar pour protéger le p…
+  TRA: Une armure lourde et puissante. L'armure motorisé du soldat d'élite est composée de plusieurs couches et matériaux différents, la couche intérieure du sous-vêtement gris-noir est composée de Kevlar pour aider à protéger …
+[ThingDef|SF_SamuraiPowerArmorHelmet.description]
+  INT: Le casque de l'armure Samouraï a été conçu avec une visière défensive et une visière de protection contre les ultraviolets. Comme pour tous les casques d'armures de puissance, la visière est la partie la plus faible. Une…
+  TRA: Le casque motorisé samouraï a été conçu avec une visière défensive et de protection contre les ultraviolets. Comme tous les casques d'armure, la visière est la partie la plus faible. Ainsi, une petite visière a été conçu…
+[ThingDef|SF_SamuraiPowerArmor.description]
+  INT: Une armure lourde motorisée. Le projet Samurai avait pour but de développer une armure motorisée autonome, et le projet a finalement abouti au développement de l'armure d'assaut motorisée Samurai. L'esthétique japonaise …
+  TRA: Une armure lourde et puissante. Le projet Samurai avait pour but de développer une armure motorisée autonome, et le projet a finalement abouti à la mise au point de l'armure d'assaut motorisée Samurai. L'objectif de l'es…
+=== mlie.roadsoftherim
+[ResearchProjectDef|ResearchProject_RotRAISR2G.description]
+  INT: Permet la construction de l'Advanced In Situ Road Ressource Gathererer (AISR2G). Utilise les ressources locales lors de la construction des routes, éliminant complètement le besoin d'apporter du bois, de la pierre, de l'…
+  TRA: Permet la construction du Collecteur Avancé de Ressources Routières (CARR). Utilise les ressources locales lors de la construction des routes, éliminant complètement le besoin d'apporter du bois, de la pierre, de l'acier…
+[ThingDef|RotR_AISR2GNew.description]
+  INT: Advanced In Situ Road Ressources Gatherer. Utilise les ressources locales lors de la construction de routes, éliminant complètement le besoin d'apporter du bois, de la pierre, de l'acier, du Chemfuel, du Plasteel et de l…
+  TRA: Collecteur Avancé de Ressources Routières (CARR). Utilise les ressources locales lors de la construction des routes, éliminant complètement la nécessité d'apporter du bois, de la pierre, de l'acier, du chemfuel, du plast…
+[ThingDef|RotR_AISR2G.description]
+  INT: Advanced In Situ Road Ressources Gatherer. Utilise les ressources locales lors de la construction de routes, éliminant complètement le besoin d'apporter du bois, de la pierre, de l'acier, du Chemfuel, du Plasteel et de l…
+  TRA: Collecteur Avancé de Ressources Routières (CARR). Utilise les ressources locales lors de la construction des routes, éliminant complètement la nécessité d'apporter du bois, de la pierre, de l'acier, du chemfuel, du plast…
+=== mlie.sdluciferiumproduction
+[ThingDef|sd_luciprod_prep_mech_corpse.description]
+  INT: Le cadavre d'un mécanoïde préparé pour la capsule de stase afin de produire des mécanites destinés à la production de luciferium. Il peut être démonté sur l'établi d'usinage s'il n'est pas nécessaire.
+  TRA: La carcasse d'un méchanoïde modifiée pour la capsule de stase afin de produire de l'huile mécanite pour la production de luciferium. Elle peut être désassemblée à l'établi d'assemblage si elle n'est plus nécessaire.
+[ResearchProjectDef|sd_luciprod_research_luciprod.description]
+  INT: Produisez du luciferium en récupérant des traces de mécanites sur les cadavres de mécanoïdes afin de les transformer en luciferium.
+  TRA: Vous permet de produire du luciferium en récupérant huile mécanite dans les corps des méchanoïdes pour la distiller en luciferium inerte et enfin le raffiner en luciferium.
+[ThingDef|sd_luciprod_distillery.description]
+  INT: Une distillerie transforme 10 unités d'huile de mécanite en 5 lots de luciferium brut. Ceux-ci sont utilisés pour produire des pilules de luciferium au laboratoire de pharmacie.
+  TRA: Une distillerie chimique transforme de l'huile mécanite en lots de luciferium inerte. Ceux-ci sont utilisés pour produire du luciferium dans un laboratoire chimique.
+=== mlie.showmeyourhands
+[Keyed|SMYH.uiscale.tooltip]
+  INT: Certaines armes doivent être tournées car leur texture n'a pas l'angle par défaut. La fonction de rotation a des problèmes lorsque l'UI-scale est réglé sur autre chose que 1,0x. Il n'est pas nécessaire de le modifier pou…
+  TRA: Certaines armes doivent être tournées car leur texture n'a pas l'angle par défaut. La fonction de rotation a des problèmes lorsque l'échelle de l'interface est réglé sur autre chose que 1.0x. Il n'est pas nécessaire de l…
+[Keyed|SMYH.repositionhands.tooltip]
+  INT: Compensera pour les armes qui ont une taille de dessin plus grande. Cette option peut être désactivée dans certains cas où un autre mod remplace la taille de dessin, par exemple les animations dans Yayo Combat 3.
+  TRA: Compensation pour les armes qui ont une taille de dessin plus grande. Cette option peut être désactivée dans certains cas où un autre mod remplace la taille de dessin, par exemple les animations dans Yayo Combat 3.
+[Keyed|SMYH.showothertimes.tooltip]
+  INT: Dessine des mains statiques sur les côtés du pion lorsqu'il n'y a rien d'autre à faire avec elles. Certains problèmes ont été signalés et je travaille sur une meilleure façon de faire cela.
+  TRA: Dessine les mains statiques sur les côtés du colon lorsqu'il n'y a rien d'autre à faire avec elles, certains problèmes ont été signalés et je travaille sur une meilleure façon de le réaliser.
+=== mlie.showmeyourhands
+[Keyed|SMYH.uiscale.tooltip]
+  INT: Certaines armes doivent être tournées car leur texture n'a pas l'angle par défaut. La fonction de rotation a des problèmes lorsque l'UI-scale est réglé sur autre chose que 1,0x. Il n'est pas nécessaire de le modifier pou…
+  TRA: Certaines armes n'ont pas le bon angle par défaut. La fonction de rotation a des problèmes lorsque l'échelle de l'interface n'est pas réglée sur 1,0x. Il n'est pas nécessaire de le modifier pour que les paramètres prenne…
+[Keyed|SMYH.repositionhands.tooltip]
+  INT: Compensera pour les armes qui ont une taille de dessin plus grande. Cette option peut être désactivée dans certains cas où un autre mod remplace la taille de dessin, par exemple les animations dans Yayo Combat 3.
+  TRA: Compensera pour les armes qui ont une taille plus grande. Cette option peut être désactivée pour certains cas où un autre mod remplacerait la taille des textures, par exemple les animations dans Yayo Combat 3.
+[Keyed|SMYH.resizehands.tooltip]
+  INT: Essaie de correspondre à la taille du pion lors du dessin des mains. Cela peut paraître étrange si la définition de la race utilise des valeurs inattendues.
+  TRA: La taille des mains tentera de correspondre à la taille des pions. Cela peut paraître étrange si la définition de la race utilise des valeurs inattendues.
+=== mlie.spartanfoundrywarcraft
+[ResearchProjectDef|MPC_MechanoidPortableEnergy.description]
+  INT: Permet la fabrication d'armures et de casques avancés grâce à la technologie mécanoïde.
+  TRA: Permet la fabrication d'armures et de casques motorisés avec la technologie des mécanoïdes.
+[ResearchProjectDef|MPC_MechanoidPortableEnergy.label]
+  INT: Énergie portable mécanoïde
+  TRA: armures motorisées
+=== mlie.srrealisticoregeneration
+[Keyed|SrDescriptionDisableScanner]
+  INT: Cela vous permettra de voir toutes les informations sur le minerai sans utiliser le scanner. Il n'est pas recommandé de l'activer
+  TRA: Cela vous permet de voir toutes les informations sur le minerai sans utiliser un scanner. Il n'est pas recommandé de l'activer.
+[Keyed|SrAutomaticSwitchingMode]
+  INT: {0} a terminé la numérisation de toutes les zones en mode portée et a automatiquement basculé en mode unique.
+  TRA: {0} a terminé le balayage de toutes les zones en mode portée et a basculé automatiquement en mode unique.
+[Keyed|SrChangeToSingleMode]
+  INT: Passer en mode unique. La zone de balayage peut être sélectionnée librement dans ce mode.
+  TRA: Basculer vers le mode unique. La zone de balayage peut être sélectionnée librement dans ce mode.
+=== mlie.syrharvestyield
+[Keyed|ButcherMechYieldMaxTooltip]
+  INT: Quantité maximale d'efficacité de boucherie mécanoïde qu'un pion peut avoir.
+  TRA: Quantité maximum de rendement de matériaux récupérés sur les mécanoïdes qu'un colon peut obtenir.
+[Keyed|AnimalYieldMaxTooltip]
+  INT: Nombre maximum de récoltes d'animaux qu'un pion peut avoir
+  TRA: Quantité maximum de rendement des produits animaliers qu'un colon peut obtenir.
+[Keyed|HarvestYieldMaxTooltip]
+  INT: Quantité maximale de récolte de plantes qu'un pion peut avoir
+  TRA: Quantité maximum de rendement de végétaux qu'un colon peut obtenir.
+=== mlie.thewitchertrials
+[ThingDef|WitcherTrials_Brew_Elders.description]
+  INT: Il y a bien longtemps, avant que les célèbres forteresses des Sorceleurs ne tombent en ruine, les Anciens ont mis au point, au fil de centaines d’années, une décoction expérimentale. Une décoction qui forcerait le corps,…
+  TRA: Il y a bien longtemps, avant que le célèbre forteresse des sorceleurs ne tombe en ruine, les Anciens ont formulé une décoction expérimentale. Une décoction qui forcerait le corps, les sens et l'esprit d'un sorceleur à de…
+[ThingDef|WitcherTrials_Brew_Dreams.description]
+  INT: Les Sorciers utilisent une solution plus puissante que celle de l’Épreuve des Herbes pour déclencher l’Épreuve des Rêves.
+ 
+  Cela est nécessaire pour conférer au Sorcier ses capacités de vision et d’ouïe surdéveloppées …
+  TRA: Les sorceleurs utilisent une solution plus puissante que l'épreuve des herbes pour provoquer l'épreuve des rêves.\n\nC'est ce qui permet au sorceleur de bénéficier d'une vue et d'une ouïe avancées. Le houblon, la poudre …
+[ThingDef|WitcherTrials_Brew_Grasses.description]
+  INT: L'épreuve des herbes, qui fait la mauvaise réputation des Sorceleurs, consiste à créer un mélange toxique à partir d'herbes naturelles.
+ 
+  Tout d’abord, on prépare une tisane puissamment hallucinogène à partir des feuil…
+  TRA: La célèbre épreuve des herbes des sorceleurs est réalisée en créant une synthèse nocive à partir d'herbes naturelles.\n\nTout d'abord, un thé puissamment hallucinogène est infusé à partir des feuilles de psychoïde. Ensui…
+=== mlie.variousspaceshipchunk
+[ThingDef|ShipChunk_purple_small.description]
+  INT: Petit fragment violet d'un vaisseau spatial. Peut être démantelé pour récupérer de l'acier, de l'argent, de l'or et certains composants utiles.
+  TRA: Des débris de vaisseau spatial violet. Peuvent être recyclés pour en extraire de l’acier, de l’argent, de l'or et des composants utiles.
+[ThingDef|ShipChunk_purple.description]
+  INT: Un morceau violet d'un vaisseau spatial. Peut être démonté pour récupérer de l'acier, de l'argent, de l'or et certains composants utiles.
+  TRA: Des débris de vaisseau spatial violet. Peuvent être recyclés pour en extraire de l’acier, de l’argent, de l'or et des composants utiles.
+[ThingDef|ShipChunk_blue.description]
+  INT: Un morceau bleu d'un vaisseau spatial. Peut être démonté pour récupérer de l'acier, du plasteel et certains composants utiles.
+  TRA: Des débris de vaisseau spatial bleu. Peuvent être recyclés pour en extraire de l’acier, du plastacier et des composants utiles.

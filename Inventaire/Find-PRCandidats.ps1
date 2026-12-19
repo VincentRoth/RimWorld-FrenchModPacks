@@ -14,7 +14,7 @@ $ws = 'C:\Program Files (x86)\Steam\steamapps\workshop\content\294100'
 $inv = 'D:\Jeux\Rimworld\Dibolic_FrenchModsPack\Inventaire'
 # derniere mise a jour Workshop (lecture seule du manifeste Steam)
 $upd = @{}; $cur = $null
-foreach ($l in Get-Content 'C:\Program Files (x86)\Steam\steamapps\workshop\appworkshop_294100.acf') {
+foreach ($l in @(Get-Content 'C:\Program Files (x86)\Steam\steamapps\workshop\appworkshop_294100.acf') + @(Get-Content 'D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\appworkshop_294100.acf' -ErrorAction SilentlyContinue)) {
     if ($l -match '^\s*"(\d+)"\s*$') { $cur = $Matches[1] }
     elseif ($cur -and $l -match '"timeupdated"\s+"(\d+)"') { $upd[$cur] = [DateTimeOffset]::FromUnixTimeSeconds([long]$Matches[1]).ToString('dd/MM/yyyy') }
 }
@@ -24,7 +24,7 @@ $rows = @()
 foreach ($m in Import-Csv "$inv\Inventaire_mods.csv" -Delimiter ';' -Encoding UTF8) {
     $id = $m.packageId.ToLowerInvariant(); $g = $reg[$id]
     $sit = if ($g -and $g.pack -like 'inclus*') { "inclus, FR $($g.qualite)" } elseif ($m.statut -match 'incomplet \((\d+) %') { "FR incomplet ($($Matches[1]) %)" } else { continue }
-    $about = "$ws\$($m.workshop)\About\About.xml"; $url = ''; $au = ''
+    $about = "$ws\$($m.workshop)\About\About.xml"; if (-not (Test-Path $about)) { $about = "D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100\$($m.workshop)\About\About.xml" }; $url = ''; $au = ''
     if ($m.workshop -and (Test-Path $about)) { try { [xml]$a = Get-Content $about -Raw -Encoding UTF8; $url = ([string]$a.ModMetaData.url).Trim(); $au = ([string]$a.ModMetaData.author).Trim(); if (-not $au) { $au = @($a.ModMetaData.authors.li) -join ', ' } } catch {} }
     $depot = ''; $src = ''
     if ($g -and $g.depot) { $depot = $g.depot; $src = 'registre (constat du 02/12)' }

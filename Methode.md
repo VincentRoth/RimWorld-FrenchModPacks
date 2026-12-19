@@ -61,6 +61,46 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
 
   Erreurs déjà rencontrées : groupes `$1` écrasés par une recherche intermédiaire dans un script Perl ; filtres `m.c` qui ne voient pas les lettres accentuées sur deux octets ; `-ne` insensible à la casse en PowerShell.
 
+## Intégration d'un nouveau mod (12/12/2026)
+
+Pour chaque mod candidat (classement de popularité `Inventaire\Popularite.csv`, mods patchés par le pack, demande de l'utilisateur). L'ajout d'un mod au pack et sa famille sont **décidés par l'utilisateur** ; Claude prépare l'évaluation et propose.
+
+1. **Préalables** :
+   - **Existence** : chercher s'il est déjà traduit (pack, `Inventaire\Francais_embarque.csv`, refus de `Inventaire\Popularite_refus.csv`).
+   - **Version** : publication pour la version du jeu (`Version.txt`) ; sinon la collection reprendra une publication plus ancienne (`New-Collections.ps1`, « repli de version »). Préférer le fork maintenu (« Continued ») à l'original abandonné.
+   - **Doublon** : pas de mod du pack qui fasse la même chose sous un autre nom (cas Roads of the Rim / Rails and Roads of the Rim).
+   - **Demande** : abonnés et abonnés aux traductions françaises (`abonnesTradFr` de `Popularite.csv`) pour départager.
+   - **Téléchargement** : abonnement par l'utilisateur, ou, sans abonnement, miroir SteamCMD : `Inventaire\Update-Miroir.ps1 -Only '<ID Workshop>,<ID de la traduction tierce>'` (Claude peut le lancer, autorisation durable du 12/12/2026 ; dépendances et remplaçants Use This Instead suivis), ou une ligne dans `Miroir\ajouts.csv` pour qu'il y reste. Puis `Inventaire\New-Inventaire.ps1 -SkipMeasure` (scan du workshop, du miroir et des traductions tierces).
+2. **Français embarqué** (registre `Inventaire\Francais_embarque.csv`, méthode du README de l'inventaire, « Relecture ») :
+   - `.\Inventaire\Test-FrEmbarque.ps1 -Ids '<id1>,<id2>'` (Claude peut le lancer) : mesure de la couverture par l'extracteur (`Inventaire\work\mesures_hors`, jamais `out\` ; refaite si le mod a été mis à jour, ou `-Force`), indicateurs automatiques, `--check`, échantillon à relire (6 textes longs, 4 courts au hasard, tous sous 30) et lignes proposées pour le registre, dans `Inventaire\work\fr_embarque\<date>\` ;
+   - verdict `bonne` / `passable` / `mauvaise` après lecture d'`echantillons.txt` et d'`entrees_signalees.csv`, proposé à l'utilisateur, puis inscrit par `Test-FrEmbarque.ps1 -Out <même dossier> -Verdicts <csv packageId;qualite;remarque>` (ligne mise à jour ou ajoutée, une par mod, même hors du pack) et `Inventaire\Update-FamilleFrEmbarque.ps1`.
+   - **Bon et ≥ 95 %** : le mod n'entre pas au pack ; il rejoint la collection des mods au français intégré (`New-Collections.ps1 -Registry`). Fin.
+   - **Bon mais incomplet** : à traduire en reprenant ses termes (`--fill-tm` ne les lit pas : les relever dans le glossaire si besoin). Avec un dépôt public, une PR à l'auteur est une alternative (piste des mods de Mlie, `Dette.md` §4).
+   - **Passable ou mauvais** : inclus au pack (`Inventaire\Inclusions.csv`, règle du 09/12/2026), PR possible en parallèle.
+3. **Traduction tierce** (`Inventaire\Traductions_tierces_cibles.csv`) :
+   - **Reconnue** : vérifier qu'elle est listée (règle de nom : README du pack, « Ordre de chargement ») ; sinon corriger la règle de `New-Inventaire.ps1` (cas d'« Isekai RPG Leveling FR », 12/12/2026). Notre pack se charge ensuite après elle (`loadAfter`), après `Sync-Translations.ps1 -AboutOnly`.
+   - **Complétude** : version visée (1.6 ou plus) et volume comparé au mod ; puis, une fois le mod extrait, `extract.cmd --compare-ref <id> --ref <ID Workshop>` clé à clé (section suivante).
+   - **Qualité** (et couverture réelle) : `Test-FrEmbarque.ps1 -Ids '<cible>' -Ref '<cible>=<packageId de la traduction>'` (mêmes indicateurs et échantillon, français lu dans la traduction : dossiers de sa version la plus récente, ou ceux qui visent la cible dans un megapack). Verdict noté dans `Dette.md` §4 (les traductions tierces ne vont pas au registre).
+   - **Priorité** : sans traduction > traduction partielle, dépassée ou mauvaise > traduction tierce à jour et bonne (on la traduit quand même pour la cohérence, mais plus tard). La traduction tierce reste une référence, lue après notre traduction ; elle est citée en crédit dans le compte rendu.
+4. **Nature des textes** (pèse sur la priorité et sur ce qu'on annonce) :
+   - textes figés dans la sauvegarde (scénarios, quêtes, noms générés) : `Priorite-Traductions.ps1 -Mod <id>` après l'extraction ;
+   - patchs `PatchOperation` en C# et textes générés par le code : hors de portée de l'extracteur (`report.txt`), à signaler ;
+   - textes peints dans les images : `TextureTextScan\` ;
+   - fichiers de mots (noms propres) : à garder en anglais ou non (`Inventaire\Textes_gardes.csv`).
+5. **Liens avec le pack** :
+   - **add-ons** : ils suivent la famille du mod parent ;
+   - **patchs** : mods du pack que le nouveau mod patche (clés réparties « O avec P » / « O sans P » par la synchro) et mods du pack qui le patchent (relevé du 12/12/2026 : textes que nos traductions y ajoutent déjà) ;
+   - **incompatibilités** (`incompatibleWith`) et clés communes au texte anglais différent (`Inventaire\Priorites_cles.csv` si un choix est nécessaire).
+6. **Famille** : série ou auteur d'abord (`$series` de `New-Inventaire.ps1`), sinon le thème principal de ses textes (lire la description, pas seulement le nom). **Proposée à l'utilisateur**, puis une ligne dans `Inventaire\Choix_familles.csv` (indispensable pour un mod téléchargé mais inactif, sinon il n'entre pas dans l'inventaire), `New-Inventaire.ps1 -SkipScan -SkipMeasure`, `Export-Families.ps1`, `Sync-Translations.ps1 -AboutOnly`.
+7. **Extraction** : `.\Update-Extractions.ps1 -Apply` (le mod est « jamais extrait » ; l'état de l'extraction est enregistré pour la maintenance). Lire `report.txt` (avertissements, patchs C#, français embarqué).
+8. **Traduction** : étapes 4 à 6 d'une famille : termes nouveaux proposés et validés d'abord (`Conventions.md` §0), `--fill-official` puis `--fill-tm --tm-global`, saisie, typographie, `--check`, `Audit-Dette.ps1 -Only`. Puis comparaison avec la traduction tierce s'il y en a une.
+9. **Publication** :
+   - `Sync-Translations.ps1 -Only '<id>'` (complète si un dossier conditionnel change) ;
+   - `New-Collections.ps1 -Family <famille>` (seuil de 50 % traduit) et `New-CollectionDescriptions.ps1 -Family <famille>` ;
+   - `Inventaire\Update-FamilleFrEmbarque.ps1` si le mod est au registre ;
+   - compte rendu et commit de `out\` (étape 8 d'une famille) ; points à voir en jeu dans `Verifications_en_jeu.md`.
+10. **Suivi et sortie** : la maintenance hebdomadaire (section « Maintenance des mods ») suit ses mises à jour. Si l'auteur intègre plus tard un bon français (PR acceptée, relecture `bonne` ≥ 95 %), le mod quitte le pack (`Exclusions.csv`, retrait d'`Inclusions.csv`) et rejoint la collection des mods au français intégré (README de l'inventaire, « Tenue »). Respecter les auteurs qui interdisent les rééditions : vérifier la description du mod avant l'ajout.
+
 ## Remplacer un mod de traduction tiers (21/11/2026)
 
 Pour que l'utilisateur puisse désactiver un mod `[Fr]` d'un autre auteur, tous les mods actifs qu'il couvre doivent être traduits par le pack (ou couverts par Qux, ou embarquer leur propre français à jour).
@@ -77,6 +117,7 @@ Pour que l'utilisateur puisse désactiver un mod `[Fr]` d'un autre auteur, tous 
 
 Les mods du pack sont mis à jour sur le workshop : leurs textes anglais changent, des textes apparaissent ou disparaissent. On ne réextrait que les mods changés depuis leur extraction, puis on ne traduit et ne synchronise que ceux-là. À faire chaque semaine, ou à la demande quand l'utilisateur voit une mise à jour.
 
+0. **Miroir** : `.\Inventaire\Find-TraductionsFr.ps1` (nouvelles traductions françaises du Workshop vers `Inventaire\Traductions_fr_connues.csv`, douteuses à relire dans `Inventaire\work\traductions_fr\candidats.csv`), puis `.\Inventaire\Update-Miroir.ps1` (Claude peut lancer les deux) met à jour les mods non abonnés du miroir SteamCMD (`D:\Jeux\Rimworld\Miroir`) : traductions tierces, mods du pack non abonnés, dépendances, remplaçants Use This Instead. Les articles qui ne sont plus voulus sont listés dans `Miroir\a_retirer.csv` ; leur retrait (`-Prune -Apply`) attend l'accord de l'utilisateur.
 1. **Repérage** (Claude peut le lancer, lecture seule) : `.\Update-Extractions.ps1` liste les mods de `Families.json` à réextraire, avec la raison : `mis à jour` (manifeste Steam installé différent de celui de l'extraction, lu dans `steamapps\workshop\appworkshop_294100.acf` ; date du fichier le plus récent pour un mod du dossier `Mods\`), `autre copie du mod` (l'extracteur prend maintenant une autre publication du même packageId), `extrait en <version>`, `jamais extrait`. L'état de chaque extraction est gardé dans `out\_maintenance\extractions.csv`, commité avec `out\`. Laisser Steam finir ses téléchargements avant : un mod téléchargé pendant son extraction serait incohérent (et l'extraction lit les fichiers que Steam veut remplacer : message « fichier de contenu verrouillé »).
 2. **Réextraction** : `.\Update-Extractions.ps1 -Apply` (fusion, jamais `--fresh` ; 8 extractions en parallèle par défaut, `-Parallel`). Relevé par mod dans `Inventaire\work\maintenance\Maintenance_<date>.csv` (entrées, à traduire, EN modifiés, obsolètes), journaux à côté ; l'état n'est enregistré que pour les extractions réussies. Refuse de démarrer si une autre extraction tourne.
 3. **Nouveaux mods** : si l'utilisateur a ajouté des mods, `Inventaire\New-Inventaire.ps1` (scan complet), familles à valider, `Export-Families.ps1`, puis l'étape 2 les extrait (`jamais extrait`).
@@ -99,7 +140,7 @@ Les mods du pack sont mis à jour sur le workshop : leurs textes anglais changen
 
 ## Ce que Claude ne fait pas
 
-- Rien dans le jeu, le workshop ou `Mods\` : `Deploy-Mod.ps1` est lancé par l'utilisateur.
+- Rien dans le jeu, le workshop ou `Mods\` : `Deploy-Mod.ps1` est lancé par l'utilisateur. Le miroir SteamCMD (`D:\Jeux\Rimworld\Miroir`) est la seule source de mods où Claude écrit (téléchargements autorisés ; retraits sur accord).
 - Pas de git ni de publication, sauf le commit du dépôt de `out\` à la fin de chaque famille (étape 8, décision de l'utilisateur du 28/11/2026).
 - Pas de `--fresh` sans demande.
 - Pas de déplacement de famille ni de terme structurant sans accord.

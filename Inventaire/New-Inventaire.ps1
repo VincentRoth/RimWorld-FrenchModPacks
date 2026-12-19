@@ -40,6 +40,7 @@ $rimRoot = Split-Path (Split-Path $here -Parent) -Parent
 $work = Join-Path $here 'work'
 $Workshop = 'C:\Program Files (x86)\Steam\steamapps\workshop\content\294100'
 $GameMods = 'C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods'
+. (Join-Path $here "Sources.ps1")   # workshop, Mods\ et miroir SteamCMD
 $extractor = Join-Path $rimRoot 'TranslationExtractTool\bin\Release\net10.0\TranslationExtractor.exe'
 $outRoot = Join-Path $rimRoot 'TranslationExtractTool\out'
 New-Item -ItemType Directory -Force $work | Out-Null
@@ -130,7 +131,7 @@ $existing = @{}; foreach ($f in $fam) { foreach ($m in $f.mods) { $existing[$m.p
 $refs = @{}
 $tradTargets = New-Object System.Collections.Generic.List[object]   # (mod de traduction, cibles) pour Traductions_tierces.csv
 foreach ($r in $inv | Where-Object { (Is-Trad $_) -and $_.auteurs -notmatch 'Dibolic' }) {
-    $root = if ($r.source -eq 'local') { Join-Path $GameMods $r.dossier } else { Join-Path $Workshop $r.dossier }
+    $root = Get-ModDir $r
     $targets = New-Object System.Collections.Generic.HashSet[string]
     foreach ($lf in Get-ChildItem $root -Filter 'LoadFolders*.xml' -ErrorAction SilentlyContinue) {
         foreach ($m in [regex]::Matches((Get-Content $lf.FullName -Raw -Encoding UTF8), 'IfModActive(?:All)?="([^"]+)"')) { foreach ($x in $m.Groups[1].Value.Split(',')) { [void]$targets.Add($x.Trim().ToLower()) } }
@@ -271,6 +272,9 @@ $rows = foreach ($r in $inv) {
     }
     # inactif : gardé seulement s'il appartient à une série (règle, famille existante, même auteur que le mod central, ou ferny), ou choix manuel
     if (-not $active -and -not ((SeriesOf $r) -or $existing[$r.packageId] -or $choix[$r.packageId] -or $sameAuthor -or $r.packageId -match '^ferny\.')) { continue }
+    # copie du miroir SteamCMD seulement (dépendance, mod visé par une traduction) : n'entre pas au pack sans décision
+    # (famille existante dans Families.json ou choix manuel de Choix_familles.csv)
+    if (-not $active -and $r.source -eq 'miroir' -and -not ($existing[$r.packageId] -or $choix[$r.packageId])) { continue }
     $est = [int]$r.totalEstime
     $ms = $measured[$r.packageId]
     $n = $est; $how = 'estimation'
@@ -296,7 +300,7 @@ $rows = foreach ($r in $inv) {
         nom = $r.nom; packageId = $r.packageId; auteurs = $r.auteurs; entrees = $n; mesure = $how; statut = $statut
         famillePack = $existing[$r.packageId]; domaineAudit = $dom[$r.packageId]
         referenceFr = (($refs[$r.packageId] | Select-Object -Unique) -join ' ; ')
-        workshop = if ($r.source -eq 'workshop') { $r.dossier } else { 'local' }; description = $r.description
+        workshop = if ($r.source -eq "local") { "local" } else { Get-RowWorkshopId $r }; description = $r.description
     }
 }
 $rows = @($rows | Sort-Object famille, nom)
@@ -354,7 +358,7 @@ $tierces = foreach ($tt in $tradTargets | Where-Object { $_.mod.actif -eq '1' })
         $missing += "$($m.nom) ($pct %)"
     }
     [pscustomobject]@{
-        traduction = $r.nom; packageId = $r.packageId; workshop = if ($r.source -eq 'workshop') { $r.dossier } else { 'local' }
+        traduction = $r.nom; packageId = $r.packageId; workshop = if ($r.source -eq "local") { "local" } else { Get-RowWorkshopId $r }
         ciblesActives = $active.Count; ciblesManquantes = $missing.Count
         desactivable = if ($active.Count -eq 0) { 'oui (aucune cible active)' } elseif ($missing.Count -eq 0) { 'oui' } else { 'non' }
         manquantes = (($missing | Select-Object -First 15) -join ' ; ') + $(if ($missing.Count -gt 15) { " ; … ($($missing.Count - 15) autres)" } else { '' })
@@ -368,7 +372,7 @@ $tierces | Export-Csv (Join-Path $here 'Traductions_tierces.csv') -Delimiter ';'
 # Toutes les traductions tierces installées (actives ou non) et leurs cibles : lu par Sync-Translations.ps1 pour que chaque
 # pack se charge après elles (loadAfter) et que notre traduction l'emporte.
 # Seulement les traductions françaises déclarées comme telles (pas les outils de traduction ni les faux positifs de Is-Trad).
-$cibles = foreach ($tt in $tradTargets | Where-Object { $_.mod.packageId -in @('qux.traductions', 'bobi.tradfr') -or $_.mod.nom -match '(?i)\[fr\]|fran[cç]ais|french' }) {
+$cibles = foreach ($tt in $tradTargets | Where-Object { $_.mod.packageId -in @('qux.traductions', 'bobi.tradfr') -or $_.mod.nom -match '(?i)\[fr\]|\(fr\)|fran[cç]ais|french|traduction' -or $_.mod.nom -cmatch '\bFR\b' }) {
     [pscustomobject]@{ packageId = $tt.mod.packageId; traduction = $tt.mod.nom; actif = $tt.mod.actif; cibles = ($tt.targets | Sort-Object) -join ',' }
 }
 @($cibles | Sort-Object packageId) | Export-Csv (Join-Path $here 'Traductions_tierces_cibles.csv') -Delimiter ';' -Encoding UTF8 -NoTypeInformation

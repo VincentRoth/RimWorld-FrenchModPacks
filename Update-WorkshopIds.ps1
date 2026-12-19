@@ -25,7 +25,8 @@ foreach ($f in $fams) { foreach ($m in $f.mods) { $wanted[([string]$m.packageId)
 
 # packageId -> list of @{ id; exact; best }
 $cands = @{}
-foreach ($d in Get-ChildItem $WorkshopPath -Directory | Sort-Object Name) {
+# workshop puis miroir SteamCMD (Update-Miroir.ps1)
+foreach ($d in (@($WorkshopPath, 'D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100') | Where-Object { Test-Path $_ } | ForEach-Object { Get-ChildItem $_ -Directory | Sort-Object Name })) {
     $about = Join-Path $d.FullName 'About\About.xml'
     if (-not (Test-Path $about)) { continue }
     try { [xml]$x = Get-Content $about -Raw -Encoding UTF8 } catch { continue }

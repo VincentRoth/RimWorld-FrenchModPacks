@@ -20,8 +20,8 @@ $inv = 'D:\Jeux\Rimworld\Dibolic_FrenchModsPack\Inventaire'
 $known = @{}; foreach ($r in Import-Csv "$inv\Inventaire_mods.csv" -Delimiter ';' -Encoding UTF8) { $known[$r.packageId.ToLowerInvariant()] = 1 }
 foreach ($r in Import-Csv "$inv\Francais_embarque.csv" -Delimiter ';' -Encoding UTF8) { $known[$r.packageId.ToLowerInvariant()] = 1 }
 $upd = @{}; $cur = $null
-foreach ($l in Get-Content 'C:\Program Files (x86)\Steam\steamapps\workshop\appworkshop_294100.acf') { if ($l -match '^\s*"(\d+)"\s*$') { $cur = $Matches[1] } elseif ($cur -and $l -match '"timeupdated"\s+"(\d+)"') { $upd[$cur] = [DateTimeOffset]::FromUnixTimeSeconds([long]$Matches[1]).ToString('dd/MM/yyyy') } }
-$res = foreach ($d in Get-ChildItem $ws -Directory) {
+foreach ($l in @(Get-Content 'C:\Program Files (x86)\Steam\steamapps\workshop\appworkshop_294100.acf') + @(Get-Content 'D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\appworkshop_294100.acf' -ErrorAction SilentlyContinue)) { if ($l -match '^\s*"(\d+)"\s*$') { $cur = $Matches[1] } elseif ($cur -and $l -match '"timeupdated"\s+"(\d+)"') { $upd[$cur] = [DateTimeOffset]::FromUnixTimeSeconds([long]$Matches[1]).ToString('dd/MM/yyyy') } }
+$res = foreach ($d in (@($ws, 'D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100') | Where-Object { Test-Path $_ } | ForEach-Object { Get-ChildItem $_ -Directory })) {   # workshop puis miroir SteamCMD
     $about = Join-Path $d.FullName 'About\About.xml'
     if (-not (Test-Path $about)) { continue }
     try { [xml]$x = Get-Content $about -Raw -Encoding UTF8 } catch { continue }

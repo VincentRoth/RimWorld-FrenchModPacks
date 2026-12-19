@@ -433,7 +433,7 @@ if (Test-Path $invFile) {
         $id = $r.packageId.ToLowerInvariant()
         if ($modInfo.ContainsKey($id) -and $modInfo[$id].src -eq 'local') { continue }   # the local copy wins (cf. Better Architect)
         $after = @(("$($r.deps),$($r.loadAfter)" -split ',') | ForEach-Object { $_.Trim().ToLowerInvariant() } | Where-Object { $_ })
-        $dir = if ($r.source -eq 'local') { Join-Path $GameModsDir $r.dossier } else { Join-Path $WorkshopDir $r.dossier }
+        $dir = if ([IO.Path]::IsPathRooted($r.dossier)) { $r.dossier } elseif ($r.source -eq "local") { Join-Path $GameModsDir $r.dossier } else { Join-Path $WorkshopDir $r.dossier }   # miroir : chemin complet
         $modInfo[$id] = @{ after = $after; dir = $dir; src = $r.source; about = $null }
     }
 } else { Write-Warning "No inventory scan ($invFile): load order cannot settle keys with different English texts" }

@@ -1,19 +1,22 @@
-// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 54 mods attendus, generes le 2026-12-09.
+// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 62 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
   ["3547048994", "[KV] Impassable Map Maker (Continued)"],
+  ["3361231919", "[SYR] More Slaves (Continued)"],
   ["3762723122", "[WG] RimPacts - Diplomacy Overhaul"],
   ["2270039395", "[XND] Memorable Auroras (Continued)"],
   ["730936602", "Achtung!"],
   ["3806101377", "Adaptive Storage Neolithic Renew"],
   ["3515165298", "Almost There! Fork"],
   ["3667046888", "Animals Forage (Continued)"],
+  ["2195469123", "Apothecary (Continued)"],
   ["2470221991", "Bad Meat Category"],
   ["3540117812", "Biosculpter Detox"],
   ["3654799710", "Birth Quality Lifespan Fix"],
   ["3643170015", "Butter++"],
+  ["867467808", "Camera+"],
   ["3810118914", "Cargo Fuel \u0026 Reserve"],
   ["3838917129", "Chemfuel Appliances Expanded (Continued)"],
   ["3836765380", "Cherokee Sling - Vehicle and Container Airlift"],
@@ -29,7 +32,10 @@
   ["3844425399", "Hemophage Warcasket"],
   ["3783522506", "Hospitality - Invite to Stay"],
   ["3711584147", "HostageTaker"],
+  ["3844416912", "Hunterphage Xenotype (Continued)"],
   ["3798782281", "Local Mineral Scanner"],
+  ["2800857642", "Map Preview"],
+  ["2153065191", "MedPod"],
   ["3757516418", "Most Skilled Bill Restriction"],
   ["2909126210", "New Game Plus"],
   ["3841078351", "Overlord Warcasket"],
@@ -49,6 +55,7 @@
   ["3338920230", "Show Possible Materials"],
   ["3538863870", "Simple Improve"],
   ["3071298014", "Stack gap"],
+  ["826366050", "Stack XXL"],
   ["3546354153", "The Price Is Right (Continued)"],
   ["3821100591", "Toxin Warcasket"],
   ["3776637622", "Unique Melee Weapons"],
@@ -56,7 +63,8 @@
   ["3396308787", "Use This Instead"],
   ["3570531169", "Visual XML Patches"],
   ["3794698080", "Xenogerm Trader Stock"],
-  ["3745434121", "Yet Another Research Tree (YART)"]
+  ["3745434121", "Yet Another Research Tree (YART)"],
+  ["928376710", "Zombieland"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {
     console.error('Ouvrir la page « Modifier la collection » (managecollection) en tant que proprietaire.');

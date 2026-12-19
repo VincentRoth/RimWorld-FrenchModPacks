@@ -146,7 +146,7 @@ $exclus = @{}; Read-Csv 'Exclusions.csv' | ForEach-Object { $exclus[$_.packageId
 $refus = @{}; $refusDep = @{}
 Read-Csv 'Popularite_refus.csv' | ForEach-Object { $refus[$_.workshop] = $_.raison; if ($_.avecDependants -eq 'oui') { $refusDep[$_.workshop] = $_.nom } }
 $localById = @{}; $wsByPkg = @{}
-foreach ($m in $inv) { if ($m.dossier -match '^\d+$') { $localById[$m.dossier] = $m; $k = $m.packageId.ToLower(); if (-not $wsByPkg[$k]) { $wsByPkg[$k] = @() }; $wsByPkg[$k] += $m.dossier } }
+foreach ($m in $inv) { $did = Split-Path -Leaf $m.dossier; if ($did -match '^\d+$') { $localById[$did] = $m; $k = $m.packageId.ToLower(); if (-not $wsByPkg[$k]) { $wsByPkg[$k] = @() }; $wsByPkg[$k] += $did } }   # miroir : dossier = chemin complet
 $packKeys = @{}; $inv | Where-Object { $packIds[$_.packageId.ToLower()] } | ForEach-Object { $k = Get-Key $_.nom; if ($k.Length -ge 6) { $packKeys[$k] = $_.nom } }
 
 # auteurs distincts du pack qui citent un mod ; un mod non téléchargé est retrouvé par le lien de la dépendance
@@ -157,8 +157,8 @@ foreach ($m in $inv) {
     foreach ($pair in @(@($refDep, $m.deps), @($refAfter, $m.loadAfter))) {
         foreach ($p in ($pair[1] -split '[,|\s]+' | Where-Object { $_ })) { $k = $p.ToLower() -replace '_steam$', ''; if (-not $pair[0][$k]) { $pair[0][$k] = @{} }; $pair[0][$k][$author] = 1 }
     }
-    if ($m.dossier -match '^\d+$' -and $m.deps) {
-        $about = Join-Path $Workshop "$($m.dossier)\About\About.xml"
+    if ((Split-Path -Leaf $m.dossier) -match '^\d+$' -and $m.deps) {
+        $about = if ([IO.Path]::IsPathRooted($m.dossier)) { Join-Path $m.dossier 'About\About.xml' } else { Join-Path $Workshop "$($m.dossier)\About\About.xml" }
         if (Test-Path -LiteralPath $about) {
             foreach ($li in [regex]::Matches([IO.File]::ReadAllText($about), '(?s)<li[^>]*>(?:(?!</li>).)*?</li>')) {
                 $p = [regex]::Match($li.Value, '<packageId>\s*([^<\s]+)'); $u = [regex]::Match($li.Value, '(?:\?id=|CommunityFilePage/)(\d+)')

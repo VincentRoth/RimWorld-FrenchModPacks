@@ -93,6 +93,13 @@ function Add-Copy([string]$dir, [string]$src) {
 }
 foreach ($d in Get-ChildItem $WorkshopPath -Directory) { Add-Copy $d.FullName 'workshop' }
 foreach ($d in Get-ChildItem (Join-Path $GamePath 'Mods') -Directory) { Add-Copy $d.FullName 'local' }
+# miroir SteamCMD (Update-Miroir.ps1), comme l'extracteur : seulement les packageId absents du workshop et de Mods\
+$MirrorPath = 'D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop\content\294100'
+if (Test-Path $MirrorPath) {
+    $known = @{}; foreach ($k in $copies.Keys) { $known[$k] = $true }
+    foreach ($d in Get-ChildItem $MirrorPath -Directory) { Add-Copy $d.FullName 'miroir' }
+    foreach ($k in @($copies.Keys)) { if ($known[$k]) { $copies[$k] = @($copies[$k] | Where-Object { $_.src -ne 'miroir' }) } }
+}
 $cur = [version]$gameVer
 function Get-BestCopy([string]$id) {
     $l = @($copies[$id])
@@ -105,21 +112,22 @@ function Get-BestCopy([string]$id) {
 
 # ---------- Steam manifests of the installed workshop items ----------
 $manifest = @{}
-if (Test-Path $acf) {
-    $t = [System.IO.File]::ReadAllText($acf)
+foreach ($acfFile in @($acf, (Join-Path 'D:\Jeux\Rimworld\Miroir\mods\steamapps\workshop' 'appworkshop_294100.acf'))) {
+if (Test-Path $acfFile) {
+    $t = [System.IO.File]::ReadAllText($acfFile)
     $i = $t.IndexOf('"WorkshopItemsInstalled"'); $j = $t.IndexOf('"WorkshopItemDetails"')
     if ($i -ge 0) {
         $block = if ($j -gt $i) { $t.Substring($i, $j - $i) } else { $t.Substring($i) }
         foreach ($m in [regex]::Matches($block, '"(\d+)"\s*\{[^}]*?"manifest"\s*"(\d+)"')) { $manifest[$m.Groups[1].Value] = $m.Groups[2].Value }
     }
-} else { Write-Warning "Fichier Steam introuvable : $acf (signature des mods du workshop par date de fichier)" }
+} else { Write-Warning "Fichier Steam introuvable : $acfFile (signature des mods du workshop par date de fichier)" } }
 function Get-NewestFileTicks([string]$dir) {
     $n = 0L
     foreach ($f in Get-ChildItem $dir -Recurse -File -Force -ErrorAction SilentlyContinue) { if ($f.LastWriteTimeUtc.Ticks -gt $n) { $n = $f.LastWriteTimeUtc.Ticks } }
     return $n
 }
 function Get-Signature($c) {
-    if ($c.src -eq 'workshop' -and $manifest.ContainsKey($c.name)) { return "manifest:$($manifest[$c.name])" }
+    if ($c.src -in 'workshop', 'miroir' -and $manifest.ContainsKey($c.name)) { return "manifest:$($manifest[$c.name])" }
     return "fichiers:$(Get-NewestFileTicks $c.dir)"
 }
 
