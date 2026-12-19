@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 25 mods attendus, generes le 2026-12-12.
+// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 24 mods attendus, generes le 2026-12-19.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -26,7 +26,6 @@
   ["1660622094", "Tabula Rasa"],
   ["2695164414", "Tweaks Galore"],
   ["3295368629", "Un-Limited Reborn"],
-  ["2014616487", "Various Space Ship Chunk (Continued)"],
   ["2574315206", "XML Extensions"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {

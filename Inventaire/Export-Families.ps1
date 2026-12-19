@@ -72,7 +72,9 @@ $meta = [ordered]@{
 $rows = Import-Csv (Join-Path $PSScriptRoot 'Inventaire_mods.csv') -Delimiter ';' -Encoding UTF8
 $old = Get-Content $famFile -Raw -Encoding UTF8 | ConvertFrom-Json
 $listed = @{}; foreach ($f in $old) { foreach ($m in $f.mods) { $listed[$m.packageId.ToLowerInvariant()] = $true } }
-$keep = @($rows | Where-Object { $_.statut -match '(^|: )(à traduire|FR embarqué incomplet|FR embarqué : couverture)' -or $listed[$_.packageId] })
+# An excluded mod (status ending in ": exclu", e.g. Exclusions.csv after its author shipped a good French
+# translation) leaves the pack even if it was listed (Methode.md, new mod step 10, 19/12/2026).
+$keep = @($rows | Where-Object { $_.statut -notmatch ': exclu$' -and ($_.statut -match '(^|: )(à traduire|FR embarqué incomplet|FR embarqué : couverture)' -or $listed[$_.packageId]) })
 # Mods listed in Families.json but gone from the inventory (uninstalled, or deactivated outside a covered
 # series) stay in their current family: the pack is published and other players may still use them.
 $inInv = @{}; foreach ($r in $rows) { $inInv[$r.packageId] = $true }

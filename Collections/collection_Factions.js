@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 73 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 72 mods attendus, generes le 2026-12-19.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -63,7 +63,6 @@
   ["3487185451", "Show work site faction relations"],
   ["3808115871", "Shuttles - More Variety"],
   ["3434062120", "Smarter Capture Them"],
-  ["3012491521", "Smarter Visitors"],
   ["3400608063", "Social Experience from Trade"],
   ["1551336515", "Sometimes Raids Go Wrong"],
   ["3531990280", "Staggered Raids"],

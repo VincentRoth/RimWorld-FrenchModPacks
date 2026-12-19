@@ -1,4 +1,4 @@
-// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 62 mods attendus, generes le 2026-12-12.
+// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 64 mods attendus, generes le 2026-12-19.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -54,6 +54,7 @@
   ["3814428597", "Shipcracker Warcasket"],
   ["3338920230", "Show Possible Materials"],
   ["3538863870", "Simple Improve"],
+  ["3012491521", "Smarter Visitors"],
   ["3071298014", "Stack gap"],
   ["826366050", "Stack XXL"],
   ["3546354153", "The Price Is Right (Continued)"],
@@ -61,6 +62,7 @@
   ["3776637622", "Unique Melee Weapons"],
   ["3707263149", "Unique Weapons Unbound"],
   ["3396308787", "Use This Instead"],
+  ["2014616487", "Various Space Ship Chunk (Continued)"],
   ["3570531169", "Visual XML Patches"],
   ["3794698080", "Xenogerm Trader Stock"],
   ["3745434121", "Yet Another Research Tree (YART)"],

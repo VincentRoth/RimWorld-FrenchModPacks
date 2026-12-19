@@ -1,4 +1,4 @@
-// Collection Steam « Traduction FR et mods associés » (3531953353) : 787 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md.
+// Collection Steam « Traduction FR et mods associés » (3531953353) : 785 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés).
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -731,8 +731,6 @@
   ["3251506853", "Vanilla Spacer Weapons - Bounce Gun (Continued)"],
   ["3251507626", "Vanilla Spacer Weapons - Explosive Bolt (Continued"],
   ["2928432700", "Vanilla Spacer Weapons [Fr]"],
-  ["2014616487", "Various Space Ship Chunk (Continued)"],
-  ["2616912117", "Various Space Ship Chunk [Fr]"],
   ["3177395100", "Alpha Vehicles - Age of Sail"],
   ["3337198188", "Alpha Vehicles - Early Cars"],
   ["3028675048", "Alpha Vehicles - Neolithic"],
