@@ -16,7 +16,7 @@ $e2 = [ordered]@{}; foreach ($k in $ord) { $e2[$k] = $exp[$k] }; foreach ($k in 
 $t = [IO.File]::ReadAllText('D:\Jeux\Rimworld\Dibolic_FrenchModsPack\Collections\collection_Medieval.js', $utf8)
 $lines = ($exp.Keys | ForEach-Object { '  ["{0}", "{1}"]' -f $_, ($exp[$_] -replace '\\', '\\' -replace '"', '\"') }) -join ",`n"
 $t = [regex]::Replace($t, '(?s)const EXPECTED = \[.*?\n  \];', { param($m) "const EXPECTED = [`n$lines`n  ];" })
-$t = [regex]::Replace($t, '^// Collection Steam .*$', "// Collection Steam « Traduction FR et mods associés » (3531953353) : $($exp.Count) articles attendus (collections liées comprises), généré le $(Get-Date -Format 'yyyy-MM-dd') d'après Proposition.md.", 'Multiline')
+$t = [regex]::Replace($t, '^// Collection Steam .*$', "// Collection Steam « Traduction FR et mods associés » (3854907128) : $($exp.Count) articles attendus (collections liées comprises), généré le $(Get-Date -Format 'yyyy-MM-dd') d'après Proposition.md.", 'Multiline')
 # ordering (12/12/2026): the page's own drag-and-drop (jQuery UI sortable on #sortable_items) saves the order; the script
 # moves the items in the page in EXPECTED order, then calls the sortable's handler, after showing it and asking.
 $orderJs = @'

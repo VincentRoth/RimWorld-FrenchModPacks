@@ -7,7 +7,7 @@
     le miroir ne sert que pour ce qui n'est pas abonné. Le jeu et Steam ne voient pas le miroir (hors Mods\ et du workshop).
 
     Liste voulue (colonne raison de Miroir\miroir.csv) :
-      - collection : articles de la collection Steam « Traduction FR et mods associés » (3531953353, API publique) ;
+      - collection : articles de la collection Steam « Traduction FR et mods associés » (3854907128 depuis le 19/12/2026, ancienne 3531953353 ; API publique) ;
       - megapack   : Qux (2789325791) et Bobi (3848098956) ;
       - tierce     : traductions tierces relevées par l'inventaire (Traductions_tierces_cibles.csv) ;
       - connue     : traductions françaises connues, même dépassées (Inventaire\Traductions_fr_connues.csv, registre cumulatif :
@@ -55,7 +55,7 @@ $installDir = Join-Path $Root 'mods'
 $content = Join-Path $installDir 'steamapps\workshop\content\294100'
 $acf = Join-Path $installDir 'steamapps\workshop\appworkshop_294100.acf'
 $logDir = Join-Path $Root '_journaux'
-$collectionId = '3531953353'
+$collectionId = '3854907128'
 $megapacks = @('2789325791', '3848098956')
 $known = Join-Path $here 'Traductions_fr_connues.csv'
 $frTitle = '(?i)\[\s*fr\s*\]|\(\s*fr\s*\)|\bfr\b|fran[cç]ais|french|traduction'
