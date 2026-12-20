@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: industrial generators -->
-  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
-  <!-- Limite: ~26 car. (EN: 21) max=26 -->
-  <VFE_IndustrialGenerators.label>générateurs industriels</VFE_IndustrialGenerators.label>
-
   <!-- EN: Build industrial-grade generators, capable of storing significantly more fuel and producing higher power. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <VFE_IndustrialGenerators.description>Vous permet de construire des générateurs industriels, capables de stocker bien plus de carburant et de produire plus d'électricité.</VFE_IndustrialGenerators.description>

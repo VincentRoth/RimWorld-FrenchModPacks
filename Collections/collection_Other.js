@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 23 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 22 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -21,7 +21,6 @@
   ["3047049650", "Nightmare Core"],
   ["1447140290", "OgreStack"],
   ["2817607528", "Resource Dictionary"],
-  ["3218690663", "Show Mod Updates"],
   ["1660622094", "Tabula Rasa"],
   ["2695164414", "Tweaks Galore"],
   ["3295368629", "Un-Limited Reborn"],

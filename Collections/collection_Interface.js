@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 98 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 95 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -9,7 +9,6 @@
   ["3761873351", "Apparel Policy Builder"],
   ["3697920753", "Architect Menu Optimizer"],
   ["2056012179", "Automatic Night Owl"],
-  ["2470434195", "Bad Leather Category"],
   ["3455529827", "Basic Dropdowns"],
   ["3248501544", "Batch Install"],
   ["3558407174", "Bed Ownership Tools"],
@@ -35,7 +34,6 @@
   ["3525070588", "Ground Targeter"],
   ["2340773428", "Grouped Pawns Lists"],
   ["3535493439", "History Auto Cleaner"],
-  ["2023661266", "I Clearly Have Enough! (Continued)"],
   ["3547866455", "Improved Map Search"],
   ["3211635205", "Improved Need Indicator"],
   ["3776660810", "Info Card Plus"],
@@ -89,7 +87,6 @@
   ["3727983758", "Spellbook"],
   ["3479566439", "Stats"],
   ["2362707956", "Stop, Drop, And Roll! [BAL]"],
-  ["2798767227", "Stuff List (Continued)"],
   ["3665368418", "Tactical Crawling"],
   ["3525414162", "TD Enhancement Pack - Continued"],
   ["3747582914", "Team All Skills"],

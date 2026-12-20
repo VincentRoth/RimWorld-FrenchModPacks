@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: gravship weaponry -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <VGE_GravshipWeaponry.label>armement de vaisseau</VGE_GravshipWeaponry.label>
+  <!-- EN: Construct gravship artillery and point defense turrets to fight other ships in orbit or provide bombardments from the sky. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VGE_GravshipWeaponry.description>Vous permet de construire de l'artillerie et des tourelles de défense ponctuelle de vaisseau pour combattre d'autres vaisseaux en orbite ou bombarder depuis le ciel.</VGE_GravshipWeaponry.description>
   <!-- EN: oxygen network -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 14) max=26 -->

@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 32 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 28 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -9,14 +9,11 @@
   ["3539744423", "All Production Gives XP"],
   ["3642530169", "Auto Analyze"],
   ["3781513621", "Axen\u0027s Power Priority"],
-  ["2195986094", "Best Mix (Continued)"],
   ["3203274131", "Better ground-penetrating scanner"],
   ["2882290089", "Butcher Rotten"],
   ["2795998250", "Craft with Color"],
   ["2011655761", "De-generalize Work"],
   ["3577612742", "Extracted Psilocap"],
-  ["2898826891", "Harvest When Butchering"],
-  ["2799728059", "Haul Mined Chunks"],
   ["3620637509", "Hemomaterials"],
   ["3378091537", "Improved Auto Slaughter"],
   ["3713340324", "Marketable Craftsmanship"],
@@ -24,7 +21,6 @@
   ["3734307960", "More Useful Materials"],
   ["3736684728", "More Useful Materials Expansion"],
   ["3735362309", "More Useful Materials VFEFactory Patch"],
-  ["3235960401", "Move Interaction Cell"],
   ["3329433117", "Mushroom Beer"],
   ["2009825774", "No Job Authors"],
   ["3042484788", "Onimods - Cloth Weaving"],

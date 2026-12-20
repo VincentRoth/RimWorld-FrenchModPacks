@@ -73,11 +73,6 @@
   <!-- EN: Transfer the touch of the Void to another person. The invoker must be Void-touched in order to successfully transfer their condition to the target.\n\nChance that the target will fall into a coma: -->
   <VoidTouchedTransferSTNL.outcomeDescription>Transférer le toucher du néant à une autre personne. L'invocateur doit porter le toucher du néant pour transmettre son état à la cible.\n\nRisque que la cible tombe dans le coma :</VoidTouchedTransferSTNL.outcomeDescription>
 
-  <!-- EN: Anom-ally -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <AnomallySTNL.label>anom-allié</AnomallySTNL.label>
-
   <!-- EN: Invoke a creature of the Void to fight your foes. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <AnomallySTNL.description>Invoquer une créature du néant pour combattre vos ennemis.</AnomallySTNL.description>

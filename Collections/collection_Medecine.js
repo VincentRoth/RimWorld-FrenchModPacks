@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 39 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 38 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -39,7 +39,6 @@
   ["2040207011", "Remove All Bodyparts (Continued)"],
   ["3217675412", "Selective Bioregeneration"],
   ["3766330903", "Self Surgery"],
-  ["3311902091", "Tending Takes Time"],
   ["3509488682", "Therapy (Continued)"],
   ["3262173908", "Visible Cybernetics"]
   ];

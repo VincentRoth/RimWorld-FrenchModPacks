@@ -1,4 +1,4 @@
-// Collection Steam « Traduction FR et mods associés » (3854907128) : 824 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés ; contenu des collections liées repris, liens retirés sauf Vanilla traduction Mod par Mod).
+// Collection Steam « Traduction FR et mods associés » (3854907128) : 819 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés ; contenu des collections liées repris, liens retirés sauf Vanilla traduction Mod par Mod) ; mis à jour le 2026-12-20 (Roads of the Rim + [Fr], [SYR] Harvest Yield + [Fr] et Perspective: Buildings retirés : bon français intégré, notre PR).
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -461,7 +461,6 @@
   ["3261311100", "Mid-saver Saver"],
   ["3261311563", "Moonlight Continued"],
   ["3261312042", "Permeable Terrain"],
-  ["3346955193", "Perspective: Buildings (Continued)"],
   ["3261312865", "Perspective: Ores Continued"],
   ["3280637253", "Perspective: Paths Continued"],
   ["3261313462", "Quiet Instruments Continued"],
@@ -610,8 +609,6 @@
   ["2645763762", "Rim War it pr ge fr sp jp th ua ru"],
   ["2562018758", "Rimworld: Spartan Foundry (Continued)"],
   ["2616902196", "Rimworld: Spartan Foundry (Continued) [Fr]"],
-  ["2280318231", "Roads of the Rim (Continued)"],
-  ["2792240886", "Roads of the Rim (Continued) [Fr]"],
   ["2432348514", "Rock and Stone"],
   ["3491717759", "Rock and Stone [Fr]"],
   ["2654432921", "Romance On The Rim"],
@@ -669,8 +666,6 @@
   ["3250595484", "Surrogate Mechanoid [Fr]"],
   ["3528038996", "Survivalist Equipment All-In-One"],
   ["3532727492", "Survivalist Equipment All-In-One - Traduction française"],
-  ["3253521389", "[SYR] Harvest Yield (Continued)"],
-  ["2712988615", "[SYR] Harvest Yield [Fr]"],
   ["3253596705", "[SYR] Individuality (Continued)"],
   ["2785945112", "[SYR] Individuality [Fr]"],
   ["3345223519", "[SYR] Metallic Batteries (Continued)"],

@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 74 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 73 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -49,7 +49,6 @@
   ["3453755961", "Oharo\u0027s Infinite Neutroreactor"],
   ["3301583634", "Onimods - Electric Torches and Braziers"],
   ["3545172389", "Outfit Stands Plus"],
-  ["3346955193", "Perspective: Buildings (Continued)"],
   ["3280637253", "Perspective: Paths (unlisted)"],
   ["3276496684", "Polyamory Beds (Vanilla Edition)"],
   ["3592333180", "Poured Concrete"],

@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 47 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 46 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -7,7 +7,6 @@
   ["3125246043", "[FM] DBH Addon: Expanded Pack"],
   ["1635901197", "[NL] Facial Animation - WIP"],
   ["2264108215", "[XND] Visible Pants"],
-  ["2800155563", "All Memories Fade"],
   ["3738577207", "Beauty Matters"],
   ["2624048970", "Better Pyromania"],
   ["3521792891", "Categorized Cleaning - Combo"],
