@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Odyssey » (FrenchPack_Odyssey) : 49 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Odyssey » (FrenchPack_Odyssey) : 50 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -18,6 +18,7 @@
   ["3525025532", "Cerebrex Node Unleashed"],
   ["3546612303", "Complementary Odyssey"],
   ["3522764310", "Craftable and Improved Sentience Catalysts"],
+  ["3856635872", "Emergency Force Field"],
   ["3625783623", "Floor-Mounted Fuel Tanks"],
   ["3548548674", "Get Off My Gravship!"],
   ["3528780638", "Gravship Captain Set"],

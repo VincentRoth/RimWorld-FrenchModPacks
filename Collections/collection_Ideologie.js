@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 46 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 47 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -31,6 +31,7 @@
   ["2851390190", "Inspired Conversion"],
   ["3461478214", "Keep Converting"],
   ["3844916996", "Mechanoid Hive Style"],
+  ["3487031024", "Monastic Ideology Style"],
   ["3582971517", "More Altar Sizes"],
   ["2582489076", "More Ritual Rewards"],
   ["3411913071", "More Ritual Seats"],
