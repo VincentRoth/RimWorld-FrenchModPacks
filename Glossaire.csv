@@ -621,7 +621,7 @@ hard leather;cuir durci;matériau;cuir bouilli à partir de patchwork;Talias Har
 boilpot (electric leather boilpot);bouilloire à cuir électrique;bâtiment;fait bouillir le patchwork en cuir durci;Talias Hard Leather and Concrete;;validé;29/11/2026;;
 electric concrete maker;bétonnière électrique;bâtiment;broie, durcit et façonne des blocs de béton;Talias Hard Leather and Concrete;;validé;29/11/2026;;
 electric cement press;presse à ciment électrique;bâtiment;;Ultimate Concrete Patcher;;validé;29/11/2026;;
-press (concrete) / pressed concrete blocks;presser / blocs de béton pressé;recette;"recettes « presser N blocs en N de béton » ; chunk = bloc de roche";Talias Hard Leather and Concrete, Ultimate Concrete Patcher;;validé;29/11/2026;;
+press (concrete) / pressed concrete blocks;presser / blocs de béton pressé;recette;"recettes « presser N blocs en N de béton » ; chunk = gravats (« presser 1 gravats en 75 de béton »)";Talias Hard Leather and Concrete, Ultimate Concrete Patcher;;validé;29/11/2026;chunk corrigé le 20/12/2026 : « bloc de roche » remplacé par l'officiel (gravats pour l'objet, morceaux de roche dans les descriptions);
 Free (catégorie Architecte);Gratuit;interface;sols qui ne coûtent rien;Better Architect;Gratuit (Keyed Royalty);validé;29/11/2026;« libre » seulement pour les préceptes;
 Synthetic (sols);Synthétique;interface;onglet Architecte;Better Architect;;validé;29/11/2026;;
 Underground (stockage);Souterrain;interface;onglet Architecte;Better Architect;Souterrain (BiomeDef Core);validé;29/11/2026;;
@@ -756,7 +756,7 @@ body part (reclaimed);pièce;terme;partie du corps ou implant récupéré;Reclai
 Primitive / Advanced / Glittertech (complexity tiers);primitif / simple / avancé;niveau;"suivent les tags vanilla Poor / Simple / Advanced ; glitter = avancé comme « monde avancé »";Reclaim, Reuse, Recycle;;validé;02/12/2026;choix de l'utilisateur;
 glitter (road, rail);avancé(e) : route avancée, voie avancée, viaduc avancé, triage avancé;terme;comme glitterworld = monde avancé;Rails and Roads of the Rim;monde avancé;validé;02/12/2026;choix de l'utilisateur;
 refurbish / mangled / non-sterile;remettre en état / abîmé / non stérile;terme;;Reclaim, Reuse, Recycle;;validé;02/12/2026;;
-railyard / rail overpass / ISR2G;gare de triage / viaduc ferroviaire / collecteur de ressources routières sur site;terme;;Rails and Roads of the Rim;;validé;02/12/2026;;
+railyard / rail overpass / ISR2G / AISR2G;gare de triage / viaduc ferroviaire / collecteur (avancé) de ressources routières sur site, sigles CR2S / CAR2S;terme;;Rails and Roads of the Rim, Roads of the Rim;;validé;02/12/2026;sigles traduits le 20/12/2026 (décision de l'utilisateur ; avant : ISR2G / AISR2G gardés);
 bridgeable any;surmontable partout;terme;bridgeable = surmontable (officiel);Rails and Roads of the Rim;surmontable;validé;02/12/2026;;
 looted / used weapon;usagée, marque « U »;terme;LootedWeaponChar;[XND] Profitable Weapons;;validé;02/12/2026;;
 affordance;support;terme;officiel « terrain qui peut supporter »;Relevant Stats In Description;;validé;02/12/2026;;

@@ -57,6 +57,8 @@
     <li IfModActive="regrowth.botr.core">1.7/T/dced3c</li>
     <!-- regrowth.botr.boilingforest -->
     <li IfModActive="regrowth.botr.boilingforest">1.7/T/543c05</li>
+    <!-- mlie.roadsoftherim -->
+    <li IfModActive="mlie.roadsoftherim">1.7/T/15a07e</li>
     <!-- mlie.royalthrumbos -->
     <li IfModActive="mlie.royalthrumbos">1.7/T/2b990b</li>
     <!-- owlchemist.scatteredstones -->
@@ -71,6 +73,8 @@
     <li IfModActive="biomesteam.biomesfossils" IfModActiveAll="ferny.progressionhospitality">1.7/T/08bdcd</li>
     <!-- zal.animawood avec gorthor.animawoodpaleretexture -->
     <li IfModActive="zal.animawood" IfModActiveAll="gorthor.animawoodpaleretexture">1.7/T/09747a</li>
+    <!-- commun mlie.railsandroadsoftherim + mlie.roadsoftherim -->
+    <li IfModActive="mlie.railsandroadsoftherim,mlie.roadsoftherim">1.7/T/38df16</li>
     <!-- biomesteam.biomesfossils sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/445301</li>
     <!-- zal.animawood sans gorthor.animawoodpaleretexture -->

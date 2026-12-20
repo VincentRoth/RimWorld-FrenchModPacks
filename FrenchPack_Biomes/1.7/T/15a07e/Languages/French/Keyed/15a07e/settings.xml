@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Roads of the Rim -->
+  <RoadsOfTheRim>Roads of the Rim</RoadsOfTheRim>
+
+  <!-- EN: Create road construction site -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRimAddConstructionSiteDescription>Créer un chantier de route</RoadsOfTheRimAddConstructionSiteDescription>
+
+  <!-- EN: Remove road construction site -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRimRemoveConstructionSiteDescription>Supprimer le chantier de route</RoadsOfTheRimRemoveConstructionSiteDescription>
+
+  <!-- EN: , ISR2G makes work 4 times slower -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRim_ConstructionSiteDescription_ISR2Gwork>, le CR2S rend le travail quatre fois plus lent</RoadsOfTheRim_ConstructionSiteDescription_ISR2Gwork>
+
+  <!-- EN: , AISR2G makes work 2 times slower -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRim_ConstructionSiteDescription_AISR2Gwork>, le CAR2S rend le travail deux fois plus lent</RoadsOfTheRim_ConstructionSiteDescription_AISR2Gwork>
+
+  <!-- EN: , Gathered for free by ISR2G -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRim_ConstructionSiteDescription_ISR2GFree>, collecté gratuitement par le CR2S</RoadsOfTheRim_ConstructionSiteDescription_ISR2GFree>
+
+  <!-- EN: , Gathered for free by AISR2G -->
+  <!-- Contexte: Description / infobulle -->
+  <RoadsOfTheRim_ConstructionSiteDescription_AISR2GFree>, collecté gratuitement par le CAR2S</RoadsOfTheRim_ConstructionSiteDescription_AISR2GFree>
+
+  <!-- EN: Ask ally for help on road construction (cost: 10 goodwill) -->
+  <RoadsOfTheRim_commsAskHelp>Demander l'aide d'un allié pour construire une route (coût : 10 points de relation)</RoadsOfTheRim_commsAskHelp>
+
+  <!-- EN: This faction is already helping with road construction -->
+  <RoadsOfTheRim_commsAlreadyHelping>Cette faction aide déjà à construire une route</RoadsOfTheRim_commsAlreadyHelping>
+
+  <!-- EN: This faction has helped road construction recently. It can help again in {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRim_commsHasHelpedRecently>Cette faction a aidé à construire une route récemment. Elle pourra aider de nouveau dans {0} jours</RoadsOfTheRim_commsHasHelpedRecently>
+
+  <!-- EN: Road construction reduced to {0} : needed {1} of the workforce to have at least a Construction skill of {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RoadsOfTheRim_InsufficientConstructionMinLevel>Construction de route réduite à {0} : il faut que {1} des travailleurs aient au moins {2} en Construction</RoadsOfTheRim_InsufficientConstructionMinLevel>
+
+  <!-- EN: Roads of the Rim -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RoadsOfTheRimSettingsCategoryLabel>Roads of the Rim</RoadsOfTheRimSettingsCategoryLabel>
+
+  <!-- EN: Base multiplier to road building costs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RoadsOfTheRimSettingsBaseEffort>Multiplicateur de base du coût de construction des routes</RoadsOfTheRimSettingsBaseEffort>
+
+  <!-- EN: Percentage of resources salvaged from existing roads -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RoadsOfTheRimSettingsUpgradeRebate>Part des ressources récupérées sur les routes existantes</RoadsOfTheRimSettingsUpgradeRebate>
+
+  <!-- EN: No better road could be built -->
+  <RoadsOfTheRim_NoBetterRoadCouldBeBuilt>Impossible de construire une meilleure route</RoadsOfTheRim_NoBetterRoadCouldBeBuilt>
+
+  <!-- EN: A similar road already exists between those two tiles -->
+  <RoadsOfTheRim_SameRoadAlreadyExists>Une route semblable existe déjà entre ces deux cases</RoadsOfTheRim_SameRoadAlreadyExists>
+
+  <!-- EN: Build road to here -->
+  <RoadsOfTheRim_BuildToHere>Construire une route jusqu'ici</RoadsOfTheRim_BuildToHere>
+
+  <!-- EN: {0} unable to build road right now -->
+  <!-- Conserver tels quels : {0} -->
+  <RoadsOfTheRimBuildWorkOnSiteCantWork>{0} ne peut pas construire de route pour le moment</RoadsOfTheRimBuildWorkOnSiteCantWork>
+
+  <!-- EN: Existing road reduces costs to build {0} by {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RoadsOfTheRim_UpgradeRebate>La route existante réduit le coût de construction ({0}) de {1}</RoadsOfTheRim_UpgradeRebate>
+
+</LanguageData>

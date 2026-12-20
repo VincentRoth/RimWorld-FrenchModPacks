@@ -1,11 +1,10 @@
-// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 24 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 23 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
   ["2893432492", "[FSF] FrozenSnowFox Tweaks"],
   ["3031634496", "[Og] Automatic Power Switch"],
-  ["3550944748", "Log After Def Error (Continued)"],
   ["3810329339", "Many Many Many Mods Modularized - Convergence - Genetics"],
   ["3810336258", "Many Many Many Mods Modularized - Convergence - Items"],
   ["3810340667", "Many Many Many Mods Modularized - Convergence - Other"],

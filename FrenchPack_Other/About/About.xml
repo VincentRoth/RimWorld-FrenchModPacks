@@ -10,7 +10,6 @@ Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod cor
 Mods couverts :
 * [FSF] FrozenSnowFox Tweaks
 * [Og] Automatic Power Switch
-* Log After Def Error (Continued)
 * Many Many Many Mods Modularized - Convergence - Genetics
 * Many Many Many Mods Modularized - Convergence - Items
 * Many Many Many Mods Modularized - Convergence - Other
@@ -38,7 +37,6 @@ Mods couverts :
   <loadAfter>
     <li>frozensnowfox.frozensnowfoxtweaks</li>
     <li>og.automaticpowerswitch</li>
-    <li>mlie.logafterdeferror</li>
     <li>danzinagri.mmmm.convergence.genetics</li>
     <li>danzinagri.mmmm.convergence.items</li>
     <li>danzinagri.mmmm.convergence.other</li>

@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 34 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 35 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -32,6 +32,7 @@
   ["3271115410", "Rails and Roads of the Rim (Continued)"],
   ["2260097569", "ReGrowth 2"],
   ["2981924439", "ReGrowth: Boiling"],
+  ["2280318231", "Roads of the Rim (Continued)"],
   ["2846919540", "Royal Thrumbos (Continued)"],
   ["3528503211", "Scattered Stones 1.7"],
   ["2503519676", "Some Like It Rotten"],
