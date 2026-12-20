@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Vanilla Expanded » (FrenchPack_VanillaExpanded) : 165 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Vanilla Expanded » (FrenchPack_VanillaExpanded) : 168 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -7,6 +7,7 @@
   ["3537360590", "[FM] Furniture Expanded Pack"],
   ["2868553818", "[FM] Items Expanded Pack"],
   ["3503325204", "[KB] Aquacrops in Hydroponics - Vanilla Plants Expanded More Plants"],
+  ["3692484664", "Additional Hero Backgrounds"],
   ["3522181690", "Advanced Polyamory Beds"],
   ["3770638828", "Aspirations Reset Patch"],
   ["3822713111", "Chemfuel Appliances (forked)"],
@@ -35,6 +36,7 @@
   ["3453919173", "Security: Re-Examined"],
   ["3681298244", "Simple Immersion - VBE Coffees and Teas"],
   ["3403049681", "Simple Weapon Aptitudes for VRE - Hussars"],
+  ["3359330248", "User Media Props"],
   ["2288125657", "Vanilla Achievements Expanded"],
   ["2871933948", "Vanilla Animals Expanded"],
   ["2366589898", "Vanilla Animals Expanded — Endangered"],
@@ -59,6 +61,7 @@
   ["2158539170", "Vanilla Cooking Expanded - Sushi"],
   ["1938420742", "Vanilla Events Expanded"],
   ["2023507013", "Vanilla Expanded Framework"],
+  ["3313700572", "Vanilla Expanded: Hero Backgrounds"],
   ["2787850474", "Vanilla Factions Expanded - Classical"],
   ["3025493377", "Vanilla Factions Expanded - Deserters"],
   ["2938820380", "Vanilla Factions Expanded - Empire"],
@@ -197,14 +200,14 @@
     p.add.forEach(([id, n]) => console.log('  + ' + id + '  ' + n + (choice(id) ? '' : '  [direct]')));
     console.log('A RETIRER (' + p.remove.length + ') :'); p.remove.forEach(([id, n]) => console.log('  - ' + id + '  ' + n));
     const subs = document.querySelectorAll('#MySubscribedItems .itemChoice').length;
-    if (subs >= 999) console.warn('La liste Abonnements compte ' + subs + ' entrees : plafond probable, des abonnements peuvent manquer.');
+    if (subs >= 999) console.log('Info : la liste Abonnements de la page s\'arrete a ' + subs + ' entrees (plafond de Steam). Les articles absents de cette liste sont ajoutes par requete directe ([direct] ci-dessus) : rien a faire de plus.');
     return p;
   };
   window.collectionDiff = show;
   window.collectionApply = async ({ add = true, remove = true, delay = 700 } = {}) => {
     const p = show();
     const n = (add ? p.add.length : 0) + (remove ? p.remove.length : 0);
-    if (!n) { console.log('Rien a faire.'); return; }
+    if (!n) { console.log('Rien a faire.'); return 'Rien a faire.'; }
     if (!confirm(n + ' modification(s) sur cette collection : ' + (add ? p.add.length : 0) + ' ajout(s), ' + (remove ? p.remove.length : 0) + ' retrait(s). Continuer ?')) return;
     // Hors des listes (plafond de 999 abonnements) : meme requete que la page, envoyee directement.
     const addDirect = async id => {
@@ -218,8 +221,9 @@
     }
     if (remove) for (const [id, name] of p.remove) { RemoveChildFromCollection(id); console.log('- ' + name); await sleep(delay); }
     await sleep(1500);
-    console.log('Termine. Controle :'); show();
+    console.log('Termine. Controle :'); const q = show(); return 'Termine. Reste ' + q.add.length + ' a ajouter, ' + q.remove.length + ' a retirer.';
   };
-  show();
+  const p0 = show();
   console.log('Pour appliquer : await collectionApply()   (options : {add:false} ou {remove:false})');
+  return 'Diff affiche ci-dessus : ' + p0.add.length + ' a ajouter, ' + p0.remove.length + ' a retirer.';
 })();

@@ -7,4 +7,9 @@
   <!-- FR du jeu de base : porte ornementée -->
   <OrnateDoor.label>porte ornée (1x2)</OrnateDoor.label>
 
+  <!-- EN: pressed cloth wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DankPyon_TentWall.label>mur de toile tendue</DankPyon_TentWall.label>
+
 </LanguageData>

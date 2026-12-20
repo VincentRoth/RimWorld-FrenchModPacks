@@ -225,6 +225,8 @@
     <li IfModActive="aoba.fortress.industrial,aoba.motorization.engine">1.7/T/dcbfe7</li>
     <!-- aoba.fortress.industrial.concrete.teddy.factory.patch sans daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.factory.patch" IfModNotActive="daniangione.ultimatepatcher.concrete">1.7/T/dd2d68</li>
+    <!-- breadmo.cinders avec erdelf.humanoidalienraces -->
+    <li IfModActive="erdelf.humanoidalienraces" IfModActiveAll="breadmo.cinders">1.7/T/dda55f</li>
     <!-- aoba.fortress.industrial.citadel avec aoba.fortress.industrial.nucleardawn + ceteam.combatextended + oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.vikings + sarg.alphaanimals + vanillaexpanded.vcooke + vanillaexpanded.vee + vanillaexpanded.vfesecurity + vanillaexpanded.vgeneticse -->
     <li IfModActive="aoba.fortress.industrial.nucleardawn,ceteam.combatextended,oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.vikings,sarg.alphaanimals,vanillaexpanded.vcooke,vanillaexpanded.vee,vanillaexpanded.vfesecurity,vanillaexpanded.vgeneticse" IfModActiveAll="aoba.fortress.industrial.citadel">1.7/T/e18a25</li>
     <!-- xmb.ancientthreat.mo avec cruesoe.progressionlessattire -->
@@ -235,8 +237,6 @@
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="aoba.fortress.industrial" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/f197fc</li>
     <!-- aoba.deadmanswitch.synthetic sans cephalopod.deadmanswitch.synthriada -->
     <li IfModActive="aoba.deadmanswitch.synthetic" IfModNotActive="cephalopod.deadmanswitch.synthriada">1.7/T/f36d0d</li>
-    <!-- breadmo.cinders avec xmb.ancientthreat.mo -->
-    <li IfModActive="xmb.ancientthreat.mo" IfModActiveAll="breadmo.cinders">1.7/T/fac26a</li>
     <!-- aoba.fortress.industrial.concrete.teddy.extension.patch sans aoba.fortress.industrial -->
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.extension.patch" IfModNotActive="aoba.fortress.industrial">1.7/T/fafab1</li>
     <!-- aoba.fortress.industrial.concrete sans aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch + daniangione.ultimatepatcher.concrete -->

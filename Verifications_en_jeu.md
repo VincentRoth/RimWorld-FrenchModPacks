@@ -35,7 +35,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 
 ## 3. Menu Architecte et bâtiments
 
-- [ ] CeleTech : console et onglet Architecte (contrôles du 02-03/12).
+- [ ] HighTech : console et onglet Architecte (contrôles du 02-03/12).
 - [ ] Anima Wood : meubles et murs « … en bois d'anima » ; Fortress Industrial : « … en béton armé », « … en béton préfabriqué » (Biomes, 27/11).
 - [ ] « toit anti-vide » (VGE, Complementary Odyssey) ; « pavement en béton » ; Dubs Bad Hygiene Expanded « ancienne baignoire » (glossaire 07/12, cohérence 08/12, Colons 27/11).
 - [ ] Museums : les 3 enseignes de nouveau traduites ; une partie sauvegardée avec le libellé anglais perd une fois son choix d'enseigne (Construction, 27/11).

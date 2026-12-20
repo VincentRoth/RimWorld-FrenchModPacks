@@ -15,6 +15,8 @@
     <li IfModActive="ben.automaticnightowl">1.7/T/df89aa</li>
     <!-- mlie.badleathercategory -->
     <li IfModActive="mlie.badleathercategory">1.7/T/ba1e81</li>
+    <!-- ferny.categoriesdropdowns -->
+    <li IfModActive="ferny.categoriesdropdowns">1.7/T/450a8e</li>
     <!-- hellrevenger.batchinstall -->
     <li IfModActive="hellrevenger.batchinstall">1.7/T/8b0787</li>
     <!-- polymeric.bedownershiptools -->
@@ -195,10 +197,14 @@
     <li IfModActive="imranfish.xmlextensions" IfModActiveAll="yoann.somemorejobs">1.7/T/1c2692</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim" IfModNotActive="dibolic.FrenchModsPack.Colons,dibolic.FrenchModsPack.Equipement">1.7/T/54cbff</li>
+    <!-- adaptive.primitivestorage avec ferny.categoriesdropdowns -->
+    <li IfModActive="adaptive.primitivestorage" IfModActiveAll="ferny.categoriesdropdowns" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/98dbfd</li>
     <!-- yoann.somemorejobs sans imranfish.xmlextensions -->
     <li IfModActive="yoann.somemorejobs" IfModNotActive="imranfish.xmlextensions">1.7/T/a691ae</li>
     <!-- commun oskarpotocki.vanillafactionsexpanded.core + sandy.rpgstyleinventory.avilmask.revamped -->
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,sandy.rpgstyleinventory.avilmask.revamped">1.7/T/b7e820</li>
+    <!-- sbz.neatstorage avec ferny.categoriesdropdowns -->
+    <li IfModActive="sbz.neatstorage" IfModActiveAll="ferny.categoriesdropdowns" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/bc3663</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/d72eae</li>
     <!-- name.krypt.rimworld.pawntablegrouped sans fluffy.worktab -->

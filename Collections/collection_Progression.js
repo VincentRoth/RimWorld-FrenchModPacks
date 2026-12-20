@@ -1,9 +1,10 @@
-// Collection Steam « Traductions françaises - Progression » (FrenchPack_Progression) : 75 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Progression » (FrenchPack_Progression) : 86 mods attendus, generes le 2026-12-20.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
   ["3579763743", "Alfred Ancient - Progression Storytellers"],
+  ["3266425876", "Ambiguous Anomaly"],
   ["3761967749", "Back For Vengeance"],
   ["3563882422", "Better Architect Menu"],
   ["3787736781", "Capture Expansion"],
@@ -11,17 +12,22 @@
   ["3761449697", "Chester Choose - Progression Storytellers"],
   ["3764123359", "Dannie Double - Progression Storytellers"],
   ["3771249138", "Decor into Styles"],
+  ["3620311179", "Development Keybinds"],
   ["3655992052", "Discoveries"],
+  ["3366158950", "Ferny Frantic - Progression Storytellers"],
   ["3706877822", "Floor Pipette Tool"],
   ["3728675951", "Footsteps"],
   ["3613068789", "Generally More Research"],
   ["3698099797", "Immersive Opening"],
   ["3567860027", "Loading Screen Repository"],
+  ["3794747458", "Localizer"],
   ["3781130446", "Mojave Mask - Progression Storytellers"],
   ["3802068202", "No Wasted Education"],
   ["3729878405", "Node Research"],
   ["3613142246", "Pacing Manager"],
+  ["3686618980", "Perspective Shift"],
   ["3791277458", "Peto Progression - Progression Storytellers"],
+  ["3654537815", "Popup Framework"],
   ["3418017359", "Progression: Agriculture"],
   ["3798845290", "Progression: Ammunition"],
   ["3798837810", "Progression: Arsenal"],
@@ -47,6 +53,7 @@
   ["3253283971", "Progression: Temperature"],
   ["3753615736", "Progression: Therapy"],
   ["3841677765", "Progression: Vehicles"],
+  ["3416136317", "Progression: Verticality"],
   ["3270214529", "Progression: Warrants"],
   ["3841676471", "Progression: Waste"],
   ["3841674396", "Progression: Water"],
@@ -71,9 +78,13 @@
   ["3842018248", "ProgressionLESS: Water"],
   ["3696859196", "Resource Delivery Helper"],
   ["3629753146", "Restrict Undrawn Apparel"],
+  ["3734917610", "Rimbody Vanilla-Style Integration Patch"],
   ["3736785369", "Romina Ready - Progression Storytellers"],
   ["3740185419", "Storage Stats in Description"],
+  ["3819508584", "Surveillance Shift"],
+  ["3424105991", "Temporary Patches"],
   ["3773691016", "Text Tool"],
+  ["3493025708", "Theming for Progression Modpack"],
   ["3760716715", "Trauma and Integrity"],
   ["3647618250", "Triumphant Research"],
   ["3745138223", "Victor Veto - Progression Storytellers"],
@@ -107,14 +118,14 @@
     p.add.forEach(([id, n]) => console.log('  + ' + id + '  ' + n + (choice(id) ? '' : '  [direct]')));
     console.log('A RETIRER (' + p.remove.length + ') :'); p.remove.forEach(([id, n]) => console.log('  - ' + id + '  ' + n));
     const subs = document.querySelectorAll('#MySubscribedItems .itemChoice').length;
-    if (subs >= 999) console.warn('La liste Abonnements compte ' + subs + ' entrees : plafond probable, des abonnements peuvent manquer.');
+    if (subs >= 999) console.log('Info : la liste Abonnements de la page s\'arrete a ' + subs + ' entrees (plafond de Steam). Les articles absents de cette liste sont ajoutes par requete directe ([direct] ci-dessus) : rien a faire de plus.');
     return p;
   };
   window.collectionDiff = show;
   window.collectionApply = async ({ add = true, remove = true, delay = 700 } = {}) => {
     const p = show();
     const n = (add ? p.add.length : 0) + (remove ? p.remove.length : 0);
-    if (!n) { console.log('Rien a faire.'); return; }
+    if (!n) { console.log('Rien a faire.'); return 'Rien a faire.'; }
     if (!confirm(n + ' modification(s) sur cette collection : ' + (add ? p.add.length : 0) + ' ajout(s), ' + (remove ? p.remove.length : 0) + ' retrait(s). Continuer ?')) return;
     // Hors des listes (plafond de 999 abonnements) : meme requete que la page, envoyee directement.
     const addDirect = async id => {
@@ -128,8 +139,9 @@
     }
     if (remove) for (const [id, name] of p.remove) { RemoveChildFromCollection(id); console.log('- ' + name); await sleep(delay); }
     await sleep(1500);
-    console.log('Termine. Controle :'); show();
+    console.log('Termine. Controle :'); const q = show(); return 'Termine. Reste ' + q.add.length + ' a ajouter, ' + q.remove.length + ' a retirer.';
   };
-  show();
+  const p0 = show();
   console.log('Pour appliquer : await collectionApply()   (options : {add:false} ou {remove:false})');
+  return 'Diff affiche ci-dessus : ' + p0.add.length + ' a ajouter, ' + p0.remove.length + ' a retirer.';
 })();

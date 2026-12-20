@@ -9,7 +9,6 @@ Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod cor
 
 Mods couverts :
 * [ARY] Automatic Stump Chopping [1.5 to 1.7]
-* [SYR] Harvest Yield (Continued)
 * [WYD] Worthless Junk (Adjusted)
 * Advanced Hydroponics
 * All Production Gives XP
@@ -46,7 +45,6 @@ Mods couverts :
   </supportedVersions>
   <loadAfter>
     <li>arylice.rimworld.automaticstumpchopping</li>
-    <li>mlie.syrharvestyield</li>
     <li>wyr3d.worthlessjunkadjusted</li>
     <li>ogre.advancedhydroponics</li>
     <li>kattalisk.allproductionxp</li>
@@ -84,7 +82,6 @@ Mods couverts :
     <li>joedox.gewen.additionaltraits.fr</li>
     <li>joedox.mrkociak.randomisedstonerefinery.fr</li>
     <li>joedox.puremj.mjrimmods.vanillafixhaulafterslaughter.fr</li>
-    <li>joedox.syrchalis.harvestyieldpatch.fr</li>
     <li>qux.traductions</li>
   </loadAfter>
 </ModMetaData>

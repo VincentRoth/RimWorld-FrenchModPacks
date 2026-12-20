@@ -141,6 +141,8 @@ Les règles et la propagation aux add-ons classent 1 039 des 1 361 mods ; les 32
 | Anomaly | 29 | 1 821 |
 | Production | 26 | 1 104 |
 
+> **Note** : tableau obsolète (18/11/2026). Voir `Synthese_familles.csv` pour les chiffres à jour.
+
 Mods et entrées : à traduire seulement. Les cinq plus gros mods de chaque famille sont dans `Synthese_familles.csv`.
 
 ## Décisions prises

@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Progression</packageId>
   <name>Traductions françaises - Progression</name>
   <author>Dibolic</author>
-  <description>Traductions françaises des séries Progression (ferny) et ProgressionLESS (Cruesoe), et des autres mods de ferny. Principaux mods : Consistent Text, Progression: Bionics, Progression: Arsenal, Character Development, Worldbuilder…
+  <description>Traductions françaises des séries Progression (ferny) et ProgressionLESS (Cruesoe), et des autres mods de ferny. Principaux mods : Progression: Bionics, Progression: Arsenal, Character Development, Progression: Furniture, Worldbuilder…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -15,7 +15,6 @@ Mods couverts :
 * Capture Expansion
 * Character Development
 * Chester Choose - Progression Storytellers
-* Consistent Text
 * Dannie Double - Progression Storytellers
 * Decor into Styles
 * Development Keybinds
@@ -106,7 +105,6 @@ Mods couverts :
     <li>ferny.captureexpansion</li>
     <li>ferny.characterdevelopment</li>
     <li>ferny.chesterchoose</li>
-    <li>ferny.consistenttext</li>
     <li>ferny.danniedouble</li>
     <li>ferny.decorintostyles</li>
     <li>ferny.developmentkeybinds</li>

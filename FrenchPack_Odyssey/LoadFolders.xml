@@ -37,6 +37,8 @@
     <li IfModActive="nep.getoffmygravship">1.7/T/c9a9e8</li>
     <!-- kilo.capvachelm -->
     <li IfModActive="kilo.capvachelm">1.7/T/e95801</li>
+    <!-- asunib.gravshipcutscenespeed -->
+    <li IfModActive="asunib.gravshipcutscenespeed">1.7/T/c98420</li>
     <!-- asunib.gravshipfleet -->
     <li IfModActive="asunib.gravshipfleet">1.7/T/2f185e</li>
     <!-- sk.gravshipraids -->
@@ -99,20 +101,28 @@
     <li IfModActive="vanillaexpanded.vexploratione">1.7/T/bb2e21</li>
     <!-- vanillaexpanded.gravship2 avec oskarpotocki.vfe.insectoid2 -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="vanillaexpanded.gravship2">1.7/T/02f473</li>
+    <!-- zoarak.anomalyplat sans ferny.ambiguousanomaly -->
+    <li IfModActive="zoarak.anomalyplat" IfModNotActive="ferny.ambiguousanomaly">1.7/T/039fbf</li>
     <!-- vanillaexpanded.gravship2 sans ferny.progressionscenarios -->
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="ferny.progressionscenarios">1.7/T/11d6d3</li>
+    <!-- toshtaru.odyssey.transport.shuttle avec ferny.progressionvehicles -->
+    <li IfModActive="toshtaru.odyssey.transport.shuttle" IfModActiveAll="ferny.progressionvehicles">1.7/T/126542</li>
     <!-- vanillaexpanded.gravship2 sans oskarpotocki.vfe.insectoid2 -->
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="oskarpotocki.vfe.insectoid2">1.7/T/18a14f</li>
     <!-- vanillaexpanded.gravship sans vanillaexpanded.gravship2 -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="vanillaexpanded.gravship2">1.7/T/1963bc</li>
     <!-- vanillaexpanded.gravship avec ferny.betterarchitect -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.betterarchitect">1.7/T/221c4d</li>
+    <!-- vanillaexpanded.gravship2 avec ferny.progressiongravship -->
+    <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="ferny.progressiongravship">1.7/T/24e425</li>
     <!-- commun asunib.gravshipcutscenespeed + asunib.gravshipfleet -->
     <li IfModActive="asunib.gravshipcutscenespeed,asunib.gravshipfleet">1.7/T/2b9024</li>
     <!-- vanillaexpanded.gravship sans ferny.progressiongravship -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="ferny.progressiongravship">1.7/T/3950e0</li>
     <!-- als.gravtech sans vanillaexpanded.gravship -->
     <li IfModActive="als.gravtech" IfModNotActive="vanillaexpanded.gravship">1.7/T/483735</li>
+    <!-- asunib.gravshipfleet sans asunib.gravshipcutscenespeed -->
+    <li IfModActive="asunib.gravshipfleet" IfModNotActive="asunib.gravshipcutscenespeed">1.7/T/4fa5fd</li>
     <!-- als.gravtech avec ceteam.combatextended -->
     <li IfModActive="ceteam.combatextended" IfModActiveAll="als.gravtech">1.7/T/5e8b2b</li>
     <!-- vanillaexpanded.gravship2 sans asunib.gravshipfleet -->
@@ -121,6 +131,10 @@
     <li IfModActive="als.gravtech" IfModActiveAll="als.gravtech.bc">1.7/T/72278b</li>
     <!-- vanillaexpanded.gravship sans onetimeyapper57.entitledspecialists -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="onetimeyapper57.entitledspecialists">1.7/T/740fd5</li>
+    <!-- zoarak.anomalyplat avec ferny.ambiguousanomaly -->
+    <li IfModActive="zoarak.anomalyplat" IfModActiveAll="ferny.ambiguousanomaly">1.7/T/7c8057</li>
+    <!-- toshtaru.odyssey.transport.shuttle sans ferny.progressionvehicles -->
+    <li IfModActive="toshtaru.odyssey.transport.shuttle" IfModNotActive="ferny.progressionvehicles">1.7/T/83d4c9</li>
     <!-- als.gravtech avec cerebrexnodeunleashed.sentinel -->
     <li IfModActive="cerebrexnodeunleashed.sentinel" IfModActiveAll="als.gravtech">1.7/T/89c5b7</li>
     <!-- als.gravtech sans als.gravtech.bc -->
@@ -143,6 +157,8 @@
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="als.gravtech">1.7/T/dfc451</li>
     <!-- vanillaexpanded.gravship2 avec ferny.progressionscenarios -->
     <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="ferny.progressionscenarios">1.7/T/e5e9af</li>
+    <!-- vanillaexpanded.gravship2 sans ferny.progressiongravship -->
+    <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="ferny.progressiongravship">1.7/T/e61fb3</li>
     <!-- vanillaexpanded.gravship sans ferny.betterarchitect -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="ferny.betterarchitect">1.7/T/fc428a</li>
   </v1.7>

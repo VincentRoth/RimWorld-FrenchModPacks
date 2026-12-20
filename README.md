@@ -1,30 +1,30 @@
 # Dibolic French Mods Pack
 
-Traductions françaises de 949 mods RimWorld, réparties en 20 mods (un par famille) dans un seul dépôt. Chaque mod ne charge la traduction d'un mod que si celui-ci est actif (`IfModActive` dans `LoadFolders.xml`), et seules les entrées réellement traduites remplacent le texte anglais.
+Traductions françaises de mods RimWorld, réparties en 21 mods (un par famille) dans un seul dépôt. Chaque mod ne charge la traduction d'un mod que si celui-ci est actif (`IfModActive` dans `LoadFolders.xml`), et seules les entrées réellement traduites remplacent le texte anglais. Le nombre de mods par famille est dans `Inventaire\Synthese_familles.csv`.
 
-| Dossier | Famille | Mods | Principaux mods |
-|---|---|---|---|
-| `FrenchPack_VanillaExpanded` | Vanilla Expanded | 162 | Vanilla Genetics Expanded, Vanilla Furniture Expanded - Props and Decor, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2… |
-| `FrenchPack_Alpha` | mods Alpha | 24 | Alpha Animals, Alpha Memes, Alpha Genes, Alpha Prefabs… |
-| `FrenchPack_Aoba` | AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) | 50 | The Dead Man's Switch, Cinders of the Embergarden, Ancient urban ruins, Ascension Megacorp… |
-| `FrenchPack_HighTech` | Haute technologie (ex-CeleTech, 12/12/2026) | 10 | CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, Fray of the Fog, Sunset Technology 3, Ushankas Hacking Expansion… |
-| `FrenchPack_Progression` | Progression | 64 | Progression: Arsenal, Character Development, Progression: Furniture, Worldbuilder… |
-| `FrenchPack_Psycasts` | psycasts | 40 | Vanilla Psycasts Expanded, Psycasts², VPE - Mechanitor, Better autocasting for Vanilla Psycasts Expanded… |
-| `FrenchPack_Odyssey` | Odyssey | 46 | Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1, Vanilla Landmarks Expanded, Gravship Voyage… |
-| `FrenchPack_Anomaly` | Anomaly | 29 | Protocol Anomaly: Syndicate, Dlc collaboration - Void universe, Better Distress Call, Cosmic Monoliths… |
-| `FrenchPack_Biotech` | Biotech (gènes, mécanoïdes, enfants) | 55 | ReSplice: Charmweavers, Erin's Auraeyl, The Gilded Spiral - Brimstone Angels, Childhood Backstories… |
-| `FrenchPack_Vehicules` | véhicules | 20 | Vanilla Vehicles Expanded, Vehicle Framework, VVE - Secondary Weapons, Vanilla Vehicles Expanded - Tier 3… |
-| `FrenchPack_Medecine` | médecine et implants | 35 | Integrated Implants, Medical Expansion - Vaccines, Expanded Prosthetics and Organ Engineering - Forked, More Archotech Garbage (Continued)… |
-| `FrenchPack_Equipement` | armes et équipement | 36 | Sunset Technology 3, More Persona Traits, Ushankas Hacking Expansion, Simple sidearms… |
-| `FrenchPack_Construction` | construction et mobilier | 71 | Flooring Floors, Flooring floor patches, Ultimate Concrete Patcher, RimForge… |
-| `FrenchPack_Production` | production et travail | 25 | More Useful Materials, Recipes of the Rim, Axen's Power Priority… |
-| `FrenchPack_Factions` | factions, quêtes et commerce | 59 | RimPacts - Diplomacy Overhaul, Research Commission, Hospitality (Continued), Don't Trash This… |
-| `FrenchPack_Colons` | colons | 39 | Dubs Bad Hygiene, Romance On The Rim, Intimacy - Gender Works, Way Better Romance… |
-| `FrenchPack_Ideologie` | idéologie | 45 | Worksites Expanded, Breeding Ritual, ATH's styles Norse, ATH's style Draconic… |
-| `FrenchPack_Biomes` | biomes, plantes et animaux | 26 | LandingZone, ReGrowth 2, Fabled Cervidae, Biomes! Fossils… |
-| `FrenchPack_Medieval` | Médiéval et fantastique (non publiée : attend Medieval Overhaul) | 5 | Dark Ages : Beasts and Monsters, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Medieval Coastal Outfits… |
-| `FrenchPack_Interface` | interface | 86 | Pawn Editor Forked, Loading Progress, Modern Notifications, Research Reinvented… |
-| `FrenchPack_Other` | autres mods | 30 | Fray of the Fog, [FSF] FrozenSnowFox Tweaks, Tweaks Galore, EBSG Framework… |
+| Dossier | Famille | Principaux mods |
+|---|---|---|
+| `FrenchPack_VanillaExpanded` | Vanilla Expanded | Vanilla Genetics Expanded, Vanilla Furniture Expanded - Props and Decor, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2… |
+| `FrenchPack_Alpha` | mods Alpha | Alpha Animals, Alpha Memes, Alpha Genes, Alpha Prefabs… |
+| `FrenchPack_Aoba` | AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) | The Dead Man's Switch, Cinders of the Embergarden, Ancient urban ruins, Ascension Megacorp… |
+| `FrenchPack_HighTech` | Haute technologie (ex-CeleTech, 12/12/2026) | CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, Fray of the Fog, Sunset Technology 3, Ushankas Hacking Expansion… |
+| `FrenchPack_Progression` | Progression | Progression: Arsenal, Character Development, Progression: Furniture, Worldbuilder… |
+| `FrenchPack_Psycasts` | psycasts | Vanilla Psycasts Expanded, Psycasts², VPE - Mechanitor, Better autocasting for Vanilla Psycasts Expanded… |
+| `FrenchPack_Odyssey` | Odyssey | Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1, Vanilla Landmarks Expanded, Gravship Voyage… |
+| `FrenchPack_Anomaly` | Anomaly | Protocol Anomaly: Syndicate, Dlc collaboration - Void universe, Better Distress Call, Cosmic Monoliths… |
+| `FrenchPack_Biotech` | Biotech (gènes, mécanoïdes, enfants) | ReSplice: Charmweavers, Erin's Auraeyl, The Gilded Spiral - Brimstone Angels, Childhood Backstories… |
+| `FrenchPack_Vehicules` | véhicules | Vanilla Vehicles Expanded, Vehicle Framework, VVE - Secondary Weapons, Vanilla Vehicles Expanded - Tier 3… |
+| `FrenchPack_Medecine` | médecine et implants | Integrated Implants, Medical Expansion - Vaccines, Expanded Prosthetics and Organ Engineering - Forked, More Archotech Garbage (Continued)… |
+| `FrenchPack_Equipement` | armes et équipement | Sunset Technology 3, More Persona Traits, Ushankas Hacking Expansion, Simple sidearms… |
+| `FrenchPack_Construction` | construction et mobilier | Flooring Floors, Flooring floor patches, Ultimate Concrete Patcher, RimForge… |
+| `FrenchPack_Production` | production et travail | More Useful Materials, Recipes of the Rim, Axen's Power Priority… |
+| `FrenchPack_Factions` | factions, quêtes et commerce | RimPacts - Diplomacy Overhaul, Research Commission, Hospitality (Continued), Don't Trash This… |
+| `FrenchPack_Colons` | colons | Dubs Bad Hygiene, Romance On The Rim, Intimacy - Gender Works, Way Better Romance… |
+| `FrenchPack_Ideologie` | idéologie | Worksites Expanded, Breeding Ritual, ATH's styles Norse, ATH's style Draconic… |
+| `FrenchPack_Biomes` | biomes, plantes et animaux | LandingZone, ReGrowth 2, Fabled Cervidae, Biomes! Fossils… |
+| `FrenchPack_Medieval` | Médiéval et fantastique (non publiée : attend Medieval Overhaul) | Dark Ages : Beasts and Monsters, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Medieval Coastal Outfits… |
+| `FrenchPack_Interface` | interface | Pawn Editor Forked, Loading Progress, Modern Notifications, Research Reinvented… |
+| `FrenchPack_Other` | autres mods | Fray of the Fog, [FSF] FrozenSnowFox Tweaks, Tweaks Galore, EBSG Framework… |
 
 Le `packageId` de chaque mod est `dibolic.FrenchModsPack.<famille>` (dossier sans `FrenchPack_`).
 

@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: gauss gun -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 9) max=26 -->
+  <VGE_GravshipWeaponry.label>canon de gauss</VGE_GravshipWeaponry.label>
+  <!-- EN: Build a single-barrel gauss gun, its uranium ammunition box and the targeting terminal needed to aim ship artillery. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VGE_GravshipWeaponry.description>Vous permet de construire un canon de gauss à un tube, sa caisse de munitions à l'uranium et le terminal de ciblage nécessaire pour viser avec l'artillerie de vaisseau.</VGE_GravshipWeaponry.description>
   <!-- EN: oxygen logistics -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 16) max=26 -->

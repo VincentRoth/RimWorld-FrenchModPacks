@@ -61,5 +61,9 @@
     <li IfModActive="metalocif.thaumaphagy">1.7/T/4fed0a</li>
     <!-- sierraonline.voidspecialist -->
     <li IfModActive="sierraonline.voidspecialist">1.7/T/b2ccfa</li>
+    <!-- dprtf.darkpsychicrituals.sentinel sans ferny.ambiguousanomaly -->
+    <li IfModActive="dprtf.darkpsychicrituals.sentinel" IfModNotActive="ferny.ambiguousanomaly">1.7/T/2791f4</li>
+    <!-- dprtf.darkpsychicrituals.sentinel avec ferny.ambiguousanomaly -->
+    <li IfModActive="dprtf.darkpsychicrituals.sentinel" IfModActiveAll="ferny.ambiguousanomaly">1.7/T/3277f0</li>
   </v1.7>
 </loadFolders>
