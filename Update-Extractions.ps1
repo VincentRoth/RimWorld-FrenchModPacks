@@ -123,7 +123,8 @@ if (Test-Path $acfFile) {
 } else { Write-Warning "Fichier Steam introuvable : $acfFile (signature des mods du workshop par date de fichier)" } }
 function Get-NewestFileTicks([string]$dir) {
     $n = 0L
-    foreach ($f in Get-ChildItem $dir -Recurse -File -Force -ErrorAction SilentlyContinue) { if ($f.LastWriteTimeUtc.Ticks -gt $n) { $n = $f.LastWriteTimeUtc.Ticks } }
+    # .git ignored (21/12/2026): a fetch in a local clone (Better Architect Menu) changes no mod file but bumped the date
+    foreach ($f in Get-ChildItem $dir -Recurse -File -Force -ErrorAction SilentlyContinue) { if ($f.FullName -match '[\\/]\.git[\\/]') { continue }; if ($f.LastWriteTimeUtc.Ticks -gt $n) { $n = $f.LastWriteTimeUtc.Ticks } }
     return $n
 }
 function Get-Signature($c) {

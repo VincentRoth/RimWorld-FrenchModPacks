@@ -1,4 +1,4 @@
-// Collection Steam « Traduction FR et mods associés » (3854907128) : 819 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés ; contenu des collections liées repris, liens retirés sauf Vanilla traduction Mod par Mod) ; mis à jour le 2026-12-20 (Roads of the Rim + [Fr], [SYR] Harvest Yield + [Fr] et Perspective: Buildings retirés : bon français intégré, notre PR).
+// Collection Steam « Traduction FR et mods associés » (3854907128) : 815 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés ; contenu des collections liées repris, liens retirés sauf Vanilla traduction Mod par Mod) ; mis à jour le 2026-12-20 (Roads of the Rim + [Fr], [SYR] Harvest Yield + [Fr] et Perspective: Buildings retirés : bon français intégré, notre PR ; Dubs Mint Minimap + [Fr] et Plasteel Surgery + [Fr] retirés : traduction sans apport, mods dans la collection au français intégré).
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -192,8 +192,6 @@
   ["2680274612", "Dubs Bad Hygiene [Fr]"],
   ["2619214952", "Dubs Central Heating"],
   ["3054852378", "Dubs Central Heating [Fr]"],
-  ["1662119905", "Dubs Mint Minimap"],
-  ["2616895586", "Dubs Mint Minimap [Fr]"],
   ["1127530465", "Dubs Rimatomics"],
   ["2949801398", "Dubs Rimatomics [Fr]"],
   ["832333531", "Dubs Rimkit"],
@@ -482,8 +480,6 @@
   ["3454819466", "Pawns on Display [Fr]"],
   ["3822985456", "phynilla Expanded Mechs Scyther (continued)"],
   ["2967173034", "phynilla Expanded Mechs Scyther [Fr]"],
-  ["2018276375", "Plasteel Surgery (Continued)"],
-  ["2804811317", "Plasteel Surgery (Continued) [Fr]"],
   ["3298397484", "Ponpeco Accessories"],
   ["3406021717", "Ponpeco Accessories [Fr]"],
   ["3367310887", "Ponpeco Furnitures : Kids' Room"],

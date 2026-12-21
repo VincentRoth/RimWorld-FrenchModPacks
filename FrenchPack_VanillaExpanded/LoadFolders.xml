@@ -729,8 +729,6 @@
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModNotActive="ferny.progressiondrugs">1.7/T/b16a38</li>
     <!-- vanillaexpanded.vfecore avec cruesoe.progressionlessstorage -->
     <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="cruesoe.progressionlessstorage">1.7/T/b3c499</li>
-    <!-- oskarpotocki.vfe.classical sans ferny.progressioncore + ferny.progressionproduction -->
-    <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="ferny.progressioncore,ferny.progressionproduction">1.7/T/b3dbe8</li>
     <!-- oskarpotocki.vfe.medieval2 avec ferny.progressionproduction -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="ferny.progressionproduction">1.7/T/b4f960</li>
     <!-- vanillaexpanded.vcooke avec cruesoe.progressionlesskitchen -->

@@ -59,6 +59,8 @@
     <li IfModActive="wailor.landmarkicons">1.7/T/4e60a5</li>
     <!-- kilo.lifesuppack -->
     <li IfModActive="kilo.lifesuppack">1.7/T/ce3b61</li>
+    <!-- nuanki.localflightodyssey -->
+    <li IfModActive="nuanki.localflightodyssey">1.7/T/156f81</li>
     <!-- zoarak.mechplat -->
     <li IfModActive="zoarak.mechplat">1.7/T/c2e44b</li>
     <!-- lts.mgw -->
@@ -133,10 +135,10 @@
     <li IfModActive="als.gravtech" IfModActiveAll="als.gravtech.bc">1.7/T/72278b</li>
     <!-- vanillaexpanded.gravship sans onetimeyapper57.entitledspecialists -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="onetimeyapper57.entitledspecialists">1.7/T/740fd5</li>
+    <!-- toshtaru.odyssey.transport.shuttle sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
+    <li IfModActive="toshtaru.odyssey.transport.shuttle" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">1.7/T/7a0c7a</li>
     <!-- zoarak.anomalyplat avec ferny.ambiguousanomaly -->
     <li IfModActive="zoarak.anomalyplat" IfModActiveAll="ferny.ambiguousanomaly">1.7/T/7c8057</li>
-    <!-- toshtaru.odyssey.transport.shuttle sans ferny.progressionvehicles -->
-    <li IfModActive="toshtaru.odyssey.transport.shuttle" IfModNotActive="ferny.progressionvehicles">1.7/T/83d4c9</li>
     <!-- als.gravtech avec cerebrexnodeunleashed.sentinel -->
     <li IfModActive="cerebrexnodeunleashed.sentinel" IfModActiveAll="als.gravtech">1.7/T/89c5b7</li>
     <!-- als.gravtech sans als.gravtech.bc -->
@@ -149,6 +151,8 @@
     <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="asunib.gravshipfleet">1.7/T/bf4513</li>
     <!-- vanillaexpanded.gravship avec ferny.progressiongravship -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.progressiongravship">1.7/T/c70153</li>
+    <!-- toshtaru.odyssey.transport.shuttle avec cruesoe.progressionlessvehicles -->
+    <li IfModActive="toshtaru.odyssey.transport.shuttle" IfModActiveAll="cruesoe.progressionlessvehicles">1.7/T/caeb61</li>
     <!-- vanillaexpanded.gravship avec onetimeyapper57.entitledspecialists -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="onetimeyapper57.entitledspecialists">1.7/T/d5f871</li>
     <!-- commun chrisb.craftablegravcoremechhips + chrisb.recipesoftherim -->
