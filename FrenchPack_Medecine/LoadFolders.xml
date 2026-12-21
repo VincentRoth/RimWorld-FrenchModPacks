@@ -63,10 +63,6 @@
     <li IfModActive="cn.moreusefulinjection">1.7/T/f36a7d</li>
     <!-- valzietine.doctortriage -->
     <li IfModActive="valzietine.doctortriage">1.7/T/4034f0</li>
-    <!-- mlie.reclaimreuserecycle -->
-    <li IfModActive="mlie.reclaimreuserecycle">1.7/T/c780fe</li>
-    <!-- mlie.removeallbodyparts -->
-    <li IfModActive="mlie.removeallbodyparts">1.7/T/071cf4</li>
     <!-- sambucher.selectivebioregeneration -->
     <li IfModActive="sambucher.selectivebioregeneration">1.7/T/a4aadd</li>
     <!-- alt4s.selfsurgery -->
@@ -93,8 +89,6 @@
     <li IfModActive="onofre150.me.vaccines" IfModActiveAll="ferny.progressiondrugs">1.7/T/32267b</li>
     <!-- vat.epoeforked sans mse2.core + frozensnowfox.advancedbionicsexpansion -->
     <li IfModActive="vat.epoeforked" IfModNotActive="mse2.core,frozensnowfox.advancedbionicsexpansion">1.7/T/377af2</li>
-    <!-- mlie.removeallbodyparts sans vat.epoeforked -->
-    <li IfModActive="mlie.removeallbodyparts" IfModNotActive="vat.epoeforked">1.7/T/3fbd19</li>
     <!-- lts.i avec ferny.progressionbionics -->
     <li IfModActive="lts.i" IfModActiveAll="ferny.progressionbionics">1.7/T/483492</li>
     <!-- vat.epoeforked avec frozensnowfox.advancedbionicsexpansion sans mse2.core -->

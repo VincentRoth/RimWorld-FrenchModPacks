@@ -1,4 +1,4 @@
-// Collection Steam « Traduction FR et mods associés » (3854907128) : 815 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés ; contenu des collections liées repris, liens retirés sauf Vanilla traduction Mod par Mod) ; mis à jour le 2026-12-20 (Roads of the Rim + [Fr], [SYR] Harvest Yield + [Fr] et Perspective: Buildings retirés : bon français intégré, notre PR ; Dubs Mint Minimap + [Fr] et Plasteel Surgery + [Fr] retirés : traduction sans apport, mods dans la collection au français intégré).
+// Collection Steam « Traduction FR et mods associés » (3854907128) : 813 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés ; contenu des collections liées repris, liens retirés sauf Vanilla traduction Mod par Mod) ; mis à jour le 2026-12-20 (Roads of the Rim + [Fr], [SYR] Harvest Yield + [Fr] et Perspective: Buildings retirés : bon français intégré, notre PR ; Dubs Mint Minimap + [Fr] et Plasteel Surgery + [Fr] retirés : traduction sans apport, mods dans la collection au français intégré) ; mis à jour le 2026-12-21 (MedPod + [Fr] retirés : notre PR acceptée, français intégré complet, MedPod luxueux compris).
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -403,8 +403,6 @@
   ["2910578740", "Medieval Overhaul [Fr]"],
   ["3288448627", "Medieval Quest Rewards (Continued)"],
   ["2917764323", "Medieval Quest Rewards (Continued) [Fr]"],
-  ["2153065191", "MedPod"],
-  ["3268243883", "MedPod [Fr]"],
   ["3848098956", "Megapack Traduction FR"],
   ["2944488802", "Melee Animation"],
   ["3020216970", "Melee Animation [Fr]"],

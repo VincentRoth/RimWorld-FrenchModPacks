@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 95 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 91 mods attendus, generes le 2026-12-21.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -21,7 +21,6 @@
   ["3072081544", "Celsius Patches"],
   ["3857514251", "Cherry Picker"],
   ["3688400757", "Clean Command Bar"],
-  ["2275655161", "Clothing Sorter"],
   ["3203269467", "Colored deep resources"],
   ["2913588675", "Corpse info"],
   ["3743959668", "Designations Tooltip"],
@@ -39,7 +38,6 @@
   ["3776660810", "Info Card Plus"],
   ["3677669154", "Ingredient Threshold"],
   ["1516158345", "Interaction Bubbles"],
-  ["3647833135", "Interaction-Area Settings"],
   ["3690087113", "Inventory Management"],
   ["3524716849", "Keyz\u0027 Allow Utilities"],
   ["3595196942", "Knick Knacks - Let your colonists decorate!"],
@@ -65,7 +63,6 @@
   ["3252220145", "Quick Area"],
   ["1434137894", "RandomPlus"],
   ["2558042766", "Realistic Rooms Rewritten"],
-  ["2692669482", "Relevant Stats In Description"],
   ["2868392160", "Research Reinvented"],
   ["2832684885", "Resize Architect Info"],
   ["1508850027", "RimHUD"],
@@ -95,7 +92,6 @@
   ["3506573327", "Useful Marks"],
   ["3774189110", "Vanilla Search Bars"],
   ["3716914639", "Vivid Rim - Needs Tab"],
-  ["2290406586", "Weapons Sorter"],
   ["974066449", "WeaponStats"],
   ["2258431182", "What\u0027s That Mod"]
   ];

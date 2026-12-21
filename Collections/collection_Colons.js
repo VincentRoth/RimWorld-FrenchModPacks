@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 46 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 44 mods attendus, generes le 2026-12-21.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -13,7 +13,6 @@
   ["3550360467", "Defensive Positions - Forked"],
   ["3790055136", "Dignified Departure"],
   ["1896806569", "Do Something for Idle"],
-  ["2195390245", "Drug Policy Fix (Continued)"],
   ["836308268", "Dubs Bad Hygiene"],
   ["2361911135", "Erin\u0027s Hairstyles - Redux"],
   ["3697891858", "Food Poisoning Investigator"],
@@ -29,7 +28,6 @@
   ["2572109781", "One bed to sleep with all"],
   ["2854739731", "Oracle + Erin\u0027s HD Tattoos"],
   ["3530140490", "Pathfinding Avoidance"],
-  ["3781161160", "Plants Are Fun"],
   ["3754778059", "Reparable Artificial Parts"],
   ["3612563959", "Romance \u0026 Intimacy On The Rim"],
   ["2654432921", "Romance On The Rim"],
