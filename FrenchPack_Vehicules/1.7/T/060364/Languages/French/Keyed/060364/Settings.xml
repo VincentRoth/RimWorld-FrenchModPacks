@@ -269,12 +269,4 @@
   <!-- Contexte: Infobulle -->
   <VF_OverrideDrawColorTooltip>Quand une amélioration apporte un motif ou une couleur, la peinture précédente est remplacée.</VF_OverrideDrawColorTooltip>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_FullVehiclePathing>Chemins sur tout le véhicule</VF_FullVehiclePathing> EN: Full Vehicle Pathing -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_FullVehiclePathingTooltip>Utilise toute l'emprise du véhicule pour calculer le chemin le plus court. Le véhicule reste contraint par sa taille.</VF_FullVehiclePathingTooltip> EN: Use the entire hitbox of the vehicle when determining shortest path. Vehicle will still be constrained by its size. -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_HierarchalPathfinding>Recherche de chemin hiérarchique</VF_HierarchalPathfinding> EN: Hierarchal Pathfinding -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_HierarchalPathfindingTooltip>Utilise HPA* au lieu de A* pour une recherche de chemin plus rapide. Sacrifie un peu de précision pour une recherche bien plus rapide sur de longues distances.</VF_HierarchalPathfindingTooltip> EN: Use HPA* instead of A* for faster pathfinding. Sacrifices a small amount of pathfinding accuracy for substantially faster pathfinding across large distances. -->
-
 </LanguageData>

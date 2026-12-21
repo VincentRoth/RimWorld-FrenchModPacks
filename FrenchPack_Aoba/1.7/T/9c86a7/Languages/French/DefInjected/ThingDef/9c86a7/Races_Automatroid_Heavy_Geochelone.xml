@@ -43,24 +43,4 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <DMS_Mech_Killdozer.description>Un lourd véhicule d'assaut et de brèche sans équipage, muni à l'avant d'une lame de bulldozer pour les percées et d'un blindage renforcé sur toute la caisse ; il est encore plus grand que la Géochélone dont il dérive.</DMS_Mech_Killdozer.description>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Geochelone_b.tools.head.label>tête</DMS_Mech_Geochelone_b.tools.head.label> EN: head -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Geochelone_b.label>géochélone</DMS_Mech_Geochelone_b.label> EN: geochelone -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Geochelone_b.description>une plateforme de soutien à bouclier à impulsion, chenillée tout-terrain et sans équipage, proposée dans une grande variété de modèles et de variantes de production.</DMS_Mech_Geochelone_b.description> EN: an unmanned all-terrain tracked pulse shield support platform, featuring a diverse range of production models and variants. -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Killdozer_b.tools.dozer_blade.label>lame de bulldozer</DMS_Mech_Killdozer_b.tools.dozer_blade.label> EN: dozer blade -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Killdozer_b.label>killdozer</DMS_Mech_Killdozer_b.label> EN: killdozer -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Killdozer_b.description>Un sapeur d'assaut sans équipage doté d'une lame de bulldozer pour percer les fortifications en première ligne, dont le blindage a aussi été renforcé sur diverses parties du corps.</DMS_Mech_Killdozer_b.description> EN: An unmanned assault sapper with a dozer blade for fortification breakthrough in the frontline, and the armor on various parts of the body has also been strengthened. -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Geochelone.comps.CompMultipleTurretGun.subTurrets.0.command_Target>Viser</DMS_Mech_Geochelone.comps.CompMultipleTurretGun.subTurrets.0.command_Target> EN: Aim target -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Geochelone.comps.CompMultipleTurretGun.subTurrets.0.command_ToggleFire>Feu à volonté</DMS_Mech_Geochelone.comps.CompMultipleTurretGun.subTurrets.0.command_ToggleFire> EN: Fire at will -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Geochelone.comps.CompMultipleTurretGun.subTurrets.0.commandDesc_Target>Viser la cible désignée</DMS_Mech_Geochelone.comps.CompMultipleTurretGun.subTurrets.0.commandDesc_Target> EN: Aim at designated target -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_Geochelone.comps.CompMultipleTurretGun.subTurrets.0.commandDesc_ToggleFire>Passer la tourelle en contrôle manuel pour éviter les tirs inutiles.</DMS_Mech_Geochelone.comps.CompMultipleTurretGun.subTurrets.0.commandDesc_ToggleFire> EN: Toggle turret to manual control mode to prevent unnecessary shooting. -->
-
 </LanguageData>

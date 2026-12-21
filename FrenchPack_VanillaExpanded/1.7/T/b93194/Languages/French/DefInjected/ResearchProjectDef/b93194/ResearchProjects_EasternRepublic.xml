@@ -4,4 +4,7 @@
   <!-- EN: crafting bench -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 14) max=26 -->
-  <VFEC_CraftingBench.label>établi d'artisanat</VFEC_CraftingBench.label></LanguageData>
+  <VFEC_CraftingBench.label>établi d'artisanat</VFEC_CraftingBench.label>
+  <!-- EN: Build a workbench for crafting simple things like clubs or bows. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFEC_CraftingBench.description>Permet de construire un établi pour fabriquer des objets simples comme des massues ou des arcs.</VFEC_CraftingBench.description></LanguageData>

@@ -545,8 +545,4 @@
   <!-- Conserver tels quels : [UR] {0} -->
   <UR.BetterFilter.NewFiltersLetterText>[UR] Better Filter a trouvé ces nouveaux filtres venant d'autres mods :\n\n{0}\n\nLes nouveaux filtres restent en place et ne sont pas inclus dans « Appliquer ». Allez dans Options → Paramètres des Mods → [UR] Better Filter Settings → « Réglages des filtres » pour changer le type, le déplacement vers le groupe « Filtre » et la portée de « Appliquer ».\n\nVous pouvez désactiver cette lettre dans la page « Présentation » des mêmes réglages.</UR.BetterFilter.NewFiltersLetterText>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <UR.BetterFilter.TabAppliable>Filtres spéciaux applicables</UR.BetterFilter.TabAppliable> EN: Applicable Filter Workers -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <UR.BetterFilter.TabAppliableDesc>Dans ce mod, « Appliquer » ne s'applique qu'aux filtres suivants. Par défaut, seuls les filtres sur les propriétés fixes des objets (hors comportement) sont inclus.</UR.BetterFilter.TabAppliableDesc> EN: 'Apply' in this mod only applies to the following Filters. By default, only static ThingDef property filters (non-behavioral) are included. -->
-
 </LanguageData>

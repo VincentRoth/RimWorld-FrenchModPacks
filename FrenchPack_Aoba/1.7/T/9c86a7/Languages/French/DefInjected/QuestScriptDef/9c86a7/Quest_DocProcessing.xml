@@ -51,16 +51,4 @@
     <li>docContents-&gt;bons de réquisition, ordres de réparation et lettres jamais envoyées</li>
   </DMS_ProcessDocumentQuest.questDescriptionRules.rulesStrings>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.Letter.label.slateRef>Documents arrivés</DMS_ProcessDocumentQuest.root.nodes.Letter.label.slateRef> EN: Documents arrived -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.Letter.text.slateRef>Les documents classifiés de [asker_nameFull] sont arrivés. Ils ont été largués près de vos balises commerciales ou au centre de la colonie.</DMS_ProcessDocumentQuest.root.nodes.Letter.text.slateRef> EN: Classified documents from [asker_nameFull] have arrived. They have been dropped near your trade beacons or colony center. -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef>Documents détruits</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef> EN: Documents destroyed -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef>Les documents ayant été détruits, la quête a échoué.</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef> EN: Because the documents were destroyed, the quest has failed. -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef>Documents traités</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef> EN: Documents processed -->
-
-  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef>Vous avez traité tous les documents de la flotte.</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef> EN: You have successfully processed all the fleet documents. -->
-
 </LanguageData>

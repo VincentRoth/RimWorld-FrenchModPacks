@@ -661,6 +661,12 @@ function Filter-File([string]$src, [string]$rel, [string]$pkg, [string]$trDir) {
     $doc.Load($src)
     $kept = 0; $dropped = 0; $moved = 0; $dup = 0
     $rootEl = $doc.DocumentElement
+    # OBSOLETE comments (keys gone from the mod) stay in out\ for reuse, never in the pack (21/12/2026)
+    foreach ($c in @($rootEl.ChildNodes | Where-Object { $_.NodeType -eq 'Comment' -and $_.Value -match '^\s*OBSOLETE' })) {
+        $p = $c.PreviousSibling
+        if ($p -ne $null -and ($p.NodeType -eq 'Whitespace' -or $p.NodeType -eq 'SignificantWhitespace')) { $rootEl.RemoveChild($p) | Out-Null }
+        $rootEl.RemoveChild($c) | Out-Null
+    }
     $type = Get-DefType $rel
     if (-not $type -and $rel -like 'Keyed\*') { $type = 'Keyed' }   # Keyed keys are split too (index above)
     foreach ($el in @($rootEl.ChildNodes | Where-Object { $_.NodeType -eq 'Element' })) {
@@ -829,7 +835,7 @@ foreach ($v in $variantEntries) {
         $bd = $files[$brel]
         foreach ($n in $v.lead) {
             # the "Variante : …" header comment of the extractor file is not part of the entry
-            if ($n.NodeType -eq 'Comment' -and -not $n.Value.Trim().StartsWith('Variante :')) { [void]$bd.DocumentElement.AppendChild($bd.CreateTextNode("`r`n  ")); [void]$bd.DocumentElement.AppendChild($bd.ImportNode($n, $true)) }
+            if ($n.NodeType -eq 'Comment' -and -not $n.Value.Trim().StartsWith('Variante :') -and -not $n.Value.Trim().StartsWith('OBSOLETE')) { [void]$bd.DocumentElement.AppendChild($bd.CreateTextNode("`r`n  ")); [void]$bd.DocumentElement.AppendChild($bd.ImportNode($n, $true)) }
         }
         [void]$bd.DocumentElement.AppendChild($bd.CreateTextNode("`r`n  "))
         [void]$bd.DocumentElement.AppendChild($bd.ImportNode($v.el, $true))

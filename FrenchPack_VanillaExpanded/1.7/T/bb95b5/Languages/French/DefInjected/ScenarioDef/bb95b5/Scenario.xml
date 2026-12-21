@@ -9,6 +9,4 @@
   <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description avant l'injection) -->
   <VFEP_LowOrbitCrash.scenario.description>Alors que le vaisseau entrait en orbite basse, quelque chose a percuté la coque avec une force terrible. Erreur de calcul du noyau d'IA, terrible accident ou frappe ciblée ? Vous avez vite compris que cela n'avait pas d'importance. Vous avez ordonné à votre équipage de gagner les capsules de sauvetage, mais tous n'ont pas pu sortir d'hypersommeil à temps. Le vaisseau s'est brisé en nombreux débris en plongeant vers la surface, et vous n'avez rien pu faire d'autre qu'appuyer sur le bouton d'éjection de la capsule de largage d'urgence. Peut-être reste-t-il quelque chose à récupérer dans l'épave.\n\nRemarque : comme vous commencez par un atterrissage forcé, sans autres provisions que ce que vous pourrez récupérer, ce scénario est difficile.</VFEP_LowOrbitCrash.scenario.description>
 
-  <!-- OBSOLETE (clé disparue de l'extraction) : <VFEP_LowOrbitCrash.scenario.parts.GameStartDialog.textKey>GameStartDialog</VFEP_LowOrbitCrash.scenario.parts.GameStartDialog.textKey> EN: GameStartDialog -->
-
 </LanguageData>
