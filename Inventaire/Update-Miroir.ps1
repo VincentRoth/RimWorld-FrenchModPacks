@@ -19,6 +19,8 @@
       - dependance : dépendances déclarées (About.xml, modDependencies et modDependenciesByVersion), récursif ;
       - remplacant : remplaçant Use This Instead (replacements.json) d'un mod voulu ;
       - liste      : ajout manuel (Miroir\ajouts.csv : id;raison).
+    Exclusions : Miroir\exclus.csv (id;titre;remplacePar;titreRemplacant;raison;date), mods délaissés dont une version plus à jour
+    est présente (décision de l'utilisateur) ; jamais voulus, leur remplaçant (remplacePar) l'est à leur place.
     Une entrée reste voulue tant qu'une de ses raisons tient (les raisons sont recalculées à chaque passage).
     Un article déjà présent au workshop (abonné) n'est pas téléchargé ; une dépendance satisfaite par un packageId
     présent (workshop, Mods\ du jeu ou miroir) non plus.
@@ -113,8 +115,12 @@ function Get-Details([string[]]$ids) {
 
 # ---------- liste voulue ----------
 $want = [ordered]@{}   # id -> HashSet raisons
+$excl = @{}   # id délaissé -> id du remplaçant (Miroir\exclus.csv)
+$exclFile = Join-Path $Root 'exclus.csv'
+if (Test-Path $exclFile) { Import-Csv $exclFile -Delimiter ';' -Encoding UTF8 | ForEach-Object { $excl[$_.id] = [string]$_.remplacePar } }
 function Want([string]$id, [string]$why) {
     if (-not ($id -match '^\d{6,}$')) { return }
+    if ($excl.ContainsKey($id)) { if ($excl[$id] -and -not $excl.ContainsKey($excl[$id])) { Want $excl[$id] "remplacant de $id (exclu)" }; return }
     if (-not $want.Contains($id)) { $want[$id] = New-Object System.Collections.Generic.HashSet[string] }
     [void]$want[$id].Add($why)
 }
@@ -157,6 +163,22 @@ function Read-Acf { $t = @{}; if (Test-Path $acf) { $cur = $null; $inItems = $fa
     foreach ($l in Get-Content $acf) { if ($l -match '"WorkshopItemsInstalled"') { $inItems = $true } elseif ($l -match '"WorkshopItemDetails"') { $inItems = $false }
         if (-not $inItems) { continue }
         if ($l -match '^\s*"(\d+)"\s*$') { $cur = $Matches[1] } elseif ($cur -and $l -match '"timeupdated"\s+"(\d+)"') { $t[$cur] = [long]$Matches[1] } } }; $t }
+# Retire du manifeste de SteamCMD les articles sans dossier (déplacés ou supprimés) : un article inscrit dont les fichiers
+# manquent fait échouer les téléchargements (« Missing game files », 22/12/2026). Copie du manifeste dans _journaux.
+function Repair-Acf {
+    if (-not (Test-Path $acf)) { return }
+    $nl = [string][char]10; $out = New-Object System.Collections.Generic.List[string]; $removed = @{}; $skip = $false; $lines = [IO.File]::ReadAllText($acf) -split '\r?\n'
+    for ($i = 0; $i -lt $lines.Count; $i++) {
+        if (-not $skip -and $lines[$i] -match '^\t\t"(\d+)"\s*$' -and -not (Test-Path -LiteralPath (Join-Path $content $Matches[1]))) { $removed[$Matches[1]] = $true; $skip = $true }
+        if (-not $skip) { $out.Add($lines[$i]) } elseif ($lines[$i] -match '^\t\t\}\s*$') { $skip = $false }
+    }
+    if ($skip) { Write-Warning 'Manifeste SteamCMD de forme inattendue : laissé tel quel.'; return }
+    if ($removed.Count) {
+        Copy-Item $acf (Join-Path $logDir ("{0:yyyyMMdd-HHmmss}_appworkshop_294100.acf" -f (Get-Date)))
+        [IO.File]::WriteAllText($acf, ($out -join $nl), (New-Object Text.UTF8Encoding($false)))
+    }
+    Write-Host "Manifeste SteamCMD : $($removed.Count) article(s) sans dossier retiré(s)"
+}
 function Invoke-Download([string[]]$ids) {
     $ok = @(); $left = @($ids)
     for ($try = 0; $try -le $MaxRetry -and $left.Count; $try++) {
@@ -244,7 +266,7 @@ if (-not $Only) {
     if ($Prune) {
         if (-not $Apply) { Write-Host 'Prune : liste seulement (ajouter -Apply, après accord de l''utilisateur).' }
         else { $bin = Join-Path $Root ("_corbeille\{0:yyyy-MM-dd_HHmm}" -f (Get-Date)); New-Item -ItemType Directory -Force $bin | Out-Null
-               foreach ($e in $extra) { Move-Item (Join-Path $content $e.id) (Join-Path $bin $e.id) }; Write-Host "$($extra.Count) article(s) déplacés dans $bin" }
+               foreach ($e in $extra) { Move-Item (Join-Path $content $e.id) (Join-Path $bin $e.id) }; Repair-Acf; Write-Host "$($extra.Count) article(s) déplacés dans $bin" }
     }
 }
 $rows | Group-Object etat | Sort-Object Name | ForEach-Object { '{0,-24} {1,5}' -f $_.Name, $_.Count }

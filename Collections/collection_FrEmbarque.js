@@ -1,4 +1,4 @@
-// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 104 mods attendus, generes le 2026-12-21.
+// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 106 mods attendus, generes le 2026-12-22.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -40,7 +40,6 @@
   ["3607724833", "Dress for the Weather (Continued)"],
   ["2195390245", "Drug Policy Fix (Continued)"],
   ["1662119905", "Dubs Mint Minimap"],
-  ["3020706506", "Dynamic Trade Interface"],
   ["3768510883", "Empire Progressive Buildings"],
   ["2194481462", "Emporium (Continued)"],
   ["3546441029", "Fuel Economy (Continued)"],
@@ -55,12 +54,14 @@
   ["3317403790", "Ice Is Slippery"],
   ["3647833135", "Interaction-Area Settings"],
   ["2739581441", "Linkable Settings"],
+  ["2659985388", "Live With The Pain"],
   ["3798782281", "Local Mineral Scanner"],
   ["2800857642", "Map Preview"],
   ["2153065191", "MedPod"],
   ["3757516418", "Most Skilled Bill Restriction"],
   ["3235960401", "Move Interaction Cell"],
   ["2909126210", "New Game Plus"],
+  ["2439159828", "New Limbs Needs Training"],
   ["3841078351", "Overlord Warcasket"],
   ["3656819555", "Party Your F****** Ass Off (Continued)"],
   ["3583129312", "Pass It Through The Window! (Continued)"],
@@ -83,7 +84,6 @@
   ["2692669482", "Relevant Stats In Description"],
   ["2040207011", "Remove All Bodyparts (Continued)"],
   ["3817820660", "RimMarket"],
-  ["3775890690", "RimToll"],
   ["2280318231", "Roads of the Rim (Continued)"],
   ["3814428597", "Shipcracker Warcasket"],
   ["3218690663", "Show Mod Updates"],
@@ -92,6 +92,7 @@
   ["3261302741", "Smarter Deconstruction and Mining (Continued)"],
   ["3012491521", "Smarter Visitors"],
   ["2503519676", "Some Like It Rotten"],
+  ["2024346916", "Spartan Foundry Warcraft (Continued)"],
   ["3071298014", "Stack gap"],
   ["826366050", "Stack XXL"],
   ["2798767227", "Stuff List (Continued)"],
@@ -101,6 +102,7 @@
   ["3776637622", "Unique Melee Weapons"],
   ["3707263149", "Unique Weapons Unbound"],
   ["3396308787", "Use This Instead"],
+  ["2900645347", "Vanilla Outposts Expanded Expanded: Ranch (Continued)"],
   ["2014616487", "Various Space Ship Chunk (Continued)"],
   ["3570531169", "Visual XML Patches"],
   ["2290406586", "Weapons Sorter"],

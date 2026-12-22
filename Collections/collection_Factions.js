@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 64 mods attendus, generes le 2026-12-21.
+// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 65 mods attendus, generes le 2026-12-22.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -16,6 +16,7 @@
   ["3509487668", "Cash Register (Continued)"],
   ["3628656209", "Comigo\u0027s Grim Traders (Continued)"],
   ["3615100092", "Don\u0027t Trash This"],
+  ["3020706506", "Dynamic Trade Interface"],
   ["3669591999", "Eternal Pawns"],
   ["3336572602", "Faction Customizer"],
   ["3744001704", "Friendly Hostile Factions (C# Edition)"],

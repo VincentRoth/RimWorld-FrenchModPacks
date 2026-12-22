@@ -9,12 +9,16 @@
     Francais_embarque.csv avec -Verdicts).
     1. Mesure : extraction du mod par l'extracteur dans work\mesures_hors\<packageId> (jamais out\), refaite si le mod
        a été mis à jour depuis, ou avec -Force.
-    2. Français à évaluer : dossiers Languages\French* du mod (1.7, puis 1.6, racine, autres versions) ; avec -Ref,
+    2. Français à évaluer : celui que le jeu lit (22/12/2026) : dossiers de chargement de la version du jeu
+       (LoadFolders.xml, sinon racine + Common + dossier de version), un seul dossier de langue par dossier, fichier
+       masqué par un même chemin plus prioritaire écarté ; dossiers conditionnels en complément. Avec -Ref,
        ceux du mod de traduction (dossiers de la version la plus récente de son LoadFolders.xml, ou ceux qui visent
        la cible par IfModActive pour un megapack).
     3. Indicateurs (méthode du constat du 02/12/2026) : textes identiques à l'anglais, mots anglais, vides,
        tutoiement, majuscules de libellés, écarts à Officiel.csv, --check (trop longs, placeholders), guillemets
-       droits, ponctuation sans espace. Copie remplie dans <Out>\fill\<id> pour --check.
+       droits, ponctuation sans espace. Copie remplie dans <Out>\fill\<id> pour --check (listes du mod recopiées en
+       entier). Clés écrites par index par le mod (comps.5.x, stages.0.label) rapprochées des handles de l'extraction
+       (colonne clesIndexees de synthese.csv, 22/12/2026).
     4. Échantillon à relire : <Out>\echantillons.txt (N textes les plus longs, N courts au hasard, tous sous 30).
     5. <Out>\registre_propose.csv : lignes au format du registre, qualité « non relue », à compléter.
     Le verdict (bonne / passable / mauvaise) reste une relecture humaine. Une fois décidé, -Verdicts <csv>
@@ -41,6 +45,7 @@ $ws = 'C:\Program Files (x86)\Steam\steamapps\workshop\content\294100'
 $gm = 'C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods'
 . (Join-Path $here "Sources.ps1")   # workshop, Mods\ et miroir SteamCMD
 $exe = 'D:\Jeux\Rimworld\TranslationExtractTool\bin\Release\net10.0\TranslationExtractor.exe'
+$gameVer = [regex]::Match([IO.File]::ReadAllText((Join-Path (Split-Path $gm -Parent) 'Version.txt')), '\d+\.\d+').Value
 $mesRoot = if ($Mesures) { $Mesures } else { Join-Path $here 'work\mesures_hors' }
 $outRoot = 'D:\Jeux\Rimworld\TranslationExtractTool\out'; $extOf = @{}
 $regFile = if ($Registre) { $Registre } else { Join-Path $here 'Francais_embarque.csv' }
@@ -124,9 +129,90 @@ function Get-Value($el) {
 }
 function Get-Key($el) { if ($el.Name -eq 'rep') { $p = $el.SelectSingleNode('path'); if ($p) { return $p.InnerText.Trim() } }; return $el.Name }
 function Load-Xml([string]$f) { $x = New-Object System.Xml.XmlDocument; $x.PreserveWhitespace = $true; $x.Load($f); return $x }
+# Clés indexées : un mod peut écrire « X.comps.5.namerLabels.0 » ou « X.stages.0.label » là où l'extracteur écrit
+# un handle (« X.comps.CompUniqueWeapon.namerLabels.0 », « X.stages.dosed.label »), ou l'inverse. Rapprochement
+# niveau par niveau : à un niveau où un nom n'existe que d'un côté (handle d'un côté, index de l'autre), paire
+# retenue si les suites de clés ne se recoupent qu'entre ces deux-là (comps : « namerLabels.0 ») ; sinon, par ordre
+# (handles dans l'ordre de l'extraction, index croissants), si les deux côtés ont autant d'éléments ou si les index
+# du mod sont tous inférieurs au nombre de handles (stades).
+function Map-Level([string]$pe, [string]$ps, [string[]]$eK, [string[]]$sK, [hashtable]$res) {
+    if (($eK -contains '') -and ($sK -contains '') -and $pe -ne $ps) { $res[$pe] = $ps }
+    $eG = [ordered]@{}; $sG = [ordered]@{}
+    foreach ($k in $eK) { if ($k -eq '') { continue }; $i = $k.IndexOf('.'); $h = if ($i -lt 0) { $k } else { $k.Substring(0, $i) }; $r = if ($i -lt 0) { '' } else { $k.Substring($i + 1) }; if (-not $eG.Contains($h)) { $eG[$h] = New-Object System.Collections.Generic.List[string] }; $eG[$h].Add($r) }
+    foreach ($k in $sK) { if ($k -eq '') { continue }; $i = $k.IndexOf('.'); $h = if ($i -lt 0) { $k } else { $k.Substring(0, $i) }; $r = if ($i -lt 0) { '' } else { $k.Substring($i + 1) }; if (-not $sG.Contains($h)) { $sG[$h] = New-Object System.Collections.Generic.List[string] }; $sG[$h].Add($r) }
+    $cat = { param($a, $b) if ($a -eq '') { $b } else { "$a.$b" } }
+    $unE = @(); $unS = @()
+    foreach ($h in $eG.Keys) { if ($sG.Contains($h)) { Map-Level (& $cat $pe $h) (& $cat $ps $h) $eG[$h].ToArray() $sG[$h].ToArray() $res } else { $unE += $h } }
+    foreach ($h in $sG.Keys) { if (-not $eG.Contains($h)) { $unS += $h } }
+    if (-not $unE -or -not $unS) { return }
+    $isNum = { param($s) $s -match '^\d+$' }
+    $eNum = @($unE | Where-Object { & $isNum $_ }); $sNum = @($unS | Where-Object { & $isNum $_ })
+    # un seul sens à la fois : handles de l'extraction contre index du mod, ou index de l'extraction contre handles du mod
+    if ($sNum.Count -and ($unE.Count - $eNum.Count)) { $A = @($unE | Where-Object { -not (& $isNum $_) }); $B = $sNum; $AG = $eG; $BG = $sG; $aIsE = $true }
+    elseif ($eNum.Count -and ($unS.Count - $sNum.Count)) { $A = @($unS | Where-Object { -not (& $isNum $_) }); $B = $eNum; $AG = $sG; $BG = $eG; $aIsE = $false }
+    else { return }
+    $B = @($B | Sort-Object { [int]$_ })
+    $pairs = @{}
+    foreach ($a in $A) {
+        $cand = @($B | Where-Object { $bb = $_; @($AG[$a] | Where-Object { $BG[$bb] -contains $_ }).Count })
+        if ($cand.Count -ne 1) { continue }
+        $back = @($A | Where-Object { $aa = $_; @($AG[$aa] | Where-Object { $BG[$cand[0]] -contains $_ }).Count })
+        if ($back.Count -eq 1) { $pairs[$a] = $cand[0] }
+    }
+    $restA = @($A | Where-Object { -not $pairs.ContainsKey($_) }); $usedB = @($pairs.Values); $restB = @($B | Where-Object { $usedB -notcontains $_ })
+    if ($restA.Count -and $restB.Count) {
+        if ($restA.Count -eq $restB.Count) { for ($i = 0; $i -lt $restA.Count; $i++) { $pairs[$restA[$i]] = $restB[$i] } }
+        elseif (-not $pairs.Count -and @($restB | Where-Object { [int]$_ -ge $restA.Count }).Count -eq 0) { foreach ($b in $restB) { $pairs[$restA[[int]$b]] = $b } }
+    }
+    foreach ($a in $pairs.Keys) {
+        $b = $pairs[$a]
+        if ($aIsE) { Map-Level (& $cat $pe $a) (& $cat $ps $b) $eG[$a].ToArray() $sG[$b].ToArray() $res }
+        else { Map-Level (& $cat $pe $b) (& $cat $ps $a) $eG[$b].ToArray() $sG[$a].ToArray() $res }
+    }
+}
+# Renvoie extraction -> clé du mod pour les clés de l'extraction absentes du mod (par type de def).
+function Map-IndexedKeys([string[]]$eKeys, [string[]]$sKeys) {
+    $res = @{}; $sHas = New-Object System.Collections.Generic.HashSet[string]; foreach ($k in $sKeys) { [void]$sHas.Add($k) }
+    $roots = New-Object System.Collections.Generic.HashSet[string]
+    foreach ($k in $eKeys) { if (-not $sHas.Contains($k)) { [void]$roots.Add(($k -split '\.')[0]) } }
+    if (-not $roots.Count) { return $res }
+    $e = @($eKeys | Where-Object { $roots.Contains(($_ -split '\.')[0]) }); $s = @($sKeys | Where-Object { $roots.Contains(($_ -split '\.')[0]) })
+    if ($s.Count) { Map-Level '' '' $e $s $res }
+    foreach ($k in @($res.Keys)) { if ($sHas.Contains($k) -or -not $sHas.Contains($res[$k])) { $res.Remove($k) } }
+    $res
+}
 function VerNum([string]$s) { $m = [regex]::Match($s, '(\d+)\.(\d+)'); if ($m.Success) { [int]$m.Groups[1].Value * 100 + [int]$m.Groups[2].Value } else { -1 } }
 
-# Dossiers Languages\French* à lire, par ordre de priorité (le premier qui définit une clé l'emporte).
+# Dossiers de chargement d'un mod pour la version du jeu, dans l'ordre de lecture du jeu : priorité la plus haute
+# d'abord (dernier <li> de LoadFolders.xml, dossier de version avant la racine), dossiers conditionnels à la fin.
+function Load-Order([string]$root) {
+    $cur = VerNum $gameVer; $lf = Join-Path $root 'LoadFolders.xml'; $l = @(); $node = $null
+    if (Test-Path -LiteralPath $lf) {
+        try { $x = Load-Xml $lf } catch { $x = $null }
+        if ($x) {
+            $vs = @($x.DocumentElement.ChildNodes | Where-Object NodeType -eq 'Element')
+            $node = $vs | Where-Object { $n = VerNum $_.Name; $n -ge 0 -and $n -le $cur } | Sort-Object { VerNum $_.Name } -Descending | Select-Object -First 1
+            if (-not $node) { $node = $vs | Where-Object { $_.Name -eq 'default' } | Select-Object -First 1 }
+        }
+    }
+    if ($node) {
+        foreach ($li in @($node.ChildNodes | Where-Object NodeType -eq 'Element')) {
+            $t = $li.InnerText.Trim().Trim('/', '\'); if ($t -eq '.') { $t = '' }
+            $p = if ($t) { Join-Path $root $t } else { $root }
+            if ((Test-Path -LiteralPath $p) -and @($l | ForEach-Object p) -notcontains $p) { $l += [pscustomobject]@{ p = $p; cond = [bool]@($li.Attributes | Where-Object { $_.Name -like 'IfMod*' }).Count } }
+        }
+    } else {
+        $l += [pscustomobject]@{ p = $root; cond = $false }
+        $c = Join-Path $root 'Common'; if (Test-Path -LiteralPath $c) { $l += [pscustomobject]@{ p = $c; cond = $false } }
+        $v = Get-ChildItem -LiteralPath $root -Directory | Where-Object { $_.Name -match '^v?\d+\.\d+$' -and (VerNum $_.Name) -le $cur } | Sort-Object { VerNum $_.Name } -Descending | Select-Object -First 1
+        if ($v) { $l += [pscustomobject]@{ p = $v.FullName; cond = $false } }
+    }
+    $base = @($l | Where-Object { -not $_.cond }); [array]::Reverse($base)
+    $base + @($l | Where-Object { $_.cond })
+}
+
+# Dossiers Languages\French* à lire. Français embarqué : ordre de lecture du jeu (Load-Order), propriété cond.
+# Traduction tierce (-Ref) : par ordre de priorité, le premier qui définit une clé l'emporte.
 function French-Dirs([string]$root, [string]$target) {
     $roots = @()
     $lf = Join-Path $root 'LoadFolders.xml'
@@ -143,9 +229,17 @@ function French-Dirs([string]$root, [string]$target) {
         }
         $specBest = @($spec | Where-Object { $_.v -eq (@($spec | ForEach-Object v | Measure-Object -Maximum).Maximum) } | ForEach-Object p)
         $roots = $specBest + $(if ($best) { $gen[$best] } else { @() })
-    } else {
+    } elseif ($target) {
         $vers = @(Get-ChildItem -LiteralPath $root -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match '^\d+\.\d+$' } | Sort-Object { VerNum $_.Name } -Descending | ForEach-Object FullName)
         $roots = @($vers | Select-Object -First 1) + @($root) + @($vers | Select-Object -Skip 1)
+    } else {
+        # français embarqué : un dossier de langue par dossier de chargement, dans l'ordre de lecture du jeu
+        $out0 = foreach ($lo in @(Load-Order $root)) {
+            $ld = @(Get-ChildItem -LiteralPath (Join-Path $lo.p 'Languages') -Directory -ErrorAction SilentlyContinue)
+            $pick = @($ld | Where-Object { $_.Name -like 'French (*' }) + @($ld | Where-Object { $_.Name -eq 'French' }) | Select-Object -First 1
+            if ($pick) { [pscustomobject]@{ FullName = $pick.FullName; Name = $pick.Name; cond = $lo.cond } }
+        }
+        return @($out0)
     }
     $seen = @{}; $dirs = New-Object System.Collections.Generic.List[object]
     foreach ($r0 in $roots) {
@@ -177,20 +271,36 @@ foreach ($id in $idList) {
     if ($tid) { $srcRow = $row[$tid]; if (-not $srcRow) { Write-Warning "$id : traduction $tid absente de work\inventory.csv"; continue } }
     $frDirs = @(French-Dirs (Dir-Of $srcRow) $(if ($tid) { $id } else { '' }))
     if (-not $frDirs) { Write-Warning "$id : aucun dossier Languages\French trouvé$(if ($tid) { " dans $tid" })"; continue }
-    $ship = @{}; $shipKey = @{}
+    $ship = @{}; $shipKey = @{}; $seenRel = New-Object System.Collections.Generic.HashSet[string]
     foreach ($d in $frDirs) {
         foreach ($f in Get-ChildItem -LiteralPath $d.FullName -Recurse -Filter *.xml -File) {
-            $rel = $f.FullName.Substring($d.FullName.Length).TrimStart('\') -split '\\'
+            $relF = $f.FullName.Substring($d.FullName.Length).TrimStart('\'); $rel = $relF -split '\\'
+            if (-not $tid -and -not $d.cond -and -not $seenRel.Add("$($d.Name)\$relF")) { continue }   # masqué par un dossier plus prioritaire
             $type = if ($rel[0] -eq 'DefInjected' -and $rel.Count -ge 3) { $rel[1] } elseif ($rel[0] -eq 'Keyed') { 'Keyed' } else { continue }
             try { $x = Load-Xml $f.FullName } catch { continue }
+            $inFile = @{}
             foreach ($el in @($x.DocumentElement.ChildNodes | Where-Object NodeType -eq 'Element')) {
                 $k = Get-Key $el; $v = Get-Value $el
-                if (-not $ship.ContainsKey("$type|$k")) { $ship["$type|$k"] = $v }
-                if ($type -ne 'Keyed' -and -not $shipKey.ContainsKey($k)) { $shipKey[$k] = $v }
+                # clé en double : le jeu garde le dernier texte lu, mais la première liste, et la première ligne d'un même fichier Keyed
+                $last = -not $tid -and -not $d.cond -and -not ($type -eq 'Keyed' -and $inFile[$k]) -and -not $el.SelectSingleNode('li')
+                $inFile[$k] = 1
+                if ($last -or -not $ship.ContainsKey("$type|$k")) { $ship["$type|$k"] = $v }
+                if ($type -ne 'Keyed' -and ($last -or -not $shipKey.ContainsKey($k))) { $shipKey[$k] = $v }
             }
         }
     }
-    $fillRoot = Join-Path $fillBase "$id\Languages\French"
+    # clés indexées (voir Map-IndexedKeys)
+    $eByType = @{}; $sByType = @{}
+    foreach ($f in Get-ChildItem -LiteralPath $ext -Recurse -Filter *.xml -File) {
+        $rel = $f.FullName.Substring($ext.Length).TrimStart('\') -split '\\'; $type = if ($rel[0] -eq 'DefInjected') { $rel[1] } else { 'Keyed' }
+        if ($type -eq 'Keyed') { continue }
+        try { $x = Load-Xml $f.FullName } catch { continue }
+        if (-not $eByType[$type]) { $eByType[$type] = New-Object System.Collections.Generic.List[string] }
+        foreach ($el in @($x.DocumentElement.ChildNodes | Where-Object NodeType -eq 'Element')) { $eByType[$type].Add((Get-Key $el)) }
+    }
+    foreach ($sk in $ship.Keys) { $i = $sk.IndexOf('|'); $ty = $sk.Substring(0, $i); if ($ty -eq 'Keyed') { continue }; if (-not $sByType[$ty]) { $sByType[$ty] = New-Object System.Collections.Generic.List[string] }; $sByType[$ty].Add($sk.Substring($i + 1)) }
+    $alias = @{}; $nAlias = 0
+    foreach ($ty in $eByType.Keys) { if ($sByType[$ty]) { $m = Map-IndexedKeys $eByType[$ty].ToArray() $sByType[$ty].ToArray(); foreach ($k in $m.Keys) { $alias["$ty|$k"] = "$ty|$($m[$k])"; $nAlias++ } } }    $fillRoot = Join-Path $fillBase "$id\Languages\French"
     if (Test-Path (Join-Path $fillBase $id)) { Remove-Item (Join-Path $fillBase $id) -Recurse -Force }
     $n = 0; $found = 0; $pairs = New-Object System.Collections.Generic.List[object]
     $c = @{ ident = 0; anglais = 0; tu = 0; vous = 0; guill = 0; ponct = 0; maj = 0; offTot = 0; offDiff = 0; ph = 0; vide = 0 }
@@ -206,13 +316,25 @@ foreach ($id in $idList) {
             }
             if ($node.NodeType -ne 'Element') { continue }
             $k = Get-Key $node; $n++
-            $fr = if ($ship.ContainsKey("$type|$k")) { $ship["$type|$k"] } elseif ($type -ne 'Keyed' -and $shipKey.ContainsKey($k)) { $shipKey[$k] } else { $null }
+            $fr = if ($ship.ContainsKey("$type|$k")) { $ship["$type|$k"] } elseif ($type -ne 'Keyed' -and $shipKey.ContainsKey($k)) { $shipKey[$k] } elseif ($alias.ContainsKey("$type|$k")) { $ship[$alias["$type|$k"]] } else { $null }
             $enTxt = $en; $en = $null; $lim = $max; $max = 0
             if ($null -eq $fr) { continue }
             $found++
             $lis = @($node.ChildNodes | Where-Object { $_.NodeType -eq 'Element' -and $_.Name -eq 'li' })
             if ($node.Name -eq 'rep') { $node.SelectSingleNode('trans').InnerText = $fr }
-            elseif ($lis.Count) { $parts = $fr -split ' ¶ '; for ($i = 0; $i -lt $lis.Count; $i++) { $lis[$i].InnerText = if ($i -lt $parts.Count) { $parts[$i] } else { '' } } }
+            elseif ($lis.Count) {
+                # liste du mod recopiée en entier (elle peut avoir plus ou moins d'éléments que l'anglais : règles accordées au genre…)
+                $parts = @($fr -split ' ¶ ')
+                for ($i = 0; $i -lt [Math]::Min($lis.Count, $parts.Count); $i++) { $lis[$i].InnerText = $parts[$i] }
+                for ($i = $parts.Count; $i -lt $lis.Count; $i++) { $pv = $lis[$i].PreviousSibling; if ($pv -and $pv.NodeType -eq 'Whitespace') { [void]$node.RemoveChild($pv) }; [void]$node.RemoveChild($lis[$i]) }
+                $last = $lis[[Math]::Min($lis.Count, $parts.Count) - 1]; $ws = $last.PreviousSibling
+                for ($i = $lis.Count; $i -lt $parts.Count; $i++) {
+                    $li = $last.CloneNode($false); $li.InnerText = $parts[$i]
+                    $after = $last
+                    if ($ws -and $ws.NodeType -eq 'Whitespace') { $w = $ws.CloneNode($false); [void]$node.InsertAfter($w, $last); $after = $w }
+                    [void]$node.InsertAfter($li, $after); $last = $li
+                }
+            }
             else { $node.InnerText = $fr }
             if (-not $enTxt) { continue }
             $frT = $fr.Trim(); $enT = $enTxt.Trim()
@@ -240,12 +362,13 @@ foreach ($id in $idList) {
         $x.Save($dst)
     }
     $chk = (& $exe --check $fillRoot 2>&1 | Out-String)
+    $global:LASTEXITCODE = 0   # --check renvoie 1 dès qu'il trouve un TODO ou un texte trop long : constat attendu ici, lu dans $chk, pas une erreur du script
     [IO.File]::WriteAllText((Join-Path $Out "check_$id.txt"), $chk, $utf8Bom)
     $nLong = 0; $phMiss = 0
     $mm = [regex]::Match($chk, '(\d+) trop longues, (\d+) placeholders manquants'); if ($mm.Success) { $nLong = [int]$mm.Groups[1].Value; $phMiss = [int]$mm.Groups[2].Value }
     $pct = if ($n) { [math]::Floor(100.0 * $found / $n) } else { 0 }
     $summary.Add([pscustomobject][ordered]@{
-        mod = $id; nom = $r.nom; francaisDe = $(if ($tid) { "$($srcRow.nom) ($tid)" } else { 'embarqué' }); entrees = $n; trouvees = $found; couverture = "$pct %"
+        mod = $id; nom = $r.nom; clesIndexees = $nAlias; francaisDe = $(if ($tid) { "$($srcRow.nom) ($tid)" } else { 'embarqué' }); entrees = $n; trouvees = $found; couverture = "$pct %"
         identiques = $c.ident; motsAnglais = $c.anglais; vides = $c.vide; tutoiement = $c.tu; vouvoiement = $c.vous; majusculesLabel = $c.maj
         ecartsOfficiel = "$($c.offDiff)/$($c.offTot)"; tropLongues = $nLong; placeholdersCheck = $phMiss; placeholdersNumAbsents = $c.ph
         guillemetsDroits = $c.guill; ponctuationSansEspace = $c.ponct })
@@ -270,7 +393,7 @@ foreach ($id in $idList) {
         $proposed.Add([pscustomobject][ordered]@{ packageId = $id; nom = $r.nom; workshop = $(Get-RowWorkshopId $r); actif = $(if ($r.actif -eq '1') { 'oui' } else { 'non' })
             couverture = "$pct %"; textes = "$found/$n"; qualite = 'non relue'; source = ''; dateRelecture = ''; pack = $packState; famille = ''; depot = $depot; pr = ''; remarque = '' })
     }
-    Write-Host ('{0,-45} {1,5}/{2,-5} {3,4} %' -f $id, $found, $n, $pct)
+    Write-Host ('{0,-45} {1,5}/{2,-5} {3,4} %{4}' -f $id, $found, $n, $pct, $(if ($nAlias) { "  ($nAlias clés rapprochées d'une clé indexée)" } else { '' }))
 }
 $summary | Export-Csv (Join-Path $Out 'synthese.csv') -Delimiter ';' -NoTypeInformation -Encoding UTF8
 $entries | Export-Csv (Join-Path $Out 'entrees_signalees.csv') -Delimiter ';' -NoTypeInformation -Encoding UTF8
