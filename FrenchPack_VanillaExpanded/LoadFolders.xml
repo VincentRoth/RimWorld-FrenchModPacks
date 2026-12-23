@@ -19,6 +19,8 @@
     <li IfModActive="jabberwocky887.chemfuelappliances">1.7/T/eaa3c8</li>
     <!-- paradox.craftablevfeearmor -->
     <li IfModActive="paradox.craftablevfeearmor">1.7/T/da8273</li>
+    <!-- smxrez.cryptorestored -->
+    <li IfModActive="smxrez.cryptorestored">1.7/T/58a39f</li>
     <!-- ferny.decorintoprops -->
     <li IfModActive="ferny.decorintoprops">1.7/T/45a1f6</li>
     <!-- redmattis.dryads.greater -->
@@ -579,6 +581,8 @@
     <li IfModActive="vanillaexpanded.vweft" IfModActiveAll="ferny.progressionarsenal">1.7/T/5dd731</li>
     <!-- vanillastorytellersexpanded.winstonwave sans ferny.progressionstorytellers -->
     <li IfModActive="vanillastorytellersexpanded.winstonwave" IfModNotActive="ferny.progressionstorytellers">1.7/T/60c743</li>
+    <!-- commun oskarpotocki.vfe.pirates + smxrez.cryptorestored -->
+    <li IfModActive="oskarpotocki.vfe.pirates,smxrez.cryptorestored">1.7/T/61772f</li>
     <!-- vanillaexpanded.vappe avec ferny.progressionattire -->
     <li IfModActive="vanillaexpanded.vappe" IfModActiveAll="ferny.progressionattire">1.7/T/619433</li>
     <!-- vanillaexpanded.vplantsemore avec vanillaexpanded.vcooke + vanillaexpanded.vcookesushi -->
@@ -685,6 +689,8 @@
     <li IfModActive="vanillaexpanded.vfesecurity" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/9cdd92</li>
     <!-- vanillaexpanded.vfecore avec ferny.progressionfurniture -->
     <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="ferny.progressionfurniture">1.7/T/9e8804</li>
+    <!-- oskarpotocki.vfe.pirates sans smxrez.cryptorestored -->
+    <li IfModActive="oskarpotocki.vfe.pirates" IfModNotActive="smxrez.cryptorestored">1.7/T/9f5b9a</li>
     <!-- vanillaexpanded.vwe sans lovelydoveymating.withmysuccubuswife.uuuuu -->
     <li IfModActive="vanillaexpanded.vwe" IfModNotActive="lovelydoveymating.withmysuccubuswife.uuuuu">1.7/T/a13c44</li>
     <!-- commun smxrez.laserreexamined + vanillaexpanded.vwel -->

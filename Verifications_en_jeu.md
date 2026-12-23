@@ -21,13 +21,13 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 
 ## 1. Chargement et rapport de traduction
 
-- [ ] Chargement du pack en 1.7 (bloc `<v1.7>` de `LoadFolders.xml`) ; en 1.6 si elle est réinstallée (passage en 1.7, 06/12).
+- [x] Chargement du pack en 1.7 (bloc `<v1.7>` de `LoadFolders.xml`) ; en 1.6 si elle est réinstallée (passage en 1.7, 06/12).
 - [ ] `TranslationReport.txt` après chargement : listes refusées, clés introuvables ; pas d'erreur liée à `DFP_TextPatch`, pas de « Duplicate » nouveau (contrôles du 02-03/12).
 - [ ] Écran de chargement : conseils officiels recopiés par Celsius (`tips.58` à `tips.88`) ; « Placement du monolithe du néant » de Loading Progress (Interface, 28/11 ; void, 08/12).
 
 ## 2. Démarrage d'une partie, scénarios, carte du monde
 
-- [ ] Liste des scénarios : « Bibliothèque ancienne » (Progression Scenarios, ancient 07/12) ; « Clan nausicaen » (Outland - Toxic Forest, Biomes 27/11).
+- [x] Liste des scénarios : « Bibliothèque ancienne » (Progression Scenarios, ancient 07/12) ; « Clan nausicaen » (Outland - Toxic Forest, Biomes 27/11).
 - [ ] LandingZone : fenêtres de recherche, préréglages, favoris (textes longs, boutons) ; Map Expander : fenêtre « Taille de la carte » (Biomes, 27/11).
 - [ ] Carte du monde : 50 noms de points de repère de Vanilla Landmarks Expanded et mots `terrain_word` ; noms générés des vaisseaux ennemis, stations pirates et lieux de VGE2 (générateurs réordonnés pour le français : nom avant l'adjectif, « de » devant `[subject]`, deux règles `ship_prefix` vides ; accord des adjectifs et élision « de Alice » non garantis) (Odyssey, 29/11).
 - [ ] Sites et quêtes de stèle de la faction « Vestiges des pionniers » (Aoba, textes 1.7, 06/12).
@@ -36,12 +36,12 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 ## 3. Menu Architecte et bâtiments
 
 - [ ] HighTech : console et onglet Architecte (contrôles du 02-03/12).
-- [ ] Anima Wood : meubles et murs « … en bois d'anima » ; Fortress Industrial : « … en béton armé », « … en béton préfabriqué » (Biomes, 27/11).
+- [x] Anima Wood : meubles et murs « … en bois d'anima » ; Fortress Industrial : « … en béton armé », « … en béton préfabriqué » (Biomes, 27/11).
 - [ ] « toit anti-vide » (VGE, Complementary Odyssey) ; « pavement en béton » ; Dubs Bad Hygiene Expanded « ancienne baignoire » (glossaire 07/12, cohérence 08/12, Colons 27/11).
 - [ ] Museums : les 3 enseignes de nouveau traduites ; une partie sauvegardée avec le libellé anglais perd une fois son choix d'enseigne (Construction, 27/11).
 - [ ] Noms des tonneaux de Brewery (contrôles du 02-03/12).
-- [ ] [JPT] Open The Windows : noms des fenêtres (« baie vitrée ») et boutons « Ouvrir ou fermer », « Lumière », « Air », « Aération automatique » ; état « Fermée », « , mais aérée. » collé après « Fermée » (inclus le 09/12).
-- [ ] Images traduites (09/12) : panneaux muraux de VFE Props and Decor (petit et grand marquage, ex. « ARMURERIE », « CAFÉTÉRIA », « QUAI », lisibilité des mots tassés comme « CLIMATISATION ») ; enseigne de bibliothèque en ruine d'Alpha Books (6 variantes au hasard, aucune ne doit rester en anglais : si une variante anglaise apparaît encore, le jeu mélange les dossiers de `Graphic_Random`).
+- [x] [JPT] Open The Windows : noms des fenêtres (« baie vitrée ») et boutons « Ouvrir ou fermer », « Lumière », « Air », « Aération automatique » ; état « Fermée », « , mais aérée. » collé après « Fermée » (inclus le 09/12).
+- [x] Images traduites (09/12) : panneaux muraux de VFE Props and Decor (petit et grand marquage, ex. « ARMURERIE », « CAFÉTÉRIA », « QUAI », lisibilité des mots tassés comme « CLIMATISATION ») ; enseigne de bibliothèque en ruine d'Alpha Books (6 variantes au hasard, aucune ne doit rester en anglais : si une variante anglaise apparaît encore, le jeu mélange les dossiers de `Graphic_Random`).
 
 ## 4. Établis et recettes
 
@@ -74,7 +74,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 
 ## 7. Boutons, gizmos et infobulles
 
-- [ ] WVC Work Modes : bouton « travail des mécas » (18 caractères) dans la barre du bas (audit, 08/12).
+- [x] WVC Work Modes : bouton « travail des mécas » (18 caractères) dans la barre du bas (audit, 08/12).
 - [ ] Capacités psychiques : libellés de plus de 22 caractères (limite du bouton) ; invocations de VPE Horaxian (« invoquer une horde d'horreurs métalliques », 41 car.) dans l'infobulle du pouvoir ; voies VPE sentinel renommées (Anima, Biohazard, Luminis ; « éclipse photophage » en condition et en météo) ; capacités renommées de Neurophage (Psycasts 28/11, textes périmés 08/12).
 - [ ] VPE Arknights, Oripathy, Ragnarok Online : noms d'opérateurs et compétences latines de RO gardés ; préfixes « Talent 1 : », « Passif : » ; libellés de capacités longs gardés comme les autres voies (« Talent : restructuration non destructrice », « monde des ténèbres : oripathie ressuscitante ») ; statistiques abrégées (ATQ, VIT. ATQ, DÉF, PV) (Psycasts, 30/11).
 - [ ] « Tir d'efficacité. » des tourelles VVE (textes périmés, lots 1-2, 08/12).

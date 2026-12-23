@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.7>
+    <!-- tw.tangsbiome.rainbowforest -->
+    <li IfModActive="tw.tangsbiome.rainbowforest">1.7/T/b93b6a</li>
     <!-- zal.animawood -->
     <li IfModActive="zal.animawood">1.7/T/c33429</li>
     <!-- fluffy.animaltab -->
@@ -21,6 +23,8 @@
     <li IfModActive="memegoddess.giddyup">1.7/T/1a3323</li>
     <!-- phonicmas.giddyup.takeflight -->
     <li IfModActive="phonicmas.giddyup.takeflight">1.7/T/45b156</li>
+    <!-- pphhyy.guldennew -->
+    <li IfModActive="pphhyy.guldennew">1.7/T/84f7b4</li>
     <!-- koth.infestationsspawnindarkness -->
     <li IfModActive="koth.infestationsspawnindarkness">1.7/T/790267</li>
     <!-- wcb.landingzone -->
@@ -65,7 +69,13 @@
     <li IfModActive="zal.animawood" IfModNotActive="gorthor.animawoodpaleretexture">1.7/T/74f615</li>
     <!-- biomesteam.biomesfossils sans cruesoe.progressionlesshospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModNotActive="cruesoe.progressionlesshospitality">1.7/T/86f7c5</li>
+    <!-- pphhyy.guldennew avec ferny.progressionfurniture -->
+    <li IfModActive="pphhyy.guldennew" IfModActiveAll="ferny.progressionfurniture">1.7/T/bd59d2</li>
     <!-- biomesteam.biomesfossils avec cruesoe.progressionlesshospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/cb1534</li>
+    <!-- pphhyy.guldennew avec cruesoe.progressionlessfurniture -->
+    <li IfModActive="pphhyy.guldennew" IfModActiveAll="cruesoe.progressionlessfurniture">1.7/T/d0dc58</li>
+    <!-- pphhyy.guldennew sans cruesoe.progressionlessfurniture + ferny.progressionfurniture -->
+    <li IfModActive="pphhyy.guldennew" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">1.7/T/fcfc39</li>
   </v1.7>
 </loadFolders>

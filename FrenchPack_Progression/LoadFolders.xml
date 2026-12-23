@@ -555,6 +555,8 @@
     <li IfModActive="cruesoe.progressionlesswaste,ferny.progressionwaste">1.7/T/bc9229</li>
     <!-- sarg.alphagenes avec ferny.progressionscenarios -->
     <li IfModActive="sarg.alphagenes" IfModActiveAll="ferny.progressionscenarios" IfModNotActive="dibolic.FrenchModsPack.Alpha">1.7/T/bc97cd</li>
+    <!-- pphhyy.guldennew avec ferny.progressionfurniture -->
+    <li IfModActive="pphhyy.guldennew" IfModActiveAll="ferny.progressionfurniture" IfModNotActive="dibolic.FrenchModsPack.Biomes">1.7/T/bd59d2</li>
     <!-- ferny.progressionscenarios avec vanillaexpanded.vfea -->
     <li IfModActive="vanillaexpanded.vfea" IfModActiveAll="ferny.progressionscenarios">1.7/T/bf09ed</li>
     <!-- ferny.captureexpansion avec cruesoe.progressionlessfurniture -->
@@ -583,6 +585,8 @@
     <li IfModActive="oskarpotocki.vfe.pirates" IfModActiveAll="ferny.progressionstorytellers" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/cedbe9</li>
     <!-- vanillaexpanded.vfesecurity avec ferny.progressionarsenal -->
     <li IfModActive="vanillaexpanded.vfesecurity" IfModActiveAll="ferny.progressionarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/cf7bf1</li>
+    <!-- pphhyy.guldennew avec cruesoe.progressionlessfurniture -->
+    <li IfModActive="pphhyy.guldennew" IfModActiveAll="cruesoe.progressionlessfurniture" IfModNotActive="dibolic.FrenchModsPack.Biomes">1.7/T/d0dc58</li>
     <!-- nightmare.museums avec cruesoe.progressionlessfurniture -->
     <li IfModActive="nightmare.museums" IfModActiveAll="cruesoe.progressionlessfurniture" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/d10e08</li>
     <!-- aoba.deadmanswitch.expedition avec cruesoe.progressionlessrobotics -->

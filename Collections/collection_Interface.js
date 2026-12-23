@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 91 mods attendus, generes le 2026-12-21.
+// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 90 mods attendus, generes le 2026-12-23.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -47,7 +47,6 @@
   ["3837808142", "Mech Group Rename \u0026 Caravan List"],
   ["3769804600", "Mine Sight"],
   ["3752932665", "Modern Notifications"],
-  ["3773922864", "Mutator and Landmark Defs for Cherry Picker"],
   ["3520130671", "Nice Bill Tab"],
   ["3721023311", "Nice Bill Tab - Expansion"],
   ["1414302321", "Numbers"],

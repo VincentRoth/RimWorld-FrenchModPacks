@@ -8,5 +8,5 @@
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <VFED_NewSafehaven.label>Nouveau Havre</VFED_NewSafehaven.label>
   <!-- EN: New Safehaven -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <VFED_NewSafehaven.scenario.name>Nouveau Havre</VFED_NewSafehaven.scenario.name></LanguageData>
