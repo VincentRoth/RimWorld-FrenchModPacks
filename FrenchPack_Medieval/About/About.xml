@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Medieval</packageId>
   <name>Traductions françaises - Médiéval et fantastique</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods médiévaux et fantastiques : Dark Ages, bêtes et monstres, outils et tenues médiévales, magie. Principaux mods : Dark Ages : Beasts and Monsters, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Medieval Coastal Outfits, [LYN] Magical Conversion Staff…
+  <description>Traductions françaises de mods médiévaux et fantastiques : Outland, Forgotten Realms, Dark Ages, bêtes et monstres, outils et tenues médiévales, magie. Principaux mods : Outland - Genetics, Dark Ages : Beasts and Monsters, Forgotten Realms - Biotech Edition, Outland - More Floors, Outland - Core…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -12,7 +12,18 @@ Mods couverts :
 * Dark Ages : Beasts and Monsters
 * Dark Ages : Crypts and Tombs
 * Dark Ages : Medieval Tools
-* Medieval Coastal Outfits</description>
+* Forgotten Realms - Biotech Edition
+* Medieval Coastal Outfits
+* Outland - Core
+* Outland - Eastborn Empire
+* Outland - Furniture &amp; Decor
+* Outland - Genetics
+* Outland - More Floors
+* Outland - Motz Coalition
+* Outland - Redburn Pact
+* Outland - Terrain
+* Outland - Toxic Forest
+* Outland - Vathun Nobles</description>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -21,11 +32,24 @@ Mods couverts :
     <li>van.beasts</li>
     <li>van.dacrypts</li>
     <li>van.datools</li>
+    <li>neronix17.forgottenrealms</li>
     <li>gerrymon.mco</li>
+    <li>neronix17.outland.core</li>
+    <li>neronix17.outland.eastbornempire</li>
+    <li>neronix17.outland.furnitureanddecor</li>
+    <li>neronix17.outland.genetics</li>
+    <li>neronix17.outland.morefloors</li>
+    <li>neronix17.outland.motzcoalition</li>
+    <li>neronix17.outland.redburnpact</li>
+    <li>neronix17.outland.terrain</li>
+    <li>neronix17.outland.toxicforest</li>
+    <li>neronix17.outland.vathunnobles</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
+    <li>emiltx21.outtoxicforestfr</li>
     <li>joedox.dankpyon.medieval.overhaul.fr</li>
     <li>joedox.gerrymon.mco.fr</li>
+    <li>joedox.neronix17.outland.genetics.fr</li>
     <li>joedox.van.beasts.fr</li>
     <li>joedox.van.dacrypts.fr</li>
     <li>joedox.van.datools.fr</li>

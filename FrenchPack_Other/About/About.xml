@@ -3,13 +3,14 @@
   <packageId>dibolic.FrenchModsPack.Other</packageId>
   <name>Traductions françaises - Autres mods</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods divers. Principaux mods : [FSF] FrozenSnowFox Tweaks, Tweaks Galore, Need Bar Overflow, Many Many Many Mods Modularized - Integrations - Buildings, Many Many Many Mods Modularized - Rebalances - Stronger Enemies…
+  <description>Traductions françaises de mods divers. Principaux mods : [FSF] FrozenSnowFox Tweaks, Tweaks Galore, Need Bar Overflow, Many Many Many Mods Modularized - Integrations - Buildings, Faunapedia…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * [FSF] FrozenSnowFox Tweaks
 * [Og] Automatic Power Switch
+* Faunapedia
 * Many Many Many Mods Modularized - Convergence - Genetics
 * Many Many Many Mods Modularized - Convergence - Items
 * Many Many Many Mods Modularized - Convergence - Other
@@ -24,6 +25,7 @@ Mods couverts :
 * More Vanilla Textures
 * Need Bar Overflow
 * Nightmare Core
+* No More F*cking Tabs!
 * OgreStack
 * Resource Dictionary
 * Tabula Rasa
@@ -36,6 +38,7 @@ Mods couverts :
   <loadAfter>
     <li>frozensnowfox.frozensnowfoxtweaks</li>
     <li>og.automaticpowerswitch</li>
+    <li>neronix17.ui.faunapedia</li>
     <li>danzinagri.mmmm.convergence.genetics</li>
     <li>danzinagri.mmmm.convergence.items</li>
     <li>danzinagri.mmmm.convergence.other</li>
@@ -50,6 +53,7 @@ Mods couverts :
     <li>tidal.morevanilla.textures</li>
     <li>amch.needbaroverflow</li>
     <li>nightmare.core</li>
+    <li>chocostudios.nomoretabs</li>
     <li>ogre.ogrestack</li>
     <li>scorpio.resourcedictionary</li>
     <li>neronix17.toolbox</li>

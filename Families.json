@@ -3738,10 +3738,6 @@
                          "name":  "Nice Plants Menu"
                      },
                      {
-                         "packageId":  "neronix17.outland.toxicforest",
-                         "name":  "Outland - Toxic Forest"
-                     },
-                     {
                          "packageId":  "regrowth.botr.core",
                          "name":  "ReGrowth 2"
                      },
@@ -3771,7 +3767,7 @@
         "folder":  "FrenchPack_Medieval",
         "packageId":  "dibolic.FrenchModsPack.Medieval",
         "name":  "Traductions françaises - Médiéval et fantastique",
-        "summary":  "French translations for medieval and fantasy mods: Dark Ages, monsters, medieval tools and outfits, magic.",
+        "summary":  "French translations for medieval and fantasy mods: Outland, Forgotten Realms, Dark Ages, monsters, medieval tools and outfits, magic.",
         "mods":  [
                      {
                          "packageId":  "lyn.magicalconversionstaff",
@@ -3790,8 +3786,52 @@
                          "name":  "Dark Ages : Medieval Tools"
                      },
                      {
+                         "packageId":  "neronix17.forgottenrealms",
+                         "name":  "Forgotten Realms - Biotech Edition"
+                     },
+                     {
                          "packageId":  "gerrymon.mco",
                          "name":  "Medieval Coastal Outfits"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.core",
+                         "name":  "Outland - Core"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.eastbornempire",
+                         "name":  "Outland - Eastborn Empire"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.furnitureanddecor",
+                         "name":  "Outland - Furniture \u0026 Decor"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.genetics",
+                         "name":  "Outland - Genetics"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.morefloors",
+                         "name":  "Outland - More Floors"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.motzcoalition",
+                         "name":  "Outland - Motz Coalition"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.redburnpact",
+                         "name":  "Outland - Redburn Pact"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.terrain",
+                         "name":  "Outland - Terrain"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.toxicforest",
+                         "name":  "Outland - Toxic Forest"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.vathunnobles",
+                         "name":  "Outland - Vathun Nobles"
                      }
                  ]
     },
@@ -3804,6 +3844,98 @@
                      {
                          "packageId":  "mjcg.wheresmytreasure",
                          "name":  "[DR] Where\u0027s My Treasure"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.animals",
+                         "name":  "[LFS] UI Rethemed - Animals"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.architect",
+                         "name":  "[LFS] UI Rethemed - Architect"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.assign",
+                         "name":  "[LFS] UI Rethemed - Assign"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.colonistcard",
+                         "name":  "[LFS] UI Rethemed - Colonist Card"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.colonistportrait",
+                         "name":  "[LFS] UI Rethemed - Colonist Portrait"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.core",
+                         "name":  "[LFS] UI Rethemed - Core"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.factions",
+                         "name":  "[LFS] UI Rethemed - Factions"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.history",
+                         "name":  "[LFS] UI Rethemed - History"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.ideology",
+                         "name":  "[LFS] UI Rethemed - Ideology"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.infocard",
+                         "name":  "[LFS] UI Rethemed - Info Card"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.inspectortabs",
+                         "name":  "[LFS] UI Rethemed - Inspector Tabs"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.loadingscreen",
+                         "name":  "[LFS] UI Rethemed - Loading Screen"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.mainbar",
+                         "name":  "[LFS] UI Rethemed - Main Bar"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.notifications",
+                         "name":  "[LFS] UI Rethemed - Notifications"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.plants",
+                         "name":  "[LFS] UI Rethemed - Plants"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.psycasts",
+                         "name":  "[LFS] UI Rethemed - Psycasts"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.quests",
+                         "name":  "[LFS] UI Rethemed - Quests"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.relationships",
+                         "name":  "[LFS] UI Rethemed - Relationships"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.research",
+                         "name":  "[LFS] UI Rethemed - Research"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.saves",
+                         "name":  "[LFS] UI Rethemed - Saves"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.schedule",
+                         "name":  "[LFS] UI Rethemed - Schedule"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.wildlife",
+                         "name":  "[LFS] UI Rethemed - Wildlife"
+                     },
+                     {
+                         "packageId":  "lazyfridaystudio.uirethemed.work",
+                         "name":  "[LFS] UI Rethemed - Work"
                      },
                      {
                          "packageId":  "uranv.betterfilter",
@@ -4178,6 +4310,10 @@
                          "name":  "[Og] Automatic Power Switch"
                      },
                      {
+                         "packageId":  "neronix17.ui.faunapedia",
+                         "name":  "Faunapedia"
+                     },
+                     {
                          "packageId":  "danzinagri.mmmm.convergence.genetics",
                          "name":  "Many Many Many Mods Modularized - Convergence - Genetics"
                      },
@@ -4232,6 +4368,10 @@
                      {
                          "packageId":  "nightmare.core",
                          "name":  "Nightmare Core"
+                     },
+                     {
+                         "packageId":  "chocostudios.nomoretabs",
+                         "name":  "No More F*cking Tabs!"
                      },
                      {
                          "packageId":  "ogre.ogrestack",

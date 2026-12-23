@@ -61,8 +61,8 @@ $meta = [ordered]@{
         fr = "Traductions françaises de mods autour de l'idéologie : mèmes, préceptes, styles, rituels" }
     Biomes = @{ t = 'Biomes, plantes et animaux'; en = 'French translations for biome, plant, world and animal mods.'
         fr = "Traductions françaises de mods de biomes, de plantes, du monde et des animaux" }
-    Medieval = @{ t = "Médiéval et fantastique"; en = "French translations for medieval and fantasy mods: Dark Ages, monsters, medieval tools and outfits, magic."
-        fr = "Traductions françaises de mods médiévaux et fantastiques : Dark Ages, bêtes et monstres, outils et tenues médiévales, magie" }
+    Medieval = @{ t = "Médiéval et fantastique"; en = "French translations for medieval and fantasy mods: Outland, Forgotten Realms, Dark Ages, monsters, medieval tools and outfits, magic."
+        fr = "Traductions françaises de mods médiévaux et fantastiques : Outland, Forgotten Realms, Dark Ages, bêtes et monstres, outils et tenues médiévales, magie" }
     Interface = @{ t = 'Interface'; en = 'French translations for interface, information and quality-of-life mods.'
         fr = "Traductions françaises de mods d'interface, d'information et de confort de jeu" }
     Other = @{ t = 'Autres mods'; en = 'French translations for various other mods.'

@@ -3,12 +3,35 @@
   <packageId>dibolic.FrenchModsPack.Interface</packageId>
   <name>Traductions françaises - Interface</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods d'interface, d'information et de confort de jeu. Principaux mods : Pawn Editor Forked, Loading Progress, Modern Notifications, Some more jobs, Research Reinvented…
+  <description>Traductions françaises de mods d'interface, d'information et de confort de jeu. Principaux mods : [LFS] UI Rethemed - Inspector Tabs, [LFS] UI Rethemed - Work, [LFS] UI Rethemed - Assign, [LFS] UI Rethemed - Plants, [LFS] UI Rethemed - Colonist Portrait…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * [DR] Where's My Treasure
+* [LFS] UI Rethemed - Animals
+* [LFS] UI Rethemed - Architect
+* [LFS] UI Rethemed - Assign
+* [LFS] UI Rethemed - Colonist Card
+* [LFS] UI Rethemed - Colonist Portrait
+* [LFS] UI Rethemed - Core
+* [LFS] UI Rethemed - Factions
+* [LFS] UI Rethemed - History
+* [LFS] UI Rethemed - Ideology
+* [LFS] UI Rethemed - Info Card
+* [LFS] UI Rethemed - Inspector Tabs
+* [LFS] UI Rethemed - Loading Screen
+* [LFS] UI Rethemed - Main Bar
+* [LFS] UI Rethemed - Notifications
+* [LFS] UI Rethemed - Plants
+* [LFS] UI Rethemed - Psycasts
+* [LFS] UI Rethemed - Quests
+* [LFS] UI Rethemed - Relationships
+* [LFS] UI Rethemed - Research
+* [LFS] UI Rethemed - Saves
+* [LFS] UI Rethemed - Schedule
+* [LFS] UI Rethemed - Wildlife
+* [LFS] UI Rethemed - Work
 * [UR] Better Filter for Storage, Clothes and Food Restrictions
 * [UR] Mark Book Status
 * Apparel Policy Builder
@@ -103,6 +126,29 @@ Mods couverts :
   </supportedVersions>
   <loadAfter>
     <li>mjcg.wheresmytreasure</li>
+    <li>lazyfridaystudio.uirethemed.animals</li>
+    <li>lazyfridaystudio.uirethemed.architect</li>
+    <li>lazyfridaystudio.uirethemed.assign</li>
+    <li>lazyfridaystudio.uirethemed.colonistcard</li>
+    <li>lazyfridaystudio.uirethemed.colonistportrait</li>
+    <li>lazyfridaystudio.uirethemed.core</li>
+    <li>lazyfridaystudio.uirethemed.factions</li>
+    <li>lazyfridaystudio.uirethemed.history</li>
+    <li>lazyfridaystudio.uirethemed.ideology</li>
+    <li>lazyfridaystudio.uirethemed.infocard</li>
+    <li>lazyfridaystudio.uirethemed.inspectortabs</li>
+    <li>lazyfridaystudio.uirethemed.loadingscreen</li>
+    <li>lazyfridaystudio.uirethemed.mainbar</li>
+    <li>lazyfridaystudio.uirethemed.notifications</li>
+    <li>lazyfridaystudio.uirethemed.plants</li>
+    <li>lazyfridaystudio.uirethemed.psycasts</li>
+    <li>lazyfridaystudio.uirethemed.quests</li>
+    <li>lazyfridaystudio.uirethemed.relationships</li>
+    <li>lazyfridaystudio.uirethemed.research</li>
+    <li>lazyfridaystudio.uirethemed.saves</li>
+    <li>lazyfridaystudio.uirethemed.schedule</li>
+    <li>lazyfridaystudio.uirethemed.wildlife</li>
+    <li>lazyfridaystudio.uirethemed.work</li>
     <li>uranv.betterfilter</li>
     <li>uranv.markbookstatus</li>
     <li>skyl3lazer.apparelpolicybuilder</li>

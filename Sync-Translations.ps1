@@ -812,7 +812,10 @@ foreach ($fam in $families) {
                 if (-not $WhatIf -and (Test-Selected $pkg)) {
                     $dst = Join-Path $trDir "$(Get-Short $pkg)\Languages\French\Strings\$rel"
                     New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
-                    Copy-Item -LiteralPath $f.FullName -Destination $dst -Force
+                    # the comment is removed with the space before it: the game drops the text after // but keeps that space
+                    # (GenText.LinesFromString), which breaks names built by joining words ("Ragnar son", "Brise -Enclume")
+                    $clean = @([System.IO.File]::ReadAllLines($f.FullName) | ForEach-Object { if ($_.Trim() -like '//*') { $_ } else { ($_ -split '//', 2)[0].TrimEnd(" `t") } })
+                    [System.IO.File]::WriteAllLines($dst, [string[]]$clean, (New-Object System.Text.UTF8Encoding $true))
                 }
                 $txt++
             }

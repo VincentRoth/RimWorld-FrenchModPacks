@@ -50,8 +50,8 @@ Verdicts proposés : **bonne** (rien ou détails), **bonne, détails** (défauts
 | Readable Numbers | 34 | 100 % | bonne | **passable** | 7h0m4s/RimworldReadableNumbers | majuscules à l'anglaise (« Nombres Lisibles », « Paramètres Généraux ») ; « Décimal » employé comme nom (séparateur décimal) |
 | Disease Immunity Progress Tracker | 141 | 100 % | bonne | bonne, détails | Lornath/RimworldDiseaseImmunityProgressTracker | « infarctus » (officiel : attaque cardiaque) ; majuscules (« Accumulation Toxique », titre du mod) ; `%` sans espace |
 | Birth Quality Lifespan Fix | 6 | 100 % | bonne | bonne, détails | SaltGin/BirthQualityLifespanFix | noms de gènes non officiels : « Sans-âge » (jeunesse éternelle), « Instabilité Cellulaire Mineure » (légère instabilité cellulaire) ; « Lorsqu'activé » |
-| Achtung! | 124 | 100 % | bonne | bonne, détails | pardeike/Achtung2 | « risque de démence » pour *mental-break risk* (contresens, officiel : crise mentale) ; le reste est excellent |
-| Biosculpter Detox | 18 | 100 % | bonne | bonne, détails | Zei33/rimworld-biosculpter-detox | « manque » pour *withdrawal* (officiel : sevrage) |
+| Achtung! | 124 | 100 % | bonne | bonne, détails | pardeike/Achtung2 | « risque de démence » pour *mental-break risk* (**erreur de ce constat, 23/12/2026** : c'est le terme officiel de l'alerte, `BreakRiskMajor` « Risque de démence majeure » ; rien à corriger) ; le reste est excellent |
+| Biosculpter Detox | 18 | 100 % | bonne | bonne, détails | Zei33/rimworld-biosculpter-detox | « manque » pour *withdrawal* (officiel : sevrage) : gardé, plus clair ici (décision de l'utilisateur du 23/12/2026) |
 | Butter++ | 116 | 100 % | bonne | bonne, détails | — | *mechanites* rendu « mécanoïdes » (contresens) ; « prefix(es) » non traduit dans un message de journal |
 | HostageTaker | 151 | 97 % | bonne | bonne, détails | — | « Bonne volonté » pour *Goodwill* (officiel : relations) ; accords « (e) » |
 | Prisoners Can Betray | 360 | 97 % | bonne | bonne, détails | — | « creepjoiners » non traduit ; « Compétence Sociale » ; 7 textes non traduits (hediff traître) |

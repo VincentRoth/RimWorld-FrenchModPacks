@@ -9,8 +9,32 @@
     <li IfModActive="van.dacrypts">1.7/T/63f7c4</li>
     <!-- van.datools -->
     <li IfModActive="van.datools">1.7/T/be4c83</li>
+    <!-- neronix17.forgottenrealms -->
+    <li IfModActive="neronix17.forgottenrealms">1.7/T/dfa981</li>
     <!-- gerrymon.mco -->
     <li IfModActive="gerrymon.mco">1.7/T/d23254</li>
+    <!-- neronix17.outland.core -->
+    <li IfModActive="neronix17.outland.core">1.7/T/c73716</li>
+    <!-- neronix17.outland.eastbornempire -->
+    <li IfModActive="neronix17.outland.eastbornempire">1.7/T/aa1a48</li>
+    <!-- neronix17.outland.furnitureanddecor -->
+    <li IfModActive="neronix17.outland.furnitureanddecor">1.7/T/94ff33</li>
+    <!-- neronix17.outland.genetics -->
+    <li IfModActive="neronix17.outland.genetics">1.7/T/7d7541</li>
+    <!-- neronix17.outland.morefloors -->
+    <li IfModActive="neronix17.outland.morefloors">1.7/T/89124f</li>
+    <!-- neronix17.outland.motzcoalition -->
+    <li IfModActive="neronix17.outland.motzcoalition">1.7/T/687882</li>
+    <!-- neronix17.outland.redburnpact -->
+    <li IfModActive="neronix17.outland.redburnpact">1.7/T/b467a4</li>
+    <!-- neronix17.outland.terrain -->
+    <li IfModActive="neronix17.outland.terrain">1.7/T/795698</li>
+    <!-- neronix17.outland.toxicforest -->
+    <li IfModActive="neronix17.outland.toxicforest">1.7/T/d707c5</li>
+    <!-- neronix17.outland.vathunnobles -->
+    <li IfModActive="neronix17.outland.vathunnobles">1.7/T/76af08</li>
+    <!-- commun neronix17.outland.core + neronix17.outland.redburnpact -->
+    <li IfModActive="neronix17.outland.core,neronix17.outland.redburnpact">1.7/T/27aa42</li>
     <!-- vanillaexpanded.vpersonaweaponse avec lyn.magicalconversionstaff -->
     <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6e18e4</li>
     <!-- van.beasts sans dankpyon.medieval.overhaul -->
@@ -19,5 +43,7 @@
     <li IfModActive="trickity.conversion.staff" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/c31837</li>
     <!-- van.beasts avec dankpyon.medieval.overhaul -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="van.beasts">1.7/T/e654c8</li>
+    <!-- neronix17.outland.core sans neronix17.outland.redburnpact -->
+    <li IfModActive="neronix17.outland.core" IfModNotActive="neronix17.outland.redburnpact">1.7/T/f55ddd</li>
   </v1.7>
 </loadFolders>
