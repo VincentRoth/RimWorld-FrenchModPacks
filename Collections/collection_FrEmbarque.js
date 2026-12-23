@@ -1,4 +1,4 @@
-// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 106 mods attendus, generes le 2026-12-22.
+// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 109 mods attendus, generes le 2026-12-23.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -21,6 +21,7 @@
   ["2470434195", "Bad Leather Category"],
   ["2470221991", "Bad Meat Category"],
   ["2195986094", "Best Mix (Continued)"],
+  ["3006899215", "Better Beggars (Continued)"],
   ["3540117812", "Biosculpter Detox"],
   ["3654799710", "Birth Quality Lifespan Fix"],
   ["2359846788", "BoomMod Expanded"],
@@ -58,6 +59,7 @@
   ["3798782281", "Local Mineral Scanner"],
   ["2800857642", "Map Preview"],
   ["2153065191", "MedPod"],
+  ["2786832432", "More Thrumbos (Continued)"],
   ["3757516418", "Most Skilled Bill Restriction"],
   ["3235960401", "Move Interaction Cell"],
   ["2909126210", "New Game Plus"],
@@ -85,6 +87,7 @@
   ["2040207011", "Remove All Bodyparts (Continued)"],
   ["3817820660", "RimMarket"],
   ["2280318231", "Roads of the Rim (Continued)"],
+  ["2846919540", "Royal Thrumbos (Continued)"],
   ["3814428597", "Shipcracker Warcasket"],
   ["3218690663", "Show Mod Updates"],
   ["3338920230", "Show Possible Materials"],

@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 27 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 30 mods attendus, generes le 2026-12-23.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3532501549", "[TW1.6]幻彩林地 Rainbow forest"],
   ["3615947527", "Anima Wood - Pale Retexture"],
   ["2923819601", "Anima Wood (Continued)"],
   ["3821183602", "Animal Tab — Unofficial Update"],
@@ -14,6 +15,7 @@
   ["3400548142", "Fabled Cervidae"],
   ["3674332861", "Giddy-Up 2 - Continued"],
   ["3820121803", "Giddy-Up 2: Take Flight"],
+  ["3607066070", "Gulden Biome (Continued)"],
   ["3551839891", "Infestations Spawn in Darkness (Continued)"],
   ["3610547241", "LandingZone"],
   ["3037074487", "Linked Planters"],
@@ -22,14 +24,15 @@
   ["3497911030", "Meatleaf"],
   ["2558978295", "More filters for animals\u0027 pen"],
   ["3453878341", "More Milkable and Shearable Animals"],
+  ["2849164933", "More Thrumbos (Retextured)"],
   ["3685058533", "Nice Plants Menu"],
   ["2985460903", "Outland - Toxic Forest"],
   ["2260097569", "ReGrowth 2"],
   ["2981924439", "ReGrowth: Boiling"],
-  ["2846919540", "Royal Thrumbos (Continued)"],
   ["3528503211", "Scattered Stones 1.7"],
   ["3791374402", "Truly Anything in Hydroponics"],
-  ["3534169351", "Use Bedrolls - Continued"]
+  ["3534169351", "Use Bedrolls - Continued"],
+  ["3726763999", "新スランボ! (New Thrumbos!)"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {
     console.error('Ouvrir la page « Modifier la collection » (managecollection) en tant que proprietaire.');

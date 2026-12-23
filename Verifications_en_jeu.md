@@ -68,6 +68,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Méchas DMS nommés en minuscule dans les fiches (« arquebusier », « noctule ») (Aoba, textes 1.7, 06/12).
 - [ ] Descriptions sur deux paragraphes de Wall-mounted Turrets ; couleurs `<color>` des descriptions de sacs de Spacer Pack 2 ; lignes « Équipage / Carburant » colorées des descriptions RimThunder (UH-60, CH-53E, C-130) (Équipement 28/11, glossaire 07/12).
 - [ ] Outland - Toxic Forest : noms et pluriels des animaux (« oiseaux-chevaux », « écureuils-renards »), plantes « toxi… », plats détox (Biomes, 27/11).
+- [ ] New Thrumbos! : écran du scénario « En compagnie du thrumbo... » (résumé avec la ligne « un thrumbo spécial au hasard, comme animal de compagnie », que le mod n'écrit qu'en japonais ; introduction en français seul) ; pluriel « thrumbos auroraux » (Biomes, 23/12).
 - [ ] Hacking Expansion : statistiques de la cybercapsule (Équipement, 28/11) ; Celsius : stat « seuil d'inflammation » (raccourci) (Interface, 28/11).
 - [ ] Véhicules : « boîte de transmission » dans les composants des véhicules DMS (cohérence 08/12) ; VVE Secondary Weapons : arbre d'améliorations d'un véhicule (contrôles du 02-03/12), trois descriptions de mitrailleuses latérales sans la citation de chanson (Véhicules, 28/11).
 

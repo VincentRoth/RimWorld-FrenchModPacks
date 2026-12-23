@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 65 mods attendus, generes le 2026-12-22.
+// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 64 mods attendus, generes le 2026-12-23.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -9,7 +9,6 @@
   ["3740644329", "Ainoa Aimee Storyteller"],
   ["3839002013", "Auto Resource Permit"],
   ["3805596706", "AutoFactionRoads"],
-  ["3006899215", "Better Beggars (Continued)"],
   ["3684587591", "Better Traders Guild"],
   ["2784149999", "Call A Trader"],
   ["2557139479", "Call For Intel"],

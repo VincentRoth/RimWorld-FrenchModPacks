@@ -3,11 +3,12 @@
   <packageId>dibolic.FrenchModsPack.Biomes</packageId>
   <name>Traductions françaises - Biomes, plantes et animaux</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : ReGrowth 2, LandingZone, Fabled Cervidae, Outland - Toxic Forest, Biomes! Fossils…
+  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : ReGrowth 2, LandingZone, More Thrumbos (Retextured), Gulden Biome (Continued), 新スランボ! (New Thrumbos!)…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
+* [TW1.6]幻彩林地 Rainbow forest
 * Anima Wood - Pale Retexture
 * Anima Wood (Continued)
 * Animal Tab — Unofficial Update
@@ -19,6 +20,7 @@ Mods couverts :
 * Fabled Cervidae
 * Giddy-Up 2 - Continued
 * Giddy-Up 2: Take Flight
+* Gulden Biome (Continued)
 * Infestations Spawn in Darkness (Continued)
 * LandingZone
 * Linked Planters
@@ -27,18 +29,20 @@ Mods couverts :
 * Meatleaf
 * More filters for animals' pen
 * More Milkable and Shearable Animals
+* More Thrumbos (Retextured)
 * Nice Plants Menu
 * Outland - Toxic Forest
 * ReGrowth 2
 * ReGrowth: Boiling
-* Royal Thrumbos (Continued)
 * Scattered Stones 1.7
 * Truly Anything in Hydroponics
-* Use Bedrolls - Continued</description>
+* Use Bedrolls - Continued
+* 新スランボ! (New Thrumbos!)</description>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
   <loadAfter>
+    <li>tw.tangsbiome.rainbowforest</li>
     <li>gorthor.animawoodpaleretexture</li>
     <li>zal.animawood</li>
     <li>fluffy.animaltab</li>
@@ -50,6 +54,7 @@ Mods couverts :
     <li>scurvyez.fabledcervidae</li>
     <li>memegoddess.giddyup</li>
     <li>phonicmas.giddyup.takeflight</li>
+    <li>pphhyy.guldennew</li>
     <li>koth.infestationsspawnindarkness</li>
     <li>wcb.landingzone</li>
     <li>rswallen.linkedplanters</li>
@@ -58,22 +63,26 @@ Mods couverts :
     <li>argon.meatleaf</li>
     <li>arl85.animalsagefilter</li>
     <li>koberiddle.milkandwoolpatches</li>
+    <li>maximilian.morethrumbos</li>
     <li>andromeda.niceplantsmenu</li>
     <li>neronix17.outland.toxicforest</li>
     <li>regrowth.botr.core</li>
     <li>regrowth.botr.boilingforest</li>
-    <li>mlie.royalthrumbos</li>
     <li>owlchemist.scatteredstones</li>
     <li>ceramic.trulyanythinginhydroponics</li>
     <li>memegoddess.usebedrolls</li>
+    <li>beckesteamid.newthrumbo</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
     <li>emiltx21.outtoxicforestfr</li>
     <li>joedox.andromeda.niceplantsmenu.fr</li>
+    <li>joedox.beckesteamid.newthrumbo.fr</li>
     <li>joedox.biomesteam.biomescore.fr</li>
     <li>joedox.jamaicancastle.rf.fertilefields.fr</li>
     <li>joedox.owlchemistmegapack.fr</li>
+    <li>joedox.pphhyy.guldennew.fr</li>
     <li>joedox.regrowth.botr.core.fr</li>
+    <li>joedox.tw.tangsbiome.rainbowforest.fr</li>
     <li>qux.traductions</li>
   </loadAfter>
 </ModMetaData>
