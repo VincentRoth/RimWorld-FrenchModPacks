@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) » (FrenchPack_Aoba) : 51 mods attendus, generes le 2026-12-23.
+// Collection Steam « Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) » (FrenchPack_Aoba) : 52 objets attendus, dont le pack de la famille, generes le 2026-12-23.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3861826919", "Traductions françaises - AOBA (Dead Man\u0027s Switch, Cinders, Exosuit, Fortifications)"],
   ["3672072385", "Adds DMS MobileDragoon Techprints to AncientCorps Cargo Containers - 给失能机关古代军团遗迹添加龙骑兵图纸"],
   ["3382499324", "Amorphous style pack"],
   ["3313313985", "Ancient amorphous threat"],

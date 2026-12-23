@@ -5,7 +5,8 @@
 .DESCRIPTION
     Lit Families.json, WorkshopIds.json et l'avancement (Status-Translations.ps1, lecture seule de out\).
     Retient les mods de la famille traduits a plus de -Threshold % (un mod sans texte a traduire est retenu,
-    signale « rien a traduire »), moins ceux de -Exclude. Ecrit Collections\collection_<Famille>.js : script a coller
+    signale « rien a traduire »), moins ceux de -Exclude. Y ajoute le pack de la famille s'il est publie
+    (About\PublishedFileId.txt). Ecrit Collections\collection_<Famille>.js : script a coller
     dans la console de la page « Modifier la collection » (sharedfiles/managecollection/?id=...), connecte en
     proprietaire. Aucune ecriture ailleurs que dans Collections\ ; aucune requete reseau depuis ce script.
 
@@ -155,13 +156,22 @@ foreach ($m in $fam[0].mods) {
 }
 # Un meme ID peut couvrir deux packageId (ex. variante 1.7) : une seule entree.
 $keep = @($keep | Group-Object id | ForEach-Object { $_.Group[0] } | Sort-Object name)
+# Le pack de la famille fait partie de sa collection une fois publie (demande de l'utilisateur du 23/12/2026) : Steam affiche
+# alors le lien entre les deux, et le script ne le propose plus au retrait. ID : About\PublishedFileId.txt, rapporte par Deploy-Mod.ps1.
+$packId = ''
+if (-not $Registry) {
+    $pubFile = Join-Path $root "$folder\About\PublishedFileId.txt"
+    if (Test-Path $pubFile) { $packId = (Get-Content $pubFile -Raw).Trim() }
+    if ($packId -match '^\d+$') { $keep = @([pscustomobject]@{ id = $packId; name = $fam[0].name; pct = 100.0; note = '' }) + @($keep | Where-Object { $_.id -ne $packId }) } else { $packId = '' }
+}
+$packTxt = if ($packId) { ', dont le pack de la famille' } else { '' }
 
 $expected = ($keep | ForEach-Object {
     '  [' + (ConvertTo-Json $_.id) + ', ' + (ConvertTo-Json $_.name -Compress) + ']'
 }) -join ",`n"
 
 $js = @"
-// Collection Steam « $($fam[0].name) » ($folder) : $($keep.Count) mods attendus, generes le $(Get-Date -Format 'yyyy-MM-dd').
+// Collection Steam « $($fam[0].name) » ($folder) : $($keep.Count) objets attendus$packTxt, generes le $(Get-Date -Format 'yyyy-MM-dd').
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -229,7 +239,8 @@ $outDir = Join-Path $root 'Collections'
 New-Item -ItemType Directory -Force $outDir | Out-Null
 $out = Join-Path $outDir "collection_$short.js"
 [IO.File]::WriteAllText($out, $js, (New-Object Text.UTF8Encoding($false)))
-Write-Host "Ecrit : $out ($($keep.Count) mods)"
+Write-Host "Ecrit : $out ($($keep.Count) objets$packTxt)"
+if (-not $Registry -and -not $packId) { Write-Host "Pack pas encore publie ($folder\About\PublishedFileId.txt absent) : a relancer apres sa publication pour l'ajouter a la collection." }
 if ($fallback.Count) { Write-Host 'Repli de version :'; $fallback | ForEach-Object { Write-Host "  ! $_" } }
 if ($skipped.Count) { Write-Host 'Ecartes :'; $skipped | ForEach-Object { Write-Host "  - $_" } }
 if ($regNotes.Count) { Write-Host 'Registre, lignes non retenues :'; $regNotes | ForEach-Object { Write-Host "  - $_" } }
