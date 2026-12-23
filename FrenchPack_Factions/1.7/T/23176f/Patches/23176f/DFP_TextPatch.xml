@@ -4,6 +4,6 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/WeaponTraitDef[defName="GoldInlay"]//traitAdjectives/li[normalize-space(.)="gilded"]</xpath>
-    <value><li>orné d'or</li></value>
+    <value><li>à dorures</li></value>
   </Operation>
 </Patch>
