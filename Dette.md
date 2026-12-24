@@ -14,7 +14,8 @@ Plan :
 
 ## 1. À reprendre
 
-Aucun écart ouvert : le relevé complet d'`Audit-Dette.ps1` du 08/12/2026 ne remonte rien (règles : `README.md`, « Relevé de la dette »). Y ajouter tout nouvel écart découvert sur l'existant après un changement de règle.
+Le relevé complet d'`Audit-Dette.ps1` du 08/12/2026 ne remontait rien (règles : `README.md`, « Relevé de la dette »). Y ajouter tout nouvel écart découvert sur l'existant après un changement de règle.
+- **Relevé complet du 24/12/2026** : trié le même jour (`Dette_historique.md`), rien d'ouvert dans le pack. Les écarts des mods hors du pack (environ 960) ne sont plus relevés par défaut (`-HorsPack`).
 - **Majuscule après « : » dans les textes générés** (décidé le 09/12/2026 : lot cas par cas) : 236 règles (Alpha Memes 50, Ship HoloAI 35, Romance on the Rim 34, Ancient… 18, Worksites 15, Better Beggars 13…) où le jeu met une majuscule après `:` (`Conventions.md` §7). Faire un constat qui propose pour chaque règle « ; », une virgule, « car », un point, ou la garde (titre), à valider avant d'appliquer ; ajouter la détection à `Audit-Dette.ps1`. Alpha Books déjà corrigé.
 
 ## 2. Décisions en attente

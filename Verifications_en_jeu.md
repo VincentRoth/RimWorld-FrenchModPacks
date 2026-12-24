@@ -78,6 +78,8 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Hacking Expansion : statistiques de la cybercapsule (Équipement, 28/11) ; Celsius : stat « seuil d'inflammation » (raccourci) (Interface, 28/11).
 - [ ] Véhicules : « boîte de transmission » dans les composants des véhicules DMS (cohérence 08/12) ; VVE Secondary Weapons : arbre d'améliorations d'un véhicule (contrôles du 02-03/12), trois descriptions de mitrailleuses latérales sans la citation de chanson (Véhicules, 28/11).
 
+- [ ] Mâles et femelles adultes de mods : la femelle doit porter son nom (« jument » pour un cheval nordique ou de Divine Order, « brebis argentée » de Biomes!, « biche auravine »), le mâle le sien (« taureau ravelder », « mégacoq ») (24/12).
+
 ## 7. Boutons, gizmos et infobulles
 
 - [x] WVC Work Modes : bouton « travail des mécas » (18 caractères) dans la barre du bas (audit, 08/12).

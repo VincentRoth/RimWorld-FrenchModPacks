@@ -17,7 +17,8 @@
       - Article des opérations (08/12/2026) : recette « installer / retirer » à l'article défini
         (officiel : « Installe un bras bionique. », « Retire une glande d'armure. ») ;
       - Accord au genre du colon : participe après un symbole de colon, sans {X_gender ? ...} ;
-      - Formes des PawnKind : pluriel identique au singulier, féminin identique au masculin ;
+      - Formes des PawnKind : pluriel identique au singulier, féminin identique au masculin, singulier écrit au
+        pluriel, forme de stade (lifeStages) qui masque le mâle ou la femelle de l'espèce ;
       - Scénarios (07/12/2026) : nom (label, scenario.name) en minuscule ; scenario.name différent de label au même anglais ;
       - Termes lus dans l'anglais (commentaire « EN: ») : « void » traduit « vide » (officiel Anomaly : néant ;
         le vide spatial reste « vide » : anglais qui parle de l'espace et symboles de gènes ignorés) ; « ancient » traduit « antique » (« ancien » ; Antiquité,
@@ -53,6 +54,10 @@
     Ajoute les cas relevés à Dette_gardes.csv avec la décision -KeptReason. À n'utiliser qu'après avoir
     relu tous les cas du relevé et corrigé les vrais écarts.
 
+.PARAMETER HorsPack
+    Relève aussi les mods de out absents de Families.json (mods rendus à leur auteur par PR, exclus, réservés).
+    Sans lui, un relevé complet ne lit que les mods du pack ; un mod nommé dans -Only est toujours lu.
+
 .EXAMPLE
     .\Audit-Dette.ps1
     .\Audit-Dette.ps1 -Only 'telardo.romanceontherim,Aoba'
@@ -65,7 +70,8 @@ param(
     [switch]$IncludeKept,
     [switch]$AddToKept,
     [string]$KeptReason = 'gardé après relecture',
-    [switch]$PruneKept
+    [switch]$PruneKept,
+    [switch]$HorsPack
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -326,13 +332,27 @@ function Get-MojibakeDetail([string]$text) {
     } catch { return "UTF-8 lu en Windows-1252 : « $shown »" }
 }
 
+# ---------- 24/12/2026: checks drawn from the Biomes! batch and the pull requests to the official translation
+# elision: "manuel de animaux", "Le élévateur". Lower-case words only (names: the game or the sentence decides), h excluded (aspirated)
+$elisionRx = '(?<![\w''-])(?:[Dd]e|[Ll]e|[Ll]a|[Nn]e|[Qq]ue|[Ss]e|[Jj]e|[Mm]e|[Jj]usque|[Ll]orsque|[Pp]uisque) (?!onz|oui\b|ouistiti|uhlan|ululement|un\b|une\b|ou\b|unième|yaourt|yacht)[aàâeéèêëiîïoôuùûœæ][\w'']'
+# doubled word: "Un un lit"
+$doubledRx = '(?i)(?<![\w''-])(de|la|le|les|des|un|une|du|et|à|en|dans|pour|sur|est|que|qui|au|par|avec) \1(?![\w''-])'
+# feminine body part or vehicle part followed by the masculine "droit": "nageoire droit"
+$sideRx = '(?<![\w-])(?:patte|jambe|griffe|nageoire|aile|oreille|main|corne|épaule|antenne|pince|défense|hanche|joue|narine|mandibule|roue|tourelle|porte|clavicule|épine|faux|serre|cuisse|côte|orbite)(?: (?:avant|arrière|médiane|centrale|latérale|supérieure|inférieure|antérieure|postérieure))* droit(?!\w)'
+# unique weapon adjectives: the gender of the noun is unknown (Conventions §1), gender-marked single words only
+$traitAdjRx = '^[\w-]*(?:ant|ante|ent|ente|eux|euse|if|ive|al|ale|el|elle|é|ée|eur|euse|ais|aise|ois|oise|ard|arde|it|ite|in|ine|u|[^qg]ue|on|onne|er|ière|et|ette|ert|erte|ort|orte|ond|onde|and|ande)$'
+$traitAdjOk = '^(?:tranquille|sale|illicite|porte-bonheur|granite|graphite|émérite|insolite|marine|solite|élite|satellite)$'
+# article written before a symbol whose gender the rule cannot know ("du [weapon_type]"): symbol neither defined in the file nor gendered by its name
+$fixedArtRx = '(?<![\w''])(?:[Ll]e|[Ll]a|[Dd]u|[Aa]u|[Uu]ne?|[Cc]et?|[Cc]ette) \[(\w*(?:_label|_noun|_type|Label|LabelSingle|Name|_name|_kind))\]'
+
 # ---------- scan
 $mods = Get-ChildItem $OutRoot -Directory | Where-Object { Test-Path (Join-Path $_.FullName 'Languages\French') }
-$nMods = 0; $nEntries = 0
+$nMods = 0; $nEntries = 0; $nSkipped = 0
 foreach ($md in $mods) {
     $mod = $md.Name.ToLowerInvariant()
     $fam = $familyOf[$mod]
     if ($onlyList.Count -and -not ($onlyMods[$mod] -or ($fam -and $onlyFams[$fam]))) { continue }
+    if (-not $onlyList.Count -and -not $fam -and -not $HorsPack) { $nSkipped++; continue }
     $nMods++
     $isAoba = $familyOf[$mod] -eq 'FrenchPack_Aoba'
     # base, then the conditional variants of the mod (Variantes\<X>\Languages\French)
@@ -373,6 +393,22 @@ foreach ($md in $mods) {
             if ($v -cmatch '(?:^|[\s(«])[Ss]''[\[{][A-Za-z]+_pronoun') { Add-Finding 'Syntaxe' 'S''[X_pronoun] (donne « S''elle »)' $mod $type $rel $k $v }
             if ($v -cmatch '[\[{][A-Za-z]+_objective[\]}] (?:a|ai|as|avait|ont) ') { Add-Finding 'Syntaxe' '[X_objective] devant l''auxiliaire (« la a »)' $mod $type $rel $k $v }
             if ($v -cmatch '\bTODO\b') { Add-Finding 'Syntaxe' 'TODO dans un texte' $mod $type $rel $k $v }
+            # 24/12/2026: elision, doubled word, side, unique weapon adjective, article before a symbol
+            if ($v -cmatch $elisionRx) { Add-Finding 'Élision' ("« " + $Matches[0] + '… »') $mod $type $rel $k $v }
+            if ($v -match $doubledRx) { Add-Finding 'Mot doublé' ("« " + $Matches[0] + ' »') $mod $type $rel $k $v }
+            if ($v -match $sideRx) { Add-Finding 'Accord de côté' ("« " + $Matches[0] + ' » (droite)') $mod $type $rel $k $v }
+            if ($k -match '\.traitAdjectives[.\[]' -and $v -match $traitAdjRx -and $v -notmatch $traitAdjOk) { Add-Finding 'Adjectifs d''armes uniques' 'accordé : le genre de l''arme est inconnu (« à … », « de … » ou épicène)' $mod $type $rel $k $v }
+            if ($k -match 'rules(?:Strings|Raw)' -and $v -cmatch $fixedArtRx) {
+                $sym = $Matches[1]
+                if ($txt -notmatch ('<li>' + $sym + '(?:\(|-)')) { Add-Finding 'Article devant un symbole' "article fixe devant [$sym], de genre inconnu" $mod $type $rel $k $v }
+            }
+            # 24/12/2026: text cut while filling a sheet (tab inside the English): ends with a line break the English does not have,
+            # or less than 45 % of a long English text
+            $en0 = $enOf[$k]
+            if ($en0 -and $en0 -notmatch '^\s*<li>|^\(clé ajoutée' -and $k -notmatch '\[\d+\]$') {
+                if ($v -match '(?:\\n|\s)$' -and $en0 -notmatch '(?:\\n|\s)$') { Add-Finding 'Texte coupé' 'finit par un retour à la ligne, pas l''anglais' $mod $type $rel $k $v }
+                elseif ($en0.Length -gt 80 -and $v.Length -lt 0.45 * $en0.Length) { Add-Finding 'Texte coupé' "$($v.Length) caractères pour $($en0.Length) en anglais" $mod $type $rel $k $v }
+            }
             # terms
             foreach ($tr in $termRules) {
                 if ($v -match $tr.r) { if ($mecaOk[$mod] -and $tr.n -like 'méca *') { continue }; if ($tr.n -eq 'tiret long') { Add-Finding 'Tiret long' $tr.n $mod $type $rel $k $v } else { Add-Finding 'Termes' $tr.n $mod $type $rel $k $v } }
@@ -489,6 +525,20 @@ foreach ($md in $mods) {
                     }
                 }
                 if ($vals["$b.labelFemale"] -eq $lab) { Add-Finding 'Formes des PawnKind' 'féminin identique au masculin' $mod $type $rel "$b.labelFemale" $lab }
+                # 24/12/2026: singular gendered form left in the plural ("thons"), and life stage forms: for an animal the game reads
+                # lifeStages.N.labelMale/labelFemale before the kind's own form (GenLabel.BestKindLabel), so a copied stage label hides it
+                foreach ($g in 'Male', 'Female') {
+                    $form = $vals["$b.label$g"]
+                    if ($form -and $form -ne $lab -and $form -eq $vals["$b.labelPlural"]) { Add-Finding 'Formes des PawnKind' 'singulier écrit au pluriel' $mod $type $rel "$b.label$g" $form }
+                    if ($b -notmatch '^(.*)\.lifeStages\.[^.]+$') { continue }
+                    $kind = $Matches[1]
+                    foreach ($p in '', 'Plural') {
+                        $st = $vals["$b.label$g$p"]; $kf = $vals["$kind.label$g$p"]
+                        if ($st -and $kf -and $st -ne $kf -and $lab -eq $vals["$kind.label"] -and $st -eq $vals["$b.label$p"]) {
+                            Add-Finding 'Formes des PawnKind' "forme de stade qui masque « $kf »" $mod $type $rel "$b.label$g$p" $st
+                        }
+                    }
+                }
             }
         }
     }
@@ -535,9 +585,10 @@ $dir = Split-Path $Csv -Parent
 if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir | Out-Null }
 $findings | Export-Csv $Csv -Delimiter ';' -Encoding UTF8 -NoTypeInformation
 Write-Host ("Mods relevés : {0}, entrées traduites lues : {1}" -f $nMods, $nEntries)
+if ($nSkipped) { "Mods hors du pack non relevés : $nSkipped (-HorsPack pour les lire)" }
 Write-Host ("Cas gardés (Dette_gardes.csv) ignorés : {0}" -f $keptCount)
 if ($unscoped.Count) { Write-Host ("Glossaire : mods de la colonne « mods » introuvables dans Families.json (lignes non contrôlées) : {0}" -f (($unscoped.Keys | Sort-Object) -join ', ')) }
-if (-not $onlyList.Count) { $unused = @($kept.Keys | Where-Object { -not $keptSeen[$_] }).Count; if ($unused) { Write-Host ("Entrées de Dette_gardes.csv plus relevées (texte corrigé ou règle changée, à retirer) : {0}" -f $unused) } }
+if (-not $onlyList.Count -and $HorsPack) { $unused = @($kept.Keys | Where-Object { -not $keptSeen[$_] }).Count; if ($unused) { Write-Host ("Entrées de Dette_gardes.csv plus relevées (texte corrigé ou règle changée, à retirer) : {0}" -f $unused) } }
 if ($findings.Count -eq 0) { Write-Host 'Aucun écart relevé.' }
 else {
     $findings | Group-Object point, detail | Sort-Object Count -Descending |
@@ -545,7 +596,8 @@ else {
     Write-Host "Détail : $Csv"
 }
 
-if ($PruneKept) {
+if ($PruneKept -and -not $HorsPack) { Write-Warning '-PruneKept ignoré sans -HorsPack (les cas gardés des mods hors du pack seraient retirés).' }
+elseif ($PruneKept) {
     if ($onlyList.Count) { Write-Warning '-PruneKept ignoré avec -Only (il faut un relevé complet).' }
     else {
         # keep the raw lines (no BOM, minimal quoting, CRLF) so the diff only shows the removed rows
