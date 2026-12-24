@@ -101,6 +101,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 
 ## 9. Idéologie et rituels
 
+- [ ] Descriptions d’idéologies avec les mèmes de VME Memes et Alpha Memes, dans une idéologie nouvelle (les descriptions enregistrées ne changent pas) : « [lieu], [résumé], », « un grand monument, X, », fondatrice sans accord au masculin (24/12).
 - [ ] Rôles générés dans l'ordre français (Genomist : « [secondPart] [firstPart] », « Moissonneur de gènes ») ; rôles d'idéologie de Space Services (Idéologie 28/11, Odyssey 29/11).
 - [ ] VVE : mèmes (récits au passé simple, `memeAdjective_Fem`), préceptes et pensées (« rage au volant », « aérophilie », « appel de la mer »), niveaux au masculin (Véhicules, 28/11).
 - [ ] Styles en minuscules (« astronomie », « nautien », « érotique ») ; style « Abri ancien » de VTE Variations ; tatouages en minuscules (Idéologie 28/11, ancient 07/12, Colons 27/11).
