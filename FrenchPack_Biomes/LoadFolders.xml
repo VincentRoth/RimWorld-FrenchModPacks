@@ -9,8 +9,26 @@
     <li IfModActive="fluffy.animaltab">1.7/T/363492</li>
     <!-- kopp.biomecompatibilityproject -->
     <li IfModActive="kopp.biomecompatibilityproject">1.7/T/aa01e7</li>
+    <!-- m00nl1ght.geologicallandforms.biometransitions -->
+    <li IfModActive="m00nl1ght.geologicallandforms.biometransitions">1.7/T/2ee491</li>
+    <!-- biomesteam.biomesbees -->
+    <li IfModActive="biomesteam.biomesbees">1.7/T/619097</li>
+    <!-- biomesteam.biomescaverns -->
+    <li IfModActive="biomesteam.biomescaverns">1.7/T/765617</li>
+    <!-- danzinagri.biomescaverns.medievaloverhaulpatch -->
+    <li IfModActive="danzinagri.biomescaverns.medievaloverhaulpatch">1.7/T/623fdd</li>
+    <!-- biomesteam.biomescore -->
+    <li IfModActive="biomesteam.biomescore">1.7/T/66e07b</li>
     <!-- biomesteam.biomesfossils -->
     <li IfModActive="biomesteam.biomesfossils">1.7/T/ab19bc</li>
+    <!-- biomesteam.biomesislands -->
+    <li IfModActive="biomesteam.biomesislands">1.7/T/9d4142</li>
+    <!-- biomesteam.oasis -->
+    <li IfModActive="biomesteam.oasis">1.7/T/8c9113</li>
+    <!-- biomesteam.biomespollutedlands -->
+    <li IfModActive="biomesteam.biomespollutedlands">1.7/T/5455fc</li>
+    <!-- biomesteam.biomesprehistoric -->
+    <li IfModActive="biomesteam.biomesprehistoric">1.7/T/736c93</li>
     <!-- kopp.caravanitemselectionenhanced -->
     <li IfModActive="kopp.caravanitemselectionenhanced">1.7/T/19e960</li>
     <!-- kearril.choosewheretoland -->
@@ -19,6 +37,8 @@
     <li IfModActive="sk.dontleaveit">1.7/T/16f2cf</li>
     <!-- scurvyez.fabledcervidae -->
     <li IfModActive="scurvyez.fabledcervidae">1.7/T/bfbf9e</li>
+    <!-- m00nl1ght.geologicallandforms -->
+    <li IfModActive="m00nl1ght.geologicallandforms">1.7/T/235373</li>
     <!-- memegoddess.giddyup -->
     <li IfModActive="memegoddess.giddyup">1.7/T/1a3323</li>
     <!-- phonicmas.giddyup.takeflight -->
@@ -57,16 +77,22 @@
     <li IfModActive="memegoddess.usebedrolls">1.7/T/c565f6</li>
     <!-- beckesteamid.newthrumbo -->
     <li IfModActive="beckesteamid.newthrumbo">1.7/T/8cdc8f</li>
+    <!-- biomesteam.biomesislands avec vanillaexpanded.vfearchitect -->
+    <li IfModActive="vanillaexpanded.vfearchitect" IfModActiveAll="biomesteam.biomesislands">1.7/T/06a696</li>
     <!-- biomesteam.biomesfossils avec ferny.progressionhospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModActiveAll="ferny.progressionhospitality">1.7/T/08bdcd</li>
     <!-- zal.animawood avec gorthor.animawoodpaleretexture -->
     <li IfModActive="zal.animawood" IfModActiveAll="gorthor.animawoodpaleretexture">1.7/T/09747a</li>
+    <!-- commun biomesteam.biomesbees + biomesteam.biomescore -->
+    <li IfModActive="biomesteam.biomesbees,biomesteam.biomescore">1.7/T/3cf25f</li>
     <!-- biomesteam.biomesfossils sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/445301</li>
     <!-- zal.animawood sans gorthor.animawoodpaleretexture -->
     <li IfModActive="zal.animawood" IfModNotActive="gorthor.animawoodpaleretexture">1.7/T/74f615</li>
     <!-- biomesteam.biomesfossils sans cruesoe.progressionlesshospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModNotActive="cruesoe.progressionlesshospitality">1.7/T/86f7c5</li>
+    <!-- commun biomesteam.biomescaverns + biomesteam.biomespollutedlands + biomesteam.geneticsmushkin -->
+    <li IfModActive="biomesteam.biomescaverns,biomesteam.biomespollutedlands,biomesteam.geneticsmushkin">1.7/T/b45161</li>
     <!-- pphhyy.guldennew avec ferny.progressionfurniture -->
     <li IfModActive="pphhyy.guldennew" IfModActiveAll="ferny.progressionfurniture">1.7/T/bd59d2</li>
     <!-- biomesteam.biomesfossils avec cruesoe.progressionlesshospitality -->

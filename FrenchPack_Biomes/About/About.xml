@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Biomes</packageId>
   <name>Traductions françaises - Biomes, plantes et animaux</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : ReGrowth 2, LandingZone, More Thrumbos (Retextured), Gulden Biome (Continued), 新スランボ! (New Thrumbos!)…
+  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : Biomes! Prehistoric, Biomes! Caverns, Biomes! Islands, Biomes! Polluted Lands, ReGrowth 2…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -13,11 +13,21 @@ Mods couverts :
 * Anima Wood (Continued)
 * Animal Tab — Unofficial Update
 * Biome Compatibility Project
+* Biome Transitions
+* Biomes! Bees
+* Biomes! Caverns
+* Biomes! Caverns - Medieval Overhaul Patch
+* Biomes! Core
 * Biomes! Fossils
+* Biomes! Islands
+* Biomes! Oasis
+* Biomes! Polluted Lands
+* Biomes! Prehistoric
 * Caravan Item Selection Enhanced
 * Choose Where To Land
 * Dont Leave it Behind
 * Fabled Cervidae
+* Geological Landforms
 * Giddy-Up 2 - Continued
 * Giddy-Up 2: Take Flight
 * Gulden Biome (Continued)
@@ -46,11 +56,21 @@ Mods couverts :
     <li>zal.animawood</li>
     <li>fluffy.animaltab</li>
     <li>kopp.biomecompatibilityproject</li>
+    <li>m00nl1ght.geologicallandforms.biometransitions</li>
+    <li>biomesteam.biomesbees</li>
+    <li>biomesteam.biomescaverns</li>
+    <li>danzinagri.biomescaverns.medievaloverhaulpatch</li>
+    <li>biomesteam.biomescore</li>
     <li>biomesteam.biomesfossils</li>
+    <li>biomesteam.biomesislands</li>
+    <li>biomesteam.oasis</li>
+    <li>biomesteam.biomespollutedlands</li>
+    <li>biomesteam.biomesprehistoric</li>
     <li>kopp.caravanitemselectionenhanced</li>
     <li>kearril.choosewheretoland</li>
     <li>sk.dontleaveit</li>
     <li>scurvyez.fabledcervidae</li>
+    <li>m00nl1ght.geologicallandforms</li>
     <li>memegoddess.giddyup</li>
     <li>phonicmas.giddyup.takeflight</li>
     <li>pphhyy.guldennew</li>
@@ -76,6 +96,7 @@ Mods couverts :
     <li>joedox.beckesteamid.newthrumbo.fr</li>
     <li>joedox.biomesteam.biomescore.fr</li>
     <li>joedox.jamaicancastle.rf.fertilefields.fr</li>
+    <li>joedox.m00nl1ght.geologicallandforms.fr</li>
     <li>joedox.owlchemistmegapack.fr</li>
     <li>joedox.pphhyy.guldennew.fr</li>
     <li>joedox.regrowth.botr.core.fr</li>

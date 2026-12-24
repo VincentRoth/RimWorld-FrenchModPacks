@@ -603,6 +603,8 @@
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModNotActive="joeownage.overlap.remover,sarg.rimbees">1.7/T/5ddc6d</li>
     <!-- vanillastorytellersexpanded.winstonwave sans ferny.progressionstorytellers -->
     <li IfModActive="vanillastorytellersexpanded.winstonwave" IfModNotActive="ferny.progressionstorytellers">1.7/T/60c743</li>
+    <!-- vanillaracesexpanded.fungoid avec biomesteam.geneticsmushkin -->
+    <li IfModActive="vanillaracesexpanded.fungoid" IfModActiveAll="biomesteam.geneticsmushkin">1.7/T/611da7</li>
     <!-- commun oskarpotocki.vfe.pirates + smxrez.cryptorestored -->
     <li IfModActive="oskarpotocki.vfe.pirates,smxrez.cryptorestored">1.7/T/61772f</li>
     <!-- vanillaexpanded.vappe avec ferny.progressionattire -->
@@ -719,6 +721,8 @@
     <li IfModActive="smxrez.laserreexamined,vanillaexpanded.vwel">1.7/T/a145c6</li>
     <!-- oskarpotocki.vfe.insectoid2 avec ferny.progressionstorytellers -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="ferny.progressionstorytellers">1.7/T/a3b72c</li>
+    <!-- vanillaracesexpanded.fungoid sans biomesteam.geneticsmushkin -->
+    <li IfModActive="vanillaracesexpanded.fungoid" IfModNotActive="biomesteam.geneticsmushkin">1.7/T/a45e65</li>
     <!-- oskarpotocki.vfe.medieval2 avec cruesoe.progressionlessarsenal -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/a485f9</li>
     <!-- vanillaexpanded.vappe avec cruesoe.progressionlessattire -->

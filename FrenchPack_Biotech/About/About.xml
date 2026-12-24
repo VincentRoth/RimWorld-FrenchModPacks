@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Biotech</packageId>
   <name>Traductions françaises - Biotech (gènes, mécanoïdes, enfants)</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Apex Mechanoids, Childhood Backstories, EBSG Framework, Mechanitor Encounters, ReSplice: Charmweavers…
+  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Apex Mechanoids, Childhood Backstories, EBSG Framework, Genetics! Mushkin, Mechanitor Encounters…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -33,6 +33,7 @@ Mods couverts :
 * Gene Nodes - Genes for Sale
 * Gene Trader
 * Genetic Heads Framework for [NL] Facial Animation
+* Genetics! Mushkin
 * Growth Moment Reroll
 * Helicopter Parenting
 * Inclusive Skin Tones Redux
@@ -103,6 +104,7 @@ Mods couverts :
     <li>redmattis.genenodes</li>
     <li>tac.genetrader</li>
     <li>sd.fa.geneticheadsframework</li>
+    <li>biomesteam.geneticsmushkin</li>
     <li>saltgin.growthmomentreroll</li>
     <li>cheatereater.helicopterparenting</li>
     <li>koth.inclusiveskintones</li>
