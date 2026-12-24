@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: basic maces -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 11) max=26 -->
+  <DankPyon_BasicMaces.label>masses de base</DankPyon_BasicMaces.label>
+  <!-- EN: Learn how to craft basic maces. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DankPyon_BasicMaces.description>Vous permet de fabriquer des masses de base.</DankPyon_BasicMaces.description>
+  <!-- EN: military maces -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <DankPyon_MilitaryMaces.label>masses militaires</DankPyon_MilitaryMaces.label>
+  <!-- EN: Learn how to craft maces designed for combat. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DankPyon_MilitaryMaces.description>Vous permet de fabriquer des masses conçues pour le combat.</DankPyon_MilitaryMaces.description>
+  <!-- EN: noble maces -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 11) max=26 -->
+  <DankPyon_NobleMaces.label>masses nobles</DankPyon_NobleMaces.label>
+  <!-- EN: Learn how to craft stronger and better maces, fit for a noble. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DankPyon_NobleMaces.description>Vous permet de fabriquer des masses plus solides et de meilleure facture, dignes d'un noble.</DankPyon_NobleMaces.description>
+  <!-- EN: basic blades -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <DankPyon_BasicBlades.label>lames de base</DankPyon_BasicBlades.label>
+  <!-- EN: Learn how to craft basic swords. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DankPyon_BasicBlades.description>Vous permet de fabriquer des épées de base.</DankPyon_BasicBlades.description>
+  <!-- EN: military blades -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <DankPyon_MilitaryBlades.label>lames militaires</DankPyon_MilitaryBlades.label>
+  <!-- EN: Learn how to craft swords designed for combat. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DankPyon_MilitaryBlades.description>Vous permet de fabriquer des épées conçues pour le combat.</DankPyon_MilitaryBlades.description></LanguageData>

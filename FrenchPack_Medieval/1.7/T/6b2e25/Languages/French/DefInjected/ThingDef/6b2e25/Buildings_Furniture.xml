@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: rustic torch -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DankPyon_RusticTorchLamp.label>torche rustique</DankPyon_RusticTorchLamp.label>
+  <!-- EN: candle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.rimbees) : à relire -->
+  <DankPyon_Candle.label>bougie</DankPyon_Candle.label>
+  <!-- EN: candle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.rimbees) : à relire -->
+  <DankPyon_Candle_Beeswax.label>bougie</DankPyon_Candle_Beeswax.label>
+  <!-- EN: candles -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : van.dacrypts) : à relire -->
+  <DankPyon_Candles.label>bougies</DankPyon_Candles.label>
+  <!-- EN: candles -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : van.dacrypts) : à relire -->
+  <DankPyon_Candles_Beeswax.label>bougies</DankPyon_Candles_Beeswax.label>
+  <!-- EN: small research shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DankPyon_RusticBookshelf.label>petite étagère de recherche</DankPyon_RusticBookshelf.label>
+  <!-- EN: rustic bed (red) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DankPyon_Bed_Rustic_Red.label>lit rustique (rouge)</DankPyon_Bed_Rustic_Red.label>
+  <!-- EN: rustic bed (green) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DankPyon_Bed_Rustic_Green.label>lit rustique (vert)</DankPyon_Bed_Rustic_Green.label>
+  <!-- EN: rustic bed (blue) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DankPyon_Bed_Rustic_Blue.label>lit rustique (bleu)</DankPyon_Bed_Rustic_Blue.label>
+  <!-- EN: rustic double bed (red) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <DankPyon_Bed_RusticDouble_Red.label>lit double rustique (rouge)</DankPyon_Bed_RusticDouble_Red.label>
+  <!-- EN: rustic double bed (green) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <DankPyon_Bed_RusticDouble_Green.label>lit double rustique (vert)</DankPyon_Bed_RusticDouble_Green.label>
+  <!-- EN: rustic double bed (blue) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <DankPyon_Bed_RusticDouble_Blue.label>lit double rustique (bleu)</DankPyon_Bed_RusticDouble_Blue.label></LanguageData>

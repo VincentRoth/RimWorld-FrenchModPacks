@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questDescription->An airship temporarily within range, [requester_label], has sent a raven with a special trade request. They would like to purchase:\n\n  [requestedThingCount]x [requestedThing_label] [qualityInfo](worth [requestedThingMarketValue_money])\n\nIn return, [allRewardsDescriptions]\n\nIf you want to make the trade, accept the quest, and the airship will land. You will have about one day to deliver requested items.</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)->of normal+ quality</li>
+    <li>qualityInfo-></li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [requester_label] [requestedThingCount] [requestedThing_label] [qualityInfo] [requestedThingMarketValue_money] [allRewardsDescriptions] -->
+  <TraderShipsTradeRequest.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Un dirigeable temporairement à portée, [requester_label], a envoyé un corbeau porteur d'une demande d'échange particulière. Il souhaite acheter :\n\n  [requestedThingCount]x [requestedThing_label] [qualityInfo](d'une valeur de [requestedThingMarketValue_money])\n\nEn échange, [allRewardsDescriptions]\n\nPour conclure l'échange, acceptez la quête et le dirigeable atterrira. Vous aurez environ un jour pour livrer les objets demandés.</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)-&gt;de qualité normale ou supérieure</li>
+    <li>qualityInfo-&gt;</li>
+  </TraderShipsTradeRequest.questDescriptionRules.rulesStrings>
+
+</LanguageData>

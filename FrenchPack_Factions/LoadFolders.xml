@@ -163,6 +163,8 @@
     <li IfModActive="adamas.hospital" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/e5972d</li>
     <!-- orion.cashregister avec ferny.progressionhospitality -->
     <li IfModActive="orion.cashregister" IfModActiveAll="ferny.progressionhospitality">1.7/T/e7c0fa</li>
+    <!-- commun automatic.traderships + joeownage.automatic.airships -->
+    <li IfModActive="automatic.traderships,joeownage.automatic.airships">1.7/T/e88697</li>
     <!-- commun akaired.rimworldcourier + mrk.researchcommission -->
     <li IfModActive="akaired.rimworldcourier,mrk.researchcommission">1.7/T/f43708</li>
   </v1.7>

@@ -115,6 +115,8 @@
     <li IfModActive="vat.epoeforked" IfModNotActive="frozensnowfox.advancedbionicsexpansion">1.7/T/9840f9</li>
     <!-- commun zal.magfragmentcrafting + zal.morearchotechgarbage -->
     <li IfModActive="zal.magfragmentcrafting,zal.morearchotechgarbage">1.7/T/a7f684</li>
+    <!-- commun joedaly.medmeds.mo + nunahuralshamikh.medp + vat.epoeforked -->
+    <li IfModActive="joedaly.medmeds.mo,nunahuralshamikh.medp,vat.epoeforked">1.7/T/aa8425</li>
     <!-- mse2.core sans vat.epoeforked -->
     <li IfModActive="mse2.core" IfModNotActive="vat.epoeforked">1.7/T/b0ee82</li>
     <!-- vat.epoeforked sans cruesoe.progressionlessbionics + ferny.progressionbionics -->

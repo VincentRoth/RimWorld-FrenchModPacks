@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[fsyl][msyl][lsyl] [forge]</li>
+    <li>r_name->[fsyl][lsyl] [forge]</li>
+    <li>r_name->[fsyl][msyl] [forge]</li>
+    <li>forge->Forge</li>
+    <li>forge->Anvil</li>
+    <li>forge->Crucible</li>
+    <li>forge->Manufactoria</li>
+    <li>forge->Foundry</li>
+    <li>fsyl->ark</li>
+    <li>fsyl->bthu</li>
+    <li>fsyl->bthar</li>
+    <li>fsyl->chul</li>
+    <li>fsyl->dahrk</li>
+    <li>fsyl->dum</li>
+    <li>fsyl->dwem</li>
+    <li>fsyl->kag</li>
+    <li>fsyl->krag</li>
+    <li>fsyl->mez</li>
+    <li>fsyl->mz</li>
+    <li>fsyl->mul</li>
+    <li>fsyl->nch</li>
+    <li>fsyl->ral</li>
+    <li>fsyl->rad</li>
+    <li>fsyl->rour</li>
+    <li>fsyl->stung</li>
+    <li>fsyl->yag</li>
+    <li>fsyl->zel</li>
+    <li>msyl->ngth</li>
+    <li>msyl->ar</li>
+    <li>msyl->amz</li>
+    <li>msyl->and</li>
+    <li>msyl->aul</li>
+    <li>msyl->arn</li>
+    <li>msyl->uth</li>
+    <li>msyl->orn</li>
+    <li>msyl->zul</li>
+    <li>msyl->an</li>
+    <li>msyl->ahr</li>
+    <li>lsyl->chn</li>
+    <li>lsyl->mz</li>
+    <li>lsyl->thar</li>
+    <li>lsyl->thamz</li>
+    <li>lsyl->nd</li>
+    <li>lsyl->zulf</li>
+    <li>lsyl->thumz</li>
+    <li>lsyl->kai</li>
+    <li>lsyl->zen</li>
+    <li>lsyl->vek</li>
+    <li>lsyl->rin</li>
+    <li>lsyl->kor</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [fsyl] [msyl] [lsyl] [forge] -->
+  <VR_NamerFactionConstruct.rulePack.rulesStrings>
+    <li>r_name-&gt;[forge] [fsyl][msyl][lsyl]</li>
+    <li>r_name-&gt;[forge] [fsyl][lsyl]</li>
+    <li>r_name-&gt;[forge] [fsyl][msyl]</li>
+    <li>forge-&gt;Forge</li>
+    <li>forge-&gt;Enclume</li>
+    <li>forge-&gt;Creuset</li>
+    <li>forge-&gt;Manufacture</li>
+    <li>forge-&gt;Fonderie</li>
+    <li>fsyl-&gt;d'Ark</li>
+    <li>fsyl-&gt;de Bthu</li>
+    <li>fsyl-&gt;de Bthar</li>
+    <li>fsyl-&gt;de Chul</li>
+    <li>fsyl-&gt;de Dahrk</li>
+    <li>fsyl-&gt;de Dum</li>
+    <li>fsyl-&gt;de Dwem</li>
+    <li>fsyl-&gt;de Kag</li>
+    <li>fsyl-&gt;de Krag</li>
+    <li>fsyl-&gt;de Mez</li>
+    <li>fsyl-&gt;de Mz</li>
+    <li>fsyl-&gt;de Mul</li>
+    <li>fsyl-&gt;de Nch</li>
+    <li>fsyl-&gt;de Ral</li>
+    <li>fsyl-&gt;de Rad</li>
+    <li>fsyl-&gt;de Rour</li>
+    <li>fsyl-&gt;de Stung</li>
+    <li>fsyl-&gt;de Yag</li>
+    <li>fsyl-&gt;de Zel</li>
+    <li>msyl-&gt;ngth</li>
+    <li>msyl-&gt;ar</li>
+    <li>msyl-&gt;amz</li>
+    <li>msyl-&gt;and</li>
+    <li>msyl-&gt;aul</li>
+    <li>msyl-&gt;arn</li>
+    <li>msyl-&gt;uth</li>
+    <li>msyl-&gt;orn</li>
+    <li>msyl-&gt;zul</li>
+    <li>msyl-&gt;an</li>
+    <li>msyl-&gt;ahr</li>
+    <li>lsyl-&gt;chn</li>
+    <li>lsyl-&gt;mz</li>
+    <li>lsyl-&gt;thar</li>
+    <li>lsyl-&gt;thamz</li>
+    <li>lsyl-&gt;nd</li>
+    <li>lsyl-&gt;zulf</li>
+    <li>lsyl-&gt;thumz</li>
+    <li>lsyl-&gt;kai</li>
+    <li>lsyl-&gt;zen</li>
+    <li>lsyl-&gt;vek</li>
+    <li>lsyl-&gt;rin</li>
+    <li>lsyl-&gt;kor</li>
+  </VR_NamerFactionConstruct.rulePack.rulesStrings>
+
+</LanguageData>

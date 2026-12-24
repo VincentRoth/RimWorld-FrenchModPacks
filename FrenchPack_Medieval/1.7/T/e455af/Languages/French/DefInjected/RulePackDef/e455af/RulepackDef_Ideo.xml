@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_roleName->sufi</li>
+    <li>r_roleName->[memeAdjective] sufi</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [memeAdjective] -->
+  <SK_NamerSufi.rulePack.rulesStrings>
+    <li>r_roleName-&gt;soufi</li>
+    <li>r_roleName-&gt;soufi [memeAdjective]</li>
+  </SK_NamerSufi.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_roleName->dervish</li>
+    <li>r_roleName->[memeAdjective] dervish</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [memeAdjective] -->
+  <SK_NamerDervish.rulePack.rulesStrings>
+    <li>r_roleName-&gt;derviche</li>
+    <li>r_roleName-&gt;derviche [memeAdjective]</li>
+  </SK_NamerDervish.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_roleName->corsair</li>
+    <li>r_roleName->[memeAdjective] corsair</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [memeAdjective] -->
+  <SK_NamerCorsair.rulePack.rulesStrings>
+    <li>r_roleName-&gt;corsaire</li>
+    <li>r_roleName-&gt;corsaire [memeAdjective]</li>
+  </SK_NamerCorsair.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>globalAdjective->Imamic</li>
+    <li>globalAdjective->Quaranic</li>
+    <li>globalAdjective->Islamic</li>
+    <li>globalAdjective->Muslim</li>
+    <li>globalAdjective->Psychic</li>
+    <li>globalAdjective->Mystical</li>
+    <li>globalAdjective->Blessed</li>
+    <li>globalAdjective->Godly</li>
+    <li>globalAdjective->Zahiri</li>
+    <li>globalAdjective->Zahir</li>
+    <li>globalAdjective->Efreeti</li>
+    <li>globalAdjective->Efreet</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <SK_CultureZahirRules.rulePack.rulesStrings>
+    <li>globalAdjective-&gt;imamique</li>
+    <li>globalAdjective-&gt;coranique</li>
+    <li>globalAdjective-&gt;islamique</li>
+    <li>globalAdjective-&gt;musulman</li>
+    <li>globalAdjective-&gt;psychique</li>
+    <li>globalAdjective-&gt;mystique</li>
+    <li>globalAdjective-&gt;béni</li>
+    <li>globalAdjective-&gt;divin</li>
+    <li>globalAdjective-&gt;zahir</li>
+    <li>globalAdjective-&gt;des Zahirs</li>
+    <li>globalAdjective-&gt;éfrit</li>
+    <li>globalAdjective-&gt;des éfrits</li>
+  </SK_CultureZahirRules.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>festivalName(p=2)->[memeAdjective] [festival]</li>
+    <li>festivalName->[festival] of [chosenTheme]</li>
+    <li>festivalName->[chosenAdjective] [festival]</li>
+    <li>festivalName->[keyDeity]'s [festival]</li>
+    <li>festivalName->[festival] of [keyDeity]</li>
+    <li>festivalName->[festival] of [memeConcept]</li>
+    <li>festivalName->[festival] of [chosenIdeoName]</li>
+    <li>festival->prayer</li>
+    <li>festival->pilgrimage</li>
+    <li>festival->mass</li>
+    <li>festival->ritual</li>
+    <li>festival->honouring</li>
+    <li>festival->wudu</li>
+    <li>festival->ghusul</li>
+    <li>festival->shahadah</li>
+    <li>festival->salah</li>
+    <li>festival->zakah</li>
+    <li>festival->sawm</li>
+    <li>festival->aqiqah</li>
+    <li>festival->khitan</li>
+    <li>festival->festival</li>
+    <li>festival->celebration</li>
+    <li>festival->advent</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [memeAdjective] [festival] [chosenTheme] [chosenAdjective] [keyDeity] [memeConcept] [chosenIdeoName] -->
+  <SK_NamerFestivalZahir.rulePack.rulesStrings>
+    <li>festivalName(p=2)-&gt;[festival] [memeAdjective]</li>
+    <li>festivalName-&gt;[festival] de [chosenTheme]</li>
+    <li>festivalName-&gt;[festival] [chosenAdjective]</li>
+    <li>festivalName-&gt;[festival] pour [keyDeity]</li>
+    <li>festivalName-&gt;[festival] de [keyDeity]</li>
+    <li>festivalName-&gt;[festival] de [memeConcept]</li>
+    <li>festivalName-&gt;[festival] de [chosenIdeoName]</li>
+    <li>festival-&gt;temps de prière</li>
+    <li>festival-&gt;pèlerinage</li>
+    <li>festival-&gt;office</li>
+    <li>festival-&gt;rituel</li>
+    <li>festival-&gt;hommage</li>
+    <li>festival-&gt;wudu</li>
+    <li>festival-&gt;ghusl</li>
+    <li>festival-&gt;rite de la chahada</li>
+    <li>festival-&gt;rite de la salat</li>
+    <li>festival-&gt;don de la zakat</li>
+    <li>festival-&gt;jeûne du sawm</li>
+    <li>festival-&gt;rite de l'aqiqa</li>
+    <li>festival-&gt;khitan</li>
+    <li>festival-&gt;festival</li>
+    <li>festival-&gt;jubilé</li>
+    <li>festival-&gt;avènement</li>
+  </SK_NamerFestivalZahir.rulePack.rulesStrings>
+
+</LanguageData>

@@ -3,17 +3,59 @@
   <packageId>dibolic.FrenchModsPack.Medieval</packageId>
   <name>Traductions françaises - Médiéval et fantastique</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods médiévaux et fantastiques : Outland, Forgotten Realms, Dark Ages, bêtes et monstres, outils et tenues médiévales, magie. Principaux mods : Outland - Genetics, Dark Ages : Beasts and Monsters, Forgotten Realms - Biotech Edition, Outland - More Floors, Outland - Core…
+  <description>Traductions françaises de mods médiévaux et fantastiques : Outland, Forgotten Realms, Dark Ages, bêtes et monstres, outils et tenues médiévales, magie. Principaux mods : Medieval Overhaul, Medieval Overhaul: House Zahir, Outland - Genetics, Dark Ages : Beasts and Monsters, Dragons Descent…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * [LYN] Magical Conversion Staff
+* [RWY]Dragon's Descent: Void Dwellers
+* ↁ House Sanguin 1.6
+* Ancient Armory
+* Ancient Armory for Ancients
 * Dark Ages : Beasts and Monsters
 * Dark Ages : Crypts and Tombs
 * Dark Ages : Medieval Tools
+* Divine Order
+* Dragon Genetics
+* DragonBond
+* Dragons Descent
+* Dragons Descent (Patch Guldun Biome)
+* Fantasy Biotech
 * Forgotten Realms - Biotech Edition
+* Hard Times: Hair and Beards
+* Hooded Helms addon for Medieval Overhaul
+* Medieval Adventures: Hunts
+* Medieval Adventures: Implants
 * Medieval Coastal Outfits
+* Medieval Extras (Continued)
+* Medieval Fantasy Themed Quest Rewards
+* Medieval Fantasy Themed Rare Resources
+* Medieval Fantasy Themed Relic Quests
+* Medieval Medicines Medieval Overhaul Edition
+* Medieval Overhaul
+* Medieval Overhaul - Timber Keep Progress
+* Medieval Overhaul Deep Vein Mining
+* Medieval Overhaul Extra Signs
+* Medieval Overhaul Tweaks
+* Medieval Overhaul: Adaptive Storage
+* Medieval Overhaul: Arcane Archaeologists (Continued)
+* Medieval Overhaul: Barbarians (Continued)
+* Medieval Overhaul: House Ignivar
+* Medieval Overhaul: House Roxmont
+* Medieval Overhaul: House Van Illa
+* Medieval Overhaul: House Zahir
+* Medieval Overhaul: QoL &amp; Fixes
+* Medieval Overhaul: Royalty
+* Medieval Overhaul: Toggleable Stuff
+* Medieval Overlap Remover
+* Medieval Prosthetics
+* Medieval Tailor Continued
+* Medieval Things: Geysers
+* Medieval Things: Medical
+* Medieval Things: Traps
+* Medieval Trader Airships
+* Medieval Transport Airships
 * Outland - Core
 * Outland - Eastborn Empire
 * Outland - Furniture &amp; Decor
@@ -23,17 +65,64 @@ Mods couverts :
 * Outland - Redburn Pact
 * Outland - Terrain
 * Outland - Toxic Forest
-* Outland - Vathun Nobles</description>
+* Outland - Vathun Nobles
+* Possessed Weapons
+* RimFantasy - House Doyle
+* RimFantasy - Medieval Overhaul Edition
+* The Profaned
+* Van's Ogrok Xenotype</description>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
   <loadAfter>
     <li>lyn.magicalconversionstaff</li>
+    <li>ravvy.dd.void.addon</li>
+    <li>finch.blood</li>
+    <li>botchjob.ancientarmory</li>
+    <li>botchjob.ancientarmoryforancients</li>
     <li>van.beasts</li>
     <li>van.dacrypts</li>
     <li>van.datools</li>
+    <li>botchjob.divineorder</li>
+    <li>hol.dragongenetics</li>
+    <li>crows.dragonbond</li>
+    <li>onyxae.dragonsdescent</li>
+    <li>onyxae.dragonsdescentpatch.guezzy</li>
+    <li>vr.fantasy.biotech</li>
     <li>neronix17.forgottenrealms</li>
+    <li>botchjob.hthair</li>
+    <li>joedaly.hoodedhelms</li>
+    <li>seti.medieval.hunts</li>
+    <li>seti.medieval.implants</li>
     <li>gerrymon.mco</li>
+    <li>satpyn.medievalextras</li>
+    <li>botchjob.medievalfantasyquestrewards</li>
+    <li>botchjob.medievalfantasyrareresources</li>
+    <li>botchjob.medievalfantasythemedrelicquests</li>
+    <li>joedaly.medmeds.mo</li>
+    <li>dankpyon.medieval.overhaul</li>
+    <li>danzinagri.motimberkeepprogress</li>
+    <li>phant0m5.modeepveinmines</li>
+    <li>mewn.extra.signs</li>
+    <li>zenlor.motweaks</li>
+    <li>eeg.moxasf</li>
+    <li>joeownage.medievaloverhaul.arcanearchaeologists</li>
+    <li>zal.mobarbarians</li>
+    <li>bigt.houseignivar</li>
+    <li>dankpyon.medieval.overhaul.house.roxmont</li>
+    <li>addie.housevanilla</li>
+    <li>settlerking.mo.zahir</li>
+    <li>eeg.medievaloverhaul.qolfixes</li>
+    <li>accurex.medievalempireoverhaul</li>
+    <li>accurex.medievaloverhaul.stuff</li>
+    <li>joeownage.overlap.remover</li>
+    <li>nunahuralshamikh.medp</li>
+    <li>tinda.medieval.tailor.continued</li>
+    <li>salvador143.mthings.geysers</li>
+    <li>salvador143.mthings.medical</li>
+    <li>salvador143.medievaltraps</li>
+    <li>joeownage.automatic.airships</li>
+    <li>joeownage.transport.airships</li>
     <li>neronix17.outland.core</li>
     <li>neronix17.outland.eastbornempire</li>
     <li>neronix17.outland.furnitureanddecor</li>
@@ -44,15 +133,34 @@ Mods couverts :
     <li>neronix17.outland.terrain</li>
     <li>neronix17.outland.toxicforest</li>
     <li>neronix17.outland.vathunnobles</li>
+    <li>botchjob.possessedweapons</li>
+    <li>sierra.rf.housedoyle</li>
+    <li>sierra.rf.medievaloverhaul</li>
+    <li>botchjob.profaned</li>
+    <li>vanxenotype.ogrok</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
     <li>emiltx21.outtoxicforestfr</li>
+    <li>joedox.adaptive.storage.framework.fr</li>
+    <li>joedox.arisher.medieval.bowyer.fr</li>
+    <li>joedox.botchjob.ancientarmory.fr</li>
+    <li>joedox.botchjob.divineorder.fr</li>
+    <li>joedox.botchjob.possessedweapons.fr</li>
+    <li>joedox.botchjob.profaned.fr</li>
     <li>joedox.dankpyon.medieval.overhaul.fr</li>
+    <li>joedox.dubwise.dubsbadhygiene.fr</li>
     <li>joedox.gerrymon.mco.fr</li>
+    <li>joedox.keshash.layeredwalldestruction.fr</li>
     <li>joedox.neronix17.outland.genetics.fr</li>
+    <li>joedox.onyxae.dragonsdescent.fr</li>
+    <li>joedox.sarg.alphagenes.fr</li>
+    <li>joedox.sickboywi.theendtimes.theendtimes.fr</li>
+    <li>joedox.sierra.rt.vanillatraitcolors.fr</li>
     <li>joedox.van.beasts.fr</li>
     <li>joedox.van.dacrypts.fr</li>
     <li>joedox.van.datools.fr</li>
+    <li>joedox.vr.fantasy.biotech.fr</li>
+    <li>okagrim.medievalfantasyrareresources.fr</li>
     <li>qux.traductions</li>
     <li>tdb.agessombresbetesetmonstres</li>
   </loadAfter>

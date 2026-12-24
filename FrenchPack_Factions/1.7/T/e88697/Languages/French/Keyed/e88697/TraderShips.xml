@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Send away -->
+  <TraderShipsSendAway>Renvoyer</TraderShipsSendAway>
+  <!-- EN: Ask the trader to leave. -->
+  <!-- Contexte: Description / infobulle -->
+  <TraderShipsSendAwayDesc>Demander au marchand de partir.</TraderShipsSendAwayDesc>
+  <!-- EN: Leaving in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TraderShipsLeavingIn>Départ dans : {0}</TraderShipsLeavingIn>
+  <!-- EN: Disable orbital traders -->
+  <TraderShipsDisableOrbitalName>Désactiver les marchands orbitaux</TraderShipsDisableOrbitalName>
+  <!-- EN: Require comms console -->
+  <TraderShipsRequireCommssConsoleName>Console de communication requise</TraderShipsRequireCommssConsoleName>
+  <!-- EN: Enable quests -->
+  <TraderShipsEnableQuestsName>Activer les quêtes</TraderShipsEnableQuestsName>
+  <!-- EN: Saturation range -->
+  <TraderShipsSaturationName>Plage de saturation</TraderShipsSaturationName>
+  <!-- EN: Value range -->
+  <TraderShipsValueName>Plage de luminosité</TraderShipsValueName>
+  <!-- EN: Reroll colors -->
+  <TraderShipsRerollColors>Tirer de nouvelles couleurs</TraderShipsRerollColors>
+  <!-- EN: Landing zone -->
+  <TraderShipsLandingZone>Zone d'atterrissage</TraderShipsLandingZone>
+  <!-- EN: Expand landing zone -->
+  <TraderShipsLandingZoneExpandName>Étendre la zone d'atterrissage</TraderShipsLandingZoneExpandName>
+  <!-- EN: Clear landing zone -->
+  <TraderShipsLandingZoneClearName>Effacer la zone d'atterrissage</TraderShipsLandingZoneClearName>
+  <!-- EN: blocked by {0_label} -->
+  <!-- Conserver tels quels : {0_label} -->
+  <TraderShipsBlockedBy>bloqué par {0_label}</TraderShipsBlockedBy>
+  <!-- EN: Requesting: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TraderShipsQuestRequestInfo>Demande : {0} ({1})</TraderShipsQuestRequestInfo></LanguageData>

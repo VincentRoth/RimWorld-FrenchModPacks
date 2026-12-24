@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_ritualName->[festivalName]</li>
+    <li>festivalName(p=2)->[memeAdjective] [festival]</li>
+    <li>festivalName->[festival] of [chosenTheme]</li>
+    <li>festivalName->[chosenAdjective] [festival]</li>
+    <li>festivalName->[keyDeity]'s [festival]</li>
+    <li>festivalName->[festival] of [keyDeity]</li>
+    <li>festivalName->[festival] of [memeConcept]</li>
+    <li>festivalName->[festival] of [chosenIdeoName]</li>
+    <li>festival->feast</li>
+    <li>festival->rite</li>
+    <li>festival->gathering</li>
+    <li>festival->ceremony</li>
+    <li>festival->revelry</li>
+    <li>festival->flare</li>
+    <li>festival->ignition</li>
+    <li>festival->blaze</li>
+    <li>festival->inferno</li>
+    <li>festival->eruption</li>
+    <li>memeAdjective->dragonborn</li>
+    <li>memeAdjective->celestial</li>
+    <li>memeAdjective->mystic</li>
+    <li>memeAdjective->eternal</li>
+    <li>memeAdjective->majestic</li>
+    <li>memeAdjective->infernal</li>
+    <li>memeAdjective->blazing</li>
+    <li>memeAdjective->ember</li>
+    <li>memeAdjective->scorching</li>
+    <li>memeAdjective->fiery</li>
+    <li>chosenTheme->the Dragon's Awakening</li>
+    <li>chosenTheme->Celestial Harmony</li>
+    <li>chosenTheme->Mystic Revelations</li>
+    <li>chosenTheme->Eternal Ascendancy</li>
+    <li>chosenTheme->Majestic Triumph</li>
+    <li>chosenTheme->the Dragon's Inferno</li>
+    <li>chosenTheme->Blazing Triumph</li>
+    <li>chosenTheme->Ember Revelations</li>
+    <li>chosenTheme->Scorching Ascendancy</li>
+    <li>chosenTheme->Fiery Eruption</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [festivalName] [memeAdjective] [festival] [chosenTheme] [chosenAdjective] [keyDeity] [memeConcept] [chosenIdeoName] -->
+  <Crows_NamerFestivalVelonir.rulePack.rulesStrings>
+    <li>r_ritualName-&gt;[festivalName]</li>
+    <li>festivalName(p=2)-&gt;[festival] [memeAdjective]</li>
+    <li>festivalName-&gt;[festival] de [chosenTheme]</li>
+    <li>festivalName-&gt;[festival] [chosenAdjective]</li>
+    <li>festivalName-&gt;[festival] de [keyDeity]</li>
+    <li>festivalName-&gt;[festival] pour [keyDeity]</li>
+    <li>festivalName-&gt;[festival] de [memeConcept]</li>
+    <li>festivalName-&gt;[festival] de [chosenIdeoName]</li>
+    <li>festival-&gt;festin</li>
+    <li>festival-&gt;rite</li>
+    <li>festival-&gt;rassemblement</li>
+    <li>festival-&gt;cérémonial</li>
+    <li>festival-&gt;bal</li>
+    <li>festival-&gt;flamboiement</li>
+    <li>festival-&gt;embrasement</li>
+    <li>festival-&gt;brasier</li>
+    <li>festival-&gt;grand feu</li>
+    <li>festival-&gt;jaillissement</li>
+    <li>memeAdjective-&gt;draconique</li>
+    <li>memeAdjective-&gt;céleste</li>
+    <li>memeAdjective-&gt;mystique</li>
+    <li>memeAdjective-&gt;éternel</li>
+    <li>memeAdjective-&gt;majestueux</li>
+    <li>memeAdjective-&gt;infernal</li>
+    <li>memeAdjective-&gt;flamboyant</li>
+    <li>memeAdjective-&gt;rougeoyant</li>
+    <li>memeAdjective-&gt;brûlant</li>
+    <li>memeAdjective-&gt;ardent</li>
+    <li>chosenTheme-&gt;l'Éveil du dragon</li>
+    <li>chosenTheme-&gt;l'Harmonie céleste</li>
+    <li>chosenTheme-&gt;la Révélation mystique</li>
+    <li>chosenTheme-&gt;l'Ascension éternelle</li>
+    <li>chosenTheme-&gt;la Victoire majestueuse</li>
+    <li>chosenTheme-&gt;la Fournaise du dragon</li>
+    <li>chosenTheme-&gt;la Victoire flamboyante</li>
+    <li>chosenTheme-&gt;la Révélation des braises</li>
+    <li>chosenTheme-&gt;l'Ascension brûlante</li>
+    <li>chosenTheme-&gt;l'Éruption de feu</li>
+  </Crows_NamerFestivalVelonir.rulePack.rulesStrings>
+
+</LanguageData>

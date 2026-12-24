@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ear trumpet -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MechanicalMedEar.label>cornet acoustique</MechanicalMedEar.label>
+
+  <!-- EN: an ear trumpet -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MechanicalMedEar.labelNoun>un cornet acoustique</MechanicalMedEar.labelNoun>
+
+  <!-- EN: An installed ear trumpet. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MechanicalMedEar.description>Un cornet acoustique installé.</MechanicalMedEar.description>
+
+</LanguageData>

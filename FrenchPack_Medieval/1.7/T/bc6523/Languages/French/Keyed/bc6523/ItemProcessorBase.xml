@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: The product in this machine has spoiled due to an unsuitable temperature -->
+  <IP_SpoiledDueToWrongTemp>Le contenu de cette machine s'est gâté à cause d'une température inadaptée</IP_SpoiledDueToWrongTemp>
+
+  <!-- EN: . This fermenter needs a temperature between {0} and {1} degrees {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <IP_TempRangeInThisMachine>. Ce fermenteur a besoin d'une température comprise entre {0} et {1} degrés {2}</IP_TempRangeInThisMachine>
+
+</LanguageData>

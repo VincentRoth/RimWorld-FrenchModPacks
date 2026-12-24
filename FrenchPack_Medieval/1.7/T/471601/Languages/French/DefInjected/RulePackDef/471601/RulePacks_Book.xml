@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>title->[intro] [coreConcept]</li>
+    <li>title->[coreConcept] [suffix]</li>
+    <li>intro->Draconic</li>
+    <li>intro->Aetherforged</li>
+    <li>intro->Emberborn</li>
+    <li>intro->Scorchmarked</li>
+    <li>intro->Celestial</li>
+    <li>intro->Ashen</li>
+    <li>intro->Wyrmbound</li>
+    <li>intro->Ebonflame</li>
+    <li>intro->Pyroscribed</li>
+    <li>coreConcept->Codex</li>
+    <li>coreConcept->Tome</li>
+    <li>coreConcept->Scripture</li>
+    <li>coreConcept->Scroll</li>
+    <li>coreConcept->Chronicle</li>
+    <li>coreConcept->Grimoire</li>
+    <li>coreConcept->Inscription</li>
+    <li>coreConcept->Lorebook</li>
+    <li>coreConcept->Edict</li>
+    <li>coreConcept->Prophecy</li>
+    <li>coreConcept->Record</li>
+    <li>suffix->of the First Flame</li>
+    <li>suffix->of the Scorched Path</li>
+    <li>suffix->of Eternal Bonding</li>
+    <li>suffix->of Wyrmkin Knowledge</li>
+    <li>suffix->of Ember's Will</li>
+    <li>suffix->of the Skyborn Pact</li>
+    <li>suffix->of Draconic Dominion</li>
+    <li>suffix->of Ash and Fire</li>
+    <li>suffix->of the Aetherflame</li>
+    <li>suffix->of the Shattered Scale</li>
+    <li>suffix->of Flame's Ascension</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [intro] [coreConcept] [suffix] -->
+  <Crows_DraconicCodexNamer.rulePack.rulesStrings>
+    <li>title-&gt;[coreConcept] [intro]</li>
+    <li>title-&gt;[coreConcept] [suffix]</li>
+    <li>intro-&gt;draconique</li>
+    <li>intro-&gt;de l'éther</li>
+    <li>intro-&gt;des braises</li>
+    <li>intro-&gt;aux marques de brûlure</li>
+    <li>intro-&gt;céleste</li>
+    <li>intro-&gt;des cendres</li>
+    <li>intro-&gt;du serment draconique</li>
+    <li>intro-&gt;de la flamme d'ébène</li>
+    <li>intro-&gt;en lettres de feu</li>
+    <li>coreConcept-&gt;Codex</li>
+    <li>coreConcept-&gt;Tome</li>
+    <li>coreConcept-&gt;Écrit</li>
+    <li>coreConcept-&gt;Rouleau</li>
+    <li>coreConcept-&gt;Chronique</li>
+    <li>coreConcept-&gt;Grimoire</li>
+    <li>coreConcept-&gt;Inscription</li>
+    <li>coreConcept-&gt;Recueil</li>
+    <li>coreConcept-&gt;Édit</li>
+    <li>coreConcept-&gt;Prophétie</li>
+    <li>coreConcept-&gt;Registre</li>
+    <li>suffix-&gt;de la Première Flamme</li>
+    <li>suffix-&gt;de la Voie brûlée</li>
+    <li>suffix-&gt;du Lien éternel</li>
+    <li>suffix-&gt;du Savoir des dragons</li>
+    <li>suffix-&gt;de la Volonté des braises</li>
+    <li>suffix-&gt;du Pacte des Enfants du ciel</li>
+    <li>suffix-&gt;de la Domination draconique</li>
+    <li>suffix-&gt;de Cendre et de Feu</li>
+    <li>suffix-&gt;de la Flamme d'éther</li>
+    <li>suffix-&gt;de l'Écaille brisée</li>
+    <li>suffix-&gt;de l'Ascension de la flamme</li>
+  </Crows_DraconicCodexNamer.rulePack.rulesStrings>
+
+</LanguageData>

@@ -71,7 +71,8 @@
 
     Keys defined by several mods (same def in two mods, no patch, e.g. Progression and ProgressionLESS):
       - same English text: one translation (the most frequent, see Inventaire\Cles_communes_a_harmoniser.csv
-        when they differ) goes to T\<code of "commun O1 + O2">  IfModActive="O1,O2" (any of them)
+        when they differ) goes to T\<code of "commun O1 + O2">  IfModActive="O1,O2" (any of them) ;
+        exception: different French in mutually exclusive mods, each keeps its text
       - different English texts: for each pair of mods, the winner is (1) the one named in
         Inventaire\Priorites_cles.csv, else (2) none if the mods are mutually exclusive (incompatibleWith:
         each keeps its text), else (3) the one declared to load after the other (loadAfter, loadBefore,
@@ -477,6 +478,13 @@ foreach ($kv in $index.GetEnumerator()) {
     $patchers = @($kv.Value | Where-Object { $_.patch -and $_.tr } | ForEach-Object { $_.pkg } | Where-Object { $owners -notcontains $_ } | Select-Object -Unique | Sort-Object)
     $ens = @($ownerEntries | ForEach-Object { [string]$_.en } | Select-Object -Unique)
     $shared = $owners.Count -ge 2 -and $ens.Count -eq 1
+    # same English but different French on purpose, in mods that all exclude each other (Trader ships: "vaisseau",
+    # Medieval Trader Airships: "dirigeable"): each keeps its own text, no shared folder
+    if ($shared -and $patchers.Count -eq 0 -and @($ownerEntries | Where-Object { $_.tr } | ForEach-Object { $_.val } | Select-Object -Unique).Count -gt 1) {
+        $allExcl = $true
+        for ($i = 0; $i -lt $owners.Count -and $allExcl; $i++) { for ($j = $i + 1; $j -lt $owners.Count; $j++) { $wr = Get-Winner $owners[$i] $owners[$j]; if (-not $wr -or -not $wr.excl) { $allExcl = $false; break } } }
+        if ($allExcl) { continue }
+    }
     $beaten = @{}   # owner -> owners whose text wins over it (its translation is then loaded only without them)
     if ($owners.Count -ge 2 -and -not $shared) {
         $res = @{}; foreach ($ow in $owners) { $res[$ow] = New-Object System.Collections.Generic.List[string]; $beaten[$ow] = New-Object System.Collections.Generic.List[string] }

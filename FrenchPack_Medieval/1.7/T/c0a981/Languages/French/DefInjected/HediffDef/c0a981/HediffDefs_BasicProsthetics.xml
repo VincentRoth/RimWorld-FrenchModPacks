@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: wooden arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <WoodenArm.label>bras en bois</WoodenArm.label>
+
+  <!-- EN: a wooden arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <WoodenArm.labelNoun>un bras en bois</WoodenArm.labelNoun>
+
+  <!-- EN: An installed wooden arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <WoodenArm.description>Un bras en bois installé.</WoodenArm.description>
+
+  <!-- EN: iron fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <WoodenArm.comps.HediffComp_VerbGiver.tools.iron_fist.label>poing de fer</WoodenArm.comps.HediffComp_VerbGiver.tools.iron_fist.label>
+
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hot water tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_HotWaterTank.label>ballon d'eau chaude</DankPyon_HotWaterTank.label>
+  <!-- EN: Stores hot running water for showers and baths. Connect to any boiler to heat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_HotWaterTank.description>Stocke l'eau chaude des douches et des bains. À raccorder à une chaudière pour chauffer.</DankPyon_HotWaterTank.description>
+  <!-- EN: septic tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_SewageSepticTank.label>fosse septique</DankPyon_SewageSepticTank.label>
+  <!-- EN: Slowly cleans sewage over time. Sewage is directed to septic tanks first. If it reaches full capacity, excess sewage is sent to sewage outlets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <DankPyon_SewageSepticTank.description>Épure lentement les eaux usées. Elles sont d'abord dirigées vers les fosses septiques. Une fois celles-ci pleines, l'excédent part vers les évacuations.</DankPyon_SewageSepticTank.description></LanguageData>

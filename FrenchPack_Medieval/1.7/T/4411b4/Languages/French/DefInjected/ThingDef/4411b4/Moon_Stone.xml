@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Take {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <MoonStone.ingestible.ingestCommandString>Prendre {0}</MoonStone.ingestible.ingestCommandString>
+  <!-- EN: Taking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <MoonStone.ingestible.ingestReportString>Prend {0}.</MoonStone.ingestible.ingestReportString>
+  <!-- EN: moon stone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <MoonStone.label>pierre de lune</MoonStone.label></LanguageData>

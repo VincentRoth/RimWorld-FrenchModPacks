@@ -119,6 +119,8 @@
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.betterarchitect">1.7/T/221c4d</li>
     <!-- vanillaexpanded.gravship2 avec ferny.progressiongravship -->
     <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="ferny.progressiongravship">1.7/T/24e425</li>
+    <!-- vanillaexpanded.gravship2 sans botchjob.medievalfantasythemedrelicquests -->
+    <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="botchjob.medievalfantasythemedrelicquests">1.7/T/252979</li>
     <!-- commun asunib.gravshipcutscenespeed + asunib.gravshipfleet -->
     <li IfModActive="asunib.gravshipcutscenespeed,asunib.gravshipfleet">1.7/T/2b9024</li>
     <!-- vanillaexpanded.gravship sans ferny.progressiongravship -->
@@ -141,6 +143,8 @@
     <li IfModActive="zoarak.anomalyplat" IfModActiveAll="ferny.ambiguousanomaly">1.7/T/7c8057</li>
     <!-- als.gravtech avec cerebrexnodeunleashed.sentinel -->
     <li IfModActive="cerebrexnodeunleashed.sentinel" IfModActiveAll="als.gravtech">1.7/T/89c5b7</li>
+    <!-- vanillaexpanded.gravship2 avec botchjob.medievalfantasythemedrelicquests -->
+    <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="botchjob.medievalfantasythemedrelicquests">1.7/T/8af304</li>
     <!-- als.gravtech sans als.gravtech.bc -->
     <li IfModActive="als.gravtech" IfModNotActive="als.gravtech.bc">1.7/T/9fc864</li>
     <!-- als.gravtech sans ceteam.combatextended -->

@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: onions -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
-  <VCE_RawOnion.label>oignon</VCE_RawOnion.label>
-
-  <!-- EN: An edible bulb of pungent, savory taste and smell with almost as many varieties as cooking applications. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VCE_RawOnion.description>Un bulbe comestible au goût et à l'odeur piquants et savoureux, aux variétés presque aussi nombreuses que ses usages en cuisine.</VCE_RawOnion.description>
-
   <!-- EN: pumpkins -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
@@ -45,15 +36,6 @@
   <!-- EN: A bulbous purple fruit of the nightshade family. Eggplant is rarely served as a side, generally filling the role of the main component of the dish. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <VCE_RawEggplant.description>Un fruit violet et bombé de la famille des solanacées. L'aubergine sert rarement d'accompagnement et constitue généralement l'élément principal du plat.</VCE_RawEggplant.description>
-
-  <!-- EN: cabbages -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <VCE_RawCabbage.label>chou</VCE_RawCabbage.label>
-
-  <!-- EN: A somewhat hardy, leafy green vegetable, often chopped and then fermented or stewed. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VCE_RawCabbage.description>Un légume-feuille vert assez robuste, souvent émincé puis fermenté ou mijoté.</VCE_RawCabbage.description>
 
   <!-- EN: beets -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_leaderTitle(p=6)->[memeLeaderAdjective] [memeLeaderNoun]</li>
+    <li>r_leaderTitle(p=3)->[cultureLeaderAdjective] [memeLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)->[memeLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)->[cultureLeaderTitle]</li>
+    <li>memeLeaderAdjective->celestial</li>
+    <li>memeLeaderAdjective->dragonborn</li>
+    <li>memeLeaderAdjective->grand</li>
+    <li>memeLeaderAdjective->eternal</li>
+    <li>memeLeaderAdjective->supreme</li>
+    <li>memeLeaderNoun->warden</li>
+    <li>memeLeaderNoun->highlord</li>
+    <li>memeLeaderNoun->guardian</li>
+    <li>memeLeaderNoun->sovereign</li>
+    <li>memeLeaderNoun->keeper</li>
+    <li>cultureLeaderTitle->[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective->celestial</li>
+    <li>cultureLeaderAdjective->dragonborn</li>
+    <li>cultureLeaderAdjective->grand</li>
+    <li>cultureLeaderAdjective->eternal</li>
+    <li>cultureLeaderAdjective->supreme</li>
+    <li>cultureLeaderNoun->warden</li>
+    <li>cultureLeaderNoun->highlord</li>
+    <li>cultureLeaderNoun->guardian</li>
+    <li>cultureLeaderNoun->sovereign</li>
+    <li>cultureLeaderNoun->keeper</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [memeLeaderAdjective] [memeLeaderNoun] [cultureLeaderAdjective] [cultureLeaderNoun] [cultureLeaderTitle] -->
+  <Crows_LeaderTitleMakerVelonir.rulePack.rulesStrings>
+    <li>r_leaderTitle(p=6)-&gt;[memeLeaderNoun] [memeLeaderAdjective]</li>
+    <li>r_leaderTitle(p=3)-&gt;[memeLeaderNoun] [cultureLeaderAdjective]</li>
+    <li>r_leaderTitle(p=1)-&gt;[cultureLeaderNoun] [memeLeaderAdjective]</li>
+    <li>r_leaderTitle(p=1)-&gt;[cultureLeaderTitle]</li>
+    <li>memeLeaderAdjective-&gt;céleste</li>
+    <li>memeLeaderAdjective-&gt;draconique</li>
+    <li>memeLeaderAdjective-&gt;vénérable</li>
+    <li>memeLeaderAdjective-&gt;éternel</li>
+    <li>memeLeaderAdjective-&gt;suprême</li>
+    <li>memeLeaderNoun-&gt;gardien</li>
+    <li>memeLeaderNoun-&gt;haut seigneur</li>
+    <li>memeLeaderNoun-&gt;protecteur</li>
+    <li>memeLeaderNoun-&gt;souverain</li>
+    <li>memeLeaderNoun-&gt;dépositaire</li>
+    <li>cultureLeaderTitle-&gt;[cultureLeaderNoun] [cultureLeaderAdjective]</li>
+    <li>cultureLeaderAdjective-&gt;céleste</li>
+    <li>cultureLeaderAdjective-&gt;draconique</li>
+    <li>cultureLeaderAdjective-&gt;vénérable</li>
+    <li>cultureLeaderAdjective-&gt;éternel</li>
+    <li>cultureLeaderAdjective-&gt;suprême</li>
+    <li>cultureLeaderNoun-&gt;gardien</li>
+    <li>cultureLeaderNoun-&gt;haut seigneur</li>
+    <li>cultureLeaderNoun-&gt;protecteur</li>
+    <li>cultureLeaderNoun-&gt;souverain</li>
+    <li>cultureLeaderNoun-&gt;dépositaire</li>
+  </Crows_LeaderTitleMakerVelonir.rulePack.rulesStrings>
+
+</LanguageData>

@@ -1,4 +1,4 @@
-// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 109 mods attendus, generes le 2026-12-23.
+// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 111 objets attendus, generes le 2026-12-23.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -74,6 +74,7 @@
   ["3774922633", "Pick Up And Haul - Shared Storage Access"],
   ["3781161160", "Plants Are Fun"],
   ["2018276375", "Plasteel Surgery (Continued)"],
+  ["717632155", "PowerSwitch"],
   ["2898000489", "Prison Commons (Continued)"],
   ["3654068121", "Prisoners Can Betray"],
   ["2595360307", "Prisoners Dont Have Keys"],
@@ -85,6 +86,7 @@
   ["2567364887", "Reclaim, Reuse, Recycle (Continued)"],
   ["2692669482", "Relevant Stats In Description"],
   ["2040207011", "Remove All Bodyparts (Continued)"],
+  ["3743710674", "RimJoust"],
   ["3817820660", "RimMarket"],
   ["2280318231", "Roads of the Rim (Continued)"],
   ["2846919540", "Royal Thrumbos (Continued)"],

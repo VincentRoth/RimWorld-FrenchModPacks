@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: onion plant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VCE_Onion.label>oignon</VCE_Onion.label>
+  <!-- EN: An edible bulb of pungent, savory taste and smell with almost as many varieties as cooking applications.\n\n<color=#E5E54C>Gameplay effect:</color> Onion isn't affected by blight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <VCE_Onion.description>Un bulbe comestible au goût et à l'odeur piquants et savoureux, aux variétés presque aussi nombreuses que ses usages en cuisine.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; l'oignon n'est pas touché par le mildiou.</VCE_Onion.description>
+  <!-- EN: cabbage plant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VCE_Cabbage.label>chou</VCE_Cabbage.label>
+  <!-- EN: A somewhat hardy, leafy green vegetable, often chopped and then fermented or stewed. This particular strain seems highly resistant to airborne toxin and radiation. \n\n<color=#E5E54C>Gameplay effect:</color> Cabbages are unaffected by toxic fallout and, contrary to other plants, won't die from it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <VCE_Cabbage.description>Un légume-feuille vert assez robuste, souvent émincé puis fermenté ou mijoté. Cette variété semble très résistante aux toxines dans l'air et aux radiations.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; les choux ne sont pas affectés par les retombées toxiques et, contrairement aux autres plantes, n'en meurent pas.</VCE_Cabbage.description></LanguageData>

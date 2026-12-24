@@ -177,6 +177,8 @@
     <li IfModActive="bodlosh.weaponstats">1.7/T/974d78</li>
     <!-- co.uk.epicguru.whatsthatmod -->
     <li IfModActive="co.uk.epicguru.whatsthatmod">1.7/T/7f9f9c</li>
+    <!-- dankpyon.medieval.overhaul avec ferny.categoriesdropdowns -->
+    <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="ferny.categoriesdropdowns" IfModNotActive="dibolic.FrenchModsPack.Medieval">1.7/T/12918d</li>
     <!-- yoann.somemorejobs avec imranfish.xmlextensions -->
     <li IfModActive="imranfish.xmlextensions" IfModActiveAll="yoann.somemorejobs">1.7/T/1c2692</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
