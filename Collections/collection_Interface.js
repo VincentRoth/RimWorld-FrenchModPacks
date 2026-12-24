@@ -1,9 +1,32 @@
-// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 90 mods attendus, generes le 2026-12-23.
+// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 113 objets attendus, generes le 2026-12-24.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
   ["3559591864", "[DR] Where\u0027s My Treasure"],
+  ["3831602102", "[LFS] UI Rethemed - Animals"],
+  ["3830054994", "[LFS] UI Rethemed - Architect"],
+  ["3852278467", "[LFS] UI Rethemed - Assign"],
+  ["3828206639", "[LFS] UI Rethemed - Colonist Card"],
+  ["3847790828", "[LFS] UI Rethemed - Colonist Portrait"],
+  ["3832843406", "[LFS] UI Rethemed - Core"],
+  ["3832850311", "[LFS] UI Rethemed - Factions"],
+  ["3830774158", "[LFS] UI Rethemed - History"],
+  ["3834172773", "[LFS] UI Rethemed - Ideology"],
+  ["3843294270", "[LFS] UI Rethemed - Info Card"],
+  ["3825029855", "[LFS] UI Rethemed - Inspector Tabs"],
+  ["3850563963", "[LFS] UI Rethemed - Loading Screen"],
+  ["3826865706", "[LFS] UI Rethemed - Main Bar"],
+  ["3827650605", "[LFS] UI Rethemed - Notifications"],
+  ["3854696459", "[LFS] UI Rethemed - Plants"],
+  ["3861624222", "[LFS] UI Rethemed - Psycasts"],
+  ["3829391880", "[LFS] UI Rethemed - Quests"],
+  ["3840876824", "[LFS] UI Rethemed - Relationships"],
+  ["3856674104", "[LFS] UI Rethemed - Research"],
+  ["3853842975", "[LFS] UI Rethemed - Saves"],
+  ["3844746798", "[LFS] UI Rethemed - Schedule"],
+  ["3828731834", "[LFS] UI Rethemed - Wildlife"],
+  ["3835296643", "[LFS] UI Rethemed - Work"],
   ["3753101034", "[UR] Better Filter for Storage, Clothes and Food Restrictions"],
   ["3794072113", "[UR] Mark Book Status"],
   ["3761873351", "Apparel Policy Builder"],

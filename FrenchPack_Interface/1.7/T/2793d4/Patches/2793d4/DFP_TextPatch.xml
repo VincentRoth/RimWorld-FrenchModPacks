@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="TameAttempt"]//li[normalize-space(label)="tamed"]/label</xpath>
+    <value><label>apprivoisé</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="RecruitAttempt"]//li[normalize-space(label)="recruited"]/label</xpath>
+    <value><label>recruté</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="RomanceAttempt"]//li[normalize-space(label)="new lovers"]/label</xpath>
+    <value><label>nouveaux amants</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="EnslaveAttempt"]//li[normalize-space(label)="enslaved"]/label</xpath>
+    <value><label>en esclavage</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="ConvertIdeoAttempt"]//li[normalize-space(label)="converted"]/label</xpath>
+    <value><label>converti</label></value>
+  </Operation>
+</Patch>

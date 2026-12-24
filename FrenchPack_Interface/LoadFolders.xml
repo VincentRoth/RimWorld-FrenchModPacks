@@ -3,6 +3,52 @@
   <v1.7>
     <!-- mjcg.wheresmytreasure -->
     <li IfModActive="mjcg.wheresmytreasure">1.7/T/01ca90</li>
+    <!-- lazyfridaystudio.uirethemed.animals -->
+    <li IfModActive="lazyfridaystudio.uirethemed.animals">1.7/T/c2edb5</li>
+    <!-- lazyfridaystudio.uirethemed.architect -->
+    <li IfModActive="lazyfridaystudio.uirethemed.architect">1.7/T/c30eb7</li>
+    <!-- lazyfridaystudio.uirethemed.assign -->
+    <li IfModActive="lazyfridaystudio.uirethemed.assign">1.7/T/a57d8b</li>
+    <!-- lazyfridaystudio.uirethemed.colonistcard -->
+    <li IfModActive="lazyfridaystudio.uirethemed.colonistcard">1.7/T/b90afd</li>
+    <!-- lazyfridaystudio.uirethemed.colonistportrait -->
+    <li IfModActive="lazyfridaystudio.uirethemed.colonistportrait">1.7/T/49fc7a</li>
+    <!-- lazyfridaystudio.uirethemed.core -->
+    <li IfModActive="lazyfridaystudio.uirethemed.core">1.7/T/ec7f8b</li>
+    <!-- lazyfridaystudio.uirethemed.factions -->
+    <li IfModActive="lazyfridaystudio.uirethemed.factions">1.7/T/d85f2b</li>
+    <!-- lazyfridaystudio.uirethemed.history -->
+    <li IfModActive="lazyfridaystudio.uirethemed.history">1.7/T/dac7dc</li>
+    <!-- lazyfridaystudio.uirethemed.ideology -->
+    <li IfModActive="lazyfridaystudio.uirethemed.ideology">1.7/T/91e8f1</li>
+    <!-- lazyfridaystudio.uirethemed.infocard -->
+    <li IfModActive="lazyfridaystudio.uirethemed.infocard">1.7/T/c3f0f6</li>
+    <!-- lazyfridaystudio.uirethemed.inspectortabs -->
+    <li IfModActive="lazyfridaystudio.uirethemed.inspectortabs">1.7/T/aeaac6</li>
+    <!-- lazyfridaystudio.uirethemed.loadingscreen -->
+    <li IfModActive="lazyfridaystudio.uirethemed.loadingscreen">1.7/T/0a6b4d</li>
+    <!-- lazyfridaystudio.uirethemed.mainbar -->
+    <li IfModActive="lazyfridaystudio.uirethemed.mainbar">1.7/T/62e245</li>
+    <!-- lazyfridaystudio.uirethemed.notifications -->
+    <li IfModActive="lazyfridaystudio.uirethemed.notifications">1.7/T/81cb83</li>
+    <!-- lazyfridaystudio.uirethemed.plants -->
+    <li IfModActive="lazyfridaystudio.uirethemed.plants">1.7/T/1a073b</li>
+    <!-- lazyfridaystudio.uirethemed.psycasts -->
+    <li IfModActive="lazyfridaystudio.uirethemed.psycasts">1.7/T/fa94d9</li>
+    <!-- lazyfridaystudio.uirethemed.quests -->
+    <li IfModActive="lazyfridaystudio.uirethemed.quests">1.7/T/b90ef6</li>
+    <!-- lazyfridaystudio.uirethemed.relationships -->
+    <li IfModActive="lazyfridaystudio.uirethemed.relationships">1.7/T/84119b</li>
+    <!-- lazyfridaystudio.uirethemed.research -->
+    <li IfModActive="lazyfridaystudio.uirethemed.research">1.7/T/18a313</li>
+    <!-- lazyfridaystudio.uirethemed.saves -->
+    <li IfModActive="lazyfridaystudio.uirethemed.saves">1.7/T/2793d4</li>
+    <!-- lazyfridaystudio.uirethemed.schedule -->
+    <li IfModActive="lazyfridaystudio.uirethemed.schedule">1.7/T/6ccabc</li>
+    <!-- lazyfridaystudio.uirethemed.wildlife -->
+    <li IfModActive="lazyfridaystudio.uirethemed.wildlife">1.7/T/c99063</li>
+    <!-- lazyfridaystudio.uirethemed.work -->
+    <li IfModActive="lazyfridaystudio.uirethemed.work">1.7/T/f87b17</li>
     <!-- uranv.betterfilter -->
     <li IfModActive="uranv.betterfilter">1.7/T/b271e3</li>
     <!-- uranv.markbookstatus -->
@@ -181,8 +227,16 @@
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="ferny.categoriesdropdowns" IfModNotActive="dibolic.FrenchModsPack.Medieval">1.7/T/12918d</li>
     <!-- yoann.somemorejobs avec imranfish.xmlextensions -->
     <li IfModActive="imranfish.xmlextensions" IfModActiveAll="yoann.somemorejobs">1.7/T/1c2692</li>
+    <!-- lazyfridaystudio.uirethemed.psycasts sans vpe.hydromancer.sentinel -->
+    <li IfModActive="lazyfridaystudio.uirethemed.psycasts" IfModNotActive="vpe.hydromancer.sentinel">1.7/T/4c22d9</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim" IfModNotActive="dibolic.FrenchModsPack.Colons,dibolic.FrenchModsPack.Equipement">1.7/T/54cbff</li>
+    <!-- lazyfridaystudio.uirethemed.psycasts avec astryl.psycasts -->
+    <li IfModActive="astryl.psycasts" IfModActiveAll="lazyfridaystudio.uirethemed.psycasts">1.7/T/5a6d59</li>
+    <!-- lazyfridaystudio.uirethemed.psycasts sans astryl.psycasts -->
+    <li IfModActive="lazyfridaystudio.uirethemed.psycasts" IfModNotActive="astryl.psycasts">1.7/T/5e275e</li>
+    <!-- lazyfridaystudio.uirethemed.psycasts avec vpe.hydromancer.sentinel -->
+    <li IfModActive="vpe.hydromancer.sentinel" IfModActiveAll="lazyfridaystudio.uirethemed.psycasts">1.7/T/94555b</li>
     <!-- adaptive.primitivestorage avec ferny.categoriesdropdowns -->
     <li IfModActive="adaptive.primitivestorage" IfModActiveAll="ferny.categoriesdropdowns" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/98dbfd</li>
     <!-- yoann.somemorejobs sans imranfish.xmlextensions -->

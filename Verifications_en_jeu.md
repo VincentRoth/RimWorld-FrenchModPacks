@@ -102,6 +102,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Research Commission : noms de recherche générés en français (onglet « Commandes », terminal, titres de quête « Contrat : … »), listes ajoutées (`Fields_Masculine`, `Fields_Feminine`, `Prefixes_Feminine`) lues sans erreur au rapport (Factions, 27/11).
 - [ ] Animal Tab : filtres et colonne « dresseur » (Biomes, 27/11).
 - [ ] Emplois du temps (Preset Work Schedules, Sleek Work Schedule Tab) : heures « {0}:00 » ; l'espace insécable devant « :00 » a été retirée à la main, à refaire si la typographie est relancée (Interface, 28/11).
+- [ ] LFS UI Rethemed (23 mods, 24/12/2026) : sur chaque onglet du thème, regarder les en-têtes de colonnes, étiquettes et boutons (textes longs coupés ?) : Travail (attribution automatique, modèles, priorités horaires, pinceau), Animaux, Faune, Assignations (silhouette, teintures), Planning ; petites étiquettes d'état accordées au nom qu'elles qualifient (« Prête », « Verrouillée », « Détenue ») ; barre principale (date, réglages) ; fenêtre des sauvegardes ; paramètres de Core.
 
 ## 9. Idéologie et rituels
 

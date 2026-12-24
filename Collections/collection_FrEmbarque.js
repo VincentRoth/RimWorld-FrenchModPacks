@@ -1,4 +1,4 @@
-// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 111 objets attendus, generes le 2026-12-23.
+// Collection Steam « Mods au francais embarque » (Inventaire\Francais_embarque.csv) : 113 objets attendus, generes le 2026-12-24.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -64,6 +64,7 @@
   ["3235960401", "Move Interaction Cell"],
   ["2909126210", "New Game Plus"],
   ["2439159828", "New Limbs Needs Training"],
+  ["3859914593", "No More F*cking Tabs!"],
   ["3841078351", "Overlord Warcasket"],
   ["3656819555", "Party Your F****** Ass Off (Continued)"],
   ["3583129312", "Pass It Through The Window! (Continued)"],
@@ -75,6 +76,7 @@
   ["3781161160", "Plants Are Fun"],
   ["2018276375", "Plasteel Surgery (Continued)"],
   ["717632155", "PowerSwitch"],
+  ["3854587272", "Predictable Weather"],
   ["2898000489", "Prison Commons (Continued)"],
   ["3654068121", "Prisoners Can Betray"],
   ["2595360307", "Prisoners Dont Have Keys"],
