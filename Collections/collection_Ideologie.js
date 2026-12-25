@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 48 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 47 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -20,7 +20,6 @@
   ["3753995127", "Cooking Specialist"],
   ["3511385838", "Do The Rituals Yourselves"],
   ["3334448055", "Dryads \u0026 Gauranlen Trees Reworked"],
-  ["3755480478", "Dryads \u0026 Gauranlen Trees Reworked - Auto Removal Fix"],
   ["2948947009", "Empiricism and Faith - Mort\u0027s Ideologies: Memes and Precepts"],
   ["3631409888", "Entitled Specialists"],
   ["3619147320", "Genomics (Continued)"],

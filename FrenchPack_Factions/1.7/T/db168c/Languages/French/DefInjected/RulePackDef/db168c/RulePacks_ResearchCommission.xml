@@ -184,7 +184,7 @@
     <li>r_flavor-&gt;Une discipline qui associe la théorie à de nombreux essais sur le terrain, surtout utile pour [rc_domain].</li>
     <li>r_flavor-&gt;Elle vise surtout l'efficacité dans [rc_domain] ; ses résultats passent généralement droit en production.</li>
     <li>r_flavor-&gt;Elle cherche les meilleurs paramètres à force d'essais répétés sans fin. Un travail fastidieux, mais les conclusions tiennent.</li>
-    <li>r_flavor-&gt;Un ensemble d'améliorations dans [rc_domain], courant sur les mondes avancés mais rarement maîtrisé sur la bordure.</li>
+    <li>r_flavor-&gt;Un ensemble d'améliorations dans [rc_domain], courant sur les mondes avancés mais rarement maîtrisé sur la Bordure.</li>
     <li>r_flavor-&gt;Elle se situe entre la théorie pure et l'ingénierie, et exige de solides bases en mathématiques.</li>
     <li>r_flavor-&gt;Une tentative d'expliquer un phénomène courant que personne n'a jamais pris au sérieux.</li>
     <li>r_flavor-&gt;Un domaine réputé pour sa rigueur, où chaque conclusion doit survivre à plusieurs vérifications indépendantes.</li>
@@ -196,7 +196,7 @@
     <li>r_flavor-&gt;Autrefois très utilisée dans les anciens mondes, elle ne survit plus que dans des archives éparses.</li>
     <li>r_flavor-&gt;Née comme un sous-produit d'une expérience ratée, elle est devenue un domaine à part entière.</li>
     <li>r_flavor-&gt;À la mode il y a [rc_years], elle a disparu avec son époque.</li>
-    <li>r_flavor-&gt;La difficulté tient à [rc_obstacle] : les progrès ont donc toujours été lents.</li>
+    <li>r_flavor-&gt;La difficulté tient à [rc_obstacle] ; les progrès ont donc toujours été lents.</li>
     <li>r_flavor-&gt;Le cadre théorique est en grande partie complet ; ce qui manque, ce sont assez de données expérimentales.</li>
     <li>r_flavor-&gt;L'essentiel de la démonstration est déjà fait. Il reste surtout à vérifier.</li>
     <li>r_flavor-&gt;Seule une poignée de colonies sait le faire, et aucune ne partage son savoir.</li>
@@ -210,7 +210,7 @@
     <li>r_flavor-&gt;Les expériences demandent peu de matériel et énormément de patience.</li>
     <li>r_flavor-&gt;Personne ne doute que ça marche ; ce sur quoi personne ne s'accorde, c'est pourquoi.</li>
     <li>r_flavor-&gt;Une percée dans ce domaine pourrait signifier [rc_benefit].</li>
-    <li>r_flavor-&gt;Ses résultats valent directement pour [rc_domain] : il y a donc toujours quelqu'un prêt à payer pour eux.</li>
+    <li>r_flavor-&gt;Ses résultats valent directement pour [rc_domain] ; il y a donc toujours quelqu'un prêt à payer pour eux.</li>
     <li>r_flavor-&gt;Aussi obscure qu'elle paraisse, elle fait plus pour [rc_domain] qu'on ne le croit.</li>
     <li>r_flavor-&gt;Des [rc_people] s'y intéressent de près, car elle promet [rc_benefit].</li>
     <li>r_flavor-&gt;Si tout se passe bien, [rc_domain] pourrait devenir nettement plus efficace.</li>
@@ -223,10 +223,10 @@
     <li>r_flavor-&gt;Les ingénieurs étrangers y voient de l'ingénierie élémentaire ; les chamans tribaux en ont leur propre explication.</li>
     <li>r_flavor-&gt;Les scribes impériaux la classent parmi les sujets à suivre, sans jamais l'avoir financée.</li>
     <li>r_flavor-&gt;Les marchands orbitaux vendent parfois des documents sur le sujet, toujours à des prix absurdes et jamais complets.</li>
-    <li>r_flavor-&gt;Sur la bordure, ceux qui maîtrisent ce sujet sont généralement bien payés.</li>
+    <li>r_flavor-&gt;Sur la Bordure, ceux qui maîtrisent ce sujet sont généralement bien payés.</li>
     <li>r_flavor-&gt;Bien des colonies ont tenté de l'étudier seules ; la plupart ont abandonné en chemin.</li>
     <li>r_flavor-&gt;Les bandes de pirates cherchent depuis longtemps des documents sur le sujet, pour des raisons que personne ne comprend.</li>
-    <li>r_flavor-&gt;Sur les mondes avancés, les enfants l'apprendraient à l'école. Sur la bordure, c'est un sujet d'étude sérieux.</li>
+    <li>r_flavor-&gt;Sur les mondes avancés, les enfants l'apprendraient à l'école. Sur la Bordure, c'est un sujet d'étude sérieux.</li>
     <li>r_flavor-&gt;Les vieux mineurs ne jurent que par elle. Les jeunes chercheurs essaient encore de comprendre pourquoi elle marche.</li>
     <li>r_flavor-&gt;Le seul véritable expert est en hypersommeil depuis des décennies, et personne ne sait comment le réveiller.</li>
     <li>r_flavor-&gt;Le premier prototype était alimenté par un boomalope très peu coopératif.</li>
@@ -237,7 +237,7 @@
     <li>r_flavor-&gt;Les meilleurs résultats ont tous été obtenus pendant des éclipses. Personne ne sait l'expliquer.</li>
     <li>r_flavor-&gt;L'ouvrage de référence est d'une épaisseur énorme, et personne ne l'a jamais lu en entier.</li>
     <li>r_flavor-&gt;Ses détracteurs y voient de vieilles idées dans un nouvel emballage ; ses partisans répondent que les détracteurs n'y ont jamais rien compris.</li>
-    <li>r_flavor-&gt;Elle demande de très nombreux échantillons à comparer : les chercheurs passent donc souvent des jours sur le terrain.</li>
+    <li>r_flavor-&gt;Elle demande de très nombreux échantillons à comparer ; les chercheurs passent donc souvent des jours sur le terrain.</li>
     <li>r_flavor-&gt;Les expériences doivent se dérouler à des températures strictement contrôlées ; le moindre écart ruine les données.</li>
     <li>r_flavor-&gt;Les équations de base sont étonnamment simples. Les faire tenir en pratique, voilà la difficulté.</li>
     <li>r_flavor-&gt;Sur un tel projet, l'essentiel du temps passe à étalonner les instruments.</li>
@@ -301,7 +301,7 @@
     <li>rc_obstacle-&gt;des échantillons qui se gâtent vite</li>
     <li>rc_obstacle-&gt;des cycles d'expérience très longs</li>
     <li>rc_obstacle-&gt;l'absence de tout moyen fiable de la mesurer</li>
-    <li>rc_obstacle-&gt;des sources éparpillées sur toute la bordure</li>
+    <li>rc_obstacle-&gt;des sources éparpillées sur toute la Bordure</li>
     <li>rc_years-&gt;des décennies</li>
     <li>rc_years-&gt;près d'un siècle</li>
     <li>rc_years-&gt;plus d'un siècle</li>

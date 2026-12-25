@@ -90,7 +90,7 @@
   <!-- Contexte: En-tête de section -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
-  <DoctorTriage_Settings_DoctorsHeader>Médecins</DoctorTriage_Settings_DoctorsHeader>
+  <DoctorTriage_Settings_DoctorsHeader>Docteurs</DoctorTriage_Settings_DoctorsHeader>
 
   <!-- EN: Call doctors to an emergency -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -195,8 +195,7 @@
   <DoctorTriage_Preset_Thorough>Approfondi</DoctorTriage_Preset_Thorough>
 
   <!-- EN: Custom -->
-  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
-  <DoctorTriage_Preset_Custom>Personnalisée</DoctorTriage_Preset_Custom>
+  <DoctorTriage_Preset_Custom>Personnalisé</DoctorTriage_Preset_Custom>
 
   <!-- EN: Lightest on the game. Looks at fewer doctors, patients and medicine at once, so a very large emergency is planned less completely. -->
   <!-- Contexte: Description / infobulle -->
@@ -422,7 +421,7 @@
   <DoctorTriage_Reason_MedicinePolicy>Les soins de ce patient sont réglés sur « aucun soutien médical ».</DoctorTriage_Reason_MedicinePolicy>
 
   <!-- EN: This patient is not in a sleeping spot or bed this colony has claimed. -->
-  <DoctorTriage_Reason_NotInClaimedBed>Ce patient n'est pas dans un lit ou un emplacement de couchage attribué par cette colonie.</DoctorTriage_Reason_NotInClaimedBed>
+  <DoctorTriage_Reason_NotInClaimedBed>Ce patient n'est pas dans un lit ou un emplacement de couchage revendiqué par cette colonie.</DoctorTriage_Reason_NotInClaimedBed>
 
   <!-- EN: This patient's current state is left to vanilla's own medical work. -->
   <DoctorTriage_Reason_PolicyExcluded>L'état actuel de ce patient est laissé au travail médical du jeu.</DoctorTriage_Reason_PolicyExcluded>
@@ -481,7 +480,7 @@
 
   <!-- EN: Prisoners -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
-  <DoctorTriage_PatientCategory_Prisoners>prisonniers</DoctorTriage_PatientCategory_Prisoners>
+  <DoctorTriage_PatientCategory_Prisoners>Prisonniers</DoctorTriage_PatientCategory_Prisoners>
 
   <!-- EN: Slaves -->
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->

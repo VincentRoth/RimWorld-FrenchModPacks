@@ -66,7 +66,7 @@
   <!-- EN: machine gun turret -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <FTC_TwinMG_Gun.verbs.Verb_Shoot.label>tourelle de mitrailleuse</FTC_TwinMG_Gun.verbs.Verb_Shoot.label>
+  <FTC_TwinMG_Gun.verbs.Verb_Shoot.label>tourelle à mitrailleuse</FTC_TwinMG_Gun.verbs.Verb_Shoot.label>
 
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -85,6 +85,6 @@
   <!-- EN: autocannon turret -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <FTC_Autocannon_Gun.verbs.Verb_Shoot.label>tourelle à canon automatique</FTC_Autocannon_Gun.verbs.Verb_Shoot.label>
+  <FTC_Autocannon_Gun.verbs.Verb_Shoot.label>tourelle autocanon</FTC_Autocannon_Gun.verbs.Verb_Shoot.label>
 
 </LanguageData>

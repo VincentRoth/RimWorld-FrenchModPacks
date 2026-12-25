@@ -27,7 +27,7 @@
   <!-- EN: An external magnetic coil module. It utilizes high-voltage electromagnetic fields to supercharge projectiles, significantly increasing impact damage at the cost of increased weight and aiming time.\n\nCompatible with select electromagnetic weapons.\n\n**Special Ability:** Overloads the coils to release a shockwave, knocking back and stunning nearby enemies.\n\n<color=#D20103>[CELETECH Group Disclaimer: Frequent overcharging may lead to catastrophic structural failure. We accept no liability for damages resulting from the use of sub-standard weapons or uncertified modifications!]</color> -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#D20103> [CELETECH Group Disclaimer: Frequent overcharging may lead to catastrophic structural failure. We accept no liability for damages resulting from the use of sub-standard weapons or uncertified modifications!] </color> -->
-  <CMC_Accessory_EMBooster.description>Un module de bobine magnétique externe. Il utilise des champs électromagnétiques à haute tension pour suralimenter les projectiles, ce qui augmente nettement les dégâts à l'impact au prix d'un poids accru et d'un temps de visée plus long.\n\nCompatible avec certaines armes électromagnétiques.\n\n**Capacité spéciale :** surcharge les bobines pour libérer une onde de choc qui repousse et étourdit les ennemis proches.\n\n&lt;color=#D20103&gt;[CELETECH Group Disclaimer: Frequent overcharging may lead to catastrophic structural failure. We accept no liability for damages resulting from the use of sub-standard weapons or uncertified modifications!]&lt;/color&gt;</CMC_Accessory_EMBooster.description>
+  <CMC_Accessory_EMBooster.description>Un module de bobine magnétique externe. Il utilise des champs électromagnétiques à haute tension pour suralimenter les projectiles, ce qui augmente nettement les dégâts à l'impact au prix d'un poids accru et d'un temps de visée plus long.\n\nCompatible avec certaines armes électromagnétiques.\n\n**Capacité spéciale :** surcharge les bobines pour libérer une onde de choc qui repousse et étourdit les ennemis proches.\n\n&lt;color=#D20103&gt;[Avertissement du groupe CELETECH : une surcharge fréquente peut entraîner une défaillance structurelle catastrophique. Nous déclinons toute responsabilité en cas de dommages dus à l'emploi d'armes de qualité inférieure ou de modifications non certifiées !]&lt;/color&gt;</CMC_Accessory_EMBooster.description>
 
   <!-- EN: Psy-Resonator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -54,12 +54,12 @@
 
   <!-- EN: An auxiliary positron arc emitter. Each hit discharges 3-5 condensed arcs at nearby hostiles, delivering thermal burn, EMP interference and neural shock. Requires the Custom Weapon Accessories research. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <CMC_Accessory_PositronArc.description>Un émetteur auxiliaire d'arcs de positrons. Chaque coup touché décharge 3 à 5 arcs condensés sur les hostiles proches, infligeant une brûlure thermique, des interférences EMP et un choc neuronal. Nécessite la recherche « accessoires d'arme sur mesure ».</CMC_Accessory_PositronArc.description>
+  <CMC_Accessory_PositronArc.description>Un émetteur auxiliaire d'arcs de positrons. Chaque coup touché décharge 3 à 5 arcs condensés sur les hostiles proches, infligeant une brûlure thermique, des interférences IEM et un choc neuronal. Nécessite la recherche « accessoires d'arme sur mesure ».</CMC_Accessory_PositronArc.description>
 
   <!-- EN: SR Heat-Cap Magazine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <CMC_SR_MagCapacity.label>chargeur SR capacité thermique</CMC_SR_MagCapacity.label>
+  <CMC_SR_MagCapacity.label>chargeur SR à capacité thermique</CMC_SR_MagCapacity.label>
 
   <!-- EN: High-capacity heat sink magazine for the QBZ-251L. Greatly increases heat capacity (+200) at slightly slower cooling (x0.95). Factory default for the rifle. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -68,7 +68,7 @@
   <!-- EN: SR Cryo-Radiator Mag -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <CMC_SR_MagCoolDown.label>chargeur SR cryo-radiateur</CMC_SR_MagCoolDown.label>
+  <CMC_SR_MagCoolDown.label>chargeur SR à cryo-radiateur</CMC_SR_MagCoolDown.label>
 
   <!-- EN: Active cryo-radiator magazine for the QBZ-251L. Cooling speed x1.2 with +1 fixed heat dissipation per second, at the cost of a longer overheat reload (x1.25). Requires the Custom Accessories research. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

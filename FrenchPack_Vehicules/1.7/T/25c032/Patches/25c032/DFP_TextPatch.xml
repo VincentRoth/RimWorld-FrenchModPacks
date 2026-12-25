@@ -4,7 +4,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/Vehicles.VehicleDef[defName="VVE_Bunsen"]//li[normalize-space(gizmoLabel)="coaxial MG"]/gizmoLabel</xpath>
-    <value><gizmoLabel>mitr. coaxiale</gizmoLabel></value>
+    <value><gizmoLabel>Mitr. coaxiale</gizmoLabel></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
@@ -19,7 +19,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/Vehicles.VehicleDef[defName="VVE_Bulldog"]//li[normalize-space(gizmoLabel)="bow MG"]/gizmoLabel</xpath>
-    <value><gizmoLabel>Mitrailleuse avant</gizmoLabel></value>
+    <value><gizmoLabel>Mitrailleuse de caisse</gizmoLabel></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
@@ -224,7 +224,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_SiegeEngine_UpgradeTree"]//li[normalize-space(label)="Bow autocannon"]/label</xpath>
-    <value><label>Canon automatique avant</label></value>
+    <value><label>Canon automatique de caisse</label></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>

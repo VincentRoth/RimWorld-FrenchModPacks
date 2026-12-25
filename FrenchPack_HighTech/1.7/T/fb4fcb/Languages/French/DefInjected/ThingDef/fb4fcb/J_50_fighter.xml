@@ -15,7 +15,7 @@
 
   <!-- EN: Switching between takeoff and landing, the "Eclipse" FH-203 belongs to a fixed wing aerocraft and requires an unobstructed distance of more than 20 grids to launch and land. It can only attack during flight. After takeoff, move it with the right mouse button, right-click on Non-Player faction object to forcibly attack the target, right-click on our faction object to switch to follow mode. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <MYDE_CMC_J50X.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>Alterne entre décollage et atterrissage. Le « Eclipse » FH-203 est un aéronef à voilure fixe et nécessite une distance dégagée de plus de 20 cases pour décoller et atterrir. Il ne peut attaquer qu'en vol. Après le décollage, déplacez-le avec le clic droit ; faites un clic droit sur un objet d'une faction non joueuse pour attaquer de force la cible, et sur un objet de notre faction pour passer en mode suivi.</MYDE_CMC_J50X.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>
+  <MYDE_CMC_J50X.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>Alterne entre décollage et atterrissage. L'« Eclipse » FH-203 est un aéronef à voilure fixe et nécessite une distance dégagée de plus de 20 cases pour décoller et atterrir. Il ne peut attaquer qu'en vol. Après le décollage, déplacez-le avec le clic droit ; faites un clic droit sur un objet d'une faction non joueuse pour attaquer de force la cible, et sur un objet de notre faction pour passer en mode suivi.</MYDE_CMC_J50X.comps.Comp_MoveToTargetAndHover.TakeOffAndLanding_Icon_Description>
 
   <!-- EN: Fast loading -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -82,7 +82,7 @@
 
   <!-- EN: PL-27X multi-task swarm missile equipped with EMP pulse warhead. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <CMC_J50_AAM_EMP.description>Missile d'essaim multitâche PL-27X équipé d'une ogive à impulsion EMP.</CMC_J50_AAM_EMP.description>
+  <CMC_J50_AAM_EMP.description>Missile d'essaim multitâche PL-27X équipé d'une ogive à impulsion électromagnétique.</CMC_J50_AAM_EMP.description>
 
   <!-- EN: PL-27EX AAM -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -101,11 +101,11 @@
   <!-- EN: PL-X AAM(EMP) -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP.label>PL-X AAM (EMP)</MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP.label>
+  <MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP.label>PL-X AAM (IEM)</MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP.label>
 
   <!-- EN: PL-X AAM(EMP) -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP.description>PL-X AAM (EMP)</MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP.description>
+  <MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP.description>PL-X AAM (IEM)</MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP.description>
 
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -121,6 +121,6 @@
   <!-- EN: PL-X swarm missile(EMP) -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <CMC_Missile_AAM_EMP.label>missile d'essaim PL-X (EMP)</CMC_Missile_AAM_EMP.label>
+  <CMC_Missile_AAM_EMP.label>missile d'essaim PL-X (IEM)</CMC_Missile_AAM_EMP.label>
 
 </LanguageData>

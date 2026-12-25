@@ -9,11 +9,11 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/Vehicles.VehicleDef[defName="JASV_Warchief"]//li[normalize-space(label)="Left auxiliary gunner"]/label</xpath>
-    <value><label>Mitrailleur auxiliaire gauche</label></value>
+    <value><label>Tireur auxiliaire gauche</label></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/Vehicles.VehicleDef[defName="JASV_Warchief"]//li[normalize-space(label)="Right auxiliary gunner"]/label</xpath>
-    <value><label>Mitrailleur auxiliaire droit</label></value>
+    <value><label>Tireur auxiliaire droit</label></value>
   </Operation>
 </Patch>

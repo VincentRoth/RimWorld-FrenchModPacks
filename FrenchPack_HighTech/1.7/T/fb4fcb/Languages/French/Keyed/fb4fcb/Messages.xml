@@ -188,8 +188,7 @@
   <CMC_ColonySilver>Argent de la colonie : {0}</CMC_ColonySilver>
 
   <!-- EN: Home -->
-  <!-- Auto (mémoire de traduction, autre mod : polymeric.bedownershiptools) : à relire -->
-  <CMC_NavHome>Maison</CMC_NavHome>
+  <CMC_NavHome>Accueil</CMC_NavHome>
 
   <!-- EN: Points Shop -->
   <CMC_NavPointsShop>Boutique de points</CMC_NavPointsShop>
@@ -346,7 +345,7 @@
 
   <!-- EN: Drops an LS-9E 500kg EMP guided bomb at the designated location, disabling electronics and shields. -->
   <!-- Contexte: Description / infobulle -->
-  <CMC_PrecisionEMPStrikeDesc>Largue une bombe guidée EMP LS-9E de 500 kg à l'endroit désigné, désactivant l'électronique et les boucliers.</CMC_PrecisionEMPStrikeDesc>
+  <CMC_PrecisionEMPStrikeDesc>Largue une bombe guidée IEM LS-9E de 500 kg à l'endroit désigné, désactivant l'électronique et les boucliers.</CMC_PrecisionEMPStrikeDesc>
 
   <!-- EN: LS-9 Guided Bomb -->
   <CMC_PrecisionStrike>bombe guidée LS-9</CMC_PrecisionStrike>
@@ -449,7 +448,7 @@
   <CMC_AttackGreeting_7>Avertissement : préparation des tactiques de « négociation agressive ». Exigeons-nous une réponse des ennemis qui envahissent notre base, Commandant {0} ?</CMC_AttackGreeting_7>
 
   <!-- EN: Initiating final solution... Plotting close air support routes, calculating orbital strike trajectories... -->
-  <CMC_AttackGreeting_8>Lancement de la solution finale... Tracé des routes d'appui aérien rapproché, calcul des trajectoires de frappe orbitale...</CMC_AttackGreeting_8>
+  <CMC_AttackGreeting_8>Lancement de la solution ultime... Tracé des routes d'appui aérien rapproché, calcul des trajectoires de frappe orbitale...</CMC_AttackGreeting_8>
 
   <!-- EN: Sun Tzu said: Warfare is a matter of orbital supremacy! -->
   <CMC_AttackGreeting_9>Sun Tzu disait : la guerre est affaire de suprématie orbitale !</CMC_AttackGreeting_9>
@@ -520,8 +519,7 @@
   <TOT_Camo_Official>Officiel</TOT_Camo_Official>
 
   <!-- EN: Custom -->
-  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
-  <TOT_Camo_Custom>Personnalisée</TOT_Camo_Custom>
+  <TOT_Camo_Custom>Personnalisés</TOT_Camo_Custom>
 
   <!-- EN: No custom presets. -->
   <TOT_Camo_NoCustomPresets>Aucun préréglage personnalisé.</TOT_Camo_NoCustomPresets>
@@ -569,8 +567,7 @@
   <TOT_Camo_CurrentPattern>Actuel : {0}</TOT_Camo_CurrentPattern>
 
   <!-- EN: None -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
-  <TOT_Camo_None>Aucune</TOT_Camo_None>
+  <TOT_Camo_None>Aucun</TOT_Camo_None>
 
   <!-- EN: No Pattern (Solid) -->
   <TOT_Camo_NoPattern>Aucun motif (uni)</TOT_Camo_NoPattern>
@@ -586,8 +583,7 @@
   <TOT_Camo_InstalledAccessories>Accessoires installés</TOT_Camo_InstalledAccessories>
 
   <!-- EN: Uninstall -->
-  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
-  <TOT_Camo_Uninstall>Uninstall</TOT_Camo_Uninstall>
+  <TOT_Camo_Uninstall>Désinstaller</TOT_Camo_Uninstall>
 
   <!-- EN: No accessories installed. -->
   <TOT_Camo_NoInstalledAccessories>Aucun accessoire installé.</TOT_Camo_NoInstalledAccessories>
@@ -1062,7 +1058,7 @@
   <TOT_AltFire_RangeDesc>La portée maximale du mode de tir alternatif.</TOT_AltFire_RangeDesc>
 
   <!-- EN: Alt Fire Warmup -->
-  <TOT_AltFire_Warmup>Échauffement du tir alternatif</TOT_AltFire_Warmup>
+  <TOT_AltFire_Warmup>Temps de visée du tir alternatif</TOT_AltFire_Warmup>
 
   <!-- EN: The time required to aim before firing the alternative fire mode. -->
   <!-- Contexte: Description / infobulle -->
@@ -1222,8 +1218,7 @@
   <TOT_FunnelSlot_NotAvailable>Indisponible</TOT_FunnelSlot_NotAvailable>
 
   <!-- EN: Locked -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
-  <TOT_FunnelSlot_Locked>Verrouillés</TOT_FunnelSlot_Locked>
+  <TOT_FunnelSlot_Locked>Verrouillé</TOT_FunnelSlot_Locked>
 
   <!-- EN: Select drone... -->
   <TOT_FunnelSlot_Select>Choisir un funnel...</TOT_FunnelSlot_Select>
@@ -1264,7 +1259,7 @@
   <TOT_CEF_Main_Disabled_ThickRoof>Désactivé : sous un toit épais</TOT_CEF_Main_Disabled_ThickRoof>
 
   <!-- EN: Toggle Neural supercharge -->
-  <TOT_CEF_Neural>Activer ou désactiver la surcharge neurale</TOT_CEF_Neural>
+  <TOT_CEF_Neural>Activer ou désactiver la surcharge neuronale</TOT_CEF_Neural>
 
   <!-- EN: Disabled: need research to unlock! -->
   <TOT_CEF_Neural_Disabled>Désactivé : recherche requise pour le débloquer !</TOT_CEF_Neural_Disabled>
@@ -1281,7 +1276,7 @@
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Conserver tels quels : [Remote Control Protocol] -->
   <!-- Limite: ~95 car. (EN: 71) max=95 -->
-  <TOT_CommandForceAttack_Disabled_NoRadar>Technologie [Remote Control Protocol] verrouillée. Le ciblage forcé est indisponible.</TOT_CommandForceAttack_Disabled_NoRadar>
+  <TOT_CommandForceAttack_Disabled_NoRadar>Technologie « contrôle à distance » verrouillée. Le ciblage forcé est indisponible.</TOT_CommandForceAttack_Disabled_NoRadar>
 
   <!-- EN: Weapon is not ready. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
@@ -1535,8 +1530,7 @@
   <TurretUpgrade_Cost>Coût : {0}</TurretUpgrade_Cost>
 
   <!-- EN: free -->
-  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.charmweavers) : à relire -->
-  <TurretUpgrade_Cost_Free>libre</TurretUpgrade_Cost_Free>
+  <TurretUpgrade_Cost_Free>gratuit</TurretUpgrade_Cost_Free>
 
   <!-- EN: Work: {0}s -->
   <!-- Conserver tels quels : {0} -->
@@ -1714,8 +1708,7 @@
   <CMC_TabAccessoryContents>Armoire à accessoires</CMC_TabAccessoryContents>
 
   <!-- EN: Uninstall -->
-  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
-  <CMC_UninstallAccessory>Uninstall</CMC_UninstallAccessory>
+  <CMC_UninstallAccessory>Désinstaller</CMC_UninstallAccessory>
 
   <!-- EN: Accessories -->
   <TabAccessories>Accessoires</TabAccessories>
@@ -1872,7 +1865,7 @@
 
   <!-- EN: Stock -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
-  <CMC_AccSlot_Stock>Stock</CMC_AccSlot_Stock>
+  <CMC_AccSlot_Stock>Crosse</CMC_AccSlot_Stock>
 
   <!-- EN: Apply accessory changes ({0}) -->
   <!-- Conserver tels quels : {0} -->
@@ -1926,8 +1919,7 @@
   <CMC_WS_Burst>Rafale : {0}</CMC_WS_Burst>
 
   <!-- EN: Locked -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
-  <CMC_WS_LockedTech>Verrouillés</CMC_WS_LockedTech>
+  <CMC_WS_LockedTech>Verrouillé</CMC_WS_LockedTech>
 
   <!-- EN: Needs research: {0} -->
   <!-- Conserver tels quels : {0} -->

@@ -3,7 +3,7 @@
 
   <!-- EN: low-G adjuster -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <USAC_CivilianChild01.title>adapté de basse gravité</USAC_CivilianChild01.title>
+  <USAC_CivilianChild01.title>adapté à la faible gravité</USAC_CivilianChild01.title>
 
   <!-- EN: adjuster -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -16,7 +16,7 @@
 
   <!-- EN: low-G adjuster -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
-  <USAC_CivilianChild01.titleFemale>adapté de basse gravité</USAC_CivilianChild01.titleFemale>
+  <USAC_CivilianChild01.titleFemale>adaptée à la faible gravité</USAC_CivilianChild01.titleFemale>
 
   <!-- EN: adjuster -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
@@ -36,20 +36,20 @@
 
   <!-- EN: cadet -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <USAC_OfficerChild01.titleShortFemale>cadet</USAC_OfficerChild01.titleShortFemale>
+  <USAC_OfficerChild01.titleShortFemale>cadette</USAC_OfficerChild01.titleShortFemale>
 
   <!-- EN: [PAWN_nameDef] was trained as an officer cadet while still a child. Unable to repay the military academy's student loans, [PAWN_nameDef] was assigned to a frontier project. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] -->
-  <USAC_OfficerChild01.description>[PAWN_nameDef] a été formé{PAWN_gender ? : e} comme élève officier dès l'enfance. Incapable de rembourser les prêts étudiants de l'académie militaire, [PAWN_nameDef] a été affecté{PAWN_gender ? : e} à un projet de frontière.</USAC_OfficerChild01.description>
+  <USAC_OfficerChild01.description>[PAWN_nameDef] a été formé{PAWN_gender ? : e} comme élève officier dès l'enfance. Incapable de rembourser les prêts étudiants de l'académie militaire, [PAWN_nameDef] a été affecté{PAWN_gender ? : e} à un projet de colonisation.</USAC_OfficerChild01.description>
 
   <!-- EN: child orderly -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <USAC_OfficerChild02.title>estafette enfant</USAC_OfficerChild02.title>
+  <USAC_OfficerChild02.title>enfant ordonnance</USAC_OfficerChild02.title>
 
   <!-- EN: orderly -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <USAC_OfficerChild02.titleShort>estafette</USAC_OfficerChild02.titleShort>
+  <USAC_OfficerChild02.titleShort>ordonnance</USAC_OfficerChild02.titleShort>
 
   <!-- EN: [PAWN_nameDef] grew up on a colonial planet in permanent turmoil, running messages across front lines thick with jamming and hostile fire because nothing else could get through. Once the war ended, [PAWN_pronoun] finally got to go back to school. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -58,11 +58,11 @@
 
   <!-- EN: child orderly -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
-  <USAC_OfficerChild02.titleFemale>estafette enfant</USAC_OfficerChild02.titleFemale>
+  <USAC_OfficerChild02.titleFemale>enfant ordonnance</USAC_OfficerChild02.titleFemale>
 
   <!-- EN: orderly -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
-  <USAC_OfficerChild02.titleShortFemale>estafette</USAC_OfficerChild02.titleShortFemale>
+  <USAC_OfficerChild02.titleShortFemale>ordonnance</USAC_OfficerChild02.titleShortFemale>
 
   <!-- EN: son of martyrs -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -117,7 +117,7 @@
   <!-- EN: [PAWN_nameDef]'s family could not repay their loans and were shipped out to the rimworld to work. The rimworld killed [PAWN_nameDef]'s parents without ceremony, and [PAWN_nameDef] found [PAWN_objective]self the heir to a family debt that could hardly ever be paid off. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
-  <USAC_CivilianChild05.description>La famille de [PAWN_nameDef] ne pouvait pas rembourser ses prêts et a été envoyée travailler sur le monde de la Bordure. Celui-ci a tué les parents de [PAWN_nameDef] sans cérémonie, et [PAWN_nameDef] s'est {PAWN_gender ? retrouvé héritier : retrouvée héritière} d'une dette familiale presque impossible à rembourser.</USAC_CivilianChild05.description>
+  <USAC_CivilianChild05.description>La famille de [PAWN_nameDef] ne pouvait pas rembourser ses prêts et a été envoyée travailler sur un monde périphérique. Celui-ci a tué les parents de [PAWN_nameDef] sans cérémonie, et [PAWN_nameDef] s'est {PAWN_gender ? retrouvé héritier : retrouvée héritière} d'une dette familiale presque impossible à rembourser.</USAC_CivilianChild05.description>
 
   <!-- EN: debt inheritor -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -159,7 +159,7 @@
   <!-- EN: [PAWN_nameDef] descends from a colonial fleet that settled this rimworld. After the fleet moved on, the megacorporations moved in, and the price of simply staying alive climbed year after year. [PAWN_pronoun] was taught to shoot before [PAWN_pronoun] was taught much else. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
-  <USAC_CivilianChild07.description>[PAWN_nameDef] descend d'une flotte coloniale qui s'est installée sur ce monde de la Bordure. Après son départ, les mégacorporations sont arrivées, et le simple prix de la survie a grimpé d'année en année. On lui a appris à tirer avant presque tout le reste.</USAC_CivilianChild07.description>
+  <USAC_CivilianChild07.description>[PAWN_nameDef] descend d'une flotte coloniale qui s'est installée sur ce monde périphérique. Après son départ, les mégacorporations sont arrivées, et le simple prix de la survie a grimpé d'année en année. On lui a appris à tirer avant presque tout le reste.</USAC_CivilianChild07.description>
 
   <!-- EN: colonist descendant -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -171,7 +171,7 @@
 
   <!-- EN: dragoon shell refugee -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <USAC_MilitaryChild04.title>réfugié de carcasse de dragon</USAC_MilitaryChild04.title>
+  <USAC_MilitaryChild04.title>réfugié de carcasse de dragoon</USAC_MilitaryChild04.title>
 
   <!-- EN: wreck refugee -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -180,11 +180,11 @@
   <!-- EN: [PAWN_nameDef] spent childhood days scavenging for anything worth keeping, and childhood nights sheltering inside the gutted shell of a mobile dragoon in the war zone - right up until [PAWN_possessive] body grew too big to fit inside it. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
-  <USAC_MilitaryChild04.description>Enfant, [PAWN_nameDef] passait ses journées à fouiller les décombres et ses nuits à s'abriter dans la carcasse éventrée d'un dragon mobile en zone de guerre, jusqu'à devenir trop grand{PAWN_gender ? : e} pour y tenir.</USAC_MilitaryChild04.description>
+  <USAC_MilitaryChild04.description>Enfant, [PAWN_nameDef] passait ses journées à fouiller les décombres et ses nuits à s'abriter dans la carcasse éventrée d'un dragoon mobile en zone de guerre, jusqu'à devenir trop grand{PAWN_gender ? : e} pour y tenir.</USAC_MilitaryChild04.description>
 
   <!-- EN: dragoon shell refugee -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
-  <USAC_MilitaryChild04.titleFemale>réfugié de carcasse de dragon</USAC_MilitaryChild04.titleFemale>
+  <USAC_MilitaryChild04.titleFemale>réfugié de carcasse de dragoon</USAC_MilitaryChild04.titleFemale>
 
   <!-- EN: wreck refugee -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
@@ -247,11 +247,11 @@
 
   <!-- EN: young adventurer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
-  <USAC_CivilianChild09.titleFemale>jeune aventurier</USAC_CivilianChild09.titleFemale>
+  <USAC_CivilianChild09.titleFemale>jeune aventurière</USAC_CivilianChild09.titleFemale>
 
   <!-- EN: adventurer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
-  <USAC_CivilianChild09.titleShortFemale>aventurier</USAC_CivilianChild09.titleShortFemale>
+  <USAC_CivilianChild09.titleShortFemale>aventurière</USAC_CivilianChild09.titleShortFemale>
 
   <!-- EN: automatroid enthusiast -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->

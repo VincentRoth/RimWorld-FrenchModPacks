@@ -130,7 +130,7 @@
 
   <!-- EN: Power demand -->
   <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
-  <CT_Shuttle_Addon_DBH_PowerDemand>Consommation électrique</CT_Shuttle_Addon_DBH_PowerDemand>
+  <CT_Shuttle_Addon_DBH_PowerDemand>Demande d'énergie</CT_Shuttle_Addon_DBH_PowerDemand>
 
   <!-- EN: Liquid mass -->
   <CT_Shuttle_Addon_DBH_LiquidMass>Masse de liquide</CT_Shuttle_Addon_DBH_LiquidMass>
@@ -157,7 +157,7 @@
   <CT_Shuttle_Addon_DBH_ExternalNetwork_NoSewage>Connecté, aucune évacuation d'eaux usées disponible</CT_Shuttle_Addon_DBH_ExternalNetwork_NoSewage>
 
   <!-- EN: Run DBH plumbing (normal or hidden) beneath any occupied shuttle cell or immediately beside the hull. One connected plumbing network carries both water and sewage. -->
-  <CT_Shuttle_Addon_DBH_PipeConnectionHint>Faites passer la plomberie DBH (normale ou cachée) sous une cellule occupée de la navette ou juste à côté de la coque. Un seul réseau de plomberie connecté transporte à la fois l'eau et les eaux usées.</CT_Shuttle_Addon_DBH_PipeConnectionHint>
+  <CT_Shuttle_Addon_DBH_PipeConnectionHint>Faites passer la plomberie DBH (normale ou cachée) sous une case occupée par la navette ou juste à côté de la coque. Un seul réseau de plomberie connecté transporte à la fois l'eau et les eaux usées.</CT_Shuttle_Addon_DBH_PipeConnectionHint>
 
   <!-- EN: DBH timing samples · developer mode · session aggregate -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -216,8 +216,7 @@
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : tlupatac.vveraid) : à relire -->
-  <CT_Shuttle_Addon_DBH_CapacityCommand_Set>Ensemble {0}</CT_Shuttle_Addon_DBH_CapacityCommand_Set>
+  <CT_Shuttle_Addon_DBH_CapacityCommand_Set>Régler à {0}</CT_Shuttle_Addon_DBH_CapacityCommand_Set>
 
   <!-- EN: Tank settings -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
@@ -281,8 +280,7 @@
   <CT_Shuttle_Addon_DBH_Status_Offline>Hors ligne</CT_Shuttle_Addon_DBH_Status_Offline>
 
   <!-- EN: Ready -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
-  <CT_Shuttle_Addon_DBH_ServiceReady>Prêts</CT_Shuttle_Addon_DBH_ServiceReady>
+  <CT_Shuttle_Addon_DBH_ServiceReady>Prêt</CT_Shuttle_Addon_DBH_ServiceReady>
 
   <!-- EN: Normal -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -292,8 +290,7 @@
   <CT_Shuttle_Addon_DBH_SepticNearlyFull>Presque pleine</CT_Shuttle_Addon_DBH_SepticNearlyFull>
 
   <!-- EN: Full -->
-  <!-- Auto (mémoire de traduction, autre mod : avilmask.selfdyeing) : à relire -->
-  <CT_Shuttle_Addon_DBH_SepticFull>Complet</CT_Shuttle_Addon_DBH_SepticFull>
+  <CT_Shuttle_Addon_DBH_SepticFull>Pleine</CT_Shuttle_Addon_DBH_SepticFull>
 
   <!-- EN: Inline command execution is unavailable in this shuttle UI. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
@@ -346,14 +343,12 @@
   <!-- EN: Loaded -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
-  <CT_Shuttle_Addon_Status_Loaded>Fortunée</CT_Shuttle_Addon_Status_Loaded>
+  <CT_Shuttle_Addon_Status_Loaded>Chargé</CT_Shuttle_Addon_Status_Loaded>
 
   <!-- EN: Missing -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
-  <CT_Shuttle_Addon_Status_Missing>Disparu</CT_Shuttle_Addon_Status_Missing>
+  <CT_Shuttle_Addon_Status_Missing>Manquant</CT_Shuttle_Addon_Status_Missing>
 
   <!-- EN: Online -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -390,8 +385,7 @@
   <!-- EN: None -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
-  <CT_Shuttle_Addon_Status_None>Aucune</CT_Shuttle_Addon_Status_None>
+  <CT_Shuttle_Addon_Status_None>Aucun</CT_Shuttle_Addon_Status_None>
 
   <!-- EN: Available -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -417,8 +411,7 @@
   <CT_Shuttle_Addon_DumpMethod_Map>Carte</CT_Shuttle_Addon_DumpMethod_Map>
 
   <!-- EN: World -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
-  <CT_Shuttle_Addon_DumpMethod_World>monde</CT_Shuttle_Addon_DumpMethod_World>
+  <CT_Shuttle_Addon_DumpMethod_World>Monde</CT_Shuttle_Addon_DumpMethod_World>
 
   <!-- EN: Failed -->
   <CT_Shuttle_Addon_DumpMethod_Failed>Échec</CT_Shuttle_Addon_DumpMethod_Failed>
@@ -726,7 +719,7 @@
   <!-- EN: Shuttle lite hygiene station -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~39 car. (EN: 28) max=39 -->
-  <CT_Shuttle_Addon_BHLite_PlayerTitle>Poste d'hygiène allégé de navette</CT_Shuttle_Addon_BHLite_PlayerTitle>
+  <CT_Shuttle_Addon_BHLite_PlayerTitle>Station d'hygiène légère de navette</CT_Shuttle_Addon_BHLite_PlayerTitle>
 
   <!-- EN: Abstract Bad Hygiene Lite hygiene and bladder service. No water tanks, pipes, sewage, or thirst handling. -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->

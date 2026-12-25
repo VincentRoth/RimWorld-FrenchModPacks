@@ -3,14 +3,13 @@
   <packageId>dibolic.FrenchModsPack.Other</packageId>
   <name>Traductions françaises - Autres mods</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods divers. Principaux mods : [FSF] FrozenSnowFox Tweaks, Tweaks Galore, Need Bar Overflow, Many Many Many Mods Modularized - Integrations - Buildings, Faunapedia…
+  <description>Traductions françaises de mods divers. Principaux mods : [FSF] FrozenSnowFox Tweaks, Tweaks Galore, Need Bar Overflow, Many Many Many Mods Modularized - Integrations - Buildings, Many Many Many Mods Modularized - Rebalances - Stronger Enemies…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * [FSF] FrozenSnowFox Tweaks
 * [Og] Automatic Power Switch
-* Faunapedia
 * Many Many Many Mods Modularized - Convergence - Genetics
 * Many Many Many Mods Modularized - Convergence - Items
 * Many Many Many Mods Modularized - Convergence - Other
@@ -37,7 +36,6 @@ Mods couverts :
   <loadAfter>
     <li>frozensnowfox.frozensnowfoxtweaks</li>
     <li>og.automaticpowerswitch</li>
-    <li>neronix17.ui.faunapedia</li>
     <li>danzinagri.mmmm.convergence.genetics</li>
     <li>danzinagri.mmmm.convergence.items</li>
     <li>danzinagri.mmmm.convergence.other</li>

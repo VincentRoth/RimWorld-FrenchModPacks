@@ -10,7 +10,6 @@ Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod cor
 Mods couverts :
 * Anomaly Psycasts
 * Auraeyl Psycasts
-* BattIePatch: Psychic Silence Is Golden
 * Better autocasting for Vanilla Psycasts Expanded
 * EnchantQualityPlus
 * Many Many Many Mods Modularized - Rebalances - Psycast Tweaks
@@ -60,7 +59,6 @@ Mods couverts :
   <loadAfter>
     <li>lucius.anomalypsycast</li>
     <li>lucius.auraeylpsycast</li>
-    <li>battiebear.battiepatch.silenceisgolden</li>
     <li>dev.tobot.vpe.betterautocast</li>
     <li>statistno1.enchantqualityplusunofficial</li>
     <li>danzinagri.vpetweaks</li>

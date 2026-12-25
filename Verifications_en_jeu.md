@@ -77,6 +77,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] New Thrumbos! : écran du scénario « En compagnie du thrumbo... » (résumé avec la ligne « un thrumbo spécial au hasard, comme animal de compagnie », que le mod n'écrit qu'en japonais ; introduction en français seul) ; pluriel « thrumbos auroraux » (Biomes, 23/12).
 - [ ] Hacking Expansion : statistiques de la cybercapsule (Équipement, 28/11) ; Celsius : stat « seuil d'inflammation » (raccourci) (Interface, 28/11).
 - [ ] Véhicules : « boîte de transmission » dans les composants des véhicules DMS (cohérence 08/12) ; VVE Secondary Weapons : arbre d'améliorations d'un véhicule (contrôles du 02-03/12), trois descriptions de mitrailleuses latérales sans la citation de chanson (Véhicules, 28/11).
+- [ ] Véhicules : « Blindage » et « Blindage de base » dans la fiche des pièces ; rôles « canonnier » (caravelle, frégate) et « mitrailleur » (Avro 504) ; boutons de tourelle en majuscule (relecture du 25/12).
 
 - [ ] Mâles et femelles adultes de mods : la femelle doit porter son nom (« jument » pour un cheval nordique ou de Divine Order, « brebis argentée » de Biomes!, « biche auravine »), le mâle le sien (« taureau ravelder », « mégacoq ») (24/12).
 

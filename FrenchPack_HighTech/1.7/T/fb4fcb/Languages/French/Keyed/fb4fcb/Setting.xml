@@ -66,13 +66,12 @@
   <!-- EN: Weapon cooldown piercing multiplier[The game needs to be restarted] -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : [The game needs to be restarted] -->
-  <Setting8_CMC>Multiplicateur du temps de recharge des armes perforantes[The game needs to be restarted]</Setting8_CMC>
+  <Setting8_CMC>Multiplicateur du temps de recharge des armes [redémarrage du jeu nécessaire]</Setting8_CMC>
 
   <!-- EN: Weapon cooldown piercing[The game needs to be restarted] -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : [The game needs to be restarted] -->
-  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
-  <Setting8_1_CMC>Temps de recharge des armes [The game needs to be restarted]</Setting8_1_CMC>
+  <Setting8_1_CMC>Temps de recharge des armes [redémarrage du jeu nécessaire]</Setting8_1_CMC>
 
   <!-- EN: Weapon warmupTime multiplier -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -148,11 +147,11 @@
   <!-- EN: Magazine weapon warmup -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <TOT_Setting_WeaponMag_Warmup_Label>Échauffement des armes à chargeur</TOT_Setting_WeaponMag_Warmup_Label>
+  <TOT_Setting_WeaponMag_Warmup_Label>Temps de visée des armes à chargeur</TOT_Setting_WeaponMag_Warmup_Label>
 
   <!-- EN: Warmup time factor for weapons with the magazine comp. Base 60%. -->
   <!-- Contexte: Description / infobulle -->
-  <TOT_Setting_WeaponMag_Warmup_Desc>Facteur du temps d'échauffement des armes dotées du composant de chargeur. Base : 60 %.</TOT_Setting_WeaponMag_Warmup_Desc>
+  <TOT_Setting_WeaponMag_Warmup_Desc>Facteur du temps de visée des armes dotées du composant de chargeur. Base : 60 %.</TOT_Setting_WeaponMag_Warmup_Desc>
 
   <!-- EN: Magazine weapon cooldown -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->

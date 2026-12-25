@@ -5,14 +5,4 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
-  <ManaPotionTolerance.stages.massive.label>massive</ManaPotionTolerance.stages.massive.label>
-  <!-- EN: mana potion addiction -->
-  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
-  <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, autre mod : joedaly.medmeds.mo) : à relire -->
-  <ManaPotionAddiction.label>addiction aux potions de mana</ManaPotionAddiction.label>
-  <!-- EN: mana potion addiction -->
-  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, autre mod : joedaly.medmeds.mo) : à relire -->
-  <ManaPotionAddiction.labelNoun>addiction aux potions de mana</ManaPotionAddiction.labelNoun></LanguageData>
+  <ManaPotionTolerance.stages.massive.label>massive</ManaPotionTolerance.stages.massive.label></LanguageData>

@@ -244,7 +244,7 @@
   <!-- EN: Loiter time -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <FFF.Bench.Stat.Loiter>Durée de rôdage</FFF.Bench.Stat.Loiter>
+  <FFF.Bench.Stat.Loiter>Durée d'attente sur zone</FFF.Bench.Stat.Loiter>
 
   <!-- EN: Radar signature -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -1675,8 +1675,7 @@
   <FFF.Strike.Exec.WaveSkipped>ignorés {0}</FFF.Strike.Exec.WaveSkipped>
 
   <!-- EN: Fire -->
-  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
-  <FFF.Strike.Exec.Fire>Feu</FFF.Strike.Exec.Fire>
+  <FFF.Strike.Exec.Fire>Tirer</FFF.Strike.Exec.Fire>
 
   <!-- EN: Shift-click to launch only what the free channels and ready launchers allow; the rest stays in the wave. -->
   <!-- Contexte: Infobulle -->
@@ -1704,7 +1703,7 @@
   <!-- EN: {0}: {1} missiles in {2} waves reserved; a researcher must compute the firing solutions at the {3}. -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <FFF.Strike.Msg.ConfirmedManual>{0} : {1} missiles réservés en {2} vagues ; un chercheur doit calculer les solutions de tir au {3}.</FFF.Strike.Msg.ConfirmedManual>
+  <FFF.Strike.Msg.ConfirmedManual>{0} : {1} missiles réservés en {2} vagues ; un chercheur doit calculer les solutions de tir ({3}).</FFF.Strike.Msg.ConfirmedManual>
 
   <!-- EN: {0}: firing solutions for wave {1} are ready. -->
   <!-- Contexte: Message affiché en haut à gauche -->
@@ -1898,7 +1897,7 @@
 
   <!-- EN: {0} loitering · {1} -->
   <!-- Conserver tels quels : {0} {1} -->
-  <FFF.BVR.Marker.Loitering>{0} en rôdage · {1}</FFF.BVR.Marker.Loitering>
+  <FFF.BVR.Marker.Loitering>{0} en attente sur zone · {1}</FFF.BVR.Marker.Loitering>
 
   <!-- EN: Currently active -->
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
@@ -2017,7 +2016,7 @@
   <!-- EN: {0} has deployed a field missile launch position {3} tiles {2} of {1}. Its launchers can strike your colony; supply pods will keep its garrison fed while its radars run.\n\nDestroy every fire-control radar to neutralize it; knocking out all its radars also cuts off its supplies. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {3} {2} {1} -->
-  <FFF.FieldLaunchSite.SpawnedLetter>{0} a déployé une position de lancement de missiles de campagne à {3} cases au {2} de {1}. Ses lanceurs peuvent frapper votre colonie ; des capsules de ravitaillement nourriront sa garnison tant que ses radars fonctionnent.\n\nDétruisez tous les radars de conduite de tir pour la neutraliser ; mettre hors service tous ses radars coupe aussi son ravitaillement.</FFF.FieldLaunchSite.SpawnedLetter>
+  <FFF.FieldLaunchSite.SpawnedLetter>{0} a déployé une position de lancement de missiles de campagne à {3} cases de {1}, direction {2}. Ses lanceurs peuvent frapper votre colonie ; des capsules de ravitaillement nourriront sa garnison tant que ses radars fonctionnent.\n\nDétruisez tous les radars de conduite de tir pour la neutraliser ; mettre hors service tous ses radars coupe aussi son ravitaillement.</FFF.FieldLaunchSite.SpawnedLetter>
 
   <!-- EN: Your pawns have arrived at a legacy enemy missile position. Acoustic mirrors listen for targets while a hand-aimed fire-control radar and launch rails send out slow pulsejet loitering munitions. Destroy its fire-control radar to neutralize it; the radar also stops if its crew or its wood-fired generators are lost. If you retreat while a radar still stands, the enemy regroups and you cannot return for a while. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
@@ -2031,7 +2030,7 @@
   <!-- EN: {0} missiles loitering overhead, {1} before they dive -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <!-- Conserver tels quels : {0} {1} -->
-  <FFF.Alert.Pods.Loitering>{0} missiles en rôdage au-dessus de la zone, {1} avant leur plongée</FFF.Alert.Pods.Loitering>
+  <FFF.Alert.Pods.Loitering>{0} missiles en attente au-dessus de la zone, {1} avant leur plongée</FFF.Alert.Pods.Loitering>
 
   <!-- EN: Midcourse intercept window: {0} -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
@@ -2046,7 +2045,7 @@
   <!-- EN: Loiter time left: {0} -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <!-- Conserver tels quels : {0} -->
-  <FFF.Alert.Pods.Window.Loitering>Durée de rôdage restante : {0}</FFF.Alert.Pods.Window.Loitering>
+  <FFF.Alert.Pods.Window.Loitering>Durée d'attente sur zone restante : {0}</FFF.Alert.Pods.Window.Loitering>
 
   <!-- EN:   · {0}  [{1}] -->
   <!-- Espaces à conserver : 2 espaces au début (texte assemblé par le code) -->
@@ -2068,7 +2067,7 @@
 
   <!-- EN: loitering, waiting for a target -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
-  <FFF.Alert.Pods.Status.Loitering>en rôdage, en attente d'une cible</FFF.Alert.Pods.Status.Loitering>
+  <FFF.Alert.Pods.Status.Loitering>sur zone, en attente d'une cible</FFF.Alert.Pods.Status.Loitering>
 
   <!-- EN: BVR System -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -2210,7 +2209,7 @@
   <FFF.Missile.Locked>verrouillé</FFF.Missile.Locked>
 
   <!-- EN: God mode: changes are assembled at once, free and without research. -->
-  <FFF.Missile.GodModeInstant>Mode Dieu : les modifications sont assemblées immédiatement, gratuitement et sans recherche.</FFF.Missile.GodModeInstant>
+  <FFF.Missile.GodModeInstant>Mode dieu : les modifications sont assemblées immédiatement, gratuitement et sans recherche.</FFF.Missile.GodModeInstant>
 
   <!-- EN: Pending stats -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -2758,11 +2757,11 @@
 
   <!-- EN: God mode: instant missile assembly -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <FFF.Missile.Settings.GodModeInstantAssembly>Mode Dieu : assemblage instantané des missiles</FFF.Missile.Settings.GodModeInstantAssembly>
+  <FFF.Missile.Settings.GodModeInstantAssembly>Mode dieu : assemblage instantané des missiles</FFF.Missile.Settings.GodModeInstantAssembly>
 
   <!-- EN: While god mode is on, missile and ballistic silo refits finish immediately: no confirmation, hauling or assembly work, and no resources are used. Parts are available without research. Removed parts are not refunded. -->
   <!-- Contexte: Description / infobulle -->
-  <FFF.Missile.Settings.GodModeInstantAssemblyDesc>En mode Dieu, les modifications des missiles et des silos balistiques sont achevées immédiatement : ni confirmation, ni transport, ni travail d'assemblage, et aucune ressource n'est consommée. Les pièces sont disponibles sans recherche. Les pièces retirées ne sont pas remboursées.</FFF.Missile.Settings.GodModeInstantAssemblyDesc>
+  <FFF.Missile.Settings.GodModeInstantAssemblyDesc>En mode dieu, les modifications des missiles et des silos balistiques sont achevées immédiatement : ni confirmation, ni transport, ni travail d'assemblage, et aucune ressource n'est consommée. Les pièces sont disponibles sans recherche. Les pièces retirées ne sont pas remboursées.</FFF.Missile.Settings.GodModeInstantAssemblyDesc>
 
   <!-- EN: Intercept debris causes damage -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->

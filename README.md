@@ -108,8 +108,8 @@ Une collection Workshop par famille, contenant les **mods sources** traduits de 
 Déplacé de `Dette.md` §5 le 09/12/2026.
 
 **Relevé** : `Audit-Dette.ps1` (lecture seule de `out`, écrit `Inventaire\work\Dette_releve.csv`, Claude peut le lancer). Il relève sur toutes les entrées traduites :
-- syntaxe : raccourcis non développés (`§`, `}P{`), `{X_gender ? …}` sans `:`, accolades et crochets non appariés, `S'[X_pronoun]`, `[X_objective] a`, `TODO` dans un texte ;
-- termes : « vie-morte », « stellique », « cataphractaire », « pion », « méca(s) », « méchanitor », « mécha » hors famille Aoba, message des navettes au masculin, tiret long ;
+- syntaxe : raccourcis non développés (`§`, `}P{`), `{X_gender ? …}` sans `:`, accolades et crochets non appariés, `S'[X_pronoun]`, `[X_objective] a`, `TODO` dans un texte, féminin mal assemblé (`qu'il{X_gender ? : le}` donne « qu'ille », 25/12/2026), barre oblique en double devant `n` (`\\n`, affichée en jeu, 25/12/2026) ;
+- termes : « vie-morte », « stellique », « cataphractaire », « pion », « méca(s) », « méchanitor », « mécha » hors famille Aoba, message des navettes au masculin, tiret long ; *glitterworld*, *rimworld* et *ideoligion* traduits autrement que « monde avancé », « monde périphérique » et « idéoligion » (25/12/2026) ;
 - majuscule initiale d'un `label` (hors types affichés tels quels, Conventions §2) ;
 - descriptions de recherche à l'infinitif, `jobString` au nom ;
 - encodage (08/12/2026) : texte mal décodé, de l'UTF-8 lu en Windows-1252 puis réenregistré (« dÃ©tail », « tripointes Ã  distance », « lâ€™arme ») ou octets invalides (U+FFFD), dans les XML et les fichiers de mots `Strings\*.txt` ; cas d'Alpha Implants et d'Improved Need Indicator réparés le 08/12 ;
@@ -126,9 +126,13 @@ Déplacé de `Dette.md` §5 le 09/12/2026.
 - contrôles tirés du lot Biomes! et des PR vers l'officiel (24/12/2026) :
   - élision : « de », « le », « la », « que »… devant un mot en minuscule commençant par une voyelle (« manuel de animaux ») ; mots en « h », noms à majuscule et « le ou les » non relevés ;
   - mot doublé (« Un un lit ») ; accord de côté : nom féminin suivi de « droit » (« nageoire droit ») ;
+  - majuscule après « : » (25/12/2026) : règle de texte généré où une minuscule suit « : », ou « ... » et une espace ordinaire ; titres, noms et libellés de lettres ignorés (`Conventions.md` §7) ;
   - adjectifs d'armes uniques (`traitAdjectives`) d'un seul mot, accordés au masculin ou au féminin (`Conventions.md` §1) ;
   - article devant un symbole : article fixe devant un `[…_label]`, `[…_type]`, `[…Name]` que le fichier ne définit pas, donc de genre inconnu (« du [weapon_type] ») ; à garder si le symbole ne désigne qu'un seul objet ;
   - texte coupé : traduction qui finit par un retour à la ligne absent de l'anglais, ou de moins de 45 % d'un anglais de plus de 80 caractères. Cas d'origine : une tabulation dans l'anglais coupait le texte au remplissage d'une feuille ;
+- contrôles tirés de la relecture de la famille Haute technologie (25/12/2026) :
+  - majuscules de l'interface : texte `Keyed` de 40 caractères au plus commencé en minuscule alors que l'anglais a une majuscule (les fragments insérés dans une phrase et les `Report` sont à garder ou écartés) ;
+  - anglais modifié : la réextraction a changé le commentaire `EN:` sans que le français ait bougé depuis (lu dans l'historique git de `out`). Une faute de frappe corrigée par l'auteur est à garder ; la clé gardée porte une empreinte de l'anglais (`clé #1A2B3C4D`), donc elle revient si l'anglais change encore. Toujours actif avec `-Only` ; dans un relevé complet, seulement avec `-AnglaisModifie` (long) ;
 - mods hors du pack (24/12/2026) : un relevé complet ne lit plus que les mods de `Families.json` ; `-HorsPack` lit aussi les autres (mods rendus à leur auteur par PR, exclus), un mod nommé dans `-Only` est toujours lu. `-PruneKept` demande `-HorsPack` ;
 
 Usage : `-Only '<packageId>,<Famille>'` après un lot (Methode.md, étape 6), relevé complet après un changement de règle ; `-IncludeKept` montre aussi les cas gardés ; `-AddToKept -KeptReason '…'` ajoute le relevé aux cas gardés (après relecture complète) ; `-PruneKept` retire les cas gardés qui ne sont plus relevés.

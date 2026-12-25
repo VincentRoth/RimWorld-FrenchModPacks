@@ -9,7 +9,7 @@
         « Â« », « Å“ ») ou octets invalides (U+FFFD), dans les XML et les fichiers de mots (Strings\*.txt) ;
       - Syntaxe : raccourcis non développés (§, }P{), {X_gender ? ...} sans « : », accolades ou crochets
         non appariés, « S'[X_pronoun] » (donnerait « S'elle »), « [X_objective] a » (donnerait « la a »),
-        TODO laissé dans un texte ;
+        TODO laissé dans un texte ; féminin mal assemblé (25/12/2026) : « qu'il{X_gender ? : le} » donne « qu'ille » ;
       - Termes : vie-morte, stellique, cataphractaire, pion, méca (sauf mods où le glossaire le valide), mechanitor ou mécanitor (officiel : méchanitor), « mécha » hors famille Aoba,
         message des navettes au masculin, tiret long ;
       - Majuscules des libellés (label en majuscule, hors types affichés tels quels, Conventions §2) ;
@@ -23,6 +23,10 @@
       - Termes lus dans l'anglais (commentaire « EN: ») : « void » traduit « vide » (officiel Anomaly : néant ;
         le vide spatial reste « vide » : anglais qui parle de l'espace et symboles de gènes ignorés) ; « ancient » traduit « antique » (« ancien » ; Antiquité,
         religions et « Danger antique » officiel exceptés) ;
+      - Majuscule après deux-points (25/12/2026) : règle de texte généré (rulesStrings) avec « : » suivi d'une
+        minuscule ; le jeu y met une majuscule (Conventions §7). Titres, noms et libellés de lettres ignorés ;
+        idem pour « ... » suivi d'une espace ordinaire (écrire une espace insécable) ;
+      - Barre oblique en double devant n, glitterworld, rimworld et ideoligion mal rendus (25/12/2026) ;
       - Glossaire (07/12/2026) : terme de plusieurs mots du Glossaire.csv (validé ou officiel) présent dans
         l'anglais, dont le terme français manque dans la traduction. Chaque ligne ne vaut que pour les mods
         de sa colonne « mods » (Core, DLC ou vide : partout) ; les noms introuvables sont listés à la fin.
@@ -30,6 +34,10 @@
         ou français égal à la colonne officiel ; il suffit alors d'un de leurs mots ;
       - Glossaire, terme écarté : terme refusé dans une remarque (« pas « … » », « « … » écarté »), quand
         l'anglais contient le terme de la ligne (sauf mods où une autre ligne valide ce mot : « mécha » Aoba) ;
+      - Majuscules de l'interface (25/12/2026) : texte Keyed court en minuscule alors que l'anglais commence par une majuscule ;
+      - Anglais modifié (25/12/2026) : l'anglais a changé depuis que le français a été écrit (historique git de out et
+        fichiers actuels), sans marque ATTENTION. Clé relevée : « cle #empreinte de l'anglais », donc un cas gardé
+        revient si l'anglais change encore. Toujours contrôlé avec -Only ; relevé complet : -AnglaisModifie (plus long) ;
       - Officiel : même anglais court, même type et même champ qu'un texte officiel unique, traduit autrement ;
       - Cohérence entre mods : même libellé anglais court (label, verb…, sans texte officiel) traduit
         autrement que dans la majorité des mods ; « sans majorité » : variantes à égalité.
@@ -58,6 +66,9 @@
     Relève aussi les mods de out absents de Families.json (mods rendus à leur auteur par PR, exclus, réservés).
     Sans lui, un relevé complet ne lit que les mods du pack ; un mod nommé dans -Only est toujours lu.
 
+.PARAMETER AnglaisModifie
+    Contrôle aussi « Anglais modifié » dans un relevé complet (lit tout l'historique git de out).
+
 .EXAMPLE
     .\Audit-Dette.ps1
     .\Audit-Dette.ps1 -Only 'telardo.romanceontherim,Aoba'
@@ -71,7 +82,8 @@ param(
     [switch]$AddToKept,
     [string]$KeptReason = 'gardé après relecture',
     [switch]$PruneKept,
-    [switch]$HorsPack
+    [switch]$HorsPack,
+    [switch]$AnglaisModifie
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -302,6 +314,8 @@ $glossFr = @{}   # English -> French validated in the glossary (a validated choi
 foreach ($g in (Import-Csv (Join-Path $root 'Glossaire.csv') -Delimiter ';' -Encoding UTF8)) { if ($g.anglais) { $glossFr[$g.anglais.ToLowerInvariant()] += @(Get-Norm $g.francais) } }
 
 $findings = New-Object System.Collections.Generic.List[object]
+# masculine word and feminine ending that do not add up to a French word (fier + ère, nerveux + se, muet + e...)
+$gluedRx = '(?i)(?<![\p{L}])(?<m>(?:[\p{L}'']*(?:x(?=\{[^{}]*:\s*se)|er(?=\{[^{}]*:\s*(?:ère|e)\s*\})|eur(?=\{[^{}]*:\s*(?:rice|euse|se)\s*\})|f(?=\{[^{}]*:\s*ve)|(?:[eo]n|el|et)(?=\{[^{}]*:\s*e\s*\}))|(?:qu'')?il(?=\{[^{}]*:\s*(?:le|elle)\s*\})|le(?=\{[^{}]*:\s*la\s*\})))\{[A-Za-z]+_gender\s*\?\s*:\s*(?<f>[\p{L}]+)\s*\}'
 function Add-Finding($point, $detail, $mod, $type, $file, $key, $value) {
     $k = "$point|$mod|$key"
     $isKept = $kept.ContainsKey($k)
@@ -383,11 +397,19 @@ foreach ($md in $mods) {
             $field = if ($k -match '\.([A-Za-z]+)(?:\[\d+\])?$') { $Matches[1] } else { '' }
             # broken encoding (08/12/2026): UTF-8 read as Windows-1252 then saved again, or invalid UTF-8 bytes
             if ($v -cmatch $mojibakeRx) { Add-Finding 'Encodage' (Get-MojibakeDetail $v) $mod $type $rel $k $v }
+            # doubled backslash before n: the game shows a stray backslash (25/12/2026)
+            if ($v.Contains('\\n') -and -not ($enOf[$k] -and $enOf[$k].Contains('\\n'))) { Add-Finding 'Syntaxe' 'barre oblique en double devant n' $mod $type $rel $k $v }
+            # interface text in lower case where the English has a capital (25/12/2026); report strings and full sentences left out
+            if ($type -eq 'Keyed' -and $enOf[$k] -and $v.Length -le 40 -and $enOf[$k].Trim() -cmatch '^[A-Z][a-z]' -and $v -cmatch '^\p{Ll}' -and $k -notmatch 'Report') {
+                Add-Finding 'Majuscules de l''interface' ("minuscule, anglais « " + $enOf[$k].Trim() + ' »') $mod $type $rel $k $v
+            }
             # syntax
             if ($v -match '§|\}P\{') { Add-Finding 'Syntaxe' 'raccourci non développé (§, }P{)' $mod $type $rel $k $v }
             foreach ($g in [regex]::Matches($v, '\{([A-Za-z]+)_gender\s*\?([^{}]*)\}')) {
                 if ($g.Groups[2].Value -notmatch ':') { Add-Finding 'Syntaxe' '{X_gender ? …} sans « : »' $mod $type $rel $k $v }
             }
+            # 25/12/2026: feminine ending glued after the full masculine word (« qu'il{X_gender ? : le} » gives « qu'ille »)
+            foreach ($g in [regex]::Matches($v, $gluedRx)) { Add-Finding 'Syntaxe' ('féminin mal assemblé : « ' + $g.Groups['m'].Value + $g.Groups['f'].Value + ' »') $mod $type $rel $k $v }
             if (([regex]::Matches($v, '\{')).Count -ne ([regex]::Matches($v, '\}')).Count) { Add-Finding 'Syntaxe' 'accolades non appariées' $mod $type $rel $k $v }
             if (([regex]::Matches($v, '\[')).Count -ne ([regex]::Matches($v, '\]')).Count) { Add-Finding 'Syntaxe' 'crochets non appariés' $mod $type $rel $k $v }
             if ($v -cmatch '(?:^|[\s(«])[Ss]''[\[{][A-Za-z]+_pronoun') { Add-Finding 'Syntaxe' 'S''[X_pronoun] (donne « S''elle »)' $mod $type $rel $k $v }
@@ -401,6 +423,17 @@ foreach ($md in $mods) {
             if ($k -match 'rules(?:Strings|Raw)' -and $v -cmatch $fixedArtRx) {
                 $sym = $Matches[1]
                 if ($txt -notmatch ('<li>' + $sym + '(?:\(|-)')) { Add-Finding 'Article devant un symbole' "article fixe devant [$sym], de genre inconnu" $mod $type $rel $k $v }
+            }
+            # generated texts (25/12/2026): GenText.CapitalizeSentences puts a capital after « : » and « ... » + plain space;
+            # titles, names and letter labels are left out (a capital is fine there)
+            if ($k -match 'rules(?:Strings|Raw)' -and $v -match '^(.*?)(?:->|-&gt;)(.*)$' ) {
+                $ruleName = $Matches[1]; $ruleText = [regex]::Replace($Matches[2], '\{[^{}]*\}', '')
+                if ($ruleName -notmatch '(?i)(?:name|title\w*|label)(?:\(.*)?\s*$') {
+                    $cm = [regex]::Match($ruleText, '.{0,40}[\s\u00a0]:[\s\u00a0]*(?:«[\s\u00a0])?(?:\(\*\w+\))?\p{Ll}.{0,25}')
+                    if ($cm.Success) { Add-Finding 'Majuscule après deux-points' ('« …' + $cm.Value + '… »') $mod $type $rel $k $v }
+                    $cm = [regex]::Match($ruleText, '.{0,40}\.\.\. \p{Ll}.{0,25}')
+                    if ($cm.Success) { Add-Finding 'Majuscule après des points de suspension' ('« …' + $cm.Value + '… »') $mod $type $rel $k $v }
+                }
             }
             # 24/12/2026: text cut while filling a sheet (tab inside the English): ends with a line break the English does not have,
             # or less than 45 % of a long English text
@@ -463,6 +496,16 @@ foreach ($md in $mods) {
                 if ($en -match '(?i)\bvoid\b' -and $v -match '(?i)\bvides?\b' -and $k -notmatch '\.symbolPack\.' -and
                     $en -notmatch '(?i)\b(?:space|stars?|vacuum|gravship|comet|asteroids?|hull|spacecraft)\b') {
                     Add-Finding 'Termes' 'void traduit « vide » (officiel Anomaly : néant)' $mod $type $rel $k $v
+                }
+                # one-word world and belief terms, too short for the glossary check below (25/12/2026)
+                if ($en -match '(?i)\bglit+er ?worlds?\b' -and $v -match '(?i)mondes?[ -](?:scintillant|paradisiaque|évolué|lumière)|glitterworlds?') {
+                    Add-Finding 'Termes' 'glitterworld : monde avancé (officiel)' $mod $type $rel $k $v
+                }
+                if ($en -match '(?i)\brimworlds?\b' -and $v -match '(?i)\b(?:mondes?|planètes?) de (?:la )?bordure' -and $en -cnotmatch '\bRim\b') {
+                    Add-Finding 'Termes' 'rimworld : monde périphérique (« la Bordure » pour the Rim)' $mod $type $rel $k $v
+                }
+                if ($en -match '(?i)\bideoligions?\b' -and $v -match '(?i)\bidéologies?\b' -and $en -notmatch '(?i)\bideolog(?:y|ies)\b') {
+                    Add-Finding 'Termes' 'ideoligion : idéoligion (officiel)' $mod $type $rel $k $v
                 }
                 # validated glossary terms: the English term is in the text, its French term is not
                 # gendered forms differ (« brebis », « bélier », « grande dame de guerre »)
@@ -556,6 +599,71 @@ foreach ($md in $mods) {
     }
 }
 
+# ---------- English changed after the French was written (25/12/2026, Fray of the Fog: 17 texts left on the old English)
+# The English in force when the current French appeared (git history of out) is compared with today's file; the check
+# reads the working files, so it also works right after an extraction. History starts on 28/11/2026.
+if ($onlyList.Count -or $AnglaisModifie) {
+    Add-Type -TypeDefinition @'
+using System; using System.Collections.Generic; using System.Diagnostics; using System.IO; using System.Text; using System.Text.RegularExpressions; using System.Threading;
+public class StaleHit { public string Mod, File, Type, Key, OldEn, En, Fr; }
+public static class StaleEnglish {
+    class St { public string En0, Fr; }
+    static readonly Regex Entry = new Regex(@"((?:<!--(?:(?!-->)[\s\S])*-->\s*)+)<([\w.\-]+)>([\s\S]*?)</\2>", RegexOptions.Compiled);
+    static readonly Regex EnRx = new Regex(@"<!-- EN:((?:(?!-->)[\s\S])*)-->", RegexOptions.Compiled);
+    static readonly Regex PathRx = new Regex(@"^([^_/][^/]*)/(Variantes/[^/]+/)?Languages/French/(?:DefInjected/([^/]+)|(Keyed))/.*\.xml$", RegexOptions.Compiled);
+    static byte[] Git(string repo, string args, byte[] input) {
+        var p = new Process(); p.StartInfo = new ProcessStartInfo("git", "-c safe.directory=* -C \"" + repo + "\" " + args) { UseShellExecute = false, RedirectStandardOutput = true, RedirectStandardInput = true, CreateNoWindow = true };
+        p.Start();
+        var w = new Thread(() => { try { if (input != null) p.StandardInput.BaseStream.Write(input, 0, input.Length); p.StandardInput.BaseStream.Close(); } catch (IOException) { } });
+        w.Start();
+        var ms = new MemoryStream(); p.StandardOutput.BaseStream.CopyTo(ms); p.WaitForExit(); w.Join();
+        if (p.ExitCode != 0) throw new Exception("git " + args + " : code " + p.ExitCode);
+        return ms.ToArray();
+    }
+    public static string Norm(string s) { var b = new StringBuilder(); foreach (char c in s) if (char.IsLetterOrDigit(c)) b.Append(char.ToLowerInvariant(c)); return b.ToString(); }
+    static bool Foreign(string s) { foreach (char c in s) if ((c >= 0x400 && c <= 0x4FF) || (c >= 0x3040 && c <= 0x9FFF) || (c >= 0xAC00 && c <= 0xD7AF)) return true; return false; }
+    static void Read(Dictionary<string, St> st, string path, string text, List<StaleHit> hits) {
+        var pm = PathRx.Match(path); if (!pm.Success) return;
+        string head = pm.Groups[1].Value + "|" + pm.Groups[2].Value + "|" + pm.Groups[3].Value + pm.Groups[4].Value + "|";
+        foreach (Match m in Entry.Matches(text)) {
+            var ens = EnRx.Matches(m.Groups[1].Value); if (ens.Count == 0) continue;
+            string en = ens[ens.Count - 1].Groups[1].Value.Trim(), fr = m.Groups[3].Value.Trim(), key = head + m.Groups[2].Value; St o;
+            if (!st.TryGetValue(key, out o) || o.Fr != fr) { st[key] = o = new St { En0 = en, Fr = fr }; }
+            if (hits == null || fr == "" || fr.Contains("TODO") || m.Groups[1].Value.Contains("ATTENTION") || Foreign(o.En0) || Norm(o.En0) == Norm(en)) continue;
+            hits.Add(new StaleHit { Mod = pm.Groups[1].Value.ToLowerInvariant(), File = path, Type = pm.Groups[3].Value + pm.Groups[4].Value, Key = m.Groups[2].Value, OldEn = o.En0, En = en, Fr = fr });
+        }
+    }
+    public static List<StaleHit> Scan(string repo, string[] mods) {
+        var utf = new UTF8Encoding(false); var st = new Dictionary<string, St>(); var hits = new List<StaleHit>();
+        var set = new HashSet<string>(mods, StringComparer.OrdinalIgnoreCase);
+        foreach (string c in utf.GetString(Git(repo, "log --reverse --format=%H", null)).Split(new[] { '\n' }, StringSplitOptions.RemoveEmptyEntries)) {
+            var files = new List<string>();
+            foreach (string f in utf.GetString(Git(repo, "diff-tree -r -z --root -m --no-commit-id --name-only --diff-filter=AM " + c, null)).Split('\0')) { var pm = PathRx.Match(f); if (pm.Success && set.Contains(pm.Groups[1].Value)) files.Add(f); }
+            for (int s = 0; s < files.Count; s += 2000) {
+                var part = files.GetRange(s, Math.Min(2000, files.Count - s)); var q = new StringBuilder(); foreach (string f in part) q.Append(c).Append(':').Append(f).Append('\n');
+                byte[] buf = Git(repo, "cat-file --batch", utf.GetBytes(q.ToString())); int p = 0;
+                foreach (string f in part) { int nl = Array.IndexOf(buf, (byte)10, p); string[] h = Encoding.ASCII.GetString(buf, p, nl - p).Split(' '); int n = int.Parse(h[h.Length - 1]); Read(st, f, utf.GetString(buf, nl + 1, n), null); p = nl + n + 2; }
+            }
+        }
+        string root = Path.GetFullPath(repo).TrimEnd('\\');
+        foreach (string mod in mods) { string d = Path.Combine(root, mod); if (!Directory.Exists(d)) continue;
+            foreach (string f in Directory.GetFiles(d, "*.xml", SearchOption.AllDirectories)) Read(st, f.Substring(root.Length + 1).Replace('\\', '/'), File.ReadAllText(f, utf), hits); }
+        return hits;
+    }
+}
+'@
+    $scanMods = @($mods | Where-Object { $m0 = $_.Name.ToLowerInvariant(); $f0 = $familyOf[$m0]; if ($onlyList.Count) { $onlyMods[$m0] -or ($f0 -and $onlyFams[$f0]) } else { $f0 -or $HorsPack } } | ForEach-Object { $_.Name })
+    if ($scanMods.Count) {
+        $md5 = [Security.Cryptography.MD5]::Create()
+        foreach ($h in [StaleEnglish]::Scan($OutRoot, [string[]]$scanMods)) {
+            $hash = ([BitConverter]::ToString($md5.ComputeHash([Text.Encoding]::UTF8.GetBytes([StaleEnglish]::Norm($h.En)))) -replace '-').Substring(0, 8)
+            $i = 0; while ($i -lt $h.En.Length -and $i -lt $h.OldEn.Length -and $h.En[$i] -ceq $h.OldEn[$i]) { $i++ }
+            $i = [Math]::Max(0, $i - 20); $cut = { param($s) if ($s.Length -gt $i + 90) { $s.Substring($i, 90) + '…' } elseif ($s.Length -gt $i) { $s.Substring($i) } else { '(fin)' } }
+            Add-Finding 'Anglais modifié' ("avant « " + (& $cut $h.OldEn) + ' » ; maintenant « ' + (& $cut $h.En) + ' »') $h.Mod $h.Type ($h.File -replace '^[^/]+/(?:Languages/French/)?' -replace '/', '\') "$($h.Key) #$hash" $h.Fr
+        }
+    }
+}
+
 # ---------- consistency between mods: the translation used by most mods (at least 2) wins; the others are reported.
 # A tie, or a group where no translation is shared by 2 mods, is left out (no reference to follow).
 foreach ($ck in $cons.Keys) {
@@ -591,7 +699,7 @@ if ($unscoped.Count) { Write-Host ("Glossaire : mods de la colonne « mods » in
 if (-not $onlyList.Count -and $HorsPack) { $unused = @($kept.Keys | Where-Object { -not $keptSeen[$_] }).Count; if ($unused) { Write-Host ("Entrées de Dette_gardes.csv plus relevées (texte corrigé ou règle changée, à retirer) : {0}" -f $unused) } }
 if ($findings.Count -eq 0) { Write-Host 'Aucun écart relevé.' }
 else {
-    $findings | Group-Object point, detail | Sort-Object Count -Descending |
+    $findings | Group-Object point, { if ($_.point -in 'Anglais modifié', 'Majuscules de l''interface') { '' } else { $_.detail } } | Sort-Object Count -Descending |
         ForEach-Object { Write-Host ("{0,6}  {1}" -f $_.Count, $_.Name) }
     Write-Host "Détail : $Csv"
 }

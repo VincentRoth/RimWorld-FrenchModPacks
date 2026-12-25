@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Anomaly » (FrenchPack_Anomaly) : 30 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Anomaly » (FrenchPack_Anomaly) : 31 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -9,6 +9,7 @@
   ["3772519386", "Allies Fight the Fleshmass Heart"],
   ["3733249830", "Anomaly Study Reveal"],
   ["3521723260", "AnomalyPsyTweaks"],
+  ["3513365232", "BattIePatch: Psychic Silence Is Golden"],
   ["3305489753", "Better Distress Call"],
   ["3544477077", "Containment Protocol"],
   ["3328826971", "Controlled Rituals - Anomaly"],

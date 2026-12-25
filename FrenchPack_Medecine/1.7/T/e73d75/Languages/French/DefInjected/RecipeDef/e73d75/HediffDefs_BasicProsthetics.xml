@@ -27,19 +27,6 @@
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <InstallSteelArm.jobString>Installe un bras en acier.</InstallSteelArm.jobString>
 
-  <!-- EN: install eye patch -->
-  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
-  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <InstallEyePatch.label>installer un cache-œil</InstallEyePatch.label>
-
-  <!-- EN: Installs eye patch. -->
-  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <InstallEyePatch.description>Installe un cache-œil.</InstallEyePatch.description>
-
-  <!-- EN: Installing eye patch. -->
-  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallEyePatch.jobString>Installe un cache-œil.</InstallEyePatch.jobString>
-
   <!-- EN: install ear bandage -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->

@@ -29,7 +29,7 @@
   <!-- EN: A polearm retort to the fraytech letheblade. While heavy and slow, the weapon appreciates superior reach and devastating attacks. Like its smaller counterpart, inner archotech components lace its blade with sweet-smelling archofluids that conduct psychic maladies. Thus, this weapon excels in longer fights, preferably with a strong formation.\n\n<color=#fc9c6b>Special:</color> Inflicts debuffs to psychically sensitive targets. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
-  <dvd_PolearmFray.description>Une arme d'hast en réponse à la léthélame frayenne. Lourde et lente, elle offre en contrepartie une allonge supérieure et des attaques dévastatrices. Comme sa petite sœur, des composants archotechs internes imprègnent sa lame d'archofluides à l'odeur douce qui transmettent des maladies psychiques. Cette arme excelle donc dans les combats prolongés, de préférence en formation solide.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; Inflige des malus aux cibles psychiquement sensibles.</dvd_PolearmFray.description>
+  <dvd_PolearmFray.description>Une arme d'hast en réponse à la léthélame frayenne. Lourde et lente, elle offre en contrepartie une allonge supérieure et des attaques dévastatrices. Comme chez sa petite sœur, des composants archotechs internes imprègnent sa lame d'archofluides à l'odeur douce qui transmettent des maladies psychiques. Cette arme excelle donc dans les combats prolongés, de préférence en formation solide.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; Inflige des malus aux cibles psychiquement sensibles.</dvd_PolearmFray.description>
 
   <!-- EN: shaft -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -49,7 +49,7 @@
 
   <!-- EN: A large, multipurpose tool with a head consisting of polymorphic fraytech enveloped in a reconfigurable casing. By extending the versatility of ichorous components, it supports nearly any job by changing shape and function on the fly, much like the multiform hands of dualis mechanoids.\n\nThe polytool lacks a psymind to supplant the worker’s skill entirely. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <dvd_PolytoolFray.description>Un grand outil polyvalent dont la tête est faite de technologie frayenne polymorphe enveloppée dans un boîtier reconfigurable. En étendant la polyvalence des composants ichoreux, il convient à presque toutes les tâches en changeant de forme et de fonction à la volée.\n\nLe polyoutil ne peut pas remplacer entièrement le savoir-faire du travailleur, car le poids de l'esprit psy nécessaire serait paralysant.</dvd_PolytoolFray.description>
+  <dvd_PolytoolFray.description>Un grand outil polyvalent dont la tête est faite de technologie frayenne polymorphe enveloppée dans un boîtier reconfigurable. En étendant la polyvalence des composants ichoreux, il convient à presque toutes les tâches en changeant de forme et de fonction à la volée, un peu comme les mains multiformes des mécanoïdes dualis.\n\nIl manque au polyoutil un esprit psy pour remplacer entièrement le savoir-faire du travailleur.</dvd_PolytoolFray.description>
 
   <!-- EN: case -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

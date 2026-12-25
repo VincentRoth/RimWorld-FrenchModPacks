@@ -116,7 +116,7 @@
 
   <!-- EN: Unlocks hull plating modules for modular shuttles. Hull plating adds a material-dependent armor layer and hull integrity buffer before the shuttle's main structure takes damage.\n\nUnlocks:\n- Hull plating -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <CT_Shuttle_HullPlating.description>Vous permet de construire des modules de blindage de coque pour les navettes modulaires. Le blindage ajoute une couche d'armure dépendant du matériau et un tampon d'intégrité de coque avant que la structure principale de la navette ne subisse des dégâts.\n\nDébloque :\n- Blindage de coque</CT_Shuttle_HullPlating.description>
+  <CT_Shuttle_HullPlating.description>Vous permet de construire des modules de blindage de coque pour les navettes modulaires. Le blindage ajoute une couche de protection dépendant du matériau et un tampon d'intégrité de coque avant que la structure principale de la navette ne subisse des dégâts.\n\nDébloque :\n- Blindage de coque</CT_Shuttle_HullPlating.description>
 
   <!-- EN: surface shield matrix -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -139,7 +139,7 @@
   <!-- EN: weapon bay integration -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 22) max=26 -->
-  <CT_Shuttle_WeaponBayIntegration.label>intégration d'armement</CT_Shuttle_WeaponBayIntegration.label>
+  <CT_Shuttle_WeaponBayIntegration.label>intégration des segments d'armes</CT_Shuttle_WeaponBayIntegration.label>
 
   <!-- EN: Integrate shuttle weapon bays, internal weapon mounts, and basic weapon control buses.\n\nUnlocks:\n- Weapon bay modules\n- Weapon mount modules -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -157,7 +157,7 @@
   <!-- EN: automatic ammo loading -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 22) max=26 -->
-  <CT_Shuttle_AutomaticAmmoLoading.label>chargement automatique</CT_Shuttle_AutomaticAmmoLoading.label>
+  <CT_Shuttle_AutomaticAmmoLoading.label>chargement automatique des munitions</CT_Shuttle_AutomaticAmmoLoading.label>
 
   <!-- EN: Develop shuttle weapon ammunition handling hardware for automated reload requests.\n\nUnlocks:\n- Ammo loader module -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
