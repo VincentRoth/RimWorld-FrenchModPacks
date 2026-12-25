@@ -1,10 +1,11 @@
-// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 30 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 31 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
   ["3545349562", "Anima Gear - Continued"],
   ["3578285173", "ArchotechTools"],
+  ["3861984950", "Atilla Collection - Kilo\u0027s Emporium"],
   ["3552813398", "Cat\u0027s Boots and Gloves"],
   ["2296697286", "Dubs Apparel Tweaks"],
   ["3038525914", "Dynamic Weapon Cooldown"],

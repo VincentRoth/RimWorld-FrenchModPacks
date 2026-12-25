@@ -1446,12 +1446,20 @@
                          "name":  "Vanilla Psycasts Expanded"
                      },
                      {
+                         "packageId":  "nidelese.vpe.deepcaller",
+                         "name":  "Vanilla Psycasts Expanded - Deepcaller"
+                     },
+                     {
                          "packageId":  "vanillaexpanded.vpe.hemosage",
                          "name":  "Vanilla Psycasts Expanded - Hemosage"
                      },
                      {
                          "packageId":  "vanillaexpanded.vpe.puppeteer",
                          "name":  "Vanilla Psycasts Expanded - Puppeteer"
+                     },
+                     {
+                         "packageId":  "chairheir.vperunesmith",
+                         "name":  "Vanilla Psycasts Expanded - Runesmith"
                      },
                      {
                          "packageId":  "vpe.aeromancer.sentinel",
@@ -1702,6 +1710,10 @@
                          "name":  "More Gravship Workbenches"
                      },
                      {
+                         "packageId":  "kilo.odysseusvacset",
+                         "name":  "Odysseus Vacsuit Set"
+                     },
+                     {
                          "packageId":  "toshtaru.odyssey.transport.shuttle",
                          "name":  "Odyssey Transport Shuttle"
                      },
@@ -1712,6 +1724,10 @@
                      {
                          "packageId":  "chrisb.craftablegravcoremechhips",
                          "name":  "Post-Odyssey Gravcore and Mechanoids"
+                     },
+                     {
+                         "packageId":  "kilo.prestigevacset",
+                         "name":  "Prestige Vacsuit Set"
                      },
                      {
                          "packageId":  "amro.psychicanchormod",
@@ -1776,6 +1792,10 @@
                      {
                          "packageId":  "vanillaexpanded.vexploratione",
                          "name":  "Vanilla Landmarks Expanded"
+                     },
+                     {
+                         "packageId":  "kilo.w1ngvacsuitset",
+                         "name":  "W1NG VacSuit Set"
                      }
                  ]
     },
@@ -2464,6 +2484,10 @@
                      {
                          "packageId":  "tsa.archotechtools",
                          "name":  "ArchotechTools"
+                     },
+                     {
+                         "packageId":  "kilo.ke.atilla",
+                         "name":  "Atilla Collection - Kilo\u0027s Emporium"
                      },
                      {
                          "packageId":  "catlover366.bootsandgloves",
@@ -3226,6 +3250,10 @@
                          "name":  "Staggered Raids"
                      },
                      {
+                         "packageId":  "muri.hokutohoader",
+                         "name":  "Storyteller - Hokuto Hoarder"
+                     },
+                     {
                          "packageId":  "zal.sibtl",
                          "name":  "Stranger In Black Techlevel"
                      },
@@ -3288,6 +3316,10 @@
                      {
                          "packageId":  "xeonovadan.visiblepants",
                          "name":  "[XND] Visible Pants"
+                     },
+                     {
+                         "packageId":  "cruesoe.autonamebabies",
+                         "name":  "Auto Name Babies"
                      },
                      {
                          "packageId":  "royallytipsy.beautystatmod",
@@ -3610,6 +3642,10 @@
                          "name":  "Recruit Slaves"
                      },
                      {
+                         "packageId":  "sierraonline.rimfluencer",
+                         "name":  "Rimfluencer Specialist"
+                     },
+                     {
                          "packageId":  "delmaintweaks.ritualsizeattenuation",
                          "name":  "Ritual Size Attenuation"
                      },
@@ -3730,6 +3766,10 @@
                          "name":  "Fabled Cervidae"
                      },
                      {
+                         "packageId":  "neronix17.ui.faunapedia",
+                         "name":  "Faunapedia"
+                     },
+                     {
                          "packageId":  "m00nl1ght.geologicallandforms",
                          "name":  "Geological Landforms"
                      },
@@ -3831,7 +3871,7 @@
                      },
                      {
                          "packageId":  "torann.arimworldofmagic",
-                         "name":  "A RimWorld of Magic"
+                         "name":  "A RimWorld of Magic: Aetheric"
                      },
                      {
                          "packageId":  "botchjob.ancientarmory",
@@ -4556,10 +4596,6 @@
                      {
                          "packageId":  "og.automaticpowerswitch",
                          "name":  "[Og] Automatic Power Switch"
-                     },
-                     {
-                         "packageId":  "neronix17.ui.faunapedia",
-                         "name":  "Faunapedia"
                      },
                      {
                          "packageId":  "danzinagri.mmmm.convergence.genetics",

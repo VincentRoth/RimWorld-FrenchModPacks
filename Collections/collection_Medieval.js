@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Médiéval et fantastique » (FrenchPack_Medieval) : 63 objets attendus, generes le 2026-12-24.
+// Collection Steam « Traductions françaises - Médiéval et fantastique » (FrenchPack_Medieval) : 66 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -6,6 +6,7 @@
   ["3402935530", "[LYN] Magical Conversion Staff"],
   ["3349058179", "[RWY]Dragon\u0027s Descent: Void Dwellers"],
   ["3553500119", "ↁ House Sanguin 1.6"],
+  ["3823345404", "A RimWorld of Magic: Aetheric"],
   ["2972831749", "Ancient Armory"],
   ["3039014779", "Ancient Armory for Ancients"],
   ["3472275628", "Dark Ages : Beasts and Monsters"],
@@ -20,6 +21,7 @@
   ["3068979395", "Forgotten Realms - Biotech Edition"],
   ["3092175321", "Hard Times: Hair and Beards"],
   ["2872166785", "Hooded Helms addon for Medieval Overhaul"],
+  ["3312959701", "JecsLite - A RimWorld of Magic"],
   ["3394688448", "Medieval Adventures: Hunts"],
   ["3397035499", "Medieval Adventures: Implants"],
   ["3483685923", "Medieval Coastal Outfits"],
@@ -64,6 +66,7 @@
   ["2982391372", "Possessed Weapons"],
   ["2903293603", "RimFantasy - House Doyle"],
   ["2836791007", "RimFantasy - Medieval Overhaul Edition"],
+  ["3833946677", "RWoM Integrations: Aetheric"],
   ["3202008037", "The Profaned"],
   ["3852093405", "Van\u0027s Ogrok Xenotype"]
   ];

@@ -177,8 +177,12 @@
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="dankpyon.medieval.overhaul" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/51ac63</li>
     <!-- huginn.rwom.integrations sans ceteam.combatextended -->
     <li IfModActive="huginn.rwom.integrations" IfModNotActive="ceteam.combatextended">1.7/T/51ce1b</li>
+    <!-- dankpyon.medieval.overhaul.house.roxmont avec ferny.progressionattire -->
+    <li IfModActive="dankpyon.medieval.overhaul.house.roxmont" IfModActiveAll="ferny.progressionattire">1.7/T/5fb035</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessattire -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/60a9d7</li>
+    <!-- torann.arimworldofmagic avec huginn.rwom.integrations -->
+    <li IfModActive="torann.arimworldofmagic" IfModActiveAll="huginn.rwom.integrations">1.7/T/60bbb4</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessarsenal -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/63611f</li>
     <!-- dankpyon.medieval.overhaul sans eeg.moxasf -->
@@ -245,6 +249,8 @@
     <li IfModActive="joedaly.medmeds.mo,nunahuralshamikh.medp,vat.epoeforked" IfModNotActive="dibolic.FrenchModsPack.Medecine">1.7/T/aa8425</li>
     <!-- commun dankpyon.medieval.overhaul + joedaly.medmeds.mo -->
     <li IfModActive="dankpyon.medieval.overhaul,joedaly.medmeds.mo">1.7/T/ac7569</li>
+    <!-- dankpyon.medieval.overhaul.house.roxmont sans ferny.progressionattire -->
+    <li IfModActive="dankpyon.medieval.overhaul.house.roxmont" IfModNotActive="ferny.progressionattire">1.7/T/b25b95</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/b35147</li>
     <!-- vr.fantasy.biotech sans ferny.betterarchitect -->
@@ -253,6 +259,8 @@
     <li IfModActive="settlerking.mo.zahir" IfModNotActive="vanillaexpanded.vanillatraitsexpanded">1.7/T/bbd2b0</li>
     <!-- eeg.moxasf avec cruesoe.progressionlessstorage -->
     <li IfModActive="eeg.moxasf" IfModActiveAll="cruesoe.progressionlessstorage">1.7/T/bdb624</li>
+    <!-- torann.arimworldofmagic sans huginn.rwom.integrations -->
+    <li IfModActive="torann.arimworldofmagic" IfModNotActive="huginn.rwom.integrations">1.7/T/be514c</li>
     <!-- trickity.conversion.staff avec lyn.magicalconversionstaff -->
     <li IfModActive="trickity.conversion.staff" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/c31837</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->

@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Psycasts</packageId>
   <name>Traductions françaises - Psycasts</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de Vanilla Psycasts Expanded, de ses chemins et d'autres mods de psycasts. Principaux mods : Vanilla Psycasts Expanded, Shadow Slave Psycasts, Psycasts², VPE - Arknights, VPE - Ragnarok Online…
+  <description>Traductions françaises de Vanilla Psycasts Expanded, de ses chemins et d'autres mods de psycasts. Principaux mods : Vanilla Psycasts Expanded, Shadow Slave Psycasts, Psycasts², VPE - Arknights, Vanilla Psycasts Expanded - Deepcaller…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -22,8 +22,10 @@ Mods couverts :
 * Psychic Sensitivity Affects More (VPE)
 * Shadow Slave Psycasts
 * Vanilla Psycasts Expanded
+* Vanilla Psycasts Expanded - Deepcaller
 * Vanilla Psycasts Expanded - Hemosage
 * Vanilla Psycasts Expanded - Puppeteer
+* Vanilla Psycasts Expanded - Runesmith
 * VPE - Aeromancer
 * VPE - Anima
 * VPE - Arknights
@@ -70,8 +72,10 @@ Mods couverts :
     <li>mute.vpesensitivity</li>
     <li>zipender.shadowslavepsycasts</li>
     <li>vanillaexpanded.vpsycastse</li>
+    <li>nidelese.vpe.deepcaller</li>
     <li>vanillaexpanded.vpe.hemosage</li>
     <li>vanillaexpanded.vpe.puppeteer</li>
+    <li>chairheir.vperunesmith</li>
     <li>vpe.aeromancer.sentinel</li>
     <li>vpe.anima.sentinel</li>
     <li>vpe.arknights.sentinel</li>

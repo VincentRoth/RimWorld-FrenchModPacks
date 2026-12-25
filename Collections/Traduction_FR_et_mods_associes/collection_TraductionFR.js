@@ -1,4 +1,4 @@
-// Collection Steam « Traduction FR et mods associés » (3854907128) : 796 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés ; contenu des collections liées repris, liens retirés sauf Vanilla traduction Mod par Mod) ; mis à jour le 2026-12-20 (Roads of the Rim + [Fr], [SYR] Harvest Yield + [Fr] et Perspective: Buildings retirés : bon français intégré, notre PR ; Dubs Mint Minimap + [Fr] et Plasteel Surgery + [Fr] retirés : traduction sans apport, mods dans la collection au français intégré) ; mis à jour le 2026-12-21 (MedPod + [Fr] retirés : notre PR acceptée, français intégré complet, MedPod luxueux compris) ; mis à jour le 2026-12-24 (A RimWorld of Magic : 3828893021 au lieu de 3823345404, devenu Aetheric ; Mechanoids: Total Warfare, Trading Options et Rimsenal: Murder diversified retirés avec leur traduction, passée sous 80 % ; Semi Random Research: Progression Fork, Fallout Drinks, The Rangers, Empires of Old - The Engineers Institute et leurs traductions retirés : mod ou traduction disparus de Steam ; Empires of Old - Core [FR] retiré, mod gardé, traduit par Qux ; Appliances Expanded + [Fr] retirés, repris par 3838917129 au français intégré).
+// Collection Steam « Traduction FR et mods associés » (3854907128) : 792 articles attendus (collections liées comprises), généré le 2026-12-13 d'après Proposition.md, mis à jour le 2026-12-19 (Various Space Ship Chunk + [Fr] retirés ; contenu des collections liées repris, liens retirés sauf Vanilla traduction Mod par Mod) ; mis à jour le 2026-12-20 (Roads of the Rim + [Fr], [SYR] Harvest Yield + [Fr] et Perspective: Buildings retirés : bon français intégré, notre PR ; Dubs Mint Minimap + [Fr] et Plasteel Surgery + [Fr] retirés : traduction sans apport, mods dans la collection au français intégré) ; mis à jour le 2026-12-21 (MedPod + [Fr] retirés : notre PR acceptée, français intégré complet, MedPod luxueux compris) ; mis à jour le 2026-12-24 (A RimWorld of Magic : 3828893021 au lieu de 3823345404, devenu Aetheric ; Mechanoids: Total Warfare, Trading Options et Rimsenal: Murder diversified retirés avec leur traduction, passée sous 80 % ; Semi Random Research: Progression Fork, Fallout Drinks, The Rangers, Empires of Old - The Engineers Institute et leurs traductions retirés : mod ou traduction disparus de Steam ; Empires of Old - Core [FR] retiré, mod gardé, traduit par Qux ; Appliances Expanded + [Fr] retirés, repris par 3838917129 au français intégré) ; mis à jour le 2026-12-25 (BioSculptingPlus + [Fr] et Spartan Foundry Warcraft + [Fr] retirés : traduction sans apport, mods dans la collection au français intégré).
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -100,8 +100,6 @@
   ["2798701770", "Better Workbench Management [Fr]"],
   ["3307031939", "BioReactor (Continued)"],
   ["2795647218", "BioReactor [Fr]"],
-  ["3272451634", "BioSculptingPlus (Continued)"],
-  ["2804922406", "BioSculptingPlus [Fr]"],
   ["2884018485", "Biotech Expansion - Core"],
   ["2931862379", "Biotech Expansion - Core [Fr]"],
   ["2916253559", "Biotech xenotype expanded - Rotfish"],
@@ -625,8 +623,6 @@
   ["3541386936", "Space Turbulence [Fr]"],
   ["1123043922", "Sparkling Worlds - Full Mod"],
   ["2616904486", "Sparkling Worlds - Full Mod [Fr]"],
-  ["2024346916", "Spartan Foundry Warcraft (Continued)"],
-  ["2616905172", "Spartan Foundry Warcraft (Continued) [Fr]"],
   ["3277375546", "[SR]Realistic Ore Generation (Continued)"],
   ["3028671841", "[SR]Realistic Ore Generation [Fr]"],
   ["2938738526", "SRTS Expanded (continued)"],

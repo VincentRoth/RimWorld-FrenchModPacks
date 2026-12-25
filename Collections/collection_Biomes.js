@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 30 mods attendus, generes le 2026-12-23.
+// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 40 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -8,11 +8,22 @@
   ["2923819601", "Anima Wood (Continued)"],
   ["3821183602", "Animal Tab — Unofficial Update"],
   ["3535674283", "Biome Compatibility Project"],
+  ["2814391846", "Biome Transitions"],
+  ["3745522952", "Biomes! Bees"],
+  ["2969748433", "Biomes! Caverns"],
+  ["3829639699", "Biomes! Caverns - Medieval Overhaul Patch"],
+  ["2038000893", "Biomes! Core"],
   ["3100958580", "Biomes! Fossils"],
+  ["2038001322", "Biomes! Islands"],
+  ["2538518381", "Biomes! Oasis"],
+  ["3390196656", "Biomes! Polluted Lands"],
+  ["2860715703", "Biomes! Prehistoric"],
   ["2854310627", "Caravan Item Selection Enhanced"],
   ["3537970831", "Choose Where To Land"],
   ["3771997038", "Dont Leave it Behind"],
   ["3400548142", "Fabled Cervidae"],
+  ["3434704477", "Faunapedia"],
+  ["2773943594", "Geological Landforms"],
   ["3674332861", "Giddy-Up 2 - Continued"],
   ["3820121803", "Giddy-Up 2: Take Flight"],
   ["3607066070", "Gulden Biome (Continued)"],
@@ -26,7 +37,6 @@
   ["3453878341", "More Milkable and Shearable Animals"],
   ["2849164933", "More Thrumbos (Retextured)"],
   ["3685058533", "Nice Plants Menu"],
-  ["2985460903", "Outland - Toxic Forest"],
   ["2260097569", "ReGrowth 2"],
   ["2981924439", "ReGrowth: Boiling"],
   ["3528503211", "Scattered Stones 1.7"],

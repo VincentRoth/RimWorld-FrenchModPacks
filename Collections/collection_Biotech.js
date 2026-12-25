@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Biotech (gènes, mécanoïdes, enfants) » (FrenchPack_Biotech) : 66 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Biotech (gènes, mécanoïdes, enfants) » (FrenchPack_Biotech) : 67 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -28,6 +28,7 @@
   ["3264344552", "Gene Nodes - Genes for Sale"],
   ["2886375137", "Gene Trader"],
   ["3498759997", "Genetic Heads Framework for [NL] Facial Animation"],
+  ["3694372857", "Genetics! Mushkin"],
   ["3823316511", "Growth Moment Reroll"],
   ["3731578104", "Helicopter Parenting"],
   ["3551840130", "Inclusive Skin Tones Redux"],

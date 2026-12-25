@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 47 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 48 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -41,6 +41,7 @@
   ["3756595684", "Penitent Specialist"],
   ["3754405212", "Podcaster Specialist"],
   ["2887124861", "Recruit Slaves"],
+  ["3763772924", "Rimfluencer Specialist"],
   ["3262033797", "Ritual Size Attenuation"],
   ["2562859859", "Self Dyeing"],
   ["2880145066", "Style Change Anytime"],

@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Psycasts » (FrenchPack_Psycasts) : 44 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Psycasts » (FrenchPack_Psycasts) : 46 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -17,8 +17,10 @@
   ["2881380497", "Psychic Sensitivity Affects More (VPE)"],
   ["3834276576", "Shadow Slave Psycasts"],
   ["2842502659", "Vanilla Psycasts Expanded"],
+  ["3773771581", "Vanilla Psycasts Expanded - Deepcaller"],
   ["2990596478", "Vanilla Psycasts Expanded - Hemosage"],
   ["3033779606", "Vanilla Psycasts Expanded - Puppeteer"],
+  ["3339063087", "Vanilla Psycasts Expanded - Runesmith"],
   ["3548321284", "VPE - Aeromancer"],
   ["3462136587", "VPE - Anima"],
   ["3484110633", "VPE - Arknights"],

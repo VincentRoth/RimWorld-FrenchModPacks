@@ -11,6 +11,8 @@ function Get-ContentRoots { @($WorkshopContent, $MirrorContent) | Where-Object {
 
 # Dossier d'un mod à partir d'une ligne d'inventaire (source, dossier).
 function Get-ModDir($row) {
+    # mod du miroir abonné depuis l'inventaire : la copie du workshop l'emporte (25/12/2026)
+    if ($row.source -eq 'miroir') { $w = Join-Path $WorkshopContent (Split-Path -Leaf ([string]$row.dossier)); if (Test-Path -LiteralPath $w) { return $w } }
     if ([IO.Path]::IsPathRooted([string]$row.dossier)) { return [string]$row.dossier }
     if ($row.source -eq 'local') { return (Join-Path $GameModsDir $row.dossier) }
     return (Join-Path $WorkshopContent $row.dossier)

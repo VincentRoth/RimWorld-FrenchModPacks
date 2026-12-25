@@ -57,7 +57,8 @@ if ($Registry) {
     if (Test-Path $adj0) { Import-Csv $adj0 -Delimiter ';' -Encoding UTF8 | Where-Object { $_.action.Trim() -eq 'inclure' } | ForEach-Object { $inclWhy[$_.packageId.Trim().ToLowerInvariant()] = $_.raison } }
     foreach ($r in $reg) {
         if ($r.qualite -ne 'bonne') { continue }
-        if ($r.pack -notmatch '^(exclu|retir|hors)') { $regNotes += "$($r.nom) : qualite bonne mais encore dans le pack ($($r.pack))"; continue }
+        # Encore dans le pack : retenu seulement si l'utilisateur l'a voulu (action inclure, cas BioSculptingPlus, 25/12/2026).
+        if ($r.pack -notmatch '^(exclu|retir|hors)' -and -not $inclWhy.ContainsKey($r.packageId.ToLowerInvariant())) { $regNotes += "$($r.nom) : qualite bonne mais encore dans le pack ($($r.pack))"; continue }
         # Hors inventaire : seuil de 95 % (decision du 12/12/2026), rien ne traduit le reste de ces mods.
         # Les exclusions decidees (Exclusions.csv) restent retenues quelle que soit la couverture.
         $cov = if ($r.couverture -match '^\s*(\d+)') { [int]$Matches[1] } else { -1 }

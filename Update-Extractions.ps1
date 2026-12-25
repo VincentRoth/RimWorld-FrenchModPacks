@@ -165,6 +165,8 @@ foreach ($id in $ids) {
         else { $state[$id] = [pscustomobject]@{ packageId = $id; dossier = $c.dir; signature = $sig; versionJeu = $gameVer; extraitLe = $repTime.ToLocalTime().ToString('yyyy-MM-dd HH:mm') } }
     }
     elseif (-not $s) { $why = 'pas d''état (lancer -Init après une réextraction complète)' }
+    # même article Workshop, même manifeste, passé du workshop au miroir ou l'inverse (désabonnement) : rien à réextraire (25/12/2026)
+    elseif ($s.signature -eq $sig -and $sig -like 'manifest:*' -and (Split-Path $s.dossier -Leaf) -eq $c.name) { }
     elseif ($s.dossier -ne $c.dir) { $why = 'autre copie du mod' }
     elseif ($s.signature -ne $sig) { $why = 'mis à jour' }
     if ($why) { $rows += [pscustomobject]@{ packageId = $id; raison = $why; dossier = $c.dir; signature = $sig } }

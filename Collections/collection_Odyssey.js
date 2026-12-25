@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Odyssey » (FrenchPack_Odyssey) : 50 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Odyssey » (FrenchPack_Odyssey) : 54 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -32,11 +32,14 @@
   ["3663529617", "Hussar Cloning Platform"],
   ["3814636233", "Landmark Icons"],
   ["3530278586", "Life Support Pack"],
+  ["3835565042", "Local Flight - Odyssey"],
   ["3523146525", "Mechanitor Orbital Platform"],
   ["3714981583", "More Gravship Workbenches"],
+  ["3530182181", "Odysseus Vacsuit Set"],
   ["3525851843", "Odyssey Transport Shuttle"],
   ["3528001139", "Orca Shuttle"],
   ["3551163285", "Post-Odyssey Gravcore and Mechanoids"],
+  ["3529096012", "Prestige Vacsuit Set"],
   ["3523197969", "Psychic Anchor"],
   ["3799758627", "Salvage Gravlock"],
   ["3534823477", "Salvagers Refuel Asteroid"],
@@ -52,7 +55,8 @@
   ["3609835606", "Vanilla Gravship Expanded - Chapter 1"],
   ["3799737423", "Vanilla Gravship Expanded - Chapter 2"],
   ["3684305707", "Vanilla Gravship Expanded - Expanded"],
-  ["3656316229", "Vanilla Landmarks Expanded"]
+  ["3656316229", "Vanilla Landmarks Expanded"],
+  ["3532231789", "W1NG VacSuit Set"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {
     console.error('Ouvrir la page « Modifier la collection » (managecollection) en tant que proprietaire.');

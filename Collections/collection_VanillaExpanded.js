@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Vanilla Expanded » (FrenchPack_VanillaExpanded) : 168 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Vanilla Expanded » (FrenchPack_VanillaExpanded) : 169 objets attendus, generes le 2026-12-25.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -12,6 +12,7 @@
   ["3770638828", "Aspirations Reset Patch"],
   ["3822713111", "Chemfuel Appliances (forked)"],
   ["3781429189", "Craftable VFEE armors"],
+  ["3463993245", "Crypto Weapons: Restored"],
   ["3771248988", "Decor into Props"],
   ["3341104907", "Dryads \u0026 Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads"],
   ["3536153812", "Eventide Warcasket"],
