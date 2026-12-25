@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_ritualName->[ritNoun] of [keyDeity]</li>
+    <li>r_ritualName->[ritNoun] of [chosenTheme]</li>
+    <li>r_ritualName->[ritNoun] of [memeConcept]</li>
+    <li>r_ritualName->[memeAdjective] [ritNoun]</li>
+    <li>ritNoun->gifting</li>
+    <li>ritNoun->ascending</li>
+    <li>ritNoun->becoming</li>
+    <li>ritNoun->enlightenment</li>
+    <li>ritNoun->bridging</li>
+    <li>ritNoun->linking</li>
+    <li>ritNoun->melding</li>
+    <li>ritNoun->calling</li>
+    <li>ritNoun->clarity</li>
+    <li>ritNoun->ascendence</li>
+    <li>ritNoun->awakening</li>
+    <li>ritNoun->evoking</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ritNoun] [keyDeity] [chosenTheme] [memeConcept] [memeAdjective] -->
+  <NamerRitualGifting.rulePack.rulesStrings>
+    <li>r_ritualName-&gt;{replace: [ritNoun] de [keyDeity]; "de le "-"du "}</li>
+    <li>r_ritualName-&gt;{replace: [ritNoun] de [chosenTheme]; "de le "-"du "}</li>
+    <li>r_ritualName-&gt;{replace: [ritNoun] de [memeConcept]; "de le "-"du "}</li>
+    <li>r_ritualName-&gt;[ritNounMasc] [memeAdjective]</li>
+    <li>ritNoun-&gt;don</li>
+    <li>ritNoun-&gt;ascension</li>
+    <li>ritNoun-&gt;devenir</li>
+    <li>ritNoun-&gt;illumination</li>
+    <li>ritNoun-&gt;passerelle</li>
+    <li>ritNoun-&gt;lien</li>
+    <li>ritNoun-&gt;fusion</li>
+    <li>ritNoun-&gt;appel</li>
+    <li>ritNoun-&gt;clarté</li>
+    <li>ritNoun-&gt;élévation</li>
+    <li>ritNoun-&gt;éveil</li>
+    <li>ritNoun-&gt;évocation</li>
+    <li>ritNounMasc-&gt;don</li>
+    <li>ritNounMasc-&gt;devenir</li>
+    <li>ritNounMasc-&gt;lien</li>
+    <li>ritNounMasc-&gt;appel</li>
+    <li>ritNounMasc-&gt;éveil</li>
+  </NamerRitualGifting.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_ritualName->[ritNoun] of [keyDeity]</li>
+    <li>r_ritualName->[ritNoun] of [chosenTheme]</li>
+    <li>r_ritualName->[ritNoun] of [memeConcept]</li>
+    <li>r_ritualName->[memeAdjective] [ritNoun]</li>
+    <li>ritNoun->spirit mutilation</li>
+    <li>ritNoun->soul cutting</li>
+    <li>ritNoun->soul slicing</li>
+    <li>ritNoun->severing</li>
+    <li>ritNoun->mindrip</li>
+    <li>ritNoun->mind ripping</li>
+    <li>ritNoun->soul mangling</li>
+    <li>ritNoun->mind carving</li>
+    <li>ritNoun->spirit gashing</li>
+    <li>ritNoun->soul rending</li>
+    <li>ritNoun->silencing</li>
+    <li>ritNoun->quieting</li>
+    <li>ritNoun->quelling</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ritNoun] [keyDeity] [chosenTheme] [memeConcept] [memeAdjective] -->
+  <NamerRitualMindMutilation.rulePack.rulesStrings>
+    <li>r_ritualName-&gt;{replace: [ritNoun] de [keyDeity]; "de le "-"du "}</li>
+    <li>r_ritualName-&gt;{replace: [ritNoun] de [chosenTheme]; "de le "-"du "}</li>
+    <li>r_ritualName-&gt;{replace: [ritNoun] de [memeConcept]; "de le "-"du "}</li>
+    <li>r_ritualName-&gt;[ritNounMasc] [memeAdjective]</li>
+    <li>ritNoun-&gt;mutilation de l'esprit</li>
+    <li>ritNoun-&gt;coupure de l'âme</li>
+    <li>ritNoun-&gt;lacération de l'âme</li>
+    <li>ritNoun-&gt;séparation</li>
+    <li>ritNoun-&gt;arrachement mental</li>
+    <li>ritNoun-&gt;déchirure mentale</li>
+    <li>ritNoun-&gt;mutilation de l'âme</li>
+    <li>ritNoun-&gt;gravure mentale</li>
+    <li>ritNoun-&gt;entaille de l'esprit</li>
+    <li>ritNoun-&gt;déchirement de l'âme</li>
+    <li>ritNoun-&gt;réduction au silence</li>
+    <li>ritNoun-&gt;apaisement</li>
+    <li>ritNoun-&gt;étouffement</li>
+    <li>ritNounMasc-&gt;arrachement mental</li>
+    <li>ritNounMasc-&gt;déchirement mental</li>
+    <li>ritNounMasc-&gt;apaisement</li>
+    <li>ritNounMasc-&gt;étouffement</li>
+  </NamerRitualMindMutilation.rulePack.rulesStrings>
+
+</LanguageData>

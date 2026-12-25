@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_roleName(p=6)->[firstPart][secondPart]</li>
+    <li>r_roleName(p=2)->witchfinder</li>
+    <li>firstPart->witch</li>
+    <li>firstPart->hex</li>
+    <li>firstPart->null</li>
+    <li>firstPart->ash</li>
+    <li>firstPart->iron</li>
+    <li>secondPart->finder</li>
+    <li>secondPart->warden</li>
+    <li>secondPart->breaker</li>
+    <li>secondPart->judge</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstPart] [secondPart] -->
+  <TM_NamerRoleWitchfinder.rulePack.rulesStrings>
+    <li>r_roleName(p=6)-&gt;[secondPart] [firstPart]</li>
+    <li>firstPart-&gt;des sorcières</li>
+    <li>firstPart-&gt;des maléfices</li>
+    <li>firstPart-&gt;de l'annulation</li>
+    <li>firstPart-&gt;des cendres</li>
+    <li>firstPart-&gt;de fer</li>
+    <li>secondPart-&gt;traqueur</li>
+    <li>secondPart-&gt;gardien</li>
+    <li>secondPart-&gt;briseur</li>
+    <li>secondPart-&gt;juge</li>
+    <li>r_roleName(p=2)-&gt;chasseur de sorcières</li>
+  </TM_NamerRoleWitchfinder.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_roleName(p=6)->[firstPart][secondPart]</li>
+    <li>r_roleName(p=2)->drillmaster</li>
+    <li>firstPart->drill</li>
+    <li>firstPart->war</li>
+    <li>firstPart->blade</li>
+    <li>firstPart->shield</li>
+    <li>firstPart->iron</li>
+    <li>secondPart->master</li>
+    <li>secondPart->sergeant</li>
+    <li>secondPart->marshal</li>
+    <li>secondPart->captain</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstPart] [secondPart] -->
+  <TM_NamerRoleDrillmaster.rulePack.rulesStrings>
+    <li>r_roleName(p=6)-&gt;[secondPart] [firstPart]</li>
+    <li>firstPart-&gt;d'exercice</li>
+    <li>firstPart-&gt;de guerre</li>
+    <li>firstPart-&gt;des lames</li>
+    <li>firstPart-&gt;des boucliers</li>
+    <li>firstPart-&gt;de fer</li>
+    <li>secondPart-&gt;maître</li>
+    <li>secondPart-&gt;sergent</li>
+    <li>secondPart-&gt;maréchal</li>
+    <li>secondPart-&gt;capitaine</li>
+    <li>r_roleName(p=2)-&gt;maître d'exercice</li>
+  </TM_NamerRoleDrillmaster.rulePack.rulesStrings>
+
+</LanguageData>

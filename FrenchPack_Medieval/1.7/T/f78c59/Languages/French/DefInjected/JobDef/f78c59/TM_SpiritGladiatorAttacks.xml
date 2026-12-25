@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sweeping at TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastGladiatorSweep.reportString>fauche en direction de TargetB.</TM_SpiritCastGladiatorSweep.reportString>
+
+  <!-- EN: grappling TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastGrapple.reportString>agrippe TargetB.</TM_SpiritCastGrapple.reportString>
+
+  <!-- EN: launching a whirlwind towards TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastWhirlwind.reportString>lance un tourbillon vers TargetB.</TM_SpiritCastWhirlwind.reportString>
+
+  <!-- EN: preparing the last circle. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastLastCircle.reportString>prépare le dernier cercle.</TM_SpiritCastLastCircle.reportString>
+
+  <!-- EN: covering TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritGladiatorCover.reportString>couvre TargetA.</TM_SpiritGladiatorCover.reportString>
+
+  <!-- EN: practising relief with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritGladiatorRelief.reportString>s'exerce à la relève avec TargetA.</TM_SpiritGladiatorRelief.reportString>
+
+  <!-- EN: practising evacuation with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritGladiatorEvacuation.reportString>s'exerce à l'évacuation avec TargetA.</TM_SpiritGladiatorEvacuation.reportString>
+
+</LanguageData>

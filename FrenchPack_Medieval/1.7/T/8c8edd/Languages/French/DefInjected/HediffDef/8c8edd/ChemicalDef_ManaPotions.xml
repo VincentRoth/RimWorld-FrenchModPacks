@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: withdrawal -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <ManaPotionAddiction.stages.withdrawal.label>sevrage</ManaPotionAddiction.stages.withdrawal.label>
+  <!-- EN: small -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <ManaPotionTolerance.stages.small.label>faible</ManaPotionTolerance.stages.small.label>
+  <!-- EN: large -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <ManaPotionTolerance.stages.large.label>importante</ManaPotionTolerance.stages.large.label>
+  <!-- EN: mana potion tolerance -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <ManaPotionTolerance.label>accoutumance aux potions de mana</ManaPotionTolerance.label>
+  <!-- EN: mana potion tolerance -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <ManaPotionTolerance.labelNoun>accoutumance aux potions de mana</ManaPotionTolerance.labelNoun></LanguageData>

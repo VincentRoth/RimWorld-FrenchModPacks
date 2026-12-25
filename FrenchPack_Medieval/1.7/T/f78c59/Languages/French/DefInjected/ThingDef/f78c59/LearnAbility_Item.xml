@@ -1,0 +1,2004 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfQuestion.comps.CompUsable.useLabel>Lire : {0_label}</BookOfQuestion.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Script: ??? -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BookOfQuestion.label>écrit arcanique : ???</BookOfQuestion.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness magical powers... -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfQuestion.description>Enseigne à une personne douée comment maîtriser les pouvoirs magiques...</BookOfQuestion.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfInnerFire.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfInnerFire.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Fire -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Torn_BookOfInnerFire.label>écrit déchiré : feu</Torn_BookOfInnerFire.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness elements of fire.  \nThis arcane script is incomplete and the reader may not be able to learn some, or any, fire spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfInnerFire.description>Enseigne à une personne douée comment maîtriser l'élément du feu.  \nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts de feu.</Torn_BookOfInnerFire.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfHeartOfFrost.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfHeartOfFrost.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Ice -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Torn_BookOfHeartOfFrost.label>écrit déchiré : glace</Torn_BookOfHeartOfFrost.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness elemental ice and water.  \nThis arcane script is incomplete and the reader may not be able to learn some, or any, ice mage spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfHeartOfFrost.description>Enseigne à une personne douée comment maîtriser la glace et l'eau élémentaires.  \nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts de mage de glace.</Torn_BookOfHeartOfFrost.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfStormBorn.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfStormBorn.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Lightning -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Torn_BookOfStormBorn.label>écrit déchiré : foudre</Torn_BookOfStormBorn.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness elements of lightning.  \nThis arcane script is incomplete and the reader may not be able to learn some, or any,  lightning spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfStormBorn.description>Enseigne à une personne douée comment maîtriser l'élément de la foudre.  \nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts de foudre.</Torn_BookOfStormBorn.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfArcanist.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfArcanist.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Power -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Torn_BookOfArcanist.label>écrit déchiré : puissance</Torn_BookOfArcanist.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness arcane powers.  \nThis arcane script is incomplete and the reader may not be able to learn some, or any, arcane spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfArcanist.description>Enseigne à une personne douée comment maîtriser les pouvoirs arcaniques.  \nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts arcaniques.</Torn_BookOfArcanist.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfValiant.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfValiant.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Paladin -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Torn_BookOfValiant.label>écrit déchiré : paladin</Torn_BookOfValiant.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness holy powers.  \nThis arcane script is incomplete and the reader may not be able to learn some, or any, holy spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfValiant.description>Enseigne à une personne douée comment maîtriser les pouvoirs sacrés.  \nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts sacrés.</Torn_BookOfValiant.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfSummoner.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfSummoner.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Summoning -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Torn_BookOfSummoner.label>écrit déchiré : invocation</Torn_BookOfSummoner.label>
+
+  <!-- EN: Teaches a gifted pawn how to summon and interact with elements across dimensions.  \nThis arcane script is incomplete and the reader may not be able to learn some, or any, summoning spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfSummoner.description>Enseigne à une personne douée comment invoquer des éléments d'autres dimensions et interagir avec eux.  \nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts d'invocation.</Torn_BookOfSummoner.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfNature.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfNature.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Nature -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <Torn_BookOfNature.label>écrit déchiré : nature</Torn_BookOfNature.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness elements of nature.  \nThis arcane script is incomplete and the reader may not be able to learn some, or any, druid spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfNature.description>Enseigne à une personne douée comment maîtriser les éléments de la nature.  \nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts de druide.</Torn_BookOfNature.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfUndead.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfUndead.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Necromancy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Torn_BookOfUndead.label>écrit déchiré : nécromancie</Torn_BookOfUndead.label>
+
+  <!-- EN: Teaches a gifted pawn how to manipulate forces of life and death. *Note: The necromancer may become a lich at a later stage, lichs are incapable of all activity except fighting and research. Many other magic classes dislike necromancers. Choose carefully.\nThis arcane script is incomplete and the reader may not be able to learn some, or any, necromancer spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfUndead.description>Enseigne à une personne douée comment manipuler les forces de la vie et de la mort. *Note : le nécromancien peut devenir une liche à un stade ultérieur ; les liches sont incapables de toute activité hormis le combat et la recherche. Beaucoup d'autres classes de magie n'aiment pas les nécromanciens. Choisissez avec soin.\nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts de nécromancien.</Torn_BookOfUndead.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfPriest.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfPriest.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Priest -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <Torn_BookOfPriest.label>écrit déchiré : prêtre</Torn_BookOfPriest.label>
+
+  <!-- EN: Teaches a gifted pawn how to confer powers of life and healing. Priests are incapable of violence and these skills will be disabled.\nThis arcane script is incomplete and the reader may not be able to learn some, or any, priest spells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfPriest.description>Enseigne à une personne douée comment conférer les pouvoirs de la vie et de la guérison. Les prêtres sont incapables de violence et ces compétences seront désactivées.\nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucun, des sorts de prêtre.</Torn_BookOfPriest.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfBard.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfBard.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Bard -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Torn_BookOfBard.label>écrit déchiré : barde</Torn_BookOfBard.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a professional bard. Bards are incapable of dumb labor and this work type will be disabled.\nThis arcane script is incomplete and the reader may not be able to learn some, or any, bard abilities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfBard.description>Enseigne à une personne douée comment devenir un barde professionnel. Les bardes sont incapables de corvées et ce type de travail sera désactivé.\nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucune, des capacités de barde.</Torn_BookOfBard.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfDemons.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfDemons.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Demonology -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Torn_BookOfDemons.label>écrit déchiré : démonologie</Torn_BookOfDemons.label>
+
+  <!-- EN: Details the process to enter an agreement with a demon to gain power. This contract binds the patron, in a literal sense, with demonic essence that affects their genetic makeup. This binding affects males and females differently. Demons will only agree to the contract if the user is magically gifted. \n	\n*Note scribbled at the bottom of the first page* This script is not clear on exactly what the demon gets out of the agreement... use with caution.\n\nThis arcane script is incomplete and does not explain the full contract process; the result might not immediately provide full access to all abilities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfDemons.description>Décrit comment passer un accord avec un démon pour obtenir du pouvoir. Ce contrat lie littéralement le signataire à une essence démoniaque qui altère son patrimoine génétique, différemment chez les hommes et chez les femmes. Les démons n'acceptent le contrat que si le signataire est doué pour la magie. \n\n*Note griffonnée au bas de la première page* Cet écrit ne dit pas clairement ce que le démon y gagne... à utiliser avec prudence.\n\nCet écrit arcanique est incomplet et n'explique pas tout le contrat ; le résultat peut ne pas donner aussitôt accès à toutes les capacités.</Torn_BookOfDemons.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfEarth.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfEarth.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Geomancy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <Torn_BookOfEarth.label>écrit déchiré : géomancie</Torn_BookOfEarth.label>
+
+  <!-- EN: Teaches a gifted pawn to combine physical law, elements, and the arcane.\nThis arcane script is incomplete and the reader may not be able to learn some, or any, geomancer abilities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfEarth.description>Enseigne à une personne douée comment allier les lois physiques, les éléments et l'arcanique.\nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucune, des capacités de géomancien.</Torn_BookOfEarth.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfMagitech.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfMagitech.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Technomancy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <Torn_BookOfMagitech.label>écrit déchiré : technomancie</Torn_BookOfMagitech.label>
+
+  <!-- EN: Teaches a gifted pawn in the ways of the Technomancer, able to see the connection between science and magic.\nThis arcane script is incomplete and the reader will not learn any supporting technomancer abilities, but may still select their primary technomancy path. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfMagitech.description>Enseigne à une personne douée la voie du technomancien, capable de voir le lien entre la science et la magie.\nCet écrit arcanique est incomplet : le lecteur n'apprendra aucune capacité de soutien de technomancien, mais pourra tout de même choisir sa voie principale de technomancie.</Torn_BookOfMagitech.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfHemomancy.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfHemomancy.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Hemomancy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Torn_BookOfHemomancy.label>écrit déchiré : hémomancie</Torn_BookOfHemomancy.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a hemomancer, or blood mage, and use the power of blood to fuel their magic.\nThis arcane script is incomplete and the reader may not be able to learn some, or any, blood mage abilities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfHemomancy.description>Enseigne à une personne douée comment devenir hémomancien, ou mage de sang, et nourrir sa magie du pouvoir du sang.\nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucune, des capacités de mage de sang.</Torn_BookOfHemomancy.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfEnchanter.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfEnchanter.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Enchanter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Torn_BookOfEnchanter.label>écrit déchiré : enchanteur</Torn_BookOfEnchanter.label>
+
+  <!-- EN: Teaches a gifted pawn how to become an enchanter, able to manipulate matter and material to serve their purpose.\nThis arcane script is incomplete and the reader may not be able to learn some, or any, enchanter abilities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfEnchanter.description>Enseigne à une personne douée comment devenir enchanteur, capable de manipuler la matière et les matériaux à son gré.\nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucune, des capacités d'enchanteur.</Torn_BookOfEnchanter.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfChronomancer.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfChronomancer.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Chronomancy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <Torn_BookOfChronomancer.label>écrit déchiré : chronomancie</Torn_BookOfChronomancer.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a chronomancer, able to see and manipulate realities across time.\nThis arcane script is incomplete and the reader may not be able to learn some, or any, chronomancer abilities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfChronomancer.description>Enseigne à une personne douée comment devenir chronomancien, capable de voir et de manipuler les réalités à travers le temps.\nCet écrit arcanique est incomplet : le lecteur risque de n'apprendre qu'une partie, voire aucune, des capacités de chronomancien.</Torn_BookOfChronomancer.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfChaos.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfChaos.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Chaos -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Torn_BookOfChaos.label>écrit déchiré : chaos</Torn_BookOfChaos.label>
+
+  <!-- EN: Teaches a gifted pawn chaos tradition. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfChaos.description>Enseigne à une personne douée la tradition du chaos.</Torn_BookOfChaos.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfTheSun.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfTheSun.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Brightmage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Torn_BookOfTheSun.label>écrit déchiré : mage de lumière</Torn_BookOfTheSun.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a brightmage. Brightmages manipulate the power of sunlight to create intense, destructive magic. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfTheSun.description>Enseigne à une personne douée comment devenir mage de lumière. Les mages de lumière manipulent le pouvoir du soleil pour créer une magie intense et destructrice.</Torn_BookOfTheSun.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfShamanism.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfShamanism.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Shaman -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <Torn_BookOfShamanism.label>écrit déchiré : chaman</Torn_BookOfShamanism.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a shaman; a tribal leader focused on ritualistic magic to create powerful curses and enchantments, and extends their influence through totems. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfShamanism.description>Enseigne à une personne douée comment devenir chaman : un chef tribal versé dans la magie rituelle, qui crée de puissants maléfices et enchantements et étend son influence par des totems.</Torn_BookOfShamanism.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <Torn_BookOfGolemancy.comps.CompUsable.useLabel>Lire : {0_label}</Torn_BookOfGolemancy.comps.CompUsable.useLabel>
+
+  <!-- EN: Torn Script: Golemancer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Torn_BookOfGolemancy.label>écrit déchiré : golémancien</Torn_BookOfGolemancy.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a golemancer; a reclusive mage that channels arcane energy into mundane objects using sigils and runes. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Torn_BookOfGolemancy.description>Enseigne à une personne douée comment devenir golémancien : un mage reclus qui canalise l'énergie arcanique dans des objets ordinaires à l'aide de sceaux et de runes.</Torn_BookOfGolemancy.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfInnerFire.comps.CompUsable.useLabel>Lire : {0_label}</BookOfInnerFire.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Fire -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BookOfInnerFire.label>tome arcanique : feu</BookOfInnerFire.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness elements of fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfInnerFire.description>Enseigne à une personne douée comment maîtriser l'élément du feu.</BookOfInnerFire.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfHeartOfFrost.comps.CompUsable.useLabel>Lire : {0_label}</BookOfHeartOfFrost.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Ice -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BookOfHeartOfFrost.label>tome arcanique : glace</BookOfHeartOfFrost.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness elemental ice and water. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfHeartOfFrost.description>Enseigne à une personne douée comment maîtriser la glace et l'eau élémentaires.</BookOfHeartOfFrost.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfStormBorn.comps.CompUsable.useLabel>Lire : {0_label}</BookOfStormBorn.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Lightning -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BookOfStormBorn.label>tome arcanique : foudre</BookOfStormBorn.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness elements of lightning. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfStormBorn.description>Enseigne à une personne douée comment maîtriser l'élément de la foudre.</BookOfStormBorn.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfArcanist.comps.CompUsable.useLabel>Lire : {0_label}</BookOfArcanist.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Power -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BookOfArcanist.label>tome arcanique : puissance</BookOfArcanist.label>
+
+  <!-- EN: Teaches a gifted pawn how to harness arcane powers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfArcanist.description>Enseigne à une personne douée comment maîtriser les pouvoirs arcaniques.</BookOfArcanist.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfValiant.comps.CompUsable.useLabel>Lire : {0_label}</BookOfValiant.comps.CompUsable.useLabel>
+
+  <!-- EN: Divine Tome: Paladin -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BookOfValiant.label>tome divin : paladin</BookOfValiant.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a Paladin. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfValiant.description>Enseigne à une personne douée comment devenir paladin.</BookOfValiant.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfSummoner.comps.CompUsable.useLabel>Lire : {0_label}</BookOfSummoner.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Summoning -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BookOfSummoner.label>tome arcanique : invocation</BookOfSummoner.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a Summoner. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfSummoner.description>Enseigne à une personne douée comment devenir invocateur.</BookOfSummoner.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfDruid.comps.CompUsable.useLabel>Lire : {0_label}</BookOfDruid.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Nature -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BookOfDruid.label>tome arcanique : nature</BookOfDruid.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a Druid. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfDruid.description>Enseigne à une personne douée comment devenir druide.</BookOfDruid.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfNecromancer.comps.CompUsable.useLabel>Lire : {0_label}</BookOfNecromancer.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Necromancer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BookOfNecromancer.label>tome arcanique : nécromancien</BookOfNecromancer.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a Necromancer. *Note: The necromancer may become a lich at a later stage, lichs are incapable of all activity except fighting and research. Many other magic classes dislike necromancers. Choose carefully. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfNecromancer.description>Enseigne à une personne douée comment devenir nécromancien. *Note : le nécromancien peut devenir une liche à un stade ultérieur ; les liches sont incapables de toute activité hormis le combat et la recherche. Beaucoup d'autres classes de magie n'aiment pas les nécromanciens. Choisissez avec soin.</BookOfNecromancer.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfPriest.comps.CompUsable.useLabel>Lire : {0_label}</BookOfPriest.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Priest -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BookOfPriest.label>tome arcanique : prêtre</BookOfPriest.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a Priest. Priests are incapable of violence and these skills will be disabled. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfPriest.description>Enseigne à une personne douée comment devenir prêtre. Les prêtres sont incapables de violence et ces compétences seront désactivées.</BookOfPriest.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfBard.comps.CompUsable.useLabel>Lire : {0_label}</BookOfBard.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Bard -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BookOfBard.label>tome arcanique : barde</BookOfBard.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a Bard. Bards are incapable of dumb labor and this work type will be disabled. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfBard.description>Enseigne à une personne douée comment devenir barde. Les bardes sont incapables de corvées et ce type de travail sera désactivé.</BookOfBard.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfDemons.comps.CompUsable.useLabel>Lire : {0_label}</BookOfDemons.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Demonology -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BookOfDemons.label>tome arcanique : démonologie</BookOfDemons.label>
+
+  <!-- EN: Details the process to enter an agreement with a demon to gain power. This contract binds the patron, in a literal sense, with demonic essence that affects their genetic makeup. This binding affects males and females differently. Demons will only agree to the contract if the user is magically gifted. \n	\n*Note scribbled at the bottom of the first page* This script is not clear on exactly what the demon gets out of the agreement... use with caution. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfDemons.description>Décrit comment passer un accord avec un démon pour obtenir du pouvoir. Ce contrat lie littéralement le signataire à une essence démoniaque qui altère son patrimoine génétique, différemment chez les hommes et chez les femmes. Les démons n'acceptent le contrat que si le signataire est doué pour la magie. \n\n*Note griffonnée au bas de la première page* Cet écrit ne dit pas clairement ce que le démon y gagne... à utiliser avec prudence.</BookOfDemons.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfEarth.comps.CompUsable.useLabel>Lire : {0_label}</BookOfEarth.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Earth -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BookOfEarth.label>tome arcanique : terre</BookOfEarth.label>
+
+  <!-- EN: Teaches a gifted pawn mastery of the earth, combining and altering physical laws and its elements with the arcane. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfEarth.description>Enseigne à une personne douée la maîtrise de la terre, en combinant et en altérant ses lois physiques et ses éléments par l'arcanique.</BookOfEarth.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfMagitech.comps.CompUsable.useLabel>Lire : {0_label}</BookOfMagitech.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Technomancy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BookOfMagitech.label>tome arcanique : technomancie</BookOfMagitech.label>
+
+  <!-- EN: Teaches a gifted pawn in the ways of the Technomancer, able to see the connection between science and magic. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfMagitech.description>Enseigne à une personne douée la voie du technomancien, capable de voir le lien entre la science et la magie.</BookOfMagitech.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfHemomancy.comps.CompUsable.useLabel>Lire : {0_label}</BookOfHemomancy.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Hemomancy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BookOfHemomancy.label>tome arcanique : hémomancie</BookOfHemomancy.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a hemomancer, or blood mage, and use the power of blood to fuel their magic. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfHemomancy.description>Enseigne à une personne douée comment devenir hémomancien, ou mage de sang, et nourrir sa magie du pouvoir du sang.</BookOfHemomancy.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfEnchanter.comps.CompUsable.useLabel>Lire : {0_label}</BookOfEnchanter.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Enchanter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BookOfEnchanter.label>tome arcanique : enchanteur</BookOfEnchanter.label>
+
+  <!-- EN: Teaches a gifted pawn how to become an enchanter, able to manipulate matter and material to serve their purpose. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfEnchanter.description>Enseigne à une personne douée comment devenir enchanteur, capable de manipuler la matière et les matériaux à son gré.</BookOfEnchanter.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfChronomancer.comps.CompUsable.useLabel>Lire : {0_label}</BookOfChronomancer.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Chronomancer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BookOfChronomancer.label>tome arcanique : chronomancien</BookOfChronomancer.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a chronomancer, able to see and manipulate realities across time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfChronomancer.description>Enseigne à une personne douée comment devenir chronomancien, capable de voir et de manipuler les réalités à travers le temps.</BookOfChronomancer.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfChaos.comps.CompUsable.useLabel>Lire : {0_label}</BookOfChaos.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Chaos Mage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BookOfChaos.label>tome arcanique : mage du chaos</BookOfChaos.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a chaos mage - adaptable to any and all classes of magic. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfChaos.description>Enseigne à une personne douée comment devenir mage du chaos, capable de s'adapter à toutes les classes de magie.</BookOfChaos.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfTheSun.comps.CompUsable.useLabel>Lire : {0_label}</BookOfTheSun.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Brightmage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BookOfTheSun.label>tome arcanique : mage de lumière</BookOfTheSun.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a brightmage. Brightmages manipulate the power of sunlight to create intense, destructive magic. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfTheSun.description>Enseigne à une personne douée comment devenir mage de lumière. Les mages de lumière manipulent le pouvoir du soleil pour créer une magie intense et destructrice.</BookOfTheSun.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfShamanism.comps.CompUsable.useLabel>Lire : {0_label}</BookOfShamanism.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Shaman -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BookOfShamanism.label>tome arcanique : chaman</BookOfShamanism.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a shaman; a tribal leader focused on ritualistic magic to create powerful curses and enchantments, and extends their influence through totems. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfShamanism.description>Enseigne à une personne douée comment devenir chaman : un chef tribal versé dans la magie rituelle, qui crée de puissants maléfices et enchantements et étend son influence par des totems.</BookOfShamanism.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfGolemancy.comps.CompUsable.useLabel>Lire : {0_label}</BookOfGolemancy.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Golemancer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BookOfGolemancy.label>tome arcanique : golémancien</BookOfGolemancy.label>
+
+  <!-- EN: Teaches a gifted pawn how to become a golemancer; a reclusive mage that channels arcane energy into mundane objects using sigils and runes. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfGolemancy.description>Enseigne à une personne douée comment devenir golémancien : un mage reclus qui canalise l'énergie arcanique dans des objets ordinaires à l'aide de sceaux et de runes.</BookOfGolemancy.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfGladiator.comps.CompUsable.useLabel>Lire : {0_label}</BookOfGladiator.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Form: Gladiator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BookOfGladiator.label>forme de combat : gladiateur</BookOfGladiator.label>
+
+  <!-- EN: Teaches a physically adept pawn how to train in the Gladiator combat form. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfGladiator.description>Enseigne à une personne douée pour le combat comment s'entraîner à la forme de combat du gladiateur.</BookOfGladiator.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfPsionic.comps.CompUsable.useLabel>Lire : {0_label}</BookOfPsionic.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Power: Psionic -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BookOfPsionic.label>pouvoir de combat : psionique</BookOfPsionic.label>
+
+  <!-- EN: Teaches a physically adept pawn how to harness psionic power.\n\n*there is a footnote at the bottom of the page etched in charcoal: "seems only those with high psychic sensitivity can learn to manipulate psionic energy... either that or find a way to jump start psychic activity" -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfPsionic.description>Enseigne à une personne douée pour le combat comment maîtriser le pouvoir psionique.\n\n*une note au bas de la page est tracée au fusain : « on dirait que seuls ceux qui ont une forte sensibilité psychique peuvent apprendre à manipuler l'énergie psionique... ou alors il faut trouver un moyen de réveiller l'activité psychique »</BookOfPsionic.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfFaceless.comps.CompUsable.useLabel>Lire : {0_label}</BookOfFaceless.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Form: Faceless -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BookOfFaceless.label>forme de combat : sans-visage</BookOfFaceless.label>
+
+  <!-- EN: Teaches a physically adept pawn how to adapt their form and fighting style to any situation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfFaceless.description>Enseigne à une personne douée pour le combat comment adapter sa forme et son style de combat à toute situation.</BookOfFaceless.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfSniper.comps.CompUsable.useLabel>Lire : {0_label}</BookOfSniper.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Style: Sniper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BookOfSniper.label>style de combat : tireur d'élite</BookOfSniper.label>
+
+  <!-- EN: Teaches a physically adept pawn how to train as a sniper. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfSniper.description>Enseigne à une personne douée pour le combat comment devenir tireur d'élite.</BookOfSniper.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfBladedancer.comps.CompUsable.useLabel>Lire : {0_label}</BookOfBladedancer.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Style: Bladedancer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BookOfBladedancer.label>style de combat : danselame</BookOfBladedancer.label>
+
+  <!-- EN: Teaches a physically adept pawn how to train as a Bladedancer -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfBladedancer.description>Enseigne à une personne douée pour le combat comment devenir danselame</BookOfBladedancer.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfRanger.comps.CompUsable.useLabel>Lire : {0_label}</BookOfRanger.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Style: Ranger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BookOfRanger.label>style de combat : rôdeur</BookOfRanger.label>
+
+  <!-- EN: Teaches a physically adept pawn how to train as a Ranger -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfRanger.description>Enseigne à une personne douée pour le combat comment devenir rôdeur</BookOfRanger.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfDeathKnight.comps.CompUsable.useLabel>Lire : {0_label}</BookOfDeathKnight.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Style: Death Knight -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BookOfDeathKnight.label>style de combat : chevalier de la mort</BookOfDeathKnight.label>
+
+  <!-- EN: Teaches a physically adept pawn to embrace the inevitable and become a death knight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfDeathKnight.description>Enseigne à une personne douée pour le combat comment accepter l'inévitable et devenir chevalier de la mort.</BookOfDeathKnight.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfMonk.comps.CompUsable.useLabel>Lire : {0_label}</BookOfMonk.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Style: Monk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BookOfMonk.label>style de combat : moine</BookOfMonk.label>
+
+  <!-- EN: Teaches a physically adept pawn to hone their mind and body into a lethal weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfMonk.description>Enseigne à une personne douée pour le combat comment faire de son esprit et de son corps une arme mortelle.</BookOfMonk.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfCommander.comps.CompUsable.useLabel>Lire : {0_label}</BookOfCommander.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Style: Commander -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BookOfCommander.label>style de combat : commandant</BookOfCommander.label>
+
+  <!-- EN: Teaches a physically adept pawn how to become a charismatic leader. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfCommander.description>Enseigne à une personne douée pour le combat comment devenir un chef charismatique.</BookOfCommander.description>
+
+  <!-- EN: Inject {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <BookOfSuperSoldier.comps.CompUsable.useLabel>Injecter : {0_label}</BookOfSuperSoldier.comps.CompUsable.useLabel>
+
+  <!-- EN: Serum: Super Soldier -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BookOfSuperSoldier.label>sérum : super-soldat</BookOfSuperSoldier.label>
+
+  <!-- EN: Inject a pawn with a serum that enhances their physical abilities. Incapacitates a pawn for a couple days while the serum takes affect and develops over several stages. The serum takes about 100 days to fully develop. Any pawn may take SS Serum, but only physically adept pawns may acquire the Super Soldier trait. This serum will reduce magical potency and potential. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfSuperSoldier.description>Injecte un sérum qui améliore les capacités physiques. La personne reste hors d'état d'agir quelques jours, le temps que le sérum agisse et se développe en plusieurs stades. Il met environ 100 jours à se développer entièrement. Tout le monde peut prendre le sérum de super-soldat, mais seules les personnes douées pour le combat peuvent acquérir le trait « super-soldat ». Ce sérum réduit la puissance et le potentiel magiques.</BookOfSuperSoldier.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfShadow.comps.CompUsable.useLabel>Lire : {0_label}</BookOfShadow.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Tome: Shadow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BookOfShadow.label>tome arcanique : ombre</BookOfShadow.label>
+
+  <!-- EN: In the dead of night, fear reveals itself in the blade's reflection - the shadow awakens. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfShadow.description>Au plus profond de la nuit, la peur se révèle dans le reflet de la lame ; l'ombre s'éveille.</BookOfShadow.description>
+
+  <!-- EN: Read {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.pg) : à relire -->
+  <BookOfApothecary.comps.CompUsable.useLabel>Lire : {0_label}</BookOfApothecary.comps.CompUsable.useLabel>
+
+  <!-- EN: Combat Style: Apothecary -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BookOfApothecary.label>style de combat : apothicaire</BookOfApothecary.label>
+
+  <!-- EN: Teaches a physically adept pawn how to become an apothecary. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BookOfApothecary.description>Enseigne à une personne douée pour le combat comment devenir apothicaire.</BookOfApothecary.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_ArcaneBolt.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_ArcaneBolt.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Arcane Bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SpellOf_ArcaneBolt.label>sort de mage : trait arcanique</SpellOf_ArcaneBolt.label>
+
+  <!-- EN: Teaches a magic user how to forcefully project arcane energy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_ArcaneBolt.description>Enseigne à un usager de la magie comment projeter avec force l'énergie arcanique.</SpellOf_ArcaneBolt.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Blink.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Blink.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Blink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <SpellOf_Blink.label>sort de mage : clignement</SpellOf_Blink.label>
+
+  <!-- EN: Teaches a magic user how arcane forces are interconnected, allowing the mage to rapidly move short distances. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Blink.description>Enseigne à un usager de la magie comment les forces arcaniques sont reliées entre elles, ce qui permet au mage de franchir rapidement de courtes distances.</SpellOf_Blink.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Blur.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Blur.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Blur -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <SpellOf_Blur.label>sort de mage : flou</SpellOf_Blur.label>
+
+  <!-- EN: Teaches a magic user how to distort the light around their body. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Blur.description>Enseigne à un usager de la magie comment déformer la lumière autour de son corps.</SpellOf_Blur.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Cooler.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Cooler.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Magic Cooler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SpellOf_Cooler.label>sort de mage : climatiseur magique</SpellOf_Cooler.label>
+
+  <!-- EN: Teaches an arcane user how to create a temporary window into the plane of ice, creating a temporary cooling source. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Cooler.description>Enseigne à un usager de la magie comment ouvrir une fenêtre temporaire vers le plan de la glace, qui sert de source de froid.</SpellOf_Cooler.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_DirtDevil.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_DirtDevil.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Dirt Devil -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SpellOf_DirtDevil.label>sort de mage : tourbillon de poussière</SpellOf_DirtDevil.label>
+
+  <!-- EN: Teaches a magic user how to create a whirlwind that seeks out and cleans filth inside the home area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_DirtDevil.description>Enseigne à un usager de la magie comment créer un tourbillon qui cherche et nettoie la saleté dans la zone domestique.</SpellOf_DirtDevil.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_EMP.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_EMP.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: EMP -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <SpellOf_EMP.label>sort de mage : IEM</SpellOf_EMP.label>
+
+  <!-- EN: Teaches a magic user how to generate an EMP burst at a target location. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_EMP.description>Enseigne à un usager de la magie comment déclencher une impulsion IEM à l'endroit visé.</SpellOf_EMP.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Extinguish.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Extinguish.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Extinguish -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SpellOf_Extinguish.label>sort de mage : extinction</SpellOf_Extinguish.label>
+
+  <!-- EN: Teaches a magic user how to remove the element of fire at a target location, dispersing fires. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Extinguish.description>Enseigne à un usager de la magie comment retirer l'élément du feu à l'endroit visé et y éteindre les incendies.</SpellOf_Extinguish.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Heal.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Heal.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Heal -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <SpellOf_Heal.label>sort de mage : soin</SpellOf_Heal.label>
+
+  <!-- EN: Teaches a magic user how to delicately manipulate arcane forces to heal injuries. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Heal.description>Enseigne à un usager de la magie comment manipuler délicatement les forces arcaniques pour soigner les blessures.</SpellOf_Heal.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_HeatShield.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_HeatShield.comps.CompUsable.useLabel>
+
+  <!-- EN: Fire Spell: Heat Shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SpellOf_HeatShield.label>sort de feu : bouclier thermique</SpellOf_HeatShield.label>
+
+  <!-- EN: Teaches a fire mage how to create a protective barrier against heat and fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_HeatShield.description>Enseigne à un mage de feu comment créer une barrière protectrice contre la chaleur et le feu.</SpellOf_HeatShield.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Heater.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Heater.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Magic Heater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SpellOf_Heater.label>sort de mage : chauffage magique</SpellOf_Heater.label>
+
+  <!-- EN: Teaches a magic user how to create a temporary window into the plane of fire, creating a temporary heat source. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Heater.description>Enseigne à un usager de la magie comment ouvrir une fenêtre temporaire vers le plan du feu, qui sert de source de chaleur.</SpellOf_Heater.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_AetherBreeze.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_AetherBreeze.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Aether Breeze -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SpellOf_AetherBreeze.label>sort de mage : brise d'éther</SpellOf_AetherBreeze.label>
+
+  <!-- EN: Teaches any magic user how to conjure a sustained Aether Breeze node that circulates ambient mana currents down corridors, tunnels, and medieval workshops without electricity. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_AetherBreeze.description>Enseigne à un usager de la magie comment invoquer un nœud de brise d'éther maintenu, qui fait circuler sans électricité les courants de mana ambiants dans les couloirs, les tunnels et les ateliers médiévaux.</SpellOf_AetherBreeze.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Ignite.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Ignite.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Ignite -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <SpellOf_Ignite.label>sort de mage : enflammer</SpellOf_Ignite.label>
+
+  <!-- EN: Teaches a magic user how to concentrate heat at a target location. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Ignite.description>Enseigne à un usager de la magie comment concentrer la chaleur à l'endroit visé.</SpellOf_Ignite.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_MageLight.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_MageLight.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Mage Light -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SpellOf_MageLight.label>sort de mage : lumière magique</SpellOf_MageLight.label>
+
+  <!-- EN: Teaches a magic user how to create a small orb of light. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_MageLight.description>Enseigne à un usager de la magie comment créer un petit orbe de lumière.</SpellOf_MageLight.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_PowerNode.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_PowerNode.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Power Node -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SpellOf_PowerNode.label>sort de mage : nœud d'énergie</SpellOf_PowerNode.label>
+
+  <!-- EN: Teaches a magic user how to create a contained power node that converts arcane energy into electrical power. Place next to existing power grid. Supplies 600 power. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_PowerNode.description>Enseigne à un usager de la magie comment créer un nœud d'énergie confiné qui convertit l'énergie arcanique en électricité. À placer à côté d'un réseau électrique existant. Fournit une puissance de 600.</SpellOf_PowerNode.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Rain.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Rain.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Rain -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <SpellOf_Rain.label>sort de mage : pluie</SpellOf_Rain.label>
+
+  <!-- EN: Teaches a magic user how to harness energy in the atmosphere to induce a brief rain. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Rain.description>Enseigne à un usager de la magie comment exploiter l'énergie de l'atmosphère pour provoquer une brève pluie.</SpellOf_Rain.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_SnapFreeze.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_SnapFreeze.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Snap Freeze -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SpellOf_SnapFreeze.label>sort de mage : gel instantané</SpellOf_SnapFreeze.label>
+
+  <!-- EN: Teaches a magic user how to remove all heat at a target location. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_SnapFreeze.description>Enseigne à un usager de la magie comment retirer toute chaleur à l'endroit visé.</SpellOf_SnapFreeze.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_SmokeCloud.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_SmokeCloud.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Smoke Cloud -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SpellOf_SmokeCloud.label>sort de mage : nuage de fumée</SpellOf_SmokeCloud.label>
+
+  <!-- EN: Teaches a magic user how to ignite particles in the air to create a smokescreen, temporarily concealing a target area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_SmokeCloud.description>Enseigne à un usager de la magie comment enflammer des particules dans l'air pour créer un écran de fumée qui dissimule temporairement une zone.</SpellOf_SmokeCloud.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Sunlight.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Sunlight.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Sun Light -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SpellOf_Sunlight.label>sort de mage : lumière solaire</SpellOf_Sunlight.label>
+
+  <!-- EN: Teaches a magic user how to create a dimensional pocket that emits a steady stream of sunlight strong enough to grow plants. Sun Light must be sustained by the mage that creates it and will reduce maximum mana and mana regeneration rate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Sunlight.description>Enseigne à un usager de la magie comment créer une poche dimensionnelle qui émet en continu une lumière solaire assez forte pour faire pousser des plantes. La lumière solaire doit être maintenue par le mage qui l'a créée et réduit son mana maximal et sa régénération de mana.</SpellOf_Sunlight.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BrandSiphon.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BrandSiphon.comps.CompUsable.useLabel>
+
+  <!-- EN: Golemancer Spell: Siphon Brand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <SpellOf_BrandSiphon.label>sort de golémancien : marque de siphon</SpellOf_BrandSiphon.label>
+
+  <!-- EN: Teaches a golemancer the sigil to create a siphoning brand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BrandSiphon.description>Enseigne à un golémancien le sceau qui crée une marque de siphon.</SpellOf_BrandSiphon.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BrandFitness.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BrandFitness.comps.CompUsable.useLabel>
+
+  <!-- EN: Golemancer Spell: Fitness Brand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <SpellOf_BrandFitness.label>sort de golémancien : marque de forme physique</SpellOf_BrandFitness.label>
+
+  <!-- EN: Teaches a golemancer the sigil to create a fitness brand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BrandFitness.description>Enseigne à un golémancien le sceau qui crée une marque de forme physique.</SpellOf_BrandFitness.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BrandEmotion.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BrandEmotion.comps.CompUsable.useLabel>
+
+  <!-- EN: Golemancer Spell: Emotion Brand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <SpellOf_BrandEmotion.label>sort de golémancien : marque d'émotion</SpellOf_BrandEmotion.label>
+
+  <!-- EN: Teaches a golemancer the sigil to create an emotion brand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BrandEmotion.description>Enseigne à un golémancien le sceau qui crée une marque d'émotion.</SpellOf_BrandEmotion.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BrandVitality.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BrandVitality.comps.CompUsable.useLabel>
+
+  <!-- EN: Golemancer Spell: Vitality Brand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <SpellOf_BrandVitality.label>sort de golémancien : marque de vitalité</SpellOf_BrandVitality.label>
+
+  <!-- EN: Teaches a golemancer the sigil to create a vitality brand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BrandVitality.description>Enseigne à un golémancien le sceau qui crée une marque de vitalité.</SpellOf_BrandVitality.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BrandProtection.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BrandProtection.comps.CompUsable.useLabel>
+
+  <!-- EN: Golemancer Spell: Protection Brand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <SpellOf_BrandProtection.label>sort de golémancien : marque de protection</SpellOf_BrandProtection.label>
+
+  <!-- EN: Teaches a golemancer the sigil to create a protection brand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BrandProtection.description>Enseigne à un golémancien le sceau qui crée une marque de protection.</SpellOf_BrandProtection.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BrandAwareness.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BrandAwareness.comps.CompUsable.useLabel>
+
+  <!-- EN: Golemancer Spell: Awareness Brand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <SpellOf_BrandAwareness.label>sort de golémancien : marque de conscience</SpellOf_BrandAwareness.label>
+
+  <!-- EN: Teaches a golemancer the sigil to create an awareness brand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BrandAwareness.description>Enseigne à un golémancien le sceau qui crée une marque de conscience.</SpellOf_BrandAwareness.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_ChargeBattery.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_ChargeBattery.comps.CompUsable.useLabel>
+
+  <!-- EN: Lightning Spell: Charge Battery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <SpellOf_ChargeBattery.label>sort de foudre : charger une batterie</SpellOf_ChargeBattery.label>
+
+  <!-- EN: Teaches a lightning mage how to charge a battery by infusing it with magical energy.\nProduces 400Wd adjusted by ability power. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_ChargeBattery.description>Enseigne à un mage de foudre comment charger une batterie en y infusant de l'énergie magique.\nProduit 400 Wj, selon la puissance des capacités.</SpellOf_ChargeBattery.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_CauterizeWound.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_CauterizeWound.comps.CompUsable.useLabel>
+
+  <!-- EN: Fire Spell: Cauterize Wound -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <SpellOf_CauterizeWound.label>sort de feu : cautériser une blessure</SpellOf_CauterizeWound.label>
+
+  <!-- EN: Teaches a fire mage how to use elemental fire to instantly clean and close wounds - may leave burn scars. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_CauterizeWound.description>Enseigne à un mage de feu comment nettoyer et refermer instantanément les plaies par le feu élémentaire ; peut laisser des cicatrices de brûlure.</SpellOf_CauterizeWound.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_ConsumeCorpse_Mass.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_ConsumeCorpse_Mass.comps.CompUsable.useLabel>
+
+  <!-- EN: Necromancer Spell: Mass Consume Corpse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <SpellOf_ConsumeCorpse_Mass.label>sort de nécromancien : consumer les cadavres (masse)</SpellOf_ConsumeCorpse_Mass.label>
+
+  <!-- EN: Teaches a necromancer how to expand consume corpse to target multiple corpses within an area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_ConsumeCorpse_Mass.description>Enseigne à un nécromancien comment étendre « consumer un cadavre » à plusieurs cadavres d'une même zone.</SpellOf_ConsumeCorpse_Mass.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Discord.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Discord.comps.CompUsable.useLabel>
+
+  <!-- EN: Bard Spell: Discord -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <SpellOf_Discord.label>sort de barde : discorde</SpellOf_Discord.label>
+
+  <!-- EN: Teaches a bard how to distort the mental harmony of a target pawn. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Discord.description>Enseigne à un barde comment troubler l'harmonie mentale de sa cible.</SpellOf_Discord.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_DryGround.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_DryGround.comps.CompUsable.useLabel>
+
+  <!-- EN: Fire Spell: Dry Ground -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SpellOf_DryGround.label>sort de feu : assécher le sol</SpellOf_DryGround.label>
+
+  <!-- EN: Teaches a fire mage how to infuse the earth with heat, evaporating most of the water from a small patch of earth. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_DryGround.description>Enseigne à un mage de feu comment infuser la terre de chaleur et faire évaporer presque toute l'eau d'une petite parcelle.</SpellOf_DryGround.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_WetGround.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_WetGround.comps.CompUsable.useLabel>
+
+  <!-- EN: Ice Spell: Moisturize Ground -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <SpellOf_WetGround.label>sort de glace : humidifier le sol</SpellOf_WetGround.label>
+
+  <!-- EN: Teaches an ice mage how to infuse the earth with moisture and nutrients, transforming sand into usable soil. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_WetGround.description>Enseigne à un mage de glace comment infuser la terre d'eau et de nutriments et changer le sable en sol cultivable.</SpellOf_WetGround.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_MagicWardrobe.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_MagicWardrobe.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Magic Wardrobe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <SpellOf_MagicWardrobe.label>sort de mage : garde-robe magique</SpellOf_MagicWardrobe.label>
+
+  <!-- EN: Teaches a magic user how to create a dimensional pocket to store a reserve set of equipment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_MagicWardrobe.description>Enseigne à un usager de la magie comment créer une poche dimensionnelle où ranger un équipement de rechange.</SpellOf_MagicWardrobe.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Invisibility.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Invisibility.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Invisibility -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SpellOf_Invisibility.label>sort de mage : invisibilité</SpellOf_Invisibility.label>
+
+  <!-- EN: Teaches a magic user how to manipulate light and become invisible. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Invisibility.description>Enseigne à un usager de la magie comment manipuler la lumière et devenir invisible.</SpellOf_Invisibility.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_LightningTrap.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_LightningTrap.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Lightning Trap -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <SpellOf_LightningTrap.label>sort de mage : piège de foudre</SpellOf_LightningTrap.label>
+
+  <!-- EN: Teaches a magic user how to create a trap that discharges bolts of lightning. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_LightningTrap.description>Enseigne à un usager de la magie comment créer un piège qui décharge des éclairs.</SpellOf_LightningTrap.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_ManaShield.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_ManaShield.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Mana Shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SpellOf_ManaShield.label>sort de mage : bouclier de mana</SpellOf_ManaShield.label>
+
+  <!-- EN: Teaches a magic user how to form a protective mana barrier to prevent physical harm. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_ManaShield.description>Enseigne à un usager de la magie comment former une barrière de mana protectrice contre les dommages physiques.</SpellOf_ManaShield.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_ShieldOther.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_ShieldOther.comps.CompUsable.useLabel>
+
+  <!-- EN: Holy Caster Spell: Shield Other -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <SpellOf_ShieldOther.label>sort sacré : bouclier sur autrui</SpellOf_ShieldOther.label>
+
+  <!-- EN: Teaches a holy caster (paladin, priest, etc) how to shield another from damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_ShieldOther.description>Enseigne à un lanceur de sorts sacrés (paladin, prêtre, etc.) comment protéger une autre personne des dégâts.</SpellOf_ShieldOther.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_SpellMending.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_SpellMending.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Spell Mending -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SpellOf_SpellMending.label>sort de mage : réparation magique</SpellOf_SpellMending.label>
+
+  <!-- EN: Teaches a magic user how to reconstruct and repair worn equipment on a pawn. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_SpellMending.description>Enseigne à un usager de la magie comment reconstituer et réparer l'équipement porté par une personne.</SpellOf_SpellMending.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_SiphonMana.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_SiphonMana.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Siphon Mana -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SpellOf_SiphonMana.label>sort de mage : siphon de mana</SpellOf_SiphonMana.label>
+
+  <!-- EN: Teaches a magic user how to siphon mana from another mage.  If used on a being that does not possess mana, their physical traits will be drained instead (no mana will be gained).  Effect is potentially lethal in extreme cases. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_SiphonMana.description>Enseigne à un usager de la magie comment siphonner le mana d'un autre mage.  Sur un être dépourvu de mana, ce sont ses attributs physiques qui sont drainés (aucun mana n'est gagné).  L'effet peut être mortel dans les cas extrêmes.</SpellOf_SiphonMana.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_SummonMinion.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_SummonMinion.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Summon Minion -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SpellOf_SummonMinion.label>sort de mage : invocation de serviteur</SpellOf_SummonMinion.label>
+
+  <!-- EN: Teaches a magic user how to summon an otherworldly minion to assist in basic tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_SummonMinion.description>Enseigne à un usager de la magie comment invoquer un serviteur d'un autre monde pour aider aux tâches simples.</SpellOf_SummonMinion.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Teleport.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Teleport.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Teleport -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <SpellOf_Teleport.label>sort de mage : téléportation</SpellOf_Teleport.label>
+
+  <!-- EN: Teaches a magic user how to manipulate energy using arcane dimensions, allowing the mage to create a portal for rapid transport. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Teleport.description>Enseigne à un usager de la magie comment manipuler l'énergie à travers les dimensions arcaniques et créer un portail de transport rapide.</SpellOf_Teleport.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_TransferMana.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_TransferMana.comps.CompUsable.useLabel>
+
+  <!-- EN: Mage Spell: Transfer Mana -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SpellOf_TransferMana.label>sort de mage : transfert de mana</SpellOf_TransferMana.label>
+
+  <!-- EN: Teaches a magic user how to transfer mana to another mage.  If raw mana is infused into a non-mage recepient, their physical traits will be temporarily augmented. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_TransferMana.description>Enseigne à un usager de la magie comment transférer du mana à un autre mage.  Si du mana brut est infusé à une personne qui n'est pas mage, ses attributs physiques sont temporairement renforcés.</SpellOf_TransferMana.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_FadeEmotions.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_FadeEmotions.comps.CompUsable.useLabel>
+
+  <!-- EN: Empath Ability: Fade Emotions -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <SpellOf_FadeEmotions.label>capacité d'empathe : apaiser les émotions</SpellOf_FadeEmotions.label>
+
+  <!-- EN: This scroll describes how an empath can use their abilities to focus the emotions of a negative memory so that the target pawn can let go of the emotions and move on. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_FadeEmotions.description>Ce parchemin décrit comment un empathe peut concentrer les émotions d'un mauvais souvenir pour que la cible s'en libère et aille de l'avant.</SpellOf_FadeEmotions.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BlankMind.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BlankMind.comps.CompUsable.useLabel>
+
+  <!-- EN: Enchanter Spell: Blank Mind -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <SpellOf_BlankMind.label>sort d'enchanteur : esprit vide</SpellOf_BlankMind.label>
+
+  <!-- EN: Teaches an enchanter how to wipe memories and break a pawn out of a mental state or cause a long duration stun on enemies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BlankMind.description>Enseigne à un enchanteur comment effacer des souvenirs, mettre fin à une crise mentale ou étourdir longuement des ennemis.</SpellOf_BlankMind.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BriarPatch.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BriarPatch.comps.CompUsable.useLabel>
+
+  <!-- EN: Druid Spell: Briar Patch -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SpellOf_BriarPatch.label>sort de druide : roncier</SpellOf_BriarPatch.label>
+
+  <!-- EN: Teaches a Druid how to rapidly grow a hazard made of thorny vines. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BriarPatch.description>Enseigne à un druide comment faire pousser rapidement un obstacle de lianes épineuses.</SpellOf_BriarPatch.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_FertileLands.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_FertileLands.comps.CompUsable.useLabel>
+
+  <!-- EN: Druid Spell: Fertile Lands -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <SpellOf_FertileLands.label>sort de druide : terres fertiles</SpellOf_FertileLands.label>
+
+  <!-- EN: Teaches a druid how to bless an area of land with fertile growth. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_FertileLands.description>Enseigne à un druide comment bénir une zone de terre et la rendre fertile.</SpellOf_FertileLands.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_AlterStorm.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_AlterStorm.comps.CompUsable.useLabel>
+
+  <!-- EN: Ice Spell: Alter Storm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SpellOf_AlterStorm.label>sort de glace : altérer la tempête</SpellOf_AlterStorm.label>
+
+  <!-- EN: Teaches an Ice mage how to alter the conditions of a storm to produce various effects. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_AlterStorm.description>Enseigne à un mage de glace comment modifier les conditions d'une tempête pour produire divers effets.</SpellOf_AlterStorm.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_MechaniteReprogramming.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_MechaniteReprogramming.comps.CompUsable.useLabel>
+
+  <!-- EN: Technomancer Spell: Mechanite Reprogramming -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~58 car. (EN: 43) max=58 soft -->
+  <SpellOf_MechaniteReprogramming.label>sort de technomancien : reprogrammer les mécanites</SpellOf_MechaniteReprogramming.label>
+
+  <!-- EN: Teaches a technomancer how to reprogramming fibrous or sensory mechanites in a way that enhances the attributes of the host. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_MechaniteReprogramming.description>Enseigne à un technomancien comment reprogrammer les mécanites fibreuses ou sensorielles pour améliorer les attributs de leur hôte.</SpellOf_MechaniteReprogramming.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Overdrive.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Overdrive.comps.CompUsable.useLabel>
+
+  <!-- EN: Technomancer Spell: Overdrive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <SpellOf_Overdrive.label>sort de technomancien : surrégime</SpellOf_Overdrive.label>
+
+  <!-- EN: Teaches a technomancer user how to over-clock or bypass security features of mechanical, electrical, and robotic devices causing it to perform at a drastically increased rate for a short period. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Overdrive.description>Enseigne à un technomancien comment surcadencer des appareils mécaniques, électriques ou robotiques, ou contourner leurs sécurités, pour les faire tourner bien plus vite pendant une courte durée.</SpellOf_Overdrive.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Sabotage.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Sabotage.comps.CompUsable.useLabel>
+
+  <!-- EN: Technomancer Spell: Sabotage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <SpellOf_Sabotage.label>sort de technomancien : sabotage</SpellOf_Sabotage.label>
+
+  <!-- EN: Teaches a technomancer user how to create a feedback loop in almost any mechanic system, causing it to catastrophically malfunction. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Sabotage.description>Enseigne à un technomancien comment créer une boucle de rétroaction dans presque tout système mécanique et provoquer une défaillance catastrophique.</SpellOf_Sabotage.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_TechnoShield.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_TechnoShield.comps.CompUsable.useLabel>
+
+  <!-- EN: Technomancer Spell: Kinetic Shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <SpellOf_TechnoShield.label>sort de technomancien : bouclier cinétique</SpellOf_TechnoShield.label>
+
+  <!-- EN: Teaches a technomancer user how to create a uni-directional force field around a target, capable of repelling inbound projectiles or increasing the velocity of outbound projectiles. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_TechnoShield.description>Enseigne à un technomancien comment créer autour d'une cible un champ de force à sens unique, capable de repousser les projectiles entrants ou d'accélérer les projectiles sortants.</SpellOf_TechnoShield.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BattleHymn.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BattleHymn.comps.CompUsable.useLabel>
+
+  <!-- EN: Bard Spell: Battle Hymn -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SpellOf_BattleHymn.label>sort de barde : hymne de bataille</SpellOf_BattleHymn.label>
+
+  <!-- EN: Teaches a bard how to perform Battle Hymn. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BattleHymn.description>Enseigne à un barde comment interpréter l'hymne de bataille.</SpellOf_BattleHymn.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Blizzard.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Blizzard.comps.CompUsable.useLabel>
+
+  <!-- EN: Ice Spell: Blizzard -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <SpellOf_Blizzard.label>sort de glace : blizzard</SpellOf_Blizzard.label>
+
+  <!-- EN: Teaches an ice mage how to call forth a blizzard to bury your foes in a hail of ice and snow. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Blizzard.description>Enseigne à un mage de glace comment déchaîner un blizzard qui ensevelit ses ennemis sous une grêle de glace et de neige.</SpellOf_Blizzard.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_BloodMoon.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_BloodMoon.comps.CompUsable.useLabel>
+
+  <!-- EN: Blood Mage Spell: Blood Moon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <SpellOf_BloodMoon.label>sort de mage de sang : lune de sang</SpellOf_BloodMoon.label>
+
+  <!-- EN: Teaches a blood mage how to summon a vicious pack of blood demons. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_BloodMoon.description>Enseigne à un mage de sang comment invoquer une meute féroce de démons du sang.</SpellOf_BloodMoon.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_EyeOfTheStorm.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_EyeOfTheStorm.comps.CompUsable.useLabel>
+
+  <!-- EN: Lightning Spell: Eye of the Storm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <SpellOf_EyeOfTheStorm.label>sort de foudre : œil du cyclone</SpellOf_EyeOfTheStorm.label>
+
+  <!-- EN: Teaches a lightning mage how to contain the raw fury of a lightning storm into a small sphere and project it along a set path. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_EyeOfTheStorm.description>Enseigne à un mage de foudre comment enfermer la fureur brute d'un orage dans une petite sphère et la projeter sur une trajectoire définie.</SpellOf_EyeOfTheStorm.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Firestorm.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Firestorm.comps.CompUsable.useLabel>
+
+  <!-- EN: Fire Spell: Firestorm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SpellOf_Firestorm.label>sort de feu : tempête de feu</SpellOf_Firestorm.label>
+
+  <!-- EN: Teaches a fire mage how to wield the full fury of the fire element to scorch the earth with a firestorm. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Firestorm.description>Enseigne à un mage de feu comment manier toute la fureur du feu et embraser la terre d'une tempête de feu.</SpellOf_Firestorm.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_FoldReality.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_FoldReality.comps.CompUsable.useLabel>
+
+  <!-- EN: Arcane Spell: Gateway -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SpellOf_FoldReality.label>sort arcanique : portail</SpellOf_FoldReality.label>
+
+  <!-- EN: Teaches an arcane mage how to fold reality in order to open a temporary window between colonies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_FoldReality.description>Enseigne à un arcaniste comment replier la réalité pour ouvrir un passage temporaire entre des colonies.</SpellOf_FoldReality.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_GuardianSpirit.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_GuardianSpirit.comps.CompUsable.useLabel>
+
+  <!-- EN: Shaman Spell: Guardian Spirit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <SpellOf_GuardianSpirit.label>sort de chaman : esprit gardien</SpellOf_GuardianSpirit.label>
+
+  <!-- EN: Teaches a shaman how to call forth their guardian spirit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_GuardianSpirit.description>Enseigne à un chaman comment appeler son esprit gardien.</SpellOf_GuardianSpirit.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_HolyWrath.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_HolyWrath.comps.CompUsable.useLabel>
+
+  <!-- EN: Paladin Spell: Holy Wrath -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SpellOf_HolyWrath.label>sort de paladin : colère divine</SpellOf_HolyWrath.label>
+
+  <!-- EN: Teaches a paladin how to call forth the wrath of the gods. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_HolyWrath.description>Enseigne à un paladin comment appeler la colère des dieux.</SpellOf_HolyWrath.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_LichForm.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_LichForm.comps.CompUsable.useLabel>
+
+  <!-- EN: Necromancer Spell: Lich Form -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <SpellOf_LichForm.label>sort de nécromancien : forme de liche</SpellOf_LichForm.label>
+
+  <!-- EN: Teaches a necromancer how to transform into a lich. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_LichForm.description>Enseigne à un nécromancien comment se transformer en liche.</SpellOf_LichForm.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_LivingWall.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_LivingWall.comps.CompUsable.useLabel>
+
+  <!-- EN: Golemancer Spell: Living Wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <SpellOf_LivingWall.label>sort de golémancien : mur vivant</SpellOf_LivingWall.label>
+
+  <!-- EN: Teaches a golemancer how to give a wall a will of its own. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_LivingWall.description>Enseigne à un golémancien comment donner à un mur une volonté propre.</SpellOf_LivingWall.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Meteor.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Meteor.comps.CompUsable.useLabel>
+
+  <!-- EN: Geomancer Spell: Meteor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SpellOf_Meteor.label>sort de géomancien : météore</SpellOf_Meteor.label>
+
+  <!-- EN: Teaches a geomancer how to summon a massive meteor to bury an area in rock and debris. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Meteor.description>Enseigne à un géomancien comment invoquer un météore massif qui ensevelit une zone sous la roche et les débris.</SpellOf_Meteor.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_OrbitalStrike.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_OrbitalStrike.comps.CompUsable.useLabel>
+
+  <!-- EN: Technomancer Spell: Orbital Strike -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <SpellOf_OrbitalStrike.label>sort de technomancien : frappe orbitale</SpellOf_OrbitalStrike.label>
+
+  <!-- EN: Teaches a technomancer how to access ancient satellites and orbital systems and use them to launch an orbital strike. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_OrbitalStrike.description>Enseigne à un technomancien comment accéder à d'anciens satellites et systèmes orbitaux et s'en servir pour lancer une frappe orbitale.</SpellOf_OrbitalStrike.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_PsychicShock.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_PsychicShock.comps.CompUsable.useLabel>
+
+  <!-- EN: Warlock Spell: Psychic Shock -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <SpellOf_PsychicShock.label>sort de démoniste : choc psychique</SpellOf_PsychicShock.label>
+
+  <!-- EN: Teaches a Warlock how to use his psychic powers to emit powerful psychic shock that overwhelms and reverberates from nearby pawn. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_PsychicShock.description>Enseigne à un démoniste comment utiliser ses pouvoirs psychiques pour émettre un puissant choc psychique qui submerge ses cibles et se répercute sur les personnes proches.</SpellOf_PsychicShock.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Recall.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Recall.comps.CompUsable.useLabel>
+
+  <!-- EN: Chronomancer Spell: Recall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <SpellOf_Recall.label>sort de chronomancien : rappel</SpellOf_Recall.label>
+
+  <!-- EN: Teaches a chronomancer how to recall their physical being to a past condition. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Recall.description>Enseigne à un chronomancien comment ramener son être physique à un état passé.</SpellOf_Recall.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_RegrowLimb.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_RegrowLimb.comps.CompUsable.useLabel>
+
+  <!-- EN: Druid Spell: Regrow Limb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SpellOf_RegrowLimb.label>sort de druide : repousse</SpellOf_RegrowLimb.label>
+
+  <!-- EN: Teaches a druid how to regrow limbs by combining nature, arcane powers, and medical science. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_RegrowLimb.description>Enseigne à un druide comment faire repousser des membres en alliant la nature, l'arcanique et la science médicale.</SpellOf_RegrowLimb.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Resurrection.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Resurrection.comps.CompUsable.useLabel>
+
+  <!-- EN: Priest Spell: Resurrection -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <SpellOf_Resurrection.label>sort de prêtre : résurrection</SpellOf_Resurrection.label>
+
+  <!-- EN: Teaches a priest how to restore the spark of life to the recently deceased. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Resurrection.description>Enseigne à un prêtre comment rendre l'étincelle de vie aux morts récents.</SpellOf_Resurrection.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Scorn.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Scorn.comps.CompUsable.useLabel>
+
+  <!-- EN: Succubus Spell: Scorn -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SpellOf_Scorn.label>sort de succube : mépris</SpellOf_Scorn.label>
+
+  <!-- EN: Teaches a succubus how to unleash the full malice harbored by their demon heart. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Scorn.description>Enseigne à une succube comment libérer toute la malveillance de son cœur de démon.</SpellOf_Scorn.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_Shapeshift.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_Shapeshift.comps.CompUsable.useLabel>
+
+  <!-- EN: Enchanter Spell: Shapeshift -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <SpellOf_Shapeshift.label>sort d'enchanteur : changement de forme</SpellOf_Shapeshift.label>
+
+  <!-- EN: Teaches an enchanter how to perform shapeshifting on themselves without losing their identity. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_Shapeshift.description>Enseigne à un enchanteur comment changer de forme sans perdre son identité.</SpellOf_Shapeshift.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_SummonPoppi.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_SummonPoppi.comps.CompUsable.useLabel>
+
+  <!-- EN: Summoner Spell: Summon Poppi -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <SpellOf_SummonPoppi.label>sort d'invocateur : invocation de poppi</SpellOf_SummonPoppi.label>
+
+  <!-- EN: Teaches a summoner how to summon a band of cute and cuddly poppi. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_SummonPoppi.description>Enseigne à un invocateur comment invoquer une bande de poppis mignons à croquer.</SpellOf_SummonPoppi.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SpellOf_SpiritOfLight.comps.CompUsable.useLabel>Apprendre : {0_label}</SpellOf_SpiritOfLight.comps.CompUsable.useLabel>
+
+  <!-- EN: Brightmage Spell: Spirit Of Light -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <SpellOf_SpiritOfLight.label>sort de mage de lumière : esprit de lumière</SpellOf_SpiritOfLight.label>
+
+  <!-- EN: Teaches a Brightmage how to summon a Spirit of Light. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpellOf_SpiritOfLight.description>Enseigne à un mage de lumière comment invoquer un esprit de lumière.</SpellOf_SpiritOfLight.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_ThrowingKnife.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_ThrowingKnife.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Throwing Knife -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <SkillOf_ThrowingKnife.label>compétence de combat : couteau de lancer</SkillOf_ThrowingKnife.label>
+
+  <!-- EN: Teaches a fighter class the Throwing Knife skill. Non-violent pawns cannot learn this skill. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_ThrowingKnife.description>Enseigne à une classe de combat la compétence « couteau de lancer ». Les personnes non violentes ne peuvent pas apprendre cette compétence.</SkillOf_ThrowingKnife.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_BurningFury.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_BurningFury.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Burning Fury -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <SkillOf_BurningFury.label>compétence de combat : fureur ardente</SkillOf_BurningFury.label>
+
+  <!-- EN: Teaches a fighter class how to activate the Burning Fury aura. Non-violent pawns cannot learn this skill. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_BurningFury.description>Enseigne à une classe de combat comment activer l'aura de fureur ardente. Les personnes non violentes ne peuvent pas apprendre cette compétence.</SkillOf_BurningFury.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_FightersFocus.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_FightersFocus.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Fighters Focus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <SkillOf_FightersFocus.label>compétence de combat : concentration du combattant</SkillOf_FightersFocus.label>
+
+  <!-- EN: Teaches a fighter class how to dedicate an allotment of stamina to withstand greater mental and physical stress. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_FightersFocus.description>Enseigne à une classe de combat comment consacrer une part de son endurance à mieux résister au stress mental et physique.</SkillOf_FightersFocus.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_GearRepair.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_GearRepair.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Gear Repair -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <SkillOf_GearRepair.label>compétence de combat : réparation d'équipement</SkillOf_GearRepair.label>
+
+  <!-- EN: Teaches a fighter class how to dedicate an allotment of stamina to maintaining and repairing worn equipment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_GearRepair.description>Enseigne à une classe de combat comment consacrer une part de son endurance à entretenir et réparer l'équipement porté.</SkillOf_GearRepair.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_HeavyBlow.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_HeavyBlow.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Heavy Blow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SkillOf_HeavyBlow.label>compétence de combat : coup puissant</SkillOf_HeavyBlow.label>
+
+  <!-- EN: Teaches a fighter class how to dedicate an allotment of stamina to increase the power of each attack. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_HeavyBlow.description>Enseigne à une classe de combat comment consacrer une part de son endurance à renforcer chaque attaque.</SkillOf_HeavyBlow.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_InnerHealing.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_InnerHealing.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Inner Healing -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <SkillOf_InnerHealing.label>compétence de combat : guérison intérieure</SkillOf_InnerHealing.label>
+
+  <!-- EN: Teaches a fighter class how to dedicate an allotment of stamina and physical energy to increase healing rate and improve disease immunity. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_InnerHealing.description>Enseigne à une classe de combat comment consacrer une part de son endurance et de son énergie physique à guérir plus vite et à mieux résister aux maladies.</SkillOf_InnerHealing.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_Legion.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_Legion.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Legion -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SkillOf_Legion.label>compétence de combat : légion</SkillOf_Legion.label>
+
+  <!-- EN: Teaches a fighter how to replicate the combat abilities of another fighter class. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_Legion.description>Enseigne à un combattant comment reproduire les capacités d'une autre classe de combat.</SkillOf_Legion.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_PommelStrike.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_PommelStrike.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Pommel Strike -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <SkillOf_PommelStrike.label>compétence de combat : coup de pommeau</SkillOf_PommelStrike.label>
+
+  <!-- EN: Teaches a fighter class how to perform a non-lethal blow to stun or knock-out a target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_PommelStrike.description>Enseigne à une classe de combat comment porter un coup non mortel qui étourdit ou assomme la cible.</SkillOf_PommelStrike.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_Sprint.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_Sprint.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Sprint -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SkillOf_Sprint.label>compétence de combat : sprint</SkillOf_Sprint.label>
+
+  <!-- EN: Teaches a fighter class how to dedicate an allotment of stamina to sustain an increased movement rate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_Sprint.description>Enseigne à une classe de combat comment consacrer une part de son endurance à se déplacer plus vite en continu.</SkillOf_Sprint.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_StrongBack.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_StrongBack.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Strong Back -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <SkillOf_StrongBack.label>compétence de combat : dos solide</SkillOf_StrongBack.label>
+
+  <!-- EN: Teaches a fighter class how to dedicate an allotment of stamina to increase carrying and inventory capacities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_StrongBack.description>Enseigne à une classe de combat comment consacrer une part de son endurance à augmenter sa charge transportable et la capacité de son inventaire.</SkillOf_StrongBack.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_Taunt.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_Taunt.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Taunt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <SkillOf_Taunt.label>compétence de combat : provocation</SkillOf_Taunt.label>
+
+  <!-- EN: Teaches a fighter class how to taunt nearby enemies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_Taunt.description>Enseigne à une classe de combat comment provoquer les ennemis proches.</SkillOf_Taunt.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_TempestStrike.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_TempestStrike.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Tempest Strike -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <SkillOf_TempestStrike.label>compétence de combat : frappe de tempête</SkillOf_TempestStrike.label>
+
+  <!-- EN: Teaches a fighter class a technique to strike in rapid succession using their weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_TempestStrike.description>Enseigne à une classe de combat une technique de frappes en succession rapide avec son arme.</SkillOf_TempestStrike.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_ThickSkin.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_ThickSkin.comps.CompUsable.useLabel>
+
+  <!-- EN: Fighter Skill: Thick Skin -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SkillOf_ThickSkin.label>compétence de combat : peau épaisse</SkillOf_ThickSkin.label>
+
+  <!-- EN: Teaches a fighter class how to dedicate an allotment of stamina to increase armor values and temperature threshold. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_ThickSkin.description>Enseigne à une classe de combat comment consacrer une part de son endurance à augmenter son armure et sa tolérance aux températures.</SkillOf_ThickSkin.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_HerbalBliss.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_HerbalBliss.comps.CompUsable.useLabel>
+
+  <!-- EN: Apothecary Recipe: Bliss -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SkillOf_HerbalBliss.label>recette d'apothicaire : béatitude</SkillOf_HerbalBliss.label>
+
+  <!-- EN: Teaches an apothecary how to create Bliss - a drug that induces a state of bliss, able to completely mask nearly all emotions and pain. This drug also causes skill loss and dramatically slows skill gain. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_HerbalBliss.description>Enseigne à un apothicaire comment créer la béatitude, une drogue qui induit un état de béatitude masquant presque toutes les émotions et la douleur. Elle fait aussi perdre des compétences et ralentit fortement leur progression.</SkillOf_HerbalBliss.description>
+
+  <!-- EN: Learn {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <SkillOf_HerbalClarity.comps.CompUsable.useLabel>Apprendre : {0_label}</SkillOf_HerbalClarity.comps.CompUsable.useLabel>
+
+  <!-- EN: Apothecary Recipe: Clarity -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <SkillOf_HerbalClarity.label>recette d'apothicaire : clarté</SkillOf_HerbalClarity.label>
+
+  <!-- EN: Teaches an apothecary how to create Clarity - a drug that reduces resistance to the arcane, giving mages a large boost to mana regeneration and increasing psychic sensitivity. May also cause deterioration in mental stability. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SkillOf_HerbalClarity.description>Enseigne à un apothicaire comment créer la clarté, une drogue qui réduit la résistance à l'arcanique, accélère fortement la régénération de mana des mages et augmente la sensibilité psychique. Peut aussi dégrader la stabilité mentale.</SkillOf_HerbalClarity.description>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <GemstoneOfInsight_Magic.comps.CompUsable.useLabel>Utiliser {0_label}</GemstoneOfInsight_Magic.comps.CompUsable.useLabel>
+
+  <!-- EN: Gem of Arcane Insight -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <GemstoneOfInsight_Magic.label>gemme de perspicacité arcanique</GemstoneOfInsight_Magic.label>
+
+  <!-- EN: Imbues the user with an arcane spirit, granting them the "magically gifted" trait. \n	\n**Note: use of this item will replace a random trait if the user has more than 7 traits and cannot be used by a pawn with existing magic or fighter traits** -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GemstoneOfInsight_Magic.description>Imprègne l'utilisateur d'un esprit arcanique et lui accorde le trait « doué pour la magie ». \n\n**Note : cet objet remplace un trait au hasard si l'utilisateur a plus de 7 traits et ne peut pas servir à une personne ayant déjà des traits de magie ou de combat**</GemstoneOfInsight_Magic.description>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <GemstoneOfInsight_Might.comps.CompUsable.useLabel>Utiliser {0_label}</GemstoneOfInsight_Might.comps.CompUsable.useLabel>
+
+  <!-- EN: Gem of Physical Insight -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <GemstoneOfInsight_Might.label>gemme de perspicacité physique</GemstoneOfInsight_Might.label>
+
+  <!-- EN: Imbues the user with the spirit of a warrior, granting them the "physically adept" trait.	\n\n**Note: use of this item will replace a random trait if the user has more than 7 traits and cannot be used by a pawn with existing magic or fighter traits** -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GemstoneOfInsight_Might.description>Imprègne l'utilisateur de l'esprit d'un guerrier et lui accorde le trait « doué pour le combat ».\n\n**Note : cet objet remplace un trait au hasard si l'utilisateur a plus de 7 traits et ne peut pas servir à une personne ayant déjà des traits de magie ou de combat**</GemstoneOfInsight_Might.description>
+
+</LanguageData>

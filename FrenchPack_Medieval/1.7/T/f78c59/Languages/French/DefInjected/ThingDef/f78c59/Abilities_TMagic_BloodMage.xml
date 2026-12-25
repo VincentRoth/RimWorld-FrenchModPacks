@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Ignite blood -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Projectile_IgniteBlood.label>embrasement du sang</Projectile_IgniteBlood.label>
+
+  <!-- EN: projectile bloodmoon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Projectile_BloodMoon.label>projectile de lune de sang</Projectile_BloodMoon.label>
+
+  <!-- EN: Blood Moon projectile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <Projectile_BloodMoon_I.label>projectile de lune de sang</Projectile_BloodMoon_I.label>
+
+  <!-- EN: BloodMoon projectile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Projectile_BloodMoon_II.label>projectile de lune de sang</Projectile_BloodMoon_II.label>
+
+  <!-- EN: BloodMoon projectile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Projectile_BloodMoon_III.label>projectile de lune de sang</Projectile_BloodMoon_III.label>
+
+</LanguageData>

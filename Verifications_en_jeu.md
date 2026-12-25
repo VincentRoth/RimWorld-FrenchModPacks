@@ -163,3 +163,4 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Progression : survol des recherches et des menus de ferny, rien de particulier (27/11).
 - [ ] Visible Cybernetics et Integrated Implants : « An installed crafter appendage… » / « An installed extra Hellclaw Arm… » répétés par l'anglais dans des descriptions d'autres objets, traduit fidèlement (Médecine, 29/11) ; messages de mise à niveau modulaire (trois formulations dans trois mods).
 - [ ] Marketable Craftsmanship : titres d'affiches encore en anglais, à traduire (`Dette.md` §4, décision du 06/12).
+- [ ] RimWorld of Magic Aetheric : titres et descriptions des grimoires et des manuels de combat, noms des rituels (don, rupture) et des rôles (chercheur du néant, chasseur de sorcières, maître d’exercice), réécrits pour le français ; journal des discours de don et de rupture, récits d’idéologie, inspirations, titres du codex (25/12/2026).

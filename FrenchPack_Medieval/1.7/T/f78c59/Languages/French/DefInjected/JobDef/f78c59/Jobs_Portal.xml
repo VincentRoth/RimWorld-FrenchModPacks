@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: assigning portal destination. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <PortalDestination.reportString>choisit la destination du portail.</PortalDestination.reportString>
+
+  <!-- EN: using portal. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <UsePortal.reportString>utilise un portail.</UsePortal.reportString>
+
+  <!-- EN: deactivating portal. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <DeactivatePortal.reportString>désactive un portail.</DeactivatePortal.reportString>
+
+  <!-- EN: charging portal. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <ChargePortal.reportString>charge un portail.</ChargePortal.reportString>
+
+  <!-- EN: sending items through portal. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <PortalStockpile.reportString>envoie des objets par un portail.</PortalStockpile.reportString>
+
+</LanguageData>

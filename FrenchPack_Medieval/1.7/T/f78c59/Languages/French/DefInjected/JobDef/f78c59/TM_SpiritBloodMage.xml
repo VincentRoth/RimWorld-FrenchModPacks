@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: forming a blood shield. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritBloodShield.reportString>forme un bouclier de sang.</TM_SpiritBloodShield.reportString>
+
+  <!-- EN: calling a blood moon. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritBloodMoon.reportString>appelle une lune de sang.</TM_SpiritBloodMoon.reportString>
+
+  <!-- EN: calling a blood moon. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritBloodMoon_I.reportString>appelle une lune de sang.</TM_SpiritBloodMoon_I.reportString>
+
+  <!-- EN: calling a blood moon. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritBloodMoon_II.reportString>appelle une lune de sang.</TM_SpiritBloodMoon_II.reportString>
+
+  <!-- EN: calling a blood moon. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritBloodMoon_III.reportString>appelle une lune de sang.</TM_SpiritBloodMoon_III.reportString>
+
+  <!-- EN: rending targets. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritRend.reportString>lacère des cibles.</TM_SpiritRend.reportString>
+
+  <!-- EN: rending targets. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritRend_I.reportString>lacère des cibles.</TM_SpiritRend_I.reportString>
+
+  <!-- EN: rending targets. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritRend_II.reportString>lacère des cibles.</TM_SpiritRend_II.reportString>
+
+  <!-- EN: rending targets. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritRend_III.reportString>lacère des cibles.</TM_SpiritRend_III.reportString>
+
+  <!-- EN: transferring blood. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritBloodForBlood.reportString>transfère du sang.</TM_SpiritBloodForBlood.reportString>
+
+  <!-- EN: igniting blood. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritIgniteBlood.reportString>embrase le sang.</TM_SpiritIgniteBlood.reportString>
+
+</LanguageData>

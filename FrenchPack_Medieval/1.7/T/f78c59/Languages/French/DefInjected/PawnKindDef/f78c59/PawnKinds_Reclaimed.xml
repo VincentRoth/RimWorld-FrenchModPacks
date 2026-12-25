@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: coven acolyte -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenAcolyte.label>acolyte du cénacle</TM_CovenAcolyte.label>
+
+  <!-- EN: coven acolyte -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenAcolyte.labelPlural>acolytes du cénacle</TM_CovenAcolyte.labelPlural>
+
+  <!-- EN: coven acolyte -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenAcolyte.labelMale>acolyte du cénacle</TM_CovenAcolyte.labelMale>
+
+  <!-- EN: coven acolyte -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenAcolyte.labelMalePlural>acolytes du cénacle</TM_CovenAcolyte.labelMalePlural>
+
+  <!-- EN: coven acolyte -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenAcolyte.labelFemale>acolyte du cénacle</TM_CovenAcolyte.labelFemale>
+
+  <!-- EN: coven acolyte -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenAcolyte.labelFemalePlural>acolytes du cénacle</TM_CovenAcolyte.labelFemalePlural>
+
+  <!-- EN: coven invoker -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenInvoker.label>invocateur du cénacle</TM_CovenInvoker.label>
+
+  <!-- EN: coven invoker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenInvoker.labelPlural>invocateurs du cénacle</TM_CovenInvoker.labelPlural>
+
+  <!-- EN: coven invoker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenInvoker.labelMale>invocateur du cénacle</TM_CovenInvoker.labelMale>
+
+  <!-- EN: coven invoker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenInvoker.labelMalePlural>invocateurs du cénacle</TM_CovenInvoker.labelMalePlural>
+
+  <!-- EN: coven invoker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenInvoker.labelFemale>invocatrice du cénacle</TM_CovenInvoker.labelFemale>
+
+  <!-- EN: coven invoker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_CovenInvoker.labelFemalePlural>invocatrices du cénacle</TM_CovenInvoker.labelFemalePlural>
+
+  <!-- EN: coven archmage -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_CovenArchmage.label>archimage du cénacle</TM_CovenArchmage.label>
+
+  <!-- EN: coven archmage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_CovenArchmage.labelPlural>archimages du cénacle</TM_CovenArchmage.labelPlural>
+
+  <!-- EN: coven archmage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_CovenArchmage.labelMale>archimage du cénacle</TM_CovenArchmage.labelMale>
+
+  <!-- EN: coven archmage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_CovenArchmage.labelMalePlural>archimages du cénacle</TM_CovenArchmage.labelMalePlural>
+
+  <!-- EN: coven archmage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_CovenArchmage.labelFemale>archimage du cénacle</TM_CovenArchmage.labelFemale>
+
+  <!-- EN: coven archmage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_CovenArchmage.labelFemalePlural>archimages du cénacle</TM_CovenArchmage.labelFemalePlural>
+
+  <!-- EN: order recruit -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_OrderRecruit.label>recrue de l'ordre</TM_OrderRecruit.label>
+
+  <!-- EN: order recruit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_OrderRecruit.labelPlural>recrues de l'ordre</TM_OrderRecruit.labelPlural>
+
+  <!-- EN: order recruit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_OrderRecruit.labelMale>recrue de l'ordre</TM_OrderRecruit.labelMale>
+
+  <!-- EN: order recruit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_OrderRecruit.labelMalePlural>recrues de l'ordre</TM_OrderRecruit.labelMalePlural>
+
+  <!-- EN: order recruit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_OrderRecruit.labelFemale>recrue de l'ordre</TM_OrderRecruit.labelFemale>
+
+  <!-- EN: order recruit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_OrderRecruit.labelFemalePlural>recrues de l'ordre</TM_OrderRecruit.labelFemalePlural>
+
+  <!-- EN: order knight -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_OrderKnight.label>chevalier de l'ordre</TM_OrderKnight.label>
+
+  <!-- EN: order knight -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_OrderKnight.labelPlural>chevaliers de l'ordre</TM_OrderKnight.labelPlural>
+
+  <!-- EN: order knight -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_OrderKnight.labelMale>chevalier de l'ordre</TM_OrderKnight.labelMale>
+
+  <!-- EN: order knight -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_OrderKnight.labelMalePlural>chevaliers de l'ordre</TM_OrderKnight.labelMalePlural>
+
+  <!-- EN: order knight -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_OrderKnight.labelFemale>chevalière de l'ordre</TM_OrderKnight.labelFemale>
+
+  <!-- EN: order knight -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TM_OrderKnight.labelFemalePlural>chevalières de l'ordre</TM_OrderKnight.labelFemalePlural>
+
+  <!-- EN: order champion -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_OrderChampion.label>champion de l'ordre</TM_OrderChampion.label>
+
+  <!-- EN: order champion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_OrderChampion.labelPlural>champions de l'ordre</TM_OrderChampion.labelPlural>
+
+  <!-- EN: order champion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_OrderChampion.labelMale>champion de l'ordre</TM_OrderChampion.labelMale>
+
+  <!-- EN: order champion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_OrderChampion.labelMalePlural>champions de l'ordre</TM_OrderChampion.labelMalePlural>
+
+  <!-- EN: order champion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_OrderChampion.labelFemale>championne de l'ordre</TM_OrderChampion.labelFemale>
+
+  <!-- EN: order champion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_OrderChampion.labelFemalePlural>championnes de l'ordre</TM_OrderChampion.labelFemalePlural>
+
+  <!-- EN: guild stalker -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_GuildStalker.label>traqueur de la guilde</TM_GuildStalker.label>
+
+  <!-- EN: guild stalker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_GuildStalker.labelPlural>traqueurs de la guilde</TM_GuildStalker.labelPlural>
+
+  <!-- EN: guild stalker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_GuildStalker.labelMale>traqueur de la guilde</TM_GuildStalker.labelMale>
+
+  <!-- EN: guild stalker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_GuildStalker.labelMalePlural>traqueurs de la guilde</TM_GuildStalker.labelMalePlural>
+
+  <!-- EN: guild stalker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_GuildStalker.labelFemale>traqueuse de la guilde</TM_GuildStalker.labelFemale>
+
+  <!-- EN: guild stalker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_GuildStalker.labelFemalePlural>traqueuses de la guilde</TM_GuildStalker.labelFemalePlural>
+
+  <!-- EN: guild arcanist -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_GuildShadowmage.label>arcaniste de la guilde</TM_GuildShadowmage.label>
+
+  <!-- EN: guild arcanist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_GuildShadowmage.labelPlural>arcanistes de la guilde</TM_GuildShadowmage.labelPlural>
+
+  <!-- EN: guild arcanist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_GuildShadowmage.labelMale>arcaniste de la guilde</TM_GuildShadowmage.labelMale>
+
+  <!-- EN: guild arcanist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_GuildShadowmage.labelMalePlural>arcanistes de la guilde</TM_GuildShadowmage.labelMalePlural>
+
+  <!-- EN: guild arcanist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_GuildShadowmage.labelFemale>arcaniste de la guilde</TM_GuildShadowmage.labelFemale>
+
+  <!-- EN: guild arcanist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_GuildShadowmage.labelFemalePlural>arcanistes de la guilde</TM_GuildShadowmage.labelFemalePlural>
+
+  <!-- EN: guild spellblade -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_GuildSpellblade.label>lame-mage de la guilde</TM_GuildSpellblade.label>
+
+  <!-- EN: guild spellblade -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_GuildSpellblade.labelPlural>lames-mages de la guilde</TM_GuildSpellblade.labelPlural>
+
+  <!-- EN: guild spellblade -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_GuildSpellblade.labelMale>lame-mage de la guilde</TM_GuildSpellblade.labelMale>
+
+  <!-- EN: guild spellblade -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_GuildSpellblade.labelMalePlural>lames-mages de la guilde</TM_GuildSpellblade.labelMalePlural>
+
+  <!-- EN: guild spellblade -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_GuildSpellblade.labelFemale>lame-mage de la guilde</TM_GuildSpellblade.labelFemale>
+
+  <!-- EN: guild spellblade -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TM_GuildSpellblade.labelFemalePlural>lames-mages de la guilde</TM_GuildSpellblade.labelFemalePlural>
+
+</LanguageData>

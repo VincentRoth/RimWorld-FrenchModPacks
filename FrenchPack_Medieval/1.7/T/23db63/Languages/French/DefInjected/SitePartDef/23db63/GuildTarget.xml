@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: protected Coven target -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <TM_Royalty_CovenGuildTarget.label>cible protégée par le cénacle</TM_Royalty_CovenGuildTarget.label>
+
+  <!-- EN: A Coven invoker targeted by the Assassin Guild is staying with these guards. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <TM_Royalty_CovenGuildTarget.description>Un invocateur du cénacle visé par la guilde des assassins séjourne auprès de ces gardes.</TM_Royalty_CovenGuildTarget.description>
+
+</LanguageData>

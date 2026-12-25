@@ -7,6 +7,8 @@
     <li IfModActive="ravvy.dd.void.addon">1.7/T/79eb0d</li>
     <!-- finch.blood -->
     <li IfModActive="finch.blood">1.7/T/e7f239</li>
+    <!-- torann.arimworldofmagic -->
+    <li IfModActive="torann.arimworldofmagic">1.7/T/f78c59</li>
     <!-- botchjob.ancientarmory -->
     <li IfModActive="botchjob.ancientarmory">1.7/T/63dd47</li>
     <!-- botchjob.ancientarmoryforancients -->
@@ -35,6 +37,8 @@
     <li IfModActive="botchjob.hthair">1.7/T/8e71f8</li>
     <!-- joedaly.hoodedhelms -->
     <li IfModActive="joedaly.hoodedhelms">1.7/T/7c2414</li>
+    <!-- zal.jecsliterwom -->
+    <li IfModActive="zal.jecsliterwom">1.7/T/8147c7</li>
     <!-- seti.medieval.hunts -->
     <li IfModActive="seti.medieval.hunts">1.7/T/32aff6</li>
     <!-- seti.medieval.implants -->
@@ -123,6 +127,8 @@
     <li IfModActive="sierra.rf.housedoyle">1.7/T/571dd9</li>
     <!-- sierra.rf.medievaloverhaul -->
     <li IfModActive="sierra.rf.medievaloverhaul">1.7/T/df0968</li>
+    <!-- huginn.rwom.integrations -->
+    <li IfModActive="huginn.rwom.integrations">1.7/T/23db63</li>
     <!-- botchjob.profaned -->
     <li IfModActive="botchjob.profaned">1.7/T/fc0e19</li>
     <!-- vanxenotype.ogrok -->
@@ -169,6 +175,8 @@
     <li IfModActive="vr.fantasy.biotech" IfModNotActive="wyr3d.worthlessjunkadjusted">1.7/T/497e92</li>
     <!-- oskarpotocki.vfe.medieval2 avec dankpyon.medieval.overhaul -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="dankpyon.medieval.overhaul" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/51ac63</li>
+    <!-- huginn.rwom.integrations sans ceteam.combatextended -->
+    <li IfModActive="huginn.rwom.integrations" IfModNotActive="ceteam.combatextended">1.7/T/51ce1b</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessattire -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/60a9d7</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessarsenal -->
@@ -205,8 +213,12 @@
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="eeg.medievaloverhaul.qolfixes">1.7/T/827497</li>
     <!-- van.beasts sans dankpyon.medieval.overhaul -->
     <li IfModActive="van.beasts" IfModNotActive="dankpyon.medieval.overhaul">1.7/T/897112</li>
+    <!-- huginn.rwom.integrations avec ceteam.combatextended -->
+    <li IfModActive="ceteam.combatextended" IfModActiveAll="huginn.rwom.integrations">1.7/T/8ad05d</li>
     <!-- vanillaexpanded.gravship2 avec botchjob.medievalfantasythemedrelicquests -->
     <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="botchjob.medievalfantasythemedrelicquests" IfModNotActive="dibolic.FrenchModsPack.Odyssey">1.7/T/8af304</li>
+    <!-- commun joedaly.medmeds.mo + torann.arimworldofmagic -->
+    <li IfModActive="joedaly.medmeds.mo,torann.arimworldofmagic">1.7/T/8c8edd</li>
     <!-- dankpyon.medieval.overhaul sans joeownage.overlap.remover + oskarpotocki.vfe.medieval2 -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="joeownage.overlap.remover,oskarpotocki.vfe.medieval2">1.7/T/8f833e</li>
     <!-- commun sierra.rf.housedoyle + sierra.rf.medievaloverhaul -->
@@ -277,6 +289,8 @@
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">1.7/T/f8485a</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressionagriculture -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="ferny.progressionagriculture">1.7/T/fb4500</li>
+    <!-- commun torann.arimworldofmagic + zal.jecsliterwom -->
+    <li IfModActive="torann.arimworldofmagic,zal.jecsliterwom">1.7/T/fb5b73</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessstorage -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessstorage">1.7/T/feec23</li>
   </v1.7>

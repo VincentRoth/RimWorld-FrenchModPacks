@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: kinetic shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_TechnoShieldHD.label>bouclier cinétique</TM_TechnoShieldHD.label>
+
+  <!-- EN: A shield that redirects kinetic energy; the shield can be penetrated by a projectile with sufficient force. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_TechnoShieldHD.description>Un bouclier qui détourne l'énergie cinétique ; un projectile assez puissant peut le traverser.</TM_TechnoShieldHD.description>
+
+  <!-- EN: kinetic shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_TechnoShieldHD.labelNoun>bouclier cinétique</TM_TechnoShieldHD.labelNoun>
+
+  <!-- EN: kinetic shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_TechnoShieldHD_I.label>bouclier cinétique</TM_TechnoShieldHD_I.label>
+
+  <!-- EN: A shield that redirects kinetic energy; the shield can be penetrated by a projectile with sufficient force. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_TechnoShieldHD_I.description>Un bouclier qui détourne l'énergie cinétique ; un projectile assez puissant peut le traverser.</TM_TechnoShieldHD_I.description>
+
+  <!-- EN: kinetic shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_TechnoShieldHD_I.labelNoun>bouclier cinétique</TM_TechnoShieldHD_I.labelNoun>
+
+  <!-- EN: kinetic shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_TechnoShieldHD_II.label>bouclier cinétique</TM_TechnoShieldHD_II.label>
+
+  <!-- EN: A shield that redirects kinetic energy; the shield can be penetrated by a projectile with sufficient force. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_TechnoShieldHD_II.description>Un bouclier qui détourne l'énergie cinétique ; un projectile assez puissant peut le traverser.</TM_TechnoShieldHD_II.description>
+
+  <!-- EN: kinetic shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_TechnoShieldHD_II.labelNoun>bouclier cinétique</TM_TechnoShieldHD_II.labelNoun>
+
+  <!-- EN: kinetic shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_TechnoShieldHD_III.label>bouclier cinétique</TM_TechnoShieldHD_III.label>
+
+  <!-- EN: A shield that redirects kinetic energy; the shield can be penetrated by a projectile with sufficient force. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_TechnoShieldHD_III.description>Un bouclier qui détourne l'énergie cinétique ; un projectile assez puissant peut le traverser.</TM_TechnoShieldHD_III.description>
+
+  <!-- EN: kinetic shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_TechnoShieldHD_III.labelNoun>bouclier cinétique</TM_TechnoShieldHD_III.labelNoun>
+
+  <!-- EN: Techno Bit -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_TechnoBitHD.label>techno-bit</TM_TechnoBitHD.label>
+
+  <!-- EN: A small, floating sphere that assists the Technomancer. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_TechnoBitHD.description>Une petite sphère flottante qui assiste le technomancien.</TM_TechnoBitHD.description>
+
+  <!-- EN: Techno Bit -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_TechnoBitHD.labelNoun>techno-bit</TM_TechnoBitHD.labelNoun>
+
+  <!-- EN: bit assist -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_BitAssistHD.label>assistance du bit</TM_BitAssistHD.label>
+
+  <!-- EN: Assistance provided by the Techno Bit. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_BitAssistHD.description>Assistance apportée par le techno-bit.</TM_BitAssistHD.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_BitAssistHD.stages.I.label>I</TM_BitAssistHD.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_BitAssistHD.stages.II.label>II</TM_BitAssistHD.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_BitAssistHD.stages.III.label>III</TM_BitAssistHD.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_BitAssistHD.stages.IV.label>IV</TM_BitAssistHD.stages.IV.label>
+
+  <!-- EN: V -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_BitAssistHD.stages.V.label>V</TM_BitAssistHD.stages.V.label>
+
+  <!-- EN: VI -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_BitAssistHD.stages.VI.label>VI</TM_BitAssistHD.stages.VI.label>
+
+  <!-- EN: VII -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_BitAssistHD.stages.VII.label>VII</TM_BitAssistHD.stages.VII.label>
+
+  <!-- EN: VIII -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_BitAssistHD.stages.VIII.label>VIII</TM_BitAssistHD.stages.VIII.label>
+
+  <!-- EN: IX -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_BitAssistHD.stages.IX.label>IX</TM_BitAssistHD.stages.IX.label>
+
+  <!-- EN: X -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_BitAssistHD.stages.X.label>X</TM_BitAssistHD.stages.X.label>
+
+  <!-- EN: XI -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_BitAssistHD.stages.XI.label>XI</TM_BitAssistHD.stages.XI.label>
+
+  <!-- EN: XII -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_BitAssistHD.stages.XII.label>XII</TM_BitAssistHD.stages.XII.label>
+
+  <!-- EN: XIII -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_BitAssistHD.stages.XIII.label>XIII</TM_BitAssistHD.stages.XIII.label>
+
+  <!-- EN: XIV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_BitAssistHD.stages.XIV.label>XIV</TM_BitAssistHD.stages.XIV.label>
+
+  <!-- EN: XV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_BitAssistHD.stages.XV.label>XV</TM_BitAssistHD.stages.XV.label>
+
+  <!-- EN: bit assist -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TM_BitAssistHD.labelNoun>assistance du bit</TM_BitAssistHD.labelNoun>
+
+  <!-- EN: stim withdrawal -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_NanoStimulantWithdrawalHD.label>sevrage du stimulant</TM_NanoStimulantWithdrawalHD.label>
+
+  <!-- EN: Withdrawal after the effects of the nano stim wear off. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_NanoStimulantWithdrawalHD.description>Sevrage une fois dissipés les effets du nanostimulant.</TM_NanoStimulantWithdrawalHD.description>
+
+  <!-- EN: stim withdrawal -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TM_NanoStimulantWithdrawalHD.labelNoun>sevrage du stimulant</TM_NanoStimulantWithdrawalHD.labelNoun>
+
+  <!-- EN: overdrive -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <TM_OverdriveHD.label>surrégime</TM_OverdriveHD.label>
+
+  <!-- EN: Overclocked electronics and machinery are performing at hazardous rates. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_OverdriveHD.description>L'électronique et la machinerie en surrégime tournent à une cadence dangereuse.</TM_OverdriveHD.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_OverdriveHD.stages.I.label>I</TM_OverdriveHD.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_OverdriveHD.stages.II.label>II</TM_OverdriveHD.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_OverdriveHD.stages.III.label>III</TM_OverdriveHD.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_OverdriveHD.stages.IV.label>IV</TM_OverdriveHD.stages.IV.label>
+
+  <!-- EN: overdrive -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <TM_OverdriveHD.labelNoun>surrégime</TM_OverdriveHD.labelNoun>
+
+  <!-- EN: overdrive -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <TM_OverdriveHD_I.label>surrégime</TM_OverdriveHD_I.label>
+
+  <!-- EN: Overclocked electronics and machinery are performing at hazardous rates. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_OverdriveHD_I.description>L'électronique et la machinerie en surrégime tournent à une cadence dangereuse.</TM_OverdriveHD_I.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_OverdriveHD_I.stages.I.label>I</TM_OverdriveHD_I.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_OverdriveHD_I.stages.II.label>II</TM_OverdriveHD_I.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_OverdriveHD_I.stages.III.label>III</TM_OverdriveHD_I.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_OverdriveHD_I.stages.IV.label>IV</TM_OverdriveHD_I.stages.IV.label>
+
+  <!-- EN: overdrive -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <TM_OverdriveHD_I.labelNoun>surrégime</TM_OverdriveHD_I.labelNoun>
+
+  <!-- EN: overdrive -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <TM_OverdriveHD_II.label>surrégime</TM_OverdriveHD_II.label>
+
+  <!-- EN: Overclocked electronics and machinery are performing at hazardous rates. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_OverdriveHD_II.description>L'électronique et la machinerie en surrégime tournent à une cadence dangereuse.</TM_OverdriveHD_II.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_OverdriveHD_II.stages.I.label>I</TM_OverdriveHD_II.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_OverdriveHD_II.stages.II.label>II</TM_OverdriveHD_II.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_OverdriveHD_II.stages.III.label>III</TM_OverdriveHD_II.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_OverdriveHD_II.stages.IV.label>IV</TM_OverdriveHD_II.stages.IV.label>
+
+  <!-- EN: overdrive -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <TM_OverdriveHD_II.labelNoun>surrégime</TM_OverdriveHD_II.labelNoun>
+
+  <!-- EN: overdrive -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <TM_OverdriveHD_III.label>surrégime</TM_OverdriveHD_III.label>
+
+  <!-- EN: Overclocked electronics and machinery are performing at hazardous rates. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_OverdriveHD_III.description>L'électronique et la machinerie en surrégime tournent à une cadence dangereuse.</TM_OverdriveHD_III.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_OverdriveHD_III.stages.I.label>I</TM_OverdriveHD_III.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_OverdriveHD_III.stages.II.label>II</TM_OverdriveHD_III.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_OverdriveHD_III.stages.III.label>III</TM_OverdriveHD_III.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_OverdriveHD_III.stages.IV.label>IV</TM_OverdriveHD_III.stages.IV.label>
+
+  <!-- EN: overdrive -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <TM_OverdriveHD_III.labelNoun>surrégime</TM_OverdriveHD_III.labelNoun>
+
+  <!-- EN: nano stimulant -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_NanoStimulantHD.label>nanostimulant</TM_NanoStimulantHD.label>
+
+  <!-- EN: Combat enhancing stimulant; followed by a brief withdrawal period. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_NanoStimulantHD.description>Stimulant de combat, suivi d'une brève période de sevrage.</TM_NanoStimulantHD.description>
+
+  <!-- EN: I -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_NanoStimulantHD.stages.I.label>I</TM_NanoStimulantHD.stages.I.label>
+
+  <!-- EN: II -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_NanoStimulantHD.stages.II.label>II</TM_NanoStimulantHD.stages.II.label>
+
+  <!-- EN: III -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_NanoStimulantHD.stages.III.label>III</TM_NanoStimulantHD.stages.III.label>
+
+  <!-- EN: IV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_NanoStimulantHD.stages.IV.label>IV</TM_NanoStimulantHD.stages.IV.label>
+
+  <!-- EN: V -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_NanoStimulantHD.stages.V.label>V</TM_NanoStimulantHD.stages.V.label>
+
+  <!-- EN: VI -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_NanoStimulantHD.stages.VI.label>VI</TM_NanoStimulantHD.stages.VI.label>
+
+  <!-- EN: VII -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_NanoStimulantHD.stages.VII.label>VII</TM_NanoStimulantHD.stages.VII.label>
+
+  <!-- EN: VIII -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_NanoStimulantHD.stages.VIII.label>VIII</TM_NanoStimulantHD.stages.VIII.label>
+
+  <!-- EN: IX -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_NanoStimulantHD.stages.IX.label>IX</TM_NanoStimulantHD.stages.IX.label>
+
+  <!-- EN: X -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~4 car. (EN: 1) max=4 -->
+  <TM_NanoStimulantHD.stages.X.label>X</TM_NanoStimulantHD.stages.X.label>
+
+  <!-- EN: XI -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_NanoStimulantHD.stages.XI.label>XI</TM_NanoStimulantHD.stages.XI.label>
+
+  <!-- EN: XII -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_NanoStimulantHD.stages.XII.label>XII</TM_NanoStimulantHD.stages.XII.label>
+
+  <!-- EN: XIII -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <TM_NanoStimulantHD.stages.XIII.label>XIII</TM_NanoStimulantHD.stages.XIII.label>
+
+  <!-- EN: XIV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <TM_NanoStimulantHD.stages.XIV.label>XIV</TM_NanoStimulantHD.stages.XIV.label>
+
+  <!-- EN: XV -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <TM_NanoStimulantHD.stages.XV.label>XV</TM_NanoStimulantHD.stages.XV.label>
+
+  <!-- EN: nano stimulant -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TM_NanoStimulantHD.labelNoun>nanostimulant</TM_NanoStimulantHD.labelNoun>
+
+  <!-- EN: reprogrammed fibrous mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <TM_ReprogrammedFibMechanites_HD.label>mécanites fibreuses reprogrammées</TM_ReprogrammedFibMechanites_HD.label>
+
+  <!-- EN: Fibrous mechanites reprogrammed to cause less stress on the host. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_ReprogrammedFibMechanites_HD.description>Mécanites fibreuses reprogrammées pour moins éprouver leur hôte.</TM_ReprogrammedFibMechanites_HD.description>
+
+  <!-- EN: (fibrous) -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_ReprogrammedFibMechanites_HD.stages.fibrous-0.label>(fibreuses)</TM_ReprogrammedFibMechanites_HD.stages.fibrous-0.label>
+
+  <!-- EN: (fibrous) -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_ReprogrammedFibMechanites_HD.stages.fibrous-1.label>(fibreuses)</TM_ReprogrammedFibMechanites_HD.stages.fibrous-1.label>
+
+  <!-- EN: reprogrammed fibrous mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <TM_ReprogrammedFibMechanites_HD.labelNoun>mécanites fibreuses reprogrammées</TM_ReprogrammedFibMechanites_HD.labelNoun>
+
+  <!-- EN: reprogrammed sensory mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <TM_ReprogrammedSenMechanites_HD.label>mécanites sensorielles reprogrammées</TM_ReprogrammedSenMechanites_HD.label>
+
+  <!-- EN: Sensory mechanites reprogrammed to cause less stress on the host. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_ReprogrammedSenMechanites_HD.description>Mécanites sensorielles reprogrammées pour moins éprouver leur hôte.</TM_ReprogrammedSenMechanites_HD.description>
+
+  <!-- EN: (sensory) -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_ReprogrammedSenMechanites_HD.stages.sensory-0.label>(sensorielles)</TM_ReprogrammedSenMechanites_HD.stages.sensory-0.label>
+
+  <!-- EN: (sensory) -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TM_ReprogrammedSenMechanites_HD.stages.sensory-1.label>(sensorielles)</TM_ReprogrammedSenMechanites_HD.stages.sensory-1.label>
+
+  <!-- EN: reprogrammed sensory mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <TM_ReprogrammedSenMechanites_HD.labelNoun>mécanites sensorielles reprogrammées</TM_ReprogrammedSenMechanites_HD.labelNoun>
+
+  <!-- EN: reprogrammed lymphatic mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <TM_ReprogrammedLymMechanites_HD.label>mécanites lymphatiques reprogrammées</TM_ReprogrammedLymMechanites_HD.label>
+
+  <!-- EN: Lymphatic mechanites reprogrammed to cause less stress on the host. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TM_ReprogrammedLymMechanites_HD.description>Mécanites lymphatiques reprogrammées pour moins éprouver leur hôte.</TM_ReprogrammedLymMechanites_HD.description>
+
+  <!-- EN: (lymphatic) -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TM_ReprogrammedLymMechanites_HD.stages.lymphatic-0.label>(lymphatiques)</TM_ReprogrammedLymMechanites_HD.stages.lymphatic-0.label>
+
+  <!-- EN: (lymphatic) -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TM_ReprogrammedLymMechanites_HD.stages.lymphatic-1.label>(lymphatiques)</TM_ReprogrammedLymMechanites_HD.stages.lymphatic-1.label>
+
+  <!-- EN: reprogrammed lymphatic mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <TM_ReprogrammedLymMechanites_HD.labelNoun>mécanites lymphatiques reprogrammées</TM_ReprogrammedLymMechanites_HD.labelNoun>
+
+</LanguageData>

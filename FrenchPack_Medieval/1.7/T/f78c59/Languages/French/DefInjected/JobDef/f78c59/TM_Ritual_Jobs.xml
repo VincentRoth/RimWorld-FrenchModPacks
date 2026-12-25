@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Severing TargetA from magic. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SeverMagic.reportString>coupe TargetA de la magie.</TM_SeverMagic.reportString>
+
+  <!-- EN: Bestow the gift of magic on TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_BestowMagic.reportString>accorde le don de la magie à TargetA.</TM_BestowMagic.reportString>
+
+  <!-- EN: Bestow martial prowess on TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_BestowMightRitual.reportString>accorde la prouesse martiale à TargetA.</TM_BestowMightRitual.reportString>
+
+  <!-- EN: Guiding TargetA on their arcane path. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_BestowClass.reportString>guide TargetA sur sa voie arcanique.</TM_BestowClass.reportString>
+
+</LanguageData>

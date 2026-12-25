@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Medieval</packageId>
   <name>Traductions françaises - Médiéval et fantastique</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods médiévaux et fantastiques : Outland, Forgotten Realms, Dark Ages, bêtes et monstres, outils et tenues médiévales, magie. Principaux mods : Medieval Overhaul, Medieval Overhaul: House Zahir, Outland - Genetics, Dark Ages : Beasts and Monsters, Dragons Descent…
+  <description>Traductions françaises de mods médiévaux et fantastiques : Outland, Forgotten Realms, Dark Ages, bêtes et monstres, outils et tenues médiévales, magie. Principaux mods : A RimWorld of Magic, Medieval Overhaul, Medieval Overhaul: House Zahir, Outland - Genetics, Dark Ages : Beasts and Monsters…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -11,6 +11,7 @@ Mods couverts :
 * [LYN] Magical Conversion Staff
 * [RWY]Dragon's Descent: Void Dwellers
 * ↁ House Sanguin 1.6
+* A RimWorld of Magic
 * Ancient Armory
 * Ancient Armory for Ancients
 * Dark Ages : Beasts and Monsters
@@ -25,6 +26,7 @@ Mods couverts :
 * Forgotten Realms - Biotech Edition
 * Hard Times: Hair and Beards
 * Hooded Helms addon for Medieval Overhaul
+* JecsLite - A RimWorld of Magic
 * Medieval Adventures: Hunts
 * Medieval Adventures: Implants
 * Medieval Coastal Outfits
@@ -69,6 +71,7 @@ Mods couverts :
 * Possessed Weapons
 * RimFantasy - House Doyle
 * RimFantasy - Medieval Overhaul Edition
+* RWoM Integrations: Aetheric
 * The Profaned
 * Van's Ogrok Xenotype</description>
   <supportedVersions>
@@ -78,6 +81,7 @@ Mods couverts :
     <li>lyn.magicalconversionstaff</li>
     <li>ravvy.dd.void.addon</li>
     <li>finch.blood</li>
+    <li>torann.arimworldofmagic</li>
     <li>botchjob.ancientarmory</li>
     <li>botchjob.ancientarmoryforancients</li>
     <li>van.beasts</li>
@@ -92,6 +96,7 @@ Mods couverts :
     <li>neronix17.forgottenrealms</li>
     <li>botchjob.hthair</li>
     <li>joedaly.hoodedhelms</li>
+    <li>zal.jecsliterwom</li>
     <li>seti.medieval.hunts</li>
     <li>seti.medieval.implants</li>
     <li>gerrymon.mco</li>
@@ -136,6 +141,7 @@ Mods couverts :
     <li>botchjob.possessedweapons</li>
     <li>sierra.rf.housedoyle</li>
     <li>sierra.rf.medievaloverhaul</li>
+    <li>huginn.rwom.integrations</li>
     <li>botchjob.profaned</li>
     <li>vanxenotype.ogrok</li>
     <!-- traductions tierces -->
@@ -147,8 +153,10 @@ Mods couverts :
     <li>joedox.botchjob.divineorder.fr</li>
     <li>joedox.botchjob.possessedweapons.fr</li>
     <li>joedox.botchjob.profaned.fr</li>
+    <li>joedox.ceteam.combatextended.fr</li>
     <li>joedox.dankpyon.medieval.overhaul.fr</li>
     <li>joedox.dubwise.dubsbadhygiene.fr</li>
+    <li>joedox.fluffy.worktab.fr</li>
     <li>joedox.gerrymon.mco.fr</li>
     <li>joedox.keshash.layeredwalldestruction.fr</li>
     <li>joedox.neronix17.outland.genetics.fr</li>
@@ -156,6 +164,7 @@ Mods couverts :
     <li>joedox.sarg.alphagenes.fr</li>
     <li>joedox.sickboywi.theendtimes.theendtimes.fr</li>
     <li>joedox.sierra.rt.vanillatraitcolors.fr</li>
+    <li>joedox.torann.arimworldofmagic.fr</li>
     <li>joedox.van.beasts.fr</li>
     <li>joedox.van.dacrypts.fr</li>
     <li>joedox.van.datools.fr</li>

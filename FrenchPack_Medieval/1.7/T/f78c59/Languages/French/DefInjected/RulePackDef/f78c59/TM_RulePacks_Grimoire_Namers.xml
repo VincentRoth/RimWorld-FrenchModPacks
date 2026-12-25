@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>title->[titleBasic]</li>
+    <li>title(p=2)->[titleAuthored]</li>
+    <li>title(p=2)->[titleAuthoredNoSubject]</li>
+    <li>title(length_subject_primary[less_than]20,p=4)->[titleAuthoredOneSubject]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)->[titleBasicTwoSubjects]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)->[titleAuthoredTwoSubjects]</li>
+    <li>titleBasic(p=6)->[TM_randAdjective_Magic] [TM_randTopic_Magic]</li>
+    <li>titleBasic(p=6)->[TM_randNoun_Magic] of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Lessons in [TM_randTopic_Magic]</li>
+    <li>titleBasic->Controlling [TM_randTopic_Magic]</li>
+    <li>titleBasic->A Magicians [TM_bookType] to [TM_randTopic_Magic]</li>
+    <li>titleBasic->Mastery of [TM_randTopic_Magic]</li>
+    <li>titleBasic->The Mystical Art of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Advanced Techniques in [TM_randTopic_Magic]</li>
+    <li>titleBasic->Unlocking the Power of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Practical [TM_bookType] to [TM_randTopic_Magic]</li>
+    <li>titleBasic->Exploring [TM_randTopic_Magic]</li>
+    <li>titleBasic->Understanding [TM_randTopic_Magic]</li>
+    <li>titleBasic->Journey Through [TM_randTopic_Magic]</li>
+    <li>titleBasic->The Way of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Insights into [TM_randTopic_Magic]</li>
+    <li>titleBasic->Unraveling [TM_randTopic_Magic]</li>
+    <li>titleBasic->Secrets of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Mastering [TM_randTopic_Magic]</li>
+    <li>titleBasic->Ancient Study of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Arcane [TM_bookType] of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Astral [TM_bookType] of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Sorcerer's [TM_bookType] on [TM_randTopic_Magic]</li>
+    <li>titleBasic->Wizards [TM_bookType] of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Ancient [TM_bookType] of [TM_randTopic_Magic]</li>
+    <li>titleBasic->[TM_bookType] of [TM_randTopic_Magic]</li>
+    <li>titleBasic->Ancient Theories on [TM_randTopic_Magic]</li>
+    <li>titleBasic->Eldritch Studies on [TM_randTopic_Magic]</li>
+    <li>titleBasic->The Witches' [TM_bookType] [TM_randTopic_Magic]</li>
+    <li>titleBasic->The Hidden Secrets of [TM_randTopic_Magic]</li>
+    <li>titleBasic->The Forbidden Mysteries of [ANYPAWN_nameIndef]</li>
+    <li>titleBasic->The Book of [ANYPAWN_nameIndef]</li>
+    <li>titleBasic->The [TM_bookType] of [ANYPAWN_nameIndef]</li>
+    <li>titleBasic->The Secrets of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s Studies</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s [TM_randAdjective_Magic] Studies</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s Reflections</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s Legacy</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s [TM_randAdjective_Magic] [TM_bookType]</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s [TM_bookType]</li>
+    <li>titleAuthoredNoSubject->The [TM_bookType] of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Eldritch [TM_bookType] of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Legacy of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Musings of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Chronicles of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Secrets of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Insights on [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Perspectives on [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Study of [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Research on [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_bookType] on [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_randAdjective_Magic] [TM_bookType] on [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef] on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_bookType] to [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Insights on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Perspectives on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Analysis of [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Approach to [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Discoveries in [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Musings on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Study of [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Investigation into [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Research on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_bookType] on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_randAdjective_Magic] [TM_bookType] on [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->[subjectsTuple]</li>
+    <li>titleBasicTwoSubjects->Lessons in [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Controlling [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->A Magicians Guide to [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Mastery of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->The Mystical Art of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Advanced Techniques in [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Unlocking the Power of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Practical Guide to [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Exploring [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Understanding [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Journey Through [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->The Way of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Insights into [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Unraveling [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Secrets of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Mastering [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Ancient Study of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Arcane Compendium of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Sorcerers Treatise on [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Wizards Tome of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Ancient Tome of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Grimoire of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Ancient Theories on [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Eldritch Studies on [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->The Witches' [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->The Hidden Secrets of [subject_tuple]</li>
+    <li>subjectsTuple(has_subject_secondary==true,p=6)->[TM_randTopic_Magic] and [TM_randTopic_Magic]</li>
+    <li>subjectsTuple->[TM_randTopic_Magic], [TM_randTopic_Magic], and [TM_randTheme_Magic]</li>
+    <li>subjectsTuple->[TM_randTopic_Magic] and [TM_randTheme_Magic]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [titleBasic] [titleAuthored] [titleAuthoredNoSubject] [less_than] [titleAuthoredOneSubject] [titleBasicTwoSubjects] [titleAuthoredTwoSubjects] [TM_randAdjective_Magic] [TM_randTopic_Magic] [TM_randNoun_Magic] [TM_bookType] [ANYPAWN_nameIndef] [subject_tuple] [subjectsTuple] [TM_randTheme_Magic] -->
+  <TM_Namer_Grimoire.rulePack.rulesStrings>
+    <li>title-&gt;[titleBasic]</li>
+    <li>title(p=2)-&gt;[titleAuthored]</li>
+    <li>title(p=2)-&gt;[titleAuthoredNoSubject]</li>
+    <li>title(length_subject_primary[less_than]20,p=4)-&gt;[titleAuthoredOneSubject]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[titleBasicTwoSubjects]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[titleAuthoredTwoSubjects]</li>
+    <li>titleAuthored-&gt;[titleAuthoredOneSubject]</li>
+    <li>titleAuthoredTwoSubjects-&gt;[titleAuthoredOneSubject]</li>
+    <li>titleBasic(p=6)-&gt;[TM_topicAdj_Magic]</li>
+    <li>titleBasic(p=6)-&gt;[TM_randNoun_Magic] [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;Leçons sur [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Contrôler [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;[TM_bookType] du magicien sur [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Maîtrise [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;L'art mystique [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;Techniques avancées [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;Libérer la puissance [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;[TM_bookType] pratique [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;Explorer [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Comprendre [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Voyage à travers [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;La voie [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;Regards sur [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Élucider [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Secrets [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;Maîtriser [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Étude ancienne [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;[TM_bookType] arcanique [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;[TM_bookType] astral [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;[TM_bookType] du sorcier sur [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;[TM_bookType] des mages sur [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;[TM_bookType] ancien [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;[TM_bookType] [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;Théories anciennes sur [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Études occultes sur [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Le [TM_bookType] des sorcières sur [TM_randTopic_Magic]</li>
+    <li>titleBasic-&gt;Les secrets cachés [TM_ofTopic_Magic]</li>
+    <li>titleBasic-&gt;Les mystères interdits de [ANYPAWN_nameIndef]</li>
+    <li>titleBasic-&gt;Le livre de [ANYPAWN_nameIndef]</li>
+    <li>titleBasic-&gt;Le [TM_bookType] de [ANYPAWN_nameIndef]</li>
+    <li>titleBasic-&gt;Les secrets de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Études de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Études ésotériques de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Études interdites de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Études arcaniques de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Réflexions de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Héritage de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;[TM_bookType] [TM_randAdjective_Magic] de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;[TM_bookType] de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Le [TM_bookType] de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Le [TM_bookType] occulte de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;L'héritage de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Les méditations de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Les chroniques de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Les secrets de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredOneSubject-&gt;Regards de [ANYPAWN_nameIndef] sur [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject-&gt;Perspectives de [ANYPAWN_nameIndef] sur [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject-&gt;Étude de [ANYPAWN_nameIndef] sur [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject-&gt;Recherches de [ANYPAWN_nameIndef] sur [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject-&gt;[TM_bookType] de [ANYPAWN_nameIndef] sur [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject-&gt;[TM_bookType] [TM_randAdjective_Magic] de [ANYPAWN_nameIndef] sur [TM_randTopic_Magic]</li>
+    <li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef], sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;[TM_bookType] de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Regards de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Perspectives de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Analyse de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;L'approche de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Découvertes de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Méditations de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Étude de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Enquête de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Recherches de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;[TM_bookType] [TM_randAdjective_Magic] de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;[subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Leçons sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Contrôler [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Guide du magicien sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Maîtrise [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;L'art mystique [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Techniques avancées [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Libérer la puissance [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Guide pratique [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Explorer [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Comprendre [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Voyage à travers [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;La voie [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Regards sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Élucider [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Secrets [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Maîtriser [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Étude ancienne [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Compendium arcanique [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Traité du sorcier sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Tome des mages sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Tome ancien [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Grimoire [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Théories anciennes sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Études occultes sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Les sorcières, [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Les secrets cachés [subject_tupleOf]</li>
+    <li>subject_tuple-&gt;[subjectsTuple]</li>
+    <li>subject_tupleOf-&gt;[TM_ofTopic_Magic] et [TM_ofTheme]</li>
+    <li>TM_ofTheme-&gt;{replace: de [TM_randTheme_Magic]; "de le "-"du "}</li>
+    <li>subjectsTuple(has_subject_secondary==true,p=6)-&gt;[TM_randTopic_Magic] et [TM_randTopic_Magic]</li>
+    <li>subjectsTuple-&gt;[TM_randTopic_Magic], [TM_randTopic_Magic] et [TM_randTheme_Magic]</li>
+    <li>subjectsTuple-&gt;[TM_randTopic_Magic] et [TM_randTheme_Magic]</li>
+  </TM_Namer_Grimoire.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>title->[titleBasic]</li>
+    <li>title(p=2)->[titleAuthored]</li>
+    <li>title(p=2)->[titleAuthoredNoSubject]</li>
+    <li>title(length_subject_primary[less_than]20,p=4)->[titleAuthoredOneSubject]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)->[titleBasicTwoSubjects]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)->[titleAuthoredTwoSubjects]</li>
+    <li>titleBasic(p=6)->[TM_randAdjective_Might] [TM_randTopic_Might]</li>
+    <li>titleBasic(p=6)->[TM_randNoun_Might] of [TM_randTopic_Might]</li>
+    <li>titleBasic->Lessons in [TM_randTopic_Might]</li>
+    <li>titleBasic->A Warrior's [TM_teachingType] [TM_randTopic_Might]</li>
+    <li>titleBasic->Mastery of [TM_randTopic_Might]</li>
+    <li>titleBasic->The Martial Art of [TM_randTopic_Might]</li>
+    <li>titleBasic->Advanced Techniques in [TM_randTopic_Might]</li>
+    <li>titleBasic->Unlocking the Power of [TM_randTopic_Might]</li>
+    <li>titleBasic->Practical [TM_teachingType] to [TM_randTopic_Might]</li>
+    <li>titleBasic->The Way of [TM_randTopic_Might]</li>
+    <li>titleBasic->Insights into [TM_randTopic_Might]</li>
+    <li>titleBasic->Unraveling [TM_randTopic_Might]</li>
+    <li>titleBasic->Secrets of [TM_randTopic_Might]</li>
+    <li>titleBasic->Mastering [TM_randTopic_Might]</li>
+    <li>titleBasic->Hero's [TM_teachingType] of [TM_randTopic_Might]</li>
+    <li>titleBasic->Warlord's [TM_teachingType] of [TM_randTopic_Might]</li>
+    <li>titleBasic->Warrior's [TM_teachingType] on [TM_randTopic_Might]</li>
+    <li>titleBasic->Fighters [TM_teachingType] of [TM_randTopic_Might]</li>
+    <li>titleBasic->Ancient [TM_teachingType] of [TM_randTopic_Might]</li>
+    <li>titleBasic->[TM_teachingType] of [TM_randTopic_Might]</li>
+    <li>titleBasic->Ancient Theories on [TM_randTopic_Might]</li>
+    <li>titleBasic->Warrior's Studies on [TM_randTopic_Might]</li>
+    <li>titleBasic->The Fighters' [TM_teachingType] [TM_randTopic_Might]</li>
+    <li>titleBasic->The Hidden Techniques of [TM_randTopic_Might]</li>
+    <li>titleBasic->The Forbidden Techniques of [ANYPAWN_nameIndef]</li>
+    <li>titleBasic->The Survival of [ANYPAWN_nameIndef]</li>
+    <li>titleBasic->The [TM_teachingType] of [ANYPAWN_nameIndef]</li>
+    <li>titleBasic->Becoming [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s Battles</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s [TM_randAdjective_Might] Battles</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s Strategies</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s Legacy</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s [TM_randAdjective_Might] [TM_teachingType]</li>
+    <li>titleAuthoredNoSubject->[ANYPAWN_nameIndef]'s [TM_teachingType]</li>
+    <li>titleAuthoredNoSubject->The [TM_teachingType] of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Martial [TM_teachingType] of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Legacy of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Chronicles of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject->The Secrets of [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Perspectives on [TM_randTopic_Might]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_bteachingType] on [TM_randTopic_Might]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_randAdjective_Might] [TM_teachingType] on [TM_randTopic_Might]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef] on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_teachingType] to [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Insights on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Perspectives on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Analysis of [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Approach to [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Discoveries in [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Musings on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Study of [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Investigation into [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s Research on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_teachingType] on [subject_tuple]</li>
+    <li>titleAuthoredOneSubject->[ANYPAWN_nameIndef]'s [TM_randAdjective_Might] [TM_teachingType] on [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->[subjectsTuple]</li>
+    <li>titleBasicTwoSubjects->Lessons in [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Controlling [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->A Warrior's Guide to [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Mastery of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->The Martial Art of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Advanced Techniques in [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Unlocking the Power of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Practical Guide to [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Exploring [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Understanding [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Journey Through [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->The Way of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Insights into [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Unraveling [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Secrets of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Mastering [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Warrior's Treatise on [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Fighter's Tome of [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Ancient Theories on [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->Warrior's Studies on [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->The Fighters' [subject_tuple]</li>
+    <li>titleBasicTwoSubjects->The Hidden Secrets of [subject_tuple]</li>
+    <li>subjectsTuple(has_subject_secondary==true,p=6)->[TM_randTopic_Might] and [TM_randTopic_Might]</li>
+    <li>subjectsTuple->[TM_randTopic_Might], [TM_randTopic_Might], and [TM_randTheme_Might]</li>
+    <li>subjectsTuple->[TM_randTopic_Might] and [TM_randTheme_Might]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [titleBasic] [titleAuthored] [titleAuthoredNoSubject] [less_than] [titleAuthoredOneSubject] [titleBasicTwoSubjects] [titleAuthoredTwoSubjects] [TM_randAdjective_Might] [TM_randTopic_Might] [TM_randNoun_Might] [TM_teachingType] [ANYPAWN_nameIndef] [TM_bteachingType] [subject_tuple] [subjectsTuple] [TM_randTheme_Might] -->
+  <TM_Namer_CombatTechniques.rulePack.rulesStrings>
+    <li>title-&gt;[titleBasic]</li>
+    <li>title(p=2)-&gt;[titleAuthored]</li>
+    <li>title(p=2)-&gt;[titleAuthoredNoSubject]</li>
+    <li>title(length_subject_primary[less_than]20,p=4)-&gt;[titleAuthoredOneSubject]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[titleBasicTwoSubjects]</li>
+    <li>title(length_subject_primary[less_than]20,has_subject_secondary==true,length_subject_secondary[less_than]20,p=4)-&gt;[titleAuthoredTwoSubjects]</li>
+    <li>titleAuthored-&gt;[titleAuthoredOneSubject]</li>
+    <li>titleAuthoredTwoSubjects-&gt;[titleAuthoredOneSubject]</li>
+    <li>titleBasic(p=6)-&gt;[TM_topicAdj_Might]</li>
+    <li>titleBasic(p=6)-&gt;[TM_randNoun_Might] [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;Leçons sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;[TM_teachingType] du guerrier sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;Maîtrise [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;L'art martial : [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;Techniques avancées [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;Libérer la puissance [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;[TM_teachingType] pratique [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;La voie [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;Regards sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;Élucider [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;Secrets [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;Maîtriser [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;[TM_teachingType] du héros sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;[TM_teachingType] du seigneur de guerre sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;[TM_teachingType] du guerrier : [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;[TM_teachingType] des combattants sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;[TM_teachingType] ancien [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;[TM_teachingType] [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;Théories anciennes sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;Études du guerrier sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;Le [TM_teachingType] des combattants sur [TM_randTopic_Might]</li>
+    <li>titleBasic-&gt;Les techniques cachées [TM_ofTopic_Might]</li>
+    <li>titleBasic-&gt;Les techniques interdites de [ANYPAWN_nameIndef]</li>
+    <li>titleBasic-&gt;La survie de [ANYPAWN_nameIndef]</li>
+    <li>titleBasic-&gt;Le [TM_teachingType] de [ANYPAWN_nameIndef]</li>
+    <li>titleBasic-&gt;Devenir [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Batailles de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Batailles légendaires de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Batailles héroïques de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Batailles acharnées de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Stratégies de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Héritage de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;[TM_teachingType] [TM_randAdjective_Might] de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;[TM_teachingType] de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Le [TM_teachingType] de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Le [TM_teachingType] martial de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;L'héritage de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Les chroniques de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredNoSubject-&gt;Les secrets de [ANYPAWN_nameIndef]</li>
+    <li>titleAuthoredOneSubject-&gt;Perspectives de [ANYPAWN_nameIndef] sur [TM_randTopic_Might]</li>
+    <li>titleAuthoredOneSubject-&gt;[TM_teachingType] de [ANYPAWN_nameIndef] sur [TM_randTopic_Might]</li>
+    <li>titleAuthoredOneSubject-&gt;[TM_teachingType] [TM_randAdjective_Might] de [ANYPAWN_nameIndef] sur [TM_randTopic_Might]</li>
+    <li>titleAuthoredOneSubject-&gt;[ANYPAWN_nameIndef], sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;[TM_teachingType] de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Regards de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Perspectives de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Analyse de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;L'approche de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Découvertes de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Méditations de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Étude de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Enquête de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;Recherches de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleAuthoredOneSubject-&gt;[TM_teachingType] [TM_randAdjective_Might] de [ANYPAWN_nameIndef] sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;[subjectsTuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Leçons sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Contrôler [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Guide du guerrier sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Maîtrise [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;L'art martial [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Techniques avancées [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Libérer la puissance [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Guide pratique [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Explorer [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Comprendre [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Voyage à travers [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;La voie [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Regards sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Élucider [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Secrets [subject_tupleOf]</li>
+    <li>titleBasicTwoSubjects-&gt;Maîtriser [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Traité du guerrier sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Tome du combattant sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Théories anciennes sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Études du guerrier sur [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Les combattants, [subject_tuple]</li>
+    <li>titleBasicTwoSubjects-&gt;Les secrets cachés [subject_tupleOf]</li>
+    <li>subject_tuple-&gt;[subjectsTuple]</li>
+    <li>subject_tupleOf-&gt;[TM_ofTopic_Might] et [TM_ofTheme]</li>
+    <li>TM_ofTheme-&gt;{replace: de [TM_randTheme_Might]; "de le "-"du "}</li>
+    <li>subjectsTuple(has_subject_secondary==true,p=6)-&gt;[TM_randTopic_Might] et [TM_randTopic_Might]</li>
+    <li>subjectsTuple-&gt;[TM_randTopic_Might], [TM_randTopic_Might] et [TM_randTheme_Might]</li>
+    <li>subjectsTuple-&gt;[TM_randTopic_Might] et [TM_randTheme_Might]</li>
+    <li>TM_topicAdj_Might(p=16)-&gt;[TM_topicMasc_Might] [TM_adjMasc_Might]</li>
+    <li>TM_topicAdj_Might(p=18)-&gt;[TM_topicFem_Might] [TM_adjFem_Might]</li>
+    <li>TM_topicAdj_Might(p=1)-&gt;[TM_topicMascPl_Might] [TM_adjMascPl_Might]</li>
+    <li>TM_randNoun_Might-&gt;Bataille</li>
+    <li>TM_randNoun_Might-&gt;Guerre</li>
+    <li>TM_randNoun_Might-&gt;Affrontement</li>
+    <li>TM_randNoun_Might-&gt;Lutte</li>
+    <li>TM_randNoun_Might-&gt;Conflit</li>
+    <li>TM_randNoun_Might-&gt;Conquête</li>
+    <li>TM_randNoun_Might-&gt;Victoire</li>
+    <li>TM_randNoun_Might-&gt;Triomphe</li>
+    <li>TM_randNoun_Might-&gt;Gloire</li>
+    <li>TM_randNoun_Might-&gt;Vaillance</li>
+    <li>TM_randNoun_Might-&gt;Héroïsme</li>
+    <li>TM_randNoun_Might-&gt;Arme</li>
+    <li>TM_randNoun_Might-&gt;Bouclier</li>
+    <li>TM_randNoun_Might-&gt;Armure</li>
+    <li>TM_randNoun_Might-&gt;Épée</li>
+    <li>TM_randNoun_Might-&gt;Hache</li>
+    <li>TM_randNoun_Might-&gt;Lance</li>
+    <li>TM_randNoun_Might-&gt;Arc</li>
+    <li>TM_randNoun_Might-&gt;Flèche</li>
+    <li>TM_randNoun_Might-&gt;Défi</li>
+    <li>TM_randNoun_Might-&gt;Combat</li>
+    <li>TM_randNoun_Might-&gt;Guerrier</li>
+    <li>TM_randNoun_Might-&gt;Gladiateur</li>
+    <li>TM_randNoun_Might-&gt;Mercenaire</li>
+    <li>TM_randNoun_Might-&gt;Chevalier</li>
+    <li>TM_randNoun_Might-&gt;Champion</li>
+    <li>TM_randNoun_Might-&gt;Soldat</li>
+    <li>TM_randNoun_Might-&gt;Combattant</li>
+    <li>TM_randNoun_Might-&gt;Samouraï</li>
+    <li>TM_randNoun_Might-&gt;Ninja</li>
+    <li>TM_randNoun_Might-&gt;Assassin</li>
+    <li>TM_randNoun_Might-&gt;Commando</li>
+    <li>TM_randNoun_Might-&gt;Berserker</li>
+    <li>TM_randNoun_Might-&gt;Paladin</li>
+    <li>TM_ofTopic_Might-&gt;{replace: de [subject_Might]; "de le "-"du "}</li>
+    <li>TM_randTopic_Might-&gt;[subject_Might]</li>
+    <li>TM_teachingType-&gt;[subject_teachingType]</li>
+    <li>TM_randAdjective_Might-&gt;légendaire</li>
+    <li>TM_randAdjective_Might-&gt;héroïque</li>
+    <li>TM_randAdjective_Might-&gt;intrépide</li>
+    <li>TM_randAdjective_Might-&gt;vaillant</li>
+    <li>TM_randAdjective_Might-&gt;habile</li>
+    <li>TM_randAdjective_Might-&gt;courageux</li>
+    <li>TM_randAdjective_Might-&gt;farouche</li>
+    <li>TM_randAdjective_Might-&gt;redoutable</li>
+    <li>TM_randAdjective_Might-&gt;puissant</li>
+    <li>TM_randAdjective_Might-&gt;rapide</li>
+    <li>TM_randAdjective_Might-&gt;agile</li>
+    <li>TM_randAdjective_Might-&gt;rusé</li>
+    <li>TM_randAdjective_Might-&gt;tenace</li>
+    <li>TM_randAdjective_Might-&gt;endurant</li>
+    <li>TM_randAdjective_Might-&gt;inébranlable</li>
+    <li>TM_randAdjective_Might-&gt;audacieux</li>
+    <li>TM_randAdjective_Might-&gt;âpre</li>
+    <li>TM_randAdjective_Might-&gt;hardi</li>
+    <li>TM_randAdjective_Might-&gt;inflexible</li>
+    <li>TM_randAdjective_Might-&gt;vigilant</li>
+    <li>TM_randAdjective_Might-&gt;irrésistible</li>
+    <li>TM_randAdjective_Might-&gt;acharné</li>
+    <li>TM_randAdjective_Might-&gt;impitoyable</li>
+    <li>TM_randAdjective_Might-&gt;de tacticien</li>
+    <li>TM_randAdjective_Might-&gt;de stratège</li>
+    <li>TM_randAdjective_Might-&gt;discipliné</li>
+    <li>TM_randAdjective_Might-&gt;honorable</li>
+    <li>TM_randAdjective_Might-&gt;sauvage</li>
+    <li>TM_randAdjective_Might-&gt;mortel</li>
+    <li>TM_randAdjective_Might-&gt;noble</li>
+    <li>TM_randAdjective_Might-&gt;implacable</li>
+    <li>TM_randTheme_Might-&gt;la victoire</li>
+    <li>TM_randTheme_Might-&gt;l'honneur</li>
+    <li>TM_randTheme_Might-&gt;la vaillance</li>
+    <li>TM_randTheme_Might-&gt;le courage</li>
+    <li>TM_randTheme_Might-&gt;la gloire</li>
+    <li>TM_randTheme_Might-&gt;la stratégie</li>
+    <li>TM_randTheme_Might-&gt;la tactique</li>
+    <li>TM_randTheme_Might-&gt;l'autorité</li>
+    <li>TM_randTheme_Might-&gt;la fraternité</li>
+    <li>TM_randTheme_Might-&gt;le sacrifice</li>
+    <li>TM_randTheme_Might-&gt;l'unité</li>
+    <li>TM_randTheme_Might-&gt;la bravoure</li>
+    <li>TM_randTheme_Might-&gt;la résistance</li>
+    <li>TM_randTheme_Might-&gt;le devoir</li>
+    <li>TM_randTheme_Might-&gt;la justice</li>
+    <li>TM_randTheme_Might-&gt;le respect</li>
+    <li>TM_randTheme_Might-&gt;la camaraderie</li>
+    <li>TM_randTheme_Might-&gt;la loyauté</li>
+    <li>TM_randTheme_Might-&gt;l'entraînement</li>
+    <li>TM_randTheme_Might-&gt;la préparation</li>
+    <li>TM_randTheme_Might-&gt;l'aptitude au combat</li>
+    <li>TM_randTheme_Might-&gt;la résolution des conflits</li>
+    <li>TM_randTheme_Might-&gt;l'endurance</li>
+    <li>TM_randTheme_Might-&gt;la maîtrise</li>
+    <li>TM_randTheme_Might-&gt;l'esprit guerrier</li>
+    <li>TM_randTheme_Might-&gt;le champ de bataille</li>
+    <li>TM_randTheme_Might-&gt;le commandement</li>
+    <li>TM_randTheme_Might-&gt;l'héritage</li>
+    <li>TM_randTheme_Might-&gt;les arts du combat</li>
+    <li>TM_randTheme_Might-&gt;la maîtrise des armes</li>
+    <li>TM_randTheme_Might-&gt;la survie</li>
+    <li>TM_randTheme_Might-&gt;le programme d'entraînement</li>
+    <li>TM_randTheme_Might-&gt;la discipline martiale</li>
+    <li>TM_randTheme_Might-&gt;la force</li>
+    <li>TM_randTheme_Might-&gt;la persévérance</li>
+    <li>TM_randTheme_Might-&gt;l'adresse</li>
+    <li>TM_topicMasc_Might-&gt;le conflit</li>
+    <li>TM_topicMasc_Might-&gt;le combat</li>
+    <li>TM_topicMasc_Might-&gt;l'affrontement</li>
+    <li>TM_topicMasc_Might-&gt;le triomphe</li>
+    <li>TM_topicMasc_Might-&gt;l'héroïsme</li>
+    <li>TM_topicMasc_Might-&gt;l'armement</li>
+    <li>TM_topicMasc_Might-&gt;l'assaut</li>
+    <li>TM_topicMasc_Might-&gt;le duel</li>
+    <li>TM_topicMasc_Might-&gt;le combat d'arène</li>
+    <li>TM_topicMasc_Might-&gt;le tir à l'arc</li>
+    <li>TM_topicMasc_Might-&gt;le combat rapproché</li>
+    <li>TM_topicMasc_Might-&gt;le code du guerrier</li>
+    <li>TM_topicMasc_Might-&gt;le commandement</li>
+    <li>TM_topicMasc_Might-&gt;le siège</li>
+    <li>TM_topicMasc_Might-&gt;le champ de bataille</li>
+    <li>TM_topicMasc_Might-&gt;l'esprit guerrier</li>
+    <li>TM_adjMasc_Might-&gt;[TM_randAdjective_Might]</li>
+    <li>TM_topicFem_Might-&gt;la bataille</li>
+    <li>TM_topicFem_Might-&gt;la guerre</li>
+    <li>TM_topicFem_Might-&gt;la lutte</li>
+    <li>TM_topicFem_Might-&gt;la conquête</li>
+    <li>TM_topicFem_Might-&gt;la victoire</li>
+    <li>TM_topicFem_Might-&gt;la gloire</li>
+    <li>TM_topicFem_Might-&gt;la vaillance</li>
+    <li>TM_topicFem_Might-&gt;la tactique</li>
+    <li>TM_topicFem_Might-&gt;la stratégie</li>
+    <li>TM_topicFem_Might-&gt;la conduite de la guerre</li>
+    <li>TM_topicFem_Might-&gt;l'escarmouche</li>
+    <li>TM_topicFem_Might-&gt;la défense</li>
+    <li>TM_topicFem_Might-&gt;l'armée</li>
+    <li>TM_topicFem_Might-&gt;l'escrime</li>
+    <li>TM_topicFem_Might-&gt;la mêlée</li>
+    <li>TM_topicFem_Might-&gt;l'embuscade</li>
+    <li>TM_topicFem_Might-&gt;la guérilla</li>
+    <li>TM_topicFem_Might-&gt;la formation</li>
+    <li>TM_adjFem_Might-&gt;légendaire</li>
+    <li>TM_adjFem_Might-&gt;héroïque</li>
+    <li>TM_adjFem_Might-&gt;intrépide</li>
+    <li>TM_adjFem_Might-&gt;vaillante</li>
+    <li>TM_adjFem_Might-&gt;habile</li>
+    <li>TM_adjFem_Might-&gt;courageuse</li>
+    <li>TM_adjFem_Might-&gt;farouche</li>
+    <li>TM_adjFem_Might-&gt;redoutable</li>
+    <li>TM_adjFem_Might-&gt;puissante</li>
+    <li>TM_adjFem_Might-&gt;rapide</li>
+    <li>TM_adjFem_Might-&gt;agile</li>
+    <li>TM_adjFem_Might-&gt;rusée</li>
+    <li>TM_adjFem_Might-&gt;tenace</li>
+    <li>TM_adjFem_Might-&gt;endurante</li>
+    <li>TM_adjFem_Might-&gt;inébranlable</li>
+    <li>TM_adjFem_Might-&gt;audacieuse</li>
+    <li>TM_adjFem_Might-&gt;âpre</li>
+    <li>TM_adjFem_Might-&gt;hardie</li>
+    <li>TM_adjFem_Might-&gt;inflexible</li>
+    <li>TM_adjFem_Might-&gt;vigilante</li>
+    <li>TM_adjFem_Might-&gt;irrésistible</li>
+    <li>TM_adjFem_Might-&gt;acharnée</li>
+    <li>TM_adjFem_Might-&gt;impitoyable</li>
+    <li>TM_adjFem_Might-&gt;de tacticien</li>
+    <li>TM_adjFem_Might-&gt;de stratège</li>
+    <li>TM_adjFem_Might-&gt;disciplinée</li>
+    <li>TM_adjFem_Might-&gt;honorable</li>
+    <li>TM_adjFem_Might-&gt;sauvage</li>
+    <li>TM_adjFem_Might-&gt;mortelle</li>
+    <li>TM_adjFem_Might-&gt;noble</li>
+    <li>TM_adjFem_Might-&gt;implacable</li>
+    <li>TM_topicMascPl_Might-&gt;les arts martiaux</li>
+    <li>TM_adjMascPl_Might-&gt;légendaires</li>
+    <li>TM_adjMascPl_Might-&gt;héroïques</li>
+    <li>TM_adjMascPl_Might-&gt;intrépides</li>
+    <li>TM_adjMascPl_Might-&gt;vaillants</li>
+    <li>TM_adjMascPl_Might-&gt;habiles</li>
+    <li>TM_adjMascPl_Might-&gt;courageux</li>
+    <li>TM_adjMascPl_Might-&gt;farouches</li>
+    <li>TM_adjMascPl_Might-&gt;redoutables</li>
+    <li>TM_adjMascPl_Might-&gt;puissants</li>
+    <li>TM_adjMascPl_Might-&gt;rapides</li>
+    <li>TM_adjMascPl_Might-&gt;agiles</li>
+    <li>TM_adjMascPl_Might-&gt;rusés</li>
+    <li>TM_adjMascPl_Might-&gt;tenaces</li>
+    <li>TM_adjMascPl_Might-&gt;endurants</li>
+    <li>TM_adjMascPl_Might-&gt;inébranlables</li>
+    <li>TM_adjMascPl_Might-&gt;audacieux</li>
+    <li>TM_adjMascPl_Might-&gt;âpres</li>
+    <li>TM_adjMascPl_Might-&gt;hardis</li>
+    <li>TM_adjMascPl_Might-&gt;inflexibles</li>
+    <li>TM_adjMascPl_Might-&gt;vigilants</li>
+    <li>TM_adjMascPl_Might-&gt;irrésistibles</li>
+    <li>TM_adjMascPl_Might-&gt;acharnés</li>
+    <li>TM_adjMascPl_Might-&gt;impitoyables</li>
+    <li>TM_adjMascPl_Might-&gt;de tacticien</li>
+    <li>TM_adjMascPl_Might-&gt;de stratège</li>
+    <li>TM_adjMascPl_Might-&gt;disciplinés</li>
+    <li>TM_adjMascPl_Might-&gt;honorables</li>
+    <li>TM_adjMascPl_Might-&gt;sauvages</li>
+    <li>TM_adjMascPl_Might-&gt;mortels</li>
+    <li>TM_adjMascPl_Might-&gt;nobles</li>
+    <li>TM_adjMascPl_Might-&gt;implacables</li>
+    <li>subject_Might-&gt;la bataille</li>
+    <li>subject_Might-&gt;la guerre</li>
+    <li>subject_Might-&gt;le conflit</li>
+    <li>subject_Might-&gt;le combat</li>
+    <li>subject_Might-&gt;l'affrontement</li>
+    <li>subject_Might-&gt;la lutte</li>
+    <li>subject_Might-&gt;la conquête</li>
+    <li>subject_Might-&gt;la victoire</li>
+    <li>subject_Might-&gt;le triomphe</li>
+    <li>subject_Might-&gt;la gloire</li>
+    <li>subject_Might-&gt;la vaillance</li>
+    <li>subject_Might-&gt;l'héroïsme</li>
+    <li>subject_Might-&gt;l'armement</li>
+    <li>subject_Might-&gt;la tactique</li>
+    <li>subject_Might-&gt;la stratégie</li>
+    <li>subject_Might-&gt;la conduite de la guerre</li>
+    <li>subject_Might-&gt;l'escarmouche</li>
+    <li>subject_Might-&gt;l'assaut</li>
+    <li>subject_Might-&gt;la défense</li>
+    <li>subject_Might-&gt;les arts martiaux</li>
+    <li>subject_Might-&gt;le duel</li>
+    <li>subject_Might-&gt;le combat d'arène</li>
+    <li>subject_Might-&gt;l'armée</li>
+    <li>subject_Might-&gt;l'escrime</li>
+    <li>subject_Might-&gt;le tir à l'arc</li>
+    <li>subject_Might-&gt;la mêlée</li>
+    <li>subject_Might-&gt;le combat rapproché</li>
+    <li>subject_Might-&gt;le code du guerrier</li>
+    <li>subject_Might-&gt;le commandement</li>
+    <li>subject_Might-&gt;l'embuscade</li>
+    <li>subject_Might-&gt;le siège</li>
+    <li>subject_Might-&gt;la guérilla</li>
+    <li>subject_Might-&gt;la formation</li>
+    <li>subject_Might-&gt;le champ de bataille</li>
+    <li>subject_Might-&gt;l'esprit guerrier</li>
+    <li>subject_teachingType-&gt;codex</li>
+    <li>subject_teachingType-&gt;traité illustré</li>
+    <li>subject_teachingType-&gt;recueil</li>
+    <li>subject_teachingType-&gt;cahier</li>
+    <li>subject_teachingType-&gt;récit</li>
+    <li>subject_teachingType-&gt;guide</li>
+    <li>subject_teachingType-&gt;manuel</li>
+  </TM_Namer_CombatTechniques.rulePack.rulesStrings>
+
+</LanguageData>

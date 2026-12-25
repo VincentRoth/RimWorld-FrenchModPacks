@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: striking TargetB with a pistol. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastPistolWhip.reportString>donne un coup de crosse à TargetB.</TM_SpiritCastPistolWhip.reportString>
+
+  <!-- EN: launching a grenade at TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastMk203GL.reportString>tire une grenade sur TargetB.</TM_SpiritCastMk203GL.reportString>
+
+  <!-- EN: throwing a breaching charge at TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastBreachingCharge.reportString>lance une charge de brèche sur TargetB.</TM_SpiritCastBreachingCharge.reportString>
+
+  <!-- EN: applying a field dressing. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastSuperSoldierFieldDressing.reportString>applique un pansement de terrain.</TM_SpiritCastSuperSoldierFieldDressing.reportString>
+
+  <!-- EN: firing buckshot at TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastBuckshot.reportString>tire à la chevrotine sur TargetB.</TM_SpiritCastBuckshot.reportString>
+
+  <!-- EN: laying suppressing fire on TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCastSuppressingFire.reportString>effectue un tir de suppression sur TargetB.</TM_SpiritCastSuppressingFire.reportString>
+
+  <!-- EN: deploying a 60mm mortar. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritCast60mmMortar.reportString>déploie un mortier de 60 mm.</TM_SpiritCast60mmMortar.reportString>
+
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: recharge mana -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TM_RechargeMana.label>recharge de mana</TM_RechargeMana.label>
+
+  <!-- EN: recharge 50 to 100 mana of all participating mages. -->
+  <!-- Contexte: Description -->
+  <TM_RechargeMana.effectDesc>recharge de 50 à 100 de mana tous les mages participants.</TM_RechargeMana.effectDesc>
+
+  <!-- EN: All participating mages have recharged {AMOUNT} mana. -->
+  <!-- Conserver tels quels : {AMOUNT} -->
+  <TM_RechargeMana.letterInfoText>Tous les mages participants ont récupéré {AMOUNT} de mana.</TM_RechargeMana.letterInfoText>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Simple meal target ({0}) -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_ArcaneStoveMealLimit>Objectif de repas simples ({0})</TM_ArcaneStoveMealLimit>
+
+  <!-- EN: Set the number of simple meals the stove should keep on this map. -->
+  <!-- Contexte: Description / infobulle | utilisé dans : bouton de commande (gizmo) -->
+  <TM_ArcaneStoveMealLimitDesc>Règle le nombre de repas simples que le fourneau doit maintenir sur cette carte.</TM_ArcaneStoveMealLimitDesc>
+
+  <!-- EN: {0} simple meals -->
+  <!-- Contexte: utilisé dans : bouton de commande (gizmo) -->
+  <!-- Conserver tels quels : {0} -->
+  <TM_ArcaneStoveMealCount>{0} repas simples</TM_ArcaneStoveMealCount>
+
+  <!-- EN: Simple meals on this map: {0}/{1} -->
+  <!-- Contexte: utilisé dans : texte d'inspection -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <TM_ArcaneStoveStock>Repas simples sur cette carte : {0}/{1}</TM_ArcaneStoveStock>
+
+</LanguageData>

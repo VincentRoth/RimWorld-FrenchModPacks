@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.label>poppi</TM_Poppi.label>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.labelPlural>poppis</TM_Poppi.labelPlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.labelMale>poppi</TM_Poppi.labelMale>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.labelMalePlural>poppis</TM_Poppi.labelMalePlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.labelFemale>poppi</TM_Poppi.labelFemale>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.labelFemalePlural>poppis</TM_Poppi.labelFemalePlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.0.label>poppi</TM_Poppi.lifeStages.0.label>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.1.label>poppi</TM_Poppi.lifeStages.1.label>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.2.label>poppi</TM_Poppi.lifeStages.2.label>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.0.labelPlural>poppis</TM_Poppi.lifeStages.0.labelPlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.1.labelPlural>poppis</TM_Poppi.lifeStages.1.labelPlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.2.labelPlural>poppis</TM_Poppi.lifeStages.2.labelPlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.0.labelMale>poppi</TM_Poppi.lifeStages.0.labelMale>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.1.labelMale>poppi</TM_Poppi.lifeStages.1.labelMale>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.2.labelMale>poppi</TM_Poppi.lifeStages.2.labelMale>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.0.labelMalePlural>poppis</TM_Poppi.lifeStages.0.labelMalePlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.1.labelMalePlural>poppis</TM_Poppi.lifeStages.1.labelMalePlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.2.labelMalePlural>poppis</TM_Poppi.lifeStages.2.labelMalePlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.0.labelFemale>poppi</TM_Poppi.lifeStages.0.labelFemale>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.1.labelFemale>poppi</TM_Poppi.lifeStages.1.labelFemale>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.2.labelFemale>poppi</TM_Poppi.lifeStages.2.labelFemale>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.0.labelFemalePlural>poppis</TM_Poppi.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.1.labelFemalePlural>poppis</TM_Poppi.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: poppi -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <TM_Poppi.lifeStages.2.labelFemalePlural>poppis</TM_Poppi.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

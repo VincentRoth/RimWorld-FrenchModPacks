@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName="UIRethemedResearch_Theme"]//li[normalize-space(label)="magic"]/label</xpath>
+    <value><label>magie</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName="UIRethemedResearch_Theme"]//li[normalize-space(description)="A RimWorld of Magic's arcane research wheel button colour."]/description</xpath>
+    <value><description>Couleur du bouton de la recherche arcanique de RimWorld of Magic dans la roue.</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName="UIRethemedResearch_Theme"]//li[normalize-space(group)="Tech levels"]/group</xpath>
+    <value><group>Niveaux technologiques</group></value>
+  </Operation>
+</Patch>

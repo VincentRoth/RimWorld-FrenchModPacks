@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.label>serviteur de cuisine en pierre</TM_TowerServitorKind.label>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.labelPlural>serviteurs de cuisine en pierre</TM_TowerServitorKind.labelPlural>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.labelMale>serviteur de cuisine en pierre</TM_TowerServitorKind.labelMale>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.labelMalePlural>serviteurs de cuisine en pierre</TM_TowerServitorKind.labelMalePlural>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.labelFemale>serviteur de cuisine en pierre</TM_TowerServitorKind.labelFemale>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.labelFemalePlural>serviteurs de cuisine en pierre</TM_TowerServitorKind.labelFemalePlural>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.lifeStages.0.label>serviteur de cuisine en pierre</TM_TowerServitorKind.lifeStages.0.label>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.lifeStages.0.labelPlural>serviteurs de cuisine en pierre</TM_TowerServitorKind.lifeStages.0.labelPlural>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.lifeStages.0.labelMale>serviteur de cuisine en pierre</TM_TowerServitorKind.lifeStages.0.labelMale>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.lifeStages.0.labelMalePlural>serviteurs de cuisine en pierre</TM_TowerServitorKind.lifeStages.0.labelMalePlural>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.lifeStages.0.labelFemale>serviteur de cuisine en pierre</TM_TowerServitorKind.lifeStages.0.labelFemale>
+
+  <!-- EN: stone kitchen servant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TM_TowerServitorKind.lifeStages.0.labelFemalePlural>serviteurs de cuisine en pierre</TM_TowerServitorKind.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

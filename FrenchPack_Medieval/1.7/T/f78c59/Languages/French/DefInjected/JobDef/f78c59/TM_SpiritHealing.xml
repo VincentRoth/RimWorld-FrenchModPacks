@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: healing through a spirit host. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritHeal.reportString>soigne par un hôte spirituel.</TM_SpiritHeal.reportString>
+
+  <!-- EN: casting advanced healing through a spirit host. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritAdvancedHeal.reportString>lance un soin avancé par un hôte spirituel.</TM_SpiritAdvancedHeal.reportString>
+
+  <!-- EN: purifying through a spirit host. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritPurify.reportString>purifie par un hôte spirituel.</TM_SpiritPurify.reportString>
+
+  <!-- EN: casting regeneration through a spirit host. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <TM_SpiritRegenerate.reportString>lance une régénération par un hôte spirituel.</TM_SpiritRegenerate.reportString>
+
+</LanguageData>

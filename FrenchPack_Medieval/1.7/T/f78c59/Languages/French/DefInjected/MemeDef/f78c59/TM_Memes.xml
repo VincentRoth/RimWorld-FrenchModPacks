@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: transcendent -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_Transcendent.label>transcendants</TM_Transcendent.label>
+
+  <!-- EN: Those with the ability to change their own fate are to be feared and respected; destroy them, follow behind them, or fall before them. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_Transcendent.description>Ceux qui ont le pouvoir de changer leur propre destin doivent être craints et respectés ; détruisez-les, marchez derrière eux ou tombez devant eux.</TM_Transcendent.description>
+
+  <!-- EN: 
+    <li>memeAdjective->transcendent</li>
+    <li>memeAdjective->champion</li>
+    <li>memeAdjective->hero</li>
+    <li>memeAdjective->mage</li>
+    <li>memeAdjective->superior</li>
+    <li>memeAdjective->sorcerer</li>
+    <li>memeAdjective->caster</li>
+    <li>memeCreed->brotherhood</li>
+    <li>memeCreed->fold</li>
+    <li>memeCreed->guild</li>
+    <li>memeCreed->chosen</li>
+    <li>memeCreed->masters</li>
+    <li>memeConcept->magic</li>
+    <li>memeConcept->gifted</li>
+    <li>memeConcept->chosen</li>
+    <li>memeConcept->cursed</li>
+    <li>memeConcept->blighted</li>
+    <li>memeLeaderNoun->archmage</li>
+    <li>memeLeaderNoun->master</li>
+    <li>memeLeaderNoun->wizard</li>
+    <li>memeLeaderNoun->mage</li>
+    <li>memeLeaderNoun->emperor</li>
+    <li>memeLeaderAdjective->chosen</li>
+    <li>memeLeaderAdjective->trascendent</li>
+    <li>memeLeaderAdjective->hallowed</li>
+    <li>memeLeaderAdjective->arcane</li>
+    <li>memeMoralist->diviner</li>
+    <li>memeMoralist->speaker</li>
+    <li>memeMoralist->loremaster</li>
+    <li>memeMoralist->seneschal</li>
+    <li>memeMoralist->steward</li>
+    <li>TM_stormType->fire</li>
+    <li>TM_stormType->ice</li>
+    <li>TM_stormType->wind</li>
+    <li>TM_stormType->gravel</li>
+    <li>TM_stormType->lightning</li>
+    <li>TM_stormType->chaos</li>
+    <li>TM_stormType->rock</li>
+    <li>TM_stormType->emotion</li>
+    <li>TM_stormType->raw arcane energy</li>
+    <li>TM_stormType->rage</li>
+    <li>TM_stormType->spirits</li>
+    <li>TM_stormType->water</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_Transcendent.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;transcendant</li>
+    <li>memeAdjective-&gt;valeureux</li>
+    <li>memeAdjective-&gt;héroïque</li>
+    <li>memeAdjective-&gt;magique</li>
+    <li>memeAdjective-&gt;supérieur</li>
+    <li>memeAdjective-&gt;ensorcelé</li>
+    <li>memeAdjective-&gt;incantatoire</li>
+    <li>memeCreed-&gt;fraternité</li>
+    <li>memeCreed-&gt;bercail</li>
+    <li>memeCreed-&gt;guilde</li>
+    <li>memeCreed-&gt;élus</li>
+    <li>memeCreed-&gt;maîtres</li>
+    <li>memeConcept-&gt;la magie</li>
+    <li>memeConcept-&gt;le don</li>
+    <li>memeConcept-&gt;les élus</li>
+    <li>memeConcept-&gt;la malédiction</li>
+    <li>memeConcept-&gt;le fléau</li>
+    <li>memeLeaderNoun-&gt;archimage</li>
+    <li>memeLeaderNoun-&gt;maître</li>
+    <li>memeLeaderNoun-&gt;sorcier</li>
+    <li>memeLeaderNoun-&gt;mage</li>
+    <li>memeLeaderNoun-&gt;empereur</li>
+    <li>memeLeaderAdjective-&gt;élu</li>
+    <li>memeLeaderAdjective-&gt;transcendant</li>
+    <li>memeLeaderAdjective-&gt;sanctifié</li>
+    <li>memeLeaderAdjective-&gt;arcanique</li>
+    <li>memeMoralist-&gt;devin</li>
+    <li>memeMoralist-&gt;orateur</li>
+    <li>memeMoralist-&gt;maître du savoir</li>
+    <li>memeMoralist-&gt;sénéchal</li>
+    <li>memeMoralist-&gt;intendant</li>
+    <li>TM_stormType-&gt;feu</li>
+    <li>TM_stormType-&gt;glace</li>
+    <li>TM_stormType-&gt;vent</li>
+    <li>TM_stormType-&gt;gravier</li>
+    <li>TM_stormType-&gt;foudre</li>
+    <li>TM_stormType-&gt;chaos</li>
+    <li>TM_stormType-&gt;roche</li>
+    <li>TM_stormType-&gt;émotions</li>
+    <li>TM_stormType-&gt;énergie arcanique brute</li>
+    <li>TM_stormType-&gt;rage</li>
+    <li>TM_stormType-&gt;esprits</li>
+    <li>TM_stormType-&gt;eau</li>
+  </TM_Transcendent.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>creation(tag=meme_TM_Transcendent)           ->Drifting in an eternity of magic, [deity0_name] gazed upon the physical worlds and saw anguish and strife, where the few used the power of machines and archotech to prey upon the many. Wishing to restore balance, [deity0_name] weaved threads of [deity0_possessive] power into the essence of all humankind, granting them the ability to touch and the will to use magic.</li>
+    <li>episode(uses=1,tag=meme_TM_Transcendent)     ->Magic, granted to good and evil alike, was used uncaringly and threatened to sunder the earth, causing pain and chaos to all. [deity0_name], seeing that humankind did not yet have the maturity for self-control, reduced the flow of mana to a trickle, striking the knowledge of its use from the minds of its weilders. Thus, magic became a rarity, where its use was requisite upon the dedication and energy of its stewards.</li>
+    <li>intro(tag=meme_TM_Transcendent)              ->At the [place_summary] [place_name], the ritual of true birth began at the [diety0_type] [altarRoomLabel] of [deity0_name] where the terrified yet desperate [founderName] reached out with intensity and ferver to create a path through sheer strength of will. [diety0_name], witnessing this unfathomable strength of spirit, bestowed upon [founderName] a connection to magic.</li>
+    <li>conflict(tag=meme_TM_Transcendent)           ->A violent [foeLeader] tried to seize this power, killing many to reach [place_name].</li>
+    <li>founderJoin(tag=meme_TM_Transcendent)        ->[deity0_name] commanded [founderName] to learn the ways of magic and defend [founder_possessive] tribe. [founderName] spent every waking hour communing with [deity0_name] at [altarRoomLabel].</li>
+    <li>victory(tag=meme_TM_Transcendent)            ->Consumed by an ocean of malice, [foeLeader] marched [foeLeader_possessive] armies upon [place_name] to kill [founderName]. Yet, on the day of reckoning, [founderName] emerged from [founder_possessive] communion with [diety0_name] and called forth a storm of [TM_stormType] and [TM_stormType], utterly destroying the armies of [foeLeader]. Thus, the bloodline of magic took hold and began to spread its roots throughout [place_summary].</li>
+    <li>setup(tag=meme_TM_Transcendent)              ->[founderName] fought in many battles for his urbworld overlords, seeing much grief, dispare, and death. Exhausted from the senselessness, [founder_pronoun] threw away his weapons and vowed to [diety0_name] to shape [founder_possessive] future in the pursuit of peace and prosperity instead of violence.</li>
+    <li>story(uses=1,tag=meme_TM_Transcendent)       ->[founderName] preached the peaceful way as the true way to eternal life and was granted powerful [diety0_type] magic from his patron diety [diety0_name].</li>
+    <li>lessonIntro(tag=meme_TM_Transcendent)         ->In order to empower ourselves, we must first give up the technologies and contraptions that stunt our growth. Only then can the struggle to survive change us.</li>
+    <li>lesson(tag=meme_TM_Transcendent)              ->We grow and adapt by overcoming challenges.</li>
+    <li>lessonReinforcement(tag=meme_TM_Transcendent) ->In order to attain true power, we must give up the objects that provide stability and allow us to remain weak.</li>
+    <li>archistBasis(tag=meme_TM_Transcendent)       ->When the archotechs appeared they were never concerned for appearances; they showed us that the mind stands above the physical form.</li>
+    <li>archistFact(tag=meme_TM_Transcendent)        ->Archotechs did not foresee the seed of magic within humankind and their instructions to achieve enlightenment took an unforseen turn.</li>
+    <li>archistProphecy(tag=meme_TM_Transcendent)    ->[inTheEnd], humankind was able to achieve a new form of enlightenment through the revelation and connection to magic.</li>
+    <li>animistFact(tag=meme_TM_Transcendent)        ->The spirit realm draws ever closer with the permeation of magic; the veil of spirits can be parted momentarily for those strong in magic, and even crossed if the price is paid.</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [diety0_type] [altarRoomLabel] [founderName] [diety0_name] [foeLeader] [founder_possessive] [foeLeader_possessive] [TM_stormType] [founder_pronoun] [inTheEnd] -->
+  <TM_Transcendent.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_TM_Transcendent)-&gt;Dérivant dans une éternité de magie, [deity0_name] contempla les mondes physiques et y vit l'angoisse et les conflits, là où une minorité usait du pouvoir des machines et des archotechs pour faire de la multitude sa proie. Pour rétablir l'équilibre, [deity0_name] tissa des fils de son pouvoir dans l'essence de toute l'humanité et lui accorda la faculté de toucher la magie et la volonté de s'en servir.</li>
+    <li>episode(uses=1,tag=meme_TM_Transcendent)-&gt;La magie, accordée aux bons comme aux mauvais, fut employée sans égards et menaça de déchirer la terre, semant partout la douleur et le chaos. Voyant que l'humanité n'avait pas encore la maturité de se maîtriser, [deity0_name] réduisit le flux de mana à un filet et effaça de l'esprit de ses détenteurs l'art de s'en servir. La magie devint ainsi une rareté, dont l'usage exigeait le dévouement et l'énergie de ses gardiens.</li>
+    <li>intro(tag=meme_TM_Transcendent)-&gt;Sur [place_name], [place_summary], le rituel de la vraie naissance commença dans le lieu saint de [deity0_name], [deity0_type]. Malgré la terreur et le désespoir, [founderName] tendit son esprit avec intensité et ferveur pour ouvrir une voie par la seule force de sa volonté. Devant cette force d'âme insondable, [deity0_name] accorda à [founderName] un lien avec la magie.</li>
+    <li>conflict(tag=meme_TM_Transcendent)-&gt;Un [foeLeader] violent tenta de s'emparer de ce pouvoir et tua beaucoup de monde pour atteindre [place_name].</li>
+    <li>founderJoin(tag=meme_TM_Transcendent)-&gt;[deity0_name] ordonna à [founderName] d'apprendre les voies de la magie et de défendre sa tribu. [founderName] passa chaque heure de veille à communier avec [deity0_name] dans son lieu saint.</li>
+    <li>victory(tag=meme_TM_Transcendent)-&gt;Consumé par un océan de malveillance, le [foeLeader] fit marcher ses armées sur [place_name] pour tuer [founderName]. Mais, au jour du jugement, [founderName] sortit de sa communion avec [deity0_name] et invoqua une tempête de [TM_stormType] et de [TM_stormType] qui anéantit les armées de le [foeLeader]. Ainsi, la lignée de la magie prit pied et étendit ses racines dans toute la région de [place_name], [place_summary].</li>
+    <li>setup(tag=meme_TM_Transcendent)-&gt;[founderName] livra bien des batailles pour les seigneurs de son urbmonde et y vit beaucoup de chagrin, de désespoir et de mort. À bout de forces devant tant d'absurdité, [founder_pronoun] jeta ses armes et jura à [deity0_name] de façonner son avenir dans la quête de la paix et de la prospérité plutôt que dans la violence.</li>
+    <li>story(uses=1,tag=meme_TM_Transcendent)-&gt;[founderName] prêcha la voie de la paix comme le vrai chemin vers la vie éternelle et reçut une puissante magie de [deity0_name], [deity0_type].</li>
+    <li>lessonIntro(tag=meme_TM_Transcendent)-&gt;Pour gagner en puissance, nous devons d'abord renoncer aux technologies et aux machines qui freinent notre croissance. Alors seulement la lutte pour la survie pourra nous changer.</li>
+    <li>lesson(tag=meme_TM_Transcendent)-&gt;Nous grandissons et nous nous adaptons en surmontant les épreuves.</li>
+    <li>lessonReinforcement(tag=meme_TM_Transcendent)-&gt;Pour atteindre la vraie puissance, nous devons abandonner les objets qui nous offrent la stabilité et nous permettent de rester faibles.</li>
+    <li>archistBasis(tag=meme_TM_Transcendent)-&gt;Quand les archotechs apparurent, ils ne se soucièrent jamais des apparences ; ils nous montrèrent que l'esprit surpasse la forme physique.</li>
+    <li>archistFact(tag=meme_TM_Transcendent)-&gt;Les archotechs n'avaient pas prévu la graine de magie que portait l'humanité, et leurs instructions pour atteindre l'illumination prirent un tour inattendu.</li>
+    <li>archistProphecy(tag=meme_TM_Transcendent)-&gt;[inTheEnd], l'humanité atteignit une nouvelle forme d'illumination grâce à la révélation de la magie et au lien avec elle.</li>
+    <li>animistFact(tag=meme_TM_Transcendent)-&gt;Le royaume des esprits se rapproche à mesure que la magie se répand ; ceux dont la magie est forte peuvent écarter un instant le voile des esprits, et même le franchir s'ils en paient le prix.</li>
+  </TM_Transcendent.descriptionMaker.rules.rulesStrings>
+
+  <!-- EN: martial creed -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_MartialCreed.label>credo martial</TM_MartialCreed.label>
+
+  <!-- EN: True strength flows from disciplined sinew, steel, and combat mastery rather than borrowed arcane trickery. Every warrior must hone body and stamina through trial of arms. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_MartialCreed.description>La vraie force naît de muscles disciplinés, de l'acier et de la maîtrise du combat, non d'artifices arcaniques empruntés. Chaque guerrier doit aguerrir son corps et son endurance par l'épreuve des armes.</TM_MartialCreed.description>
+
+  <!-- EN: 
+    <li>memeAdjective->martial</li>
+    <li>memeAdjective->ironclad</li>
+    <li>memeAdjective->steadfast</li>
+    <li>memeCreed->vanguard</li>
+    <li>memeCreed->legion</li>
+    <li>memeCreed->order</li>
+    <li>memeConcept->might</li>
+    <li>memeConcept->discipline</li>
+    <li>memeLeaderNoun->warlord</li>
+    <li>memeLeaderNoun->grandmaster</li>
+    <li>memeLeaderAdjective->unbroken</li>
+    <li>memeMoralist->drillmaster</li>
+    <li>memeMoralist->marshal</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_MartialCreed.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;martial</li>
+    <li>memeAdjective-&gt;cuirassé</li>
+    <li>memeAdjective-&gt;inébranlable</li>
+    <li>memeCreed-&gt;avant-garde</li>
+    <li>memeCreed-&gt;légion</li>
+    <li>memeCreed-&gt;ordre</li>
+    <li>memeConcept-&gt;la puissance</li>
+    <li>memeConcept-&gt;la discipline</li>
+    <li>memeLeaderNoun-&gt;seigneur de guerre</li>
+    <li>memeLeaderNoun-&gt;grand maître</li>
+    <li>memeLeaderAdjective-&gt;invaincu</li>
+    <li>memeMoralist-&gt;maître d'exercice</li>
+    <li>memeMoralist-&gt;maréchal</li>
+  </TM_MartialCreed.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>creation(tag=meme_TM_MartialCreed)->[deity0_name] forged humankind on an anvil of hardship, decreeing that only endurance, blade-craft, and discipline prove a soul's worth.</li>
+    <li>episode(uses=1,tag=meme_TM_MartialCreed)->When empires crumbled into ash, those who relied on machines and sorcery perished first, while the disciplined warriors of [deity0_name] stood firm.</li>
+    <li>intro(tag=meme_TM_MartialCreed)->At [place_name], [founderName] trained day and night until [founder_possessive] body became an unyielding weapon dedicated to [deity0_name].</li>
+    <li>conflict(tag=meme_TM_MartialCreed)->A warlord named [foeLeader] sought to crush [founderName]'s disciples before their martial order could take root.</li>
+    <li>founderJoin(tag=meme_TM_MartialCreed)->[founderName] rallied the people at [altarRoomLabel], awakening their latent stamina and teaching them the creed of steel.</li>
+    <li>victory(tag=meme_TM_MartialCreed)->In single combat before the gates, [founderName] shattered [foeLeader]'s guard and routed [foeLeader_possessive] host through pure martial mastery.</li>
+    <li>setup(tag=meme_TM_MartialCreed)->[founderName] survived countless rimworld battlefields and realized that an unbreakable body outlasts every fleeting crutch.</li>
+    <li>story(uses=1,tag=meme_TM_MartialCreed)->[founderName] codified the trials of stamina and founded a brotherhood of warriors where strength is earned in sweat and steel.</li>
+    <li>lessonIntro(tag=meme_TM_MartialCreed)->Tools break and sorcery fades, yet tempered flesh and iron will endure.</li>
+    <li>lesson(tag=meme_TM_MartialCreed)->True mastery is forged through relentless physical discipline.</li>
+    <li>lessonReinforcement(tag=meme_TM_MartialCreed)->Every scar earned in training makes our vanguard stronger when battle arrives.</li>
+    <li>archistBasis(tag=meme_TM_MartialCreed)->The archotechs respected peak human kinetic potential as the purest physical expression of consciousness.</li>
+    <li>archistFact(tag=meme_TM_MartialCreed)->Even before transcending matter, humanity's greatest champions honed reflexes beyond machine prediction.</li>
+    <li>archistProphecy(tag=meme_TM_MartialCreed)->[inTheEnd], only those whose bodies and wills are tempered to perfection will stand worthy before the archotechs.</li>
+    <li>animistFact(tag=meme_TM_MartialCreed)->Battle-spirits dwell in every tempered blade and answer only to warriors of unwavering resolve.</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [deity0_name] [place_name] [founderName] [founder_possessive] [foeLeader] [altarRoomLabel] [foeLeader_possessive] [inTheEnd] -->
+  <TM_MartialCreed.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_TM_MartialCreed)-&gt;[deity0_name] forgea l'humanité sur l'enclume de l'adversité et décréta que seules l'endurance, la science des armes et la discipline prouvent la valeur d'une âme.</li>
+    <li>episode(uses=1,tag=meme_TM_MartialCreed)-&gt;Quand les empires tombèrent en cendres, ceux qui comptaient sur les machines et la sorcellerie périrent les premiers, tandis que les guerriers disciplinés de [deity0_name] tinrent bon.</li>
+    <li>intro(tag=meme_TM_MartialCreed)-&gt;Sur [place_name], [place_summary], [founderName] s'entraîna jour et nuit jusqu'à faire de son corps une arme inflexible, consacrée à [deity0_name].</li>
+    <li>conflict(tag=meme_TM_MartialCreed)-&gt;Un seigneur de guerre, un [foeLeader], chercha à écraser les disciples de [founderName] avant que leur ordre martial ne prenne racine.</li>
+    <li>founderJoin(tag=meme_TM_MartialCreed)-&gt;[founderName] rallia le peuple dans le lieu saint de [deity0_name], éveilla son endurance latente et lui enseigna le credo de l'acier.</li>
+    <li>victory(tag=meme_TM_MartialCreed)-&gt;En combat singulier devant les portes, [founderName] brisa la garde de le [foeLeader] et mit ses troupes en déroute par pure maîtrise martiale.</li>
+    <li>setup(tag=meme_TM_MartialCreed)-&gt;[founderName] survécut à d'innombrables champs de bataille des rimworlds et comprit qu'un corps indestructible dure plus longtemps que toutes les béquilles éphémères.</li>
+    <li>story(uses=1,tag=meme_TM_MartialCreed)-&gt;[founderName] codifia les épreuves d'endurance et fonda une fraternité de guerriers où la force se gagne dans la sueur et l'acier.</li>
+    <li>lessonIntro(tag=meme_TM_MartialCreed)-&gt;Les outils se brisent et la sorcellerie s'efface, mais la chair trempée et le fer perdurent.</li>
+    <li>lesson(tag=meme_TM_MartialCreed)-&gt;La vraie maîtrise se forge dans une discipline physique implacable.</li>
+    <li>lessonReinforcement(tag=meme_TM_MartialCreed)-&gt;Chaque cicatrice gagnée à l'entraînement renforce notre avant-garde quand vient la bataille.</li>
+    <li>archistBasis(tag=meme_TM_MartialCreed)-&gt;Les archotechs respectaient le potentiel cinétique de l'humain à son apogée, y voyant l'expression physique la plus pure de la conscience.</li>
+    <li>archistFact(tag=meme_TM_MartialCreed)-&gt;Avant même de transcender la matière, les plus grands champions de l'humanité affûtèrent leurs réflexes au-delà de ce que prévoyaient les machines.</li>
+    <li>archistProphecy(tag=meme_TM_MartialCreed)-&gt;[inTheEnd], seuls ceux dont le corps et la volonté auront été trempés jusqu'à la perfection seront dignes de se tenir devant les archotechs.</li>
+    <li>animistFact(tag=meme_TM_MartialCreed)-&gt;Des esprits de bataille habitent chaque lame trempée et ne répondent qu'aux guerriers à la détermination sans faille.</li>
+  </TM_MartialCreed.descriptionMaker.rules.rulesStrings>
+
+  <!-- EN: witch hunters -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_WitchHunters.label>chasseurs de sorcières</TM_WitchHunters.label>
+
+  <!-- EN: Arcane magic is an existential corruption that warps fate and invites catastrophe. Our sworn duty is to police, sever, or purge unchecked sorcery wherever it festers. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_WitchHunters.description>La magie arcanique est une corruption existentielle qui déforme le destin et appelle la catastrophe. Notre devoir sacré est de surveiller, de rompre ou de purger la sorcellerie débridée partout où elle suppure.</TM_WitchHunters.description>
+
+  <!-- EN: 
+    <li>memeAdjective->inquisitorial</li>
+    <li>memeAdjective->nullifying</li>
+    <li>memeAdjective->purifying</li>
+    <li>memeCreed->inquisition</li>
+    <li>memeCreed->watch</li>
+    <li>memeCreed->covenant</li>
+    <li>memeConcept->purity</li>
+    <li>memeConcept->nullification</li>
+    <li>memeLeaderNoun->inquisitor</li>
+    <li>memeLeaderNoun->witchfinder</li>
+    <li>memeLeaderAdjective->vigilant</li>
+    <li>memeMoralist->confessor</li>
+    <li>memeMoralist->arbiter</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <TM_WitchHunters.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;inquisitorial</li>
+    <li>memeAdjective-&gt;annulateur</li>
+    <li>memeAdjective-&gt;purificateur</li>
+    <li>memeCreed-&gt;inquisition</li>
+    <li>memeCreed-&gt;garde</li>
+    <li>memeCreed-&gt;pacte</li>
+    <li>memeConcept-&gt;la pureté</li>
+    <li>memeConcept-&gt;l'annulation</li>
+    <li>memeLeaderNoun-&gt;inquisiteur</li>
+    <li>memeLeaderNoun-&gt;chasseur de sorcières</li>
+    <li>memeLeaderAdjective-&gt;vigilant</li>
+    <li>memeMoralist-&gt;confesseur</li>
+    <li>memeMoralist-&gt;arbitre</li>
+  </TM_WitchHunters.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>creation(tag=meme_TM_WitchHunters)->[deity0_name] sealed dangerous arcane currents away from mortal hands, warning that sorcery corrupts all who drink from it.</li>
+    <li>episode(uses=1,tag=meme_TM_WitchHunters)->Reckless mages tore open planar rifts and drowned whole worlds in fire until [deity0_name]'s inquisitors severed their power.</li>
+    <li>intro(tag=meme_TM_WitchHunters)->After sorcerers devastated [place_name], [founderName] swore before [deity0_name] at [altarRoomLabel] to hunt down every rogue caster.</li>
+    <li>conflict(tag=meme_TM_WitchHunters)->The cabal of [foeLeader] unleashed forbidden curses to silence [founderName]'s growing inquisition.</li>
+    <li>founderJoin(tag=meme_TM_WitchHunters)->[founderName] mastered the rite of severance, stripping corrupt mages of their stolen power without succumbing to magic.</li>
+    <li>victory(tag=meme_TM_WitchHunters)->Marching through arcane storms, [founderName] broke [foeLeader]'s circle and purged sorcery from [place_summary].</li>
+    <li>setup(tag=meme_TM_WitchHunters)->[founderName] witnessed entire colonies enslaved and burned byunchecked mages and vowed never again to suffer sorcery unchecked.</li>
+    <li>story(uses=1,tag=meme_TM_WitchHunters)->[founderName] established the Witch Hunters' code: bind, sever, or destroy every rogue practitioner of magic.</li>
+    <li>lessonIntro(tag=meme_TM_WitchHunters)->Unchecked mana inevitably breeds hubris, demons, and ruin.</li>
+    <li>lesson(tag=meme_TM_WitchHunters)->Vigilance and severance are humanity's only shield against arcane tyranny.</li>
+    <li>lessonReinforcement(tag=meme_TM_WitchHunters)->To spare a rogue mage is to condemn an innocent settlement tomorrow.</li>
+    <li>archistBasis(tag=meme_TM_WitchHunters)->The archotechs identified wild mana anomalies as destabilizing noise in reality's architecture.</li>
+    <li>archistFact(tag=meme_TM_WitchHunters)->Order requires Containing and severing chaotic arcane leaks before they cascade.</li>
+    <li>archistProphecy(tag=meme_TM_WitchHunters)->[inTheEnd], the faithful watch will cleanse reality of every last arcane aberration.</li>
+    <li>animistFact(tag=meme_TM_WitchHunters)->Natural spirits recoil when greedy sorcerers twist the world's lifeblood for selfish power.</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [deity0_name] [place_name] [founderName] [altarRoomLabel] [foeLeader] [place_summary] [inTheEnd] -->
+  <TM_WitchHunters.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_TM_WitchHunters)-&gt;[deity0_name] scella les dangereux courants arcaniques hors de portée des mortels et avertit que la sorcellerie corrompt tous ceux qui s'y abreuvent.</li>
+    <li>episode(uses=1,tag=meme_TM_WitchHunters)-&gt;Des mages imprudents déchirèrent les plans et noyèrent des mondes entiers dans le feu, jusqu'à ce que les inquisiteurs de [deity0_name] les coupent de leur pouvoir.</li>
+    <li>intro(tag=meme_TM_WitchHunters)-&gt;Après que des sorciers eurent dévasté [place_name], [founderName] jura devant [deity0_name], dans son lieu saint, de traquer chaque lanceur de sorts renégat.</li>
+    <li>conflict(tag=meme_TM_WitchHunters)-&gt;La cabale d'un [foeLeader] déchaîna des malédictions interdites pour faire taire l'inquisition grandissante de [founderName].</li>
+    <li>founderJoin(tag=meme_TM_WitchHunters)-&gt;[founderName] maîtrisa le rite de la rupture et dépouilla les mages corrompus de leur pouvoir volé sans succomber à la magie.</li>
+    <li>victory(tag=meme_TM_WitchHunters)-&gt;Marchant à travers les tempêtes arcaniques, [founderName] brisa le cercle de le [foeLeader] et purgea de toute sorcellerie [place_name], [place_summary].</li>
+    <li>setup(tag=meme_TM_WitchHunters)-&gt;[founderName] vit des colonies entières asservies et brûlées par des mages sans contrôle et jura de ne plus jamais tolérer la sorcellerie débridée.</li>
+    <li>story(uses=1,tag=meme_TM_WitchHunters)-&gt;[founderName] établit le code des chasseurs de sorcières : lier, couper de la magie ou détruire tout praticien renégat.</li>
+    <li>lessonIntro(tag=meme_TM_WitchHunters)-&gt;Le mana sans contrôle engendre inévitablement l'orgueil, les démons et la ruine.</li>
+    <li>lesson(tag=meme_TM_WitchHunters)-&gt;La vigilance et la rupture sont le seul bouclier de l'humanité contre la tyrannie arcanique.</li>
+    <li>lessonReinforcement(tag=meme_TM_WitchHunters)-&gt;Épargner un mage renégat, c'est condamner demain une colonie innocente.</li>
+    <li>archistBasis(tag=meme_TM_WitchHunters)-&gt;Les archotechs virent dans les anomalies du mana sauvage un bruit qui déstabilise l'architecture de la réalité.</li>
+    <li>archistFact(tag=meme_TM_WitchHunters)-&gt;L'ordre exige de contenir et de rompre les fuites arcaniques chaotiques avant qu'elles ne s'enchaînent.</li>
+    <li>archistProphecy(tag=meme_TM_WitchHunters)-&gt;[inTheEnd], la garde fidèle purifiera la réalité de la dernière aberration arcanique.</li>
+    <li>animistFact(tag=meme_TM_WitchHunters)-&gt;Les esprits de la nature reculent quand des sorciers avides dénaturent le sang vital du monde pour un pouvoir égoïste.</li>
+  </TM_WitchHunters.descriptionMaker.rules.rulesStrings>
+
+</LanguageData>

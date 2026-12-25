@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>subject_bookType->grimoire</li>
+    <li>subject_bookType->tome</li>
+    <li>subject_bookType->codex</li>
+    <li>subject_bookType->anthology</li>
+    <li>subject_bookType->sheaf</li>
+    <li>subject_bookType->chronicle</li>
+    <li>subject_bookType->guide</li>
+    <li>subject_teachingType->codex</li>
+    <li>subject_teachingType->illustration</li>
+    <li>subject_teachingType->collection</li>
+    <li>subject_teachingType->sheaf</li>
+    <li>subject_teachingType->chronicle</li>
+    <li>subject_teachingType->guide</li>
+    <li>subject_teachingType->technique</li>
+    <li>TM_randNoun_Magic->Death</li>
+    <li>TM_randNoun_Magic->Life</li>
+    <li>TM_randNoun_Magic->Love</li>
+    <li>TM_randNoun_Magic->Wisdom</li>
+    <li>TM_randNoun_Magic->Spell</li>
+    <li>TM_randNoun_Magic->Charm</li>
+    <li>TM_randNoun_Magic->Potion</li>
+    <li>TM_randNoun_Magic->Wand</li>
+    <li>TM_randNoun_Magic->Incantation</li>
+    <li>TM_randNoun_Magic->Ritual</li>
+    <li>TM_randNoun_Magic->Alchemy</li>
+    <li>TM_randNoun_Magic->Sorcery</li>
+    <li>TM_randNoun_Magic->Wizard</li>
+    <li>TM_randNoun_Magic->Witch</li>
+    <li>TM_randNoun_Magic->Enchantress</li>
+    <li>TM_randNoun_Magic->Mystic</li>
+    <li>TM_randNoun_Magic->Conjuring</li>
+    <li>TM_randNoun_Magic->Talisman</li>
+    <li>TM_randNoun_Magic->Amulet</li>
+    <li>TM_randNoun_Magic->Sigil</li>
+    <li>TM_randNoun_Magic->Grimoire</li>
+    <li>TM_randNoun_Magic->Arcana</li>
+    <li>TM_randNoun_Magic->Summoning</li>
+    <li>TM_randNoun_Magic->Hex</li>
+    <li>TM_randNoun_Magic->Curse</li>
+    <li>TM_randNoun_Magic->Divination</li>
+    <li>TM_randNoun_Magic->Necromancy</li>
+    <li>TM_randNoun_Magic->Spellbook</li>
+    <li>TM_randNoun_Magic->Familiar</li>
+    <li>TM_randNoun_Magic->Elixir</li>
+    <li>TM_randNoun_Magic->Coven</li>
+    <li>TM_randNoun_Magic->Oracle</li>
+    <li>TM_randNoun_Magic->Seer</li>
+    <li>TM_randNoun_Magic->Runes</li>
+    <li>subject_Magic->Death</li>
+    <li>subject_Magic->Life</li>
+    <li>subject_Magic->Power</li>
+    <li>subject_Magic->Fire</li>
+    <li>subject_Magic->Ice</li>
+    <li>subject_Magic->Lightning</li>
+    <li>subject_Magic->Power</li>
+    <li>subject_Magic->the Arcane</li>
+    <li>subject_Magic->Magic</li>
+    <li>subject_Magic->Wind</li>
+    <li>subject_Magic->Earth</li>
+    <li>subject_Magic->Water</li>
+    <li>subject_Magic->Spirit</li>
+    <li>subject_Magic->Darkness</li>
+    <li>subject_Magic->Light</li>
+    <li>subject_Magic->Time</li>
+    <li>subject_Magic->Illusion</li>
+    <li>subject_Magic->Healing</li>
+    <li>subject_Magic->Transformation</li>
+    <li>subject_Magic->Summoning</li>
+    <li>subject_Magic->Alchemy</li>
+    <li>subject_Magic->Necromancy</li>
+    <li>subject_Magic->Enchantments</li>
+    <li>subject_Magic->Runes</li>
+    <li>subject_Magic->Divination</li>
+    <li>subject_Magic->Mysticism</li>
+    <li>subject_Magic->Astral Projection</li>
+    <li>subject_Magic->Telekinesis</li>
+    <li>subject_Magic->Telepathy</li>
+    <li>subject_Magic->Shapeshifting</li>
+    <li>subject_Magic->Elementals</li>
+    <li>subject_Magic->Portals</li>
+    <li>subject_Magic->Dreamwalking</li>
+    <li>subject_Magic->Sigils</li>
+    <li>subject_Magic->Familiars</li>
+    <li>subject_Magic->Hexes</li>
+    <li>subject_Magic->Curses</li>
+    <li>subject_Magic->Potions</li>
+    <li>subject_Magic->Charms</li>
+    <li>TM_randAdjective_Magic->Ancient</li>
+    <li>TM_randAdjective_Magic->Magical</li>
+    <li>TM_randAdjective_Magic->Inspired</li>
+    <li>TM_randAdjective_Magic->Fervent</li>
+    <li>TM_randAdjective_Magic->Nefarious</li>
+    <li>TM_randAdjective_Magic->Chaotic</li>
+    <li>TM_randAdjective_Magic->Mysterious</li>
+    <li>TM_randAdjective_Magic->Enigmatic</li>
+    <li>TM_randAdjective_Magic->Arcane</li>
+    <li>TM_randAdjective_Magic->Powerful</li>
+    <li>TM_randAdjective_Magic->Ethereal</li>
+    <li>TM_randAdjective_Magic->Forbidden</li>
+    <li>TM_randAdjective_Magic->Intricate</li>
+    <li>TM_randAdjective_Magic->Esoteric</li>
+    <li>TM_randAdjective_Magic->Divine</li>
+    <li>TM_randAdjective_Magic->Spectral</li>
+    <li>TM_randTheme_Magic->knowledge</li>
+    <li>TM_randTheme_Magic->understanding</li>
+    <li>TM_randTheme_Magic->power</li>
+    <li>TM_randTheme_Magic->transformation</li>
+    <li>TM_randTheme_Magic->mystery</li>
+    <li>TM_randTheme_Magic->enlightenment</li>
+    <li>TM_randTheme_Magic->balance</li>
+    <li>TM_randTheme_Magic->protection</li>
+    <li>TM_randTheme_Magic->healing</li>
+    <li>TM_randTheme_Magic->wisdom</li>
+    <li>TM_randTheme_Magic->discovery</li>
+    <li>TM_randTheme_Magic->creation</li>
+    <li>TM_randTheme_Magic->legacy</li>
+    <li>TM_randTheme_Magic->alchemy</li>
+    <li>TM_randTheme_Magic->destiny</li>
+    <li>TM_randTheme_Magic->harmony</li>
+    <li>TM_randTheme_Magic->nature</li>
+    <li>TM_randNoun_Might->Battle</li>
+    <li>TM_randNoun_Might->War</li>
+    <li>TM_randNoun_Might->Fight</li>
+    <li>TM_randNoun_Might->Struggle</li>
+    <li>TM_randNoun_Might->Conflict</li>
+    <li>TM_randNoun_Might->Conquest</li>
+    <li>TM_randNoun_Might->Victory</li>
+    <li>TM_randNoun_Might->Triumph</li>
+    <li>TM_randNoun_Might->Glory</li>
+    <li>TM_randNoun_Might->Valor</li>
+    <li>TM_randNoun_Might->Heroism</li>
+    <li>TM_randNoun_Might->Weapon</li>
+    <li>TM_randNoun_Might->Shield</li>
+    <li>TM_randNoun_Might->Armor</li>
+    <li>TM_randNoun_Might->Sword</li>
+    <li>TM_randNoun_Might->Axe</li>
+    <li>TM_randNoun_Might->Spear</li>
+    <li>TM_randNoun_Might->Bow</li>
+    <li>TM_randNoun_Might->Arrow</li>
+    <li>TM_randNoun_Might->Challenge</li>
+    <li>TM_randNoun_Might->Combat</li>
+    <li>TM_randNoun_Might->Warrior</li>
+    <li>TM_randNoun_Might->Gladiator</li>
+    <li>TM_randNoun_Might->Mercenary</li>
+    <li>TM_randNoun_Might->Knight</li>
+    <li>TM_randNoun_Might->Champion</li>
+    <li>TM_randNoun_Might->Soldier</li>
+    <li>TM_randNoun_Might->Fighter</li>
+    <li>TM_randNoun_Might->Samurai</li>
+    <li>TM_randNoun_Might->Ninja</li>
+    <li>TM_randNoun_Might->Assassin</li>
+    <li>TM_randNoun_Might->Commando</li>
+    <li>TM_randNoun_Might->Berserker</li>
+    <li>TM_randNoun_Might->Paladin</li>
+    <li>subject_Might->Battle</li>
+    <li>subject_Might->War</li>
+    <li>subject_Might->Conflict</li>
+    <li>subject_Might->Combat</li>
+    <li>subject_Might->Fight</li>
+    <li>subject_Might->Struggle</li>
+    <li>subject_Might->Conquest</li>
+    <li>subject_Might->Victory</li>
+    <li>subject_Might->Triumph</li>
+    <li>subject_Might->Glory</li>
+    <li>subject_Might->Valor</li>
+    <li>subject_Might->Heroism</li>
+    <li>subject_Might->Weaponry</li>
+    <li>subject_Might->Tactics</li>
+    <li>subject_Might->Strategy</li>
+    <li>subject_Might->Warfare</li>
+    <li>subject_Might->Skirmish</li>
+    <li>subject_Might->Assault</li>
+    <li>subject_Might->Defense</li>
+    <li>subject_Might->Martial Arts</li>
+    <li>subject_Might->Duel</li>
+    <li>subject_Might->Arena Combat</li>
+    <li>subject_Might->Military</li>
+    <li>subject_Might->Swordplay</li>
+    <li>subject_Might->Archery</li>
+    <li>subject_Might->Melee</li>
+    <li>subject_Might->Close Quarters Combat</li>
+    <li>subject_Might->Warrior's Code</li>
+    <li>subject_Might->Command</li>
+    <li>subject_Might->Ambush</li>
+    <li>subject_Might->Siege</li>
+    <li>subject_Might->Guerrilla Warfare</li>
+    <li>subject_Might->Formation</li>
+    <li>subject_Might->Battlefield</li>
+    <li>subject_Might->Warrior Spirit</li>
+    <li>TM_randAdjective_Might->Legendary</li>
+    <li>TM_randAdjective_Might->Heroic</li>
+    <li>TM_randAdjective_Might->Fearless</li>
+    <li>TM_randAdjective_Might->Valiant</li>
+    <li>TM_randAdjective_Might->Skilled</li>
+    <li>TM_randAdjective_Might->Brave</li>
+    <li>TM_randAdjective_Might->Fierce</li>
+    <li>TM_randAdjective_Might->Formidable</li>
+    <li>TM_randAdjective_Might->Mighty</li>
+    <li>TM_randAdjective_Might->Swift</li>
+    <li>TM_randAdjective_Might->Agile</li>
+    <li>TM_randAdjective_Might->Cunning</li>
+    <li>TM_randAdjective_Might->Tenacious</li>
+    <li>TM_randAdjective_Might->Resilient</li>
+    <li>TM_randAdjective_Might->Stalwart</li>
+    <li>TM_randAdjective_Might->Daring</li>
+    <li>TM_randAdjective_Might->Gritty</li>
+    <li>TM_randAdjective_Might->Bold</li>
+    <li>TM_randAdjective_Might->Unyielding</li>
+    <li>TM_randAdjective_Might->Vigilant</li>
+    <li>TM_randAdjective_Might->Unstoppable</li>
+    <li>TM_randAdjective_Might->Relentless</li>
+    <li>TM_randAdjective_Might->Ruthless</li>
+    <li>TM_randAdjective_Might->Tactical</li>
+    <li>TM_randAdjective_Might->Strategic</li>
+    <li>TM_randAdjective_Might->Disciplined</li>
+    <li>TM_randAdjective_Might->Honorable</li>
+    <li>TM_randAdjective_Might->Savage</li>
+    <li>TM_randAdjective_Might->Lethal</li>
+    <li>TM_randAdjective_Might->Noble</li>
+    <li>TM_randAdjective_Might->Merciless</li>
+    <li>TM_randTheme_Might->Victory</li>
+    <li>TM_randTheme_Might->Honor</li>
+    <li>TM_randTheme_Might->Valor</li>
+    <li>TM_randTheme_Might->Courage</li>
+    <li>TM_randTheme_Might->Glory</li>
+    <li>TM_randTheme_Might->Strategy</li>
+    <li>TM_randTheme_Might->Tactics</li>
+    <li>TM_randTheme_Might->Leadership</li>
+    <li>TM_randTheme_Might->Brotherhood</li>
+    <li>TM_randTheme_Might->Sacrifice</li>
+    <li>TM_randTheme_Might->Unity</li>
+    <li>TM_randTheme_Might->Bravery</li>
+    <li>TM_randTheme_Might->Resilience</li>
+    <li>TM_randTheme_Might->Duty</li>
+    <li>TM_randTheme_Might->Justice</li>
+    <li>TM_randTheme_Might->Respect</li>
+    <li>TM_randTheme_Might->Camraderie</li>
+    <li>TM_randTheme_Might->Loyalty</li>
+    <li>TM_randTheme_Might->Training</li>
+    <li>TM_randTheme_Might->Preparation</li>
+    <li>TM_randTheme_Might->Combat Readiness</li>
+    <li>TM_randTheme_Might->Conflict Resolution</li>
+    <li>TM_randTheme_Might->Endurance</li>
+    <li>TM_randTheme_Might->Mastery</li>
+    <li>TM_randTheme_Might->Warrior Spirit</li>
+    <li>TM_randTheme_Might->Battlefield</li>
+    <li>TM_randTheme_Might->Command</li>
+    <li>TM_randTheme_Might->Legacy</li>
+    <li>TM_randTheme_Might->Combat Arts</li>
+    <li>TM_randTheme_Might->Weapons Mastery</li>
+    <li>TM_randTheme_Might->Survival</li>
+    <li>TM_randTheme_Might->Training Regimen</li>
+    <li>TM_randTheme_Might->Martial Discipline</li>
+    <li>TM_randTheme_Might->Strength</li>
+    <li>TM_randTheme_Might->Endurance</li>
+    <li>TM_randTheme_Might->Perseverance</li>
+    <li>TM_randTheme_Might->Skill</li>
+    <li>TM_randTheme_Might->Training</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <TM_Book_Pools.rulePack.rulesStrings>
+    <li>subject_bookType-&gt;grimoire</li>
+    <li>subject_bookType-&gt;tome</li>
+    <li>subject_bookType-&gt;codex</li>
+    <li>subject_bookType-&gt;florilège</li>
+    <li>subject_bookType-&gt;cahier</li>
+    <li>subject_bookType-&gt;récit</li>
+    <li>subject_bookType-&gt;guide</li>
+    <li>subject_teachingType-&gt;codex</li>
+    <li>subject_teachingType-&gt;traité illustré</li>
+    <li>subject_teachingType-&gt;recueil</li>
+    <li>subject_teachingType-&gt;cahier</li>
+    <li>subject_teachingType-&gt;récit</li>
+    <li>subject_teachingType-&gt;guide</li>
+    <li>subject_teachingType-&gt;manuel</li>
+    <li>TM_bookType-&gt;[subject_bookType]</li>
+    <li>TM_teachingType-&gt;[subject_teachingType]</li>
+    <li>TM_randNoun_Magic-&gt;Mort</li>
+    <li>TM_randNoun_Magic-&gt;Vie</li>
+    <li>TM_randNoun_Magic-&gt;Amour</li>
+    <li>TM_randNoun_Magic-&gt;Sagesse</li>
+    <li>TM_randNoun_Magic-&gt;Sort</li>
+    <li>TM_randNoun_Magic-&gt;Charme</li>
+    <li>TM_randNoun_Magic-&gt;Potion</li>
+    <li>TM_randNoun_Magic-&gt;Baguette</li>
+    <li>TM_randNoun_Magic-&gt;Incantation</li>
+    <li>TM_randNoun_Magic-&gt;Rituel</li>
+    <li>TM_randNoun_Magic-&gt;Alchimie</li>
+    <li>TM_randNoun_Magic-&gt;Sorcellerie</li>
+    <li>TM_randNoun_Magic-&gt;Sorcier</li>
+    <li>TM_randNoun_Magic-&gt;Sorcière</li>
+    <li>TM_randNoun_Magic-&gt;Enchanteresse</li>
+    <li>TM_randNoun_Magic-&gt;Mystique</li>
+    <li>TM_randNoun_Magic-&gt;Conjuration</li>
+    <li>TM_randNoun_Magic-&gt;Talisman</li>
+    <li>TM_randNoun_Magic-&gt;Amulette</li>
+    <li>TM_randNoun_Magic-&gt;Sceau</li>
+    <li>TM_randNoun_Magic-&gt;Grimoire</li>
+    <li>TM_randNoun_Magic-&gt;Arcanes</li>
+    <li>TM_randNoun_Magic-&gt;Invocation</li>
+    <li>TM_randNoun_Magic-&gt;Maléfice</li>
+    <li>TM_randNoun_Magic-&gt;Malédiction</li>
+    <li>TM_randNoun_Magic-&gt;Divination</li>
+    <li>TM_randNoun_Magic-&gt;Nécromancie</li>
+    <li>TM_randNoun_Magic-&gt;Livre de sorts</li>
+    <li>TM_randNoun_Magic-&gt;Familier</li>
+    <li>TM_randNoun_Magic-&gt;Élixir</li>
+    <li>TM_randNoun_Magic-&gt;Cénacle</li>
+    <li>TM_randNoun_Magic-&gt;Oracle</li>
+    <li>TM_randNoun_Magic-&gt;Voyant</li>
+    <li>TM_randNoun_Magic-&gt;Runes</li>
+    <li>subject_Magic-&gt;la mort</li>
+    <li>subject_Magic-&gt;la vie</li>
+    <li>subject_Magic-&gt;la puissance</li>
+    <li>subject_Magic-&gt;le feu</li>
+    <li>subject_Magic-&gt;la glace</li>
+    <li>subject_Magic-&gt;la foudre</li>
+    <li>subject_Magic-&gt;les arcanes</li>
+    <li>subject_Magic-&gt;la magie</li>
+    <li>subject_Magic-&gt;le vent</li>
+    <li>subject_Magic-&gt;la terre</li>
+    <li>subject_Magic-&gt;l'eau</li>
+    <li>subject_Magic-&gt;l'esprit</li>
+    <li>subject_Magic-&gt;les ténèbres</li>
+    <li>subject_Magic-&gt;la lumière</li>
+    <li>subject_Magic-&gt;le temps</li>
+    <li>subject_Magic-&gt;l'illusion</li>
+    <li>subject_Magic-&gt;la guérison</li>
+    <li>subject_Magic-&gt;la transformation</li>
+    <li>subject_Magic-&gt;l'invocation</li>
+    <li>subject_Magic-&gt;l'alchimie</li>
+    <li>subject_Magic-&gt;la nécromancie</li>
+    <li>subject_Magic-&gt;les enchantements</li>
+    <li>subject_Magic-&gt;les runes</li>
+    <li>subject_Magic-&gt;la divination</li>
+    <li>subject_Magic-&gt;le mysticisme</li>
+    <li>subject_Magic-&gt;la projection astrale</li>
+    <li>subject_Magic-&gt;la télékinésie</li>
+    <li>subject_Magic-&gt;la télépathie</li>
+    <li>subject_Magic-&gt;la métamorphose</li>
+    <li>subject_Magic-&gt;les élémentaires</li>
+    <li>subject_Magic-&gt;les portails</li>
+    <li>subject_Magic-&gt;le voyage onirique</li>
+    <li>subject_Magic-&gt;les sceaux</li>
+    <li>subject_Magic-&gt;les familiers</li>
+    <li>subject_Magic-&gt;les maléfices</li>
+    <li>subject_Magic-&gt;les malédictions</li>
+    <li>subject_Magic-&gt;les potions</li>
+    <li>subject_Magic-&gt;les charmes</li>
+    <li>TM_randTopic_Magic-&gt;[subject_Magic]</li>
+    <li>TM_ofTopic_Magic-&gt;{replace: de [subject_Magic]; "de le "-"du "}</li>
+    <li>TM_randAdjective_Magic-&gt;ancien</li>
+    <li>TM_randAdjective_Magic-&gt;magique</li>
+    <li>TM_randAdjective_Magic-&gt;inspiré</li>
+    <li>TM_randAdjective_Magic-&gt;fervent</li>
+    <li>TM_randAdjective_Magic-&gt;néfaste</li>
+    <li>TM_randAdjective_Magic-&gt;chaotique</li>
+    <li>TM_randAdjective_Magic-&gt;mystérieux</li>
+    <li>TM_randAdjective_Magic-&gt;énigmatique</li>
+    <li>TM_randAdjective_Magic-&gt;arcanique</li>
+    <li>TM_randAdjective_Magic-&gt;puissant</li>
+    <li>TM_randAdjective_Magic-&gt;éthéré</li>
+    <li>TM_randAdjective_Magic-&gt;interdit</li>
+    <li>TM_randAdjective_Magic-&gt;complexe</li>
+    <li>TM_randAdjective_Magic-&gt;ésotérique</li>
+    <li>TM_randAdjective_Magic-&gt;divin</li>
+    <li>TM_randAdjective_Magic-&gt;spectral</li>
+    <li>TM_topicAdj_Magic(p=6)-&gt;[TM_topicMasc_Magic] [TM_adjMasc_Magic]</li>
+    <li>TM_topicMasc_Magic-&gt;le feu</li>
+    <li>TM_topicMasc_Magic-&gt;le vent</li>
+    <li>TM_topicMasc_Magic-&gt;l'esprit</li>
+    <li>TM_topicMasc_Magic-&gt;le temps</li>
+    <li>TM_topicMasc_Magic-&gt;le mysticisme</li>
+    <li>TM_topicMasc_Magic-&gt;le voyage onirique</li>
+    <li>TM_adjMasc_Magic-&gt;[TM_randAdjective_Magic]</li>
+    <li>TM_topicAdj_Magic(p=20)-&gt;[TM_topicFem_Magic] [TM_adjFem_Magic]</li>
+    <li>TM_topicFem_Magic-&gt;la mort</li>
+    <li>TM_topicFem_Magic-&gt;la vie</li>
+    <li>TM_topicFem_Magic-&gt;la puissance</li>
+    <li>TM_topicFem_Magic-&gt;la glace</li>
+    <li>TM_topicFem_Magic-&gt;la foudre</li>
+    <li>TM_topicFem_Magic-&gt;la magie</li>
+    <li>TM_topicFem_Magic-&gt;la terre</li>
+    <li>TM_topicFem_Magic-&gt;l'eau</li>
+    <li>TM_topicFem_Magic-&gt;la lumière</li>
+    <li>TM_topicFem_Magic-&gt;l'illusion</li>
+    <li>TM_topicFem_Magic-&gt;la guérison</li>
+    <li>TM_topicFem_Magic-&gt;la transformation</li>
+    <li>TM_topicFem_Magic-&gt;l'invocation</li>
+    <li>TM_topicFem_Magic-&gt;l'alchimie</li>
+    <li>TM_topicFem_Magic-&gt;la nécromancie</li>
+    <li>TM_topicFem_Magic-&gt;la divination</li>
+    <li>TM_topicFem_Magic-&gt;la projection astrale</li>
+    <li>TM_topicFem_Magic-&gt;la télékinésie</li>
+    <li>TM_topicFem_Magic-&gt;la télépathie</li>
+    <li>TM_topicFem_Magic-&gt;la métamorphose</li>
+    <li>TM_adjFem_Magic-&gt;ancienne</li>
+    <li>TM_adjFem_Magic-&gt;magique</li>
+    <li>TM_adjFem_Magic-&gt;inspirée</li>
+    <li>TM_adjFem_Magic-&gt;fervente</li>
+    <li>TM_adjFem_Magic-&gt;néfaste</li>
+    <li>TM_adjFem_Magic-&gt;chaotique</li>
+    <li>TM_adjFem_Magic-&gt;mystérieuse</li>
+    <li>TM_adjFem_Magic-&gt;énigmatique</li>
+    <li>TM_adjFem_Magic-&gt;arcanique</li>
+    <li>TM_adjFem_Magic-&gt;puissante</li>
+    <li>TM_adjFem_Magic-&gt;éthérée</li>
+    <li>TM_adjFem_Magic-&gt;interdite</li>
+    <li>TM_adjFem_Magic-&gt;complexe</li>
+    <li>TM_adjFem_Magic-&gt;ésotérique</li>
+    <li>TM_adjFem_Magic-&gt;divine</li>
+    <li>TM_adjFem_Magic-&gt;spectrale</li>
+    <li>TM_topicAdj_Magic(p=8)-&gt;[TM_topicMascPl_Magic] [TM_adjMascPl_Magic]</li>
+    <li>TM_topicMascPl_Magic-&gt;les arcanes</li>
+    <li>TM_topicMascPl_Magic-&gt;les enchantements</li>
+    <li>TM_topicMascPl_Magic-&gt;les élémentaires</li>
+    <li>TM_topicMascPl_Magic-&gt;les portails</li>
+    <li>TM_topicMascPl_Magic-&gt;les sceaux</li>
+    <li>TM_topicMascPl_Magic-&gt;les familiers</li>
+    <li>TM_topicMascPl_Magic-&gt;les maléfices</li>
+    <li>TM_topicMascPl_Magic-&gt;les charmes</li>
+    <li>TM_adjMascPl_Magic-&gt;anciens</li>
+    <li>TM_adjMascPl_Magic-&gt;magiques</li>
+    <li>TM_adjMascPl_Magic-&gt;inspirés</li>
+    <li>TM_adjMascPl_Magic-&gt;fervents</li>
+    <li>TM_adjMascPl_Magic-&gt;néfastes</li>
+    <li>TM_adjMascPl_Magic-&gt;chaotiques</li>
+    <li>TM_adjMascPl_Magic-&gt;mystérieux</li>
+    <li>TM_adjMascPl_Magic-&gt;énigmatiques</li>
+    <li>TM_adjMascPl_Magic-&gt;arcaniques</li>
+    <li>TM_adjMascPl_Magic-&gt;puissants</li>
+    <li>TM_adjMascPl_Magic-&gt;éthérés</li>
+    <li>TM_adjMascPl_Magic-&gt;interdits</li>
+    <li>TM_adjMascPl_Magic-&gt;complexes</li>
+    <li>TM_adjMascPl_Magic-&gt;ésotériques</li>
+    <li>TM_adjMascPl_Magic-&gt;divins</li>
+    <li>TM_adjMascPl_Magic-&gt;spectraux</li>
+    <li>TM_topicAdj_Magic(p=4)-&gt;[TM_topicFemPl_Magic] [TM_adjFemPl_Magic]</li>
+    <li>TM_topicFemPl_Magic-&gt;les ténèbres</li>
+    <li>TM_topicFemPl_Magic-&gt;les runes</li>
+    <li>TM_topicFemPl_Magic-&gt;les malédictions</li>
+    <li>TM_topicFemPl_Magic-&gt;les potions</li>
+    <li>TM_adjFemPl_Magic-&gt;anciennes</li>
+    <li>TM_adjFemPl_Magic-&gt;magiques</li>
+    <li>TM_adjFemPl_Magic-&gt;inspirées</li>
+    <li>TM_adjFemPl_Magic-&gt;ferventes</li>
+    <li>TM_adjFemPl_Magic-&gt;néfastes</li>
+    <li>TM_adjFemPl_Magic-&gt;chaotiques</li>
+    <li>TM_adjFemPl_Magic-&gt;mystérieuses</li>
+    <li>TM_adjFemPl_Magic-&gt;énigmatiques</li>
+    <li>TM_adjFemPl_Magic-&gt;arcaniques</li>
+    <li>TM_adjFemPl_Magic-&gt;puissantes</li>
+    <li>TM_adjFemPl_Magic-&gt;éthérées</li>
+    <li>TM_adjFemPl_Magic-&gt;interdites</li>
+    <li>TM_adjFemPl_Magic-&gt;complexes</li>
+    <li>TM_adjFemPl_Magic-&gt;ésotériques</li>
+    <li>TM_adjFemPl_Magic-&gt;divines</li>
+    <li>TM_adjFemPl_Magic-&gt;spectrales</li>
+    <li>TM_randTheme_Magic-&gt;la connaissance</li>
+    <li>TM_randTheme_Magic-&gt;la compréhension</li>
+    <li>TM_randTheme_Magic-&gt;la puissance</li>
+    <li>TM_randTheme_Magic-&gt;la transformation</li>
+    <li>TM_randTheme_Magic-&gt;le mystère</li>
+    <li>TM_randTheme_Magic-&gt;l'illumination</li>
+    <li>TM_randTheme_Magic-&gt;l'équilibre</li>
+    <li>TM_randTheme_Magic-&gt;la protection</li>
+    <li>TM_randTheme_Magic-&gt;la guérison</li>
+    <li>TM_randTheme_Magic-&gt;la sagesse</li>
+    <li>TM_randTheme_Magic-&gt;la découverte</li>
+    <li>TM_randTheme_Magic-&gt;la création</li>
+    <li>TM_randTheme_Magic-&gt;l'héritage</li>
+    <li>TM_randTheme_Magic-&gt;l'alchimie</li>
+    <li>TM_randTheme_Magic-&gt;le destin</li>
+    <li>TM_randTheme_Magic-&gt;l'harmonie</li>
+    <li>TM_randTheme_Magic-&gt;la nature</li>
+    <li>TM_randNoun_Might-&gt;Bataille</li>
+    <li>TM_randNoun_Might-&gt;Guerre</li>
+    <li>TM_randNoun_Might-&gt;Affrontement</li>
+    <li>TM_randNoun_Might-&gt;Lutte</li>
+    <li>TM_randNoun_Might-&gt;Conflit</li>
+    <li>TM_randNoun_Might-&gt;Conquête</li>
+    <li>TM_randNoun_Might-&gt;Victoire</li>
+    <li>TM_randNoun_Might-&gt;Triomphe</li>
+    <li>TM_randNoun_Might-&gt;Gloire</li>
+    <li>TM_randNoun_Might-&gt;Vaillance</li>
+    <li>TM_randNoun_Might-&gt;Héroïsme</li>
+    <li>TM_randNoun_Might-&gt;Arme</li>
+    <li>TM_randNoun_Might-&gt;Bouclier</li>
+    <li>TM_randNoun_Might-&gt;Armure</li>
+    <li>TM_randNoun_Might-&gt;Épée</li>
+    <li>TM_randNoun_Might-&gt;Hache</li>
+    <li>TM_randNoun_Might-&gt;Lance</li>
+    <li>TM_randNoun_Might-&gt;Arc</li>
+    <li>TM_randNoun_Might-&gt;Flèche</li>
+    <li>TM_randNoun_Might-&gt;Défi</li>
+    <li>TM_randNoun_Might-&gt;Combat</li>
+    <li>TM_randNoun_Might-&gt;Guerrier</li>
+    <li>TM_randNoun_Might-&gt;Gladiateur</li>
+    <li>TM_randNoun_Might-&gt;Mercenaire</li>
+    <li>TM_randNoun_Might-&gt;Chevalier</li>
+    <li>TM_randNoun_Might-&gt;Champion</li>
+    <li>TM_randNoun_Might-&gt;Soldat</li>
+    <li>TM_randNoun_Might-&gt;Combattant</li>
+    <li>TM_randNoun_Might-&gt;Samouraï</li>
+    <li>TM_randNoun_Might-&gt;Ninja</li>
+    <li>TM_randNoun_Might-&gt;Assassin</li>
+    <li>TM_randNoun_Might-&gt;Commando</li>
+    <li>TM_randNoun_Might-&gt;Berserker</li>
+    <li>TM_randNoun_Might-&gt;Paladin</li>
+    <li>subject_Might-&gt;la bataille</li>
+    <li>subject_Might-&gt;la guerre</li>
+    <li>subject_Might-&gt;le conflit</li>
+    <li>subject_Might-&gt;le combat</li>
+    <li>subject_Might-&gt;l'affrontement</li>
+    <li>subject_Might-&gt;la lutte</li>
+    <li>subject_Might-&gt;la conquête</li>
+    <li>subject_Might-&gt;la victoire</li>
+    <li>subject_Might-&gt;le triomphe</li>
+    <li>subject_Might-&gt;la gloire</li>
+    <li>subject_Might-&gt;la vaillance</li>
+    <li>subject_Might-&gt;l'héroïsme</li>
+    <li>subject_Might-&gt;l'armement</li>
+    <li>subject_Might-&gt;la tactique</li>
+    <li>subject_Might-&gt;la stratégie</li>
+    <li>subject_Might-&gt;la conduite de la guerre</li>
+    <li>subject_Might-&gt;l'escarmouche</li>
+    <li>subject_Might-&gt;l'assaut</li>
+    <li>subject_Might-&gt;la défense</li>
+    <li>subject_Might-&gt;les arts martiaux</li>
+    <li>subject_Might-&gt;le duel</li>
+    <li>subject_Might-&gt;le combat d'arène</li>
+    <li>subject_Might-&gt;l'armée</li>
+    <li>subject_Might-&gt;l'escrime</li>
+    <li>subject_Might-&gt;le tir à l'arc</li>
+    <li>subject_Might-&gt;la mêlée</li>
+    <li>subject_Might-&gt;le combat rapproché</li>
+    <li>subject_Might-&gt;le code du guerrier</li>
+    <li>subject_Might-&gt;le commandement</li>
+    <li>subject_Might-&gt;l'embuscade</li>
+    <li>subject_Might-&gt;le siège</li>
+    <li>subject_Might-&gt;la guérilla</li>
+    <li>subject_Might-&gt;la formation</li>
+    <li>subject_Might-&gt;le champ de bataille</li>
+    <li>subject_Might-&gt;l'esprit guerrier</li>
+    <li>TM_randTopic_Might-&gt;[subject_Might]</li>
+    <li>TM_ofTopic_Might-&gt;{replace: de [subject_Might]; "de le "-"du "}</li>
+    <li>TM_randAdjective_Might-&gt;légendaire</li>
+    <li>TM_randAdjective_Might-&gt;héroïque</li>
+    <li>TM_randAdjective_Might-&gt;intrépide</li>
+    <li>TM_randAdjective_Might-&gt;vaillant</li>
+    <li>TM_randAdjective_Might-&gt;habile</li>
+    <li>TM_randAdjective_Might-&gt;courageux</li>
+    <li>TM_randAdjective_Might-&gt;farouche</li>
+    <li>TM_randAdjective_Might-&gt;redoutable</li>
+    <li>TM_randAdjective_Might-&gt;puissant</li>
+    <li>TM_randAdjective_Might-&gt;rapide</li>
+    <li>TM_randAdjective_Might-&gt;agile</li>
+    <li>TM_randAdjective_Might-&gt;rusé</li>
+    <li>TM_randAdjective_Might-&gt;tenace</li>
+    <li>TM_randAdjective_Might-&gt;endurant</li>
+    <li>TM_randAdjective_Might-&gt;inébranlable</li>
+    <li>TM_randAdjective_Might-&gt;audacieux</li>
+    <li>TM_randAdjective_Might-&gt;âpre</li>
+    <li>TM_randAdjective_Might-&gt;hardi</li>
+    <li>TM_randAdjective_Might-&gt;inflexible</li>
+    <li>TM_randAdjective_Might-&gt;vigilant</li>
+    <li>TM_randAdjective_Might-&gt;irrésistible</li>
+    <li>TM_randAdjective_Might-&gt;acharné</li>
+    <li>TM_randAdjective_Might-&gt;impitoyable</li>
+    <li>TM_randAdjective_Might-&gt;de tacticien</li>
+    <li>TM_randAdjective_Might-&gt;de stratège</li>
+    <li>TM_randAdjective_Might-&gt;discipliné</li>
+    <li>TM_randAdjective_Might-&gt;honorable</li>
+    <li>TM_randAdjective_Might-&gt;sauvage</li>
+    <li>TM_randAdjective_Might-&gt;mortel</li>
+    <li>TM_randAdjective_Might-&gt;noble</li>
+    <li>TM_randAdjective_Might-&gt;implacable</li>
+    <li>TM_topicAdj_Might(p=16)-&gt;[TM_topicMasc_Might] [TM_adjMasc_Might]</li>
+    <li>TM_topicMasc_Might-&gt;le conflit</li>
+    <li>TM_topicMasc_Might-&gt;le combat</li>
+    <li>TM_topicMasc_Might-&gt;l'affrontement</li>
+    <li>TM_topicMasc_Might-&gt;le triomphe</li>
+    <li>TM_topicMasc_Might-&gt;l'héroïsme</li>
+    <li>TM_topicMasc_Might-&gt;l'armement</li>
+    <li>TM_topicMasc_Might-&gt;l'assaut</li>
+    <li>TM_topicMasc_Might-&gt;le duel</li>
+    <li>TM_topicMasc_Might-&gt;le combat d'arène</li>
+    <li>TM_topicMasc_Might-&gt;le tir à l'arc</li>
+    <li>TM_topicMasc_Might-&gt;le combat rapproché</li>
+    <li>TM_topicMasc_Might-&gt;le code du guerrier</li>
+    <li>TM_topicMasc_Might-&gt;le commandement</li>
+    <li>TM_topicMasc_Might-&gt;le siège</li>
+    <li>TM_topicMasc_Might-&gt;le champ de bataille</li>
+    <li>TM_topicMasc_Might-&gt;l'esprit guerrier</li>
+    <li>TM_adjMasc_Might-&gt;[TM_randAdjective_Might]</li>
+    <li>TM_topicAdj_Might(p=18)-&gt;[TM_topicFem_Might] [TM_adjFem_Might]</li>
+    <li>TM_topicFem_Might-&gt;la bataille</li>
+    <li>TM_topicFem_Might-&gt;la guerre</li>
+    <li>TM_topicFem_Might-&gt;la lutte</li>
+    <li>TM_topicFem_Might-&gt;la conquête</li>
+    <li>TM_topicFem_Might-&gt;la victoire</li>
+    <li>TM_topicFem_Might-&gt;la gloire</li>
+    <li>TM_topicFem_Might-&gt;la vaillance</li>
+    <li>TM_topicFem_Might-&gt;la tactique</li>
+    <li>TM_topicFem_Might-&gt;la stratégie</li>
+    <li>TM_topicFem_Might-&gt;la conduite de la guerre</li>
+    <li>TM_topicFem_Might-&gt;l'escarmouche</li>
+    <li>TM_topicFem_Might-&gt;la défense</li>
+    <li>TM_topicFem_Might-&gt;l'armée</li>
+    <li>TM_topicFem_Might-&gt;l'escrime</li>
+    <li>TM_topicFem_Might-&gt;la mêlée</li>
+    <li>TM_topicFem_Might-&gt;l'embuscade</li>
+    <li>TM_topicFem_Might-&gt;la guérilla</li>
+    <li>TM_topicFem_Might-&gt;la formation</li>
+    <li>TM_adjFem_Might-&gt;légendaire</li>
+    <li>TM_adjFem_Might-&gt;héroïque</li>
+    <li>TM_adjFem_Might-&gt;intrépide</li>
+    <li>TM_adjFem_Might-&gt;vaillante</li>
+    <li>TM_adjFem_Might-&gt;habile</li>
+    <li>TM_adjFem_Might-&gt;courageuse</li>
+    <li>TM_adjFem_Might-&gt;farouche</li>
+    <li>TM_adjFem_Might-&gt;redoutable</li>
+    <li>TM_adjFem_Might-&gt;puissante</li>
+    <li>TM_adjFem_Might-&gt;rapide</li>
+    <li>TM_adjFem_Might-&gt;agile</li>
+    <li>TM_adjFem_Might-&gt;rusée</li>
+    <li>TM_adjFem_Might-&gt;tenace</li>
+    <li>TM_adjFem_Might-&gt;endurante</li>
+    <li>TM_adjFem_Might-&gt;inébranlable</li>
+    <li>TM_adjFem_Might-&gt;audacieuse</li>
+    <li>TM_adjFem_Might-&gt;âpre</li>
+    <li>TM_adjFem_Might-&gt;hardie</li>
+    <li>TM_adjFem_Might-&gt;inflexible</li>
+    <li>TM_adjFem_Might-&gt;vigilante</li>
+    <li>TM_adjFem_Might-&gt;irrésistible</li>
+    <li>TM_adjFem_Might-&gt;acharnée</li>
+    <li>TM_adjFem_Might-&gt;impitoyable</li>
+    <li>TM_adjFem_Might-&gt;de tacticien</li>
+    <li>TM_adjFem_Might-&gt;de stratège</li>
+    <li>TM_adjFem_Might-&gt;disciplinée</li>
+    <li>TM_adjFem_Might-&gt;honorable</li>
+    <li>TM_adjFem_Might-&gt;sauvage</li>
+    <li>TM_adjFem_Might-&gt;mortelle</li>
+    <li>TM_adjFem_Might-&gt;noble</li>
+    <li>TM_adjFem_Might-&gt;implacable</li>
+    <li>TM_topicAdj_Might(p=1)-&gt;[TM_topicMascPl_Might] [TM_adjMascPl_Might]</li>
+    <li>TM_topicMascPl_Might-&gt;les arts martiaux</li>
+    <li>TM_adjMascPl_Might-&gt;légendaires</li>
+    <li>TM_adjMascPl_Might-&gt;héroïques</li>
+    <li>TM_adjMascPl_Might-&gt;intrépides</li>
+    <li>TM_adjMascPl_Might-&gt;vaillants</li>
+    <li>TM_adjMascPl_Might-&gt;habiles</li>
+    <li>TM_adjMascPl_Might-&gt;courageux</li>
+    <li>TM_adjMascPl_Might-&gt;farouches</li>
+    <li>TM_adjMascPl_Might-&gt;redoutables</li>
+    <li>TM_adjMascPl_Might-&gt;puissants</li>
+    <li>TM_adjMascPl_Might-&gt;rapides</li>
+    <li>TM_adjMascPl_Might-&gt;agiles</li>
+    <li>TM_adjMascPl_Might-&gt;rusés</li>
+    <li>TM_adjMascPl_Might-&gt;tenaces</li>
+    <li>TM_adjMascPl_Might-&gt;endurants</li>
+    <li>TM_adjMascPl_Might-&gt;inébranlables</li>
+    <li>TM_adjMascPl_Might-&gt;audacieux</li>
+    <li>TM_adjMascPl_Might-&gt;âpres</li>
+    <li>TM_adjMascPl_Might-&gt;hardis</li>
+    <li>TM_adjMascPl_Might-&gt;inflexibles</li>
+    <li>TM_adjMascPl_Might-&gt;vigilants</li>
+    <li>TM_adjMascPl_Might-&gt;irrésistibles</li>
+    <li>TM_adjMascPl_Might-&gt;acharnés</li>
+    <li>TM_adjMascPl_Might-&gt;impitoyables</li>
+    <li>TM_adjMascPl_Might-&gt;de tacticien</li>
+    <li>TM_adjMascPl_Might-&gt;de stratège</li>
+    <li>TM_adjMascPl_Might-&gt;disciplinés</li>
+    <li>TM_adjMascPl_Might-&gt;honorables</li>
+    <li>TM_adjMascPl_Might-&gt;sauvages</li>
+    <li>TM_adjMascPl_Might-&gt;mortels</li>
+    <li>TM_adjMascPl_Might-&gt;nobles</li>
+    <li>TM_adjMascPl_Might-&gt;implacables</li>
+    <li>TM_randTheme_Might-&gt;la victoire</li>
+    <li>TM_randTheme_Might-&gt;l'honneur</li>
+    <li>TM_randTheme_Might-&gt;la vaillance</li>
+    <li>TM_randTheme_Might-&gt;le courage</li>
+    <li>TM_randTheme_Might-&gt;la gloire</li>
+    <li>TM_randTheme_Might-&gt;la stratégie</li>
+    <li>TM_randTheme_Might-&gt;la tactique</li>
+    <li>TM_randTheme_Might-&gt;l'autorité</li>
+    <li>TM_randTheme_Might-&gt;la fraternité</li>
+    <li>TM_randTheme_Might-&gt;le sacrifice</li>
+    <li>TM_randTheme_Might-&gt;l'unité</li>
+    <li>TM_randTheme_Might-&gt;la bravoure</li>
+    <li>TM_randTheme_Might-&gt;la résistance</li>
+    <li>TM_randTheme_Might-&gt;le devoir</li>
+    <li>TM_randTheme_Might-&gt;la justice</li>
+    <li>TM_randTheme_Might-&gt;le respect</li>
+    <li>TM_randTheme_Might-&gt;la camaraderie</li>
+    <li>TM_randTheme_Might-&gt;la loyauté</li>
+    <li>TM_randTheme_Might-&gt;l'entraînement</li>
+    <li>TM_randTheme_Might-&gt;la préparation</li>
+    <li>TM_randTheme_Might-&gt;l'aptitude au combat</li>
+    <li>TM_randTheme_Might-&gt;la résolution des conflits</li>
+    <li>TM_randTheme_Might-&gt;l'endurance</li>
+    <li>TM_randTheme_Might-&gt;la maîtrise</li>
+    <li>TM_randTheme_Might-&gt;l'esprit guerrier</li>
+    <li>TM_randTheme_Might-&gt;le champ de bataille</li>
+    <li>TM_randTheme_Might-&gt;le commandement</li>
+    <li>TM_randTheme_Might-&gt;l'héritage</li>
+    <li>TM_randTheme_Might-&gt;les arts du combat</li>
+    <li>TM_randTheme_Might-&gt;la maîtrise des armes</li>
+    <li>TM_randTheme_Might-&gt;la survie</li>
+    <li>TM_randTheme_Might-&gt;le programme d'entraînement</li>
+    <li>TM_randTheme_Might-&gt;la discipline martiale</li>
+    <li>TM_randTheme_Might-&gt;la force</li>
+    <li>TM_randTheme_Might-&gt;la persévérance</li>
+    <li>TM_randTheme_Might-&gt;l'adresse</li>
+  </TM_Book_Pools.rulePack.rulesStrings>
+
+</LanguageData>
