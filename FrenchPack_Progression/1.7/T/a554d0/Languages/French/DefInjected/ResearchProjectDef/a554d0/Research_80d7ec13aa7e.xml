@@ -476,7 +476,7 @@
 
   <!-- EN: Manufacture a high-tech device that can be installed into a stomach or any compatible artificial stomach replacement. This implant model refines excess nutrients and typically indigestible biological material, repurposing it to produce extra blood using the host's cells. Once a sufficient amount has been produced, it can be packed into hemogen packs and ejected from the implant. The amount of hemogen produced depends on the amount of food consumed by its host. Sanguophages and other genetically modified humans that are incapable of naturally producing their own hemogen cannot make use of this implant. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_BM_SpacerHemomakerUtilityModule.description>Vous permet de fabriquer un appareil high-tech à installer dans l'estomac ou dans un estomac artificiel compatible. Ce modèle raffine l'excédent de nutriments et la matière biologique d'ordinaire indigeste pour produire, à partir des cellules de l'hôte, du sang supplémentaire. Une fois la quantité suffisante, il est conditionné en poches d'hémogène et éjecté de l'implant. La quantité d'hémogène produite dépend de ce que mange l'hôte. Les sanguophages et les autres humains génétiquement modifiés incapables de produire eux-mêmes leur hémogène ne peuvent pas utiliser cet implant.</Ferny_Bionics_BM_SpacerHemomakerUtilityModule.description>
+  <Ferny_Bionics_BM_SpacerHemomakerUtilityModule.description>Vous permet de fabriquer un appareil high-tech à installer dans l'estomac ou dans un estomac artificiel compatible. Ce modèle raffine l'excédent de nutriments et la matière biologique d'ordinaire indigeste pour produire, à partir des cellules de l'hôte, du sang supplémentaire. Une fois la quantité suffisante, il est conditionné en packs d'hémogène et éjecté de l'implant. La quantité d'hémogène produite dépend de ce que mange l'hôte. Les sanguophages et les autres humains génétiquement modifiés incapables de produire eux-mêmes leur hémogène ne peuvent pas utiliser cet implant.</Ferny_Bionics_BM_SpacerHemomakerUtilityModule.description>
 
   <!-- EN: high-explosive burst module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -526,7 +526,7 @@
   <!-- EN: knee spike module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 17) max=26 -->
-  <Ferny_Bionics_BM_SpacerKneeSpikeCombatModule.label>module de pointe de genou</Ferny_Bionics_BM_SpacerKneeSpikeCombatModule.label>
+  <Ferny_Bionics_BM_SpacerKneeSpikeCombatModule.label>module de pic de genou</Ferny_Bionics_BM_SpacerKneeSpikeCombatModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial leg replacement. The module is nearly identical to a standard knee spike implant in terms of functionality. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -850,11 +850,11 @@
   <!-- EN: psychite synthesizer module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 27) max=26 -->
-  <Ferny_Bionics_BM_SpacerPsychiteSynthesizerUtilityModule.label>module synthétiseur de psychite</Ferny_Bionics_BM_SpacerPsychiteSynthesizerUtilityModule.label>
+  <Ferny_Bionics_BM_SpacerPsychiteSynthesizerUtilityModule.label>module synthétiseur de psychoïde</Ferny_Bionics_BM_SpacerPsychiteSynthesizerUtilityModule.label>
 
   <!-- EN: Manufacture a high-tech device that can be installed into a liver or any compatible artificial liver replacement. The module is capable of synthesizing small doses of substances similar in composition to well-known psychite products and releasing them into the body. It’s able to suppress psychite cravings, but properly curing an addiction is not possible with an implant such as this one. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_BM_SpacerPsychiteSynthesizerUtilityModule.description>Vous permet de fabriquer un appareil high-tech à installer dans le foie ou dans un foie artificiel compatible. Le module synthétise de petites doses de substances proches des produits à base de psychite bien connus et les libère dans le corps. Il peut supprimer l'envie de psychite, mais un tel implant ne permet pas de guérir vraiment une addiction.</Ferny_Bionics_BM_SpacerPsychiteSynthesizerUtilityModule.description>
+  <Ferny_Bionics_BM_SpacerPsychiteSynthesizerUtilityModule.description>Vous permet de fabriquer un appareil high-tech à installer dans le foie ou dans un foie artificiel compatible. Le module synthétise de petites doses de substances proches des produits à base de psychoïde bien connus et les libère dans le corps. Il peut supprimer l'envie de psychoïde, mais un tel implant ne permet pas de guérir vraiment une addiction.</Ferny_Bionics_BM_SpacerPsychiteSynthesizerUtilityModule.description>
 
   <!-- EN: psywielder subpersona -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -935,7 +935,7 @@
 
   <!-- EN: Manufacture a high-tech device that can be installed into a heart or any compatible artificial heart replacement. The module is capable of reviving its host. The resurrection process begins shortly after death and might take a few hours or up to a few days depending on the state of the body, damage and decay caused by diseases or toxins slows down the process significantly, but causes no further complications. It needs to be loaded with a resurrector mech serum in order to work, a single serum can supply the implant with enough mechanites to perform two resurrections. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_BM_SpacerResurrectorSupportModule.description>Vous permet de fabriquer un appareil high-tech à installer dans le cœur ou dans un cœur artificiel compatible. Le module peut ranimer son hôte. La résurrection commence peu après la mort et peut prendre de quelques heures à quelques jours selon l'état du corps : les dégâts et la décomposition dus aux maladies ou aux toxines la ralentissent nettement, sans autre complication. Il doit être chargé d'un sérum mécanoïde de résurrection pour fonctionner ; un seul sérum fournit assez de mécanites pour deux résurrections.</Ferny_Bionics_BM_SpacerResurrectorSupportModule.description>
+  <Ferny_Bionics_BM_SpacerResurrectorSupportModule.description>Vous permet de fabriquer un appareil high-tech à installer dans le cœur ou dans un cœur artificiel compatible. Le module peut ranimer son hôte. La résurrection commence peu après la mort et peut prendre de quelques heures à quelques jours selon l'état du corps : les dégâts et la décomposition dus aux maladies ou aux toxines la ralentissent nettement, sans autre complication. Il doit être chargé d'un mech-sérum de résurrection pour fonctionner ; un seul sérum fournit assez de mécanites pour deux résurrections.</Ferny_Bionics_BM_SpacerResurrectorSupportModule.description>
 
   <!-- EN: scaria immunizer module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->

@@ -24,12 +24,12 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/PreceptDef[defName="GauranlenConnection_Strong"]//thoughtStageDescriptions/li[normalize-space(.)="Want anima nexus connection (min expectation: High)"]</xpath>
-    <value><li>Souhaite une connexion au nexus anima (attente minimale : haute)</li></value>
+    <value><li>Souhaite une connexion au nexus anima (attente minimale : élevée)</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/PreceptDef[defName="GauranlenConnection_Strong"]//thoughtStageDescriptions/li[normalize-space(.)="Want anima nexus connection (min expectation: Sky high)"]</xpath>
-    <value><li>Souhaite une connexion au nexus anima (attente minimale : très haute)</li></value>
+    <value><li>Souhaite une connexion au nexus anima (attente minimale : très élevée)</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>

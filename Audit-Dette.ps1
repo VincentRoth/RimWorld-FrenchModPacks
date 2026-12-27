@@ -178,7 +178,21 @@ $pairRules = @(
     @{ n = 'point defense : défense rapprochée'; en = '\bpoint[ -]defen[sc]e'; r = 'défenses? (?:\w+ )?ponctuelles?|défenses? de point\b' },
     @{ n = 'darklight : lumière sombre (torche et brasero : « tamisé »)'; en = '\bdarklight'; r = 'lumières? (?:tamisée|noire|obscure)s?' },
     @{ n = 'transport pod : capsule de transport'; en = '\btransport pods?\b'; r = '(?:modules?|nacelles?) de transport' },
-    @{ n = 'power armor : armure assistée'; en = '\bpower(?:ed)? armou?rs?\b'; r = 'armures? (?:motorisée|énergétique)s?' }
+    @{ n = 'power armor : armure assistée'; en = '\bpower(?:ed)? armou?rs?\b'; r = 'armures? (?:motorisée|énergétique)s?' },
+    # terms decided for the 4th PR to the official translation, applied to the pack on 27/12/2026
+    @{ n = 'deathrest : repos de la mort'; en = '\bdeath ?rest'; r = 'torpeurs?\b|repos mortel' },
+    @{ n = 'deathrest casket : cercueil médicalisé'; en = '\bdeath ?rest caskets?\b'; r = 'cercueils? de repos' },
+    @{ n = 'persona weapon : arme consciente'; en = '\bpersona weapons?\b|\bbladelink weapons?\b'; r = 'armes? intelligentes?' },
+    @{ n = 'sight sensor : capteur optique'; en = '\b(?:sight|visual) sensors?\b'; r = 'capteurs? (?:visuels?|de vis(?:ion|ée))' },
+    @{ n = 'hearing sensor : capteur sonore'; en = '\b(?:hearing|auditory|audio|sound) sensors?\b'; r = 'capteurs? auditifs?' },
+    @{ n = 'neural supercharge : suralimentation neuronale'; en = '\bneural supercharge\b'; r = 'surcharges? neuronales?' },
+    @{ n = 'flashstorm : tempête d''éclairs'; en = '\bflash ?storms?\b'; r = '\borages?\b' },
+    @{ n = 'inferno cannon : canon incendiaire'; en = '\binferno cannons?\b'; r = 'canons? inferno' },
+    @{ n = 'dropship : navette de largage'; en = '\bdropships?\b'; r = 'capsules? de largage'; not = '\bdrop pods?\b' },
+    @{ n = 'cargo pod : capsule de cargaison'; en = '\bcargo pods?\b'; r = 'capsules? de cargo\b' },
+    @{ n = 'mech drop beacon : balise de largage mécanoïde'; en = '\bmech drop beacons?\b'; r = 'balises? mécanoïdes?' },
+    @{ n = 'ancient stove : ancienne cuisinière'; en = '\bancient stoves?\b'; r = '\bpoêles?\b' },
+    @{ n = 'ancient (lieu, objet, mercenaire) : ancien, avant le nom'; en = '\bancient (?:mercenar|complex|vent|lamp|concrete|tank|crate|shel)'; r = '\bantiques?\b'; not = '\bancient dangers?\b' }
 )
 foreach ($pr in $pairRules) {
     $pr.enRx = [regex]::new($pr.en, 'IgnoreCase, Compiled'); $pr.frRx = [regex]::new($pr.r, 'IgnoreCase, Compiled')
@@ -402,6 +416,73 @@ $traitAdjOk = '^(?:tranquille|sale|illicite|porte-bonheur|granite|graphite|émé
 # article written before a symbol whose gender the rule cannot know ("du [weapon_type]"): symbol neither defined in the file nor gendered by its name
 $fixedArtRx = '(?<![\w''])(?:[Ll]e|[Ll]a|[Dd]u|[Aa]u|[Uu]ne?|[Cc]et?|[Cc]ette) \[(\w*(?:_label|_noun|_type|Label|LabelSingle|Name|_name|_kind))\]'
 
+# ---------- 27/12/2026: official terms inside sentences, changed numbers, lost paragraphs
+# The check "Officiel" above only compares short texts with the same English; a term quoted in a description (« growing
+# zone » written « zone de culture », « cargo pod ») went unseen. Terms: labels of 2 or 3 words of Officiel.csv, not in the
+# glossary (checked above). A term is reported only when the pack mostly follows the official wording (40 % of misses at
+# most, 3 uses or more): below that, the words have another sense or the wording depends on the text. The counts need the
+# whole pack: a full run writes them in Inventaire\Termes_officiels_phrases.csv, a run with -Only reads them there.
+Add-Type -TypeDefinition @'
+using System; using System.Collections.Generic; using System.Globalization; using System.Linq; using System.Text; using System.Text.RegularExpressions;
+public class OffHit { public string Term; public bool Ok; }
+public static class OffTerms {
+    static readonly Dictionary<string, List<string[]>> T = new Dictionary<string, List<string[]>>();
+    public static readonly Dictionary<string, string> French = new Dictionary<string, string>();
+    static readonly HashSet<string> Stop = new HashSet<string>("de du des la le les un une a au aux en et l d pour par sur dans".Split(' '));
+    static readonly Regex Word = new Regex("[A-Za-z][A-Za-z'-]*", RegexOptions.Compiled);
+    static readonly Regex Dig = new Regex(@"\d+(?:\.\d+)?", RegexOptions.Compiled);
+    static readonly Regex Imperial = new Regex(@"feet|foot|inch|mile|pound|\blbs?\b|\u00B0F|\bft\b|gallon|\d ?[ap]m\b|\d+(?:st|nd|rd|th)\b", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+    public static string Fold(string s) {
+        var b = new StringBuilder(); foreach (char c in s.ToLowerInvariant().Replace("\u0153", "oe").Normalize(NormalizationForm.FormD)) if (CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark) b.Append(c);
+        return b.ToString();
+    }
+    public static void Add(string en, string fr) {
+        var st = Regex.Split(Fold(fr), "[^a-z0-9]+").Where(w => w.Length > 2 && !Stop.Contains(w)).Select(w => w.Length >= 5 ? w.Substring(0, w.Length - 2) : w).ToArray();
+        if (st.Length == 0) return; List<string[]> l; if (!T.TryGetValue(en, out l)) { T[en] = l = new List<string[]>(); French[en] = fr; } l.Add(st);
+    }
+    public static int Count { get { return T.Count; } }
+    // terms of the English text; a term written with capitals inside a sentence, or kept in English, is a mod or proper name
+    public static List<OffHit> Find(string en, string fr) {
+        var r = new List<OffHit>(); var ms = Word.Matches(en); string folded = null; var seen = new HashSet<string>(); int covered = -1;
+        for (int i = 0; i < ms.Count; i++) for (int n = 3; n >= 2; n--) {
+            if (i + n > ms.Count || i + n - 1 <= covered) continue;
+            int a = ms[i].Index, z = ms[i + n - 1].Index + ms[i + n - 1].Length; string g = en.Substring(a, z - a).ToLowerInvariant(); List<string[]> l;
+            if (!T.TryGetValue(g, out l)) { if (!g.EndsWith("s")) continue; g = g.Substring(0, g.Length - 1); if (!T.TryGetValue(g, out l)) continue; }
+            covered = i + n - 1; if (!seen.Add(g)) continue;
+            if (a > 0 && char.IsUpper(en[a]) && char.IsUpper(en[ms[i + 1].Index]) && Regex.IsMatch(en.Substring(0, a), @"[a-z,] $")) continue;
+            if (folded == null) folded = Fold(fr); if (folded.Contains(g)) continue;
+            r.Add(new OffHit { Term = g, Ok = l.Any(st => st.All(w => folded.Contains(w))) });
+        }
+        return r;
+    }
+    static List<string> Nums(string s, bool french) {
+        s = Regex.Replace(s, @"\\u[0-9A-Fa-f]{4}|<[^>]*>|\{[^}]*\}|\[[^\]]*\]|\\n", " ");
+        s = Regex.Replace(s, @"(?<=\d)[\u00A0\u202F ](?=\d{3}(?!\d))", ""); if (!french) s = Regex.Replace(s, @"(?<=\d),(?=\d{3}(?!\d))", ""); s = Regex.Replace(s, @"(?<=\d),(?=\d)", ".");
+        s = Regex.Replace(s, @"(?<=\d)\s?k\b", "000", RegexOptions.IgnoreCase); s = Regex.Replace(s, @"(?<!\d)\.(?=\d)", "0.");
+        return Dig.Matches(s).Cast<Match>().Select(m => decimal.Parse(m.Value.Length > 20 ? "0" : m.Value, CultureInfo.InvariantCulture).ToString("0.######", CultureInfo.InvariantCulture)).ToList();
+    }
+    static string Digits(List<string> l) { return new string(string.Concat(l.Select(x => x.StartsWith("0.") ? x.Substring(2) : x)).Where(char.IsDigit).OrderBy(c => c).ToArray()); }
+    // a number of the English replaced by another one; same digits written otherwise (« .308 », « ADAR215 » / « ADAR 2-15 »): fine
+    public static string Numbers(string en, string fr) {
+        if (Imperial.IsMatch(en)) return null; var a = Nums(en, false); if (a.Count == 0) return null; var b = Nums(fr, true);
+        var lost = a.Except(b).ToArray(); var added = b.Except(a).ToArray();
+        if (lost.Length == 0 || added.Length == 0 || Digits(a) == Digits(b)) return null;
+        return string.Join(", ", lost) + "|" + string.Join(", ", added);
+    }
+    public static int Paragraphs(string s) { return Regex.Matches(Regex.Replace(s.Trim(), @"\r?\n", @"\n"), @"(?:\\n[\s\u00A0]*){2,}").Count; }   // a run of line breaks counts once
+}
+'@ -ReferencedAssemblies System.Core
+$offTypes = '^(?:ThingDef|HediffDef|StatDef|TerrainDef|ResearchProjectDef|NeedDef|IncidentDef|WorkTypeDef|SkillDef|TraitDef|GeneDef|PawnKindDef|DamageDef|GameConditionDef|MentalStateDef|RoomRoleDef|PawnCapacityDef|FactionDef|XenotypeDef)$'
+foreach ($o in (Import-Csv (Join-Path $root 'Officiel.csv') -Delimiter ';' -Encoding UTF8)) {
+    $e = $o.anglais.Trim().ToLowerInvariant()
+    if ($o.champ -notmatch 'label$' -or $o.type -notmatch $offTypes -or $e.Length -lt 8 -or $e -notmatch "^[a-z][a-z'-]*(?: [a-z][a-z'-]*){1,2}$" -or $glossary.ContainsKey($e) -or
+        $e -match '^(?:an?|the|no|not|is|in|on|of|to|from|by|with|at|very|be|can|has|was|will|for|as|and|this|it|all|any|too|more) |[ ](?:an?|the|of|to|in|for|and|is|by|with|from|on|at)$') { continue }
+    [OffTerms]::Add($e, $o.francais)
+    foreach ($gf in @($glossFr[$e])) { if ($gf) { [OffTerms]::Add($e, $gf) } }
+}
+$offTermFile = Join-Path $root 'Inventaire\Termes_officiels_phrases.csv'
+$offUse = @{}; $offMiss = New-Object System.Collections.Generic.List[object]
+
 # ---------- scan
 $mods = Get-ChildItem $OutRoot -Directory | Where-Object { Test-Path (Join-Path $_.FullName 'Languages\French') }
 $nMods = 0; $nEntries = 0; $nSkipped = 0
@@ -484,6 +565,19 @@ foreach ($md in $mods) {
             if ($en0 -and $en0 -notmatch '^\s*<li>|^\(clé ajoutée' -and $k -notmatch '\[\d+\]$') {
                 if ($v -match '(?:\\n|\s)$' -and $en0 -notmatch '(?:\\n|\s)$') { Add-Finding 'Texte coupé' 'finit par un retour à la ligne, pas l''anglais' $mod $type $rel $k $v }
                 elseif ($en0.Length -gt 80 -and $v.Length -lt 0.45 * $en0.Length) { Add-Finding 'Texte coupé' "$($v.Length) caractères pour $($en0.Length) en anglais" $mod $type $rel $k $v }
+            }
+            if ($en0 -and $en0 -notmatch '^\s*<li>|^\(clé ajoutée' -and $k -notmatch '\[\d+\]$|rulesStrings') {
+                # 27/12/2026: official term inside a sentence (reported after the scan), changed number, lost paragraph
+                $vd = [Net.WebUtility]::HtmlDecode($v)
+                foreach ($oh in [OffTerms]::Find($en0, $vd)) {
+                    if (-not $offUse.ContainsKey($oh.Term)) { $offUse[$oh.Term] = @(0, 0) }
+                    $offUse[$oh.Term][0]++
+                    if (-not $oh.Ok) { $offUse[$oh.Term][1]++; $offMiss.Add([pscustomobject]@{ t = $oh.Term; mod = $mod; type = $type; rel = $rel; k = $k; v = $v }) }
+                }
+                $nb = [OffTerms]::Numbers($en0, $vd)
+                if ($nb) { $nb = $nb.Split('|'); Add-Finding 'Nombre changé' ("anglais « $($nb[0]) », français « $($nb[1]) »") $mod $type $rel $k $v }
+                $pe = [OffTerms]::Paragraphs($en0); $pf = [OffTerms]::Paragraphs($vd)
+                if ($pe -gt $pf) { Add-Finding 'Paragraphes perdus' "$pf saut(s) de paragraphe pour $pe en anglais" $mod $type $rel $k $v }
             }
             # terms
             foreach ($tr in $termRules) {
@@ -738,6 +832,17 @@ foreach ($ck in $cons.Keys) {
         }
     }
 }
+
+# ---------- official terms inside sentences: counts of the whole pack, then the texts that depart from them
+if (-not $onlyList.Count) {
+    $offUse.Keys | Sort-Object | ForEach-Object { [pscustomobject]@{ anglais = $_; francais = [OffTerms]::French[$_]; emplois = $offUse[$_][0]; ecarts = $offUse[$_][1] } } |
+        Export-Csv $offTermFile -Delimiter ';' -Encoding UTF8 -NoTypeInformation
+}
+if (Test-Path $offTermFile) {
+    $offOk = @{}
+    foreach ($r in (Import-Csv $offTermFile -Delimiter ';' -Encoding UTF8)) { if ([int]$r.emplois -ge 3 -and [int]$r.ecarts -le 0.4 * [int]$r.emplois) { $offOk[$r.anglais] = $r } }
+    foreach ($o in $offMiss) { if ($offOk[$o.t]) { Add-Finding 'Officiel dans une phrase' ("« $($o.t) » → « $($offOk[$o.t].francais) »") $o.mod $o.type $o.rel $o.k $o.v } }
+} else { Write-Warning 'Inventaire\Termes_officiels_phrases.csv absent : lancer un relevé complet.' }
 
 # ---------- output
 $dir = Split-Path $Csv -Parent

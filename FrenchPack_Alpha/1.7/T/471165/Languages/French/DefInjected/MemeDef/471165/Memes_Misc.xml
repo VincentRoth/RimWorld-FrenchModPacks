@@ -72,7 +72,7 @@
     <li>lessonReinforcement(tag=meme_Artist) -&gt;L'art n'est pas ce que l'on voit, mais ce que l'on donne à voir aux autres.</li>
     <li>archistBasis(tag=meme_Artist)    -&gt;Les archotechs sont pure créativité. Des esprits immaculés à la capacité d'imagination infinie.</li>
     <li>archistFact(tag=meme_Artist)     -&gt;Rien n'est plus méprisable aux yeux des archotechs qu'une personne qui ne crée rien de nouveau.</li>
-    <li>archistProphecy(tag=meme_Artist) -&gt;[inTheEnd], seuls ceux qui auront embrassé leur part créative seront prêts à transcender.</li>
+    <li>archistProphecy(tag=meme_Artist) -&gt;[inTheEnd], seuls ceux qui auront embrassé leur part créative seront prêts à accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_Artist)    -&gt;L'esprit de la créativité est l'un des plus puissants, car il régit tout ce qui touche à l'imagination humaine.</li>
     <li>animistFact(tag=meme_Artist)     -&gt;L'acte de créer est sacré pour les esprits.</li>
     <li>animistProphecy(tag=meme_Artist) -&gt;[itIsSaid] seuls ceux qui auront embrassé leur part créative seront prêts à communier avec les esprits.</li>
@@ -170,7 +170,7 @@
     <li>lessonReinforcement(tag=meme_Madness) -&gt;La nature n'a d'autre choix que de déchaîner l'enfer sur l'ennuyeuse absence de cubes. Sachez que c'est de votre fait !</li>
     <li>archistBasis(tag=meme_Madness)    -&gt;Tout le savoir de l'animal-mot humain est insignifiant quand on compare son monde-mot fictif aux archotechs.</li>
     <li>archistFact(tag=meme_Madness)     -&gt;Nous les avons appelés, quelle honte. Ils étaient trop petits pour comprendre que le concave n'est qu'un état d'esprit. La physique en mouvement. Comme une cigogne.</li>
-    <li>archistProphecy(tag=meme_Madness) -&gt;[inTheEnd], il ne restera rien, mais ceux qui auront ouvert leur esprit pitoyable à la réalité des mathématiques à 6 dimensions pourront transcender.</li>
+    <li>archistProphecy(tag=meme_Madness) -&gt;[inTheEnd], il ne restera rien, mais ceux qui auront ouvert leur esprit pitoyable à la réalité des mathématiques à 6 dimensions pourront accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_Madness)    -&gt;Les esprits n'existent pas ; ces ennuyeux salauds d'universitaires qui prêchent l'existence des esprits devraient être cloués sur une croix, parce que les esprits nous aiment. Ce sont les meilleurs.</li>
     <li>animistFact(tag=meme_Madness)     -&gt;La foi N'EST PAS le savoir, mais l'ennui de ne pas mesurer. Les esprits le comprennent bien. Vous ne pouvez pas saisir la vraie vérité.</li>
     <li>animistProphecy(tag=meme_Madness) -&gt;[itIsSaid] seuls ceux qui admettent que les contraires NE SONT PAS des entités seront prêts à communier avec les esprits. Peut-être !</li>
@@ -269,7 +269,7 @@
     <li>lessonReinforcement(tag=meme_Sadist) -&gt;Tous les principes moraux universels sont de vaines chimères.</li>
     <li>archistBasis(tag=meme_Sadist)    -&gt;Les archotechs comprennent que la douleur n'est qu'un moyen. La torture est simplement la voie parfaite pour libérer une âme de son enveloppe mortelle.</li>
     <li>archistFact(tag=meme_Sadist)     -&gt;Pour atteindre leur état suprême d'esprits parfaits, les archotechs ont dû infliger des douleurs exquises à tous ceux qui se dressaient sur leur chemin.</li>
-    <li>archistProphecy(tag=meme_Sadist) -&gt;[inTheEnd], seuls ceux qui auront laissé leurs ennemis mutilés et brisés pourront transcender.</li>
+    <li>archistProphecy(tag=meme_Sadist) -&gt;[inTheEnd], seuls ceux qui auront laissé leurs ennemis mutilés et brisés pourront accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_Sadist)    -&gt;Les esprits comprennent que la douleur n'est qu'un moyen. La torture est simplement la voie parfaite pour libérer une âme de son enveloppe mortelle.</li>
     <li>animistFact(tag=meme_Sadist)     -&gt;Pour atteindre leur état suprême d'esprits purs, les esprits ont dû infliger des douleurs exquises à tous ceux qui se dressaient sur leur chemin.</li>
     <li>animistProphecy(tag=meme_Sadist) -&gt;[itIsSaid] seuls ceux qui auront laissé leurs ennemis mutilés et brisés seront prêts à communier avec les esprits.</li>
@@ -389,7 +389,7 @@
     <li>episode(uses=1,tag=meme_BiologicalDefilers)  -&gt;Suivant les enseignements de [deity0_name], nous avons ratissé la galaxie à la recherche d'abominations génétiques et réduit leur nombre.</li>
     <li>intro(tag=meme_BiologicalDefilers)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent un gigantesque abattoir, où d'innombrables abominations génétiques furent sacrifiées pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_BiologicalDefilers)        -&gt;Un [foeLeader] égaré, éprouvant une compassion tordue pour ces animaux grotesques, tenta d'aller contre la volonté de [deity0_name] et de libérer ceux qui devaient être éliminés.</li>
-    <li>founderJoin(tag=meme_BiologicalDefilers)     -&gt;[founderName], sommité de la science, montra les données brutes à le [foeLeader] et le convainquit que l'humanité abîmait la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
+    <li>founderJoin(tag=meme_BiologicalDefilers)     -&gt;[founderName], sommité de la science, montra les données brutes {replace: à le [foeLeader]; "à le a"-"à l'a"; "à le hy"-"à l'hy"; "à le "-"au "} et le convainquit que l'humanité abîmait la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
     <li>victory(tag=meme_BiologicalDefilers)         -&gt;Le [foeLeader] finit par croire fermement aux avertissements de [deity0_name].</li>
     <li>setup(tag=meme_BiologicalDefilers)           -&gt;[founderName] était biologiste sur un monde avancé. [founder_pronoun] contempla la ménagerie grotesque de créatures et de plantes génétiquement modifiées créées par l'humanité, et éprouva un profond dégoût. L'humanité était allée trop loin.</li>
     <li>story(uses=1,tag=meme_BiologicalDefilers)    -&gt;[founderName] nous apprit que jouer à Dieu est obscène, et que l'humanité abîme la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
@@ -572,7 +572,7 @@
     <li>episode(uses=1,tag=meme_BiologicalReconstructors)  -&gt;Suivant les enseignements de [deity0_name], nous avons ratissé la galaxie à la recherche de ces merveilles génétiques, en recensant leurs multiples formes.</li>
     <li>intro(tag=meme_BiologicalReconstructors)           -&gt;Sur [place_name], [place_summary], les [memberNamePlural] bâtirent un gigantesque zoo, où d'innombrables merveilles génétiques furent analysées pour la gloire de [deity0_name].</li>
     <li>conflict(tag=meme_BiologicalReconstructors)        -&gt;Un [foeLeader] égaré, éprouvant une compassion tordue pour ces animaux, tenta d'aller contre la volonté de [deity0_name] et de libérer ceux qu'on étudiait dans les installations.</li>
-    <li>founderJoin(tag=meme_BiologicalReconstructors)     -&gt;[founderName], sommité de la science, montra les données brutes à le [foeLeader] et le convainquit que l'humanité accomplit l'œuvre de [deity0_name] en étudiant et en recensant toutes ces créatures merveilleuses.</li>
+    <li>founderJoin(tag=meme_BiologicalReconstructors)     -&gt;[founderName], sommité de la science, montra les données brutes {replace: à le [foeLeader]; "à le a"-"à l'a"; "à le hy"-"à l'hy"; "à le "-"au "} et le convainquit que l'humanité accomplit l'œuvre de [deity0_name] en étudiant et en recensant toutes ces créatures merveilleuses.</li>
     <li>victory(tag=meme_BiologicalReconstructors)         -&gt;Le [foeLeader] finit par croire fermement aux avertissements de [deity0_name].</li>
     <li>setup(tag=meme_BiologicalReconstructors)           -&gt;[founderName] était biologiste sur un monde avancé. [founder_pronoun] contempla l'incroyable variété de créatures et de plantes génétiquement modifiées créées par l'humanité, et éprouva une profonde admiration. L'humanité s'était surpassée.</li>
     <li>story(uses=1,tag=meme_BiologicalReconstructors)    -&gt;[founderName] nous apprit que le génie génétique avait été la clé de l'expansion humaine, et que l'humanité refait la galaxie entière en paradis, à l'imitation de la Vieille Terre.</li>
@@ -1388,7 +1388,7 @@
     <li>intro(tag=meme_Deforestation)           -&gt;Quand les grands défricheurs arrivèrent sur [place_name], [place_summary], ils levèrent leurs haches vers les cieux et abattirent les arbres immenses en louant [deity0_name], [deity0_type].</li>
     <li>conflict(tag=meme_Deforestation)        -&gt;Un [foeLeader] zélé bâtit une forteresse au cœur de la forêt, mais les [memberNamePlural] mirent le feu aux bois et chassèrent l'ennemi de son bastion de feuillage.</li>
     <li>founderJoin(tag=meme_Deforestation)     -&gt;On dit que [founderName], prophète, dégagea la première grande clairière de [place_name], proclamant le début d'une ère nouvelle, libérée de l'ombre des arbres.</li>
-    <li>victory(tag=meme_Deforestation)         -&gt;[founderName] tendit une embuscade à le [foeLeader] au siège du pouvoir ([place_powerCenter]) et laissa son corps pendu au dernier arbre, sinistre avertissement à tous ceux qui voudraient replanter.</li>
+    <li>victory(tag=meme_Deforestation)         -&gt;[founderName] tendit une embuscade {replace: à le [foeLeader]; "à le a"-"à l'a"; "à le hy"-"à l'hy"; "à le "-"au "} au siège du pouvoir ([place_powerCenter]) et laissa son corps pendu au dernier arbre, sinistre avertissement à tous ceux qui voudraient replanter.</li>
     <li>setup(tag=meme_Deforestation)           -&gt;Dans un monde envahi par les forêts, [founderName] vit la lumière du ciel ouvert et commença la croisade contre la tyrannie des arbres.</li>
     <li>story(uses=1,tag=meme_Deforestation)    -&gt;[founderName] mena les fatigués et les opprimés vers les clairières, où ils se libérèrent de l'étreinte étouffante des bois.</li>
     <li>lessonIntro(tag=meme_Deforestation)         -&gt;Cela peut vous sembler étrange, mais j'ai compris cette vérité en regardant tomber le dernier arbre. Car en son absence,</li>
@@ -1577,7 +1577,7 @@
     <li>intro(tag=meme_Cowboys)           -&gt;Quand les premiers cow-boys arrivèrent sur [place_name], [place_summary], ils sellèrent leurs chevaux, prirent au lasso les bêtes sauvages et louèrent [deity0_name], [deity0_type], pour ces terres infinies.</li>
     <li>conflict(tag=meme_Cowboys)        -&gt;Un [foeLeader] rival s'empara des meilleurs pâturages, mais les [memberNamePlural] partirent au combat à cheval et reprirent les champs pour leurs troupeaux.</li>
     <li>founderJoin(tag=meme_Cowboys)     -&gt;On dit que [founderName], figure des pionniers, dompta le premier troupeau sauvage de [place_name], posant les bases d'un nouveau mode de vie en harmonie avec les grands espaces.</li>
-    <li>victory(tag=meme_Cowboys)         -&gt;[founderName] tendit une embuscade à le [foeLeader] au siège du pouvoir ([place_powerCenter]), s'empara de son bétail et chassa les ennemis hors de la frontière.</li>
+    <li>victory(tag=meme_Cowboys)         -&gt;[founderName] tendit une embuscade {replace: à le [foeLeader]; "à le a"-"à l'a"; "à le hy"-"à l'hy"; "à le "-"au "} au siège du pouvoir ([place_powerCenter]), s'empara de son bétail et chassa les ennemis hors de la frontière.</li>
     <li>setup(tag=meme_Cowboys)           -&gt;Dans une terre de chaos et de bêtes sauvages, [founderName] imagina l'ordre par la force du ranch et de la selle.</li>
     <li>story(uses=1,tag=meme_Cowboys)    -&gt;[founderName] rassembla les errants et les affamés et leur apprit à monter, à manier le lasso et à élever le bétail, forgeant une nouvelle société fière dans les grands espaces.</li>
     <li>lessonIntro(tag=meme_Cowboys)         -&gt;Cela peut vous sembler simple, mais j'ai compris cette vérité en regardant le troupeau traverser les plaines. Car dans leur calme,</li>

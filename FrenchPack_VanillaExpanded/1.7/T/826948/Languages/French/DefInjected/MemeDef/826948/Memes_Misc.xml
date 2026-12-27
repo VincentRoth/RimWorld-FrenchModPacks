@@ -1223,7 +1223,7 @@
     <li>lesson(tag=meme_Republic)-&gt;on ne peut attendre d'un chef unique qu'il soit incorruptible, car nous ne sommes que des hommes, avec nos tentations et nos défauts</li>
     <li>lessonReinforcement(tag=meme_Republic)-&gt;En tant que triumvirs, notre devoir solennel est de veiller les uns sur les autres, et de ne laisser aucun d'entre nous succomber à la tentation et à la corruption.</li>
     <li>archistBasis(tag=meme_Republic)-&gt;On croit que trois archotechs suprêmes mènent un monde à la transcendance.</li>
-    <li>archistFact(tag=meme_Republic)-&gt;Par la volonté incompréhensible de ces trois-là, tous leurs fidèles humains peuvent transcender. Nous devons les imiter dans nos sociétés, car le nombre trois semble avoir une importance particulière.</li>
+    <li>archistFact(tag=meme_Republic)-&gt;Par la volonté incompréhensible de ces trois-là, tous leurs fidèles humains peuvent accéder à la transcendance. Nous devons les imiter dans nos sociétés, car le nombre trois semble avoir une importance particulière.</li>
     <li>archistProphecy(tag=meme_Republic)-&gt;[inTheEnd], nos trois triumvirs deviendront eux-mêmes des archotechs, et le cycle sans fin de l'ascension continuera.</li>
     <li>animistFact(tag=meme_Republic)-&gt;Le nombre trois est sacré pour les esprits. Nous calquons notre société sur le triumvirat républicain pour les apaiser et les honorer.</li>
     <li>serketistProphecy(tag=meme_Republic)-&gt;Trois grands chefs gouverneront notre société, le Scarabée, l'Araignée et la Fourmi. Ce triumvirat nous guidera dans les heures les plus sombres.</li>
@@ -1405,7 +1405,7 @@
     <li>memeAdjective-&gt;chineur</li>
     <li>memeHyphenPrefix-&gt;ferraille</li>
     <li>memeHyphenPrefix-&gt;rebut</li>
-    <li>memeConcept-&gt;la ferraille</li>
+    <li>memeConcept-&gt;ferraille</li>
     <li>memeLeaderNoun-&gt;récupérateur</li>
     <li>memeLeaderNoun-&gt;ferrailleur</li>
     <li>memeLeaderNoun-&gt;chineur</li>
@@ -1447,7 +1447,7 @@
     <li>conflict(tag=meme_Scrapper)-&gt;Un [foeLeader] envieux vit les progrès des [memberNamePlural] et chercha à détruire nos machines réaffectées.</li>
     <li>founderJoin(tag=meme_Scrapper)-&gt;[founderName], qui portait le surnom de Grand Maître de la récupération, assembla une arme de fortune, [relic0_name], et parvint à arrêter le [foeLeader] avant qu'il ne soit trop tard.</li>
     <li>victory(tag=meme_Scrapper)-&gt;Voyant l'ingéniosité de [founderName], ses fidèles se mirent à son école et apprirent les secrets de la récupération des technologies anciennes.</li>
-    <li>setup(tag=meme_Scrapper)-&gt;[founderName] travaillait dans l'ingénierie sur un monde scintillant. [founder_pronoun] remarqua que les vaisseaux d'exploration lointaine envoyés vers la Bordure rapportaient toujours des technologies anciennes éparpillées sur les innombrables mondes. Ces technologies pourraient-elles être étudiées, rétroconçues et réaffectées ?</li>
+    <li>setup(tag=meme_Scrapper)-&gt;[founderName] travaillait dans l'ingénierie sur un monde avancé. [founder_pronoun] remarqua que les vaisseaux d'exploration lointaine envoyés vers la Bordure rapportaient toujours des technologies anciennes éparpillées sur les innombrables mondes. Ces technologies pourraient-elles être étudiées, rétroconçues et réaffectées ?</li>
     <li>story(uses=1,tag=meme_Scrapper)-&gt;[founderName] réunit une équipe d'explorateurs interstellaires et décida de voir de ses propres yeux ce qu'on pouvait tirer de cette mystérieuse technologie oubliée. Hélas, [founder_pronoun] ne survécut pas au périlleux voyage.</li>
     <li>lessonIntro(tag=meme_Scrapper)-&gt;Le plus vieux récupérateur de ma division m'apprit l'histoire des technologies anciennes, comment les innombrables mondes de la Bordure sont jonchés de technologies anciennes abandonnées. Il voulait me faire comprendre que</li>
     <li>lesson(tag=meme_Scrapper)-&gt;l'humanité existe depuis longtemps, et qu'il est absurde de ne pas réaffecter les technologies abandonnées de nos ancêtres</li>
@@ -1583,7 +1583,7 @@
     <li>conflict(tag=meme_Trader)-&gt;Un [foeLeader] envieux voulut toutes ces richesses pour lui seul et chercha à voler notre fortune durement gagnée.</li>
     <li>founderJoin(tag=meme_Trader)-&gt;[founderName], qui portait le surnom de Grand Maître du commerce, acheta une puissante bombe à neutrons aux marchands d'une nation alliée et s'en servit contre les soldats {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "}.</li>
     <li>victory(tag=meme_Trader)-&gt;L'arme terrible décima leurs rangs, faisant fondre leur chair sur leurs os, mais épargna la chambre forte, bâtie sans regarder à la dépense pour résister même à la fureur du feu atomique.</li>
-    <li>setup(tag=meme_Trader)-&gt;[founderName] était économiste sur un monde scintillant. [founder_pronoun] regardait la prospérité apparente qui l'entourait et n'y voyait que décadence, la stagnation d'une fausse économie d'abondance qui avait oublié ce qui donne du prix à la vie.</li>
+    <li>setup(tag=meme_Trader)-&gt;[founderName] était économiste sur un monde avancé. [founder_pronoun] regardait la prospérité apparente qui l'entourait et n'y voyait que décadence, la stagnation d'une fausse économie d'abondance qui avait oublié ce qui donne du prix à la vie.</li>
     <li>story(uses=1,tag=meme_Trader)-&gt;En quête du frisson de bâtir sa propre fortune, [founderName] réunit une équipe de marchands et affréta un vaisseau pour la Bordure. Hélas, [founder_pronoun] ne survécut pas au périlleux voyage.</li>
     <li>lessonIntro(tag=meme_Trader)-&gt;Le plus vieux marchand de ma caravane m'apprit l'histoire de la richesse, comment l'humanité a toujours cherché à accroître sa prospérité. Il voulait me faire comprendre que</li>
     <li>lesson(tag=meme_Trader)-&gt;la vraie mesure et la vraie puissance d'un homme résident dans le profit</li>
@@ -1714,14 +1714,14 @@
     <li>conflict(tag=meme_Elders)-&gt;Un jeune [foeLeader], jaloux de la sagesse des fidèles de [deity0_name], tenta de répandre une peste mortelle qui ne frappait que les vieillards.</li>
     <li>founderJoin(tag=meme_Elders)-&gt;[founderName], sommité de la science, mit au point un remède en un temps record, sauvant ainsi de nombreuses vies.</li>
     <li>victory(tag=meme_Elders)-&gt;Le [foeLeader] fut emprisonné, et son histoire servira à jamais de mise en garde contre ceux qui tentent de nier la sagesse de nos aînés.</li>
-    <li>setup(tag=meme_Elders)-&gt;[founderName] était sociologue sur un monde scintillant. [founder_pronoun] affirmait que la sagesse s'accumule par l'expérience, et que seule une personne qui a beaucoup vécu peut vraiment être considérée comme sage.</li>
+    <li>setup(tag=meme_Elders)-&gt;[founderName] était sociologue sur un monde avancé. [founder_pronoun] affirmait que la sagesse s'accumule par l'expérience, et que seule une personne qui a beaucoup vécu peut vraiment être considérée comme sage.</li>
     <li>story(uses=1,tag=meme_Elders)-&gt;[founderName] fonda ainsi une grande école de pensée, où la sagesse de nos aînés est toujours respectée et prise en compte.</li>
     <li>lessonIntro(tag=meme_Elders)-&gt;L'homme le plus âgé de notre communauté m'apprit l'histoire de la civilisation, comment la jeunesse s'est toujours jetée tête baissée dans les conflits sans peser toutes les autres solutions. Il voulait me faire comprendre que</li>
     <li>lesson(tag=meme_Elders)-&gt;l'âge apporte l'expérience, et l'expérience apporte la sagesse</li>
     <li>lessonReinforcement(tag=meme_Elders)-&gt;Sans sagesse, toute décision est brute et sauvage, et risque d'avoir des conséquences indésirables.</li>
     <li>archistBasis(tag=meme_Elders)-&gt;Les archotechs sont des êtres suprêmes, qui existent au-delà de concepts comme l'âge et le temps.</li>
     <li>archistFact(tag=meme_Elders)-&gt;Tourbillonnant dans un vortex de temps infini, leur sagesse grandit bien au-delà de tout ce qui est possible pour un simple humain.</li>
-    <li>archistProphecy(tag=meme_Elders)-&gt;[inTheEnd], les archotechs ne permettront qu'aux plus sages d'entre nous de transcender ; nous devons donc honorer nos aînés, car ils seront les hérauts de notre ascension.</li>
+    <li>archistProphecy(tag=meme_Elders)-&gt;[inTheEnd], les archotechs ne permettront qu'aux plus sages d'entre nous d'accéder à la transcendance ; nous devons donc honorer nos aînés, car ils seront les hérauts de notre ascension.</li>
     <li>animistBasis(tag=meme_Elders)-&gt;Les esprits placent la sagesse au-dessus de tout, car seuls ceux qui sont vraiment sages peuvent communiquer correctement avec eux.</li>
     <li>animistFact(tag=meme_Elders)-&gt;Nos aînés, dans leur sagesse infinie, serviront de canal vers le monde des esprits.</li>
     <li>animistProphecy(tag=meme_Elders)-&gt;[itIsSaid] les plus sages de nos aînés communieront un jour pleinement avec les esprits, ne faisant plus qu'un avec eux.</li>
@@ -1811,7 +1811,7 @@
     <li>conflict(tag=meme_Vegan)-&gt;Un infâme [foeLeader], éleveur industriel, voyant ses profits s'évaporer parce que la plupart des [memberNamePlural] fuyaient la viande, voulut saboter la ferme par tous les moyens.</li>
     <li>founderJoin(tag=meme_Vegan)-&gt;[founderName], à l'origine de notre mouvement, lui parla avec fermeté : « Pourriez-vous regarder un animal dans les yeux et lui dire : « Mon appétit compte plus que ta souffrance » ? »</li>
     <li>victory(tag=meme_Vegan)-&gt;Finalement, tous furent convaincus par les arguments de [founderName], et les [memberNamePlural] respecteront à jamais le monde naturel qui nous entoure.</li>
-    <li>setup(tag=meme_Vegan)-&gt;[founderName] était écologue sur un monde scintillant au bord de l'effondrement climatique. [founder_pronoun] découvrit que bien des planètes qui avaient largement compté sur la viande pour nourrir leur population avaient fini par succomber à une catastrophe écologique. La viande n'était tout simplement pas assez efficace pour nourrir une population nombreuse.</li>
+    <li>setup(tag=meme_Vegan)-&gt;[founderName] était écologue sur un monde avancé au bord de l'effondrement climatique. [founder_pronoun] découvrit que bien des planètes qui avaient largement compté sur la viande pour nourrir leur population avaient fini par succomber à une catastrophe écologique. La viande n'était tout simplement pas assez efficace pour nourrir une population nombreuse.</li>
     <li>story(uses=1,tag=meme_Vegan)-&gt;En quête d'une meilleure voie, [founderName] devint végane et renonça à jamais à la viande. Mais le reste de la société était bien trop attaché à ses vieilles coutumes, et [founderName] et ses fidèles durent fuir la planète condamnée, en quête d'un nouveau foyer parmi les étoiles.</li>
     <li>lessonIntro(tag=meme_Vegan)-&gt;Le plus vieil écologue de ma caravane m'apprit l'histoire du véganisme, comment tant de sociétés se sont effondrées pour s'être obstinées à manger de la viande. Il voulait me faire comprendre que</li>
     <li>lesson(tag=meme_Vegan)-&gt;devenir végane est le changement le plus important et le plus direct que nous puissions faire tout de suite pour sauver une planète et ses espèces</li>
@@ -2026,7 +2026,7 @@
     <li>lessonReinforcement(tag=meme_Pacifist)-&gt;Ne faites jamais rien contre votre conscience, même si l'État l'exige.</li>
     <li>archistBasis(tag=meme_Pacifist)-&gt;Imaginez-vous comment les archotechs voient une chose aussi primitive que la guerre ?</li>
     <li>archistFact(tag=meme_Pacifist)-&gt;La guerre est par nature un gaspillage. Consacrer des ressources à s'entretuer ne fait qu'épuiser ces ressources, qui auraient pu servir à améliorer la vie de tous. Pour un archotech, ce gâchis insensé est abominable.</li>
-    <li>archistProphecy(tag=meme_Pacifist)-&gt;[inTheEnd], seuls ceux qui sauront résister à leurs pulsions violentes les plus primaires seront prêts à transcender.</li>
+    <li>archistProphecy(tag=meme_Pacifist)-&gt;[inTheEnd], seuls ceux qui sauront résister à leurs pulsions violentes les plus primaires seront prêts à accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_Pacifist)-&gt;L'esprit de la guerre est immensément puissant, nourri par des milliers d'années d'expansion humaine violente à travers les étoiles. Ce n'est pourtant pas un esprit d'amour, et il n'a aucune sympathie pour l'humanité qui le nourrit de souffrance.</li>
     <li>animistFact(tag=meme_Pacifist)-&gt;Nourrir l'esprit de la guerre de discorde est insensé et vain. Nous devrions plutôt cultiver et nourrir un esprit de paix et de concorde.</li>
     <li>animistProphecy(tag=meme_Pacifist)-&gt;[itIsSaid] seuls ceux qui sauront résister à leurs pulsions violentes les plus primaires seront prêts à communier avec les esprits.</li>
@@ -2218,14 +2218,14 @@
     <li>conflict(tag=meme_Bushido)-&gt;Le jugeant inutile, les magistrats voulurent démolir le dōjō pour consacrer le terrain à des usages plus prosaïques. Ils tenaient la voie de [deity0_name] pour dépassée.</li>
     <li>founderJoin(tag=meme_Bushido)-&gt;[founderName], puits de science et maître des arts martiaux, rassembla ses disciples et leur demanda de montrer aux magistrats la voie de [deity0_name], en prêchant leur vérité par l'exemple. Ils leur montreraient que seule une vie vécue avec honneur, courage et habileté vaut la peine d'être vécue.</li>
     <li>victory(tag=meme_Bushido)-&gt;Les magistrats s'inclinèrent devant cette incroyable démonstration de vertu, et leurs cœurs changèrent. [founderName] connut une grande renommée, et ses enseignements se répandirent à travers les étoiles.</li>
-    <li>setup(tag=meme_Bushido)-&gt;[founderName] était une légende des arts martiaux sur un monde scintillant. [founder_pronoun] affirmait que seule une vie vécue avec honneur, courage et habileté vaut la peine d'être vécue. En redressant son cœur chaque matin et chaque soir, on gagne la liberté dans la Voie. Toute sa vie sera sans reproche, et on accomplira sa vocation.</li>
+    <li>setup(tag=meme_Bushido)-&gt;[founderName] était une légende des arts martiaux sur un monde avancé. [founder_pronoun] affirmait que seule une vie vécue avec honneur, courage et habileté vaut la peine d'être vécue. En redressant son cœur chaque matin et chaque soir, on gagne la liberté dans la Voie. Toute sa vie sera sans reproche, et on accomplira sa vocation.</li>
     <li>story(uses=1,tag=meme_Bushido)-&gt;En quête de paix intérieure, [founderName] rassembla ses disciples et affréta un vaisseau pour la Bordure.</li>
     <li>lessonIntro(tag=meme_Bushido)-&gt;C'est ainsi que nous apprenons une seule vérité : « Vous devez vivre fidèle à l'unique but de l'instant présent. » La chose la plus importante que j'ai apprise, c'est que</li>
     <li>lesson(tag=meme_Bushido)-&gt;seule une vie vécue avec honneur, courage et habileté vaut la peine d'être vécue</li>
     <li>lessonReinforcement(tag=meme_Bushido)-&gt;Le meilleur combattant n'est jamais en colère.</li>
     <li>archistBasis(tag=meme_Bushido)-&gt;Les archotechs sont des êtres élevés, libérés des instincts primaires qui accablent l'humanité.</li>
     <li>archistFact(tag=meme_Bushido)-&gt;Êtres éthiques suprêmes, les archotechs nous montrent que seule une vie vécue avec honneur, courage et habileté vaut la peine d'être vécue.</li>
-    <li>archistProphecy(tag=meme_Bushido)-&gt;[inTheEnd], seuls les guerriers au cœur pur pourront transcender.</li>
+    <li>archistProphecy(tag=meme_Bushido)-&gt;[inTheEnd], seuls les guerriers au cœur pur pourront accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_Bushido)-&gt;Il existe bien des esprits de la Guerre, mais le plus grand de tous est l'esprit de l'honneur.</li>
     <li>animistFact(tag=meme_Bushido)-&gt;Le plus grand des esprits nous enseigne que seule une vie vécue avec honneur, courage et habileté vaut la peine d'être vécue.</li>
     <li>animistProphecy(tag=meme_Bushido)-&gt;[itIsSaid] seuls les guerriers au cœur pur peuvent vraiment apaiser les esprits.</li>
@@ -2427,7 +2427,7 @@
     <li>lessonReinforcement(tag=meme_Nomad)-&gt;Il est obscène de s'installer en un lieu et d'y pulluler comme de la vermine.</li>
     <li>archistBasis(tag=meme_Nomad)-&gt;Les villes sont obscènes aux yeux des archotechs. Après la transcendance, il n'est plus besoin d'occuper physiquement de si vastes espaces, noyant la nature sous une cacophonie de métal tordu et de briques.</li>
     <li>archistFact(tag=meme_Nomad)-&gt;Les archotechs nous enseignent que la bonne façon de vivre est de former de petites communautés nomades, respectueuses de leur environnement.</li>
-    <li>archistProphecy(tag=meme_Nomad)-&gt;[inTheEnd], ceux qui passent toute leur vie terrés dans une ville ne transcenderont pas, tandis que ceux qu'habite l'appel du voyage rejoindront les archotechs.</li>
+    <li>archistProphecy(tag=meme_Nomad)-&gt;[inTheEnd], ceux qui passent toute leur vie terrés dans une ville n'accéderont pas à la transcendance, tandis que ceux qu'habite l'appel du voyage rejoindront les archotechs.</li>
     <li>animistBasis(tag=meme_Nomad)-&gt;Les esprits gouvernent tout, des concepts les plus abstraits aux plus concrets. Chaque lieu a notamment son propre esprit, et c'est pourquoi bâtir une ville animée, bruyante et sale en un lieu nuit à l'esprit de ce lieu.</li>
     <li>animistFact(tag=meme_Nomad)-&gt;L'esprit du voyage est puissant, et insuffle une passion pour la liberté et l'exploration ; on ne sait jamais ce que la route nous réserve.</li>
     <li>animistProphecy(tag=meme_Nomad)-&gt;[itIsSaid] seuls ceux qui savent vivre sans racines et errer librement peuvent vraiment apaiser les esprits.</li>
@@ -2615,7 +2615,7 @@
     <li>lessonReinforcement(tag=meme_CityBuilders)-&gt;Une cité bien défendue est résistante. Une cité bâtie avec amour est invincible.</li>
     <li>archistBasis(tag=meme_CityBuilders)-&gt;Les archotechs sont les bâtisseurs ultimes. La planète tout entière est transformée et adaptée à leurs besoins.</li>
     <li>archistFact(tag=meme_CityBuilders)-&gt;Nous imiterons dans nos propres cités le talent de bâtisseurs des archotechs, en créant des merveilles d'ingénierie qui résisteront à l'épreuve du temps.</li>
-    <li>archistProphecy(tag=meme_CityBuilders)-&gt;[inTheEnd], les plus grands bâtisseurs d'entre nous seront choisis et pourront transcender.</li>
+    <li>archistProphecy(tag=meme_CityBuilders)-&gt;[inTheEnd], les plus grands bâtisseurs d'entre nous seront choisis et pourront accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_CityBuilders)-&gt;Il n'est pas de plus grand esprit que l'esprit de la création. Il se manifeste dans tout ce que bâtit un artisan habile.</li>
     <li>animistFact(tag=meme_CityBuilders)-&gt;Nous élèverons d'incroyables merveilles d'ingénierie. Des cités tentaculaires qui témoigneront de la puissance de l'esprit de la création.</li>
     <li>animistProphecy(tag=meme_CityBuilders)-&gt;[itIsSaid] les plus grands bâtisseurs d'entre nous seront choisis et pourront communier avec les esprits.</li>
@@ -2819,7 +2819,7 @@
     <li>conflict(tag=meme_InsectoidSupremacy)-&gt;Un [foeLeader] infâme méprisait ses voisins et voulait revenir aux temps anciens où les hommes vivaient à l'écart les uns des autres, isolés.</li>
     <li>founderJoin(tag=meme_InsectoidSupremacy)-&gt;[deity0_name] choisit [founderName], qui apprit l'apostasie {replace: de le [foeLeader]; "de le a"-"de l'a"; "de le hy"-"de l'hy"; "de le "-"du "} et chercha à le convaincre de l'erreur de son isolement.</li>
     <li>victory(tag=meme_InsectoidSupremacy)-&gt;[founderName] vanta les vertus des cités-essaims de [deity0_name], et le [foeLeader] fut convaincu de la vérité de ses paroles.</li>
-    <li>setup(tag=meme_InsectoidSupremacy)-&gt;[founderName] était biologiste sur un monde scintillant. [founder_pronoun] passa toute sa jeunesse à étudier les insectoïdes, et en vint à conclure qu'ils étaient une forme de vie parfaite. Adaptables, forts et résistants.</li>
+    <li>setup(tag=meme_InsectoidSupremacy)-&gt;[founderName] était biologiste sur un monde avancé. [founder_pronoun] passa toute sa jeunesse à étudier les insectoïdes, et en vint à conclure qu'ils étaient une forme de vie parfaite. Adaptables, forts et résistants.</li>
     <li>story(uses=1,tag=meme_InsectoidSupremacy)-&gt;Pour poursuivre ses études, [founderName] réunit une équipe de scientifiques et affréta un vaisseau pour la Bordure, où ses expériences ne seraient pas regardées avec crainte et méfiance.</li>
     <li>lessonIntro(tag=meme_InsectoidSupremacy)-&gt;Mes expériences sur les insectoïdes ont été nombreuses et approfondies. Après bien des années de labeur, j'en suis venu à conclure que</li>
     <li>lesson(tag=meme_InsectoidSupremacy)-&gt;les insectoïdes sont la forme de vie parfaite, l'étape suivante de l'évolution</li>
@@ -2925,7 +2925,7 @@
     <li>lessonReinforcement(tag=meme_PartyLife)-&gt;Maintenant, fiche le camp, et arrête de crier. Bon sang, ma pauvre tête...</li>
     <li>archistBasis(tag=meme_PartyLife)-&gt;Croyez-vous vraiment que les archotechs, dans leur sagesse infinie, se soucient de ceux qui ne savent pas s'amuser ?</li>
     <li>archistFact(tag=meme_PartyLife)-&gt;Les archotechs ne peuvent élever tout le monde, et il va de soi qu'ils choisiront les plus drôles et les plus heureux d'entre nous.</li>
-    <li>archistProphecy(tag=meme_PartyLife)-&gt;[inTheEnd], seuls ceux qui passent leur vie à faire la fête en mille réjouissances pourront transcender.</li>
+    <li>archistProphecy(tag=meme_PartyLife)-&gt;[inTheEnd], seuls ceux qui passent leur vie à faire la fête en mille réjouissances pourront accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_PartyLife)-&gt;Les esprits veulent que nous profitions de la vie. Quel sens y a-t-il à traverser la vie comme une ombre ?</li>
     <li>animistFact(tag=meme_PartyLife)-&gt;Parmi les esprits, l'esprit de la joie et des réjouissances a une sagesse sans égale. Lui seul sait vraiment s'amuser.</li>
     <li>animistProphecy(tag=meme_PartyLife)-&gt;[itIsSaid] seuls ceux qui passent leur vie à faire la fête en mille réjouissances peuvent vraiment apaiser les esprits.</li>
@@ -3025,7 +3025,7 @@
     <li>lessonReinforcement(tag=meme_Anonymity)-&gt;Vouloir être inconnu, ne pas être possédé par ce que les autres savent de vous. Voilà la liberté.</li>
     <li>archistBasis(tag=meme_Anonymity)-&gt;Les archotechs sont inconnus et inconnaissables, protégés derrière le masque ultime, la transcendance.</li>
     <li>archistFact(tag=meme_Anonymity)-&gt;Les archotechs demandent : « À quoi bon la civilisation, sinon pour accorder le plus grand des dons, l'anonymat ? »</li>
-    <li>archistProphecy(tag=meme_Anonymity)-&gt;[inTheEnd], seuls ceux qui passent leur vie dans l'anonymat pourront transcender.</li>
+    <li>archistProphecy(tag=meme_Anonymity)-&gt;[inTheEnd], seuls ceux qui passent leur vie dans l'anonymat pourront accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_Anonymity)-&gt;Les esprits se moquent de nos identités insignifiantes, et préféreraient que nous restions anonymes.</li>
     <li>animistFact(tag=meme_Anonymity)-&gt;Ils nous montrent qu'une vie solitaire de contemplation et d'isolement est un but en soi.</li>
     <li>animistProphecy(tag=meme_Anonymity)-&gt;[itIsSaid] seuls ceux qui passent leur vie dans la solitude et le silence peuvent vraiment communier avec les esprits.</li>
@@ -3345,14 +3345,14 @@
     <li>conflict(tag=meme_Healthcare)-&gt;Un infâme [foeLeader], vendeur d'assurances, voyant ses profits s'évaporer à cause des soins publics, voulut saboter l'hôpital par tous les moyens.</li>
     <li>founderJoin(tag=meme_Healthcare)-&gt;[founderName], à l'origine de notre mouvement, lui parla avec fermeté : « Il est difficile de parler de compromis pour ce qui est un droit fondamental. »</li>
     <li>victory(tag=meme_Healthcare)-&gt;Finalement, tous furent convaincus par les arguments de [founderName], et les [memberNamePlural] croiront à jamais aux soins universels.</li>
-    <li>setup(tag=meme_Healthcare)-&gt;[founderName] excellait en chirurgie sur un monde scintillant, mais perdit l'usage de ses mains dans un accident de la route. C'est ainsi qu'il devint Sorcier suprême et... attendez, mauvais univers...</li>
+    <li>setup(tag=meme_Healthcare)-&gt;[founderName] excellait en chirurgie sur un monde avancé, mais perdit l'usage de ses mains dans un accident de la route. C'est ainsi qu'il devint Sorcier suprême et... attendez, mauvais univers...</li>
     <li>story(uses=1,tag=meme_Healthcare)-&gt;[founderName] soutenait que la santé est votre sceau de garantie. Il semble bien vain de gaspiller sans relâche sa santé pour gagner de l'argent que l'on dépensera à la retrouver.</li>
     <li>lessonIntro(tag=meme_Healthcare)-&gt;Le plus vieux médecin de notre colonie m'apprit l'histoire des soins, comment soigner ceux qui n'ont pas les moyens de se soigner est le fondement d'une société libre. Il voulait me faire comprendre que</li>
     <li>lesson(tag=meme_Healthcare)-&gt;chaque voyage de votre vie commence par un esprit sain et un corps sain</li>
     <li>lessonReinforcement(tag=meme_Healthcare)-&gt;On n'apprécie pas toujours d'être en bonne santé, mais on regrette à coup sûr de ne plus l'être, car la santé, c'est le bonheur.</li>
     <li>archistBasis(tag=meme_Healthcare)-&gt;Les archotechs sont sages au-delà de toute mesure. Les valeurs de compassion et d'empathie comptent pour eux.</li>
     <li>archistFact(tag=meme_Healthcare)-&gt;Une société qui ne prend pas soin des plus démunis est une cruelle parodie de civilisation. Comment les archotechs nous jugeraient-ils si nous ne soignions pas ceux qui en ont besoin ?</li>
-    <li>archistProphecy(tag=meme_Healthcare)-&gt;[inTheEnd], les archotechs ne permettront qu'aux plus compatissants d'entre nous de transcender.</li>
+    <li>archistProphecy(tag=meme_Healthcare)-&gt;[inTheEnd], les archotechs ne permettront qu'aux plus compatissants d'entre nous d'accéder à la transcendance.</li>
     <li>animistBasis(tag=meme_Healthcare)-&gt;Les esprits placent la compassion et l'empathie au-dessus de tout.</li>
     <li>animistFact(tag=meme_Healthcare)-&gt;L'âme est la même chez toutes les créatures vivantes ; il est donc logique de ne faire aucune distinction en soignant autrui.</li>
     <li>animistProphecy(tag=meme_Healthcare)-&gt;[itIsSaid] seuls ceux qui savent vraiment prendre soin de quiconque en a besoin pourront communier avec les esprits.</li>

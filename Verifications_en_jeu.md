@@ -43,6 +43,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Noms des tonneaux de Brewery (contrôles du 02-03/12).
 - [x] [JPT] Open The Windows : noms des fenêtres (« baie vitrée ») et boutons « Ouvrir ou fermer », « Lumière », « Air », « Aération automatique » ; état « Fermée », « , mais aérée. » collé après « Fermée » (inclus le 09/12).
 - [x] Images traduites (09/12) : panneaux muraux de VFE Props and Decor (petit et grand marquage, ex. « ARMURERIE », « CAFÉTÉRIA », « QUAI », lisibilité des mots tassés comme « CLIMATISATION ») ; enseigne de bibliothèque en ruine d'Alpha Books (6 variantes au hasard, aucune ne doit rester en anglais : si une variante anglaise apparaît encore, le jeu mélange les dossiers de `Graphic_Random`).
+- [ ] VFE Props and Decor et VIE Memes, objets anciens : « ancienne cuisinière », « ancienne navette de largage », « ancienne balise de largage mécanoïde », « ancien établi de brassage » (libellés entiers dans le menu Architecte) ; onglet Santé d'un mécanoïde moddé : « capteur sonore gauche » (termes de la 4e PR, 27/12).
 
 ## 4. Établis et recettes
 

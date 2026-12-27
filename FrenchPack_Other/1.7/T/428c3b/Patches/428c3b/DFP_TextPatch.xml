@@ -19,12 +19,12 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_Microsized"]//customEffectDescriptions/li[normalize-space(.)="Body size affects HP, melee damage, diet, mining speed, ranged dodge chance and self-production genes."]</xpath>
-    <value><li>La taille du corps influe sur les PV, les dégâts de mêlée, le régime alimentaire, la vitesse d'extraction, les chances d'esquive à distance et les gènes d'autoproduction.</li></value>
+    <value><li>La taille du corps influe sur les PV, les dégâts de mêlée, le régime alimentaire, la vitesse de minage, les chances d'esquive à distance et les gènes d'autoproduction.</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_Colossal"]//customEffectDescriptions/li[normalize-space(.)="Body size affects HP, melee damage, diet, mining speed, ranged dodge chance and self-production genes."]</xpath>
-    <value><li>La taille du corps influe sur les PV, les dégâts de mêlée, le régime alimentaire, la vitesse d'extraction, les chances d'esquive à distance et les gènes d'autoproduction.</li></value>
+    <value><li>La taille du corps influe sur les PV, les dégâts de mêlée, le régime alimentaire, la vitesse de minage, les chances d'esquive à distance et les gènes d'autoproduction.</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>

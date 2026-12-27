@@ -1,6 +1,6 @@
 # Descriptions d'idéologies : corrections proposées (24/12/2026)
 
-Statut : **validé par l’utilisateur le 24/12/2026**. Corrections dans le mod `FrenchOfficialFixes` ; PR préparée, pas envoyée (`PR\RimWorld-fr_ideologies`).
+Statut : **validé par l’utilisateur le 24/12/2026**. Corrections dans le mod `FrenchOfficialFixes` ; envoyé le 27/12/2026 ([PR 632](https://github.com/Ludeon/RimWorld-fr/pull/632), et huit lignes dans la 629).
 
 ## Principe
 
