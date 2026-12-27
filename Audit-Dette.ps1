@@ -14,6 +14,9 @@
         message des navettes au masculin, tiret long ;
       - Majuscules des libellés (label en majuscule, hors types affichés tels quels, Conventions §2) ;
       - Descriptions de recherche à l'infinitif, jobString au nom (« Fabrication de… ») ;
+      - Descriptions de recherche commençant par « Permet de » (26/12/2026 ; officiel : « Vous permet de ») ;
+      - Terme face à l'anglais (26/12/2026) : tournure écartée quand l'anglais a le terme (table $pairRules : sun lamp,
+        ideo, mental break, darklight, point defense…), au pluriel et au féminin aussi, textes longs et Keyed compris ;
       - Article des opérations (08/12/2026) : recette « installer / retirer » à l'article défini
         (officiel : « Installe un bras bionique. », « Retire une glande d'armure. ») ;
       - Accord au genre du colon : participe après un symbole de colon, sans {X_gender ? ...} ;
@@ -142,6 +145,46 @@ $termRules = @(
     @{ n = 'psyconcentration (officiel : concentration psychique)'; r = '(?i)psyconcentration' },
     @{ n = 'tiret long'; r = '—' }
 )
+
+# Terms checked against the English (26/12/2026, sampling of the last seven families): en = English term, r = French
+# wording rejected when the English has it (plural and feminine included, unlike the glossary remarks), not = English
+# that makes the wording right, skip = def types left out. Applies to texts of any length, Keyed included.
+$pairRules = @(
+    @{ n = 'searchlight : projecteur de surveillance'; en = '\bsearch ?lights?\b'; r = 'projecteurs? de recherche' },
+    @{ n = 'neural interface : interface neuronale'; en = '\bneural interfaces?\b'; r = 'interfaces? neurales?' },
+    @{ n = '(incoming) : (en approche)'; en = '\(incoming\)'; r = '\((?:arrivée|entrante?)\)' },
+    @{ n = 'sun lamp : lampe horticole'; en = '\bsun ?lamps?\b'; r = 'lampes? solaires?' },
+    @{ n = 'the Rim : « la Bordure » (féminin)'; en = '\brims?\b'; r = '(?-i:\b(?:le|du|au) Rim\b)' },
+    @{ n = 'rimworld : monde périphérique (« la Bordure » pour the Rim)'; en = '\brim ?worlds?\b'; r = 'mondes? de la Bordure' },
+    @{ n = 'world tile : case du monde'; en = '\bworld (?:map )?tiles?\b|\btiles? away\b'; r = '\btuiles?\b' },
+    @{ n = 'landmark : point de repère'; en = '\blandmarks?\b'; r = '\bsites?\b'; not = '\bsites?\b' },
+    @{ n = 'quadrum : saison'; en = '\bquadrums?\b'; r = '\b(?:quadrums?|quadrimestres?|trimestres?|cadrans?)\b' },
+    @{ n = 'cooldown : temps de recharge'; en = '\bcooldowns?\b'; r = 'temps de récupération|délais? (?:de récupération|d''attente)' },
+    @{ n = 'ideo : idéoligion'; en = '\bideos?\b'; r = '\bidéologies?\b'; not = '\bideolog(?:y|ies)\b' },
+    @{ n = 'psycaster : psycho-sensible'; en = '\bpsycasters?\b'; r = '\bpsychistes?\b|\bpsychomancien' },
+    @{ n = 'machining table : établi d''assemblage'; en = '\bmachining (?:table|bench)'; r = '(?:établis?|tables?) (?:d''usinage|de mécanique)' },
+    @{ n = 'tailor bench : établi de tissage'; en = '\btailor(?:ing)? (?:bench|table)'; r = '(?:établis?|tables?) de (?:couture|tailleur\b(?! de pierre))' },
+    @{ n = 'recreation need : besoin de loisirs'; en = '\b(?:recreation|joy)\b'; r = 'besoins? de (?:plaisir|divertissement|joie)\b' },
+    @{ n = 'toxic fallout : pluie toxique (l''événement du jeu)'; en = '\btoxic fallouts?\b'; r = 'retombées? toxiques?' },
+    @{ n = 'gear tab : onglet Matériel'; en = '\bgear tab\b'; r = 'onglet\W{0,4}équipement' },
+    @{ n = 'storyteller : narrateur'; en = '\bstorytellers?\b'; r = '\bconteu(?:r|se)s?\b'; skip = 'BackstoryDef' },
+    @{ n = 'dark archotechnology : archotechnologie sombre'; en = '\bdark archotech'; r = 'archotech(?:nologie)?s? (?:noir|obscur|ténébreu)' },
+    @{ n = 'goodwill : relations'; en = '\bgoodwill\b'; r = 'bonne volonté|bienveillance'; not = '\b(?:sign|gesture|act|token) of goodwill\b' },
+    @{ n = 'stagger : vacillement'; en = '\bstagger'; r = '\bétourdi'; not = '\bstun' },
+    @{ n = 'helixien : hélixien'; en = '\bhelixien'; r = '(?-i:\bhelixien)' },
+    @{ n = 'cerebrex : cérébrex'; en = '\bcerebrex'; r = '\bcerebrex' },
+    @{ n = 'charge lance : lance-charges (masculin)'; en = '\bcharge lances?\b'; r = '\b(?:la|une|cette|sa) lance-charges|lances? à charges?' },
+    @{ n = 'mental break : crise de nerfs'; en = '\bmental (?:breaks?|states?)\b'; r = 'crises? mentales?|effondrements? menta|\ben dépression' },
+    @{ n = 'point defense : défense rapprochée'; en = '\bpoint[ -]defen[sc]e'; r = 'défenses? (?:\w+ )?ponctuelles?|défenses? de point\b' },
+    @{ n = 'darklight : lumière sombre (torche et brasero : « tamisé »)'; en = '\bdarklight'; r = 'lumières? (?:tamisée|noire|obscure)s?' },
+    @{ n = 'transport pod : capsule de transport'; en = '\btransport pods?\b'; r = '(?:modules?|nacelles?) de transport' },
+    @{ n = 'power armor : armure assistée'; en = '\bpower(?:ed)? armou?rs?\b'; r = 'armures? (?:motorisée|énergétique)s?' }
+)
+foreach ($pr in $pairRules) {
+    $pr.enRx = [regex]::new($pr.en, 'IgnoreCase, Compiled'); $pr.frRx = [regex]::new($pr.r, 'IgnoreCase, Compiled')
+    if ($pr.not) { $pr.notRx = [regex]::new($pr.not, 'IgnoreCase, Compiled') }
+}
+$pairAnyRx = [regex]::new((($pairRules | ForEach-Object { '(?:' + $_.r + ')' }) -join '|'), 'IgnoreCase, Compiled')   # quick filter
 
 $enRx = [regex]::new('<!-- EN: (.*?) -->(?:\s*<!--(?:(?!-->)[\s\S])*-->)*\s*<([A-Za-z0-9_.\-]+)>', 'Compiled')
 
@@ -507,6 +550,13 @@ foreach ($md in $mods) {
                 if ($en -match '(?i)\bideoligions?\b' -and $v -match '(?i)\bidéologies?\b' -and $en -notmatch '(?i)\bideolog(?:y|ies)\b') {
                     Add-Finding 'Termes' 'ideoligion : idéoligion (officiel)' $mod $type $rel $k $v
                 }
+                # terms checked against the English ($pairRules); no-break spaces read as spaces
+                $vs = $v.Replace([char]0x00A0, ' ')
+                if ($pairAnyRx.IsMatch($vs)) { foreach ($pr in $pairRules) {
+                    if ($pr.frRx.IsMatch($vs) -and $pr.enRx.IsMatch($en) -and -not ($pr.notRx -and $pr.notRx.IsMatch($en)) -and -not ($pr.skip -and $pr.skip -eq $type)) {
+                        Add-Finding 'Terme face à l''anglais' ($pr.n + ', pas « ' + $pr.frRx.Match($vs).Value + ' »') $mod $type $rel $k $v
+                    }
+                } }
                 # validated glossary terms: the English term is in the text, its French term is not
                 # gendered forms differ (« brebis », « bélier », « grande dame de guerre »)
                 if ($glossRx -and $k -notmatch 'labelFemale|labelMale|leaderTitleFemale') {
@@ -545,6 +595,7 @@ foreach ($md in $mods) {
                 $v -cnotmatch '^(?:Vous|Permet|Hiver|Fer|Laser|Cuir|Air|Super|Lumière|Poudre|Bière|Pierre|Matière|Guerre|Cuivre|Verre|Ancre|Sabre|Fibre|Titre|Plâtre|Arbre|Cadre)\b') {
                 Add-Finding 'Descriptions de recherche' 'infinitif en tête (officiel : « Vous permet de… »)' $mod $type $rel $k $v
             }
+            if ($type -eq 'ResearchProjectDef' -and $field -eq 'description' -and $v -cmatch '^Permet\b') { Add-Finding 'Descriptions de recherche' '« Permet de » en tête (officiel : « Vous permet de… »)' $mod $type $rel $k $v }
             if ($type -eq 'RecipeDef' -and $field -eq 'jobString' -and $v -match '^\S+(?:tion|age|ment) d') { Add-Finding 'jobString' 'nom (officiel : 3e personne « Fabrique… »)' $mod $type $rel $k $v }
             # install / remove operations: indefinite article, as in the official majority (08/12/2026)
             if ($type -eq 'RecipeDef' -and $field -match '^(?:label|description|jobString)$' -and $v -cmatch '^(?:[Ii]nstaller?|[Rr]etirer?) (?:le|la|les|l'')(?:\s|(?<=l'')\S)') {

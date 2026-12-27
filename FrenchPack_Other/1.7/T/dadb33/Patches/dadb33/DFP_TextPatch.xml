@@ -19,7 +19,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Immortal Power Conduits (Discontinued)"]/label</xpath>
-    <value><label>Conduits électriques immortels (abandonné)</label></value>
+    <value><label>Câbles électriques immortels (abandonné)</label></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
@@ -659,12 +659,12 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Helixien Gas Tanks"]/label</xpath>
-    <value><label>Cuves de gaz helixien</label></value>
+    <value><label>Cuves de gaz hélixien</label></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the amount of helixien gas that can be stored within the tanks. The vanilla capacity is 3000."]/text</xpath>
-    <value><text>Saisissez une valeur pour ajuster la quantité de gaz helixien stockable dans les cuves. La capacité de base est de 3000.</text></value>
+    <value><text>Saisissez une valeur pour ajuster la quantité de gaz hélixien stockable dans les cuves. La capacité de base est de 3000.</text></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
@@ -724,7 +724,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Adds a hidden hediff that can be applied in the Scenario Settings. This hediff is a Shambler Infection that does not progress and cannot be cured. This allows the pawn to immediately return as a shambler in the event of their death even if they weren't previously infected by a shambler."]/text</xpath>
-    <value><text>Ajoute une affection cachée qui peut être appliquée dans les paramètres du scénario. Cette affection est une infection de zombie qui ne progresse pas et ne peut pas être guérie. Le colon revient ainsi immédiatement en zombie à sa mort, même s'il n'avait pas été infecté par un zombie auparavant.</text></value>
+    <value><text>Ajoute un état de santé caché qui peut être appliquée dans les paramètres du scénario. Cet état est une infection de zombie qui ne progresse pas et ne peut pas être guérie. Le colon revient ainsi immédiatement en zombie à sa mort, même s'il n'avait pas été infecté par un zombie auparavant.</text></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>

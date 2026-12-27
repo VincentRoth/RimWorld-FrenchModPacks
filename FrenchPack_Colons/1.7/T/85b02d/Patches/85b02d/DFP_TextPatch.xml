@@ -4,6 +4,6 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/GeneDef[defName="VRE_Libido_VeryHigh"]//customEffectDescriptions/li[normalize-space(.)="Significantly increases the chance of lovin'."]</xpath>
-    <value><li>Augmente nettement les chances de tomber amoureux.</li></value>
+    <value><li>Augmente nettement les chances de faire l'amour.</li></value>
   </Operation>
 </Patch>

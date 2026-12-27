@@ -63,7 +63,7 @@
 
   <!-- EN: Golem rune bill skipped: {0}. Ingredients returned. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_GolemRuneRefund>Commande de rune ignorée : {0}. Ingrédients rendus.</TM_GolemRuneRefund>
+  <TM_GolemRuneRefund>Tâche de rune ignorée : {0}. Ingrédients rendus.</TM_GolemRuneRefund>
 
   <!-- EN: The rune on {0}'s {1} was scoured away. -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -266,7 +266,7 @@
 
   <!-- EN: Wing runes: +{0} sphere damage and attack speed -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierRunes>Runes d'ailes : +{0} aux dégâts et à la vitesse d'attaque des sphères</TM_CarrierRunes>
+  <TM_CarrierRunes>Runes d'escadrille : +{0} aux dégâts et à la vitesse d'attaque des sphères</TM_CarrierRunes>
 
   <!-- EN: The crab rebuilt {0}. -->
   <!-- Conserver tels quels : {0} -->
@@ -278,7 +278,7 @@
   <!-- EN: Choose a sphere for the crab to assemble. It gathers the same materials as the art bench into its inventory; the work only advances while its golemancer stands within {0} cells and has the bench's Crafting skill. The dormant sphere appears next to the crab and joins the wing once activated. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <TM_CarrierBuildDesc>Choisissez une sphère que le crabe assemblera. Il réunit dans son inventaire les mêmes matériaux que la table d'art ; le travail n'avance que si son golémancien est à moins de {0} cases et a le niveau d'artisanat de la table. La sphère dormante apparaît près du crabe et rejoint l'escadrille une fois activée.</TM_CarrierBuildDesc>
+  <TM_CarrierBuildDesc>Choisissez une sphère que le crabe assemblera. Il réunit dans son inventaire les mêmes matériaux que l'établi de sculpture ; le travail n'avance que si son golémancien est à moins de {0} cases et a le niveau d'artisanat de l'établi. La sphère dormante apparaît près du crabe et rejoint l'escadrille une fois activée.</TM_CarrierBuildDesc>
 
   <!-- EN: The crab is already assembling a sphere. -->
   <TM_CarrierBuildBusy>Le crabe assemble déjà une sphère.</TM_CarrierBuildBusy>

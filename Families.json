@@ -1642,6 +1642,10 @@
                          "name":  "Emergency Force Field"
                      },
                      {
+                         "packageId":  "pvbo.extractedpsilocap",
+                         "name":  "Extracted Psilocap"
+                     },
+                     {
                          "packageId":  "quartz.floorstoragetanks",
                          "name":  "Floor-Mounted Fuel Tanks"
                      },
@@ -2948,10 +2952,6 @@
                      {
                          "packageId":  "alias.degeneralizework",
                          "name":  "De-generalize Work"
-                     },
-                     {
-                         "packageId":  "pvbo.extractedpsilocap",
-                         "name":  "Extracted Psilocap"
                      },
                      {
                          "packageId":  "gatc.hemosteel",

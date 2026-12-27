@@ -133,6 +133,8 @@ Déplacé de `Dette.md` §5 le 09/12/2026.
 - contrôles tirés de la relecture de la famille Haute technologie (25/12/2026) :
   - majuscules de l'interface : texte `Keyed` de 40 caractères au plus commencé en minuscule alors que l'anglais a une majuscule (les fragments insérés dans une phrase et les `Report` sont à garder ou écartés) ;
   - anglais modifié : la réextraction a changé le commentaire `EN:` sans que le français ait bougé depuis (lu dans l'historique git de `out`). Une faute de frappe corrigée par l'auteur est à garder ; la clé gardée porte une empreinte de l'anglais (`clé #1A2B3C4D`), donc elle revient si l'anglais change encore. Toujours actif avec `-Only` ; dans un relevé complet, seulement avec `-AnglaisModifie` (long) ;
+- terme face à l'anglais (26/12/2026) : tournure écartée quand l'anglais a le terme, au pluriel et au féminin aussi, textes longs et `Keyed` compris. Table `$pairRules` du script (26 termes : *sun lamp*, *world tile*, *quadrum*, *cooldown*, *ideo*, *psycaster*, *mental break*, *point defense*, *darklight*…) ; pour un nouveau terme, y ajouter une ligne (anglais, tournures écartées, et au besoin l'anglais qui les rend justes ou le type de def à ignorer) ;
+- descriptions de recherche commençant par « Permet de » (26/12/2026 ; officiel : « Vous permet de ») ;
 - mods hors du pack (24/12/2026) : un relevé complet ne lit plus que les mods de `Families.json` ; `-HorsPack` lit aussi les autres (mods rendus à leur auteur par PR, exclus), un mod nommé dans `-Only` est toujours lu. `-PruneKept` demande `-HorsPack` ;
 
 Usage : `-Only '<packageId>,<Famille>'` après un lot (Methode.md, étape 6), relevé complet après un changement de règle ; `-IncludeKept` montre aussi les cas gardés ; `-AddToKept -KeptReason '…'` ajoute le relevé aux cas gardés (après relecture complète) ; `-PruneKept` retire les cas gardés qui ne sont plus relevés.
@@ -160,6 +162,7 @@ Détail des majuscules gardées avant le 22/11 et relecture globale : `Dette_his
 | [`Verifications_en_jeu.md`](Verifications_en_jeu.md) | Vérifications à faire en jeu par l'utilisateur, rangées par écran du jeu, à cocher |
 | [`Dette_historique.md`](Dette_historique.md) | Ce qui est fait : corrections, travaux d'outil, vérifications en jeu, comptes rendus des familles |
 | `Dette_gardes.csv` | Cas gardés volontairement, ignorés par `Audit-Dette.ps1` (voir « Relevé de la dette ») |
+| `Export-Relecture.ps1` | Feuille de relecture : anglais et français côte à côte, pour les textes nouveaux ou modifiés depuis un état du dépôt `out` (`-Only`, `-Since`, `-All`, `-Sample`) ; écrite dans `Inventaire\work\relecture\` (`Methode.md`, « Relecture face à l'anglais ») |
 | `Priorite-Traductions.ps1` | Mods à traduire en premier : entrées à `TODO` ou `ATTENTION` dont le texte est figé dans la sauvegarde (scénarios, quêtes, lettres et messages, noms générés, fichiers de mots ; journal à part, non figé), listées par catégorie (textes gardés en anglais à dessein écartés : `Inventaire\Textes_gardes.csv`) ; CSV dans `Inventaire\work\Priorites_traduction*.csv` |
 | [`Constats\`](Constats/README.md) | Constats et relais datés (tests en jeu, diagnostics), clos une fois leurs restes reportés dans `Dette.md` |
 | [`Inventaire\`](Inventaire/README.md) | Mods à traduire, familles, traductions tierces, règles de choix |

@@ -8,12 +8,12 @@
 
   <!-- EN: A witchfinder's sigil of severance. This pawn cannot cast magical spells until the brand fades. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <TM_WitchfinderBrandHD.description>Un sceau de séparation posé par un chasseur de sorcières. Cette personne ne peut plus lancer de sorts jusqu'à ce que la marque s'estompe.</TM_WitchfinderBrandHD.description>
+  <TM_WitchfinderBrandHD.description>Un sceau de rupture posé par un chasseur de sorcières. Cette personne ne peut plus lancer de sorts jusqu'à ce que la marque s'estompe.</TM_WitchfinderBrandHD.description>
 
   <!-- EN: severed -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <TM_WitchfinderBrandHD.stages.severed.label>rompu</TM_WitchfinderBrandHD.stages.severed.label>
+  <TM_WitchfinderBrandHD.stages.severed.label>rupture</TM_WitchfinderBrandHD.stages.severed.label>
 
   <!-- EN: nullifying brand -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->

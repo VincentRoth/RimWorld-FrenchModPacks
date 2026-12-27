@@ -29,6 +29,7 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
 6. **Contrôle** :
    - `extract.cmd --check <dossier>` : longueurs, TODO restants, symboles ;
    - repasser la typographie française (`TranslationExtractTool\Fix-Typography.ps1`) ;
+   - **relire face à l'anglais** les textes nouveaux ou modifiés (section « Relecture face à l'anglais ») ;
    - chercher les élisions ratées (« de » ou « que » devant une voyelle) ;
    - relever la dette : `Audit-Dette.ps1 -Only '<packageId1>,<Famille>'` (syntaxe `{X_gender ? … }` et raccourcis, termes écartés, majuscules, formes des PawnKind, accords au genre, descriptions de recherche, article des opérations, encodage cassé). Relire chaque cas du relevé (`Inventaire\work\Dette_releve.csv`) : corriger les vrais écarts ; ceux qui sont voulus vont dans `Dette_gardes.csv` avec leur raison (`-AddToKept -KeptReason '…'`, seulement quand tout le relevé est relu). Un relevé complet (sans `-Only`) après un changement de règle ; `-PruneKept` retire les entrées gardées qui ne sont plus relevées.
 7. **Synchronisation** : `Sync-Translations.ps1 -Only '<packageId1>,<packageId2>'` (entre guillemets : sans eux, PowerShell en fait un tableau et refuse le paramètre) avec **seulement les mods touchés par le travail** (traduits, corrigés ou réextraits) : leurs dossiers sont recopiés, les autres restent tels quels (le calcul et les `LoadFolders.xml` restent complets). Synchronisation complète (sans `-Only`) seulement quand une règle de la synchro change (nouveau fichier de règles, priorités, `Defs_retirees.csv`) ou à la demande. Lire la fin de la sortie :
@@ -93,7 +94,7 @@ Pour chaque mod candidat (classement de popularité `Inventaire\Popularite.csv`,
    - **incompatibilités** (`incompatibleWith`) et clés communes au texte anglais différent (`Inventaire\Priorites_cles.csv` si un choix est nécessaire).
 6. **Famille** : série ou auteur d'abord (`$series` de `New-Inventaire.ps1`), sinon le thème principal de ses textes (lire la description, pas seulement le nom). **Proposée à l'utilisateur**, puis une ligne dans `Inventaire\Choix_familles.csv` (indispensable pour un mod téléchargé mais inactif, sinon il n'entre pas dans l'inventaire), `New-Inventaire.ps1 -SkipScan -SkipMeasure`, `Export-Families.ps1`, `Sync-Translations.ps1 -AboutOnly`.
 7. **Extraction** : `.\Update-Extractions.ps1 -Apply` (le mod est « jamais extrait » ; l'état de l'extraction est enregistré pour la maintenance). Lire `report.txt` (avertissements, patchs C#, français embarqué).
-8. **Traduction** : étapes 4 à 6 d'une famille : termes nouveaux proposés et validés d'abord (`Conventions.md` §0), `--fill-official` puis `--fill-tm --tm-global`, saisie, typographie, `--check`, `Audit-Dette.ps1 -Only`. Puis comparaison avec la traduction tierce s'il y en a une.
+8. **Traduction** : étapes 4 à 6 d'une famille : termes nouveaux proposés et validés d'abord (`Conventions.md` §0), `--fill-official` puis `--fill-tm --tm-global`, saisie, typographie, relecture face à l'anglais (section du même nom), `--check`, `Audit-Dette.ps1 -Only`. Puis comparaison avec la traduction tierce s'il y en a une.
 9. **Publication** :
    - `Sync-Translations.ps1 -Only '<id>'` (complète si un dossier conditionnel change) ;
    - `New-Collections.ps1 -Family <famille>` (seuil de 50 % traduit ; ajoute aussi le pack de la famille s'il est publié) et `New-CollectionDescriptions.ps1 -Family <famille>` ;
@@ -113,6 +114,23 @@ Pour que l'utilisateur puisse désactiver un mod `[Fr]` d'un autre auteur, tous 
    - termes différents : relire les libellés courts. Ils révèlent les contextes manqués (21/11 : *sway* = balancement et non recul ; *belt* = « utilitaire », comme l'officiel).
 4. **Bilan** : le mod de traduction est désactivable quand toutes ses cibles actives sont à 100 % (colonne `desactivable` de `Inventaire\Traductions_tierces.csv`, après `New-Inventaire.ps1 -SkipScan -SkipMeasure` ; vérifier aussi la colonne `autresApports`). Une entrée vide en anglais est laissée vide et comptée comme traduite (depuis le 21/11/2026).
 
+## Relecture face à l'anglais
+
+Ajoutée le 26/12/2026. L'audit voit les termes, la syntaxe et les majuscules, pas les contresens, les mauvais sujets ni les accords ambigus : de 0,3 à 1,3 % des textes longs au sondage du 26/12/2026.
+
+- **Quand** : après le remplissage, la traduction et la typographie, avant `Audit-Dette.ps1` et la synchronisation. C'est une passe **séparée** de la traduction : relire pendant qu'on traduit laisse passer ses propres erreurs.
+- **Feuille** : `.\Export-Relecture.ps1` (Claude peut le lancer, lecture seule de `out\`) écrit l'anglais et le français côte à côte dans `Inventaire\work\relecture\`, en trois parties : textes longs, courts recopiés automatiquement, autres courts. Par défaut, seulement ce qui a changé depuis le dernier commit de `out\` ; après le commit, `-Since HEAD~1`.
+
+| Cas | À relire | Commande |
+|---|---|---|
+| Nouveau mod | tous les longs, tous les courts recopiés ; les autres courts seulement si leur sens dépend du contexte (nom ou verbe, objet ou action) | `-Only '<id>'` |
+| Mise à jour | tout ce que donne la feuille ; d'abord « anglais modifié, français inchangé » | sans paramètre |
+| Très gros mod (plus de 1 000 textes longs) | 300 longs au hasard, puis le reste si plus de 2 % sont fautifs (plus de 6 sur 300) | `-Only '<id>' -Sample 300`, puis `-Sample 100000 -Skip 300` |
+
+- **Chercher** : sens, négation, sujet et objet, chiffres et symboles, accords, information ajoutée ou perdue, terme différent du glossaire.
+- **Suite** : corriger les fautes sûres ; les termes à trancher vont à l'utilisateur. Un défaut qui revient est cherché dans tout le pack ; si c'est un terme, l'ajouter à la table `$pairRules` d'`Audit-Dette.ps1`.
+- **Compte rendu** : nombre de textes relus et corrigés, et ce qui n'a pas été relu.
+
 ## Maintenance des mods (version du jeu active, 06/12/2026)
 
 Les mods du pack sont mis à jour sur le workshop : leurs textes anglais changent, des textes apparaissent ou disparaissent. On ne réextrait que les mods changés depuis leur extraction, puis on ne traduit et ne synchronise que ceux-là. À faire chaque semaine, ou à la demande quand l'utilisateur voit une mise à jour.
@@ -123,6 +141,7 @@ Les mods du pack sont mis à jour sur le workshop : leurs textes anglais changen
 3. **Nouveaux mods** : si l'utilisateur a ajouté des mods, `Inventaire\New-Inventaire.ps1` (scan complet), familles à valider, `Export-Families.ps1`, puis l'étape 2 les extrait (`jamais extrait`).
 4. **Remplissage** : pour chaque mod changé, `extract.cmd --fill-official <id>` puis `extract.cmd --fill-tm <id> --tm-global`.
 5. **Traduction** des `TODO` (feuille : `--export-todo 'id1,id2'`), relecture des `ATTENTION` (anglais modifié : la traduction conservée est peut-être fausse), commentaires `OBSOLETE` : gardés dans `out\` (l'extracteur reprend leur traduction si la clé revient ou est renommée), jamais recopiés dans le pack (`Sync-Translations.ps1` les filtre depuis le 21/12/2026, décision de l'utilisateur ; remplace la suppression dans `out\` décidée le 19/12/2026 après Some more jobs). La colonne « obsolètes » du relevé compte toutes les marques présentes dans le mod, anciennes comprises, pas seulement celles de la réextraction. Mêmes étapes que pour une famille : termes nouveaux proposés d'abord, typographie, `--check`, `Audit-Dette.ps1 -Only`.
+   **Relecture face à l'anglais** des textes traduits ou modifiés, avant la synchronisation (section du même nom) : `.\Export-Relecture.ps1` sans paramètre, tant que `out\` n'est pas commité.
 6. **Synchronisation** des mods touchés seulement : `Sync-Translations.ps1 -Only 'id1,id2'`. Une synchro complète si un dossier conditionnel a changé de répartition (une synchro `-Only` ne nettoie que les dossiers des mods choisis).
 7. **Compte rendu** et commit de `out\` (« Maintenance <date> : <mods> »), comme l'étape 8 d'une famille.
 

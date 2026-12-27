@@ -15,7 +15,7 @@ Plan :
 ## 1. À reprendre
 
 Le relevé complet d'`Audit-Dette.ps1` du 08/12/2026 ne remontait rien (règles : `README.md`, « Relevé de la dette »). Y ajouter tout nouvel écart découvert sur l'existant après un changement de règle.
-- **Relecture face à l'anglais** : Aoba, Médecine, Haute technologie, Véhicules et Anomaly faites en entier, textes courts compris. Vanilla Expanded et Alpha : sondage seul, relecture complète jugée inutile (`Constats\Constats_sondage_familles_2026-12-25.md`).
+- **Relecture face à l'anglais** : Aoba, Médecine, Haute technologie, Véhicules, Anomaly, Factions, Idéologie, Biotech, Odyssey, Psycasts, Production, Équipement, Autres, Colons, Progression, Biomes, Construction, Interface et Medieval faites en entier, textes courts compris. Vanilla Expanded et Alpha : sondage de 600 textes par famille (1,9 % de fautifs), défauts corrigés dans tout le pack (`Constats\Constats_sondage_sept_familles_2026-12-26.md`).
 - **Relevé complet du 24/12/2026** : trié le même jour (`Dette_historique.md`), rien d'ouvert dans le pack. Les écarts des mods hors du pack (environ 960) ne sont plus relevés par défaut (`-HorsPack`).
 
 ## 2. Décisions en attente

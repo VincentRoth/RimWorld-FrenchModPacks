@@ -128,7 +128,7 @@
   <PE_StudentNotQualifiedProficiency>{0} n'a pas la maîtrise requise : {1}.</PE_StudentNotQualifiedProficiency>
   <!-- EN: Cannot participate: Scheduled at {0}h - {1}h for the "{2}" class. -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <PE_CannotParticipateScheduled>Ne peut pas participer : déjà inscrit de {0} h à {1} h au cours « {2} ».</PE_CannotParticipateScheduled>
+  <PE_CannotParticipateScheduled>Ne peut pas participer : a déjà cours de {0} h à {1} h (« {2} »).</PE_CannotParticipateScheduled>
   <!-- EN: Teaching {0} proficiency -->
   <!-- Conserver tels quels : {0} -->
   <PE_TrainingProficiency>Enseigne la maîtrise {0}</PE_TrainingProficiency>
@@ -218,7 +218,7 @@
   <PE_ScenPart_ForcedProficiencyTrait_NoTrait>Tous les colons de départ auront un trait de maîtrise.</PE_ScenPart_ForcedProficiencyTrait_NoTrait>
   <!-- EN: {0} has aged up and has been removed from the "{1}" daycare. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <PE_RemovedFromDaycareOnAgeUp>{0} a grandi et a été retiré de la garderie « {1} ».</PE_RemovedFromDaycareOnAgeUp>
+  <PE_RemovedFromDaycareOnAgeUp>{0} a grandi et quitte la garderie « {1} ».</PE_RemovedFromDaycareOnAgeUp>
   <!-- EN: Class never started as teacher couldn't alert enough students within the scheduled time. Consider upgrading your school bell or lengthening the class session. -->
   <PE_TeacherBellFailure>Le cours n'a jamais commencé car l'enseignant n'a pas pu prévenir assez d'élèves dans le temps imparti. Pensez à améliorer votre cloche d'école ou à allonger la séance.</PE_TeacherBellFailure>
   <!-- EN: You must build a class bell or chime before you can create a class. -->
@@ -238,7 +238,7 @@
   <PE_ToggleStudentList>Modifier le cours</PE_ToggleStudentList>
   <!-- EN: {0} has aged up and has been automatically added to the "{1}" daycare. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <PE_AddedToDaycareOnAgeUp>{0} a grandi et a été ajouté automatiquement à la garderie « {1} ».</PE_AddedToDaycareOnAgeUp>
+  <PE_AddedToDaycareOnAgeUp>{0} a grandi et rejoint automatiquement la garderie « {1} ».</PE_AddedToDaycareOnAgeUp>
   <!-- EN: Study group already has {0} students and cannot accept more. -->
   <!-- Conserver tels quels : {0} -->
   <PE_StudyGroupFull>Le groupe d'étude compte déjà {0} élèves et ne peut pas en accepter davantage.</PE_StudyGroupFull>
@@ -262,7 +262,7 @@
   <PE_StudySessionsNeeded>Séances d'étude nécessaires (estimation) : {0}</PE_StudySessionsNeeded>
   <!-- EN: Cannot schedule: {0} is already scheduled at {1}h - {2}h in the {3} classroom. -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <PE_CannotSchedule>Impossible de programmer : {0} est déjà inscrit de {1} h à {2} h dans la salle {3}.</PE_CannotSchedule>
+  <PE_CannotSchedule>Impossible de programmer : {0} a déjà cours de {1} h à {2} h dans la salle {3}.</PE_CannotSchedule>
   <!-- EN: {0} is too young. -->
   <!-- Conserver tels quels : {0} -->
   <PE_TooYoung>{0} est trop jeune.</PE_TooYoung>

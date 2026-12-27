@@ -30,7 +30,7 @@ Mods : Biomes! Core, Islands, Caverns (et patch Medieval Overhaul), Prehistoric,
 | glacial hollows | cavités glaciaires |
 | scorched pyroducts | pyroductes calcinés |
 | shallow cave | grotte peu profonde |
-| UnderRim | Sous-Rim |
+| UnderRim | la Sous-Bordure (26/12/2026 ; « Sous-Rim » avant) |
 | caveworld | monde cavernicole |
 | cavern dweller (mème) | habitant des cavernes |
 | cave-in / earthquake | effondrement / tremblement de terre |

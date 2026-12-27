@@ -92,7 +92,7 @@
 
   <!-- EN: Only items with given hitpoints range will count towards target -->
   <!-- Contexte: Infobulle -->
-  <IW.HitPointsTip>Seuls les objets dont les points de santé sont dans cette plage comptent pour l'objectif</IW.HitPointsTip>
+  <IW.HitPointsTip>Seuls les objets dont les points de vie sont dans cette plage comptent pour l'objectif</IW.HitPointsTip>
 
   <!-- EN: Only items of given quality range will count towards target -->
   <!-- Contexte: Infobulle -->
@@ -121,7 +121,7 @@
 
   <!-- EN: Also count items on any colonist or animal sent on a caravan, in transport pods, in cryptosleep chambers, or otherwise unavailable -->
   <!-- Contexte: Description / infobulle -->
-  <IW.CountAwayDesc>Compter aussi les objets portés par les colons ou animaux partis en caravane, dans des modules de transport, dans des caissons d'hypersommeil ou indisponibles d'une autre façon</IW.CountAwayDesc>
+  <IW.CountAwayDesc>Compter aussi les objets portés par les colons ou animaux partis en caravane, dans des capsules de transport, dans des caissons d'hypersommeil ou indisponibles d'une autre façon</IW.CountAwayDesc>
 
   <!-- EN: Count additional items -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->

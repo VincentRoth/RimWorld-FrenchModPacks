@@ -3,7 +3,7 @@
 
   <!-- EN: doing magic bill at TargetA. -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <JobDriver_DoMagicBill.reportString>exécute une commande magique à TargetA.</JobDriver_DoMagicBill.reportString>
+  <JobDriver_DoMagicBill.reportString>effectue une tâche magique à TargetA.</JobDriver_DoMagicBill.reportString>
 
   <!-- EN: preparing circle magic -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
@@ -15,7 +15,7 @@
 
   <!-- EN: placing lightning trap -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <JobDriver_PlaceLightningTrap.reportString>pose un piège à foudre</JobDriver_PlaceLightningTrap.reportString>
+  <JobDriver_PlaceLightningTrap.reportString>pose un piège de foudre</JobDriver_PlaceLightningTrap.reportString>
 
   <!-- EN: sleeping (lullaby) -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->

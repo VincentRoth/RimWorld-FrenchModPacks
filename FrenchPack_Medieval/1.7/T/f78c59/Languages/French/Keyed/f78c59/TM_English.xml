@@ -106,7 +106,7 @@
   <TM_ProgressionNecromancerDeathMarkTrial>Épreuve de la marque de mort : vainquez un ennemi portant votre propre marque de mort active. Un allié peut porter le coup fatal. Les alliés et les prisonniers ne comptent pas.</TM_ProgressionNecromancerDeathMarkTrial>
 
   <!-- EN: Requires a Master necromancer, a large magic circle and a Lich Form learning scroll. The ritual takes one game hour. The scroll is consumed only at completion; interruption preserves it. Ascension unlocks the Lich Form transformation. Passions and timetable are retained. -->
-  <TM_ProgressionNecromancerAscensionRequirements>Nécessite un nécromancien maître, un grand cercle magique et un parchemin d'apprentissage de forme de liche. Le rituel dure une heure de jeu. Le parchemin n'est consommé qu'à la fin ; une interruption le préserve. La transcendance débloque la transformation en liche. Les passions et l'emploi du temps sont conservés.</TM_ProgressionNecromancerAscensionRequirements>
+  <TM_ProgressionNecromancerAscensionRequirements>Nécessite un nécromancien maître, un grand cercle magique et un parchemin d'apprentissage de forme de liche. Le rituel dure une heure de jeu. Le parchemin n'est consommé qu'à la fin ; une interruption le préserve. L'ascension débloque la transformation en liche. Les passions et l'emploi du temps sont conservés.</TM_ProgressionNecromancerAscensionRequirements>
 
   <!-- EN: Firebolt trial: deal 100 actual Firebolt damage to hostile creatures. Allies, prisoners and buildings do not count. -->
   <TM_ProgressionFireboltTrial>Épreuve du trait de feu : infligez 100 points de dégâts réels à des créatures hostiles avec le trait de feu. Les alliés, prisonniers et bâtiments ne comptent pas.</TM_ProgressionFireboltTrial>
@@ -119,7 +119,7 @@
   <TM_ProgressionFireclawTrial>Blessez deux créatures hostiles différentes avec une seule griffe de feu. Les alliés, prisonniers et bâtiments ne comptent pas.</TM_ProgressionFireclawTrial>
 
   <!-- EN: Requires a Master fire mage, a large magic circle and a Firestorm learning scroll. The ritual takes one game hour. The scroll is consumed only at completion; interruption preserves it. Ascension unlocks Firestorm. -->
-  <TM_ProgressionFireAscensionRequirements>Nécessite un mage de feu maître, un grand cercle magique et un parchemin d'apprentissage de tempête de feu. Le rituel dure une heure de jeu. Le parchemin n'est consommé qu'à la fin ; une interruption le préserve. La transcendance débloque la tempête de feu.</TM_ProgressionFireAscensionRequirements>
+  <TM_ProgressionFireAscensionRequirements>Nécessite un mage de feu maître, un grand cercle magique et un parchemin d'apprentissage de tempête de feu. Le rituel dure une heure de jeu. Le parchemin n'est consommé qu'à la fin ; une interruption le préserve. L'ascension débloque la tempête de feu.</TM_ProgressionFireAscensionRequirements>
 
   <!-- EN: Deal 20 actual Icebolt damage to hostile creatures, or apply your Soothe aura to an ally other than yourself. -->
   <TM_ProgressionIceFoundationTrial>Infligez 20 points de dégâts réels à des créatures hostiles avec le trait de glace, ou appliquez votre aura apaisante à un autre allié.</TM_ProgressionIceFoundationTrial>
@@ -738,7 +738,7 @@
   <TM_WarlockEmpathyDesc>Je ressens les émotions de ceux qui m'entourent.</TM_WarlockEmpathyDesc>
 
   <!-- EN: The emotions of those around me are overwhelming, I need to get away from all these people or find a way to mute these emotions. -->
-  <TM_WarlockEmpathyOverwhelmed>Les émotions de ceux qui m'entourent me submergent. Je dois m'éloigner de tous ces gens ou trouver un moyen de les faire taire.</TM_WarlockEmpathyOverwhelmed>
+  <TM_WarlockEmpathyOverwhelmed>Les émotions de ceux qui m'entourent me submergent. Je dois m'éloigner de tous ces gens ou trouver un moyen de faire taire ces émotions.</TM_WarlockEmpathyOverwhelmed>
 
   <!-- EN: Animated Undead -->
   <TM_Icon_Undead>Mort-vivant réanimé</TM_Icon_Undead>
@@ -766,7 +766,7 @@
 
   <!-- EN: {0} has crumbled to dust without mana to sustain it. -->
   <!-- Conserver tels quels : {0} -->
-  <TM_SentinelDeSpawn>{0} est tombé en poussière, faute de mana.</TM_SentinelDeSpawn>
+  <TM_SentinelDeSpawn>{0} tombe en poussière, faute de mana.</TM_SentinelDeSpawn>
 
   <!-- EN: {0} is limited to {1} sentinels, removing oldest sentinel. -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -911,7 +911,7 @@
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~88 car. (EN: 66) max=88 -->
-  <TM_BrokenOutOfMentalState>{0} est sorti de sa crise mentale ({1}) grâce à une protection mentale.</TM_BrokenOutOfMentalState>
+  <TM_BrokenOutOfMentalState>{0} est sorti de sa crise de nerfs ({1}) grâce à une protection mentale.</TM_BrokenOutOfMentalState>
 
   <!-- EN: Not enough {0} to create an enchanters stone. -->
   <!-- Conserver tels quels : {0} -->
@@ -919,7 +919,7 @@
 
   <!-- EN: {0} is not yet able to create an artifact from {1}. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_CannotCreateStone>{0} ne peut pas encore créer d'artéfact à partir de {1}.</TM_CannotCreateStone>
+  <TM_CannotCreateStone>{0} ne peut pas encore créer d'artefact à partir de {1}.</TM_CannotCreateStone>
 
   <!-- EN: Blood mage abilities can not be copied. -->
   <TM_CannotMimicBloodMage>Les capacités de mage de sang ne peuvent pas être copiées.</TM_CannotMimicBloodMage>
@@ -985,7 +985,7 @@
 
   <!-- EN: {0} is terrified, {1} feels sure something disastrous is about to happen... -->
   <!-- Conserver tels quels : {0} {1} -->
-  <TM_PredictionTerrified>{0} est en proie à la terreur : {1} est certain qu'un désastre est sur le point d'arriver...</TM_PredictionTerrified>
+  <TM_PredictionTerrified>{0} est en proie à la terreur : {1} a la certitude qu'un désastre est sur le point d'arriver...</TM_PredictionTerrified>
 
   <!-- EN: Undead: No Value -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -1352,7 +1352,7 @@
   <AIHardMode>Mode difficile de l'IA</AIHardMode>
 
   <!-- EN: AI mage death retaliation radius -->
-  <DeathRadius>Rayon des représailles mortelles des mages de l'IA</DeathRadius>
+  <DeathRadius>Rayon des représailles à la mort des mages de l'IA</DeathRadius>
 
   <!-- EN: Mage precursor commonality:  -->
   <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
@@ -2402,7 +2402,7 @@
 
   <!-- EN: Study of diseases allows the druid to cure more advanced maladies.\nLevel 0: Flu and Wound Infections\nLevel 1: Gut Worms, Food Poisoning, and Malaria\nLevel 2: Sleeping Sickness, Muscle Parasites and Scaria\nLevel 3: The Plague and Blood Rot -->
   <!-- Contexte: Description / infobulle -->
-  <TM_CureDisease_ver_desc>L'étude des maladies permet au druide de guérir des affections plus avancées.\nNiveau 0 : grippe et infections des blessures\nNiveau 1 : vers intestinaux, intoxication alimentaire et paludisme\nNiveau 2 : maladie du sommeil, parasites musculaires et scaria\nNiveau 3 : peste et pourriture du sang</TM_CureDisease_ver_desc>
+  <TM_CureDisease_ver_desc>L'étude des maladies permet au druide de guérir des affections plus avancées.\nNiveau 0 : grippe et infections des blessures\nNiveau 1 : vers intestinaux, intoxication alimentaire et malaria\nNiveau 2 : maladie du sommeil, parasites musculaires et scaria\nNiveau 3 : peste et gangrène</TM_CureDisease_ver_desc>
 
   <!-- EN: Reduces the mana required to regrow limbs (surgery) by 6% per skill level.  Regrowth is unaffected by global mana cost reductions. -->
   <!-- Contexte: Description / infobulle -->
@@ -2581,11 +2581,11 @@
 
   <!-- EN: Increases number of ailments that can be cured per use. Skill increase expands the types of ailments that can be purified:\nLevel 0: \nPhysical - Cataracts, Hearing Loss, Toxic buildup\nDrug Addictions - Smokeleaf, Alcohol\nLevel 1:\nPhysical - Blindness, Asthma, Cirrhosis, Moderate chemical damage\nDrug Addictions - Go-Juice, WakeUp\nLevel 2:\nPhysical - Frailty, Bad back, Carcinoma, Severe chemical damage \nDrug - Psychite\nLevel 3:\nPhysical - brain, heart and paralysis conditions\nDrug - Any addiction including Luciferium -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Purify_ver_desc>Augmente le nombre d'affections guéries par usage. Chaque niveau étend les types d'affections purifiables :\nNiveau 0 : \nPhysique : cataracte, perte d'audition, accumulation toxique\nDépendances : fumeherbe, alcool\nNiveau 1 :\nPhysique : cécité, asthme, cirrhose, dommages chimiques modérés\nDépendances : go-juice, réveille-toi\nNiveau 2 :\nPhysique : fragilité, lumbago, carcinome, dommages chimiques graves \nDépendance : psychite\nNiveau 3 :\nPhysique : affections du cerveau et du cœur, paralysie\nDépendance : toutes, y compris le luciferium</TM_Purify_ver_desc>
+  <TM_Purify_ver_desc>Augmente le nombre d'affections guéries par usage. Chaque niveau étend les types d'affections purifiables :\nNiveau 0 : \nPhysique : cataracte, perte d'audition, accumulation toxique\nAddictions : smokeleaf, alcool\nNiveau 1 :\nPhysique : cécité, asthme, cirrhose, lésions chimiques moyennes\nAddictions : Go-Juice, Wake-up\nNiveau 2 :\nPhysique : fragilité, lumbago, carcinome, lésions chimiques sévères \nAddiction : psychoïde\nNiveau 3 :\nPhysique : affections du cerveau et du cœur, paralysie\nAddiction : toutes, y compris le luciferium</TM_Purify_ver_desc>
 
   <!-- EN: Increases effectiveness of Purify.\nScars are healed by 2 points + 2x skill level; Brain injuries require a skill level of 1 or greater and heals 1 point per skill level.\n\n\nPhysical conditions such as blindness or carcinoma are healed or reduced, depending on skill level. If the power of purify is not enough to cure the condition outright, multiple uses of purify can be used to reduce, then cure the condition.\n\n\nEach skill point increases the effectiveness in overcoming a drug addiction; may require multiple uses to completely overcome an addiction. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Purify_pwr_desc>Augmente l'efficacité de la purification.\nLes cicatrices sont guéries de 2 points + 2x le niveau ; les lésions cérébrales exigent au moins le niveau 1 et sont guéries de 1 point par niveau.\n\n\nLes affections physiques comme la cécité ou le carcinome sont guéries ou atténuées selon le niveau. Si la purification ne suffit pas à les guérir d'un coup, plusieurs usages permettent de les atténuer, puis de les guérir.\n\n\nChaque point de compétence aide à vaincre une dépendance à une drogue ; plusieurs usages peuvent être nécessaires.</TM_Purify_pwr_desc>
+  <TM_Purify_pwr_desc>Augmente l'efficacité de la purification.\nLes cicatrices sont guéries de 2 points + 2x le niveau ; les lésions cérébrales exigent au moins le niveau 1 et sont guéries de 1 point par niveau.\n\n\nLes affections physiques comme la cécité ou le carcinome sont guéries ou atténuées selon le niveau. Si la purification ne suffit pas à les guérir d'un coup, plusieurs usages permettent de les atténuer, puis de les guérir.\n\n\nChaque point de compétence aide à vaincre une addiction à une drogue ; plusieurs usages peuvent être nécessaires.</TM_Purify_pwr_desc>
 
   <!-- EN: Reduces mana cost of Healing Circle by 7% per skill point. -->
   <!-- Contexte: Description / infobulle -->
@@ -2755,7 +2755,7 @@
 
   <!-- EN: Increases the power of dominate and increases the frequency that it spreads. Succubi decrease physical and combat capabilities; Warlock increase the type and frequency of mental breaks as well as reducing consciousness levels. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Dominate_pwr_desc>Augmente la puissance de la domination et la fréquence de sa propagation. Les succubes réduisent les capacités physiques et de combat ; les démonistes aggravent et multiplient les crises mentales et réduisent la conscience.</TM_Dominate_pwr_desc>
+  <TM_Dominate_pwr_desc>Augmente la puissance de la domination et la fréquence de sa propagation. Les succubes réduisent les capacités physiques et de combat ; les démonistes aggravent et multiplient les crises de nerfs et réduisent la conscience.</TM_Dominate_pwr_desc>
 
   <!-- EN: Decreases the mana cost of Dominate by 6% and reduces the severity cost to propagate dominate to another host by 20%. -->
   <!-- Contexte: Description / infobulle -->
@@ -2986,7 +2986,7 @@
   <TM_Sentinel_ver>Force de loi</TM_Sentinel_ver>
 
   <!-- EN: Earth Shaker -->
-  <TM_Meteor_eff>Briseur de terre</TM_Meteor_eff>
+  <TM_Meteor_eff>Ébranleur de terre</TM_Meteor_eff>
 
   <!-- EN: Heart of Gold -->
   <TM_Meteor_ver>Cœur d'or</TM_Meteor_ver>
@@ -3082,7 +3082,7 @@
   <TM_TechnoBit_eff>Protocole de réparation</TM_TechnoBit_eff>
 
   <!-- EN: Neural Interface -->
-  <TM_TechnoBit_ver>Interface neurale</TM_TechnoBit_ver>
+  <TM_TechnoBit_ver>Interface neuronale</TM_TechnoBit_ver>
 
   <!-- EN: Firepower -->
   <TM_TechnoTurret_pwr>Puissance de feu</TM_TechnoTurret_pwr>
@@ -3164,15 +3164,15 @@
 
   <!-- EN: Increases the duration of Blood For Blood by 10%. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_BloodForBlood_pwr_desc>Augmente la durée de sang pour sang de 10 %.</TM_BloodForBlood_pwr_desc>
+  <TM_BloodForBlood_pwr_desc>Augmente la durée de « sang pour sang » de 10 %.</TM_BloodForBlood_pwr_desc>
 
   <!-- EN: Reduces the blood magic cost required to use Blood For Blood by 6% per skill level. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_BloodForBlood_eff_desc>Réduit le coût en magie du sang de sang pour sang de 6 % par niveau.</TM_BloodForBlood_eff_desc>
+  <TM_BloodForBlood_eff_desc>Réduit le coût en magie du sang de « sang pour sang » de 6 % par niveau.</TM_BloodForBlood_eff_desc>
 
   <!-- EN: Increase the amount healed by Blood For Blood by 0.35 pts each skill level. Base 1 pt. \n\nEach tick of Blood For Blood can emit a healing wave generated from the caster that will heal any nearby, friendly pawns. Each skill level also increases the radius of healing pulse:\nLevel 0: none\nLevel 1: 1cell radius\nLevel 2: 2cell radius\nLevel 3: 3cell radius -->
   <!-- Contexte: Description / infobulle -->
-  <TM_BloodForBlood_ver_desc>Augmente la guérison de sang pour sang de 0,35 pt par niveau. Base : 1 pt. \n\nChaque cycle de sang pour sang peut émettre autour du lanceur une vague de guérison qui soigne les alliés proches. Chaque niveau augmente aussi son rayon :\nNiveau 0 : aucun\nNiveau 1 : rayon de 1 case\nNiveau 2 : rayon de 2 cases\nNiveau 3 : rayon de 3 cases</TM_BloodForBlood_ver_desc>
+  <TM_BloodForBlood_ver_desc>Augmente la guérison de « sang pour sang » de 0,35 pt par niveau. Base : 1 pt. \n\nChaque cycle de « sang pour sang » peut émettre autour du lanceur une vague de guérison qui soigne les alliés proches. Chaque niveau augmente aussi son rayon :\nNiveau 0 : aucun\nNiveau 1 : rayon de 1 case\nNiveau 2 : rayon de 2 cases\nNiveau 3 : rayon de 3 cases</TM_BloodForBlood_ver_desc>
 
   <!-- EN: Increases the strength of the blood shield by 10% per skill point. -->
   <!-- Contexte: Description / infobulle -->
@@ -3279,7 +3279,7 @@
 
   <!-- EN: Decreases the amount of value lost by 5% per skill level when performing a transmutation on resources. Base conversion value is 70%.\nWhen transmuting equipment made from stuff, the converted stuff can be from 10% to 300% of the value of the original stuff, each level improves this range.\nTransmuting equipment will degrade the equipment:\nLevel 0: -20% HP, 10% -> 300% value\nLevel 1: -10% HP, 20% -> 330% value\nLevel 2: no degradation, 20% -> 360% value\nLevel 3: +10% HP, 40% -> 390% value\n\nEquipment will disintegrate if it degrades below 0 durability. Equipment transmutations will always remove 'tainted.' -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Transmutate_pwr_desc>Réduit la valeur perdue de 5% par niveau lors de la transmutation de ressources. La valeur de conversion de base est de 70%.\nLorsqu'un équipement est transmuté, son nouveau matériau peut valoir de 10% à 300% de l'original ; chaque niveau améliore cette plage.\nLa transmutation dégrade l'équipement :\nNiveau 0 : -20% PV, valeur 10% -&gt; 300 %\nNiveau 1 : -10 % PV, valeur 20 % -&gt; 330 %\nNiveau 2 : aucune dégradation, valeur 20 % -&gt; 360 %\nNiveau 3 : +10 % PV, valeur 40 % -&gt; 390 %\n\nL'équipement se désintègre s'il tombe sous 0 de durabilité. La transmutation d'un équipement supprime toujours la mention « souillé ».</TM_Transmutate_pwr_desc>
+  <TM_Transmutate_pwr_desc>Réduit la valeur perdue de 5 % par niveau lors de la transmutation de ressources. La valeur de conversion de base est de 70 %.\nLorsqu'un équipement est transmuté, son nouveau matériau peut valoir de 10 % à 300 % de l'original ; chaque niveau améliore cette plage.\nLa transmutation dégrade l'équipement :\nNiveau 0 : -20 % PV, valeur 10 % -&gt; 300 %\nNiveau 1 : -10 % PV, valeur 20 % -&gt; 330 %\nNiveau 2 : aucune dégradation, valeur 20 % -&gt; 360 %\nNiveau 3 : +10 % PV, valeur 40 % -&gt; 390 %\n\nL'équipement se désintègre s'il tombe sous 0 de durabilité. La transmutation d'un équipement supprime toujours la mention « souillé ».</TM_Transmutate_pwr_desc>
 
   <!-- EN: Reduces the mana cost required to use Transmutate by 12% per skill level. -->
   <!-- Contexte: Description / infobulle -->
@@ -3295,7 +3295,7 @@
 
   <!-- EN: Allows the enchanter to create artifacts out of more resources types. This skill requires 2 ability points to train.\nLevel 0: stone chunks (slate, sandstone, limestone, marble, granite)\nLevel 1: steel, silver, *iron\nLevel 2: herbal medicine, jade, wood\nLevel 3: gold, magicyte -->
   <!-- Contexte: Description / infobulle -->
-  <TM_EnchanterStone_ver_desc>Permet à l'enchanteur de créer des artéfacts à partir de davantage de ressources. Nécessite 2 points de capacité.\nNiveau 0 : blocs de pierre (ardoise, grès, calcaire, marbre, granite)\nNiveau 1 : acier, argent, *fer\nNiveau 2 : herbes médicinales, jade, bois\nNiveau 3 : or, magicyte</TM_EnchanterStone_ver_desc>
+  <TM_EnchanterStone_ver_desc>Permet à l'enchanteur de créer des artefacts à partir de davantage de ressources. Nécessite 2 points de capacité.\nNiveau 0 : blocs de pierre (ardoise, grès, calcaire, marbre, granite)\nNiveau 1 : acier, argent, *fer\nNiveau 2 : herbes médicinales, jade, bois\nNiveau 3 : or, magicyte</TM_EnchanterStone_ver_desc>
 
   <!-- EN: Increases the power of the weapon enchantment.\nFire: +33% average damage\nIce: +25% average damage\nStun: +25% stun duration\nDark: +10% application chance -->
   <!-- Contexte: Description / infobulle -->
@@ -3379,7 +3379,7 @@
 
   <!-- EN: Applies the power of prediction to safeguard the chronomancer.\nThis skill reduces the amount of mental focus required to retain a precognitive state while simultaneously increasing reaction speed to predicted dangers.\n\nLevel 0: -24% Consciousness, -10% aiming delay, +3% mental break threshold, +5% melee dodge chance, 5% chance to predict and avoid physical attacks\n\nLevel 5: -10% Consciousness, -20% aiming delay, +6% mental break threshold, +15% melee dodge chance, 55% chance to predict and avoid physical attacks -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Prediction_pwr_desc>Met le pouvoir de la prédiction au service du chronomancien.\nCette compétence réduit la concentration mentale nécessaire à l'état de précognition et accélère les réactions face aux dangers prédits.\n\nNiveau 0 : -24 % de conscience, -10 % de délai de visée, +3 % de seuil de crise mentale, +5 % d'esquive en mêlée, 5 % de chances de prédire et d'éviter les attaques physiques\n\nNiveau 5 : -10 % de conscience, -20 % de délai de visée, +6 % de seuil de crise mentale, +15 % d'esquive en mêlée, 55 % de chances de prédire et d'éviter les attaques physiques</TM_Prediction_pwr_desc>
+  <TM_Prediction_pwr_desc>Met le pouvoir de la prédiction au service du chronomancien.\nCette compétence réduit la concentration mentale nécessaire à l'état de précognition et accélère les réactions face aux dangers prédits.\n\nNiveau 0 : -24 % de conscience, -10 % de délai de visée, +3 % de seuil de crise de nerfs, +5 % d'esquive en mêlée, 5 % de chances de prédire et d'éviter les attaques physiques\n\nNiveau 5 : -10 % de conscience, -20 % de délai de visée, +6 % de seuil de crise de nerfs, +15 % d'esquive en mêlée, 55 % de chances de prédire et d'éviter les attaques physiques</TM_Prediction_pwr_desc>
 
   <!-- EN: Reduces amount of mana regeneration required to maintain Prediction.\n\nLevel 0: -50% mana regeneration\nLevel 1: -45% mana regeneration\nLevel 2: -40% mana regeneration\nLevel 3: -35% mana regeneration -->
   <!-- Contexte: Description / infobulle -->
@@ -3391,7 +3391,7 @@
 
   <!-- EN: Increases the chance of favorable results when using Alter Fate. The primary objective when altering fate is to prevent the prediction; at level 3, it is possible to undo environmental conditions (heat wave, flash storm, etc) for a short period after they occur.\n\nLevel 0: 25% prevention chance\nLevel 1: 30% prevention chance\nLevel 2: 35% prevention chance\nLevel 3: 40% prevention chance; alter environmental conditions -->
   <!-- Contexte: Description / infobulle -->
-  <TM_AlterFate_pwr_desc>Augmente les chances d'un résultat favorable en altérant le destin. Le but premier est d'empêcher la prédiction ; au niveau 3, il est possible d'annuler des conditions environnementales (canicule, orage éclair, etc.) peu après leur apparition.\n\nNiveau 0 : 25 % de chances de prévention\nNiveau 1 : 30 % de chances de prévention\nNiveau 2 : 35 % de chances de prévention\nNiveau 3 : 40 % de chances de prévention ; altère les conditions environnementales</TM_AlterFate_pwr_desc>
+  <TM_AlterFate_pwr_desc>Augmente les chances d'un résultat favorable en altérant le destin. Le but premier est d'empêcher la prédiction ; au niveau 3, il est possible d'annuler des conditions environnementales (vague de chaleur, tempête d'éclairs, etc.) peu après leur apparition.\n\nNiveau 0 : 25 % de chances de prévention\nNiveau 1 : 30 % de chances de prévention\nNiveau 2 : 35 % de chances de prévention\nNiveau 3 : 40 % de chances de prévention ; altère les conditions environnementales</TM_AlterFate_pwr_desc>
 
   <!-- EN: Reduces the mana cost required to use Alter Fate by 10% per skill level. -->
   <!-- Contexte: Description / infobulle -->
@@ -3894,7 +3894,7 @@
   <!-- EN: Increases the willpower of the empath, decreasing the susceptibility of succumbing to their emotions and increasing the chance to transfer positive emotions.\nMental Break Resistance: [0,5,9,12,13,15]%\nPositive Vibe Chance: [5,10,15,20,25]% -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : [0,5,9,12,13,15] [5,10,15,20,25] -->
-  <TM_Empathy_pwr_desc>Augmente la volonté de l'empathe, qui cède moins facilement à ses émotions et transmet plus souvent des émotions positives.\nRésistance aux crises mentales : [0,5,9,12,13,15] %\nChances d'onde positive : [5,10,15,20,25] %</TM_Empathy_pwr_desc>
+  <TM_Empathy_pwr_desc>Augmente la volonté de l'empathe, qui cède moins facilement à ses émotions et transmet plus souvent des émotions positives.\nRésistance aux crises de nerfs : [0,5,9,12,13,15] %\nChances d'onde positive : [5,10,15,20,25] %</TM_Empathy_pwr_desc>
 
   <!-- EN: Increases range of empathy by 3c and frequency of emotional vibes by 2s per skill level. Default frequency is once every 21s. -->
   <!-- Contexte: Description / infobulle -->
@@ -4331,7 +4331,7 @@
 
   <!-- EN: Advances training as a bladedancer. Each level requires 2 skill points to train and upgrades the class trait.\nLevel 0: Melee Hit Chance +3, Movement +0.15, Mental Break Threshold -3%\nLevel 1: Melee Hit Chance +6, Movement +0.20, Mental Break Threshold -5%\nLevel 2: Melee Hit Chance +10, Movement +0.30, Mental Break Threshold -8%, Pain Threshold +5%\nLevel 3: Melee Hit Chance +15, Movement +0.40, Mental Break Threshold -10%, Pain Threshold +10% -->
   <!-- Contexte: Description / infobulle -->
-  <TM_BladeFocus_pwr_desc>Poursuit l'entraînement de danselame. Chaque niveau nécessite 2 points et améliore le trait de classe.\nNiveau 0 : toucher en mêlée +3, mouvement +0,15, seuil de crise mentale -3 %\nNiveau 1 : toucher en mêlée +6, mouvement +0,20, seuil de crise mentale -5 %\nNiveau 2 : toucher en mêlée +10, mouvement +0,30, seuil de crise mentale -8 %, seuil de douleur +5 %\nNiveau 3 : toucher en mêlée +15, mouvement +0,40, seuil de crise mentale -10 %, seuil de douleur +10 %</TM_BladeFocus_pwr_desc>
+  <TM_BladeFocus_pwr_desc>Poursuit l'entraînement de danselame. Chaque niveau nécessite 2 points et améliore le trait de classe.\nNiveau 0 : toucher en mêlée +3, mouvement +0,15, seuil de crise de nerfs -3 %\nNiveau 1 : toucher en mêlée +6, mouvement +0,20, seuil de crise de nerfs -5 %\nNiveau 2 : toucher en mêlée +10, mouvement +0,30, seuil de crise de nerfs -8 %, seuil de douleur +5 %\nNiveau 3 : toucher en mêlée +15, mouvement +0,40, seuil de crise de nerfs -10 %, seuil de douleur +10 %</TM_BladeFocus_pwr_desc>
 
   <!-- EN: Improves mastery over the body.  Each level requires 2 skill points to train.\nLevel 0: Movement +10%, Manipulation +10%\nLevel 1: Movement +15%, Manipulation +15%\nLevel 2: Movement +20%, Manipulation +20%, Breathing +10%\nLevel 3: Movement +25%, Manipulation +25%, Breathing +15%, Blood Circulation +10% -->
   <!-- Contexte: Description / infobulle -->
@@ -4803,7 +4803,7 @@
 
   <!-- EN: Increases regeneration rates for wounds, diseases and addictions by 10% per skill level. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_Meditate_pwr_desc>Augmente la vitesse de guérison des blessures, maladies et dépendances de 10 % par niveau.</TM_Meditate_pwr_desc>
+  <TM_Meditate_pwr_desc>Augmente la vitesse de guérison des blessures, maladies et addictions de 10 % par niveau.</TM_Meditate_pwr_desc>
 
   <!-- EN: Increases ch'i gained during meditation by 10% per skill level. -->
   <!-- Contexte: Description / infobulle -->
@@ -5189,7 +5189,7 @@
 
   <!-- EN: Increases radius of shadow fog by 10% per skill point and cloak of shadows also applies movement and manipulation bonuses of 20% per skill point. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_VeilOfShadows_ver_desc>Augmente le rayon du brouillard d'ombre de 10 % par point ; la cape des ombres accorde aussi 20 % de mouvement et de manipulation par point.</TM_VeilOfShadows_ver_desc>
+  <TM_VeilOfShadows_ver_desc>Augmente le rayon du brouillard d'ombre de 10 % par point ; la cape d'ombre accorde aussi 20 % de mouvement et de manipulation par point.</TM_VeilOfShadows_ver_desc>
 
   <!-- EN: Lingering Shadow -->
   <TM_ShadowWalk_pwr>Ombre persistante</TM_ShadowWalk_pwr>
@@ -5590,7 +5590,7 @@
 
   <!-- EN: Clear bills related to replication and allow a new replication. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_ReplicateDisabledDesc>Efface les commandes liées à la réplication et permet d'en lancer une nouvelle.</TM_ReplicateDisabledDesc>
+  <TM_ReplicateDisabledDesc>Efface les tâches liées à la réplication et permet d'en lancer une nouvelle.</TM_ReplicateDisabledDesc>
 
   <!-- EN: Promote To Wanderer -->
   <TM_PromoteWanderer>Promouvoir vagabond</TM_PromoteWanderer>
@@ -5651,7 +5651,7 @@
 
   <!-- EN: Toggles active defenses. The golem will activate if an enemy enters its threat range. Threat range may be adjusted a golem by selecting the dormant golem and opening the golem tab. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_GolemActiveDefenseToggleDesc>Active ou désactive les défenses actives. Le golem s'éveille si un ennemi entre dans sa zone de menace, réglable dans l'onglet Golem du golem dormant.</TM_GolemActiveDefenseToggleDesc>
+  <TM_GolemActiveDefenseToggleDesc>Active ou désactive les défenses actives. Le golem s'éveille si un ennemi entre dans sa portée de menace, réglable dans l'onglet Golem du golem dormant.</TM_GolemActiveDefenseToggleDesc>
 
   <!-- EN: Upgrades -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
@@ -5663,7 +5663,7 @@
 
   <!-- EN: Determines the distance the golem will detect and activate to engage a hostile target; this value also determines the distance an active golem will engage a threat. Setting this value to 0 will prevent a dormant golem from activating from a nearby threat. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_GolemThreatRangeDesc>Distance à laquelle le golem détecte une cible hostile et s'éveille pour l'affronter ; c'est aussi la distance d'engagement d'un golem actif. Réglée sur 0, une menace proche ne réveille pas un golem dormant.</TM_GolemThreatRangeDesc>
+  <TM_GolemThreatRangeDesc>Distance à laquelle le golem détecte une cible hostile et s'éveille pour l'affronter ; c'est aussi la distance d'engagement d'un golem actif. À 0, une menace proche ne réveille pas un golem dormant.</TM_GolemThreatRangeDesc>
 
   <!-- EN: Ability threshold:  -->
   <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
@@ -5671,7 +5671,7 @@
 
   <!-- EN: Determines the minimum energy percent required to use abilities that cost energy; the golem will not use abilities that require energy if the energy percent is less than this value. Setting this value to 100% will disable ability use. -->
   <!-- Contexte: Description / infobulle -->
-  <TM_GolemAbilityMinimumDesc>Pourcentage minimal d'énergie pour utiliser des capacités qui en consomment ; sous cette valeur, le golem ne les utilise pas. Réglé sur 100 %, il désactive leur usage.</TM_GolemAbilityMinimumDesc>
+  <TM_GolemAbilityMinimumDesc>Pourcentage minimal d'énergie pour utiliser des capacités qui en consomment ; sous cette valeur, le golem ne les utilise pas. À 100 %, leur usage est désactivé.</TM_GolemAbilityMinimumDesc>
 
   <!-- EN: Rest threshold:  -->
   <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
@@ -5712,7 +5712,7 @@
 
   <!-- EN: When enabled, the golem will remain in a dormant state if there are queued bills. A golem will always remain dormant when a bill is in progress (unfinished upgrade). -->
   <!-- Contexte: Description / infobulle -->
-  <TM_GolemDormantWhenUpgradingDesc>Activé, le golem reste dormant s'il a des commandes en attente. Il reste toujours dormant pendant une amélioration inachevée.</TM_GolemDormantWhenUpgradingDesc>
+  <TM_GolemDormantWhenUpgradingDesc>Activé, le golem reste dormant s'il a des tâches en attente. Il reste toujours dormant pendant une amélioration inachevée.</TM_GolemDormantWhenUpgradingDesc>
 
   <!-- EN: Use abilities while dormant -->
   <TM_GolemUseAbilitiesWhileDormant>Utiliser les capacités à l'état dormant</TM_GolemUseAbilitiesWhileDormant>
@@ -5823,7 +5823,7 @@
 
   <!-- EN: Activate: {0} of .70 mana -->
   <!-- Conserver tels quels : {0} -->
-  <TM_NeedManaToActivatePortal>Activer : {0} sur .70 de mana</TM_NeedManaToActivatePortal>
+  <TM_NeedManaToActivatePortal>Activer : {0} sur 0,70 de mana</TM_NeedManaToActivatePortal>
 
   <!-- EN: Charge: {0}% -->
   <!-- Conserver tels quels : {0} -->
@@ -5855,7 +5855,7 @@
 
   <!-- EN: Enchantment: {0} of .5 mana -->
   <!-- Conserver tels quels : {0} -->
-  <TM_NeedManaForEnchant>Enchantement : {0} sur .5 de mana</TM_NeedManaForEnchant>
+  <TM_NeedManaForEnchant>Enchantement : {0} sur 0,5 de mana</TM_NeedManaForEnchant>
 
   <!-- EN: Golem -->
   <TabGolem>Golem</TabGolem>
