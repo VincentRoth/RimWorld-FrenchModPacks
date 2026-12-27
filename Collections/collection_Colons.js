@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 45 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 46 objets attendus, generes le 2026-12-27.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -34,6 +34,7 @@
   ["2654432921", "Romance On The Rim"],
   ["3562365100", "RunAndGun - Continued"],
   ["3812804328", "Search and Destroy - Reworked"],
+  ["3232242247", "Search and Destroy (Continued)"],
   ["3610670749", "Sewage Tanks"],
   ["2800676538", "Smart Meditation"],
   ["1319782555", "Snap Out!"],

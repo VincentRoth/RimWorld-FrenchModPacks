@@ -63,6 +63,8 @@
     <li IfModActive="memegoddess.runandgun">1.7/T/36c451</li>
     <!-- dreadarm.searchanddestroy -->
     <li IfModActive="dreadarm.searchanddestroy">1.7/T/7a2da2</li>
+    <!-- memegoddess.searchanddestroy -->
+    <li IfModActive="memegoddess.searchanddestroy">1.7/T/4c7d1c</li>
     <!-- mersid.sewagetanks -->
     <li IfModActive="mersid.sewagetanks">1.7/T/9b8add</li>
     <!-- puremj.mjrimmods.smartmeditation -->
@@ -109,6 +111,8 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="wyr3d.worthlessjunkadjusted">1.7/T/40d2e9</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/4a85eb</li>
+    <!-- commun dreadarm.searchanddestroy + memegoddess.searchanddestroy -->
+    <li IfModActive="dreadarm.searchanddestroy,memegoddess.searchanddestroy">1.7/T/4e62fa</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim">1.7/T/54cbff</li>
     <!-- dubwise.dubsbadhygiene sans ferny.progressionwater -->

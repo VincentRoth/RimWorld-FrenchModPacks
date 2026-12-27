@@ -97,29 +97,6 @@
   <!-- Contexte: Infobulle -->
   <SD_ShootFromPositionTooltip>Désactivé par défaut. Dès qu'un tireur en Chercher et détruire peut toucher sa cible, il tire depuis sa position au lieu d'aller se mettre à couvert. Hors de portée, il se déplace toujours jusqu'à pouvoir toucher, vers la position de tir la plus proche, sans chercher de couvert. Le désengagement des tireurs fonctionne toujours. Les combattants au corps à corps et les ordres manuels ne sont pas concernés.</SD_ShootFromPositionTooltip>
 
-  <!-- EN: Cannot activate Search and Destroy for a downed pawn. -->
-  <SD_Reason_Downed>Impossible d'activer Chercher et détruire pour un personnage à terre.</SD_Reason_Downed>
-
-  <!-- EN: Search and Destroy (m) -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <SD_Gizmo_Melee_Label>Chercher et détruire (m)</SD_Gizmo_Melee_Label>
-
-  <!-- EN: Activate search and destroy for a melee pawn. -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
-  <!-- Limite: ~61 car. (EN: 45) max=61 -->
-  <SD_Gizmo_Melee_Description>Active Chercher et détruire pour un combattant au corps à corps.</SD_Gizmo_Melee_Description>
-
-  <!-- EN: Search and Destroy (r) -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <SD_Gizmo_Ranged_Label>Chercher et détruire (d)</SD_Gizmo_Ranged_Label>
-
-  <!-- EN: Activate search and destroy for a ranged pawn. -->
-  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
-  <!-- Limite: ~62 car. (EN: 46) max=62 -->
-  <SD_Gizmo_Ranged_Description>Active Chercher et détruire pour un combattant à distance.</SD_Gizmo_Ranged_Description>
-
   <!-- EN: Use carried Go-juice on engagement -->
   <SD_UseGoJuiceOnEngagement>Utiliser le Go-Juice porté en engageant le combat</SD_UseGoJuiceOnEngagement>
 
