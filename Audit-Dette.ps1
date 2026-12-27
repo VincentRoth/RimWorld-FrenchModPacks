@@ -141,7 +141,7 @@ $termRules = @(
     @{ n = 'luciférium (officiel : luciferium)'; r = '(?i)luciférium' },
     @{ n = 'cellule d''énergie vanométrique (officiel : pile vanométrique)'; r = '(?i)cellules? d''énergie vanom' },
     @{ n = 'élision manquée de « de »'; r = '(?i)de (?:assez|artefact|échauffement)' },
-    @{ n = 'psylanceur (Royalty : psycho-sensible)'; r = '(?i)psylanc' },
+    @{ n = 'psycaster gardé en anglais (psylanceur)'; r = '(?i)(?<!\[)\bpsycaste(?:r?s?)\b(?!\]|-(?:&gt;|>))' },
     @{ n = 'psyconcentration (officiel : concentration psychique)'; r = '(?i)psyconcentration' },
     @{ n = 'tiret long'; r = '—' }
 )
@@ -161,7 +161,7 @@ $pairRules = @(
     @{ n = 'quadrum : saison'; en = '\bquadrums?\b'; r = '\b(?:quadrums?|quadrimestres?|trimestres?|cadrans?)\b' },
     @{ n = 'cooldown : temps de recharge'; en = '\bcooldowns?\b'; r = 'temps de récupération|délais? (?:de récupération|d''attente)' },
     @{ n = 'ideo : idéoligion'; en = '\bideos?\b'; r = '\bidéologies?\b'; not = '\bideolog(?:y|ies)\b' },
-    @{ n = 'psycaster : psycho-sensible'; en = '\bpsycasters?\b'; r = '\bpsychistes?\b|\bpsychomancien' },
+    @{ n = 'psycaster : psylanceur'; en = '\bpsycasters?\b'; r = '\bpsycho-?sensibles?\b|\bunités? psychiques?\b|\bpsychistes?\b|\bpsychomancien' },
     @{ n = 'machining table : établi d''assemblage'; en = '\bmachining (?:table|bench)'; r = '(?:établis?|tables?) (?:d''usinage|de mécanique)' },
     @{ n = 'tailor bench : établi de tissage'; en = '\btailor(?:ing)? (?:bench|table)'; r = '(?:établis?|tables?) de (?:couture|tailleur\b(?! de pierre))' },
     @{ n = 'recreation need : besoin de loisirs'; en = '\b(?:recreation|joy)\b'; r = 'besoins? de (?:plaisir|divertissement|joie)\b' },
