@@ -65,6 +65,8 @@
     <li IfModActive="koberiddle.milkandwoolpatches">1.7/T/3ba60f</li>
     <!-- maximilian.morethrumbos -->
     <li IfModActive="maximilian.morethrumbos">1.7/T/23b117</li>
+    <!-- veterano.mythicages.megafaunabestiary -->
+    <li IfModActive="veterano.mythicages.megafaunabestiary">1.7/T/a8bf59</li>
     <!-- andromeda.niceplantsmenu -->
     <li IfModActive="andromeda.niceplantsmenu">1.7/T/665283</li>
     <!-- regrowth.botr.core -->
@@ -89,8 +91,14 @@
     <li IfModActive="biomesteam.biomesbees,biomesteam.biomescore">1.7/T/3cf25f</li>
     <!-- biomesteam.biomesfossils sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/445301</li>
+    <!-- veterano.mythicages.megafaunabestiary avec ferny.progressionkitchen -->
+    <li IfModActive="veterano.mythicages.megafaunabestiary" IfModActiveAll="ferny.progressionkitchen">1.7/T/58d7bb</li>
+    <!-- veterano.mythicages.megafaunabestiary avec cruesoe.progressionlesskitchen -->
+    <li IfModActive="veterano.mythicages.megafaunabestiary" IfModActiveAll="cruesoe.progressionlesskitchen">1.7/T/639c94</li>
     <!-- zal.animawood sans gorthor.animawoodpaleretexture -->
     <li IfModActive="zal.animawood" IfModNotActive="gorthor.animawoodpaleretexture">1.7/T/74f615</li>
+    <!-- veterano.mythicages.megafaunabestiary sans cruesoe.progressionlesskitchen + ferny.progressionkitchen -->
+    <li IfModActive="veterano.mythicages.megafaunabestiary" IfModNotActive="cruesoe.progressionlesskitchen,ferny.progressionkitchen">1.7/T/833492</li>
     <!-- biomesteam.biomesfossils sans cruesoe.progressionlesshospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModNotActive="cruesoe.progressionlesshospitality">1.7/T/86f7c5</li>
     <!-- commun biomesteam.biomescaverns + biomesteam.biomespollutedlands + biomesteam.geneticsmushkin -->

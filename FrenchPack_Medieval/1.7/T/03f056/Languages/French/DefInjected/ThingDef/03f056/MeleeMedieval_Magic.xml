@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pyrinth blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DV_MeleeWeapon_PyrinthBlade.label>lame de pyrinthe</DV_MeleeWeapon_PyrinthBlade.label>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DV_MeleeWeapon_PyrinthBlade.tools.handle.label>manche</DV_MeleeWeapon_PyrinthBlade.tools.handle.label>
+
+  <!-- EN: point -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_MeleeWeapon_PyrinthBlade.tools.point.label>pointe</DV_MeleeWeapon_PyrinthBlade.tools.point.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DV_MeleeWeapon_PyrinthBlade.tools.edge.label>tranchant</DV_MeleeWeapon_PyrinthBlade.tools.edge.label>
+
+</LanguageData>

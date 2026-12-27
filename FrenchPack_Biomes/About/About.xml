@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Biomes</packageId>
   <name>Traductions françaises - Biomes, plantes et animaux</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : Biomes! Prehistoric, Biomes! Caverns, Biomes! Islands, Biomes! Polluted Lands, ReGrowth 2…
+  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : Biomes! Prehistoric, Biomes! Caverns, Biomes! Islands, Biomes! Polluted Lands, Mythic Ages: Megafauna Bestiary…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -41,6 +41,7 @@ Mods couverts :
 * More filters for animals' pen
 * More Milkable and Shearable Animals
 * More Thrumbos (Retextured)
+* Mythic Ages: Megafauna Bestiary
 * Nice Plants Menu
 * ReGrowth 2
 * ReGrowth: Boiling
@@ -85,6 +86,7 @@ Mods couverts :
     <li>arl85.animalsagefilter</li>
     <li>koberiddle.milkandwoolpatches</li>
     <li>maximilian.morethrumbos</li>
+    <li>veterano.mythicages.megafaunabestiary</li>
     <li>andromeda.niceplantsmenu</li>
     <li>regrowth.botr.core</li>
     <li>regrowth.botr.boilingforest</li>
@@ -103,6 +105,7 @@ Mods couverts :
     <li>joedox.pphhyy.guldennew.fr</li>
     <li>joedox.regrowth.botr.core.fr</li>
     <li>joedox.tw.tangsbiome.rainbowforest.fr</li>
+    <li>joedox.veterano.mythicages.megafaunabestiary.fr</li>
     <li>qux.traductions</li>
   </loadAfter>
 </ModMetaData>

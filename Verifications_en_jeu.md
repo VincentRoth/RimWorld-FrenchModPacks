@@ -33,6 +33,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Carte du monde : 50 noms de points de repère de Vanilla Landmarks Expanded et mots `terrain_word` ; noms générés des vaisseaux ennemis, stations pirates et lieux de VGE2 (générateurs réordonnés pour le français : nom avant l'adjectif, « de » devant `[subject]`, deux règles `ship_prefix` vides ; accord des adjectifs et élision « de Alice » non garantis) (Odyssey, 29/11).
 - [ ] Sites et quêtes de stèle de la faction « Vestiges des pionniers » (Aoba, textes 1.7, 06/12).
 - [ ] Better Traders Guild : « navette des récupérateurs », « plateforme de contrebandiers » (Factions, 27/11).
+- [ ] Xénotypes de Roo : scénarios (« Les Nomades minotaures », « La Tribu minotaure », « Les Bardes sabotés »…) ; noms générés de factions et de lieux minotaures et faes (« arène de le … » contracté) (lot A, 27/12).
 
 ## 3. Menu Architecte et bâtiments
 
@@ -50,6 +51,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Talias Brewery avec Mushroom Beer : « faire fermenter du moût fongique en mushmost » (fût de fermentation), « préparer du moût fongique » (brasserie) ; sans Talias : « Boire du mushmost », fermentation au baril (Processor Framework) (Production, 27/11).
 - [ ] VCE Stews : recettes « cuisiner un ragoût » (cohérence 08/12).
 - [ ] Medical Expansion - Vaccines : recettes « fabriquer 5 … » et « par lots », « fiole » (Médecine 29/11, termes 08/12).
+- [ ] Epochs : tour de potier, âtre à suif, zone de golémancie (libellés des tâches et des recettes) ; Megafauna Bestiary : recettes à noms composés longs (« brasser une potion de foie de sanglier infernal ») (lot A, 27/12).
 
 ## 5. Onglet Santé et opérations
 
@@ -59,6 +61,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Vaccines : maladies inventées (Kindred-Dick, Hansen-Kampff, Voight-Bernstein = nom propre seul ; « fièvre de New Resch », « oripathie » ; necroa inchangé) ; objets « vaccin (X) », « nanovaccin (X) », « archovaccin (X) » ; ordre de `TargetA` / `TargetB` dans l'ordre d'administration ; noms provisoires des recherches (« immunologie de base »…) (Médecine, 29/11).
 - [ ] More Useful Injection : noms « potentiel : … » en minuscules (Médecine, 29/11).
 - [ ] Spacer Pack 2 : blessure « arrachement » (skipwound, raccourci) (Équipement, 28/11).
+- [ ] Epochs - Golems : opérations sur un golem (« insérer un booster d'attaque », « désactiver et démonter ») (lot A, 27/12).
 
 ## 6. Fiches d'information (objets, créatures, armes, véhicules)
 
@@ -81,6 +84,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Véhicules : « Blindage » et « Blindage de base » dans la fiche des pièces ; rôles « canonnier » (caravelle, frégate) et « mitrailleur » (Avro 504) ; boutons de tourelle en majuscule (relecture du 25/12).
 
 - [ ] Mâles et femelles adultes de mods : la femelle doit porter son nom (« jument » pour un cheval nordique ou de Divine Order, « brebis argentée » de Biomes!, « biche auravine »), le mâle le sien (« taureau ravelder », « mégacoq ») (24/12).
+- [ ] Megafauna Bestiary : longueur des noms d'animaux et des stades d'affection (narcose, présence de l'alpha) (lot A, 27/12).
 
 ## 7. Boutons, gizmos et infobulles
 
@@ -128,6 +132,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Humeur : « marqueurs d'enclos à proximité » (VME Memes) (cohérence 08/12) ; pensées de pollution de Mort's Ideology et paliers de laboratoire (Idéologie, 28/11).
 - [ ] Coiffures d'Erin (« Erin's - coupe au bol », noms propres gardés) (Colons, 27/11).
 - [ ] Improved Need Indicator : raccourci « afficher le détail… » (« afficher le détail du besoin au survol de sa jauge ») (Options > Commandes) (encodage réparé, 08/12).
+- [ ] Xénotypes de Roo : historiques accordés au genre (satyresse, faunesse, oikétis), chants mélodiques et leurs états, statistique « lien avec la nature » (lot A, 27/12).
 
 ## 11. Lettres, messages, quêtes et journal
 
@@ -147,6 +152,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Odyssey : Holo-IA (sigles développés laissés en anglais, voix de chaque persona) ; formes « {0} » sans accord (« est en vol », « fait l'objet d'un remplacement automatique ») ; anglais fautif repris tel quel (label identique pour VGE_ShatteredAsteroid et VGE_GiantAsteroid, descriptions copiées de VGE_MechanoidInformationSpire, « board the gravjumper » traduit « aborder le vaisseau ennemi ») (Odyssey, 29/11).
 - [ ] Comps du rituel de lancement de vaisseau (GravTech, Compact Workbenches, VGE) (contrôles du 02-03/12).
 - [ ] Psycasts : 90 invocations de mechs de Mechanitor Sentinel (« Pirate une lointaine usine mécanoïde… ») (Psycasts, 28/11).
+- [ ] Simple Warrants : onglet Primes, création d'une prime (alignement des montants), quêtes « Prime sur … » et motifs ; messages de mort « {PAWN_gender ? … } » de Roo (lot A, 27/12).
 
 ## 12. Réglages des mods (Options > Réglages des mods)
 

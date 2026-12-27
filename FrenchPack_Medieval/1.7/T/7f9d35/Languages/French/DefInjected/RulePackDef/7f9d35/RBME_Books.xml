@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>Book->Words/Misc/Numbers_SmallRoman</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <RBME_XenotypeIndexMinotaurNamer.rulePack.rulesFiles>
+    <li>Book-&gt;Words/Misc/Numbers_SmallRoman</li>
+  </RBME_XenotypeIndexMinotaurNamer.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>title-> Xenotype Index: Minotaurs | [Book]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Book] -->
+  <RBME_XenotypeIndexMinotaurNamer.rulePack.rulesStrings>
+    <li>title-&gt; Index des xénotypes : Minotaures | [Book]</li>
+  </RBME_XenotypeIndexMinotaurNamer.rulePack.rulesStrings>
+
+</LanguageData>

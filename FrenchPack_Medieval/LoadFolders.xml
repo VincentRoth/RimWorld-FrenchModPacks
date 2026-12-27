@@ -29,6 +29,16 @@
     <li IfModActive="onyxae.dragonsdescent">1.7/T/0328f6</li>
     <!-- onyxae.dragonsdescentpatch.guezzy -->
     <li IfModActive="onyxae.dragonsdescentpatch.guezzy">1.7/T/41674a</li>
+    <!-- det.epochsgolems -->
+    <li IfModActive="det.epochsgolems">1.7/T/4ee894</li>
+    <!-- det.epochsincense -->
+    <li IfModActive="det.epochsincense">1.7/T/2d5a78</li>
+    <!-- det.epochspottery -->
+    <li IfModActive="det.epochspottery">1.7/T/4fa895</li>
+    <!-- det.epochspyrinth -->
+    <li IfModActive="det.epochspyrinth">1.7/T/03f056</li>
+    <!-- det.epochstallow -->
+    <li IfModActive="det.epochstallow">1.7/T/18fcca</li>
     <!-- vr.fantasy.biotech -->
     <li IfModActive="vr.fantasy.biotech">1.7/T/1930ee</li>
     <!-- neronix17.forgottenrealms -->
@@ -127,6 +137,16 @@
     <li IfModActive="sierra.rf.housedoyle">1.7/T/571dd9</li>
     <!-- sierra.rf.medievaloverhaul -->
     <li IfModActive="sierra.rf.medievaloverhaul">1.7/T/df0968</li>
+    <!-- v.rooboid.faun -->
+    <li IfModActive="v.rooboid.faun">1.7/T/e9cafa</li>
+    <!-- tug.minotaur -->
+    <li IfModActive="tug.minotaur">1.7/T/6a64a2</li>
+    <!-- tug.minotaur.expanded -->
+    <li IfModActive="tug.minotaur.expanded">1.7/T/7f9d35</li>
+    <!-- tug.satyrfaun.expanded -->
+    <li IfModActive="tug.satyrfaun.expanded">1.7/T/657fa0</li>
+    <!-- tug.satyr -->
+    <li IfModActive="tug.satyr">1.7/T/221595</li>
     <!-- huginn.rwom.integrations -->
     <li IfModActive="huginn.rwom.integrations">1.7/T/23db63</li>
     <!-- botchjob.profaned -->
@@ -155,10 +175,18 @@
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/20fcb1</li>
     <!-- commun dankpyon.medieval.overhaul + onyxae.dragonsdescent -->
     <li IfModActive="dankpyon.medieval.overhaul,onyxae.dragonsdescent">1.7/T/26cf21</li>
+    <!-- tug.minotaur sans oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.pirates + sarg.alphagenes + vanillaexpanded.vaeaccessories + vanillaexpanded.vanillatraitsexpanded + vanillaexpanded.vwehw -->
+    <li IfModActive="tug.minotaur" IfModNotActive="oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.pirates,sarg.alphagenes,vanillaexpanded.vaeaccessories,vanillaexpanded.vanillatraitsexpanded,vanillaexpanded.vwehw">1.7/T/27178b</li>
     <!-- commun neronix17.outland.core + neronix17.outland.redburnpact -->
     <li IfModActive="neronix17.outland.core,neronix17.outland.redburnpact">1.7/T/27aa42</li>
+    <!-- det.epochspyrinth sans ferny.progressionfantasy -->
+    <li IfModActive="det.epochspyrinth" IfModNotActive="ferny.progressionfantasy">1.7/T/2ddd91</li>
+    <!-- tug.minotaur avec danzinagri.mmmm.integrations.items -->
+    <li IfModActive="tug.minotaur" IfModActiveAll="danzinagri.mmmm.integrations.items">1.7/T/3079ac</li>
     <!-- commun dankpyon.medieval.overhaul + oskarpotocki.vanillafactionsexpanded.core -->
     <li IfModActive="dankpyon.medieval.overhaul,oskarpotocki.vanillafactionsexpanded.core">1.7/T/39445c</li>
+    <!-- tug.satyrfaun.expanded sans cruesoe.progressionlessattire + ferny.progressionattire -->
+    <li IfModActive="tug.satyrfaun.expanded" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/3cdcfb</li>
     <!-- eeg.moxasf sans cruesoe.progressionlessstorage + ferny.progressionstorage -->
     <li IfModActive="eeg.moxasf" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">1.7/T/3dd147</li>
     <!-- dankpyon.medieval.overhaul sans ferny.progressionagriculture -->
@@ -167,6 +195,8 @@
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="ferny.progressionscenarios">1.7/T/3e8234</li>
     <!-- nunahuralshamikh.medp sans joedaly.medmeds.mo -->
     <li IfModActive="nunahuralshamikh.medp" IfModNotActive="joedaly.medmeds.mo">1.7/T/40c6c5</li>
+    <!-- tug.satyrfaun.expanded avec ferny.progressionattire -->
+    <li IfModActive="tug.satyrfaun.expanded" IfModActiveAll="ferny.progressionattire">1.7/T/42e604</li>
     <!-- commun onyxae.dragonsdescent + onyxae.dragonsdescentpatch.guezzy -->
     <li IfModActive="onyxae.dragonsdescent,onyxae.dragonsdescentpatch.guezzy">1.7/T/4411b4</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressionattire -->
@@ -177,6 +207,8 @@
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="dankpyon.medieval.overhaul" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/51ac63</li>
     <!-- huginn.rwom.integrations sans ceteam.combatextended -->
     <li IfModActive="huginn.rwom.integrations" IfModNotActive="ceteam.combatextended">1.7/T/51ce1b</li>
+    <!-- tug.minotaur sans danzinagri.mmmm.integrations.items -->
+    <li IfModActive="tug.minotaur" IfModNotActive="danzinagri.mmmm.integrations.items">1.7/T/5efec6</li>
     <!-- dankpyon.medieval.overhaul.house.roxmont avec ferny.progressionattire -->
     <li IfModActive="dankpyon.medieval.overhaul.house.roxmont" IfModActiveAll="ferny.progressionattire">1.7/T/5fb035</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessattire -->
@@ -185,12 +217,16 @@
     <li IfModActive="torann.arimworldofmagic" IfModActiveAll="huginn.rwom.integrations">1.7/T/60bbb4</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessarsenal -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/63611f</li>
+    <!-- commun tug.satyr + v.rooboid.faun -->
+    <li IfModActive="tug.satyr,v.rooboid.faun">1.7/T/643160</li>
     <!-- dankpyon.medieval.overhaul sans eeg.moxasf -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="eeg.moxasf">1.7/T/647eec</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlessdrugs + ferny.progressiondrugs -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="cruesoe.progressionlessdrugs,ferny.progressiondrugs">1.7/T/655ecf</li>
     <!-- commun onyxae.dragonsdescent + ravvy.dd.void.addon -->
     <li IfModActive="onyxae.dragonsdescent,ravvy.dd.void.addon">1.7/T/666658</li>
+    <!-- commun tug.minotaur + tug.satyr + v.rooboid.faun -->
+    <li IfModActive="tug.minotaur,tug.satyr,v.rooboid.faun">1.7/T/6b112c</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlessfurniture + ferny.progressionfurniture -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">1.7/T/6b2e25</li>
     <!-- commun botchjob.ancientarmory + botchjob.possessedweapons -->
@@ -201,8 +237,12 @@
     <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6e18e4</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressionhospitality -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="ferny.progressionhospitality">1.7/T/70b72f</li>
+    <!-- tug.minotaur avec oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.pirates + sarg.alphagenes + vanillaexpanded.vaeaccessories + vanillaexpanded.vanillatraitsexpanded + vanillaexpanded.vwehw -->
+    <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.pirates,sarg.alphagenes,vanillaexpanded.vaeaccessories,vanillaexpanded.vanillatraitsexpanded,vanillaexpanded.vwehw" IfModActiveAll="tug.minotaur">1.7/T/764ed1</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlesswater -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlesswater">1.7/T/77820a</li>
+    <!-- tug.satyrfaun.expanded avec cruesoe.progressionlessattire -->
+    <li IfModActive="tug.satyrfaun.expanded" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/7bac37</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressionproduction -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="ferny.progressionproduction">1.7/T/7d87e8</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressionstorage -->
@@ -215,6 +255,8 @@
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessdrugs">1.7/T/811f44</li>
     <!-- dankpyon.medieval.overhaul avec eeg.medievaloverhaul.qolfixes -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="eeg.medievaloverhaul.qolfixes">1.7/T/827497</li>
+    <!-- det.epochspyrinth avec ferny.progressionfantasy -->
+    <li IfModActive="det.epochspyrinth" IfModActiveAll="ferny.progressionfantasy">1.7/T/86f438</li>
     <!-- van.beasts sans dankpyon.medieval.overhaul -->
     <li IfModActive="van.beasts" IfModNotActive="dankpyon.medieval.overhaul">1.7/T/897112</li>
     <!-- huginn.rwom.integrations avec ceteam.combatextended -->
@@ -235,6 +277,8 @@
     <li IfModActive="vr.fantasy.biotech" IfModActiveAll="wyr3d.worthlessjunkadjusted">1.7/T/9c4822</li>
     <!-- onyxae.dragonsdescent sans onyxae.dragonsdescentpatch.guezzy -->
     <li IfModActive="onyxae.dragonsdescent" IfModNotActive="onyxae.dragonsdescentpatch.guezzy">1.7/T/9d29a4</li>
+    <!-- tug.satyr sans tug.satyrfaun.expanded + v.rooboid.faun -->
+    <li IfModActive="tug.satyr" IfModNotActive="tug.satyrfaun.expanded,v.rooboid.faun">1.7/T/9de153</li>
     <!-- commun joedaly.medmeds.mo + nunahuralshamikh.medp -->
     <li IfModActive="joedaly.medmeds.mo,nunahuralshamikh.medp">1.7/T/a1d0b4</li>
     <!-- dankpyon.medieval.overhaul sans eeg.medievaloverhaul.qolfixes -->
@@ -249,6 +293,8 @@
     <li IfModActive="joedaly.medmeds.mo,nunahuralshamikh.medp,vat.epoeforked" IfModNotActive="dibolic.FrenchModsPack.Medecine">1.7/T/aa8425</li>
     <!-- commun dankpyon.medieval.overhaul + joedaly.medmeds.mo -->
     <li IfModActive="dankpyon.medieval.overhaul,joedaly.medmeds.mo">1.7/T/ac7569</li>
+    <!-- det.epochspottery sans det.epochsgolems -->
+    <li IfModActive="det.epochspottery" IfModNotActive="det.epochsgolems">1.7/T/aea971</li>
     <!-- dankpyon.medieval.overhaul.house.roxmont sans ferny.progressionattire -->
     <li IfModActive="dankpyon.medieval.overhaul.house.roxmont" IfModNotActive="ferny.progressionattire">1.7/T/b25b95</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
@@ -261,6 +307,8 @@
     <li IfModActive="eeg.moxasf" IfModActiveAll="cruesoe.progressionlessstorage">1.7/T/bdb624</li>
     <!-- torann.arimworldofmagic sans huginn.rwom.integrations -->
     <li IfModActive="torann.arimworldofmagic" IfModNotActive="huginn.rwom.integrations">1.7/T/be514c</li>
+    <!-- commun det.epochsgolems + det.epochspottery -->
+    <li IfModActive="det.epochsgolems,det.epochspottery">1.7/T/c06b36</li>
     <!-- trickity.conversion.staff avec lyn.magicalconversionstaff -->
     <li IfModActive="trickity.conversion.staff" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/c31837</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
@@ -271,6 +319,10 @@
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessproduction">1.7/T/ccd098</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessfurniture -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessfurniture">1.7/T/ce97cb</li>
+    <!-- tug.satyr avec tug.satyrfaun.expanded + v.rooboid.faun -->
+    <li IfModActive="tug.satyrfaun.expanded,v.rooboid.faun" IfModActiveAll="tug.satyr">1.7/T/d5ae37</li>
+    <!-- tug.minotaur.expanded avec rooboid.gorgon -->
+    <li IfModActive="rooboid.gorgon" IfModActiveAll="tug.minotaur.expanded">1.7/T/d92bb8</li>
     <!-- commun salvador143.medievaltraps + salvador143.mthings.geysers + salvador143.mthings.medical -->
     <li IfModActive="salvador143.medievaltraps,salvador143.mthings.geysers,salvador143.mthings.medical">1.7/T/d99383</li>
     <!-- dankpyon.medieval.overhaul avec joeownage.overlap.remover -->
@@ -291,6 +343,8 @@
     <li IfModActive="vr.fantasy.biotech" IfModActiveAll="ferny.betterarchitect">1.7/T/f1825d</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlesskitchen -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlesskitchen">1.7/T/f26188</li>
+    <!-- tug.minotaur.expanded sans rooboid.gorgon -->
+    <li IfModActive="tug.minotaur.expanded" IfModNotActive="rooboid.gorgon">1.7/T/f51f0b</li>
     <!-- neronix17.outland.core sans neronix17.outland.redburnpact -->
     <li IfModActive="neronix17.outland.core" IfModNotActive="neronix17.outland.redburnpact">1.7/T/f55ddd</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlessstorage + ferny.progressionstorage -->

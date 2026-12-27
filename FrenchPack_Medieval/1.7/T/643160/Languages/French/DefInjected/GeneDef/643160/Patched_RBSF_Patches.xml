@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: horizontal pupils -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RBSF_HorizontalPupils.label>pupilles horizontales</RBSF_HorizontalPupils.label>
+  <!-- EN: Carriers of this gene have horizontal, slit-shaped pupils. These widen the carrier's field of view, though it's harder to see what's near, above and below them. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <RBSF_HorizontalPupils.description>Les porteurs de ce gène ont des pupilles horizontales en forme de fente. Elles élargissent leur champ de vision, mais rendent plus difficile à voir ce qui est près d'eux, au-dessus ou au-dessous.</RBSF_HorizontalPupils.description>
+  <!-- EN: hori -->
+  <RBSF_HorizontalPupils.symbolPack.prefixSymbols.0.symbol>hori</RBSF_HorizontalPupils.symbolPack.prefixSymbols.0.symbol>
+  <!-- EN: pano -->
+  <RBSF_HorizontalPupils.symbolPack.prefixSymbols.1.symbol>pano</RBSF_HorizontalPupils.symbolPack.prefixSymbols.1.symbol>
+  <!-- EN: prey -->
+  <RBSF_HorizontalPupils.symbolPack.prefixSymbols.2.symbol>proie</RBSF_HorizontalPupils.symbolPack.prefixSymbols.2.symbol>
+  <!-- EN: elon -->
+  <!-- Auto (officiel) : à relire -->
+  <RBSF_HorizontalPupils.symbolPack.prefixSymbols.3.symbol>allongé</RBSF_HorizontalPupils.symbolPack.prefixSymbols.3.symbol>
+  <!-- EN: gate -->
+  <RBSF_HorizontalPupils.symbolPack.suffixSymbols.0.symbol>gate</RBSF_HorizontalPupils.symbolPack.suffixSymbols.0.symbol>
+  <!-- EN: zontal -->
+  <RBSF_HorizontalPupils.symbolPack.suffixSymbols.1.symbol>zontal</RBSF_HorizontalPupils.symbolPack.suffixSymbols.1.symbol>
+  <!-- EN: rama -->
+  <RBSF_HorizontalPupils.symbolPack.suffixSymbols.2.symbol>rama</RBSF_HorizontalPupils.symbolPack.suffixSymbols.2.symbol>
+  <!-- EN: plane -->
+  <RBSF_HorizontalPupils.symbolPack.suffixSymbols.3.symbol>plan</RBSF_HorizontalPupils.symbolPack.suffixSymbols.3.symbol></LanguageData>

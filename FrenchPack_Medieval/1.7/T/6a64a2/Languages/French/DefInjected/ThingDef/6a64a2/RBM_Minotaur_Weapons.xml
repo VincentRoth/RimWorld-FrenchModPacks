@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: epsilon axe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.motzcoalition) : à relire -->
+  <RBME_EpsilonAxe.label>hache epsilon</RBME_EpsilonAxe.label>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBME_EpsilonAxe.tools.handle.label>manche</RBME_EpsilonAxe.tools.handle.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBME_EpsilonAxe.tools.head.label>tête</RBME_EpsilonAxe.tools.head.label>
+
+  <!-- EN: bullslinger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <RBM_Bullslinger.label>arc taurin</RBM_Bullslinger.label>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <RBM_Bullslinger.tools.limb.label>branche</RBM_Bullslinger.tools.limb.label>
+
+  <!-- EN: bullslinger -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RBM_Bullslinger.verbs.Verb_Shoot.label>arc taurin</RBM_Bullslinger.verbs.Verb_Shoot.label>
+
+  <!-- EN: obsidian arrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.core) : à relire -->
+  <Proj_ObsidianArrow.label>flèche en obsidienne</Proj_ObsidianArrow.label>
+
+  <!-- EN: taurail gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <RBM_TaurailGun.label>canon taurail</RBM_TaurailGun.label>
+
+  <!-- EN: rail -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.reinforcedmechanoid2) : à relire -->
+  <RBM_TaurailGun.tools.rail.label>rail</RBM_TaurailGun.tools.rail.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBM_TaurailGun.tools.stock.label>crosse</RBM_TaurailGun.tools.stock.label>
+
+  <!-- EN: taurail gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RBM_TaurailGun.verbs.Verb_Shoot.label>canon taurail</RBM_TaurailGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: obsidian bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Proj_ObsidianBullet.label>balle en obsidienne</Proj_ObsidianBullet.label>
+
+  <!-- EN: labrys -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <RBM_Labrys.label>labrys</RBM_Labrys.label>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBM_Labrys.tools.handle.label>manche</RBM_Labrys.tools.handle.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Labrys.tools.head.label>tête</RBM_Labrys.tools.head.label>
+
+  <!-- EN: damocles -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <RBM_Damocles.label>damoclès</RBM_Damocles.label>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <RBM_Damocles.tools.handle.label>manche</RBM_Damocles.tools.handle.label>
+
+  <!-- EN: point -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Damocles.tools.point.label>pointe</RBM_Damocles.tools.point.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Damocles.tools.edge.label>tranchant</RBM_Damocles.tools.edge.label>
+
+  <!-- EN: critical hit -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RBM_Damocles.tools.critical_hit.label>coup critique</RBM_Damocles.tools.critical_hit.label>
+
+  <!-- EN: oxenammer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <RBM_Oxenammer.label>marteau taurin</RBM_Oxenammer.label>
+
+  <!-- EN: A tyrannical hammer, impossible for a baseliner to wield in battle. Its immense weight makes it impossible to dodge incoming attacks.\n\nIt's also exhausting to carry around, drastically reducing a pawn's ability to stay awake. However, it can crush bones into stardust in just one swing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RBM_Oxenammer.description>Un marteau tyrannique, impossible à manier au combat pour un humain ordinaire. Son poids immense empêche d'esquiver les attaques.\n\nIl est aussi épuisant à porter, ce qui réduit fortement la capacité du personnage à rester éveillé. En revanche, il réduit les os en poussière d'étoiles d'un seul coup.</RBM_Oxenammer.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Oxenammer.tools.head.label>tête</RBM_Oxenammer.tools.head.label>
+
+  <!-- EN: tunbell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <RBM_Tunbell.label>diapason</RBM_Tunbell.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Tunbell.tools.head.label>tête</RBM_Tunbell.tools.head.label>
+
+  <!-- EN: butt -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <RBM_Tunbell.tools.butt.label>crosse</RBM_Tunbell.tools.butt.label>
+
+  <!-- EN: midaspear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <RBM_Midaspear.label>lance de Midas</RBM_Midaspear.label>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Midaspear.tools.shaft.label>hampe</RBM_Midaspear.tools.shaft.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <RBM_Midaspear.tools.head.label>tête</RBM_Midaspear.tools.head.label>
+
+</LanguageData>

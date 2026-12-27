@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 40 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 41 objets attendus, generes le 2026-12-27.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -36,6 +36,7 @@
   ["2558978295", "More filters for animals\u0027 pen"],
   ["3453878341", "More Milkable and Shearable Animals"],
   ["2849164933", "More Thrumbos (Retextured)"],
+  ["3537788184", "Mythic Ages: Megafauna Bestiary"],
   ["3685058533", "Nice Plants Menu"],
   ["2260097569", "ReGrowth 2"],
   ["2981924439", "ReGrowth: Boiling"],

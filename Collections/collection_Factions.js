@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 66 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 67 objets attendus, generes le 2026-12-27.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -54,6 +54,7 @@
   ["2886202254", "Settlements buy more"],
   ["3487185451", "Show work site faction relations"],
   ["3808115871", "Shuttles - More Variety"],
+  ["2676828755", "Simple Warrants"],
   ["3434062120", "Smarter Capture Them"],
   ["3400608063", "Social Experience from Trade"],
   ["1551336515", "Sometimes Raids Go Wrong"],

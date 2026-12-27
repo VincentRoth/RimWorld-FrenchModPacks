@@ -47,6 +47,8 @@
     <li IfModActive="imranfish.xmlextensions">1.7/T/6bfa78</li>
     <!-- vanillaracesexpanded.insector avec danzinagri.mmmm.convergence.genetics -->
     <li IfModActive="vanillaracesexpanded.insector" IfModActiveAll="danzinagri.mmmm.convergence.genetics" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/2ea296</li>
+    <!-- tug.minotaur avec danzinagri.mmmm.integrations.items -->
+    <li IfModActive="tug.minotaur" IfModActiveAll="danzinagri.mmmm.integrations.items" IfModNotActive="dibolic.FrenchModsPack.Medieval">1.7/T/3079ac</li>
     <!-- sarg.alphagenes avec danzinagri.mmmm.convergence.genetics -->
     <li IfModActive="sarg.alphagenes" IfModActiveAll="danzinagri.mmmm.convergence.genetics" IfModNotActive="dibolic.FrenchModsPack.Alpha">1.7/T/f9cb2d</li>
   </v1.7>

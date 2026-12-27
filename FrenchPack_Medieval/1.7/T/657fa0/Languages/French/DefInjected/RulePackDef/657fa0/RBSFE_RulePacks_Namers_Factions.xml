@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>FaunPre->Names/Faun/Prefix_Faun</li>
+    <li>SatyrPre->Names/Satyr/Prefix_Satyr</li>
+    <li>FaeSuf->WordParts/Factions/Suffix_FaeFaction</li>
+    <li>FaeFac->Names/Factions/Unique_FaeFaction</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerSatyrFaunBaseExpanded.rulePack.rulesFiles>
+    <li>FaunPre-&gt;Names/Faun/Prefix_Faun</li>
+    <li>SatyrPre-&gt;Names/Satyr/Prefix_Satyr</li>
+    <li>FaeSuf-&gt;WordParts/Factions/Suffix_FaeFaction</li>
+    <li>FaeFac-&gt;Names/Factions/Unique_FaeFaction</li>
+  </NamerSatyrFaunBaseExpanded.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=8)->[FaeFac]</li>
+    <li>r_name->Travellers of [FaeFac]</li>
+    <li>r_name->Nomads of [FaeFac]</li>
+    <li>r_name->Fae of [FaeFac]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FaeFac] -->
+  <NamerFactionFaeTribe.rulePack.rulesStrings>
+    <li>r_name(p=8)-&gt;[FaeFac]</li>
+    <li>r_name-&gt;Voyageurs de [FaeFac]</li>
+    <li>r_name-&gt;Nomades de [FaeFac]</li>
+    <li>r_name-&gt;Faes de [FaeFac]</li>
+  </NamerFactionFaeTribe.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[FaunPre][FaeSuf]</li>
+    <li>r_name->[SatyrPre][FaeSuf]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FaunPre] [FaeSuf] [SatyrPre] -->
+  <NamerSettlementFaeTribe.rulePack.rulesStrings>
+    <li>r_name-&gt;[FaunPre][FaeSuf]</li>
+    <li>r_name-&gt;[SatyrPre][FaeSuf]</li>
+  </NamerSettlementFaeTribe.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_leaderTitle->[FaeLeader]</li>
+    <li>FaeLeader->Paragon</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FaeLeader] -->
+  <NamerFae_Leader.rulePack.rulesStrings>
+    <li>r_leaderTitle-&gt;[FaeLeader]</li>
+    <li>FaeLeader-&gt;parangon</li>
+  </NamerFae_Leader.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityName->[FaeDeity]</li>
+    <li>FaeDeity->Nomhoyi</li>
+    <li>FaeDeity->Oshosi</li>
+    <li>FaeDeity->Ash</li>
+    <li>FaeDeity->Tonantzin</li>
+    <li>FaeDeity->Ngen</li>
+    <li>FaeDeity->Loco</li>
+    <li>FaeDeity->Hebo</li>
+    <li>FaeDeity->Indra</li>
+    <li>FaeDeity->Aranyani</li>
+    <li>FaeDeity->Sa</li>
+    <li>FaeDeity->Lief</li>
+    <li>FaeDeity->Kishar</li>
+    <li>FaeDeity->Medeina</li>
+    <li>FaeDeity->Druantia</li>
+    <li>FaeDeity->Sucellus</li>
+    <li>FaeDeity->Selvans</li>
+    <li>FaeDeity->Tapio</li>
+    <li>FaeDeity->Mlande</li>
+    <li>FaeDeity->Atlas</li>
+    <li>FaeDeity->Gaia</li>
+    <li>FaeDeity->Nile</li>
+    <li>FaeDeity->Nerthus</li>
+    <li>FaeDeity->Artemis</li>
+    <li>FaeDeity->Kore</li>
+    <li>FaeDeity->Persephone</li>
+    <li>FaeDeity->Apollo</li>
+    <li>FaeDeity->Aphrodite</li>
+    <li>FaeDeity->Demeter</li>
+    <li>FaeDeity->Dryad</li>
+    <li>FaeDeity->Nyx</li>
+    <li>FaeDeity->Aurae</li>
+    <li>FaeDeity->Gauranlia</li>
+    <li>FaeDeity->Pan</li>
+    <li>FaeDeity->Physis</li>
+    <li>FaeDeity->Rhea</li>
+    <li>FaeDeity->Selene</li>
+    <li>FaeDeity->Yggdrasil</li>
+    <li>FaeDeity->Grovea</li>
+    <li>FaeDeity->Rhea</li>
+    <li>FaeDeity->Zapis</li>
+    <li>FaeDeity->Deku</li>
+    <li>FaeDeity->Mokujin</li>
+    <li>FaeDeity->Bulbea</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FaeDeity] -->
+  <NamerFae_Deity.rulePack.rulesStrings>
+    <li>r_deityName-&gt;[FaeDeity]</li>
+    <li>FaeDeity-&gt;Nomhoyi</li>
+    <li>FaeDeity-&gt;Oshosi</li>
+    <li>FaeDeity-&gt;Ash</li>
+    <li>FaeDeity-&gt;Tonantzin</li>
+    <li>FaeDeity-&gt;Ngen</li>
+    <li>FaeDeity-&gt;Loco</li>
+    <li>FaeDeity-&gt;Hébo</li>
+    <li>FaeDeity-&gt;Indra</li>
+    <li>FaeDeity-&gt;Aranyani</li>
+    <li>FaeDeity-&gt;Sa</li>
+    <li>FaeDeity-&gt;Lief</li>
+    <li>FaeDeity-&gt;Kishar</li>
+    <li>FaeDeity-&gt;Medeina</li>
+    <li>FaeDeity-&gt;Druantia</li>
+    <li>FaeDeity-&gt;Sucellus</li>
+    <li>FaeDeity-&gt;Selvans</li>
+    <li>FaeDeity-&gt;Tapio</li>
+    <li>FaeDeity-&gt;Mlande</li>
+    <li>FaeDeity-&gt;Atlas</li>
+    <li>FaeDeity-&gt;Gaïa</li>
+    <li>FaeDeity-&gt;Nil</li>
+    <li>FaeDeity-&gt;Nerthus</li>
+    <li>FaeDeity-&gt;Artémis</li>
+    <li>FaeDeity-&gt;Coré</li>
+    <li>FaeDeity-&gt;Perséphone</li>
+    <li>FaeDeity-&gt;Apollon</li>
+    <li>FaeDeity-&gt;Aphrodite</li>
+    <li>FaeDeity-&gt;Déméter</li>
+    <li>FaeDeity-&gt;Dryade</li>
+    <li>FaeDeity-&gt;Nyx</li>
+    <li>FaeDeity-&gt;Aura</li>
+    <li>FaeDeity-&gt;Gauranlia</li>
+    <li>FaeDeity-&gt;Pan</li>
+    <li>FaeDeity-&gt;Physis</li>
+    <li>FaeDeity-&gt;Rhéa</li>
+    <li>FaeDeity-&gt;Séléné</li>
+    <li>FaeDeity-&gt;Yggdrasil</li>
+    <li>FaeDeity-&gt;Grovea</li>
+    <li>FaeDeity-&gt;Rhéa</li>
+    <li>FaeDeity-&gt;Zapis</li>
+    <li>FaeDeity-&gt;Deku</li>
+    <li>FaeDeity-&gt;Mokujin</li>
+    <li>FaeDeity-&gt;Bulbea</li>
+  </NamerFae_Deity.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityType->[FaeGod]</li>
+    <li>FaeGod(p=8)->World Tree</li>
+    <li>FaeGod->Mother Earth</li>
+    <li>FaeGod->God</li>
+    <li>FaeGod->Titan</li>
+    <li>FaeGod->Primordial Deity</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FaeGod] -->
+  <NamerFae_DeityType.rulePack.rulesStrings>
+    <li>r_deityType-&gt;[FaeGod]</li>
+    <li>FaeGod(p=8)-&gt;arbre-monde</li>
+    <li>FaeGod-&gt;Terre Mère</li>
+    <li>FaeGod-&gt;dieu</li>
+    <li>FaeGod-&gt;titan</li>
+    <li>FaeGod-&gt;divinité primordiale</li>
+  </NamerFae_DeityType.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_ideoName->[FaunPre][FaeIdeoSuf]</li>
+    <li>r_ideoName->[SatyrPre][FaeIdeoSuf]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FaunPre] [FaeIdeoSuf] [SatyrPre] -->
+  <NamerFae_Ideo.rulePack.rulesStrings>
+    <li>r_ideoName-&gt;[FaunPre][FaeIdeoSuf]</li>
+    <li>r_ideoName-&gt;[SatyrPre][FaeIdeoSuf]</li>
+  </NamerFae_Ideo.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>FaeIdeoSuf->WordParts/Ideology/FaeIdeologySuffix</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerFae_Ideo.rulePack.rulesFiles>
+    <li>FaeIdeoSuf-&gt;WordParts/Ideology/FaeIdeologySuffix</li>
+  </NamerFae_Ideo.rulePack.rulesFiles>
+
+</LanguageData>

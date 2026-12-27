@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Médiéval et fantastique » (FrenchPack_Medieval) : 66 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Médiéval et fantastique » (FrenchPack_Medieval) : 76 objets attendus, generes le 2026-12-27.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -17,6 +17,11 @@
   ["3346930834", "DragonBond"],
   ["2026992161", "Dragons Descent"],
   ["3649257935", "Dragons Descent (Patch Guldun Biome)"],
+  ["3609646528", "Epochs - Golems"],
+  ["3072579620", "Epochs - Incense"],
+  ["3092351095", "Epochs - Pottery"],
+  ["3336544632", "Epochs - Pyrinth"],
+  ["3502180016", "Epochs - Tallow"],
   ["3632363090", "Fantasy Biotech"],
   ["3068979395", "Forgotten Realms - Biotech Edition"],
   ["3092175321", "Hard Times: Hair and Beards"],
@@ -66,6 +71,11 @@
   ["2982391372", "Possessed Weapons"],
   ["2903293603", "RimFantasy - House Doyle"],
   ["2836791007", "RimFantasy - Medieval Overhaul Edition"],
+  ["3547220635", "Roo\u0027s Faun Xenotype"],
+  ["3548423129", "Roo\u0027s Minotaur Xenotype"],
+  ["3550835154", "Roo\u0027s Minotaur Xenotype Expanded"],
+  ["3548973881", "Roo\u0027s Satyr and Faun Xenotypes Expanded"],
+  ["3548322381", "Roo\u0027s Satyr Xenotype"],
   ["3833946677", "RWoM Integrations: Aetheric"],
   ["3202008037", "The Profaned"],
   ["3852093405", "Van\u0027s Ogrok Xenotype"]
