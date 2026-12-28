@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 23 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 24 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -21,6 +21,7 @@
   ["2566316158", "Need Bar Overflow"],
   ["3047049650", "Nightmare Core"],
   ["1447140290", "OgreStack"],
+  ["3753005413", "Playwright (Scenario Editor)"],
   ["2817607528", "Resource Dictionary"],
   ["1660622094", "Tabula Rasa"],
   ["2695164414", "Tweaks Galore"],

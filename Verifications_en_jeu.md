@@ -34,6 +34,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Sites et quêtes de stèle de la faction « Vestiges des pionniers » (Aoba, textes 1.7, 06/12).
 - [ ] Better Traders Guild : « navette des récupérateurs », « plateforme de contrebandiers » (Factions, 27/11).
 - [ ] Xénotypes de Roo : scénarios (« Les Nomades minotaures », « La Tribu minotaure », « Les Bardes sabotés »…) ; noms générés de factions et de lieux minotaures et faes (« arène de le … » contracté) (lot A, 27/12).
+- [ ] Playwright : fenêtre de l'éditeur (onglets, boutons « Ajouter une stat », « Attribuer les titres »), noms longs des éléments de scénario dans l'éditeur du jeu (« condition de victoire : vendre des objets à une faction »), phrases du résumé « {0} ont {1} de chances… » (Autres, 28/12).
 
 ## 3. Menu Architecte et bâtiments
 

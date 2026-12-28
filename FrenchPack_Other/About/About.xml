@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Other</packageId>
   <name>Traductions françaises - Autres mods</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods divers. Principaux mods : [FSF] FrozenSnowFox Tweaks, Tweaks Galore, Need Bar Overflow, Many Many Many Mods Modularized - Integrations - Buildings, Many Many Many Mods Modularized - Rebalances - Stronger Enemies…
+  <description>Traductions françaises de mods divers. Principaux mods : [FSF] FrozenSnowFox Tweaks, Playwright (Scenario Editor), Tweaks Galore, Need Bar Overflow, Many Many Many Mods Modularized - Integrations - Buildings…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -25,6 +25,7 @@ Mods couverts :
 * Need Bar Overflow
 * Nightmare Core
 * OgreStack
+* Playwright (Scenario Editor)
 * Resource Dictionary
 * Tabula Rasa
 * Tweaks Galore
@@ -51,6 +52,7 @@ Mods couverts :
     <li>amch.needbaroverflow</li>
     <li>nightmare.core</li>
     <li>ogre.ogrestack</li>
+    <li>rokk.playwright</li>
     <li>scorpio.resourcedictionary</li>
     <li>neronix17.toolbox</li>
     <li>neronix17.tweaksgalore</li>
