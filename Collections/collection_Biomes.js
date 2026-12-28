@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 41 objets attendus, generes le 2026-12-27.
+// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 42 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864780354", "Traductions françaises - Biomes, plantes et animaux"],
   ["3532501549", "[TW1.6]幻彩林地 Rainbow forest"],
   ["3615947527", "Anima Wood - Pale Retexture"],
   ["2923819601", "Anima Wood (Continued)"],

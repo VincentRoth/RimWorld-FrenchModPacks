@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Anomaly » (FrenchPack_Anomaly) : 31 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Anomaly » (FrenchPack_Anomaly) : 32 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864780127", "Traductions françaises - Anomaly"],
   ["3814192933", "[DG]Obelisk Control"],
   ["3778058630", "[WYD] Creepjoiner Revelations"],
   ["3242000764", "1trickPwnyta\u0027s Anomaly Patch"],

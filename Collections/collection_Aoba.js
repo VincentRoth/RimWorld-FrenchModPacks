@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) » (FrenchPack_Aoba) : 52 objets attendus, dont le pack de la famille, generes le 2026-12-23.
+// Collection Steam « Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) » (FrenchPack_Aoba) : 52 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {

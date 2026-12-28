@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Psycasts » (FrenchPack_Psycasts) : 45 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Psycasts » (FrenchPack_Psycasts) : 46 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864784841", "Traductions françaises - Psycasts"],
   ["3764462172", "Anomaly Psycasts"],
   ["3764955891", "Auraeyl Psycasts"],
   ["3199585285", "Better autocasting for Vanilla Psycasts Expanded"],

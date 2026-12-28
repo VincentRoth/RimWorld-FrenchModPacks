@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Alpha » (FrenchPack_Alpha) : 20 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Alpha » (FrenchPack_Alpha) : 21 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864779658", "Traductions françaises - Alpha"],
   ["1541721856", "Alpha Animals"],
   ["3622294464", "Alpha Armoury"],
   ["1558161673", "Alpha Bees"],

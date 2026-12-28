@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Haute technologie » (FrenchPack_HighTech) : 10 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Haute technologie » (FrenchPack_HighTech) : 11 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864782302", "Traductions françaises - Haute technologie"],
   ["3760923537", "CeleTech Arsenal - Shuttle Extension"],
   ["3793549083", "CeleTech Arsenal Expanded"],
   ["3446237098", "CeleTech Arsenal MKIII"],

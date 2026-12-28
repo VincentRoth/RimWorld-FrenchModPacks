@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Vanilla Expanded » (FrenchPack_VanillaExpanded) : 169 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Vanilla Expanded » (FrenchPack_VanillaExpanded) : 170 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864785143", "Traductions françaises - Vanilla Expanded"],
   ["3561818306", "[AB] VRE - Sanguophage: More Hemogen Recipes"],
   ["3537360590", "[FM] Furniture Expanded Pack"],
   ["2868553818", "[FM] Items Expanded Pack"],

@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 73 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 74 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864781456", "Traductions françaises - Construction et mobilier"],
   ["3807382130", "[DG]Wall Mounted Function Furniture"],
   ["2863525144", "[JF] Geometric Floors"],
   ["2977701969", "[JF] Royal Carpets"],

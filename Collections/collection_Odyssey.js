@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Odyssey » (FrenchPack_Odyssey) : 54 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Odyssey » (FrenchPack_Odyssey) : 56 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864783575", "Traductions françaises - Odyssey"],
   ["3575162262", "[BTD] Gravship Blueprints"],
   ["3696623036", "[BTD] Gravship Roof-Mounted Turrets"],
   ["3832496468", "[BTD] Ship Pack: Community Designs"],
@@ -19,6 +20,7 @@
   ["3546612303", "Complementary Odyssey"],
   ["3522764310", "Craftable and Improved Sentience Catalysts"],
   ["3856635872", "Emergency Force Field"],
+  ["3577612742", "Extracted Psilocap"],
   ["3625783623", "Floor-Mounted Fuel Tanks"],
   ["3548548674", "Get Off My Gravship!"],
   ["3528780638", "Gravship Captain Set"],

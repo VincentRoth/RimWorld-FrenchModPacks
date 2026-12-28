@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 36 mods attendus, generes le 2026-12-21.
+// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 37 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864783111", "Traductions françaises - Médecine et implants"],
   ["2563152474", "[RH2] BCD: First Aid"],
   ["2879835262", "Anima Bionics - Forked"],
   ["3593889602", "Anima Reproductives"],

@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 67 objets attendus, generes le 2026-12-27.
+// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 68 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864782054", "Traductions françaises - Factions, quêtes et commerce"],
   ["3546008040", "[1.4-1.6] Prisoner Delivery Service"],
   ["3507108484", "[PL] Trading Spot"],
   ["2563157350", "[RH2] CPERS: Arrest Here!"],

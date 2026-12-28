@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Progression » (FrenchPack_Progression) : 86 mods attendus, generes le 2026-12-20.
+// Collection Steam « Traductions françaises - Progression » (FrenchPack_Progression) : 87 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864784568", "Traductions françaises - Progression"],
   ["3579763743", "Alfred Ancient - Progression Storytellers"],
   ["3266425876", "Ambiguous Anomaly"],
   ["3761967749", "Back For Vengeance"],

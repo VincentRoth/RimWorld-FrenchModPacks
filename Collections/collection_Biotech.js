@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Biotech (gènes, mécanoïdes, enfants) » (FrenchPack_Biotech) : 67 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Biotech (gènes, mécanoïdes, enfants) » (FrenchPack_Biotech) : 68 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864780836", "Traductions françaises - Biotech (gènes, mécanoïdes, enfants)"],
   ["3807734021", "[DR] Mechanitor: Resonance"],
   ["3556584966", "[WYD] Worthless Mechanoids"],
   ["3461060466", "1trickPwnyta\u0027s Biotech Patch"],

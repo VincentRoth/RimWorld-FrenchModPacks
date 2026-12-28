@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 46 objets attendus, generes le 2026-12-27.
+// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 47 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864781199", "Traductions françaises - Colons"],
   ["3823442009", "[DG]Lovly Animal Cuddling"],
   ["3125246043", "[FM] DBH Addon: Expanded Pack"],
   ["1635901197", "[NL] Facial Animation - WIP"],

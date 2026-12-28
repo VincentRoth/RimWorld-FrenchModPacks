@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 113 objets attendus, generes le 2026-12-24.
+// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 114 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864782827", "Traductions françaises - Interface"],
   ["3559591864", "[DR] Where\u0027s My Treasure"],
   ["3831602102", "[LFS] UI Rethemed - Animals"],
   ["3830054994", "[LFS] UI Rethemed - Architect"],

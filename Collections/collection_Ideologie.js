@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 47 objets attendus, generes le 2026-12-25.
+// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 48 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864782595", "Traductions françaises - Idéologie"],
   ["3756513437", "[LYN] Military Ideology"],
   ["3423230398", "[sbz] Vanilla Stuff Colors"],
   ["2764625248", "1trickPwnyta\u0027s Ideology Patch"],
