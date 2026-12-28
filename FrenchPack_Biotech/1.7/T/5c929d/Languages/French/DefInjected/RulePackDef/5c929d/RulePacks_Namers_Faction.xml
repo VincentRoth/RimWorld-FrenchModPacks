@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>placeNameCore->[SylY][placeEnd]</li>
+    <li>placeNameCore->[SylY][SylY][placeEnd]</li>
+    <li>placeEnd->'miv</li>
+    <li>placeEnd->-eth</li>
+    <li>placeEnd->-lok</li>
+    <li>placeEnd->'meg</li>
+    <li>placeEnd->-ock</li>
+    <li>placeEnd->'barg</li>
+    <li>placeEnd->-leth</li>
+    <li>placeEnd->'gaarh</li>
+    <li>placeEnd->'kar</li>
+    <li>placeEnd->-gryr</li>
+    <li>placeEnd->'loef</li>
+    <li>placeEnd->-gur</li>
+    <li>placeEnd->'dur</li>
+    <li>placeEnd->'yiv</li>
+    <li>placeEnd->-rak</li>
+    <li>placeEnd->'nos</li>
+    <li>placeEnd->'vos'</li>
+    <li>placeEnd->-ven</li>
+    <li>placeEnd->-ish</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SylY] [placeEnd] -->
+  <DV_KeshigUtility.rulePack.rulesStrings>
+    <li>placeNameCore-&gt;[SylY_Cap][placeEnd]</li>
+    <li>placeNameCore-&gt;[SylY_Cap][SylY][placeEnd]</li>
+    <li>placeEnd-&gt;'miv</li>
+    <li>placeEnd-&gt;-eth</li>
+    <li>placeEnd-&gt;-lok</li>
+    <li>placeEnd-&gt;'meg</li>
+    <li>placeEnd-&gt;-ock</li>
+    <li>placeEnd-&gt;'barg</li>
+    <li>placeEnd-&gt;-leth</li>
+    <li>placeEnd-&gt;'gaarh</li>
+    <li>placeEnd-&gt;'kar</li>
+    <li>placeEnd-&gt;-gryr</li>
+    <li>placeEnd-&gt;'loef</li>
+    <li>placeEnd-&gt;-gur</li>
+    <li>placeEnd-&gt;'dur</li>
+    <li>placeEnd-&gt;'yiv</li>
+    <li>placeEnd-&gt;-rak</li>
+    <li>placeEnd-&gt;'nos</li>
+    <li>placeEnd-&gt;'vos'</li>
+    <li>placeEnd-&gt;-ven</li>
+    <li>placeEnd-&gt;-ish</li>
+  </DV_KeshigUtility.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>SylY->WordParts/Syllables_Yttakin</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DV_KeshigUtility.rulePack.rulesFiles>
+    <li>SylY-&gt;WordParts/Syllables_Yttakin</li>
+    <li>SylY_Cap-&gt;WordParts/Syllables_Yttakin_Cap</li>
+  </DV_KeshigUtility.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[placeNameCore]</li>
+    <li>r_name->[placeNameCore] [faction]</li>
+    <li>r_name->[faction] of [placeNameCore]</li>
+    <li>faction->warband</li>
+    <li>faction->clan</li>
+    <li>faction->family-clan</li>
+    <li>faction->warclan</li>
+    <li>faction->horde</li>
+    <li>faction->house</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [placeNameCore] [faction] -->
+  <DV_NamerFactionPirateKeshig.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[placeNameCore]</li>
+    <li>r_name(p=2)-&gt;[faction] de [placeNameCore]</li>
+    <li>faction-&gt;troupe de guerre</li>
+    <li>faction-&gt;clan</li>
+    <li>faction-&gt;clan familial</li>
+    <li>faction-&gt;clan de guerre</li>
+    <li>faction-&gt;horde</li>
+    <li>faction-&gt;maison</li>
+  </DV_NamerFactionPirateKeshig.rulePack.rulesStrings>
+
+</LanguageData>

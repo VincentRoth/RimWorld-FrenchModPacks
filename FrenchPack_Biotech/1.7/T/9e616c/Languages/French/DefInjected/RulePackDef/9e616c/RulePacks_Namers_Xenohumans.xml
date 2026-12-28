@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=3)->[firstName] '[nicknameBuzzer]' [lastName]</li>
+    <li>r_name->[firstName] [lastName]</li>
+    <li>firstName->[Syl][Syl]</li>
+    <li>firstName->[Syl]</li>
+    <li>lastName->[Syl][End]</li>
+    <li>End->ad</li>
+    <li>End->ak</li>
+    <li>End->ank</li>
+    <li>End->ash</li>
+    <li>End->eek</li>
+    <li>End->ek</li>
+    <li>End->enk</li>
+    <li>End->er</li>
+    <li>End->esk</li>
+    <li>End->ez</li>
+    <li>End->pince</li>
+    <li>End->ik</li>
+    <li>End->ip</li>
+    <li>End->isk</li>
+    <li>End->ix</li>
+    <li>End->iz</li>
+    <li>End->click</li>
+    <li>End->kin</li>
+    <li>End->ling</li>
+    <li>End->man</li>
+    <li>End->men</li>
+    <li>End->nik</li>
+    <li>End->ox</li>
+    <li>End->skow</li>
+    <li>End->bug</li>
+    <li>End->fly</li>
+    <li>End->y</li>
+    <li>nicknameBuzzer->buzz</li>
+    <li>nicknameBuzzer->bizz</li>
+    <li>nicknameBuzzer->skit</li>
+    <li>nicknameBuzzer->skitt</li>
+    <li>nicknameBuzzer->chitt</li>
+    <li>nicknameBuzzer->chitter</li>
+    <li>nicknameBuzzer->skitter</li>
+    <li>nicknameBuzzer->click</li>
+    <li>nicknameBuzzer->clik</li>
+    <li>nicknameBuzzer->clak</li>
+    <li>nicknameBuzzer->clack</li>
+    <li>nicknameBuzzer->klick</li>
+    <li>nicknameBuzzer->klik</li>
+    <li>nicknameBuzzer->klak</li>
+    <li>nicknameBuzzer->klack</li>
+    <li>nicknameBuzzer->pince</li>
+    <li>nicknameBuzzer->pincer</li>
+    <li>nicknameBuzzer->grub</li>
+    <li>nicknameBuzzer->larva</li>
+    <li>nicknameBuzzer->maggot</li>
+    <li>nicknameBuzzer->web</li>
+    <li>nicknameBuzzer->ant</li>
+    <li>nicknameBuzzer->buggy</li>
+    <li>nicknameBuzzer->bugs</li>
+    <li>nicknameBuzzer->bug</li>
+    <li>nicknameBuzzer->insect</li>
+    <li>nicknameBuzzer->worm</li>
+    <li>nicknameBuzzer->fly</li>
+    <li>nicknameBuzzer->prawn</li>
+    <li>nicknameBuzzer->wikus</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [nicknameBuzzer] [lastName] [Syl] [End] -->
+  <DV_NamerPersonBuzzer.rulePack.rulesStrings>
+    <li>r_name(p=3)-&gt;[firstName] '[nicknameBuzzer]' [lastName]</li>
+    <li>r_name-&gt;[firstName] [lastName]</li>
+    <li>firstName-&gt;[Syl][Syl]</li>
+    <li>firstName-&gt;[Syl]</li>
+    <li>lastName-&gt;[Syl_Cap][End]</li>
+    <li>End-&gt;ad</li>
+    <li>End-&gt;ak</li>
+    <li>End-&gt;ank</li>
+    <li>End-&gt;ash</li>
+    <li>End-&gt;eek</li>
+    <li>End-&gt;ek</li>
+    <li>End-&gt;enk</li>
+    <li>End-&gt;er</li>
+    <li>End-&gt;esk</li>
+    <li>End-&gt;ez</li>
+    <li>End-&gt;pince</li>
+    <li>End-&gt;ik</li>
+    <li>End-&gt;ip</li>
+    <li>End-&gt;isk</li>
+    <li>End-&gt;ix</li>
+    <li>End-&gt;iz</li>
+    <li>End-&gt;click</li>
+    <li>End-&gt;kin</li>
+    <li>End-&gt;ling</li>
+    <li>End-&gt;man</li>
+    <li>End-&gt;men</li>
+    <li>End-&gt;nik</li>
+    <li>End-&gt;ox</li>
+    <li>End-&gt;skow</li>
+    <li>End-&gt;bug</li>
+    <li>End-&gt;fly</li>
+    <li>End-&gt;y</li>
+    <li>nicknameBuzzer-&gt;Buzz</li>
+    <li>nicknameBuzzer-&gt;Bizz</li>
+    <li>nicknameBuzzer-&gt;Skit</li>
+    <li>nicknameBuzzer-&gt;Skitt</li>
+    <li>nicknameBuzzer-&gt;Chitt</li>
+    <li>nicknameBuzzer-&gt;Grésil</li>
+    <li>nicknameBuzzer-&gt;Trottin</li>
+    <li>nicknameBuzzer-&gt;Click</li>
+    <li>nicknameBuzzer-&gt;Clik</li>
+    <li>nicknameBuzzer-&gt;Clak</li>
+    <li>nicknameBuzzer-&gt;Clack</li>
+    <li>nicknameBuzzer-&gt;Klick</li>
+    <li>nicknameBuzzer-&gt;Klik</li>
+    <li>nicknameBuzzer-&gt;Klak</li>
+    <li>nicknameBuzzer-&gt;Klack</li>
+    <li>nicknameBuzzer-&gt;Pince</li>
+    <li>nicknameBuzzer-&gt;Pincette</li>
+    <li>nicknameBuzzer-&gt;Ver blanc</li>
+    <li>nicknameBuzzer-&gt;Larve</li>
+    <li>nicknameBuzzer-&gt;Asticot</li>
+    <li>nicknameBuzzer-&gt;Toile</li>
+    <li>nicknameBuzzer-&gt;Fourmi</li>
+    <li>nicknameBuzzer-&gt;Bestiole</li>
+    <li>nicknameBuzzer-&gt;Insectes</li>
+    <li>nicknameBuzzer-&gt;Punaise</li>
+    <li>nicknameBuzzer-&gt;Insecte</li>
+    <li>nicknameBuzzer-&gt;Ver</li>
+    <li>nicknameBuzzer-&gt;Mouche</li>
+    <li>nicknameBuzzer-&gt;Crevette</li>
+    <li>nicknameBuzzer-&gt;Wikus</li>
+  </DV_NamerPersonBuzzer.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>Syl->WordParts/Syllables_Waster</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DV_NamerPersonBuzzer.rulePack.rulesFiles>
+    <li>Syl-&gt;WordParts/Syllables_Waster</li>
+    <li>Syl_Cap-&gt;WordParts/Syllables_Waster_Cap</li>
+  </DV_NamerPersonBuzzer.rulePack.rulesFiles>
+
+</LanguageData>

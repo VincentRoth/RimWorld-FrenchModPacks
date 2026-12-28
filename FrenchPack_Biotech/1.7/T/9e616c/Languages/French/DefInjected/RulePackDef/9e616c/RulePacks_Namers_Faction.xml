@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[nameCore]</li>
+    <li>r_name->[nameCore] [buzzer_conglomerate]</li>
+    <li>r_name->[buzzer_conglomerate] of [nameCore]</li>
+    <li>maybeApostrophe->''</li>
+    <li>maybeApostrophe(p=3)->'</li>
+    <li>nameCore->[SylI][maybeApostrophe][SylI]</li>
+    <li>nameCore->[SylI][maybeApostrophe][SylI][maybeApostrophe][SylI]</li>
+    <li>nameCore->[SylI][maybeApostrophe][end]</li>
+    <li>nameCore->[SylI][maybeApostrophe][SylI][maybeApostrophe][end]</li>
+    <li>end->kik</li>
+    <li>end->klik</li>
+    <li>end->clik</li>
+    <li>end->klak</li>
+    <li>end->chit</li>
+    <li>end->crik</li>
+    <li>end->crak</li>
+    <li>end->clak</li>
+    <li>end->chit</li>
+    <li>end->skit</li>
+    <li>end->skrit</li>
+    <li>buzzer_conglomerate->swarm</li>
+    <li>buzzer_conglomerate->cluster</li>
+    <li>buzzer_conglomerate->cloud</li>
+    <li>buzzer_conglomerate->intrusion</li>
+    <li>buzzer_conglomerate->hive</li>
+    <li>buzzer_conglomerate->infestation</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [nameCore] [buzzer_conglomerate] [SylI] [maybeApostrophe] [end] -->
+  <DV_NamerFactionOutlanderBuzzer.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[nameCore]</li>
+    <li>r_name(p=2)-&gt;[buzzer_conglomerate] de [nameCore]</li>
+    <li>maybeApostrophe-&gt;''</li>
+    <li>maybeApostrophe(p=3)-&gt;'</li>
+    <li>end-&gt;kik</li>
+    <li>end-&gt;klik</li>
+    <li>end-&gt;clik</li>
+    <li>end-&gt;klak</li>
+    <li>end-&gt;chit</li>
+    <li>end-&gt;crik</li>
+    <li>end-&gt;crak</li>
+    <li>end-&gt;clak</li>
+    <li>end-&gt;chit</li>
+    <li>end-&gt;skit</li>
+    <li>end-&gt;skrit</li>
+    <li>nameCore-&gt;[SylI_Cap][maybeApostrophe][SylI]</li>
+    <li>nameCore-&gt;[SylI_Cap][maybeApostrophe][SylI][maybeApostrophe][SylI]</li>
+    <li>nameCore-&gt;[SylI_Cap][maybeApostrophe][end]</li>
+    <li>nameCore-&gt;[SylI_Cap][maybeApostrophe][SylI][maybeApostrophe][end]</li>
+    <li>buzzer_conglomerate-&gt;essaim</li>
+    <li>buzzer_conglomerate-&gt;grappe</li>
+    <li>buzzer_conglomerate-&gt;nuée</li>
+    <li>buzzer_conglomerate-&gt;intrusion</li>
+    <li>buzzer_conglomerate-&gt;ruche</li>
+    <li>buzzer_conglomerate-&gt;infestation</li>
+  </DV_NamerFactionOutlanderBuzzer.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>SylI->WordParts/Syllables_Impid</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DV_NamerFactionOutlanderBuzzer.rulePack.rulesFiles>
+    <li>SylI-&gt;WordParts/Syllables_Impid</li>
+    <li>SylI_Cap-&gt;WordParts/Syllables_Impid_Cap</li>
+  </DV_NamerFactionOutlanderBuzzer.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>SylI->WordParts/Syllables_Impid</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DV_NamerSettlementOutlanderBuzzer.rulePack.rulesFiles>
+    <li>SylI-&gt;WordParts/Syllables_Impid</li>
+  </DV_NamerSettlementOutlanderBuzzer.rulePack.rulesFiles>
+
+</LanguageData>

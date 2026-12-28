@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Biotech (gènes, mécanoïdes, enfants) » (FrenchPack_Biotech) : 68 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Biotech (gènes, mécanoïdes, enfants) » (FrenchPack_Biotech) : 75 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -15,6 +15,13 @@
   ["3068703838", "Caravans Can Clean"],
   ["3000770956", "Childhood Backstories"],
   ["2881251736", "Civilian Mechlord Apparel"],
+  ["3199692643", "Det\u0027s Xenotypes - Avaloi"],
+  ["3146564944", "Det\u0027s Xenotypes - Boglegs"],
+  ["3429572581", "Det\u0027s Xenotypes - Brawnum"],
+  ["3545293786", "Det\u0027s Xenotypes - Buzzers"],
+  ["3530817307", "Det\u0027s Xenotypes - Half-foot"],
+  ["3376864722", "Det\u0027s Xenotypes - Keshig"],
+  ["3140248688", "Det\u0027s Xenotypes - Venators"],
   ["3528688935", "Discover Ancient Mechanitor Complex Ritual"],
   ["3112549163", "EBSG Framework"],
   ["3793204027", "Enemy Mechanitors"],

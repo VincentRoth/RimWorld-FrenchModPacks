@@ -23,7 +23,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 
 - [x] Chargement du pack en 1.7 (bloc `<v1.7>` de `LoadFolders.xml`) ; en 1.6 si elle est réinstallée (passage en 1.7, 06/12).
 - [ ] `TranslationReport.txt` après chargement : listes refusées, clés introuvables ; pas d'erreur liée à `DFP_TextPatch`, pas de « Duplicate » nouveau (contrôles du 02-03/12).
-- [ ] Écran de chargement : conseils officiels recopiés par Celsius (`tips.58` à `tips.88`) ; « Placement du monolithe du néant » de Loading Progress (Interface, 28/11 ; void, 08/12).
+- [x] Écran de chargement : conseils officiels recopiés par Celsius (`tips.58` à `tips.88`) ; « Placement du monolithe du néant » de Loading Progress (Interface, 28/11 ; void, 08/12).
 
 ## 2. Démarrage d'une partie, scénarios, carte du monde
 
@@ -35,6 +35,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Better Traders Guild : « navette des récupérateurs », « plateforme de contrebandiers » (Factions, 27/11).
 - [ ] Xénotypes de Roo : scénarios (« Les Nomades minotaures », « La Tribu minotaure », « Les Bardes sabotés »…) ; noms générés de factions et de lieux minotaures et faes (« arène de le … » contracté) (lot A, 27/12).
 - [ ] Playwright : fenêtre de l'éditeur (onglets, boutons « Ajouter une stat », « Attribuer les titres »), noms longs des éléments de scénario dans l'éditeur du jeu (« condition de victoire : vendre des objets à une faction »), phrases du résumé « {0} ont {1} de chances… » (Autres, 28/12).
+- [ ] Mods de Det : noms générés, majuscules et élision : factions keshig (« Horde de … »), essaims (« Essaim d'… », élision faite par le jeu), clans nés-de-pierre (« Le clan de la Barbe »), noms de colons (« … Brisebière », « Zor 'Pince' … ») (lot B1, 28/12).
 
 ## 3. Menu Architecte et bâtiments
 
@@ -46,13 +47,15 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [x] [JPT] Open The Windows : noms des fenêtres (« baie vitrée ») et boutons « Ouvrir ou fermer », « Lumière », « Air », « Aération automatique » ; état « Fermée », « , mais aérée. » collé après « Fermée » (inclus le 09/12).
 - [x] Images traduites (09/12) : panneaux muraux de VFE Props and Decor (petit et grand marquage, ex. « ARMURERIE », « CAFÉTÉRIA », « QUAI », lisibilité des mots tassés comme « CLIMATISATION ») ; enseigne de bibliothèque en ruine d'Alpha Books (6 variantes au hasard, aucune ne doit rester en anglais : si une variante anglaise apparaît encore, le jeu mélange les dossiers de `Graphic_Random`).
 - [ ] VFE Props and Decor et VIE Memes, objets anciens : « ancienne cuisinière », « ancienne navette de largage », « ancienne balise de largage mécanoïde », « ancien établi de brassage » (libellés entiers dans le menu Architecte) ; onglet Santé d'un mécanoïde moddé : « capteur sonore gauche » (termes de la 4e PR, 27/12).
+- [ ] Stoneborn - Yulespite : onglet Architecte « Malyule » ; Stoneborn - Cuisine : noms des variantes de bric-à-brac et de comptoirs (lot B1, 28/12).
 
 ## 4. Établis et recettes
 
 - [ ] Talias Brewery avec Mushroom Beer : « faire fermenter du moût fongique en mushmost » (fût de fermentation), « préparer du moût fongique » (brasserie) ; sans Talias : « Boire du mushmost », fermentation au baril (Processor Framework) (Production, 27/11).
-- [ ] VCE Stews : recettes « cuisiner un ragoût » (cohérence 08/12).
+- [x] VCE Stews : recettes « cuisiner un ragoût » (cohérence 08/12).
 - [ ] Medical Expansion - Vaccines : recettes « fabriquer 5 … » et « par lots », « fiole » (Médecine 29/11, termes 08/12).
 - [ ] Epochs : tour de potier, âtre à suif, zone de golémancie (libellés des tâches et des recettes) ; Megafauna Bestiary : recettes à noms composés longs (« brasser une potion de foie de sanglier infernal ») (lot A, 27/12).
+- [ ] Stoneborn - Cuisine : recettes du four nain, de la marmite et du gril (« cuire de la farine en pains de roche »), description « Transforme… » (lot B1, 28/12).
 
 ## 5. Onglet Santé et opérations
 
@@ -84,8 +87,9 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Véhicules : « boîte de transmission » dans les composants des véhicules DMS (cohérence 08/12) ; VVE Secondary Weapons : arbre d'améliorations d'un véhicule (contrôles du 02-03/12), trois descriptions de mitrailleuses latérales sans la citation de chanson (Véhicules, 28/11).
 - [ ] Véhicules : « Blindage » et « Blindage de base » dans la fiche des pièces ; rôles « canonnier » (caravelle, frégate) et « mitrailleur » (Avro 504) ; boutons de tourelle en majuscule (relecture du 25/12).
 
-- [ ] Mâles et femelles adultes de mods : la femelle doit porter son nom (« jument » pour un cheval nordique ou de Divine Order, « brebis argentée » de Biomes!, « biche auravine »), le mâle le sien (« taureau ravelder », « mégacoq ») (24/12).
+- [x] Mâles et femelles adultes de mods : la femelle doit porter son nom (« jument » pour un cheval nordique ou de Divine Order, « brebis argentée » de Biomes!, « biche auravine »), le mâle le sien (« taureau ravelder », « mégacoq ») (24/12).
 - [ ] Megafauna Bestiary : longueur des noms d'animaux et des stades d'affection (narcose, présence de l'alpha) (lot A, 27/12).
+- [ ] Stoneborn - Cuisine : femelles et petits (« vache-roche », « poule cafard-taupe », « petit caillou ») (lot B1, 28/12).
 
 ## 7. Boutons, gizmos et infobulles
 
@@ -134,6 +138,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Coiffures d'Erin (« Erin's - coupe au bol », noms propres gardés) (Colons, 27/11).
 - [ ] Improved Need Indicator : raccourci « afficher le détail… » (« afficher le détail du besoin au survol de sa jauge ») (Options > Commandes) (encodage réparé, 08/12).
 - [ ] Xénotypes de Roo : historiques accordés au genre (satyresse, faunesse, oikétis), chants mélodiques et leurs états, statistique « lien avec la nature » (lot A, 27/12).
+- [ ] Stoneborn - Delights : états d'ivresse et de gueule de bois, commandes « S'injecter de l'alkahest », « Sniffer de l'épice rouge » (lot B1, 28/12).
 
 ## 11. Lettres, messages, quêtes et journal
 
@@ -154,6 +159,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Comps du rituel de lancement de vaisseau (GravTech, Compact Workbenches, VGE) (contrôles du 02-03/12).
 - [ ] Psycasts : 90 invocations de mechs de Mechanitor Sentinel (« Pirate une lointaine usine mécanoïde… ») (Psycasts, 28/11).
 - [ ] Simple Warrants : onglet Primes, création d'une prime (alignement des montants), quêtes « Prime sur … » et motifs ; messages de mort « {PAWN_gender ? … } » de Roo (lot A, 27/12).
+- [ ] Buzzers et Keshig : salutations de faction par la console (lot B1, 28/12).
 
 ## 12. Réglages des mods (Options > Réglages des mods)
 

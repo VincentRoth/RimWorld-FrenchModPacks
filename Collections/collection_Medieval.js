@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Médiéval et fantastique » (FrenchPack_Medieval) : 77 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Médiéval et fantastique » (FrenchPack_Medieval) : 82 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -13,6 +13,7 @@
   ["3472275628", "Dark Ages : Beasts and Monsters"],
   ["2963826335", "Dark Ages : Crypts and Tombs"],
   ["3028566550", "Dark Ages : Medieval Tools"],
+  ["2888722722", "Det\u0027s Xenotypes - Stoneborn"],
   ["3017163907", "Divine Order"],
   ["2846348757", "Dragon Genetics"],
   ["3346930834", "DragonBond"],
@@ -78,6 +79,10 @@
   ["3548973881", "Roo\u0027s Satyr and Faun Xenotypes Expanded"],
   ["3548322381", "Roo\u0027s Satyr Xenotype"],
   ["3833946677", "RWoM Integrations: Aetheric"],
+  ["3725224779", "Stoneborn - Cuisine"],
+  ["3106413957", "Stoneborn - Delights"],
+  ["3172496453", "Stoneborn - Dwarven Style Pack"],
+  ["3861401991", "Stoneborn - Yulespite"],
   ["3202008037", "The Profaned"],
   ["3852093405", "Van\u0027s Ogrok Xenotype"]
   ];

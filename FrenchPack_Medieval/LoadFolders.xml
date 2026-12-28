@@ -19,6 +19,8 @@
     <li IfModActive="van.dacrypts">1.7/T/63f7c4</li>
     <!-- van.datools -->
     <li IfModActive="van.datools">1.7/T/be4c83</li>
+    <!-- det.stoneborn -->
+    <li IfModActive="det.stoneborn">1.7/T/838135</li>
     <!-- botchjob.divineorder -->
     <li IfModActive="botchjob.divineorder">1.7/T/c05966</li>
     <!-- hol.dragongenetics -->
@@ -149,6 +151,14 @@
     <li IfModActive="tug.satyr">1.7/T/221595</li>
     <!-- huginn.rwom.integrations -->
     <li IfModActive="huginn.rwom.integrations">1.7/T/23db63</li>
+    <!-- det.sbcuisine -->
+    <li IfModActive="det.sbcuisine">1.7/T/fe5d8a</li>
+    <!-- det.sbdelights -->
+    <li IfModActive="det.sbdelights">1.7/T/82916e</li>
+    <!-- det.dwarvenstyle -->
+    <li IfModActive="det.dwarvenstyle">1.7/T/2f8a29</li>
+    <!-- det.yulespite -->
+    <li IfModActive="det.yulespite">1.7/T/007a13</li>
     <!-- botchjob.profaned -->
     <li IfModActive="botchjob.profaned">1.7/T/fc0e19</li>
     <!-- vanxenotype.ogrok -->
@@ -281,6 +291,8 @@
     <li IfModActive="tug.satyr" IfModNotActive="tug.satyrfaun.expanded,v.rooboid.faun">1.7/T/9de153</li>
     <!-- commun joedaly.medmeds.mo + nunahuralshamikh.medp -->
     <li IfModActive="joedaly.medmeds.mo,nunahuralshamikh.medp">1.7/T/a1d0b4</li>
+    <!-- commun det.sbcuisine + det.sbdelights -->
+    <li IfModActive="det.sbcuisine,det.sbdelights">1.7/T/a1d9f9</li>
     <!-- dankpyon.medieval.overhaul sans eeg.medievaloverhaul.qolfixes -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="eeg.medievaloverhaul.qolfixes">1.7/T/a369fe</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressionkitchen -->

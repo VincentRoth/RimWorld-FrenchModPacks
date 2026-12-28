@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[firstName] [lastName]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [lastName] -->
+  <NamerPersonStoneborn.rulePack.rulesStrings>
+    <li>r_name-&gt;[firstName] [lastName]</li>
+  </NamerPersonStoneborn.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>lastName->[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastNamePrefix->silver</li>
+    <li>lastNamePrefix->coal</li>
+    <li>lastNamePrefix->iron</li>
+    <li>lastNamePrefix->lead</li>
+    <li>lastNamePrefix->gold</li>
+    <li>lastNamePrefix->steel</li>
+    <li>lastNamePrefix->rock</li>
+    <li>lastNamePrefix->stone</li>
+    <li>lastNamePrefix->mountain</li>
+    <li>lastNamePrefix->cave</li>
+    <li>lastNamePrefix->hearth</li>
+    <li>lastNamePrefix->hall</li>
+    <li>lastNamePrefix->horn</li>
+    <li>lastNamePrefix->anvil</li>
+    <li>lastNamePrefix->ale</li>
+    <li>lastNamePrefix->mead</li>
+    <li>lastNamePrefix->beer</li>
+    <li>lastNamePrefix->grog</li>
+    <li>lastNamePrefix->booze</li>
+    <li>lastNamePrefix->drunken</li>
+    <li>lastNamePrefix->bright</li>
+    <li>lastNamePrefix->black</li>
+    <li>lastNamePrefix->red</li>
+    <li>lastNamePrefix->grey</li>
+    <li>lastNamePrefix->white</li>
+    <li>lastNamePrefix->dark</li>
+    <li>lastNamePrefix->deep</li>
+    <li>lastNamePrefix->true</li>
+    <li>lastNamePrefix->grand</li>
+    <li>lastNamePrefix->gravel</li>
+    <li>lastNamePrefix->sturdy</li>
+    <li>lastNamePrefix->stout</li>
+    <li>lastNamePrefix->rough</li>
+    <li>lastNamePrefix->strong</li>
+    <li>lastNamePrefix->great</li>
+    <li>lastNamePrefix->ore</li>
+    <li>lastNamePrefix->clay</li>
+    <li>lastNameSuffix->metal</li>
+    <li>lastNameSuffix->forge</li>
+    <li>lastNameSuffix->banner</li>
+    <li>lastNameSuffix->pride</li>
+    <li>lastNameSuffix->breaker</li>
+    <li>lastNameSuffix->splitter</li>
+    <li>lastNameSuffix->rune</li>
+    <li>lastNameSuffix->mine</li>
+    <li>lastNameSuffix->tunnel</li>
+    <li>lastNameSuffix->ship</li>
+    <li>lastNameSuffix->quake</li>
+    <li>lastNameSuffix->vault</li>
+    <li>lastNameSuffix->hill</li>
+    <li>lastNameSuffix->quarry</li>
+    <li>lastNameSuffix->hammer</li>
+    <li>lastNameSuffix->keg</li>
+    <li>lastNameSuffix->pillar</li>
+    <li>lastNameSuffix->shield</li>
+    <li>lastNameSuffix->smith</li>
+    <li>lastNameSuffix->gate</li>
+    <li>lastNameSuffix->axe</li>
+    <li>lastNameSuffix->blade</li>
+    <li>lastNameSuffix->arm</li>
+    <li>lastNameSuffix->tooth</li>
+    <li>lastNameSuffix->foot</li>
+    <li>lastNameSuffix->skin</li>
+    <li>lastNameSuffix->heart</li>
+    <li>lastNameSuffix->hand</li>
+    <li>lastNameSuffix->finger</li>
+    <li>lastNameSuffix->tongue</li>
+    <li>lastNameSuffix->beard</li>
+    <li>lastNameSuffix->fell</li>
+    <li>lastNameSuffix->helm</li>
+    <li>lastNameSuffix->kin</li>
+    <li>lastNameSuffix->spirit</li>
+    <li>lastNameSuffix->root</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [lastNamePrefix] [lastNameSuffix] -->
+  <NamerLastNamesStoneborn.rulePack.rulesStrings>
+    <li>lastName(p=4)-&gt;[verbeC][choseC]</li>
+    <li>lastName-&gt;[verbeV][choseV]</li>
+    <li>lastName(p=2)-&gt;[partieM][choseC]</li>
+    <li>lastName(p=2)-&gt;[partieF][choseC]</li>
+    <li>lastName-&gt;[partieM][qualiteM]</li>
+    <li>lastName-&gt;[partieF][qualiteF]</li>
+    <li>verbeC-&gt;Brise</li>
+    <li>verbeC-&gt;Fend</li>
+    <li>verbeC-&gt;Forge</li>
+    <li>verbeC-&gt;Perce</li>
+    <li>verbeC-&gt;Creuse</li>
+    <li>verbeC-&gt;Taille</li>
+    <li>verbeC-&gt;Garde</li>
+    <li>verbeC-&gt;Tranche</li>
+    <li>verbeC-&gt;Martèle</li>
+    <li>verbeV-&gt;Fend</li>
+    <li>verbeV-&gt;Tord</li>
+    <li>verbeV-&gt;Fond</li>
+    <li>choseC-&gt;roc</li>
+    <li>choseC-&gt;pierre</li>
+    <li>choseC-&gt;fer</li>
+    <li>choseC-&gt;plomb</li>
+    <li>choseC-&gt;charbon</li>
+    <li>choseC-&gt;bronze</li>
+    <li>choseC-&gt;mont</li>
+    <li>choseC-&gt;caverne</li>
+    <li>choseC-&gt;corne</li>
+    <li>choseC-&gt;bière</li>
+    <li>choseC-&gt;grog</li>
+    <li>choseC-&gt;gravier</li>
+    <li>choseC-&gt;glaise</li>
+    <li>choseC-&gt;minerai</li>
+    <li>choseC-&gt;foyer</li>
+    <li>choseC-&gt;rune</li>
+    <li>choseC-&gt;tonneau</li>
+    <li>choseV-&gt;acier</li>
+    <li>choseV-&gt;argent</li>
+    <li>choseV-&gt;airain</li>
+    <li>choseV-&gt;enclume</li>
+    <li>partieM-&gt;Marteau</li>
+    <li>partieM-&gt;Pilier</li>
+    <li>partieM-&gt;Tunnel</li>
+    <li>partieM-&gt;Bouclier</li>
+    <li>partieM-&gt;Heaume</li>
+    <li>partieM-&gt;Poing</li>
+    <li>partieM-&gt;Pied</li>
+    <li>partieM-&gt;Bras</li>
+    <li>partieM-&gt;Cœur</li>
+    <li>partieM-&gt;Fût</li>
+    <li>partieF-&gt;Barbe</li>
+    <li>partieF-&gt;Hache</li>
+    <li>partieF-&gt;Lame</li>
+    <li>partieF-&gt;Main</li>
+    <li>partieF-&gt;Dent</li>
+    <li>partieF-&gt;Langue</li>
+    <li>partieF-&gt;Forge</li>
+    <li>partieF-&gt;Mine</li>
+    <li>partieF-&gt;Voûte</li>
+    <li>partieF-&gt;Racine</li>
+    <li>partieF-&gt;Bannière</li>
+    <li>qualiteM-&gt;noir</li>
+    <li>qualiteM-&gt;rouge</li>
+    <li>qualiteM-&gt;gris</li>
+    <li>qualiteM-&gt;blanc</li>
+    <li>qualiteM-&gt;fort</li>
+    <li>qualiteM-&gt;profond</li>
+    <li>qualiteF-&gt;noire</li>
+    <li>qualiteF-&gt;rouge</li>
+    <li>qualiteF-&gt;grise</li>
+    <li>qualiteF-&gt;blanche</li>
+    <li>qualiteF-&gt;forte</li>
+    <li>qualiteF-&gt;profonde</li>
+  </NamerLastNamesStoneborn.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>nickName->hammer</li>
+    <li>nickName->axe</li>
+    <li>nickName->mallet</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <NamerNicknamesStoneborn.rulePack.rulesStrings>
+    <li>nickName-&gt;Marteau</li>
+    <li>nickName-&gt;Hache</li>
+    <li>nickName-&gt;Maillet</li>
+  </NamerNicknamesStoneborn.rulePack.rulesStrings>
+
+</LanguageData>

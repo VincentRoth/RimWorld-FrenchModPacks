@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[firstName] [lastName]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [lastName] -->
+  <NamerPersonKeshig.rulePack.rulesStrings>
+    <li>r_name-&gt;[firstName] [lastName]</li>
+  </NamerPersonKeshig.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>lastName(p=5)->[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastName(p=0.5)->Kla'[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastName(p=0.5)->Mle'[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastNamePrefix->mal</li>
+    <li>lastNamePrefix->mak</li>
+    <li>lastNamePrefix->mo</li>
+    <li>lastNamePrefix->mer</li>
+    <li>lastNamePrefix->mor</li>
+    <li>lastNamePrefix->gal</li>
+    <li>lastNamePrefix->gel</li>
+    <li>lastNamePrefix->ge</li>
+    <li>lastNamePrefix->ga</li>
+    <li>lastNamePrefix->kn</li>
+    <li>lastNamePrefix->ke</li>
+    <li>lastNamePrefix->kel</li>
+    <li>lastNamePrefix->kal</li>
+    <li>lastNamePrefix->ka</li>
+    <li>lastNameSuffix->gh</li>
+    <li>lastNameSuffix->goh</li>
+    <li>lastNameSuffix->gerh</li>
+    <li>lastNameSuffix->ghm</li>
+    <li>lastNameSuffix->gehm</li>
+    <li>lastNameSuffix->ar</li>
+    <li>lastNameSuffix->er</li>
+    <li>lastNameSuffix->kex</li>
+    <li>lastNameSuffix->gehx</li>
+    <li>lastNameSuffix->kehx</li>
+    <li>lastNameSuffix->kahx</li>
+    <li>lastNameSuffix->lox</li>
+    <li>lastNameSuffix->lex</li>
+    <li>lastNameSuffix->mex</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [lastNamePrefix] [lastNameSuffix] -->
+  <NamerLastNamesKeshig.rulePack.rulesStrings>
+    <li>lastName(p=5)-&gt;[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastName(p=0.5)-&gt;Kla'[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastName(p=0.5)-&gt;Mle'[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastNamePrefix-&gt;Mal</li>
+    <li>lastNamePrefix-&gt;Mak</li>
+    <li>lastNamePrefix-&gt;Mo</li>
+    <li>lastNamePrefix-&gt;Mer</li>
+    <li>lastNamePrefix-&gt;Mor</li>
+    <li>lastNamePrefix-&gt;Gal</li>
+    <li>lastNamePrefix-&gt;Gel</li>
+    <li>lastNamePrefix-&gt;Ge</li>
+    <li>lastNamePrefix-&gt;Ga</li>
+    <li>lastNamePrefix-&gt;Kn</li>
+    <li>lastNamePrefix-&gt;Ke</li>
+    <li>lastNamePrefix-&gt;Kel</li>
+    <li>lastNamePrefix-&gt;Kal</li>
+    <li>lastNamePrefix-&gt;Ka</li>
+    <li>lastNameSuffix-&gt;gh</li>
+    <li>lastNameSuffix-&gt;goh</li>
+    <li>lastNameSuffix-&gt;gerh</li>
+    <li>lastNameSuffix-&gt;ghm</li>
+    <li>lastNameSuffix-&gt;gehm</li>
+    <li>lastNameSuffix-&gt;ar</li>
+    <li>lastNameSuffix-&gt;er</li>
+    <li>lastNameSuffix-&gt;kex</li>
+    <li>lastNameSuffix-&gt;gehx</li>
+    <li>lastNameSuffix-&gt;kehx</li>
+    <li>lastNameSuffix-&gt;kahx</li>
+    <li>lastNameSuffix-&gt;lox</li>
+    <li>lastNameSuffix-&gt;lex</li>
+    <li>lastNameSuffix-&gt;mex</li>
+  </NamerLastNamesKeshig.rulePack.rulesStrings>
+
+</LanguageData>
