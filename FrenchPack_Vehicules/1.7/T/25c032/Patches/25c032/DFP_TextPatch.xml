@@ -93,11 +93,6 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.VehicleTurretDef[defName="Prowler_MiniTurret"]//li[normalize-space(label)="Single"]/label</xpath>
-    <value><label>Coup par coup</label></value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <success>Always</success>
     <xpath>Defs/Vehicles.VehicleTurretDef[defName="Prowler_MiniTurret"]//li[normalize-space(label)="Burst"]/label</xpath>
     <value><label>Rafale</label></value>
   </Operation>
@@ -143,7 +138,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Chopper_UpgradeTree"]//li[normalize-space(description)="Attach two medium machine guns to the vehicle's sides. Can be used by any passenger seat occupant.\n\nSome folks are born made to wave the flag..."]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Chopper_UpgradeTree"]//li[normalize-space(description)=concat("Attach two medium machine guns to the vehicle's sides. Can be used by any passenger seat occupant.\", "n\", "nSome folks are born made to wave the flag...")]/description</xpath>
     <value><description>Fixe deux mitrailleuses moyennes sur les flancs du véhicule. Utilisables par n'importe quel passager.</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -153,7 +148,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Chopper_UpgradeTree"]//li[normalize-space(description)=concat("Attach two heavy machine guns to the vehicle's sides. Can be used by any passenger seat occupant.\n\nAnd when the band plays ", '"', "Hail to the Chief", '"', "...")]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Chopper_UpgradeTree"]//li[normalize-space(description)=concat("Attach two heavy machine guns to the vehicle's sides. Can be used by any passenger seat occupant.\", "n\", 'nAnd when the band plays "Hail to the Chief"...')]/description</xpath>
     <value><description>Fixe deux mitrailleuses lourdes sur les flancs du véhicule. Utilisables par n'importe quel passager.</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -163,7 +158,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Chopper_UpgradeTree"]//li[normalize-space(description)="Attach two miniguns to the vehicle's sides. Can be used by any passenger seat occupant.\n\nHoo, they're red, white and blue."]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Chopper_UpgradeTree"]//li[normalize-space(description)=concat("Attach two miniguns to the vehicle's sides. Can be used by any passenger seat occupant.\", "n\", "nHoo, they're red, white and blue.")]/description</xpath>
     <value><description>Fixe deux miniguns sur les flancs du véhicule. Utilisables par n'importe quel passager.</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -173,7 +168,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Humvee_UpgradeTree"]//li[normalize-space(description)="Attach a medium machine gun to the roof of the vehicle with all the required peripherals, including an extra seat for the gunner.\n\nThe medium machine gun is designed for the indecisive logistics manager, being average in most aspects for its type."]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Humvee_UpgradeTree"]//li[normalize-space(description)=concat("Attach a medium machine gun to the roof of the vehicle with all the required peripherals, including an extra seat for the gunner.\", "n\", "nThe medium machine gun is designed for the indecisive logistics manager, being average in most aspects for its type.")]/description</xpath>
     <value><description>Fixe une mitrailleuse moyenne sur le toit du véhicule avec tous les périphériques nécessaires, dont un siège supplémentaire pour le tireur.\n\nLa mitrailleuse moyenne est faite pour le responsable logistique indécis : elle est dans la moyenne de sa catégorie sur presque tous les plans.</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -183,7 +178,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Humvee_UpgradeTree"]//li[normalize-space(description)="Attach a heavy machine gun to the roof of the vehicle with all the required peripherals, including an extra seat for the gunner.\n\nThe heavy machine gun has medium capacity and range, but is powerful enough to cut a man in half."]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Humvee_UpgradeTree"]//li[normalize-space(description)=concat("Attach a heavy machine gun to the roof of the vehicle with all the required peripherals, including an extra seat for the gunner.\", "n\", "nThe heavy machine gun has medium capacity and range, but is powerful enough to cut a man in half.")]/description</xpath>
     <value><description>Fixe une mitrailleuse lourde sur le toit du véhicule avec tous les périphériques nécessaires, dont un siège supplémentaire pour le tireur.\n\nLa mitrailleuse lourde a une capacité et une portée moyennes, mais elle est assez puissante pour couper un homme en deux.</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -193,7 +188,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Humvee_UpgradeTree"]//li[normalize-space(description)="Attach a light machine gun to the roof of the vehicle with all the required peripherals, including an extra seat for the gunner.\n\nThe light machine gun is a fast-firing, high-capacity but short-ranged weapon, which makes it good for urban combat."]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Humvee_UpgradeTree"]//li[normalize-space(description)=concat("Attach a light machine gun to the roof of the vehicle with all the required peripherals, including an extra seat for the gunner.\", "n\", "nThe light machine gun is a fast-firing, high-capacity but short-ranged weapon, which makes it good for urban combat.")]/description</xpath>
     <value><description>Fixe une mitrailleuse légère sur le toit du véhicule avec tous les périphériques nécessaires, dont un siège supplémentaire pour le tireur.\n\nLa mitrailleuse légère est une arme à cadence et capacité élevées mais à courte portée, idéale pour le combat urbain.</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -203,7 +198,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Humvee_UpgradeTree"]//li[normalize-space(description)="Attach an automatic grenade launcher turret to the roof of the vehicle with all the required peripherals, including an extra seat for the gunner.\n\nIt is as destructive as its name suggests, the grenade machine gun is effective in the field, but not recommended for urban combat."]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_Humvee_UpgradeTree"]//li[normalize-space(description)=concat("Attach an automatic grenade launcher turret to the roof of the vehicle with all the required peripherals, including an extra seat for the gunner.\", "n\", "nIt is as destructive as its name suggests, the grenade machine gun is effective in the field, but not recommended for urban combat.")]/description</xpath>
     <value><description>Fixe une tourelle lance-grenades automatique sur le toit du véhicule avec tous les périphériques nécessaires, dont un siège supplémentaire pour le tireur.\n\nAussi destructeur que son nom l'indique, le lance-grenades automatique est efficace en rase campagne, mais déconseillé en combat urbain.</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -238,7 +233,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_T3_Tank_UpgradeTree"]//li[normalize-space(description)="Replace the mounted turret's MMG with a larger HMG.\n\nUseful against groups of enemies and even light vehicles. Needs to be fired from the machine-gunner's seat.\n\nWhen Ma Deuce speaks, everybody listens!\n\n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; .50 BMG"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="SEX_T3_Tank_UpgradeTree"]//li[normalize-space(description)=concat("Replace the mounted turret's MMG with a larger HMG.\", "n\", "nUseful against groups of enemies and even light vehicles. Needs to be fired from the machine-gunner's seat.\", "n\", "nWhen Ma Deuce speaks, everybody listens!\", "n\", "n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; .50 BMG")]/description</xpath>
     <value><description>Remplace la mitrailleuse moyenne de la tourelle montée par une mitrailleuse lourde plus grosse.\n\nUtile contre les groupes d'ennemis et même les véhicules légers. Se tire depuis la place du mitrailleur.\n\nQuand la Ma Deuce parle, tout le monde écoute !\n\n&lt;color=#bb8f04&gt;Munitions :&lt;/color&gt; .50 BMG</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -248,7 +243,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a medium machine gun to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -15kg"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a medium machine gun to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -15kg")]/description</xpath>
     <value><description>Fixe une mitrailleuse moyenne sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisée depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -15 kg</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -258,7 +253,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a heavy machine gun to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -58kg"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a heavy machine gun to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -58kg")]/description</xpath>
     <value><description>Fixe une mitrailleuse lourde sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisée depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -58 kg</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -268,7 +263,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a grenade machine gun to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -62kg"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a grenade machine gun to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -62kg")]/description</xpath>
     <value><description>Fixe un lance-grenades automatique sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisé depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -62 kg</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -278,7 +273,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a recoilless rifle to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -7kg"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a recoilless rifle to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -7kg")]/description</xpath>
     <value><description>Fixe un canon sans recul sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisé depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -7 kg</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -323,12 +318,22 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="VVE_Bunsen_MainTurret"]//li[normalize-space(label)="Burst"]/label</xpath>
+    <value><label>Rafale</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="VVE_Bunsen_MainTurret"]//li[normalize-space(label)="Auto"]/label</xpath>
+    <value><label>Auto</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
     <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(label)="PKM machine gun"]/label</xpath>
     <value><label>Mitrailleuse PKM</label></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a medium machine gun to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -7.5kg\n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; 7.62x54mmR"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a medium machine gun to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -7.5kg\", "n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; 7.62x54mmR")]/description</xpath>
     <value><description>Fixe une mitrailleuse moyenne sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisée depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -7,5 kg\n&lt;color=#bb8f04&gt;Munitions :&lt;/color&gt; 7.62x54mmR</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -338,7 +343,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a Maxim gun to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -18kg\n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; 7.62x54mmR"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a Maxim gun to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -18kg\", "n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; 7.62x54mmR")]/description</xpath>
     <value><description>Fixe une mitrailleuse Maxim sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisée depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -18 kg\n&lt;color=#bb8f04&gt;Munitions :&lt;/color&gt; 7.62x54mmR</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -348,7 +353,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a heavy machine gun to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -34kg\n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; 12.7x108mm"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a heavy machine gun to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -34kg\", "n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; 12.7x108mm")]/description</xpath>
     <value><description>Fixe une mitrailleuse lourde sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisée depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -34 kg\n&lt;color=#bb8f04&gt;Munitions :&lt;/color&gt; 12.7x108mm</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -358,7 +363,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a grenade machine gun to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -17.5kg\n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; 30x29mm Grenades"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a grenade machine gun to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -17.5kg\", "n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; 30x29mm Grenades")]/description</xpath>
     <value><description>Fixe un lance-grenades automatique sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisé depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -17,5 kg\n&lt;color=#bb8f04&gt;Munitions :&lt;/color&gt; grenades 30x29mm</description></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -368,7 +373,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)="Attach a recoilless rifle to the bed.\n\nCannot be used with bed canvas. Used from the Passenger 2 seat.\n\n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -60kg\n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; SPG-9 Rockets"]/description</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="VVE_Mule_UpgradeTree"]//li[normalize-space(description)=concat("Attach a recoilless rifle to the bed.\", "n\", "nCannot be used with bed canvas. Used from the Passenger 2 seat.\", "n\", "n&lt;color=#bb8f04&gt;Cargo capacity:&lt;/color&gt; -60kg\", "n&lt;color=#bb8f04&gt;Ammo type:&lt;/color&gt; SPG-9 Rockets")]/description</xpath>
     <value><description>Fixe un canon sans recul sur le plateau.\n\nIncompatible avec la bâche du plateau. Utilisé depuis la place du passager 2.\n\n&lt;color=#bb8f04&gt;Capacité de chargement :&lt;/color&gt; -60 kg\n&lt;color=#bb8f04&gt;Munitions :&lt;/color&gt; roquettes SPG-9</description></value>
   </Operation>
 </Patch>

@@ -169,6 +169,8 @@
     <li IfModActive="vanillaexpanded.vanillatraitsexpanded" IfModActiveAll="settlerking.mo.zahir">1.7/T/08f7e4</li>
     <!-- dankpyon.medieval.overhaul sans joeownage.overlap.remover -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="joeownage.overlap.remover">1.7/T/095e99</li>
+    <!-- dankpyon.medieval.overhaul.house.roxmont sans cruesoe.progressionlessattire + ferny.progressionattire -->
+    <li IfModActive="dankpyon.medieval.overhaul.house.roxmont" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/0d095a</li>
     <!-- oskarpotocki.vfe.medieval2 avec joeownage.overlap.remover -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="joeownage.overlap.remover" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/1005cc</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressiondrugs -->
@@ -247,6 +249,8 @@
     <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6e18e4</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressionhospitality -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="ferny.progressionhospitality">1.7/T/70b72f</li>
+    <!-- dankpyon.medieval.overhaul.house.roxmont avec cruesoe.progressionlessattire -->
+    <li IfModActive="dankpyon.medieval.overhaul.house.roxmont" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/70f992</li>
     <!-- tug.minotaur avec oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.pirates + sarg.alphagenes + vanillaexpanded.vaeaccessories + vanillaexpanded.vanillatraitsexpanded + vanillaexpanded.vwehw -->
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.pirates,sarg.alphagenes,vanillaexpanded.vaeaccessories,vanillaexpanded.vanillatraitsexpanded,vanillaexpanded.vwehw" IfModActiveAll="tug.minotaur">1.7/T/764ed1</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlesswater -->
@@ -307,8 +311,6 @@
     <li IfModActive="dankpyon.medieval.overhaul,joedaly.medmeds.mo">1.7/T/ac7569</li>
     <!-- det.epochspottery sans det.epochsgolems -->
     <li IfModActive="det.epochspottery" IfModNotActive="det.epochsgolems">1.7/T/aea971</li>
-    <!-- dankpyon.medieval.overhaul.house.roxmont sans ferny.progressionattire -->
-    <li IfModActive="dankpyon.medieval.overhaul.house.roxmont" IfModNotActive="ferny.progressionattire">1.7/T/b25b95</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/b35147</li>
     <!-- vr.fantasy.biotech sans ferny.betterarchitect -->

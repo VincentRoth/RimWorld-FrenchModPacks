@@ -22,7 +22,10 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 ## 1. Chargement et rapport de traduction
 
 - [x] Chargement du pack en 1.7 (bloc `<v1.7>` de `LoadFolders.xml`) ; en 1.6 si elle est réinstallée (passage en 1.7, 06/12).
-- [ ] `TranslationReport.txt` après chargement : listes refusées, clés introuvables ; pas d'erreur liée à `DFP_TextPatch`, pas de « Duplicate » nouveau (contrôles du 02-03/12).
+- [x] `TranslationReport.txt` après chargement : listes refusées, clés introuvables ; pas d'erreur liée à `DFP_TextPatch`, pas de « Duplicate » nouveau (contrôles du 02-03/12).
+  - Rapport du 28/12/2026 (`TranslationReport-2026-12-28.txt`, comparé à celui du 23/12) : **bon** pour les doublons (aucun nouveau), les listes (aucune refusée) et les clés introuvables (contenu conditionnel : CE, compatibilités ; 230 lignes nouvelles, venues des mods réextraits depuis) ; aucune erreur `DFP_` dans `Player.log`.
+  - **Corrigé le 28/12/2026, vérifié** : 40 opérations de patch (FrozenSnowFox Tweaks 19, VVE - Secondary Weapons 17, VPE Sensitivity 3, Walls are solid 1) étaient sans effet et sans erreur, le jeu lisant le `\n` d'un `xpath` comme un vrai saut de ligne.
+  - Rapport `TranslationReport-2026-12-28b.txt` (après déploiement) : les 8 « Attach a… » ont disparu, les descriptions du Mule, du Chopper et du Humvee et les menus de FrozenSnowFox Tweaks et Walls are solid y figurent en français ; les textes nouveaux des mods mis à jour ne manquent plus. VPE Sensitivity (3) : pas visible dans le rapport. Aucun doublon nouveau. Clés introuvables nouvelles : contenu conditionnel (Vaccines avec Cell Cycle Acceleration, bouton Rimdex, mode de tir du Bunsen). Textes Keyed manquants : 103, tous de RimMarket (hors pack).
 - [x] Écran de chargement : conseils officiels recopiés par Celsius (`tips.58` à `tips.88`) ; « Placement du monolithe du néant » de Loading Progress (Interface, 28/11 ; void, 08/12).
 
 ## 2. Démarrage d'une partie, scénarios, carte du monde

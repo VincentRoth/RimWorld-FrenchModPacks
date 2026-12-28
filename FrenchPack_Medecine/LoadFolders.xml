@@ -99,6 +99,8 @@
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,mse2.core">1.7/T/62355e</li>
     <!-- lts.i sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="lts.i" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/62c7e6</li>
+    <!-- onofre150.me.vaccines sans thcon.cellcycleacceleration -->
+    <li IfModActive="onofre150.me.vaccines" IfModNotActive="thcon.cellcycleacceleration">1.7/T/63eb1f</li>
     <!-- commun echocrosscat.repairhubsforked + lts.i -->
     <li IfModActive="echocrosscat.repairhubsforked,lts.i" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/677f32</li>
     <!-- vat.epoeforkedroyalty sans ferny.progressionbionics sans mse2.core -->
@@ -121,6 +123,8 @@
     <li IfModActive="joedaly.medmeds.mo,nunahuralshamikh.medp,vat.epoeforked">1.7/T/aa8425</li>
     <!-- mse2.core sans vat.epoeforked -->
     <li IfModActive="mse2.core" IfModNotActive="vat.epoeforked">1.7/T/b0ee82</li>
+    <!-- onofre150.me.vaccines avec thcon.cellcycleacceleration -->
+    <li IfModActive="thcon.cellcycleacceleration" IfModActiveAll="onofre150.me.vaccines">1.7/T/ccbc6e</li>
     <!-- vat.epoeforked sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="vat.epoeforked" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/db7706</li>
     <!-- onofre150.me.vaccines avec ushanka.biologicalwarfare -->
