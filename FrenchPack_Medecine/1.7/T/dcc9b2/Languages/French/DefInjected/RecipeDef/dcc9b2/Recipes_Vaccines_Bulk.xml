@@ -71,10 +71,6 @@
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
   <Make_Vaccine_SleepingSickness_x5.label>fabriquer 5 vaccins (maladie du sommeil)</Make_Vaccine_SleepingSickness_x5.label>
 
-  <!-- EN: Produce five sleeping sickness vaccine vials in a single batch. More efficient than crafting individually. -->
-  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <Make_Vaccine_SleepingSickness_x5.description>Produit cinq fioles de vaccin contre la maladie du sommeil en une seule fournée. Plus efficace qu'une fabrication individuelle.</Make_Vaccine_SleepingSickness_x5.description>
-
   <!-- EN: Making sleeping sickness vaccines in bulk. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <Make_Vaccine_SleepingSickness_x5.jobString>Fabrique des vaccins contre la maladie du sommeil par lots.</Make_Vaccine_SleepingSickness_x5.jobString>
@@ -174,10 +170,6 @@
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
   <Make_Vaccine_SleepingSickness_x10.label>fabriquer 10 vaccins (maladie du sommeil)</Make_Vaccine_SleepingSickness_x10.label>
-
-  <!-- EN: Produce ten sleeping sickness vaccine vials in a single batch. Maximum batch efficiency. -->
-  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <Make_Vaccine_SleepingSickness_x10.description>Produit dix fioles de vaccin contre la maladie du sommeil en une seule fournée. Efficacité maximale par fournée.</Make_Vaccine_SleepingSickness_x10.description>
 
   <!-- EN: Making sleeping sickness vaccines in bulk. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->

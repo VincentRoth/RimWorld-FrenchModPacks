@@ -93,6 +93,8 @@
     <li IfModActive="lts.i" IfModActiveAll="ferny.progressionbionics">1.7/T/483492</li>
     <!-- vat.epoeforked avec frozensnowfox.advancedbionicsexpansion sans mse2.core -->
     <li IfModActive="frozensnowfox.advancedbionicsexpansion" IfModActiveAll="vat.epoeforked" IfModNotActive="mse2.core">1.7/T/5a78fd</li>
+    <!-- onofre150.me.vaccines sans ushanka.biologicalwarfare -->
+    <li IfModActive="onofre150.me.vaccines" IfModNotActive="ushanka.biologicalwarfare">1.7/T/5f910f</li>
     <!-- vat.epoeforkedroyalty sans cruesoe.progressionlessbionics + ferny.progressionbionics sans mse2.core -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,mse2.core">1.7/T/62355e</li>
     <!-- lts.i sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
@@ -121,6 +123,8 @@
     <li IfModActive="mse2.core" IfModNotActive="vat.epoeforked">1.7/T/b0ee82</li>
     <!-- vat.epoeforked sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="vat.epoeforked" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/db7706</li>
+    <!-- onofre150.me.vaccines avec ushanka.biologicalwarfare -->
+    <li IfModActive="ushanka.biologicalwarfare" IfModActiveAll="onofre150.me.vaccines">1.7/T/e75b85</li>
     <!-- vat.epoeforkedroyalty avec cruesoe.progressionlessbionics -->
     <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/e76c2f</li>
     <!-- lts.i sans cruesoe.progressionlessbionics -->

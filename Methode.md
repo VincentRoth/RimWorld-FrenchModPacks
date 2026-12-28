@@ -142,7 +142,7 @@ Les mods du pack sont mis à jour sur le workshop : leurs textes anglais changen
 4. **Remplissage** : pour chaque mod changé, `extract.cmd --fill-official <id>` puis `extract.cmd --fill-tm <id> --tm-global`.
 5. **Traduction** des `TODO` (feuille : `--export-todo 'id1,id2'`), relecture des `ATTENTION` (anglais modifié : la traduction conservée est peut-être fausse), commentaires `OBSOLETE` : gardés dans `out\` (l'extracteur reprend leur traduction si la clé revient ou est renommée), jamais recopiés dans le pack (`Sync-Translations.ps1` les filtre depuis le 21/12/2026, décision de l'utilisateur ; remplace la suppression dans `out\` décidée le 19/12/2026 après Some more jobs). La colonne « obsolètes » du relevé compte toutes les marques présentes dans le mod, anciennes comprises, pas seulement celles de la réextraction. Mêmes étapes que pour une famille : termes nouveaux proposés d'abord, typographie, `--check`, `Audit-Dette.ps1 -Only`.
    **Relecture face à l'anglais** des textes traduits ou modifiés, avant la synchronisation (section du même nom) : `.\Export-Relecture.ps1` sans paramètre, tant que `out\` n'est pas commité.
-6. **Synchronisation** des mods touchés seulement : `Sync-Translations.ps1 -Only 'id1,id2'`. Une synchro complète si un dossier conditionnel a changé de répartition (une synchro `-Only` ne nettoie que les dossiers des mods choisis).
+6. **Synchronisation** des mods touchés seulement : `Sync-Translations.ps1 -Only 'id1,id2'`. Les dossiers conditionnels qui changent de répartition sont suivis par `-Only` depuis le 28/12/2026.
 7. **Compte rendu** et commit de `out\` (« Maintenance <date> : <mods> »), comme l'étape 8 d'une famille.
 
 ## Passage à une nouvelle version du jeu (méthode suivie pour 1.6 → 1.7, 06/12/2026)

@@ -11,8 +11,9 @@
     pack, so that the mirror does not delete them and they can be committed:
       - About\PublishedFileId.txt (Workshop ID). If the pack already has a different ID, the script stops
         before changing anything;
-      - Assets.zip and its companions (Assets.zip.fingerprint, .roles, .stamps: textures baked by the game).
-        They belong together: if the Mods folder has lost some companions, the complete set of the pack is kept.
+      - Assets.zip and its companions (Assets.zip.fingerprint, .roles, .stamps: textures baked by the game), one
+        set per load folder holding textures, e.g. 1.7\T\<code>\Assets.zip. They belong together: if the Mods
+        folder has lost some companions, the complete set of the pack is kept.
 
 .PARAMETER Only
     Deploy only these family folders (e.g. Genes or FrenchPack_Genes; the FrenchPack_ prefix is optional,
@@ -60,11 +61,16 @@ function Restore-GeneratedFiles([string]$source, [string]$dest) {
     if (-not (Test-Path -LiteralPath $dest)) { return }
     $names = @()
     if (Get-PublishedId $dest) { $names += 'About\PublishedFileId.txt' }
-    if (Test-Path -LiteralPath (Join-Path $dest 'Assets.zip')) {
-        $set = @(Get-ChildItem -LiteralPath $dest -File -Filter 'Assets.zip*' | ForEach-Object Name)
-        $lost = @(Get-ChildItem -LiteralPath $source -File -Filter 'Assets.zip*' | ForEach-Object Name | Where-Object { $set -notcontains $_ })
-        if ($lost.Count) { Write-Warning "Assets.zip: $($lost -join ', ') missing in the Mods folder, the set of the pack is kept." }
-        else { $names += $set }
+    $destFull = (Get-Item -LiteralPath $dest).FullName.TrimEnd('\')
+    foreach ($zip in Get-ChildItem -LiteralPath $dest -Recurse -File -Filter 'Assets.zip' | Where-Object { $_.Name -eq 'Assets.zip' }) {
+        $rel = $zip.DirectoryName.Substring($destFull.Length).TrimStart('\')
+        $srcDir = if ($rel) { Join-Path $source $rel } else { $source }
+        # folder or textures gone from the pack: the archive is obsolete, the mirror removes it
+        if (-not (Test-Path -LiteralPath (Join-Path $srcDir 'Textures'))) { Write-Warning "$rel\Assets.zip: no more Textures in the pack, not copied back."; continue }
+        $set = @(Get-ChildItem -LiteralPath $zip.DirectoryName -File -Filter 'Assets.zip*' | ForEach-Object Name)
+        $lost = @(Get-ChildItem -LiteralPath $srcDir -File -Filter 'Assets.zip*' | ForEach-Object Name | Where-Object { $set -notcontains $_ })
+        if ($lost.Count) { Write-Warning "$rel\Assets.zip: $($lost -join ', ') missing in the Mods folder, the set of the pack is kept." }
+        else { $names += @($set | ForEach-Object { if ($rel) { "$rel\$_" } else { $_ } }) }
     }
     foreach ($n in $names) {
         $from = Join-Path $dest $n; $to = Join-Path $source $n

@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Médiéval et fantastique » (FrenchPack_Medieval) : 76 objets attendus, generes le 2026-12-27.
+// Collection Steam « Traductions françaises - Médiéval et fantastique » (FrenchPack_Medieval) : 77 objets attendus, dont le pack de la famille, generes le 2026-12-28.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3864988842", "Traductions françaises - Médiéval et fantastique"],
   ["3402935530", "[LYN] Magical Conversion Staff"],
   ["3349058179", "[RWY]Dragon\u0027s Descent: Void Dwellers"],
   ["3553500119", "ↁ House Sanguin 1.6"],

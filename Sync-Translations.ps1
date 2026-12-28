@@ -168,7 +168,7 @@ function Test-Selected([string]$pkg) { return ($onlySet.Count -eq 0) -or $onlySe
 # a conditional folder (bucket) is rewritten when one of the mods named in its conditions is selected
 function Test-BucketSelected($b) {
     if ($onlySet.Count -eq 0) { return $true }
-    foreach ($id in (("$($b.any),$($b.all)") -split ',')) { if ($id.Trim() -and $onlySet.ContainsKey($id.Trim().ToLowerInvariant())) { return $true } }
+    foreach ($id in (("$($b.any),$($b.all),$($b.not)") -split ',')) { if ($id.Trim() -and $onlySet.ContainsKey($id.Trim().ToLowerInvariant())) { return $true } }
     return $false
 }
 # Steam links: Workshop IDs of the collections (Collections\Ids_collections.csv) and of the published packs
@@ -177,7 +177,25 @@ $collCfg = Get-Content (Join-Path $root 'Collections\Descriptions_collections.js
 $collIds = @{}
 $collFile = Join-Path $root 'Collections\Ids_collections.csv'
 if (Test-Path $collFile) { foreach ($r in (Import-Csv $collFile -Delimiter ';' -Encoding UTF8)) { if ("$($r.workshopId)".Trim()) { $collIds[$r.collection.Trim()] = "$($r.workshopId)".Trim() } } }
-$SteamMax = 8000   # Steam refuses a longer Workshop description (bytes, UTF-8)
+$SteamMax = 7950   # Steam refuses a Workshop description of 8,000 bytes or more (UTF-8); small margin
+# the web page sends each line break as two characters (CRLF): counted that way (28/12/2026, Vanilla Expanded refused at 7,991)
+function Get-SteamBytes([string]$s) { $utf8.GetByteCount($s.Replace("`r`n", "`n").Replace("`n", "`r`n")) }
+# shorter list for a big family: "Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Empire" -> "Vanilla Factions Expanded (Classical, Empire)"
+function Group-ModNames([string[]]$names) {
+    $groups = [ordered]@{}
+    foreach ($n in $names) {
+        $m = [regex]::Match($n, '^(.{8,}?)(?: [-\u2014] |: )([^()]+)$')
+        $k = if ($m.Success) { $m.Groups[1].Value } else { $n }
+        if (-not $groups.Contains($k)) { $groups[$k] = New-Object System.Collections.Generic.List[object] }
+        $groups[$k].Add(@{ name = $n; part = $(if ($m.Success) { $m.Groups[2].Value } else { '' }) })
+    }
+    foreach ($k in $groups.Keys) {
+        $parts = @($groups[$k] | Where-Object { $_.part })
+        if ($parts.Count -lt 2) { $groups[$k] | ForEach-Object { $_.name }; continue }
+        $groups[$k] | Where-Object { -not $_.part } | ForEach-Object { $_.name }
+        "$k ($(@($parts | ForEach-Object { $_.part }) -join ', '))"
+    }
+}
 $missingLinks = @{}
 function Get-CollectionLink([string]$name) { if ($collIds[$name]) { "https://steamcommunity.com/sharedfiles/filedetails/?id=$($collIds[$name])" } else { $missingLinks["LIEN_COLLECTION_$name"] = $true; "LIEN_COLLECTION_$name" } }
 function Get-PackLink([string]$name) {
@@ -266,20 +284,22 @@ function Write-FamilyMeta($fam, [string]$famDir) {
         $steam = [regex]::Replace($steam, "\n{3,}", "`n`n").TrimEnd() + "`n"
         $list = @($fam.mods | ForEach-Object { ([string]$_.name).Trim() } | Where-Object { $_ } | Sort-Object -Unique)
         $head = "`n[hr][/hr]`n[h2]Liste des mods traduits[/h2]`n[noparse]"; $tail = "[/noparse]`n"
+        # the names sharing a prefix are grouped only when the plain list is too long
+        if ((Get-SteamBytes ($steam + $head + ($list -join ", ") + "." + $tail)) -gt $SteamMax) { $list = @(Group-ModNames $list) }
         $kept = $list.Count
         while ($kept -gt 0) {
             $more = if ($kept -lt $list.Count) { " … et $($list.Count - $kept) autres (voir la collection)" } else { "." }
             $cand = $steam + $head + (($list[0..($kept - 1)]) -join ", ") + $more + $tail
-            if ($utf8.GetByteCount($cand) -le $SteamMax) { break }
+            if ((Get-SteamBytes $cand) -le $SteamMax) { break }
             $kept--
         }
         if ($kept -gt 0) { $steam = $cand }
         if ($kept -lt $list.Count) { Write-Warning "$short : Steam_Description.txt, liste des mods coupée à $kept sur $($list.Count) (limite de Steam : $SteamMax octets)" }
-        $bytes = $utf8.GetByteCount($steam); if ($bytes -gt $SteamMax) { Write-Warning "$short : Steam_Description.txt, $bytes octets (limite de Steam : $SteamMax)" }
+        $bytes = Get-SteamBytes $steam; if ($bytes -gt $SteamMax) { Write-Warning "$short : Steam_Description.txt, $bytes octets (limite de Steam : $SteamMax)" }
         [System.IO.File]::WriteAllText((Join-Path $famDir 'Steam_Description.txt'), $steam, $utf8)
     }
     # the game sends this description to Steam when the mod is first uploaded: same limit
-    if ($utf8.GetByteCount($desc) -gt $SteamMax) { Write-Warning "$short : description d'About.xml au-delà de $SteamMax octets (envoyée à Steam à la première publication)" }
+    if ((Get-SteamBytes $desc) -gt $SteamMax) { Write-Warning "$short : description d'About.xml au-delà de $SteamMax octets (envoyée à Steam à la première publication)" }
     $ab = New-Object System.Text.StringBuilder
     [void]$ab.AppendLine('<?xml version="1.0" encoding="utf-8"?>')
     [void]$ab.AppendLine('<ModMetaData>')
@@ -722,6 +742,33 @@ function Filter-File([string]$src, [string]$rel, [string]$pkg, [string]$trDir) {
     return @($kept, $dropped, $moved, $dup)
 }
 
+# -Only: a key of O changed by a selected mod P moves from the folder of O to "O sans P" / "O avec P". The mods sharing a
+# conditional folder with a selected mod are rewritten too, else their own folder keeps the old copy of the key and
+# LoadFolders.xml names a folder that was never written (28/12/2026: House Roxmont / Progression: Attire).
+if ($onlySet.Count -gt 0) {
+    $near = @{}
+    foreach ($b in (@($plan.Values | Where-Object { $_.folder }) + @($variantEntries | ForEach-Object { $_.b }))) {
+        if (-not (Test-BucketSelected $b)) { continue }
+        foreach ($id in (("$($b.any),$($b.all),$($b.not)") -split ',')) { $k = $id.Trim().ToLowerInvariant(); if ($k -and $known.ContainsKey($k) -and -not $onlySet.ContainsKey($k)) { $near[$k] = $true } }
+    }
+    $asked = @($onlySet.Keys)
+    foreach ($k in $near.Keys) { $onlySet[$k] = $true }
+    if ($near.Count) { Write-Host "-Only : $($near.Count) mod(s) réécrit(s) aussi, car ils partagent des clés avec les mods demandés" -ForegroundColor Cyan }
+}
+
+# Texture archives written by the game at publication (Assets.zip and companions, one set per load folder holding textures),
+# copied back by Deploy-Mod.ps1: kept when the folder is rewritten.
+$assetSets = @()
+if (-not $WhatIf) {
+    foreach ($fam in $families) {
+        $trDir = Join-Path (Join-Path $root $fam.folder) $TrRoot
+        if (-not (Test-Path $trDir)) { continue }
+        foreach ($d in Get-ChildItem $trDir -Directory) {
+            foreach ($f in Get-ChildItem -LiteralPath $d.FullName -File -Filter 'Assets.zip*') { $assetSets += @{ path = $f.FullName; dir = $d.FullName; bytes = [System.IO.File]::ReadAllBytes($f.FullName); time = $f.LastWriteTimeUtc } }
+        }
+    }
+}
+
 $summary = @()
 $activeOf = @{}
 foreach ($fam in $families) {
@@ -870,6 +917,13 @@ if (-not $WhatIf) {
             foreach ($rel in $fb[$folder].files.Keys) { Save-Doc $fb[$folder].files[$rel] (Join-Path $trDir "$folder\Languages\French\$rel") }
         }
 
+        # folders no longer named in LoadFolders.xml (left by an earlier -Only)
+        if (Test-Path $trDir) {
+            $listed = @{}; foreach ($id in $activeOf[$fam.folder]) { $listed[(Get-Short $id.ToLowerInvariant())] = $true }; foreach ($folder in $fb.Keys) { $listed[$folder] = $true }
+            foreach ($d in Get-ChildItem $trDir -Directory) { if (-not $listed.ContainsKey($d.Name)) { Remove-Item $d.FullName -Recurse -Force; Write-Host "$($fam.folder) : dossier orphelin $TrRoot\$($d.Name) retiré" -ForegroundColor Yellow } }
+            foreach ($folder in $listed.Keys) { if (-not (Test-Path (Join-Path $trDir $folder))) { Write-Warning "$($fam.folder) : $TrRoot\$folder est dans LoadFolders.xml mais n'existe pas : lancer la synchro complète" } }
+        }
+
         # LoadFolders.xml
         $lf = New-Object System.Text.StringBuilder
         [void]$lf.AppendLine('<?xml version="1.0" encoding="utf-8"?>')
@@ -899,6 +953,10 @@ if (-not $WhatIf) {
     }
 }
 
+foreach ($s in $assetSets) {
+    if ((Test-Path (Join-Path $s.dir 'Textures')) -and -not (Test-Path -LiteralPath $s.path)) { [System.IO.File]::WriteAllBytes($s.path, $s.bytes); [System.IO.File]::SetLastWriteTimeUtc($s.path, $s.time) }
+}
+
 $summary | Where-Object { $_.Translated -gt 0 -or $_.Todo -gt 0 -or $_.Images -gt 0 } | Format-Table -AutoSize
 $t = ($summary | Measure-Object Translated -Sum).Sum
 $img = ($summary | Measure-Object Images -Sum).Sum
@@ -919,4 +977,4 @@ if (-not $WhatIf) {
     $harmonize | Sort-Object cle | Export-Csv (Join-Path $root 'Inventaire\Cles_communes_a_harmoniser.csv') -Delimiter ';' -NoTypeInformation -Encoding UTF8
 }
 if ($WhatIf) { Write-Host '(dry run, nothing was written)' -ForegroundColor Yellow }
-if ($onlySet.Count -gt 0) { Write-Host "(-Only : seuls $(@($onlySet.Keys) -join ', ') ont été recopiés ; LoadFolders.xml et About.xml régénérés pour leurs familles)" -ForegroundColor Yellow }
+if ($onlySet.Count -gt 0) { Write-Host "(-Only : seuls $(@($asked) -join ', ') et les $($near.Count) mods liés ont été recopiés ; LoadFolders.xml et About.xml régénérés pour leurs familles)" -ForegroundColor Yellow }

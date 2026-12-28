@@ -95,6 +95,8 @@
     <li IfModActive="aoba.deadmanswitch.taktikmagier">1.7/T/e8752b</li>
     <!-- aoba.warcasket -->
     <li IfModActive="aoba.warcasket">1.7/T/dfc276</li>
+    <!-- aoba.deadmanswitch.core sans frozensnowfox.complexjobs -->
+    <li IfModActive="aoba.deadmanswitch.core" IfModNotActive="frozensnowfox.complexjobs">1.7/T/0076f2</li>
     <!-- commun aoba.fortress.industrial + aoba.fortress.industrial.concrete sans daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete" IfModNotActive="daniangione.ultimatepatcher.concrete">1.7/T/0122bb</li>
     <!-- commun aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch -->
@@ -225,6 +227,8 @@
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.factory.patch" IfModNotActive="daniangione.ultimatepatcher.concrete">1.7/T/dd2d68</li>
     <!-- breadmo.cinders avec erdelf.humanoidalienraces -->
     <li IfModActive="erdelf.humanoidalienraces" IfModActiveAll="breadmo.cinders">1.7/T/dda55f</li>
+    <!-- aoba.deadmanswitch.core avec frozensnowfox.complexjobs -->
+    <li IfModActive="frozensnowfox.complexjobs" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/df45c7</li>
     <!-- aoba.fortress.industrial.citadel avec aoba.fortress.industrial.nucleardawn + ceteam.combatextended + oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.vikings + sarg.alphaanimals + vanillaexpanded.vcooke + vanillaexpanded.vee + vanillaexpanded.vfesecurity + vanillaexpanded.vgeneticse -->
     <li IfModActive="aoba.fortress.industrial.nucleardawn,ceteam.combatextended,oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.vikings,sarg.alphaanimals,vanillaexpanded.vcooke,vanillaexpanded.vee,vanillaexpanded.vfesecurity,vanillaexpanded.vgeneticse" IfModActiveAll="aoba.fortress.industrial.citadel">1.7/T/e18a25</li>
     <!-- xmb.ancientthreat.mo avec cruesoe.progressionlessattire -->
