@@ -126,6 +126,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Emplois du temps (Preset Work Schedules, Sleek Work Schedule Tab) : heures « {0}:00 » ; l'espace insécable devant « :00 » a été retirée à la main, à refaire si la typographie est relancée (Interface, 28/11).
 - [ ] LFS UI Rethemed (23 mods, 24/12/2026) : sur chaque onglet du thème, regarder les en-têtes de colonnes, étiquettes et boutons (textes longs coupés ?) : Travail (attribution automatique, modèles, priorités horaires, pinceau), Animaux, Faune, Assignations (silhouette, teintures), Planning ; petites étiquettes d'état accordées au nom qu'elles qualifient (« Prête », « Verrouillée », « Détenue ») ; barre principale (date, réglages) ; fenêtre des sauvegardes ; paramètres de Core.
 - [ ] Onglets de recherche « technologie avancée », « luciferium » et « guerre biologique » (lot B2, 29/12).
+- [ ] Node Research : triomphes (fenêtre d'introduction, nom de l'ère dans « l'ère « … » compte … triomphes », onglet des réglages, infobulles) (29/12).
 
 ## 9. Idéologie et rituels
 
@@ -168,6 +169,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Comps du rituel de lancement de vaisseau (GravTech, Compact Workbenches, VGE) (contrôles du 02-03/12).
 - [ ] Psycasts : 90 invocations de mechs de Mechanitor Sentinel (« Pirate une lointaine usine mécanoïde… ») (Psycasts, 28/11).
 - [ ] Simple Warrants : onglet Primes, création d'une prime (alignement des montants), quêtes « Prime sur … » et motifs ; messages de mort « {PAWN_gender ? … } » de Roo (lot A, 27/12).
+- [ ] Control Spine : quête de l'installation occupée (titre « Chasser le Chœur de la Nuit de … », description, site) ; Cinders : appels de détresse radio et nom suivi de « (… jours restants) » (29/12).
 - [ ] Buzzers et Keshig : salutations de faction par la console (lot B1, 28/12).
 
 ## 12. Réglages des mods (Options > Réglages des mods)

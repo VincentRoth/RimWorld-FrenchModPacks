@@ -1,6 +1,8 @@
 # Alpha
 Mise à jour de textes pour :
 - Alpha Bees
+- Alpha Genes
+- Alpha Implants
 
 # Anomaly
 Ajout de :
@@ -16,6 +18,7 @@ Ajout de :
 Mise à jour de textes pour :
 - Ancient urban ruins
 - Cinders of the Embergarden
+- The Dead Man's Switch - Control Spine
 
 # Biomes
 Mise à jour de textes pour :
@@ -66,7 +69,10 @@ Mise à jour de textes pour :
 - [LFS] UI Rethemed - Colonist Card
 - [LFS] UI Rethemed - Core
 - [LFS] UI Rethemed - Factions
+- [LFS] UI Rethemed - Ideology
 - [LFS] UI Rethemed - Info Card
+- [LFS] UI Rethemed - Research
+- Keyz' Allow Utilities
 - Some more jobs
 
 # haute technologie
@@ -124,19 +130,24 @@ Mise à jour de textes pour :
 - Character Development
 - Generally More Research
 - Loading Screen Repository
+- Node Research
+- Pacing Manager
 - Progression: Arsenal
 - Progression: Attire
 - Progression: Bionics
 - Progression: Drugs
 - Progression: Gravship
 - Progression: Kitchen
+- Progression: Power
 - Progression: Production
 - Progression: Storage
+- Progression: Vehicles
 - Progression: Warrants
 - ProgressionLESS: Arsenal
 - ProgressionLESS: Attire
 - ProgressionLESS: Bionics
 - ProgressionLESS: Drugs
+- ProgressionLESS: Furniture
 - ProgressionLESS: Production
 - ProgressionLESS: Storage
 
