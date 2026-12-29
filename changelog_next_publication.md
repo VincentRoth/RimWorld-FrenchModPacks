@@ -18,6 +18,9 @@ Ajout de :
 - Det's Xenotypes - Keshig
 - Det's Xenotypes - Venators
 
+Mise à jour de textes pour :
+- Archotech Genetics
+
 # Construction
 Mise à jour de textes pour :
 - Walls are solid
@@ -27,6 +30,7 @@ Mise à jour de textes pour :
 - [LFS] UI Rethemed - Core
 - [LFS] UI Rethemed - Info Card
 - [LFS] UI Rethemed - Colonist Card
+- Some more jobs
 
 # Médecine
 Mise à jour de textes pour :
@@ -41,6 +45,7 @@ Ajout de :
 - Stoneborn - Yulespite
 
 Mise à jour de textes pour :
+- Medieval Overhaul
 - Medieval Overhaul: House Roxmont, en rapport à ProgressionLESS: Attire
 
 # Other

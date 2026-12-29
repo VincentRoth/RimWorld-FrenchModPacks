@@ -8,6 +8,11 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Yoann.SomeMoreJobs"]//li[normalize-space(label)="priorityInType:"]/label</xpath>
+    <value><label>Priorité dans le type :</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Yoann.SomeMoreJobs"]//li[normalize-space(label)="Default"]/label</xpath>
     <value><label>Par défaut</label></value>
   </Operation>
