@@ -23,6 +23,12 @@
     <li IfModActive="danzinagri.mmmm.integrations.items">1.7/T/f5789e</li>
     <!-- danzinagri.mmmm.integrations.other -->
     <li IfModActive="danzinagri.mmmm.integrations.other">1.7/T/9e8697</li>
+    <!-- danzinagri.mmmm.rebalances.equipment -->
+    <li IfModActive="danzinagri.mmmm.rebalances.equipment">1.7/T/b1bb14</li>
+    <!-- danzinagri.mmmm.rebalances.genetics -->
+    <li IfModActive="danzinagri.mmmm.rebalances.genetics">1.7/T/dccf7f</li>
+    <!-- danzinagri.mmmm.rebalances.other -->
+    <li IfModActive="danzinagri.mmmm.rebalances.other">1.7/T/03842c</li>
     <!-- danzinagri.mmmm.rebalances.strongerenemies -->
     <li IfModActive="danzinagri.mmmm.rebalances.strongerenemies">1.7/T/38ff77</li>
     <!-- me.nanz.moreusefulcrumbled -->
@@ -51,6 +57,16 @@
     <li IfModActive="vanillaracesexpanded.insector" IfModActiveAll="danzinagri.mmmm.convergence.genetics" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/2ea296</li>
     <!-- tug.minotaur avec danzinagri.mmmm.integrations.items -->
     <li IfModActive="tug.minotaur" IfModActiveAll="danzinagri.mmmm.integrations.items" IfModNotActive="dibolic.FrenchModsPack.Medieval">1.7/T/3079ac</li>
+    <!-- vanillaquestsexpanded.ancients avec danzinagri.mmmm.rebalances.genetics -->
+    <li IfModActive="vanillaquestsexpanded.ancients" IfModActiveAll="danzinagri.mmmm.rebalances.genetics" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/44f3f8</li>
+    <!-- det.brawnum avec danzinagri.mmmm.rebalances.genetics -->
+    <li IfModActive="det.brawnum" IfModActiveAll="danzinagri.mmmm.rebalances.genetics" IfModNotActive="dibolic.FrenchModsPack.Biotech">1.7/T/48b937</li>
+    <!-- lts.i avec danzinagri.mmmm.rebalances.equipment -->
+    <li IfModActive="lts.i" IfModActiveAll="danzinagri.mmmm.rebalances.equipment" IfModNotActive="dibolic.FrenchModsPack.Medecine">1.7/T/aaf75b</li>
+    <!-- vanillaracesexpanded.archon avec danzinagri.mmmm.rebalances.genetics -->
+    <li IfModActive="vanillaracesexpanded.archon" IfModActiveAll="danzinagri.mmmm.rebalances.genetics" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/d46dcb</li>
+    <!-- vexedtrees980.rimgnoblinsbiotech avec danzinagri.mmmm.rebalances.other -->
+    <li IfModActive="vexedtrees980.rimgnoblinsbiotech" IfModActiveAll="danzinagri.mmmm.rebalances.other" IfModNotActive="dibolic.FrenchModsPack.Medieval">1.7/T/f408a6</li>
     <!-- sarg.alphagenes avec danzinagri.mmmm.convergence.genetics -->
     <li IfModActive="sarg.alphagenes" IfModActiveAll="danzinagri.mmmm.convergence.genetics" IfModNotActive="dibolic.FrenchModsPack.Alpha">1.7/T/f9cb2d</li>
   </v1.7>

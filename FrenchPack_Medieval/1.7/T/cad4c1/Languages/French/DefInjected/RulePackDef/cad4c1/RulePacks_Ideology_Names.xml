@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>name->[syl][end]</li>
+    <li>name->[syl][syl][end]</li>
+    <li>name->[syl]-[syl][end]</li>
+    <li>syl->[SylB]</li>
+    <li>end->run</li>
+    <li>end->ryl</li>
+    <li>end->etia</li>
+    <li>end->efuru</li>
+    <li>end->thril</li>
+    <li>end->theea</li>
+    <li>end->euui</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [syl] [end] [SylB] -->
+  <RE_GodContent_Elven.rulePack.rulesStrings>
+    <li>name-&gt;[syl][end]</li>
+    <li>name-&gt;[syl][syl][end]</li>
+    <li>name-&gt;[syl]-[syl][end]</li>
+    <li>syl-&gt;[SylB]</li>
+    <li>end-&gt;run</li>
+    <li>end-&gt;ryl</li>
+    <li>end-&gt;etia</li>
+    <li>end-&gt;efuru</li>
+    <li>end-&gt;thril</li>
+    <li>end-&gt;theea</li>
+    <li>end-&gt;euui</li>
+  </RE_GodContent_Elven.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>cultureLeaderTitle->[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective->high</li>
+    <li>cultureLeaderAdjective->pure</li>
+    <li>cultureLeaderAdjective->elite</li>
+    <li>cultureLeaderAdjective->supreme</li>
+    <li>cultureLeaderAdjective->prime</li>
+    <li>cultureLeaderNoun->noble</li>
+    <li>cultureLeaderNoun->royal</li>
+    <li>cultureLeaderNoun->duke</li>
+    <li>cultureLeaderNoun->baron</li>
+    <li>cultureLeaderNoun->count</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [cultureLeaderAdjective] [cultureLeaderNoun] -->
+  <LeaderTitleMaker_Eletian.rulePack.rulesStrings>
+    <li>cultureLeaderTitle-&gt;[cultureLeaderNoun] [cultureLeaderAdjective]</li>
+    <li>cultureLeaderAdjective-&gt;suprême</li>
+    <li>cultureLeaderAdjective-&gt;pur</li>
+    <li>cultureLeaderAdjective-&gt;d'élite</li>
+    <li>cultureLeaderAdjective-&gt;souverain</li>
+    <li>cultureLeaderAdjective-&gt;premier</li>
+    <li>cultureLeaderNoun-&gt;noble</li>
+    <li>cultureLeaderNoun-&gt;prince</li>
+    <li>cultureLeaderNoun-&gt;duc</li>
+    <li>cultureLeaderNoun-&gt;baron</li>
+    <li>cultureLeaderNoun-&gt;comte</li>
+  </LeaderTitleMaker_Eletian.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>globalAdjective->Eletian</li>
+    <li>globalAdjective->Elite</li>
+    <li>globalAdjective->Grand</li>
+    <li>globalAdjective->Grandiose</li>
+    <li>globalHyphenPrefix->netrea</li>
+    <li>globalHyphenPrefix->elvea</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <NamerIdeoElven.rulePack.rulesStrings>
+    <li>globalAdjective-&gt;élétien</li>
+    <li>globalAdjective-&gt;d'élite</li>
+    <li>globalAdjective-&gt;grand</li>
+    <li>globalAdjective-&gt;grandiose</li>
+    <li>globalHyphenPrefix-&gt;netrea</li>
+    <li>globalHyphenPrefix-&gt;elvea</li>
+  </NamerIdeoElven.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>festivalName(p=2)->[memeAdjective] [festival]</li>
+    <li>festivalName->[festival] of [chosenTheme]</li>
+    <li>festivalName->[chosenAdjective] [festival]</li>
+    <li>festivalName->[keyDeity]'s [festival]</li>
+    <li>festivalName->[festival] of [keyDeity]</li>
+    <li>festivalName->[festival] of [memeConcept]</li>
+    <li>festivalName->[festival] of [chosenIdeoName]</li>
+    <li>festival->festival</li>
+    <li>festival->celebration</li>
+    <li>festival->commemoration</li>
+    <li>festival->holiday</li>
+    <li>festival->fair</li>
+    <li>festival->feast</li>
+    <li>festival->gala</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [memeAdjective] [festival] [chosenTheme] [chosenAdjective] [keyDeity] [memeConcept] [chosenIdeoName] -->
+  <NamerFestivalEletian.rulePack.rulesStrings>
+    <li>festivalName(p=2)-&gt;[festival] [memeAdjective]</li>
+    <li>festivalName-&gt;[festival] de [chosenTheme]</li>
+    <li>festivalName-&gt;[festival] [chosenAdjective]</li>
+    <li>festivalName(p=2)-&gt;[festival] de [keyDeity]</li>
+    <li>festivalName-&gt;[festival] de [memeConcept]</li>
+    <li>festivalName-&gt;[festival] de [chosenIdeoName]</li>
+    <li>festival-&gt;festival</li>
+    <li>festival-&gt;célébration</li>
+    <li>festival-&gt;commémoration</li>
+    <li>festival-&gt;fête</li>
+    <li>festival-&gt;foire</li>
+    <li>festival-&gt;festin</li>
+    <li>festival-&gt;gala</li>
+  </NamerFestivalEletian.rulePack.rulesStrings>
+
+</LanguageData>

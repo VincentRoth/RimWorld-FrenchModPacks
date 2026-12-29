@@ -20,10 +20,6 @@
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
   <WarprogrammerInterfaceImplant.label>interface de warprogrammeur</WarprogrammerInterfaceImplant.label>
 
-  <!-- EN: An implant which increases the melee and ranged abilities of a mechanitor's mechs, further scaling with the mechanitor's own intellectual and melee/shooting skill.\n\nThis implant can be installed up to 3 times to increase its effect. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <WarprogrammerInterfaceImplant.description>Un implant qui améliore les capacités de mêlée et de tir des mécanoïdes d'un méchanitor, en fonction en outre de la compétence intellectuelle et de mêlée/tir du méchanitor lui-même.\n\nCet implant peut être installé jusqu'à 3 fois pour en accroître l'effet.</WarprogrammerInterfaceImplant.description>
-
   <!-- EN: warprogrammer interface -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->

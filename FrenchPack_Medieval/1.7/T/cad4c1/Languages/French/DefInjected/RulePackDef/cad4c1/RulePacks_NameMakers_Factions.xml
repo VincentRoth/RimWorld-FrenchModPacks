@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=3)->The [elven][End] [reign]</li>
+    <li>r_name(p=2)->[elven][End] [GovernmentElven]</li>
+    <li>r_name(p=2)->[elven][End] [elven][reign]</li>
+    <li>r_name(p=2)->[supreme] [elven][End] [GovernmentElven]</li>
+    <li>r_name->[reign] of [elven][End][Place]</li>
+    <li>r_name->[Place] of the [elven][End] [GovernmentElven]</li>
+    <li>r_name->The [elven][End] [GovernmentElven]</li>
+    <li>r_name->The [elven][End] [elven][Place]</li>
+    <li>r_name->The [supreme] [elven][End] [reign]</li>
+    <li>r_name->The [reign] of [elven][End][supreme]</li>
+    <li>r_name->The [GovernmentElven] of [elven][End]</li>
+    <li>elven->[Syl][Syl]</li>
+    <li>elven->[Syl]</li>
+    <li>reign->reign</li>
+    <li>reign->rule</li>
+    <li>reign->throne</li>
+    <li>reign->power</li>
+    <li>reign->authority</li>
+    <li>reign->dignity</li>
+    <li>supreme->supreme</li>
+    <li>supreme->ultimate</li>
+    <li>supreme->absolute</li>
+    <li>supreme->highest</li>
+    <li>supreme->prime</li>
+    <li>supreme->utmost</li>
+    <li>supreme->superb</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [elven] [End] [reign] [GovernmentElven] [supreme] [Place] [Syl] -->
+  <NamerFactionElven.rulePack.rulesStrings>
+    <li>r_name(p=3)-&gt;[reign] de [elvenC][End]</li>
+    <li>r_name(p=2)-&gt;[GovernmentElven] de [elvenC][End]</li>
+    <li>r_name(p=2)-&gt;[reign] de [elvenC][Syl]</li>
+    <li>r_name(p=2)-&gt;[GovernmentElven] [supreme] de [elvenC][End]</li>
+    <li>r_name-&gt;[reign] de [elvenC][End][Place]</li>
+    <li>r_name-&gt;[GovernmentElven] de [elvenC][Place]</li>
+    <li>r_name-&gt;[GovernmentElven] elfique de [elvenC][End]</li>
+    <li>r_name-&gt;[reign] [supreme] de [elvenC][End]</li>
+    <li>elvenC-&gt;[SylC][Syl]</li>
+    <li>elvenC-&gt;[SylC]</li>
+    <li>reign-&gt;le règne</li>
+    <li>reign-&gt;la loi</li>
+    <li>reign-&gt;le trône</li>
+    <li>reign-&gt;la puissance</li>
+    <li>reign-&gt;l'autorité</li>
+    <li>reign-&gt;la dignité</li>
+    <li>supreme-&gt;suprême</li>
+    <li>supreme-&gt;ultime</li>
+    <li>supreme-&gt;unique</li>
+    <li>supreme-&gt;auguste</li>
+    <li>supreme-&gt;illustre</li>
+    <li>supreme-&gt;sublime</li>
+    <li>supreme-&gt;superbe</li>
+    <li>SylC-&gt;Lothr</li>
+    <li>SylC-&gt;Atra</li>
+    <li>SylC-&gt;Elis</li>
+    <li>SylC-&gt;Phra</li>
+    <li>SylC-&gt;Nere</li>
+    <li>SylC-&gt;Wyna</li>
+    <li>SylC-&gt;Kail</li>
+    <li>SylC-&gt;Kelv</li>
+    <li>SylC-&gt;Gil</li>
+    <li>SylC-&gt;Nae</li>
+    <li>SylC-&gt;Tara</li>
+    <li>SylC-&gt;Yin</li>
+    <li>SylC-&gt;Yel</li>
+    <li>SylC-&gt;Kris</li>
+    <li>SylC-&gt;Mag</li>
+    <li>SylC-&gt;Wysa</li>
+    <li>SylC-&gt;Cait</li>
+    <li>SylC-&gt;Ithr</li>
+    <li>SylC-&gt;Haem</li>
+    <li>SylC-&gt;Elve</li>
+  </NamerFactionElven.rulePack.rulesStrings>
+
+  <!-- EN: Names/Name_SylElve -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionElven.rulePack.rulesRaw.0.path>Names/Name_SylElve</NamerFactionElven.rulePack.rulesRaw.0.path>
+
+  <!-- EN: Names/Name_SylElveEnd -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionElven.rulePack.rulesRaw.1.path>Names/Name_SylElveEnd</NamerFactionElven.rulePack.rulesRaw.1.path>
+
+  <!-- EN: Names/Name_ElveSuffix -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionElven.rulePack.rulesRaw.2.path>Names/Name_ElveSuffix</NamerFactionElven.rulePack.rulesRaw.2.path>
+
+  <!-- EN: Titles/PlacesElven -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionElven.rulePack.rulesRaw.3.path>Titles/PlacesElven</NamerFactionElven.rulePack.rulesRaw.3.path>
+
+  <!-- EN: Titles/GovernmentElven -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionElven.rulePack.rulesRaw.4.path>Titles/GovernmentElven</NamerFactionElven.rulePack.rulesRaw.4.path>
+
+</LanguageData>

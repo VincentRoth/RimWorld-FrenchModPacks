@@ -137,6 +137,12 @@
     <li IfModActive="andromeda.nicebilltab">1.7/T/9e7739</li>
     <!-- hicon.nicebilltabexpansion -->
     <li IfModActive="hicon.nicebilltabexpansion">1.7/T/ea23a8</li>
+    <!-- andromeda.nicehealthtab -->
+    <li IfModActive="andromeda.nicehealthtab">1.7/T/b5dc5c</li>
+    <!-- andromeda.niceinventorytab -->
+    <li IfModActive="andromeda.niceinventorytab">1.7/T/d7d748</li>
+    <!-- andromeda.niceresearchtab -->
+    <li IfModActive="andromeda.niceresearchtab">1.7/T/56b490</li>
     <!-- mehni.numbers -->
     <li IfModActive="mehni.numbers">1.7/T/b84c69</li>
     <!-- spacemoth.oreoverlay -->
@@ -239,6 +245,8 @@
     <li IfModActive="vpe.hydromancer.sentinel" IfModActiveAll="lazyfridaystudio.uirethemed.psycasts">1.7/T/94555b</li>
     <!-- adaptive.primitivestorage avec ferny.categoriesdropdowns -->
     <li IfModActive="adaptive.primitivestorage" IfModActiveAll="ferny.categoriesdropdowns" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/98dbfd</li>
+    <!-- commun andromeda.nicebilltab + andromeda.niceinventorytab -->
+    <li IfModActive="andromeda.nicebilltab,andromeda.niceinventorytab">1.7/T/9d823d</li>
     <!-- yoann.somemorejobs sans imranfish.xmlextensions -->
     <li IfModActive="yoann.somemorejobs" IfModNotActive="imranfish.xmlextensions">1.7/T/a691ae</li>
     <!-- commun oskarpotocki.vanillafactionsexpanded.core + sandy.rpgstyleinventory.avilmask.revamped -->

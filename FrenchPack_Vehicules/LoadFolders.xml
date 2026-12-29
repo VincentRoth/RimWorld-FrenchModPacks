@@ -61,6 +61,10 @@
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded,smashphil.vehicleframework">1.7/T/0e5339</li>
     <!-- oskarpotocki.vanillavehiclesexpandedtier3 sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">1.7/T/11de12</li>
+    <!-- commun oskarpotocki.vanillavehiclesexpanded + reel.expanded.storage -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpanded,reel.expanded.storage" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/141d4f</li>
+    <!-- oskarpotocki.vanillavehiclesexpanded sans reel.expanded.storage -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModNotActive="reel.expanded.storage">1.7/T/15fca3</li>
     <!-- oskarpotocki.vanillavehiclesexpandedtier3 avec cruesoe.progressionlessvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModActiveAll="cruesoe.progressionlessvehicles">1.7/T/1d835c</li>
     <!-- aoba.motorization.engine sans rimthunder.core -->

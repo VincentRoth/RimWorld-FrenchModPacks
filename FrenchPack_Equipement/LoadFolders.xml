@@ -19,6 +19,8 @@
     <li IfModActive="kikohi.jewelry">1.7/T/fbdd4b</li>
     <!-- notfood.mendandrecycle -->
     <li IfModActive="notfood.mendandrecycle">1.7/T/a88281</li>
+    <!-- as1aw.morehunterdrones -->
+    <li IfModActive="as1aw.morehunterdrones">1.7/T/777eae</li>
     <!-- arquebus.morepersonatraits -->
     <li IfModActive="arquebus.morepersonatraits">1.7/T/332d91</li>
     <!-- cn.morereasonablemortars -->
@@ -33,6 +35,8 @@
     <li IfModActive="lovelydoveymating.withmysuccubuswife.uuuuu">1.7/T/3855b3</li>
     <!-- detvisor.pulseweaponry -->
     <li IfModActive="detvisor.pulseweaponry">1.7/T/8e35e8</li>
+    <!-- reel.turretpipeline -->
+    <li IfModActive="reel.turretpipeline">1.7/T/ca6ddf</li>
     <!-- zal.rocketreloading -->
     <li IfModActive="zal.rocketreloading">1.7/T/9a30bc</li>
     <!-- river.tribal.shoes -->
@@ -77,10 +81,14 @@
     <li IfModActive="honeybadger.wallmountedturretsversiontwo">1.7/T/2d49af</li>
     <!-- craftableodysseytraps.sentinel -->
     <li IfModActive="craftableodysseytraps.sentinel">1.7/T/ea3a69</li>
+    <!-- as1aw.morehunterdrones sans cruesoe.progressionlessattire + ferny.progressionattire -->
+    <li IfModActive="as1aw.morehunterdrones" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/0e7132</li>
     <!-- detvisor.pulseweaponry avec cruesoe.progressionlessarsenal -->
     <li IfModActive="detvisor.pulseweaponry" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/16925f</li>
     <!-- river.tribal.mittens avec ferny.progressionattire -->
     <li IfModActive="river.tribal.mittens" IfModActiveAll="ferny.progressionattire">1.7/T/1e60d9</li>
+    <!-- as1aw.morehunterdrones avec ferny.progressionattire -->
+    <li IfModActive="as1aw.morehunterdrones" IfModActiveAll="ferny.progressionattire">1.7/T/1f1f71</li>
     <!-- commun zal.heavyweaponsreloading + zal.rocketreloading -->
     <li IfModActive="zal.heavyweaponsreloading,zal.rocketreloading">1.7/T/1fa2ce</li>
     <!-- det.phaseweaponry avec ferny.progressionarsenal -->
@@ -99,10 +107,14 @@
     <li IfModActive="river.tribal.mittens" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/56491e</li>
     <!-- det.phaseweaponry sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
     <li IfModActive="det.phaseweaponry" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">1.7/T/7ca3ea</li>
+    <!-- reel.turretpipeline sans ferny.betterarchitect -->
+    <li IfModActive="reel.turretpipeline" IfModNotActive="ferny.betterarchitect">1.7/T/7daa36</li>
     <!-- detvisor.impactweaponryreloaded sans cruesoe.progressionlessarsenal -->
     <li IfModActive="detvisor.impactweaponryreloaded" IfModNotActive="cruesoe.progressionlessarsenal">1.7/T/889d05</li>
     <!-- detvisor.pulseweaponry sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
     <li IfModActive="detvisor.pulseweaponry" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">1.7/T/8edf91</li>
+    <!-- as1aw.morehunterdrones avec cruesoe.progressionlessattire -->
+    <li IfModActive="as1aw.morehunterdrones" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/b64d6e</li>
     <!-- det.phaseweaponry avec cruesoe.progressionlessarsenal -->
     <li IfModActive="det.phaseweaponry" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/befe2d</li>
     <!-- trickity.conversion.staff avec lyn.magicalconversionstaff -->
@@ -115,5 +127,7 @@
     <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="zal.rocketreloading" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/e13734</li>
     <!-- river.tribal.mittens avec cruesoe.progressionlessattire -->
     <li IfModActive="river.tribal.mittens" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/e23f2a</li>
+    <!-- as1aw.morehunterdrones sans cruesoe.progressionlessattire + ferny.progressionattire + cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
+    <li IfModActive="as1aw.morehunterdrones" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire,cruesoe.progressionlessrobotics,ferny.progressionrobotics2">1.7/T/e7a2c1</li>
   </v1.7>
 </loadFolders>

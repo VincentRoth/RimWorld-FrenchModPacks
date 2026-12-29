@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="VQEA_Enormous"]//customEffectDescriptions/li[normalize-space(.)="Can be stacked with other body size genes."]</xpath>
+    <value><li>Cumulable avec d'autres gènes de taille du corps.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_MineralRichInsectskin"]//customEffectDescriptions/li[normalize-space(.)="+20% blunt and sharp natural armor"]</xpath>
+    <value><li>+20 % d'armure naturelle contondante et tranchante</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_MineralRichInsectskin"]//customEffectDescriptions/li[normalize-space(.)="+30% additional blunt and sharp natural armor if the health is above 80%"]</xpath>
+    <value><li>+30 % d'armure naturelle contondante et tranchante supplémentaire si la santé dépasse 80 %</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_FungalSkin"]//customEffectDescriptions/li[normalize-space(.)="+40% blunt and sharp natural armor. +25% injury healing factor."]</xpath>
+    <value><li>+40 % d'armure naturelle contondante et tranchante. +25 % de facteur de guérison des blessures.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_ArmourMinor"]//customEffectDescriptions/li[normalize-space(.)="+10% blunt and sharp natural armor."]</xpath>
+    <value><li>+10 % d'armure naturelle contondante et tranchante.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_ArmourMedium"]//customEffectDescriptions/li[normalize-space(.)="+20% blunt and sharp natural armor."]</xpath>
+    <value><li>+20 % d'armure naturelle contondante et tranchante.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_ArmourMajor"]//customEffectDescriptions/li[normalize-space(.)="+30% blunt and sharp natural armor."]</xpath>
+    <value><li>+30 % d'armure naturelle contondante et tranchante.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_IncreasedCommandRange"]//customEffectDescriptions/li[normalize-space(.)="Mech command range +15"]</xpath>
+    <value><li>Portée de commandement des mécanoïdes +15</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_IncreasedCommandRange"]//customEffectDescriptions/li[normalize-space(.)="This gene is only active if the carrier is a mechanitor."]</xpath>
+    <value><li>Ce gène n'est actif que si le porteur est un méchanitor.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="BS_NaturalArmor_Great"]//customEffectDescriptions/li[normalize-space(.)="+40% blunt and sharp natural armor."]</xpath>
+    <value><li>+40 % d'armure naturelle contondante et tranchante.</li></value>
+  </Operation>
+</Patch>

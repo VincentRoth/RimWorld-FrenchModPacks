@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A New Warren -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <LostGnoblins.label>Un nouveau terrier</LostGnoblins.label>
+
+  <!-- EN: Six gnoblins attempt to carve out a new warren. Difficult. -->
+  <LostGnoblins.scenario.summary>Six gnobelins tentent de se creuser un nouveau terrier. Difficile.</LostGnoblins.scenario.summary>
+
+  <!-- EN: Start with six gnoblins. -->
+  <LostGnoblins.scenario.parts.ConfigurePawnsXenotypes.customSummary>Commencez avec six gnobelins.</LostGnoblins.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+
+  <!-- EN: gnoblin -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <LostGnoblins.scenario.parts.ConfigurePawnsXenotypes.xenotypeCounts.0.description>gnobelin</LostGnoblins.scenario.parts.ConfigurePawnsXenotypes.xenotypeCounts.0.description>
+
+  <!-- EN: Your numbers weren't enough. The blood machines broke through the defenses and entered the warren, scorching anyone they found.\n\nAfter a mad scramble, only a few of you escaped with supplies that would hardly help rebuild.\n\nNow you must begin scavenging for corpses wherever you can find them to begin brewing more dreg to fuel your bodies - and in time, you may create a new warren for your people. -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <LostGnoblins.scenario.parts.GameStartDialog.text>Vous n'étiez pas assez nombreux. Les machines de sang ont enfoncé les défenses et envahi le terrier, brûlant tous ceux qu'elles trouvaient.\n\nAprès une fuite éperdue, seuls quelques-uns d'entre vous se sont échappés, avec des provisions qui aideront à peine à rebâtir.\n\nVous devez maintenant récupérer des cadavres partout où vous en trouverez et vous remettre à brasser de la lie pour alimenter vos corps. Avec le temps, vous pourrez peut-être fonder un nouveau terrier pour les vôtres.</LostGnoblins.scenario.parts.GameStartDialog.text>
+
+  <!-- EN: A New Warren -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
+  <LostGnoblins.scenario.name>Un nouveau terrier</LostGnoblins.scenario.name>
+
+</LanguageData>

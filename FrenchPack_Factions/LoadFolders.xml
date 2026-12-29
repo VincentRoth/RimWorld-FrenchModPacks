@@ -25,6 +25,8 @@
     <li IfModActive="zal.grimtraders">1.7/T/436c2a</li>
     <!-- zeracronius.dynamictradeinterface -->
     <li IfModActive="zeracronius.dynamictradeinterface">1.7/T/b2f55a</li>
+    <!-- erin.storyteller -->
+    <li IfModActive="erin.storyteller">1.7/T/0453ee</li>
     <!-- helldan.eternalpawns -->
     <li IfModActive="helldan.eternalpawns">1.7/T/7aab64</li>
     <!-- azravos.factioncustomizer -->
@@ -149,6 +151,8 @@
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/408fd8</li>
     <!-- orion.hospitality sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="orion.hospitality" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/40daf6</li>
+    <!-- erin.storyteller sans ferny.progressionstorytellers -->
+    <li IfModActive="erin.storyteller" IfModNotActive="ferny.progressionstorytellers">1.7/T/45dba8</li>
     <!-- trickity.samurai.faction sans kirby.morereligiousorigins + trickity.samurai.faction.morereligiousoriginspatch -->
     <li IfModActive="trickity.samurai.faction" IfModNotActive="kirby.morereligiousorigins,trickity.samurai.faction.morereligiousoriginspatch">1.7/T/47c761</li>
     <!-- akaired.rimworldcourier sans mrk.researchcommission -->
@@ -173,6 +177,8 @@
     <li IfModActive="orion.cashregister" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/8de29b</li>
     <!-- commun adamas.hospital + cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="adamas.hospital,cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/9af7be</li>
+    <!-- erin.storyteller avec ferny.progressionstorytellers -->
+    <li IfModActive="erin.storyteller" IfModActiveAll="ferny.progressionstorytellers">1.7/T/a59e18</li>
     <!-- adamas.hospital avec ferny.betterarchitect -->
     <li IfModActive="adamas.hospital" IfModActiveAll="ferny.betterarchitect">1.7/T/abafc9</li>
     <!-- adamas.vendingmachines sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->

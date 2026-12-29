@@ -1,19 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: fast melee hitter -->
-  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
-  <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <VRE_FastMeleeHitter.label>corps à corps rapide</VRE_FastMeleeHitter.label>
-
   <!-- EN: Carriers of this gene attack much quicker in close-quarters combat. Extra-fast muscle fibers make their strikes much faster. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
   <VRE_FastMeleeHitter.description>Les porteurs de ce gène attaquent beaucoup plus vite au corps à corps. Des fibres musculaires ultrarapides rendent leurs coups bien plus rapides.</VRE_FastMeleeHitter.description>
-
-  <!-- EN: slow melee hitter -->
-  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
-  <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <VRE_SlowMeleeHitter.label>corps à corps lent</VRE_SlowMeleeHitter.label>
 
   <!-- EN: Carriers of this gene attack significantly slower in close-quarters combat. Weak muscle fibers make their strikes much slower. -->
   <!-- Contexte: GeneDef : infobulle du gène -->

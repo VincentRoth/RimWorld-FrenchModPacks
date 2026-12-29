@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=4)->[villianName]'s [Goblin]s</li>
+    <li>r_name(p=4)->[villianName]'s [unending] [Goblin] [horde]</li>
+    <li>r_name(p=4)->[gobnoise]ian [pits] of [unending] [Torment]</li>
+    <li>r_name(p=3)->[pits] of [gobnoise]</li>
+    <li>r_name(p=3)->[Goblin]-[Infested] [pits]</li>
+    <li>r_name(p=3)->[adjectives]-[pits] of the [Goblin]s</li>
+    <li>r_name(p=3)->[villianName]'s [pits]</li>
+    <li>r_name(p=3)->[villianName]'s [Goblin]-[pits]</li>
+    <li>r_name(p=3)->The [green] [horde]</li>
+    <li>r_name(p=3)->The [unending] [Goblin] [horde]</li>
+    <li>r_name(p=2)->[Goblin]s of the [adjectives]-[pits]</li>
+    <li>r_name(p=2)->[Goblin]s of [gobnoise]</li>
+    <li>r_name(p=2)->[Goblin]s of the [green][horde]</li>
+    <li>r_name->[Torment] [Goblin]s</li>
+    <li>r_name->[Goblin]s of [Torment]</li>
+    <li>r_name->[gobnoise]ian [pits] of [villianName]</li>
+    <li>r_name->The [pits] of the [BadAdjectives]</li>
+    <li>r_name->The [BadAdjectives] [horde]</li>
+    <li>r_name->The [adjectives] [pits]</li>
+    <li>r_name->The [adjectives] [unending] [Goblin] [horde]</li>
+    <li>r_name->[BadAdjectives] [gobnoise]ian [pits]</li>
+    <li>r_name->[BadAdjectives] [gobnoise]ian [horde]</li>
+    <li>gobnoise->[Syl][Syl]</li>
+    <li>gobnoise->[Syl][Syl][Syl]</li>
+    <li>gobnoise->[End][Syl]</li>
+    <li>gobnoise->[Syl][End][Syl]</li>
+    <li>gobnoise->[Syl][Syl][End][Syl]</li>
+    <li>gobnoise->[End][End]</li>
+    <li>gobnoise->[End][Syl][End]</li>
+    <li>gobnoise->[End][Syl][End][Syl]</li>
+    <li>adjectives->[GobAdjectives]</li>
+    <li>adjectives->[BadAdjectives]</li>
+    <li>pits->[Places]s</li>
+    <li>pits->[PlacesProperPlural]</li>
+    <li>horde->horde</li>
+    <li>horde->legion</li>
+    <li>horde->swarm</li>
+    <li>horde->gobs</li>
+    <li>horde->tide</li>
+    <li>horde->army</li>
+    <li>horde->force</li>
+    <li>unending->unending</li>
+    <li>unending->unrelenting</li>
+    <li>unending->unyielding</li>
+    <li>unending->ceaseless</li>
+    <li>unending->unceasing</li>
+    <li>unending->incessant</li>
+    <li>unending->unremitting</li>
+    <li>unending->endless</li>
+    <li>green->green</li>
+    <li>green->greenskin</li>
+    <li>green->vermin</li>
+    <li>green->dark</li>
+    <li>villianName(p=5)->[firstName] [lastName]</li>
+    <li>villianName(p=3)->[firstName] [lastName][lastName]</li>
+    <li>villianName(p=2)->[fullName] [Syl][adjectives]</li>
+    <li>villianName(p=2)->[firstName] [Syl][adjectives]</li>
+    <li>villianName->[Goblin] [fullName]</li>
+    <li>villianName->[firstName] [lastName][Torment]</li>
+    <li>villianName->[firstName] [lastName][Goblin]</li>
+    <li>firstName->[Syl][Syl]</li>
+    <li>firstName->[Syl]</li>
+    <li>lastName->[End]</li>
+    <li>lastName->[End][End]</li>
+    <li>lastName->[End][End]Syl]</li>
+    <li>fullName->[Syl][End]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [villianName] [Goblin] [unending] [horde] [gobnoise] [pits] [Torment] [Infested] [adjectives] [green] [BadAdjectives] [Syl] [End] [GobAdjectives] [Places] [PlacesProperPlural] [firstName] [lastName] [fullName] -->
+  <NamerFactionGnoblin.rulePack.rulesStrings>
+    <li>r_name(p=4)-&gt;les [Goblin]s de [villianName]</li>
+    <li>r_name(p=4)-&gt;la [horde] [unending] de [villianName]</li>
+    <li>r_name(p=4)-&gt;les [pits] de [Torment] [unending] de [gobnoise]</li>
+    <li>r_name(p=3)-&gt;les [pits] de [gobnoise]</li>
+    <li>r_name(p=3)-&gt;les [pits] [Infested] [Goblin]s</li>
+    <li>r_name(p=3)-&gt;les [Goblin]s des [pits] [adjectives]s</li>
+    <li>r_name(p=3)-&gt;les [pits] de [villianName]</li>
+    <li>r_name(p=3)-&gt;les [pits] à [Goblin]s de [villianName]</li>
+    <li>r_name(p=3)-&gt;la [horde] [green]</li>
+    <li>r_name(p=3)-&gt;la [horde] de [Goblin]s [unending]</li>
+    <li>r_name(p=2)-&gt;les [Goblin]s de [gobnoise]</li>
+    <li>r_name(p=2)-&gt;les [Goblin]s de la [horde] [green]</li>
+    <li>r_name-&gt;les [Goblin]s de [Torment]</li>
+    <li>r_name-&gt;les [Goblin]s [adjectives]s de [gobnoise]</li>
+    <li>r_name-&gt;les [pits] des [Goblin]s [BadAdjectives]s</li>
+    <li>r_name-&gt;la [horde] [BadAdjectives]</li>
+    <li>r_name-&gt;les [pits] [adjectives]s</li>
+    <li>r_name-&gt;la [horde] [adjectives] des [Goblin]s [unending]</li>
+    <li>r_name-&gt;les [pits] [BadAdjectives]s de [gobnoise]</li>
+    <li>r_name-&gt;la [horde] [BadAdjectives] de [gobnoise]</li>
+    <li>gobnoise-&gt;[SylC][Syl]</li>
+    <li>gobnoise-&gt;[SylC][Syl][Syl]</li>
+    <li>gobnoise-&gt;[EndC][Syl]</li>
+    <li>gobnoise-&gt;[SylC][End][Syl]</li>
+    <li>gobnoise-&gt;[SylC][Syl][End][Syl]</li>
+    <li>gobnoise-&gt;[EndC][End]</li>
+    <li>gobnoise-&gt;[EndC][Syl][End]</li>
+    <li>gobnoise-&gt;[EndC][Syl][End][Syl]</li>
+    <li>adjectives-&gt;[GobAdjectives]</li>
+    <li>adjectives-&gt;[BadAdjectives]</li>
+    <li>pits(p=4)-&gt;[Places]</li>
+    <li>pits-&gt;[PlacesProperPlural]</li>
+    <li>horde-&gt;horde</li>
+    <li>horde-&gt;légion</li>
+    <li>horde-&gt;nuée</li>
+    <li>horde-&gt;bande</li>
+    <li>horde-&gt;marée</li>
+    <li>horde-&gt;troupe</li>
+    <li>horde-&gt;meute</li>
+    <li>unending-&gt;sans fin</li>
+    <li>unending-&gt;sans relâche</li>
+    <li>unending-&gt;sans pitié</li>
+    <li>unending-&gt;sans trêve</li>
+    <li>unending-&gt;sans répit</li>
+    <li>unending-&gt;sans merci</li>
+    <li>unending-&gt;sans repos</li>
+    <li>unending-&gt;sans limite</li>
+    <li>green-&gt;verte</li>
+    <li>green-&gt;des peaux-vertes</li>
+    <li>green-&gt;de vermine</li>
+    <li>green-&gt;des ténèbres</li>
+    <li>Gob-&gt;[Goblin]</li>
+    <li>villianName(p=5)-&gt;[firstName] [lastName]</li>
+    <li>villianName(p=3)-&gt;[firstName] [lastName][lastLow]</li>
+    <li>villianName(p=2)-&gt;[fullName] [SylC][adjectives]</li>
+    <li>villianName(p=2)-&gt;[firstName] [SylC][adjectives]</li>
+    <li>villianName-&gt;[fullName] le [Gob]</li>
+    <li>villianName-&gt;[firstName] [lastName][Torment]</li>
+    <li>villianName-&gt;[firstName] [lastName][Gob]</li>
+    <li>firstName-&gt;[SylC][Syl]</li>
+    <li>firstName-&gt;[SylC]</li>
+    <li>lastName-&gt;[EndC]</li>
+    <li>lastName-&gt;[EndC][End]</li>
+    <li>lastName-&gt;[EndC][End][Syl]</li>
+    <li>lastLow-&gt;[End]</li>
+    <li>lastLow-&gt;[End][End]</li>
+    <li>lastLow-&gt;[End][End][Syl]</li>
+    <li>fullName-&gt;[SylC][End]</li>
+    <li>SylC-&gt;Ig</li>
+    <li>SylC-&gt;Ikk</li>
+    <li>SylC-&gt;Aci</li>
+    <li>SylC-&gt;Ki</li>
+    <li>SylC-&gt;Sto</li>
+    <li>SylC-&gt;Kni</li>
+    <li>SylC-&gt;Da</li>
+    <li>SylC-&gt;Gree</li>
+    <li>SylC-&gt;Ukge</li>
+    <li>SylC-&gt;Ber</li>
+    <li>SylC-&gt;Tâs</li>
+    <li>SylC-&gt;Båx</li>
+    <li>SylC-&gt;Snang</li>
+    <li>SylC-&gt;Zolak</li>
+    <li>SylC-&gt;Lie</li>
+    <li>SylC-&gt;Tode</li>
+    <li>SylC-&gt;Ros</li>
+    <li>SylC-&gt;Oxngö</li>
+    <li>SylC-&gt;Meslu</li>
+    <li>SylC-&gt;Goz</li>
+    <li>SylC-&gt;Ûsb</li>
+    <li>SylC-&gt;Smun</li>
+    <li>SylC-&gt;Stu</li>
+    <li>SylC-&gt;Olng</li>
+    <li>SylC-&gt;Kuga</li>
+    <li>SylC-&gt;Gozru</li>
+    <li>SylC-&gt;Bosa</li>
+    <li>SylC-&gt;Bat</li>
+    <li>SylC-&gt;Zex</li>
+    <li>SylC-&gt;Nun</li>
+    <li>SylC-&gt;Hex</li>
+    <li>SylC-&gt;Vex</li>
+    <li>SylC-&gt;Ugn</li>
+    <li>SylC-&gt;Smon</li>
+    <li>SylC-&gt;Etic</li>
+    <li>SylC-&gt;Zos</li>
+    <li>SylC-&gt;Slol</li>
+    <li>SylC-&gt;Blist</li>
+    <li>SylC-&gt;Wou</li>
+    <li>SylC-&gt;Usms</li>
+    <li>SylC-&gt;Har</li>
+    <li>SylC-&gt;Gob</li>
+    <li>SylC-&gt;Hob</li>
+    <li>SylC-&gt;Knob</li>
+    <li>SylC-&gt;Fecu</li>
+    <li>SylC-&gt;Cu</li>
+    <li>SylC-&gt;Cra</li>
+    <li>SylC-&gt;Scre</li>
+    <li>SylC-&gt;Fuc</li>
+    <li>SylC-&gt;Vik</li>
+    <li>SylC-&gt;Rikan</li>
+    <li>SylC-&gt;Scab</li>
+    <li>SylC-&gt;Sh</li>
+    <li>SylC-&gt;Rot</li>
+    <li>SylC-&gt;Rath</li>
+    <li>SylC-&gt;Shre</li>
+    <li>SylC-&gt;For</li>
+    <li>SylC-&gt;Heat</li>
+    <li>SylC-&gt;Hath</li>
+    <li>SylC-&gt;Dept</li>
+    <li>SylC-&gt;Forj</li>
+    <li>SylC-&gt;Misch</li>
+    <li>SylC-&gt;Gol</li>
+    <li>SylC-&gt;Nel</li>
+    <li>SylC-&gt;Null</li>
+    <li>SylC-&gt;Nux</li>
+    <li>SylC-&gt;Flux</li>
+    <li>SylC-&gt;Dark</li>
+    <li>SylC-&gt;Shad</li>
+    <li>SylC-&gt;Cast</li>
+    <li>SylC-&gt;Met</li>
+    <li>SylC-&gt;Iro</li>
+    <li>SylC-&gt;Stee</li>
+    <li>SylC-&gt;Squat</li>
+    <li>SylC-&gt;Grey</li>
+    <li>SylC-&gt;Mut</li>
+    <li>SylC-&gt;Wree</li>
+    <li>SylC-&gt;Rad</li>
+    <li>SylC-&gt;Nuk</li>
+    <li>SylC-&gt;Wast</li>
+    <li>SylC-&gt;Pest</li>
+    <li>SylC-&gt;Verm</li>
+    <li>SylC-&gt;Tor</li>
+    <li>SylC-&gt;Metro</li>
+    <li>SylC-&gt;Shar</li>
+    <li>SylC-&gt;Shard</li>
+    <li>SylC-&gt;Meth</li>
+    <li>SylC-&gt;Gas</li>
+    <li>SylC-&gt;Chem</li>
+    <li>SylC-&gt;Fuel</li>
+    <li>SylC-&gt;Dusk</li>
+    <li>SylC-&gt;Runn</li>
+    <li>SylC-&gt;Pror</li>
+    <li>SylC-&gt;Tror</li>
+    <li>SylC-&gt;Slas</li>
+    <li>SylC-&gt;Cut</li>
+    <li>SylC-&gt;Razo</li>
+    <li>SylC-&gt;Rea</li>
+    <li>SylC-&gt;Lorn</li>
+    <li>SylC-&gt;Wak</li>
+    <li>SylC-&gt;Nox</li>
+    <li>SylC-&gt;Tox</li>
+    <li>SylC-&gt;And</li>
+    <li>SylC-&gt;Nob</li>
+    <li>SylC-&gt;Gno</li>
+    <li>SylC-&gt;Jump</li>
+    <li>SylC-&gt;Eeb</li>
+    <li>SylC-&gt;Ler</li>
+    <li>SylC-&gt;Blee</li>
+    <li>SylC-&gt;Siph</li>
+    <li>SylC-&gt;Batt</li>
+    <li>SylC-&gt;Rab</li>
+    <li>SylC-&gt;Cla</li>
+    <li>SylC-&gt;Bul</li>
+    <li>SylC-&gt;Viv</li>
+    <li>SylC-&gt;Var</li>
+    <li>SylC-&gt;Vat</li>
+    <li>SylC-&gt;Kaz</li>
+    <li>SylC-&gt;Gn</li>
+    <li>SylC-&gt;Ko</li>
+    <li>SylC-&gt;Rum</li>
+    <li>SylC-&gt;Alc</li>
+    <li>SylC-&gt;Rag</li>
+    <li>EndC-&gt;Et</li>
+    <li>EndC-&gt;Iket</li>
+    <li>EndC-&gt;Leed</li>
+    <li>EndC-&gt;Ullt</li>
+    <li>EndC-&gt;Cab</li>
+    <li>EndC-&gt;Orge</li>
+    <li>EndC-&gt;Pest</li>
+    <li>EndC-&gt;Verm</li>
+    <li>EndC-&gt;Vermin</li>
+    <li>EndC-&gt;Öozud</li>
+    <li>EndC-&gt;Immor</li>
+    <li>EndC-&gt;Hell</li>
+    <li>EndC-&gt;Wick</li>
+    <li>EndC-&gt;Ngom</li>
+    <li>EndC-&gt;Obok</li>
+    <li>EndC-&gt;Damst</li>
+    <li>EndC-&gt;Oasno</li>
+    <li>EndC-&gt;Gozru</li>
+    <li>EndC-&gt;Straz</li>
+    <li>EndC-&gt;Nge</li>
+    <li>EndC-&gt;Monst</li>
+    <li>EndC-&gt;Ruth</li>
+    <li>EndC-&gt;Less</li>
+    <li>EndC-&gt;Jackl</li>
+    <li>EndC-&gt;Dread</li>
+    <li>EndC-&gt;Tunger</li>
+    <li>EndC-&gt;Amsto</li>
+    <li>EndC-&gt;Angng</li>
+    <li>EndC-&gt;Xung</li>
+    <li>EndC-&gt;Wicked</li>
+    <li>EndC-&gt;Msum</li>
+    <li>EndC-&gt;Bûb</li>
+    <li>EndC-&gt;Öurar</li>
+    <li>EndC-&gt;Sin</li>
+    <li>EndC-&gt;Dûsbu</li>
+    <li>EndC-&gt;Mösp</li>
+    <li>EndC-&gt;Lubåx</li>
+    <li>EndC-&gt;Zolak</li>
+    <li>EndC-&gt;Adful</li>
+    <li>EndC-&gt;Rago</li>
+    <li>EndC-&gt;Smul</li>
+    <li>EndC-&gt;Och</li>
+    <li>EndC-&gt;Ock</li>
+    <li>EndC-&gt;Loc</li>
+    <li>EndC-&gt;Nenos</li>
+    <li>EndC-&gt;Anker</li>
+    <li>EndC-&gt;Death</li>
+    <li>EndC-&gt;Eath</li>
+    <li>EndC-&gt;Viol</li>
+    <li>EndC-&gt;Nob</li>
+    <li>EndC-&gt;Rner</li>
+    <li>EndC-&gt;Umper</li>
+    <li>EndC-&gt;Od</li>
+    <li>EndC-&gt;Odd</li>
+    <li>EndC-&gt;Oth</li>
+    <li>EndC-&gt;Ool</li>
+    <li>EndC-&gt;Igan</li>
+    <li>EndC-&gt;Goon</li>
+    <li>EndC-&gt;Lot</li>
+    <li>EndC-&gt;Rot</li>
+    <li>EndC-&gt;Isc</li>
+    <li>EndC-&gt;Stabb</li>
+    <li>EndC-&gt;Leet</li>
+    <li>EndC-&gt;Kol</li>
+    <li>EndC-&gt;Sharp</li>
+    <li>EndC-&gt;Piy</li>
+    <li>EndC-&gt;Pit</li>
+    <li>EndC-&gt;Ester</li>
+    <li>EndC-&gt;Reen</li>
+    <li>EndC-&gt;Green</li>
+    <li>EndC-&gt;Ard</li>
+    <li>EndC-&gt;Ad</li>
+    <li>EndC-&gt;Ok</li>
+    <li>EndC-&gt;Okk</li>
+    <li>EndC-&gt;Ourg</li>
+    <li>EndC-&gt;Scor</li>
+    <li>EndC-&gt;Plag</li>
+    <li>EndC-&gt;Kurge</li>
+    <li>EndC-&gt;Vil</li>
+    <li>EndC-&gt;Bile</li>
+    <li>EndC-&gt;Vile</li>
+    <li>EndC-&gt;Ill</li>
+    <li>EndC-&gt;Vern</li>
+    <li>EndC-&gt;Aver</li>
+    <li>EndC-&gt;Fire</li>
+    <li>EndC-&gt;Ire</li>
+    <li>EndC-&gt;Hate</li>
+    <li>EndC-&gt;Red</li>
+    <li>EndC-&gt;Bre</li>
+    <li>EndC-&gt;Blad</li>
+    <li>EndC-&gt;Kot</li>
+    <li>EndC-&gt;Feskt</li>
+    <li>EndC-&gt;Asket</li>
+    <li>EndC-&gt;Otitt</li>
+    <li>EndC-&gt;Jaw</li>
+    <li>EndC-&gt;Ritch</li>
+    <li>EndC-&gt;Ulfur</li>
+    <li>EndC-&gt;Xus</li>
+    <li>EndC-&gt;Xox</li>
+    <li>EndC-&gt;Eepus</li>
+    <li>EndC-&gt;Ayer</li>
+    <li>EndC-&gt;Kritt</li>
+    <li>EndC-&gt;Iker</li>
+    <li>EndC-&gt;Worm</li>
+    <li>EndC-&gt;Uisk</li>
+    <li>EndC-&gt;Kan</li>
+    <li>EndC-&gt;Nker</li>
+    <li>EndC-&gt;Eno</li>
+    <li>EndC-&gt;Grin</li>
+    <li>EndC-&gt;Zot</li>
+    <li>EndC-&gt;Il</li>
+    <li>EndC-&gt;Ott</li>
+    <li>EndC-&gt;Rn</li>
+    <li>EndC-&gt;Urn</li>
+    <li>EndC-&gt;Old</li>
+    <li>EndC-&gt;Kok</li>
+    <li>EndC-&gt;It</li>
+    <li>EndC-&gt;Ug</li>
+    <li>EndC-&gt;Car</li>
+    <li>EndC-&gt;Brut</li>
+    <li>EndC-&gt;Hol</li>
+    <li>EndC-&gt;Ohol</li>
+    <li>EndC-&gt;Bleed</li>
+    <li>EndC-&gt;Shun</li>
+    <li>EndC-&gt;Unt</li>
+    <li>EndC-&gt;Eatt</li>
+    <li>EndC-&gt;Etin</li>
+    <li>EndC-&gt;Rlin</li>
+    <li>EndC-&gt;Lin</li>
+    <li>EndC-&gt;On</li>
+    <li>EndC-&gt;Gob</li>
+  </NamerFactionGnoblin.rulePack.rulesStrings>
+
+  <!-- EN: Names/Name_Part1 -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.0.path>Names/Name_Part1</NamerFactionGnoblin.rulePack.rulesRaw.0.path>
+
+  <!-- EN: Names/Name_Part2 -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.1.path>Names/Name_Part2</NamerFactionGnoblin.rulePack.rulesRaw.1.path>
+
+  <!-- EN: Names/Name_Gnobnames -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.2.path>Names/Name_Gnobnames</NamerFactionGnoblin.rulePack.rulesRaw.2.path>
+
+  <!-- EN: Titles/Places -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.3.path>Titles/Places</NamerFactionGnoblin.rulePack.rulesRaw.3.path>
+
+  <!-- EN: Titles/Torture -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.4.path>Titles/Torture</NamerFactionGnoblin.rulePack.rulesRaw.4.path>
+
+  <!-- EN: Titles/PlacesProperPlural -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.5.path>Titles/PlacesProperPlural</NamerFactionGnoblin.rulePack.rulesRaw.5.path>
+
+  <!-- EN: Titles/Adjectives -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.6.path>Titles/Adjectives</NamerFactionGnoblin.rulePack.rulesRaw.6.path>
+
+  <!-- EN: Titles/AdjectivesOnlyBad -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.7.path>Titles/AdjectivesOnlyBad</NamerFactionGnoblin.rulePack.rulesRaw.7.path>
+
+  <!-- EN: Titles/Goblin -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.8.path>Titles/Goblin</NamerFactionGnoblin.rulePack.rulesRaw.8.path>
+
+  <!-- EN: Titles/Infested -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerFactionGnoblin.rulePack.rulesRaw.9.path>Titles/Infested</NamerFactionGnoblin.rulePack.rulesRaw.9.path>
+
+  <!-- EN: 
+    <li>r_name(p=4)->[townname_combo]</li>
+    <li>r_name(p=3)->[townname_wordgen]</li>
+    <li>r_name(p=5)->[gobtown]</li>
+    <li>r_name(p=3)->The [gobnoise]ian [pits]</li>
+    <li>r_name(p=3)->[Goblin]-[Infested] [pits]</li>
+    <li>r_name(p=2)->[villianName]'s [Places]</li>
+    <li>r_name(p=2)->The [pits] of [Torment]</li>
+    <li>r_name->[Goblin]-[Infested] [pits] of [villianName]</li>
+    <li>r_name->[gobnoise] [Places]</li>
+    <li>r_name->[pits] of the [adjectives]</li>
+    <li>r_name->[pits] of [adjectives] [Goblin]s</li>
+    <li>r_name->[villianName]'s [adjectives]-[Places]</li>
+    <li>gobtown(p=3)->[gobnoise]</li>
+    <li>gobtown->[gobnoise][townendevil]</li>
+    <li>gobnoise->[Syl]</li>
+    <li>gobnoise->[Syl][Syl]</li>
+    <li>gobnoise->[Syl][Syl][Syl]</li>
+    <li>gobnoise->[End][Syl]</li>
+    <li>gobnoise->[Syl][End][Syl]</li>
+    <li>gobnoise->[Syl][Syl][End][Syl]</li>
+    <li>gobnoise->[End][End]</li>
+    <li>gobnoise->[End][Syl][End]</li>
+    <li>gobnoise->[End][Syl][End][Syl]</li>
+    <li>townendevil->vast</li>
+    <li>townendevil->varg</li>
+    <li>townendevil->vix</li>
+    <li>townendevil->tor</li>
+    <li>townendevil->tear</li>
+    <li>townendevil->cut</li>
+    <li>townendevil->lop</li>
+    <li>townendevil->oze</li>
+    <li>townendevil->ozzle</li>
+    <li>townendevil->latch</li>
+    <li>townendevil->lock</li>
+    <li>townendevil->burn</li>
+    <li>townendevil->sear</li>
+    <li>townendevil->shank</li>
+    <li>townendevil->hurt</li>
+    <li>townendevil->vash</li>
+    <li>townendevil->warg</li>
+    <li>townendevil->wug</li>
+    <li>townendevil->thot</li>
+    <li>townendevil->thard</li>
+    <li>townendevil->thad</li>
+    <li>adjectives->[GobAdjectives]</li>
+    <li>adjectives->[BadAdjectives]</li>
+    <li>pits->[Places]</li>
+    <li>pits->[PlacesProperPlural]</li>
+    <li>villianName(p=5)->[firstName] [lastName]</li>
+    <li>villianName(p=3)->[firstName] [lastName][lastName]</li>
+    <li>villianName(p=3)->[firstName] '[NickNameGnoblin]' [lastName]</li>
+    <li>villianName(p=2)->[fullName] [adjectives]</li>
+    <li>villianName(p=2)->[firstName] '[NickNameGnoblin]' [adjectives]</li>
+    <li>villianName->[Goblin] [fullName]</li>
+    <li>villianName->[Goblin] '[NickNameGnoblin]' [fullName]</li>
+    <li>villianName->[firstName] '[NickNameGnoblin]' [lastName][Torment]</li>
+    <li>villianName->[firstName] '[NickNameGnoblin]' [lastName][Goblin]</li>
+    <li>firstName->[Syl][Syl]</li>
+    <li>firstName->[Syl]</li>
+    <li>lastName->[End]</li>
+    <li>lastName->[End][End]</li>
+    <li>lastName->[End][End]Syl]</li>
+    <li>fullName->[Syl][End]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [townname_combo] [townname_wordgen] [gobtown] [gobnoise] [pits] [Goblin] [Infested] [villianName] [Places] [Torment] [adjectives] [townendevil] [Syl] [End] [GobAdjectives] [BadAdjectives] [PlacesProperPlural] [firstName] [lastName] [NickNameGnoblin] [fullName] -->
+  <NamerSettlementGnoblin.rulePack.rulesStrings>
+    <li>r_name(p=5)-&gt;[gobtown]</li>
+    <li>r_name(p=3)-&gt;les [pits] de [gobnoise]</li>
+    <li>r_name(p=3)-&gt;les [pits] [Infested] [Gob]s</li>
+    <li>r_name(p=2)-&gt;les [pits] de [villianName]</li>
+    <li>r_name(p=2)-&gt;les [pits] de [Torment]</li>
+    <li>r_name-&gt;les [pits] [Infested] [Gob]s de [villianName]</li>
+    <li>r_name-&gt;[gobnoise]-les-[Places]</li>
+    <li>r_name-&gt;les [pits] [adjectives]s</li>
+    <li>r_name-&gt;les [pits] des [Gob]s [adjectives]s</li>
+    <li>r_name-&gt;les [pits] [adjectives]s de [villianName]</li>
+    <li>gobtown(p=3)-&gt;[gobnoise]</li>
+    <li>gobtown-&gt;[gobnoise][townendevil]</li>
+    <li>gobnoise-&gt;[SylC]</li>
+    <li>gobnoise-&gt;[SylC][Syl]</li>
+    <li>gobnoise-&gt;[SylC][Syl][Syl]</li>
+    <li>gobnoise-&gt;[EndC][Syl]</li>
+    <li>gobnoise-&gt;[SylC][End][Syl]</li>
+    <li>gobnoise-&gt;[SylC][Syl][End][Syl]</li>
+    <li>gobnoise-&gt;[EndC][End]</li>
+    <li>gobnoise-&gt;[EndC][Syl][End]</li>
+    <li>gobnoise-&gt;[EndC][Syl][End][Syl]</li>
+    <li>townendevil-&gt;vast</li>
+    <li>townendevil-&gt;varg</li>
+    <li>townendevil-&gt;vix</li>
+    <li>townendevil-&gt;tor</li>
+    <li>townendevil-&gt;tear</li>
+    <li>townendevil-&gt;cut</li>
+    <li>townendevil-&gt;lop</li>
+    <li>townendevil-&gt;oze</li>
+    <li>townendevil-&gt;ozzle</li>
+    <li>townendevil-&gt;latch</li>
+    <li>townendevil-&gt;lock</li>
+    <li>townendevil-&gt;burn</li>
+    <li>townendevil-&gt;sear</li>
+    <li>townendevil-&gt;shank</li>
+    <li>townendevil-&gt;hurt</li>
+    <li>townendevil-&gt;vash</li>
+    <li>townendevil-&gt;warg</li>
+    <li>townendevil-&gt;wug</li>
+    <li>townendevil-&gt;thot</li>
+    <li>townendevil-&gt;thard</li>
+    <li>townendevil-&gt;thad</li>
+    <li>Gob-&gt;[GobAdjectives]</li>
+    <li>adjectives-&gt;[BadAdjectives]</li>
+    <li>pits(p=4)-&gt;[Places]</li>
+    <li>pits-&gt;[PlacesProperPlural]</li>
+    <li>villianName(p=5)-&gt;[firstName] [lastName]</li>
+    <li>villianName(p=3)-&gt;[firstName] [lastName][lastLow]</li>
+    <li>villianName(p=3)-&gt;[firstName] '[NickNameGnoblin]' [lastName]</li>
+    <li>villianName(p=2)-&gt;[fullName] [SylC][adjectives]</li>
+    <li>villianName(p=2)-&gt;[firstName] '[NickNameGnoblin]' [SylC][adjectives]</li>
+    <li>villianName-&gt;[fullName] le [Gob]</li>
+    <li>villianName-&gt;[firstName] '[NickNameGnoblin]' [lastName][Torment]</li>
+    <li>villianName-&gt;[firstName] '[NickNameGnoblin]' [lastName][Gob]</li>
+    <li>firstName-&gt;[SylC][Syl]</li>
+    <li>firstName-&gt;[SylC]</li>
+    <li>lastName-&gt;[EndC]</li>
+    <li>lastName-&gt;[EndC][End]</li>
+    <li>lastName-&gt;[EndC][End][Syl]</li>
+    <li>lastLow-&gt;[End]</li>
+    <li>lastLow-&gt;[End][End]</li>
+    <li>lastLow-&gt;[End][End][Syl]</li>
+    <li>fullName-&gt;[SylC][End]</li>
+    <li>SylC-&gt;Ig</li>
+    <li>SylC-&gt;Ikk</li>
+    <li>SylC-&gt;Aci</li>
+    <li>SylC-&gt;Ki</li>
+    <li>SylC-&gt;Sto</li>
+    <li>SylC-&gt;Kni</li>
+    <li>SylC-&gt;Da</li>
+    <li>SylC-&gt;Gree</li>
+    <li>SylC-&gt;Ukge</li>
+    <li>SylC-&gt;Ber</li>
+    <li>SylC-&gt;Tâs</li>
+    <li>SylC-&gt;Båx</li>
+    <li>SylC-&gt;Snang</li>
+    <li>SylC-&gt;Zolak</li>
+    <li>SylC-&gt;Lie</li>
+    <li>SylC-&gt;Tode</li>
+    <li>SylC-&gt;Ros</li>
+    <li>SylC-&gt;Oxngö</li>
+    <li>SylC-&gt;Meslu</li>
+    <li>SylC-&gt;Goz</li>
+    <li>SylC-&gt;Ûsb</li>
+    <li>SylC-&gt;Smun</li>
+    <li>SylC-&gt;Stu</li>
+    <li>SylC-&gt;Olng</li>
+    <li>SylC-&gt;Kuga</li>
+    <li>SylC-&gt;Gozru</li>
+    <li>SylC-&gt;Bosa</li>
+    <li>SylC-&gt;Bat</li>
+    <li>SylC-&gt;Zex</li>
+    <li>SylC-&gt;Nun</li>
+    <li>SylC-&gt;Hex</li>
+    <li>SylC-&gt;Vex</li>
+    <li>SylC-&gt;Ugn</li>
+    <li>SylC-&gt;Smon</li>
+    <li>SylC-&gt;Etic</li>
+    <li>SylC-&gt;Zos</li>
+    <li>SylC-&gt;Slol</li>
+    <li>SylC-&gt;Blist</li>
+    <li>SylC-&gt;Wou</li>
+    <li>SylC-&gt;Usms</li>
+    <li>SylC-&gt;Har</li>
+    <li>SylC-&gt;Gob</li>
+    <li>SylC-&gt;Hob</li>
+    <li>SylC-&gt;Knob</li>
+    <li>SylC-&gt;Fecu</li>
+    <li>SylC-&gt;Cu</li>
+    <li>SylC-&gt;Cra</li>
+    <li>SylC-&gt;Scre</li>
+    <li>SylC-&gt;Fuc</li>
+    <li>SylC-&gt;Vik</li>
+    <li>SylC-&gt;Rikan</li>
+    <li>SylC-&gt;Scab</li>
+    <li>SylC-&gt;Sh</li>
+    <li>SylC-&gt;Rot</li>
+    <li>SylC-&gt;Rath</li>
+    <li>SylC-&gt;Shre</li>
+    <li>SylC-&gt;For</li>
+    <li>SylC-&gt;Heat</li>
+    <li>SylC-&gt;Hath</li>
+    <li>SylC-&gt;Dept</li>
+    <li>SylC-&gt;Forj</li>
+    <li>SylC-&gt;Misch</li>
+    <li>SylC-&gt;Gol</li>
+    <li>SylC-&gt;Nel</li>
+    <li>SylC-&gt;Null</li>
+    <li>SylC-&gt;Nux</li>
+    <li>SylC-&gt;Flux</li>
+    <li>SylC-&gt;Dark</li>
+    <li>SylC-&gt;Shad</li>
+    <li>SylC-&gt;Cast</li>
+    <li>SylC-&gt;Met</li>
+    <li>SylC-&gt;Iro</li>
+    <li>SylC-&gt;Stee</li>
+    <li>SylC-&gt;Squat</li>
+    <li>SylC-&gt;Grey</li>
+    <li>SylC-&gt;Mut</li>
+    <li>SylC-&gt;Wree</li>
+    <li>SylC-&gt;Rad</li>
+    <li>SylC-&gt;Nuk</li>
+    <li>SylC-&gt;Wast</li>
+    <li>SylC-&gt;Pest</li>
+    <li>SylC-&gt;Verm</li>
+    <li>SylC-&gt;Tor</li>
+    <li>SylC-&gt;Metro</li>
+    <li>SylC-&gt;Shar</li>
+    <li>SylC-&gt;Shard</li>
+    <li>SylC-&gt;Meth</li>
+    <li>SylC-&gt;Gas</li>
+    <li>SylC-&gt;Chem</li>
+    <li>SylC-&gt;Fuel</li>
+    <li>SylC-&gt;Dusk</li>
+    <li>SylC-&gt;Runn</li>
+    <li>SylC-&gt;Pror</li>
+    <li>SylC-&gt;Tror</li>
+    <li>SylC-&gt;Slas</li>
+    <li>SylC-&gt;Cut</li>
+    <li>SylC-&gt;Razo</li>
+    <li>SylC-&gt;Rea</li>
+    <li>SylC-&gt;Lorn</li>
+    <li>SylC-&gt;Wak</li>
+    <li>SylC-&gt;Nox</li>
+    <li>SylC-&gt;Tox</li>
+    <li>SylC-&gt;And</li>
+    <li>SylC-&gt;Nob</li>
+    <li>SylC-&gt;Gno</li>
+    <li>SylC-&gt;Jump</li>
+    <li>SylC-&gt;Eeb</li>
+    <li>SylC-&gt;Ler</li>
+    <li>SylC-&gt;Blee</li>
+    <li>SylC-&gt;Siph</li>
+    <li>SylC-&gt;Batt</li>
+    <li>SylC-&gt;Rab</li>
+    <li>SylC-&gt;Cla</li>
+    <li>SylC-&gt;Bul</li>
+    <li>SylC-&gt;Viv</li>
+    <li>SylC-&gt;Var</li>
+    <li>SylC-&gt;Vat</li>
+    <li>SylC-&gt;Kaz</li>
+    <li>SylC-&gt;Gn</li>
+    <li>SylC-&gt;Ko</li>
+    <li>SylC-&gt;Rum</li>
+    <li>SylC-&gt;Alc</li>
+    <li>SylC-&gt;Rag</li>
+    <li>EndC-&gt;Et</li>
+    <li>EndC-&gt;Iket</li>
+    <li>EndC-&gt;Leed</li>
+    <li>EndC-&gt;Ullt</li>
+    <li>EndC-&gt;Cab</li>
+    <li>EndC-&gt;Orge</li>
+    <li>EndC-&gt;Pest</li>
+    <li>EndC-&gt;Verm</li>
+    <li>EndC-&gt;Vermin</li>
+    <li>EndC-&gt;Öozud</li>
+    <li>EndC-&gt;Immor</li>
+    <li>EndC-&gt;Hell</li>
+    <li>EndC-&gt;Wick</li>
+    <li>EndC-&gt;Ngom</li>
+    <li>EndC-&gt;Obok</li>
+    <li>EndC-&gt;Damst</li>
+    <li>EndC-&gt;Oasno</li>
+    <li>EndC-&gt;Gozru</li>
+    <li>EndC-&gt;Straz</li>
+    <li>EndC-&gt;Nge</li>
+    <li>EndC-&gt;Monst</li>
+    <li>EndC-&gt;Ruth</li>
+    <li>EndC-&gt;Less</li>
+    <li>EndC-&gt;Jackl</li>
+    <li>EndC-&gt;Dread</li>
+    <li>EndC-&gt;Tunger</li>
+    <li>EndC-&gt;Amsto</li>
+    <li>EndC-&gt;Angng</li>
+    <li>EndC-&gt;Xung</li>
+    <li>EndC-&gt;Wicked</li>
+    <li>EndC-&gt;Msum</li>
+    <li>EndC-&gt;Bûb</li>
+    <li>EndC-&gt;Öurar</li>
+    <li>EndC-&gt;Sin</li>
+    <li>EndC-&gt;Dûsbu</li>
+    <li>EndC-&gt;Mösp</li>
+    <li>EndC-&gt;Lubåx</li>
+    <li>EndC-&gt;Zolak</li>
+    <li>EndC-&gt;Adful</li>
+    <li>EndC-&gt;Rago</li>
+    <li>EndC-&gt;Smul</li>
+    <li>EndC-&gt;Och</li>
+    <li>EndC-&gt;Ock</li>
+    <li>EndC-&gt;Loc</li>
+    <li>EndC-&gt;Nenos</li>
+    <li>EndC-&gt;Anker</li>
+    <li>EndC-&gt;Death</li>
+    <li>EndC-&gt;Eath</li>
+    <li>EndC-&gt;Viol</li>
+    <li>EndC-&gt;Nob</li>
+    <li>EndC-&gt;Rner</li>
+    <li>EndC-&gt;Umper</li>
+    <li>EndC-&gt;Od</li>
+    <li>EndC-&gt;Odd</li>
+    <li>EndC-&gt;Oth</li>
+    <li>EndC-&gt;Ool</li>
+    <li>EndC-&gt;Igan</li>
+    <li>EndC-&gt;Goon</li>
+    <li>EndC-&gt;Lot</li>
+    <li>EndC-&gt;Rot</li>
+    <li>EndC-&gt;Isc</li>
+    <li>EndC-&gt;Stabb</li>
+    <li>EndC-&gt;Leet</li>
+    <li>EndC-&gt;Kol</li>
+    <li>EndC-&gt;Sharp</li>
+    <li>EndC-&gt;Piy</li>
+    <li>EndC-&gt;Pit</li>
+    <li>EndC-&gt;Ester</li>
+    <li>EndC-&gt;Reen</li>
+    <li>EndC-&gt;Green</li>
+    <li>EndC-&gt;Ard</li>
+    <li>EndC-&gt;Ad</li>
+    <li>EndC-&gt;Ok</li>
+    <li>EndC-&gt;Okk</li>
+    <li>EndC-&gt;Ourg</li>
+    <li>EndC-&gt;Scor</li>
+    <li>EndC-&gt;Plag</li>
+    <li>EndC-&gt;Kurge</li>
+    <li>EndC-&gt;Vil</li>
+    <li>EndC-&gt;Bile</li>
+    <li>EndC-&gt;Vile</li>
+    <li>EndC-&gt;Ill</li>
+    <li>EndC-&gt;Vern</li>
+    <li>EndC-&gt;Aver</li>
+    <li>EndC-&gt;Fire</li>
+    <li>EndC-&gt;Ire</li>
+    <li>EndC-&gt;Hate</li>
+    <li>EndC-&gt;Red</li>
+    <li>EndC-&gt;Bre</li>
+    <li>EndC-&gt;Blad</li>
+    <li>EndC-&gt;Kot</li>
+    <li>EndC-&gt;Feskt</li>
+    <li>EndC-&gt;Asket</li>
+    <li>EndC-&gt;Otitt</li>
+    <li>EndC-&gt;Jaw</li>
+    <li>EndC-&gt;Ritch</li>
+    <li>EndC-&gt;Ulfur</li>
+    <li>EndC-&gt;Xus</li>
+    <li>EndC-&gt;Xox</li>
+    <li>EndC-&gt;Eepus</li>
+    <li>EndC-&gt;Ayer</li>
+    <li>EndC-&gt;Kritt</li>
+    <li>EndC-&gt;Iker</li>
+    <li>EndC-&gt;Worm</li>
+    <li>EndC-&gt;Uisk</li>
+    <li>EndC-&gt;Kan</li>
+    <li>EndC-&gt;Nker</li>
+    <li>EndC-&gt;Eno</li>
+    <li>EndC-&gt;Grin</li>
+    <li>EndC-&gt;Zot</li>
+    <li>EndC-&gt;Il</li>
+    <li>EndC-&gt;Ott</li>
+    <li>EndC-&gt;Rn</li>
+    <li>EndC-&gt;Urn</li>
+    <li>EndC-&gt;Old</li>
+    <li>EndC-&gt;Kok</li>
+    <li>EndC-&gt;It</li>
+    <li>EndC-&gt;Ug</li>
+    <li>EndC-&gt;Car</li>
+    <li>EndC-&gt;Brut</li>
+    <li>EndC-&gt;Hol</li>
+    <li>EndC-&gt;Ohol</li>
+    <li>EndC-&gt;Bleed</li>
+    <li>EndC-&gt;Shun</li>
+    <li>EndC-&gt;Unt</li>
+    <li>EndC-&gt;Eatt</li>
+    <li>EndC-&gt;Etin</li>
+    <li>EndC-&gt;Rlin</li>
+    <li>EndC-&gt;Lin</li>
+    <li>EndC-&gt;On</li>
+    <li>EndC-&gt;Gob</li>
+  </NamerSettlementGnoblin.rulePack.rulesStrings>
+
+  <!-- EN: Names/Name_Part1 -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.0.path>Names/Name_Part1</NamerSettlementGnoblin.rulePack.rulesRaw.0.path>
+
+  <!-- EN: Names/Name_Part2 -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.1.path>Names/Name_Part2</NamerSettlementGnoblin.rulePack.rulesRaw.1.path>
+
+  <!-- EN: Names/Name_Gnobnames -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.2.path>Names/Name_Gnobnames</NamerSettlementGnoblin.rulePack.rulesRaw.2.path>
+
+  <!-- EN: Titles/Places -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.3.path>Titles/Places</NamerSettlementGnoblin.rulePack.rulesRaw.3.path>
+
+  <!-- EN: Titles/Torture -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.4.path>Titles/Torture</NamerSettlementGnoblin.rulePack.rulesRaw.4.path>
+
+  <!-- EN: Titles/PlacesProperPlural -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.5.path>Titles/PlacesProperPlural</NamerSettlementGnoblin.rulePack.rulesRaw.5.path>
+
+  <!-- EN: Titles/AdjectivesOnlyBad -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.6.path>Titles/AdjectivesOnlyBad</NamerSettlementGnoblin.rulePack.rulesRaw.6.path>
+
+  <!-- EN: Titles/Goblin -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.7.path>Titles/Goblin</NamerSettlementGnoblin.rulePack.rulesRaw.7.path>
+
+  <!-- EN: Titles/Infested -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerSettlementGnoblin.rulePack.rulesRaw.8.path>Titles/Infested</NamerSettlementGnoblin.rulePack.rulesRaw.8.path>
+
+</LanguageData>

@@ -41,13 +41,4 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <VFES_Platform.description>Une longue plateforme étroite. Pour la traverser, il faut monter puis descendre, ce qui ralentit fortement les déplacements. Les personnes sur la plateforme ont un bonus de portée de tir, mais un abri plus faible.</VFES_Platform.description>
 
-  <!-- EN: ammo box -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <VFES_AmmoCrate.label>caisse de munitions</VFES_AmmoCrate.label>
-
-  <!-- EN: A small ammunition box that improves the reload speed of everyone nearby. Will explode if damaged. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VFES_AmmoCrate.description>Une petite caisse de munitions qui accélère le rechargement de tous ceux qui sont à proximité. Explose si elle est endommagée.</VFES_AmmoCrate.description>
-
 </LanguageData>

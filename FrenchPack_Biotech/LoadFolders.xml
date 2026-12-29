@@ -47,6 +47,16 @@
     <li IfModActive="ninagoblin.enhancedvatlearning">1.7/T/1fb4a5</li>
     <!-- erin.auraeyl -->
     <li IfModActive="erin.auraeyl">1.7/T/fe35b5</li>
+    <!-- erin.auronyabiotech -->
+    <li IfModActive="erin.auronyabiotech">1.7/T/271398</li>
+    <!-- erin.azaphraebiotech -->
+    <li IfModActive="erin.azaphraebiotech">1.7/T/a030cd</li>
+    <!-- erin.expie -->
+    <li IfModActive="erin.expie">1.7/T/97b058</li>
+    <!-- erin.fenrisulfr -->
+    <li IfModActive="erin.fenrisulfr">1.7/T/6a1765</li>
+    <!-- erin.rhyaeth -->
+    <li IfModActive="erin.rhyaeth">1.7/T/880e8e</li>
     <!-- futurplanet.expensivemechlink -->
     <li IfModActive="futurplanet.expensivemechlink">1.7/T/76b6c9</li>
     <!-- statistno1.expertiseaugmentation -->
@@ -151,8 +161,14 @@
     <li IfModActive="gege.xenotypexenogerms">1.7/T/44efea</li>
     <!-- commun cruesoe.progressionlessrobotics + ferny.progressionrobotics2 + mortis.apexmechanoids -->
     <li IfModActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2,mortis.apexmechanoids">1.7/T/36bab0</li>
+    <!-- det.brawnum avec danzinagri.mmmm.rebalances.genetics -->
+    <li IfModActive="det.brawnum" IfModActiveAll="danzinagri.mmmm.rebalances.genetics">1.7/T/48b937</li>
     <!-- vanillaracesexpanded.fungoid avec biomesteam.geneticsmushkin -->
     <li IfModActive="vanillaracesexpanded.fungoid" IfModActiveAll="biomesteam.geneticsmushkin" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/611da7</li>
+    <!-- det.brawnum sans danzinagri.mmmm.rebalances.genetics -->
+    <li IfModActive="det.brawnum" IfModNotActive="danzinagri.mmmm.rebalances.genetics">1.7/T/691444</li>
+    <!-- commun erin.auraeyl + erin.auronyabiotech -->
+    <li IfModActive="erin.auraeyl,erin.auronyabiotech">1.7/T/77e1fc</li>
     <!-- resplice.xotr.core avec ferny.progressiongenetics -->
     <li IfModActive="resplice.xotr.core" IfModActiveAll="ferny.progressiongenetics">1.7/T/8d04cf</li>
     <!-- mortis.apexmechanoids avec cruesoe.progressionlessrobotics -->
@@ -163,6 +179,8 @@
     <li IfModActive="resplice.xotr.core" IfModNotActive="ferny.progressiongenetics">1.7/T/bc6569</li>
     <!-- mortis.apexmechanoids avec ferny.progressionrobotics2 -->
     <li IfModActive="mortis.apexmechanoids" IfModActiveAll="ferny.progressionrobotics2">1.7/T/cd8962</li>
+    <!-- commun erin.auronyabiotech + oskarpotocki.vanillafactionsexpanded.core -->
+    <li IfModActive="erin.auronyabiotech,oskarpotocki.vanillafactionsexpanded.core">1.7/T/d0540c</li>
     <!-- mortis.apexmechanoids sans cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
     <li IfModActive="mortis.apexmechanoids" IfModNotActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">1.7/T/f95b89</li>
   </v1.7>

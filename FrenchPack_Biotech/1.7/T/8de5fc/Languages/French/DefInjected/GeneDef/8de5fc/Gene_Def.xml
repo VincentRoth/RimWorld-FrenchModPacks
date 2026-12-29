@@ -67,11 +67,6 @@
   <!-- EN: weight -->
   <DV_StrongBack.symbolPack.suffixSymbols.0.symbol>poids</DV_StrongBack.symbolPack.suffixSymbols.0.symbol>
 
-  <!-- EN: slow hitter -->
-  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
-  <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <DV_Melee_Slow.label>frappe lente</DV_Melee_Slow.label>
-
   <!-- EN: Carriers of this gene have heavier arms that make them slower at swinging melee weapons. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
   <DV_Melee_Slow.description>Les porteurs de ce gène ont des bras plus lourds, qui ralentissent leur maniement des armes de mêlée.</DV_Melee_Slow.description>

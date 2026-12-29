@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sandstone cobblestone -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.morefloors) : à relire -->
+  <CCot_CobblestoneSandstone.label>pavés en grès</CCot_CobblestoneSandstone.label>
+
+  <!-- EN: granite cobblestone -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.morefloors) : à relire -->
+  <CCot_CobblestoneGranite.label>pavés en granite</CCot_CobblestoneGranite.label>
+
+  <!-- EN: limestone cobblestone -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.morefloors) : à relire -->
+  <CCot_CobblestoneLimestone.label>pavés en calcaire</CCot_CobblestoneLimestone.label>
+
+  <!-- EN: slate cobblestone -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.morefloors) : à relire -->
+  <CCot_CobblestoneSlate.label>pavés en ardoise</CCot_CobblestoneSlate.label>
+
+  <!-- EN: marble cobblestone -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.outland.morefloors) : à relire -->
+  <CCot_CobblestoneMarble.label>pavés en marbre</CCot_CobblestoneMarble.label>
+
+</LanguageData>

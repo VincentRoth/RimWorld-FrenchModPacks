@@ -89,6 +89,8 @@
     <li IfModActive="vat.epoeforked" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/2b08df</li>
     <!-- onofre150.me.vaccines avec ferny.progressiondrugs -->
     <li IfModActive="onofre150.me.vaccines" IfModActiveAll="ferny.progressiondrugs">1.7/T/32267b</li>
+    <!-- lts.i sans danzinagri.mmmm.rebalances.equipment -->
+    <li IfModActive="lts.i" IfModNotActive="danzinagri.mmmm.rebalances.equipment">1.7/T/335429</li>
     <!-- vat.epoeforked sans mse2.core + frozensnowfox.advancedbionicsexpansion -->
     <li IfModActive="vat.epoeforked" IfModNotActive="mse2.core,frozensnowfox.advancedbionicsexpansion">1.7/T/377af2</li>
     <!-- lts.i avec ferny.progressionbionics -->
@@ -123,6 +125,8 @@
     <li IfModActive="zal.magfragmentcrafting,zal.morearchotechgarbage">1.7/T/a7f684</li>
     <!-- commun joedaly.medmeds.mo + nunahuralshamikh.medp + vat.epoeforked -->
     <li IfModActive="joedaly.medmeds.mo,nunahuralshamikh.medp,vat.epoeforked">1.7/T/aa8425</li>
+    <!-- lts.i avec danzinagri.mmmm.rebalances.equipment -->
+    <li IfModActive="lts.i" IfModActiveAll="danzinagri.mmmm.rebalances.equipment">1.7/T/aaf75b</li>
     <!-- mse2.core sans vat.epoeforked -->
     <li IfModActive="mse2.core" IfModNotActive="vat.epoeforked">1.7/T/b0ee82</li>
     <!-- onofre150.me.vaccines avec thcon.cellcycleacceleration -->

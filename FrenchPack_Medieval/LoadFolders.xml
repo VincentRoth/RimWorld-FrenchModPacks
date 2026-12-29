@@ -135,10 +135,18 @@
     <li IfModActive="neronix17.outland.vathunnobles">1.7/T/76af08</li>
     <!-- botchjob.possessedweapons -->
     <li IfModActive="botchjob.possessedweapons">1.7/T/f1c94d</li>
+    <!-- zwei2stein.pyrinthbionics -->
+    <li IfModActive="zwei2stein.pyrinthbionics">1.7/T/45c5e0</li>
+    <!-- zwei2stein.pyrinthstove -->
+    <li IfModActive="zwei2stein.pyrinthstove">1.7/T/7b5e8d</li>
+    <!-- vexedtrees980.rimelvesbiotech -->
+    <li IfModActive="vexedtrees980.rimelvesbiotech">1.7/T/cad4c1</li>
     <!-- sierra.rf.housedoyle -->
     <li IfModActive="sierra.rf.housedoyle">1.7/T/571dd9</li>
     <!-- sierra.rf.medievaloverhaul -->
     <li IfModActive="sierra.rf.medievaloverhaul">1.7/T/df0968</li>
+    <!-- vexedtrees980.rimgnoblinsbiotech -->
+    <li IfModActive="vexedtrees980.rimgnoblinsbiotech">1.7/T/0e4843</li>
     <!-- v.rooboid.faun -->
     <li IfModActive="v.rooboid.faun">1.7/T/e9cafa</li>
     <!-- tug.minotaur -->
@@ -223,6 +231,8 @@
     <li IfModActive="tug.minotaur" IfModNotActive="danzinagri.mmmm.integrations.items">1.7/T/5efec6</li>
     <!-- dankpyon.medieval.overhaul.house.roxmont avec ferny.progressionattire -->
     <li IfModActive="dankpyon.medieval.overhaul.house.roxmont" IfModActiveAll="ferny.progressionattire">1.7/T/5fb035</li>
+    <!-- vexedtrees980.rimgnoblinsbiotech sans danzinagri.mmmm.rebalances.other -->
+    <li IfModActive="vexedtrees980.rimgnoblinsbiotech" IfModNotActive="danzinagri.mmmm.rebalances.other">1.7/T/5ff08a</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlessattire -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/60a9d7</li>
     <!-- torann.arimworldofmagic avec huginn.rwom.integrations -->
@@ -287,6 +297,8 @@
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="ferny.categoriesdropdowns">1.7/T/94580b</li>
     <!-- dankpyon.medieval.overhaul sans cruesoe.progressionlessattire + ferny.progressionattire -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/96b441</li>
+    <!-- vexedtrees980.rimgnoblinsbiotech avec dankpyon.medieval.overhaul -->
+    <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="vexedtrees980.rimgnoblinsbiotech">1.7/T/9900de</li>
     <!-- vr.fantasy.biotech avec wyr3d.worthlessjunkadjusted -->
     <li IfModActive="vr.fantasy.biotech" IfModActiveAll="wyr3d.worthlessjunkadjusted">1.7/T/9c4822</li>
     <!-- onyxae.dragonsdescent sans onyxae.dragonsdescentpatch.guezzy -->
@@ -297,6 +309,8 @@
     <li IfModActive="joedaly.medmeds.mo,nunahuralshamikh.medp">1.7/T/a1d0b4</li>
     <!-- commun det.sbcuisine + det.sbdelights -->
     <li IfModActive="det.sbcuisine,det.sbdelights">1.7/T/a1d9f9</li>
+    <!-- vexedtrees980.rimgnoblinsbiotech sans dankpyon.medieval.overhaul -->
+    <li IfModActive="vexedtrees980.rimgnoblinsbiotech" IfModNotActive="dankpyon.medieval.overhaul">1.7/T/a201e3</li>
     <!-- dankpyon.medieval.overhaul sans eeg.medievaloverhaul.qolfixes -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModNotActive="eeg.medievaloverhaul.qolfixes">1.7/T/a369fe</li>
     <!-- dankpyon.medieval.overhaul avec ferny.progressionkitchen -->
@@ -337,6 +351,8 @@
     <li IfModActive="tug.satyrfaun.expanded,v.rooboid.faun" IfModActiveAll="tug.satyr">1.7/T/d5ae37</li>
     <!-- tug.minotaur.expanded avec rooboid.gorgon -->
     <li IfModActive="rooboid.gorgon" IfModActiveAll="tug.minotaur.expanded">1.7/T/d92bb8</li>
+    <!-- commun det.epochsgolems + zwei2stein.pyrinthbionics + zwei2stein.pyrinthstove -->
+    <li IfModActive="det.epochsgolems,zwei2stein.pyrinthbionics,zwei2stein.pyrinthstove">1.7/T/d979a4</li>
     <!-- commun salvador143.medievaltraps + salvador143.mthings.geysers + salvador143.mthings.medical -->
     <li IfModActive="salvador143.medievaltraps,salvador143.mthings.geysers,salvador143.mthings.medical">1.7/T/d99383</li>
     <!-- dankpyon.medieval.overhaul avec joeownage.overlap.remover -->
@@ -357,6 +373,8 @@
     <li IfModActive="vr.fantasy.biotech" IfModActiveAll="ferny.betterarchitect">1.7/T/f1825d</li>
     <!-- dankpyon.medieval.overhaul avec cruesoe.progressionlesskitchen -->
     <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="cruesoe.progressionlesskitchen">1.7/T/f26188</li>
+    <!-- vexedtrees980.rimgnoblinsbiotech avec danzinagri.mmmm.rebalances.other -->
+    <li IfModActive="vexedtrees980.rimgnoblinsbiotech" IfModActiveAll="danzinagri.mmmm.rebalances.other">1.7/T/f408a6</li>
     <!-- tug.minotaur.expanded sans rooboid.gorgon -->
     <li IfModActive="tug.minotaur.expanded" IfModNotActive="rooboid.gorgon">1.7/T/f51f0b</li>
     <!-- neronix17.outland.core sans neronix17.outland.redburnpact -->

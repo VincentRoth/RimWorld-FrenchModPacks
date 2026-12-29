@@ -33,17 +33,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
   <Table_IlluminatedDresser.label>commode lumineuse</Table_IlluminatedDresser.label>
 
-  <!-- EN: A sleek, modern dresser with an integrated soft-glow lamp. Gives a small comfort bonus to all nearby beds. Placing more than one dresser near the same bed has no effect. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Table_IlluminatedDresser.description>Une commode moderne et élégante avec une lampe intégrée à lumière douce. Donne un petit bonus de confort à tous les lits proches. Placer plus d'une commode près d'un même lit n'a aucun effet.</Table_IlluminatedDresser.description>
-
   <!-- EN: illuminated wardrobe -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
   <VFES_Table_IlluminatedWardrobe.label>armoire lumineuse</VFES_Table_IlluminatedWardrobe.label>
-
-  <!-- EN: A sleek, modern wardrobe with an integrated soft-glow lamp. Gives a small comfort and rest effectiveness bonus to all nearby beds. Placing more than one wardrobe near the same bed has no effect. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VFES_Table_IlluminatedWardrobe.description>Une armoire moderne et élégante avec une lampe intégrée à lumière douce. Donne un petit bonus de confort et d'efficacité du repos à tous les lits proches. Placer plus d'une armoire près d'un même lit n'a aucun effet.</VFES_Table_IlluminatedWardrobe.description>
 
 </LanguageData>

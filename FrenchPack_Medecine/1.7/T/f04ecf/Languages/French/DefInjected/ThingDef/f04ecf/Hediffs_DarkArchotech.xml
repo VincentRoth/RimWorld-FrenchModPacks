@@ -51,10 +51,6 @@
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
   <DeacidifierMembrane.label>implant de revêtement alcalin</DeacidifierMembrane.label>
 
-  <!-- EN: An implant that grants its user immunity to acid. The implant is crafted from the archite stomach lining that prevents devourers from digesting themselves and maintained by the influence of an archotech shard. By implanting a thin layer of these archites between the dermal layers, the user gains immunity to acid damage, and cannot be digested. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DeacidifierMembrane.description>Un implant qui rend son utilisateur immunisé contre l'acide. L'implant est fabriqué à partir de la muqueuse stomacale à archites qui empêche les dévoreurs de se digérer eux-mêmes, entretenue par l'influence d'un fragment d'archotech. En implantant une fine couche de ces archites entre les couches dermiques, l'utilisateur devient immunisé contre les dégâts d'acide et ne peut pas être digéré.</DeacidifierMembrane.description>
-
   <!-- EN: deadlife coil -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->

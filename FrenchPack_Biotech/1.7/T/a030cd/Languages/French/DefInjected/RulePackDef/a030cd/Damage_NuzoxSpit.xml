@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>damaged_past->oozed</li>
+    <li>damaged_past->gooed</li>
+    <li>damaged_past->spludged</li>
+    <li>damaged_past->drenched</li>
+    <li>damaged_past->soaked</li>
+    <li>destroyed_past->damaged_past</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <ENR_Damage_NuzoxSpit.rulePack.rulesStrings>
+    <li>damaged_past-&gt;couvert de bave</li>
+    <li>damaged_past-&gt;englué</li>
+    <li>damaged_past-&gt;éclaboussé</li>
+    <li>damaged_past-&gt;trempé</li>
+    <li>damaged_past-&gt;arrosé</li>
+    <li>destroyed_past-&gt;[damaged_past]</li>
+  </ENR_Damage_NuzoxSpit.rulePack.rulesStrings>
+
+</LanguageData>

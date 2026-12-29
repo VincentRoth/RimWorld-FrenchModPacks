@@ -21,6 +21,9 @@ Mise à jour de textes pour :
 - The Dead Man's Switch - Control Spine
 
 # Biomes
+Ajout de :
+- Erin's Fluffy Fauna
+
 Mise à jour de textes pour :
 - Biomes! Bees
 - Biomes! Caverns
@@ -34,19 +37,34 @@ Ajout de :
 - Det's Xenotypes - Half-foot
 - Det's Xenotypes - Keshig
 - Det's Xenotypes - Venators
+- Erin's Auronya
+- Erin's Azaphrae - Biotech Ver.
+- Erin's Experiment (Expie)
+- Erin's Fenrisúlfr
+- Erin's Rhy'aeth
 
 Mise à jour de textes pour :
 - Archotech Genetics
 
 # Construction
+Ajout de :
+- As above, So below II
+- Reel's Expanded Storage
+- Decorations and dishes at Gorgeous banquet
+- Erin's Cottage Collection
+- Victorian decorations
+- Erin's Japanese Furniture
+
 Mise à jour de textes pour :
 - Walls are solid
 
 # Equipement
 Ajout de :
 - Impact Weaponry - Reloaded
+- More Hunter Drones
 - Phase Weaponry
 - Pulse Weaponry
+- Reel's Turret Pipeline
 - Spacer Arsenal
 - T's Monster Hunter Armor
 - T's Wild Child Rags
@@ -55,6 +73,7 @@ Ajout de :
 
 # Factions
 Ajout de :
+- Erin Eccentric
 - T's Samurai Faction
 - T's Storyteller Mifune Misfortune
 
@@ -65,6 +84,11 @@ Ajout de :
 - T's Samurai Faction More Religious Origins Patch
 
 # Interface
+Ajout de :
+- Nice Inventory Tab
+- Nice Health Tab
+- Nice Research Tab
+
 Mise à jour de textes pour :
 - [LFS] UI Rethemed - Colonist Card
 - [LFS] UI Rethemed - Core
@@ -91,9 +115,13 @@ Mise à jour de textes pour :
 # Médiéval
 Ajout de :
 - Det's Xenotypes - Stoneborn
-- Stoneborn - Dwarven Style Pack
-- Stoneborn - Delights
+- Pyrinth Bionics
+- Pyrinth Stove & Smithy
+- Rim-Elves
+- Rim-Gnoblins
 - Stoneborn - Cuisine
+- Stoneborn - Delights
+- Stoneborn - Dwarven Style Pack
 - Stoneborn - Yulespite
 
 Mise à jour de textes pour :
@@ -112,6 +140,9 @@ Mise à jour de textes pour :
 
 # Other
 Ajout de :
+- Many Many Many Mods Modularized - Rebalances - Equipment
+- Many Many Many Mods Modularized - Rebalances - Genetics
+- Many Many Many Mods Modularized - Rebalances - Other
 - Playwright (Scenario Editor)
 
 Mise à jour de textes pour :
@@ -119,6 +150,7 @@ Mise à jour de textes pour :
 
 # Production
 Ajout de :
+- [SYR] Processor Framework - Legacy Edition
 - Manipulator Beam Emitter
 - T's Dango
 
@@ -132,6 +164,7 @@ Mise à jour de textes pour :
 - Loading Screen Repository
 - Node Research
 - Pacing Manager
+- Progression: Ammunition
 - Progression: Arsenal
 - Progression: Attire
 - Progression: Bionics
@@ -140,8 +173,10 @@ Mise à jour de textes pour :
 - Progression: Kitchen
 - Progression: Power
 - Progression: Production
+- Progression: Robotics
 - Progression: Storage
 - Progression: Vehicles
+- Progression: Verticality
 - Progression: Warrants
 - ProgressionLESS: Arsenal
 - ProgressionLESS: Attire
@@ -149,6 +184,7 @@ Mise à jour de textes pour :
 - ProgressionLESS: Drugs
 - ProgressionLESS: Furniture
 - ProgressionLESS: Production
+- ProgressionLESS: Robotics
 - ProgressionLESS: Storage
 
 # Psycasts

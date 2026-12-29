@@ -37,6 +37,8 @@
     <li IfModActive="godlyannihilator.animalmedicalbed">1.7/T/897ba1</li>
     <!-- nightmare.aquariums -->
     <li IfModActive="nightmare.aquariums">1.7/T/9f4810</li>
+    <!-- astryl.asabovesobelow2 -->
+    <li IfModActive="astryl.asabovesobelow2">1.7/T/ab6fb9</li>
     <!-- 3hstltd.signs -->
     <li IfModActive="3hstltd.signs">1.7/T/cccf99</li>
     <!-- jdgg.adaptive.cargoholds -->
@@ -45,6 +47,8 @@
     <li IfModActive="opg.animus">1.7/T/3e92b3</li>
     <!-- lingluo.customizeroomrole -->
     <li IfModActive="lingluo.customizeroomrole">1.7/T/0f613b</li>
+    <!-- mo.decorationsluxury -->
+    <li IfModActive="mo.decorationsluxury">1.7/T/55f922</li>
     <!-- romyashi.deeptreasures -->
     <li IfModActive="romyashi.deeptreasures">1.7/T/dd4432</li>
     <!-- dubwise.dubsskylights -->
@@ -53,8 +57,12 @@
     <li IfModActive="bjr1984.dubsskylights.addon">1.7/T/41f743</li>
     <!-- vesper.egihologramsandprojectors -->
     <li IfModActive="vesper.egihologramsandprojectors">1.7/T/602084</li>
+    <!-- erin.cottagecollection -->
+    <li IfModActive="erin.cottagecollection">1.7/T/58e14a</li>
     <!-- erin.decorations -->
     <li IfModActive="erin.decorations">1.7/T/f6bd10</li>
+    <!-- erin.japanesefurniture -->
+    <li IfModActive="erin.japanesefurniture">1.7/T/9bacb6</li>
     <!-- lucius.floorpatch -->
     <li IfModActive="lucius.floorpatch">1.7/T/8504f2</li>
     <!-- ks.flooringfloors -->
@@ -109,6 +117,8 @@
     <li IfModActive="rebuild.cotr.doorsandcorners">1.7/T/2c4dd0</li>
     <!-- rebuild.embrasures -->
     <li IfModActive="rebuild.embrasures">1.7/T/7578da</li>
+    <!-- reel.expanded.storage -->
+    <li IfModActive="reel.expanded.storage">1.7/T/8a0f14</li>
     <!-- echocrosscat.repairhubsforked -->
     <li IfModActive="echocrosscat.repairhubsforked">1.7/T/b89b47</li>
     <!-- memegoddess.replacestuff -->
@@ -139,6 +149,8 @@
     <li IfModActive="nephlite.orbitaltradecolumn">1.7/T/18e349</li>
     <!-- hlx.vanometricgenerator -->
     <li IfModActive="hlx.vanometricgenerator">1.7/T/950fd0</li>
+    <!-- mos.victoriandecorations -->
+    <li IfModActive="mos.victoriandecorations">1.7/T/cf757a</li>
     <!-- zal.wallvitalsmonitor -->
     <li IfModActive="zal.wallvitalsmonitor">1.7/T/39c94b</li>
     <!-- victor.wallsaresolid -->
@@ -151,6 +163,10 @@
     <li IfModActive="adaptive.primitivestorage" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">1.7/T/057e40</li>
     <!-- meat.thezoneguitar sans amegakull.amelutereplacer -->
     <li IfModActive="meat.thezoneguitar" IfModNotActive="amegakull.amelutereplacer">1.7/T/0a2ed2</li>
+    <!-- mos.victoriandecorations sans ferny.decorintoprops -->
+    <li IfModActive="mos.victoriandecorations" IfModNotActive="ferny.decorintoprops">1.7/T/125409</li>
+    <!-- commun oskarpotocki.vanillavehiclesexpanded + reel.expanded.storage -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpanded,reel.expanded.storage">1.7/T/141d4f</li>
     <!-- aoba.fortress.industrial.concrete avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch" IfModActiveAll="daniangione.ultimatepatcher.concrete" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/158581</li>
     <!-- oskarpotocki.vfe.empire avec nightmare.museums -->
@@ -169,16 +185,28 @@
     <li IfModActive="oels.nanamewalls" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">1.7/T/2ae4f5</li>
     <!-- aelanna.pouredconcrete avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aelanna.pouredconcrete" IfModActiveAll="daniangione.ultimatepatcher.concrete">1.7/T/2affc4</li>
+    <!-- erin.cottagecollection avec cruesoe.progressionlesstemperature -->
+    <li IfModActive="erin.cottagecollection" IfModActiveAll="cruesoe.progressionlesstemperature">1.7/T/2f6315</li>
+    <!-- erin.cottagecollection sans cruesoe.progressionlesstemperature + ferny.progressiontemperature -->
+    <li IfModActive="erin.cottagecollection" IfModNotActive="cruesoe.progressionlesstemperature,ferny.progressiontemperature">1.7/T/3508ab</li>
     <!-- oels.nanamefloors sans arrisar.nanamefloors.expanded -->
     <li IfModActive="oels.nanamefloors" IfModNotActive="arrisar.nanamefloors.expanded">1.7/T/35ae35</li>
     <!-- aoba.fortress.industrial.concrete.teddy.extension.patch avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.extension.patch" IfModActiveAll="daniangione.ultimatepatcher.concrete" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/36a354</li>
     <!-- nightmare.museums sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="nightmare.museums" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/39eece</li>
+    <!-- astryl.asabovesobelow2 avec ferny.progressionverticality -->
+    <li IfModActive="astryl.asabovesobelow2" IfModActiveAll="ferny.progressionverticality">1.7/T/3ac359</li>
     <!-- sbz.neatstorage sans ferny.categoriesdropdowns -->
     <li IfModActive="sbz.neatstorage" IfModNotActive="ferny.categoriesdropdowns">1.7/T/45263c</li>
+    <!-- commun reel.expanded.storage + vanillaexpanded.vfesecurity -->
+    <li IfModActive="reel.expanded.storage,vanillaexpanded.vfesecurity">1.7/T/4bf05c</li>
+    <!-- reel.expanded.storage avec ferny.progressionstorage -->
+    <li IfModActive="reel.expanded.storage" IfModActiveAll="ferny.progressionstorage">1.7/T/4ec368</li>
     <!-- commun aelanna.pouredconcrete + daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aelanna.pouredconcrete,daniangione.ultimatepatcher.concrete">1.7/T/59dcb1</li>
+    <!-- reel.expanded.storage sans cruesoe.progressionlessstorage + ferny.progressionstorage -->
+    <li IfModActive="reel.expanded.storage" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">1.7/T/5a4fde</li>
     <!-- aoba.fortress.industrial avec gy.ppextend -->
     <li IfModActive="aoba.fortress.industrial" IfModActiveAll="gy.ppextend" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/5ce378</li>
     <!-- commun co.uk.epicguru.rimforge + co.uk.epicguru.rimforgepoles -->
@@ -187,10 +215,16 @@
     <li IfModActive="talias.vfehardleatherconcrete" IfModActiveAll="daniangione.ultimatepatcher.concrete">1.7/T/621e2a</li>
     <!-- commun echocrosscat.repairhubsforked + lts.i -->
     <li IfModActive="echocrosscat.repairhubsforked,lts.i">1.7/T/677f32</li>
+    <!-- vanillaexpanded.vfeproduction avec reel.expanded.storage -->
+    <li IfModActive="vanillaexpanded.vfeproduction" IfModActiveAll="reel.expanded.storage" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6868b1</li>
+    <!-- astryl.asabovesobelow2 sans ferny.progressionverticality -->
+    <li IfModActive="astryl.asabovesobelow2" IfModNotActive="ferny.progressionverticality">1.7/T/6c5a2d</li>
     <!-- commun sbz.gravshipstorage + sbz.neatstorage sans ferny.betterarchitect -->
     <li IfModActive="sbz.gravshipstorage,sbz.neatstorage" IfModNotActive="ferny.betterarchitect">1.7/T/6dfa84</li>
     <!-- nightmare.museums sans cruesoe.progressionlessfurniture + ferny.progressionfurniture -->
     <li IfModActive="nightmare.museums" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">1.7/T/71e8a5</li>
+    <!-- vanillaexpanded.vfespacer avec reel.expanded.storage -->
+    <li IfModActive="vanillaexpanded.vfespacer" IfModActiveAll="reel.expanded.storage" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/726b02</li>
     <!-- rooboid.paintings.ex avec cruesoe.progressionlessattire -->
     <li IfModActive="rooboid.paintings.ex" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/79a2b9</li>
     <!-- rebuild.cotr.doorsandcorners sans cruesoe.progressionlessfurniture + ferny.progressionfurniture -->
@@ -203,6 +237,8 @@
     <li IfModActive="rebuild.cotr.doorsandcorners" IfModActiveAll="ferny.progressionfurniture">1.7/T/83c28c</li>
     <!-- sbz.neatstorage avec ferny.progressionstorage -->
     <li IfModActive="sbz.neatstorage" IfModActiveAll="ferny.progressionstorage">1.7/T/841746</li>
+    <!-- mos.victoriandecorations avec ferny.decorintoprops -->
+    <li IfModActive="mos.victoriandecorations" IfModActiveAll="ferny.decorintoprops">1.7/T/84dc84</li>
     <!-- talias.vfehardleatherconcrete sans cruesoe.progressionlesskitchen + ferny.progressionkitchen -->
     <li IfModActive="talias.vfehardleatherconcrete" IfModNotActive="cruesoe.progressionlesskitchen,ferny.progressionkitchen">1.7/T/9547e9</li>
     <!-- adaptive.primitivestorage avec ferny.categoriesdropdowns -->
@@ -219,6 +255,8 @@
     <li IfModActive="echocrosscat.repairhubsforked" IfModNotActive="lts.i">1.7/T/b84048</li>
     <!-- commun vanillaexpanded.vfeart + vesper.egihologramsandprojectors -->
     <li IfModActive="vanillaexpanded.vfeart,vesper.egihologramsandprojectors">1.7/T/b99beb</li>
+    <!-- erin.cottagecollection avec ferny.progressiontemperature -->
+    <li IfModActive="erin.cottagecollection" IfModActiveAll="ferny.progressiontemperature">1.7/T/ba5c81</li>
     <!-- rebuild.cotr.doorsandcorners sans ferny.progressionfurniture -->
     <li IfModActive="rebuild.cotr.doorsandcorners" IfModNotActive="ferny.progressionfurniture">1.7/T/bc27e7</li>
     <!-- sbz.neatstorage avec ferny.categoriesdropdowns -->
@@ -229,10 +267,16 @@
     <li IfModActive="nightmare.museums" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/c4e09a</li>
     <!-- aelanna.pouredconcrete sans daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aelanna.pouredconcrete" IfModNotActive="daniangione.ultimatepatcher.concrete">1.7/T/c93701</li>
+    <!-- commun reel.expanded.storage + vanillaexpanded.vfecore -->
+    <li IfModActive="reel.expanded.storage,vanillaexpanded.vfecore">1.7/T/cf39db</li>
     <!-- nightmare.museums avec cruesoe.progressionlessfurniture -->
     <li IfModActive="nightmare.museums" IfModActiveAll="cruesoe.progressionlessfurniture">1.7/T/d10e08</li>
     <!-- rooboid.paintings.ex sans cruesoe.progressionlessattire + ferny.progressionattire -->
     <li IfModActive="rooboid.paintings.ex" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/d238d7</li>
+    <!-- reel.expanded.storage avec cruesoe.progressionlessstorage -->
+    <li IfModActive="reel.expanded.storage" IfModActiveAll="cruesoe.progressionlessstorage">1.7/T/e39f1b</li>
+    <!-- vanillaexpanded.vfeart avec reel.expanded.storage -->
+    <li IfModActive="vanillaexpanded.vfeart" IfModActiveAll="reel.expanded.storage" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/e60b5f</li>
     <!-- nightmare.museums avec ferny.progressionhospitality -->
     <li IfModActive="nightmare.museums" IfModActiveAll="ferny.progressionhospitality">1.7/T/ec137f</li>
     <!-- rebuild.cotr.doorsandcorners avec cruesoe.progressionlessfurniture -->

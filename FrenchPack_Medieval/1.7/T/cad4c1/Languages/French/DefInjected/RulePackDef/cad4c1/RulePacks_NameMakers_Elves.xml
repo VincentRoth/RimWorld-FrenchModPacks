@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>name(p=2)->[MaleName] [LastName]</li>
+    <li>name->[MaleName][end] [LastName]</li>
+    <li>name->[elven][end] [LastName]</li>
+    <li>elven->[Syl][Syl]</li>
+    <li>elven->[Syl]</li>
+    <li>LastName->[elven][end]</li>
+    <li>LastName->[elven][Suffix]</li>
+    <li>LastName->[elven][Place]</li>
+    <li>LastName->[Suffix][Place]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [MaleName] [LastName] [end] [elven] [Syl] [Suffix] [Place] -->
+  <NamerPersonElvenMale.rulePack.rulesStrings>
+    <li>name(p=2)-&gt;[MaleName] [LastName]</li>
+    <li>name-&gt;[MaleName][End] [LastName]</li>
+    <li>name-&gt;[elvenC][End] [LastName]</li>
+    <li>elvenC-&gt;[SylC][Syl]</li>
+    <li>elvenC-&gt;[SylC]</li>
+    <li>LastName-&gt;[elvenC][End]</li>
+    <li>LastName-&gt;[elvenC][Suffix]</li>
+    <li>LastName-&gt;[elvenC][Place]</li>
+    <li>LastName-&gt;[SuffixC][Place]</li>
+    <li>SylC-&gt;Lothr</li>
+    <li>SylC-&gt;Atra</li>
+    <li>SylC-&gt;Elis</li>
+    <li>SylC-&gt;Phra</li>
+    <li>SylC-&gt;Nere</li>
+    <li>SylC-&gt;Wyna</li>
+    <li>SylC-&gt;Kail</li>
+    <li>SylC-&gt;Kelv</li>
+    <li>SylC-&gt;Gil</li>
+    <li>SylC-&gt;Nae</li>
+    <li>SylC-&gt;Tara</li>
+    <li>SylC-&gt;Yin</li>
+    <li>SylC-&gt;Yel</li>
+    <li>SylC-&gt;Kris</li>
+    <li>SylC-&gt;Mag</li>
+    <li>SylC-&gt;Wysa</li>
+    <li>SylC-&gt;Cait</li>
+    <li>SylC-&gt;Ithr</li>
+    <li>SylC-&gt;Haem</li>
+    <li>SylC-&gt;Elve</li>
+    <li>SuffixC-&gt;Lyrique</li>
+    <li>SuffixC-&gt;Climat</li>
+    <li>SuffixC-&gt;Bulbe</li>
+    <li>SuffixC-&gt;Style</li>
+    <li>SuffixC-&gt;Lustre</li>
+    <li>SuffixC-&gt;Bois</li>
+    <li>SuffixC-&gt;Racine</li>
+    <li>SuffixC-&gt;Brindille</li>
+    <li>SuffixC-&gt;Sève</li>
+    <li>SuffixC-&gt;Encens</li>
+    <li>SuffixC-&gt;Hiver</li>
+    <li>SuffixC-&gt;Automne</li>
+    <li>SuffixC-&gt;Été</li>
+    <li>SuffixC-&gt;Printemps</li>
+    <li>SuffixC-&gt;Floraison</li>
+    <li>SuffixC-&gt;Coquille</li>
+    <li>SuffixC-&gt;Chute</li>
+    <li>SuffixC-&gt;Étreinte</li>
+    <li>SuffixC-&gt;Tulipe</li>
+    <li>SuffixC-&gt;Graine</li>
+    <li>SuffixC-&gt;Pousse</li>
+    <li>SuffixC-&gt;Poète</li>
+    <li>SuffixC-&gt;Poétique</li>
+    <li>SuffixC-&gt;Noyer</li>
+    <li>SuffixC-&gt;Orme</li>
+    <li>SuffixC-&gt;Chêne</li>
+    <li>SuffixC-&gt;Frêne</li>
+    <li>SuffixC-&gt;Sapin</li>
+    <li>SuffixC-&gt;Épicéa</li>
+    <li>SuffixC-&gt;Laurier</li>
+    <li>SuffixC-&gt;Banian</li>
+    <li>SuffixC-&gt;Ginkgo</li>
+    <li>SuffixC-&gt;Saule</li>
+    <li>SuffixC-&gt;Pleureur</li>
+    <li>SuffixC-&gt;Séquoia</li>
+    <li>SuffixC-&gt;Bouleau</li>
+    <li>SuffixC-&gt;Magnolia</li>
+    <li>SuffixC-&gt;Pin</li>
+    <li>SuffixC-&gt;Hêtre</li>
+    <li>SuffixC-&gt;Érable</li>
+    <li>SuffixC-&gt;Girofle</li>
+    <li>SuffixC-&gt;Épice</li>
+    <li>SuffixC-&gt;Cœur</li>
+    <li>SuffixC-&gt;Âtre</li>
+    <li>SuffixC-&gt;Jade</li>
+    <li>SuffixC-&gt;Flore</li>
+    <li>SuffixC-&gt;Faune</li>
+    <li>SuffixC-&gt;Sortilège</li>
+    <li>SuffixC-&gt;Malice</li>
+    <li>SuffixC-&gt;Guigne</li>
+    <li>SuffixC-&gt;Brûlure</li>
+    <li>SuffixC-&gt;Breuvage</li>
+    <li>SuffixC-&gt;Moule</li>
+    <li>SuffixC-&gt;Coupe</li>
+    <li>SuffixC-&gt;Prix</li>
+    <li>SuffixC-&gt;Portée</li>
+    <li>SuffixC-&gt;Tir</li>
+    <li>SuffixC-&gt;Parole</li>
+    <li>SuffixC-&gt;Cachette</li>
+    <li>SuffixC-&gt;Balancement</li>
+    <li>SuffixC-&gt;Sommeil</li>
+    <li>SuffixC-&gt;Prêt</li>
+    <li>SuffixC-&gt;Bâtisse</li>
+    <li>SuffixC-&gt;Voie</li>
+    <li>SuffixC-&gt;Croissance</li>
+    <li>SuffixC-&gt;Écoute</li>
+    <li>SuffixC-&gt;Givre</li>
+    <li>SuffixC-&gt;Repos</li>
+    <li>SuffixC-&gt;Perte</li>
+    <li>SuffixC-&gt;Évangile</li>
+    <li>SuffixC-&gt;Quête</li>
+    <li>SuffixC-&gt;Serrure</li>
+    <li>SuffixC-&gt;Abandon</li>
+    <li>SuffixC-&gt;Tenue</li>
+    <li>SuffixC-&gt;Lecture</li>
+    <li>SuffixC-&gt;Course</li>
+    <li>SuffixC-&gt;Pensée</li>
+    <li>SuffixC-&gt;Dires</li>
+    <li>SuffixC-&gt;Usure</li>
+    <li>SuffixC-&gt;Suspens</li>
+    <li>SuffixC-&gt;Venue</li>
+    <li>SuffixC-&gt;Fouille</li>
+    <li>SuffixC-&gt;Dessin</li>
+    <li>SuffixC-&gt;Déchirure</li>
+    <li>SuffixC-&gt;Toucher</li>
+    <li>SuffixC-&gt;Combat</li>
+    <li>SuffixC-&gt;Trouvaille</li>
+    <li>SuffixC-&gt;Don</li>
+    <li>SuffixC-&gt;Avoir</li>
+    <li>SuffixC-&gt;Gardien</li>
+    <li>SuffixC-&gt;Clou</li>
+    <li>SuffixC-&gt;Feu</li>
+    <li>SuffixC-&gt;Pureté</li>
+    <li>SuffixC-&gt;Purge</li>
+    <li>SuffixC-&gt;Guide</li>
+    <li>SuffixC-&gt;Offrande</li>
+    <li>SuffixC-&gt;Mensonge</li>
+    <li>SuffixC-&gt;Faiseur</li>
+    <li>SuffixC-&gt;Essor</li>
+    <li>SuffixC-&gt;Dire</li>
+    <li>SuffixC-&gt;Vue</li>
+    <li>SuffixC-&gt;Vente</li>
+    <li>SuffixC-&gt;Discours</li>
+    <li>SuffixC-&gt;Langue</li>
+    <li>SuffixC-&gt;Naufrage</li>
+    <li>SuffixC-&gt;Délaissé</li>
+    <li>SuffixC-&gt;Prise</li>
+    <li>SuffixC-&gt;Carillon</li>
+    <li>SuffixC-&gt;Conduite</li>
+    <li>SuffixC-&gt;Amour</li>
+    <li>SuffixC-&gt;Trépas</li>
+    <li>SuffixC-&gt;Ouverture</li>
+    <li>SuffixC-&gt;Chasse</li>
+    <li>SuffixC-&gt;Remède</li>
+    <li>SuffixC-&gt;Hantise</li>
+    <li>SuffixC-&gt;Désir</li>
+    <li>SuffixC-&gt;Tournant</li>
+    <li>SuffixC-&gt;Lenteur</li>
+    <li>SuffixC-&gt;Passage</li>
+    <li>SuffixC-&gt;Fin</li>
+    <li>SuffixC-&gt;Départ</li>
+    <li>SuffixC-&gt;Cri</li>
+    <li>SuffixC-&gt;Battement</li>
+    <li>SuffixC-&gt;Saut</li>
+    <li>SuffixC-&gt;Mort</li>
+    <li>SuffixC-&gt;Force</li>
+    <li>SuffixC-&gt;Paysage</li>
+    <li>SuffixC-&gt;Brisure</li>
+    <li>SuffixC-&gt;Plein</li>
+    <li>SuffixC-&gt;Roulis</li>
+    <li>SuffixC-&gt;Boucle</li>
+    <li>SuffixC-&gt;Envoi</li>
+    <li>SuffixC-&gt;Meurtre</li>
+    <li>SuffixC-&gt;Champ</li>
+    <li>SuffixC-&gt;Mine</li>
+    <li>SuffixC-&gt;Esprit</li>
+    <li>SuffixC-&gt;Maître</li>
+    <li>SuffixC-&gt;Croix</li>
+    <li>SuffixC-&gt;Vent</li>
+    <li>SuffixC-&gt;Tonique</li>
+    <li>SuffixC-&gt;Choc</li>
+    <li>SuffixC-&gt;Séisme</li>
+    <li>SuffixC-&gt;Marque</li>
+    <li>SuffixC-&gt;Forge</li>
+    <li>SuffixC-&gt;Charge</li>
+    <li>SuffixC-&gt;Moisson</li>
+    <li>SuffixC-&gt;Victoire</li>
+    <li>SuffixC-&gt;Sanglot</li>
+    <li>SuffixC-&gt;Lot</li>
+    <li>SuffixC-&gt;Lien</li>
+    <li>SuffixC-&gt;Mal</li>
+    <li>SuffixC-&gt;Joie</li>
+    <li>SuffixC-&gt;Larme</li>
+    <li>SuffixC-&gt;Tranche</li>
+    <li>SuffixC-&gt;Entaille</li>
+    <li>SuffixC-&gt;Tape</li>
+    <li>SuffixC-&gt;Corde</li>
+    <li>SuffixC-&gt;Saignée</li>
+    <li>SuffixC-&gt;Sang</li>
+    <li>SuffixC-&gt;Porte</li>
+    <li>SuffixC-&gt;Zéro</li>
+    <li>SuffixC-&gt;Secte</li>
+    <li>SuffixC-&gt;Portail</li>
+    <li>SuffixC-&gt;Dégât</li>
+    <li>SuffixC-&gt;Flamme</li>
+    <li>SuffixC-&gt;Coureur</li>
+    <li>SuffixC-&gt;Lignée</li>
+  </NamerPersonElvenMale.rulePack.rulesStrings>
+
+  <!-- EN: Names/Name_SylElve -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenMale.rulePack.rulesRaw.0.path>Names/Name_SylElve</NamerPersonElvenMale.rulePack.rulesRaw.0.path>
+
+  <!-- EN: Names/Name_SylElveEnd -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenMale.rulePack.rulesRaw.1.path>Names/Name_SylElveEnd</NamerPersonElvenMale.rulePack.rulesRaw.1.path>
+
+  <!-- EN: Names/Name_ElveMale -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenMale.rulePack.rulesRaw.2.path>Names/Name_ElveMale</NamerPersonElvenMale.rulePack.rulesRaw.2.path>
+
+  <!-- EN: Names/Name_ElveSuffix -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenMale.rulePack.rulesRaw.3.path>Names/Name_ElveSuffix</NamerPersonElvenMale.rulePack.rulesRaw.3.path>
+
+  <!-- EN: Titles/PlacesElven -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenMale.rulePack.rulesRaw.4.path>Titles/PlacesElven</NamerPersonElvenMale.rulePack.rulesRaw.4.path>
+
+  <!-- EN: 
+    <li>name(p=2)->[FemaleName] [LastName]</li>
+    <li>name->[FemaleName][end] [LastName]</li>
+    <li>name->[elven][end] [LastName]</li>
+    <li>elven->[Syl][Syl]</li>
+    <li>elven->[Syl]</li>
+    <li>LastName->[elven][end]</li>
+    <li>LastName->[elven][Suffix]</li>
+    <li>LastName->[elven][Place]</li>
+    <li>LastName->[Suffix][Place]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FemaleName] [LastName] [end] [elven] [Syl] [Suffix] [Place] -->
+  <NamerPersonElvenFemale.rulePack.rulesStrings>
+    <li>name(p=2)-&gt;[FemaleName] [LastName]</li>
+    <li>name-&gt;[FemaleName][End] [LastName]</li>
+    <li>name-&gt;[elvenC][End] [LastName]</li>
+    <li>elvenC-&gt;[SylC][Syl]</li>
+    <li>elvenC-&gt;[SylC]</li>
+    <li>LastName-&gt;[elvenC][End]</li>
+    <li>LastName-&gt;[elvenC][Suffix]</li>
+    <li>LastName-&gt;[elvenC][Place]</li>
+    <li>LastName-&gt;[SuffixC][Place]</li>
+    <li>SylC-&gt;Lothr</li>
+    <li>SylC-&gt;Atra</li>
+    <li>SylC-&gt;Elis</li>
+    <li>SylC-&gt;Phra</li>
+    <li>SylC-&gt;Nere</li>
+    <li>SylC-&gt;Wyna</li>
+    <li>SylC-&gt;Kail</li>
+    <li>SylC-&gt;Kelv</li>
+    <li>SylC-&gt;Gil</li>
+    <li>SylC-&gt;Nae</li>
+    <li>SylC-&gt;Tara</li>
+    <li>SylC-&gt;Yin</li>
+    <li>SylC-&gt;Yel</li>
+    <li>SylC-&gt;Kris</li>
+    <li>SylC-&gt;Mag</li>
+    <li>SylC-&gt;Wysa</li>
+    <li>SylC-&gt;Cait</li>
+    <li>SylC-&gt;Ithr</li>
+    <li>SylC-&gt;Haem</li>
+    <li>SylC-&gt;Elve</li>
+    <li>SuffixC-&gt;Lyrique</li>
+    <li>SuffixC-&gt;Climat</li>
+    <li>SuffixC-&gt;Bulbe</li>
+    <li>SuffixC-&gt;Style</li>
+    <li>SuffixC-&gt;Lustre</li>
+    <li>SuffixC-&gt;Bois</li>
+    <li>SuffixC-&gt;Racine</li>
+    <li>SuffixC-&gt;Brindille</li>
+    <li>SuffixC-&gt;Sève</li>
+    <li>SuffixC-&gt;Encens</li>
+    <li>SuffixC-&gt;Hiver</li>
+    <li>SuffixC-&gt;Automne</li>
+    <li>SuffixC-&gt;Été</li>
+    <li>SuffixC-&gt;Printemps</li>
+    <li>SuffixC-&gt;Floraison</li>
+    <li>SuffixC-&gt;Coquille</li>
+    <li>SuffixC-&gt;Chute</li>
+    <li>SuffixC-&gt;Étreinte</li>
+    <li>SuffixC-&gt;Tulipe</li>
+    <li>SuffixC-&gt;Graine</li>
+    <li>SuffixC-&gt;Pousse</li>
+    <li>SuffixC-&gt;Poète</li>
+    <li>SuffixC-&gt;Poétique</li>
+    <li>SuffixC-&gt;Noyer</li>
+    <li>SuffixC-&gt;Orme</li>
+    <li>SuffixC-&gt;Chêne</li>
+    <li>SuffixC-&gt;Frêne</li>
+    <li>SuffixC-&gt;Sapin</li>
+    <li>SuffixC-&gt;Épicéa</li>
+    <li>SuffixC-&gt;Laurier</li>
+    <li>SuffixC-&gt;Banian</li>
+    <li>SuffixC-&gt;Ginkgo</li>
+    <li>SuffixC-&gt;Saule</li>
+    <li>SuffixC-&gt;Pleureur</li>
+    <li>SuffixC-&gt;Séquoia</li>
+    <li>SuffixC-&gt;Bouleau</li>
+    <li>SuffixC-&gt;Magnolia</li>
+    <li>SuffixC-&gt;Pin</li>
+    <li>SuffixC-&gt;Hêtre</li>
+    <li>SuffixC-&gt;Érable</li>
+    <li>SuffixC-&gt;Girofle</li>
+    <li>SuffixC-&gt;Épice</li>
+    <li>SuffixC-&gt;Cœur</li>
+    <li>SuffixC-&gt;Âtre</li>
+    <li>SuffixC-&gt;Jade</li>
+    <li>SuffixC-&gt;Flore</li>
+    <li>SuffixC-&gt;Faune</li>
+    <li>SuffixC-&gt;Sortilège</li>
+    <li>SuffixC-&gt;Malice</li>
+    <li>SuffixC-&gt;Guigne</li>
+    <li>SuffixC-&gt;Brûlure</li>
+    <li>SuffixC-&gt;Breuvage</li>
+    <li>SuffixC-&gt;Moule</li>
+    <li>SuffixC-&gt;Coupe</li>
+    <li>SuffixC-&gt;Prix</li>
+    <li>SuffixC-&gt;Portée</li>
+    <li>SuffixC-&gt;Tir</li>
+    <li>SuffixC-&gt;Parole</li>
+    <li>SuffixC-&gt;Cachette</li>
+    <li>SuffixC-&gt;Balancement</li>
+    <li>SuffixC-&gt;Sommeil</li>
+    <li>SuffixC-&gt;Prêt</li>
+    <li>SuffixC-&gt;Bâtisse</li>
+    <li>SuffixC-&gt;Voie</li>
+    <li>SuffixC-&gt;Croissance</li>
+    <li>SuffixC-&gt;Écoute</li>
+    <li>SuffixC-&gt;Givre</li>
+    <li>SuffixC-&gt;Repos</li>
+    <li>SuffixC-&gt;Perte</li>
+    <li>SuffixC-&gt;Évangile</li>
+    <li>SuffixC-&gt;Quête</li>
+    <li>SuffixC-&gt;Serrure</li>
+    <li>SuffixC-&gt;Abandon</li>
+    <li>SuffixC-&gt;Tenue</li>
+    <li>SuffixC-&gt;Lecture</li>
+    <li>SuffixC-&gt;Course</li>
+    <li>SuffixC-&gt;Pensée</li>
+    <li>SuffixC-&gt;Dires</li>
+    <li>SuffixC-&gt;Usure</li>
+    <li>SuffixC-&gt;Suspens</li>
+    <li>SuffixC-&gt;Venue</li>
+    <li>SuffixC-&gt;Fouille</li>
+    <li>SuffixC-&gt;Dessin</li>
+    <li>SuffixC-&gt;Déchirure</li>
+    <li>SuffixC-&gt;Toucher</li>
+    <li>SuffixC-&gt;Combat</li>
+    <li>SuffixC-&gt;Trouvaille</li>
+    <li>SuffixC-&gt;Don</li>
+    <li>SuffixC-&gt;Avoir</li>
+    <li>SuffixC-&gt;Gardien</li>
+    <li>SuffixC-&gt;Clou</li>
+    <li>SuffixC-&gt;Feu</li>
+    <li>SuffixC-&gt;Pureté</li>
+    <li>SuffixC-&gt;Purge</li>
+    <li>SuffixC-&gt;Guide</li>
+    <li>SuffixC-&gt;Offrande</li>
+    <li>SuffixC-&gt;Mensonge</li>
+    <li>SuffixC-&gt;Faiseur</li>
+    <li>SuffixC-&gt;Essor</li>
+    <li>SuffixC-&gt;Dire</li>
+    <li>SuffixC-&gt;Vue</li>
+    <li>SuffixC-&gt;Vente</li>
+    <li>SuffixC-&gt;Discours</li>
+    <li>SuffixC-&gt;Langue</li>
+    <li>SuffixC-&gt;Naufrage</li>
+    <li>SuffixC-&gt;Délaissé</li>
+    <li>SuffixC-&gt;Prise</li>
+    <li>SuffixC-&gt;Carillon</li>
+    <li>SuffixC-&gt;Conduite</li>
+    <li>SuffixC-&gt;Amour</li>
+    <li>SuffixC-&gt;Trépas</li>
+    <li>SuffixC-&gt;Ouverture</li>
+    <li>SuffixC-&gt;Chasse</li>
+    <li>SuffixC-&gt;Remède</li>
+    <li>SuffixC-&gt;Hantise</li>
+    <li>SuffixC-&gt;Désir</li>
+    <li>SuffixC-&gt;Tournant</li>
+    <li>SuffixC-&gt;Lenteur</li>
+    <li>SuffixC-&gt;Passage</li>
+    <li>SuffixC-&gt;Fin</li>
+    <li>SuffixC-&gt;Départ</li>
+    <li>SuffixC-&gt;Cri</li>
+    <li>SuffixC-&gt;Battement</li>
+    <li>SuffixC-&gt;Saut</li>
+    <li>SuffixC-&gt;Mort</li>
+    <li>SuffixC-&gt;Force</li>
+    <li>SuffixC-&gt;Paysage</li>
+    <li>SuffixC-&gt;Brisure</li>
+    <li>SuffixC-&gt;Plein</li>
+    <li>SuffixC-&gt;Roulis</li>
+    <li>SuffixC-&gt;Boucle</li>
+    <li>SuffixC-&gt;Envoi</li>
+    <li>SuffixC-&gt;Meurtre</li>
+    <li>SuffixC-&gt;Champ</li>
+    <li>SuffixC-&gt;Mine</li>
+    <li>SuffixC-&gt;Esprit</li>
+    <li>SuffixC-&gt;Maître</li>
+    <li>SuffixC-&gt;Croix</li>
+    <li>SuffixC-&gt;Vent</li>
+    <li>SuffixC-&gt;Tonique</li>
+    <li>SuffixC-&gt;Choc</li>
+    <li>SuffixC-&gt;Séisme</li>
+    <li>SuffixC-&gt;Marque</li>
+    <li>SuffixC-&gt;Forge</li>
+    <li>SuffixC-&gt;Charge</li>
+    <li>SuffixC-&gt;Moisson</li>
+    <li>SuffixC-&gt;Victoire</li>
+    <li>SuffixC-&gt;Sanglot</li>
+    <li>SuffixC-&gt;Lot</li>
+    <li>SuffixC-&gt;Lien</li>
+    <li>SuffixC-&gt;Mal</li>
+    <li>SuffixC-&gt;Joie</li>
+    <li>SuffixC-&gt;Larme</li>
+    <li>SuffixC-&gt;Tranche</li>
+    <li>SuffixC-&gt;Entaille</li>
+    <li>SuffixC-&gt;Tape</li>
+    <li>SuffixC-&gt;Corde</li>
+    <li>SuffixC-&gt;Saignée</li>
+    <li>SuffixC-&gt;Sang</li>
+    <li>SuffixC-&gt;Porte</li>
+    <li>SuffixC-&gt;Zéro</li>
+    <li>SuffixC-&gt;Secte</li>
+    <li>SuffixC-&gt;Portail</li>
+    <li>SuffixC-&gt;Dégât</li>
+    <li>SuffixC-&gt;Flamme</li>
+    <li>SuffixC-&gt;Coureur</li>
+    <li>SuffixC-&gt;Lignée</li>
+  </NamerPersonElvenFemale.rulePack.rulesStrings>
+
+  <!-- EN: Names/Name_SylElve -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenFemale.rulePack.rulesRaw.0.path>Names/Name_SylElve</NamerPersonElvenFemale.rulePack.rulesRaw.0.path>
+
+  <!-- EN: Names/Name_SylElveEnd -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenFemale.rulePack.rulesRaw.1.path>Names/Name_SylElveEnd</NamerPersonElvenFemale.rulePack.rulesRaw.1.path>
+
+  <!-- EN: Names/Name_ElveFemale -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenFemale.rulePack.rulesRaw.2.path>Names/Name_ElveFemale</NamerPersonElvenFemale.rulePack.rulesRaw.2.path>
+
+  <!-- EN: Names/Name_ElveSuffix -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenFemale.rulePack.rulesRaw.3.path>Names/Name_ElveSuffix</NamerPersonElvenFemale.rulePack.rulesRaw.3.path>
+
+  <!-- EN: Titles/PlacesElven -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichier de mots (chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : la liste traduite va dans Strings/ au même chemin. À modifier seulement pour viser un autre fichier -->
+  <NamerPersonElvenFemale.rulePack.rulesRaw.4.path>Titles/PlacesElven</NamerPersonElvenFemale.rulePack.rulesRaw.4.path>
+
+</LanguageData>

@@ -40,6 +40,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Playwright : fenêtre de l'éditeur (onglets, boutons « Ajouter une stat », « Attribuer les titres »), noms longs des éléments de scénario dans l'éditeur du jeu (« condition de victoire : vendre des objets à une faction »), phrases du résumé « {0} ont {1} de chances… » (Autres, 28/12).
 - [ ] Mods de Det : noms générés, majuscules et élision : factions keshig (« Horde de … »), essaims (« Essaim d'… », élision faite par le jeu), clans nés-de-pierre (« Le clan de la Barbe »), noms de colons (« … Brisebière », « Zor 'Pince' … ») (lot B1, 28/12).
 - [ ] T's Samurai Faction : noms générés (« Shogunat Loup », « Vallée de Akira » → élision faite par le jeu ?, surnoms d'animaux), titres (« grand shogun », « daimyo céleste ») ; scénario « Ronins errants » ; narrateur « Mifune l'Infortuné » (lot B3, 29/12).
+- [ ] Rim-Gnoblins et Rim-Elves : noms générés de factions, colonies et personnages (majuscules au milieu, « les fosses où grouillent les… », « Le fief de… ») ; scénario « Un nouveau terrier » (lot C1, 29/12).
 
 ## 3. Menu Architecte et bâtiments
 
@@ -73,6 +74,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Spacer Pack 2 : blessure « arrachement » (skipwound, raccourci) (Équipement, 28/11).
 - [ ] Epochs - Golems : opérations sur un golem (« insérer un booster d'attaque », « désactiver et démonter ») (lot A, 27/12).
 - [ ] Glittertech, Battle Meds, Biological Warfare : opérations « installer une peau en or », commandes « S'injecter un vaccin (grippe) », « S'administrer une injection d'adrénaline » (lot B2, 29/12).
+- [ ] Nice Health Tab : libellés courts autour de la silhouette, fenêtre des chances de réussite (lot C1, 29/12).
 
 ## 6. Fiches d'information (objets, créatures, armes, véhicules)
 
@@ -116,6 +118,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Permits Reexamined : licences « appeler des médecins », « appeler un traumatologue » (Factions, 27/11).
 - [ ] VPE : noms des voies (empathe, chronopathe…), « portail » (skipdoor), golems (constructs), descriptions officielles de Royalty, Ideology et Anomaly reprises quand VPE les recopie (Psycasts, 28/11).
 - [ ] We Are United : menu « Proposer de rejoindre la colonie / les siens », bulles « Réussite / Échec\n{0} de chance » sur deux lignes ; Use Bedrolls : « Remballer le lit » (inclus le 09/12).
+- [ ] As above, So below II : boutons « Descendre l'escalier », message « {0} n'est pas relié » ; Nice Inventory Tab : libellés abrégés (« Vit. d'att. », « Isol. froid »), « pour épingler » (lot C1, 29/12).
 
 ## 8. Onglets Travail, Recherche, Animaux, Emploi du temps
 

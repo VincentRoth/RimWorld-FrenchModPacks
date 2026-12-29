@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Equipement</packageId>
   <name>Traductions françaises - Armes et équipement</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods d'armes, d'armures, de vêtements et d'équipement. Principaux mods : More Persona Traits, Simple sidearms, Spacer Arsenal, Wall Mounted Turrets Version 2, Jewelry…
+  <description>Traductions françaises de mods d'armes, d'armures, de vêtements et d'équipement. Principaux mods : More Persona Traits, Simple sidearms, Spacer Arsenal, More Hunter Drones, Wall Mounted Turrets Version 2…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -17,6 +17,7 @@ Mods couverts :
 * Impact Weaponry - Reloaded
 * Jewelry
 * MendAndRecycle
+* More Hunter Drones
 * More Persona Traits
 * More Reasonable Mortars
 * Non-Lethal Traps
@@ -24,6 +25,7 @@ Mods couverts :
 * Prisoner Jumpsuits
 * Proper Polearms
 * Pulse Weaponry
+* Reel's Turret Pipeline
 * Reloadable Rockets (Continued)
 * River's Tribal Mittens
 * River's Tribal Shoes
@@ -60,6 +62,7 @@ Mods couverts :
     <li>detvisor.impactweaponryreloaded</li>
     <li>kikohi.jewelry</li>
     <li>notfood.mendandrecycle</li>
+    <li>as1aw.morehunterdrones</li>
     <li>arquebus.morepersonatraits</li>
     <li>cn.morereasonablemortars</li>
     <li>siggi.nonlethaltraps</li>
@@ -67,6 +70,7 @@ Mods couverts :
     <li>ocarina.prisonerjumpsuits</li>
     <li>lovelydoveymating.withmysuccubuswife.uuuuu</li>
     <li>detvisor.pulseweaponry</li>
+    <li>reel.turretpipeline</li>
     <li>zal.rocketreloading</li>
     <li>river.tribal.mittens</li>
     <li>river.tribal.shoes</li>
@@ -93,10 +97,12 @@ Mods couverts :
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
     <li>det.weaponry.fr</li>
+    <li>joedox.as1aw.morehunterdrones.fr</li>
     <li>joedox.dismarzero.vgp.vgpgardenresources.fr</li>
     <li>joedox.kikohi.jewelry.fr</li>
     <li>joedox.lts.ps.fr</li>
     <li>joedox.petetimessix.simplesidearms.fr</li>
+    <li>joedox.reel.turretpipeline.fr</li>
     <li>joedox.spdskatr.projectrimfactory.fr</li>
     <li>joedox.vanillaexpanded.achievements.fr</li>
     <li>joedox.vanillaexpanded.gravship.fr</li>
