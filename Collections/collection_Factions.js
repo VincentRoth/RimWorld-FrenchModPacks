@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 68 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Factions, quêtes et commerce » (FrenchPack_Factions) : 70 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -66,6 +66,8 @@
   ["2046222331", "Trader ships"],
   ["3807620559", "Trader Ships - More Variety"],
   ["2876541977", "Trading Options"],
+  ["2559958496", "T\u0027s Samurai Faction"],
+  ["2589616172", "T\u0027s Storyteller Mifune Misfortune"],
   ["2571594852", "Uncompromising Tribal Faction"],
   ["3596895612", "Unwavering Persuasion"],
   ["3535955435", "Visit Settlements"],

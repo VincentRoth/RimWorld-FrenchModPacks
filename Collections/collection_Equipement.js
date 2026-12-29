@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 38 objets attendus, dont le pack de la famille, generes le 2026-12-29.
+// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 40 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -36,6 +36,8 @@
   ["2972704114", "Thrumbo Plushie"],
   ["3522976063", "Tinkering Bench and Biohacking Station"],
   ["2890481507", "T\u0027s Conversion Staff"],
+  ["2637257441", "T\u0027s Monster Hunter Armor"],
+  ["2879987799", "T\u0027s Wild Child Rags"],
   ["3273371966", "Vanilla Arsenal"],
   ["3246196440", "Vanilla Prestige Specialist Armours Reworked"],
   ["3551721422", "Volt Weaponry"],

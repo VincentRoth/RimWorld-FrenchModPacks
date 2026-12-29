@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 29 objets attendus, dont le pack de la famille, generes le 2026-12-29.
+// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 30 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -31,6 +31,7 @@
   ["2873284405", "Skilled Slaughtering"],
   ["3555971231", "Talias Brewery"],
   ["3550640375", "Talias Furnaces"],
+  ["2616646553", "T\u0027s Dango"],
   ["2801452324", "Vanilla Fix: Haul After Slaughter"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {

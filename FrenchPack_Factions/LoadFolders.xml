@@ -123,6 +123,8 @@
     <li IfModActive="astryl.tradershipsmorevariety">1.7/T/1d35b3</li>
     <!-- joseasoler.tradingoptions -->
     <li IfModActive="joseasoler.tradingoptions">1.7/T/68693f</li>
+    <!-- trickity.samurai.faction -->
+    <li IfModActive="trickity.samurai.faction">1.7/T/93f458</li>
     <!-- fuu.uncompromisingtribalfaction -->
     <li IfModActive="fuu.uncompromisingtribalfaction">1.7/T/c39ad5</li>
     <!-- kongkim.unwaveringpersuasion -->
@@ -137,12 +139,22 @@
     <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="smxrez.permitsreexamined" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/05ba7e</li>
     <!-- orion.gastronomy sans adamas.storefront -->
     <li IfModActive="orion.gastronomy" IfModNotActive="adamas.storefront">1.7/T/0726bb</li>
+    <!-- trickity.samurai.faction sans cruesoe.progressionlessattire + ferny.progressionattire -->
+    <li IfModActive="trickity.samurai.faction" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/2515f1</li>
+    <!-- commun trickity.samurai.faction + trickity.samurai.faction.styles -->
+    <li IfModActive="trickity.samurai.faction,trickity.samurai.faction.styles">1.7/T/2aa6be</li>
+    <!-- trickity.samurai.faction avec ferny.progressionattire -->
+    <li IfModActive="trickity.samurai.faction" IfModActiveAll="ferny.progressionattire">1.7/T/38dbdc</li>
     <!-- adamas.vendingmachines avec cruesoe.progressionlesshospitality -->
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/408fd8</li>
     <!-- orion.hospitality sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="orion.hospitality" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/40daf6</li>
+    <!-- trickity.samurai.faction sans kirby.morereligiousorigins + trickity.samurai.faction.morereligiousoriginspatch -->
+    <li IfModActive="trickity.samurai.faction" IfModNotActive="kirby.morereligiousorigins,trickity.samurai.faction.morereligiousoriginspatch">1.7/T/47c761</li>
     <!-- akaired.rimworldcourier sans mrk.researchcommission -->
     <li IfModActive="akaired.rimworldcourier" IfModNotActive="mrk.researchcommission">1.7/T/500209</li>
+    <!-- commun trickity.samurai.faction + trickity.storyteller.mifune -->
+    <li IfModActive="trickity.samurai.faction,trickity.storyteller.mifune">1.7/T/54bee1</li>
     <!-- commun adamas.storefront + orion.gastronomy -->
     <li IfModActive="adamas.storefront,orion.gastronomy">1.7/T/6064b4</li>
     <!-- adamas.hospital sans ferny.betterarchitect -->
@@ -165,8 +177,12 @@
     <li IfModActive="adamas.hospital" IfModActiveAll="ferny.betterarchitect">1.7/T/abafc9</li>
     <!-- adamas.vendingmachines sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="adamas.vendingmachines" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/c3727c</li>
+    <!-- commun trickity.dango + trickity.samurai.faction -->
+    <li IfModActive="trickity.dango,trickity.samurai.faction">1.7/T/d37b26</li>
     <!-- adamas.hospital sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="adamas.hospital" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/e5972d</li>
+    <!-- trickity.samurai.faction avec cruesoe.progressionlessattire -->
+    <li IfModActive="trickity.samurai.faction" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/e5f9a7</li>
     <!-- orion.cashregister avec ferny.progressionhospitality -->
     <li IfModActive="orion.cashregister" IfModActiveAll="ferny.progressionhospitality">1.7/T/e7c0fa</li>
     <!-- commun automatic.traderships + joeownage.automatic.airships -->

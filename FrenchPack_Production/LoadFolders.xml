@@ -69,6 +69,8 @@
     <li IfModActive="natsuki.manipulatorbeam" IfModActiveAll="ferny.progressionproduction">1.7/T/9cd5b9</li>
     <!-- natsuki.manipulatorbeam sans cruesoe.progressionlessproduction + ferny.progressionproduction -->
     <li IfModActive="natsuki.manipulatorbeam" IfModNotActive="cruesoe.progressionlessproduction,ferny.progressionproduction">1.7/T/cd689c</li>
+    <!-- commun trickity.dango + trickity.samurai.faction -->
+    <li IfModActive="trickity.dango,trickity.samurai.faction" IfModNotActive="dibolic.FrenchModsPack.Factions">1.7/T/d37b26</li>
     <!-- commun chrisb.craftablegravcoremechhips + chrisb.recipesoftherim -->
     <li IfModActive="chrisb.craftablegravcoremechhips,chrisb.recipesoftherim" IfModNotActive="dibolic.FrenchModsPack.Odyssey">1.7/T/db6ab1</li>
     <!-- commun puremj.mjrimmods.smartmeditation + puremj.mjrimmods.vanillafixhaulafterslaughter -->

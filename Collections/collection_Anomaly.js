@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Anomaly » (FrenchPack_Anomaly) : 32 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Anomaly » (FrenchPack_Anomaly) : 33 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -34,6 +34,7 @@
   ["3540964009", "Space Turbulence"],
   ["3753301421", "Targeted Summon Creep Joiner"],
   ["3473182232", "Thaumaphagy Ritual"],
+  ["3228158975", "T\u0027s Seal the Spirits : Tribal Anomaly"],
   ["3751240132", "Void Specialist"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {

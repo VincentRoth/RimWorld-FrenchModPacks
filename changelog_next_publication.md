@@ -3,6 +3,9 @@ Mise à jour de textes pour :
 - Alpha Bees
 
 # Anomaly
+Ajout de :
+- T's Seal the Spirits : Tribal Anomaly
+
 Mise à jour de textes pour :
 - Better Distress Call
 
@@ -42,8 +45,21 @@ Ajout de :
 - Phase Weaponry
 - Pulse Weaponry
 - Spacer Arsenal
+- T's Monster Hunter Armor
+- T's Wild Child Rags
 - Vanilla Arsenal
 - Volt Weaponry
+
+# Factions
+Ajout de :
+- T's Samurai Faction
+- T's Storyteller Mifune Misfortune
+
+# Idéologie
+Ajout de :
+- More Religious Origins
+- T's Samurai Faction Styles Standalone
+- T's Samurai Faction More Religious Origins Patch
 
 # Interface
 Mise à jour de textes pour :
@@ -78,7 +94,7 @@ Mise à jour de textes pour :
 - Epochs - Golems
 - Medieval Overhaul
 - Medieval Overhaul: House Ignivar
-- Medieval Overhaul: House Roxmont, en rapport à ProgressionLESS: Attire
+- Medieval Overhaul: House Roxmont
 - Medieval Overhaul: House Zahir
 
 # Odyssey
@@ -98,12 +114,14 @@ Mise à jour de textes pour :
 # Production
 Ajout de :
 - Manipulator Beam Emitter
+- T's Dango
 
 Mise à jour de textes pour :
 - Talias Brewery
 
 # Progression
 Mise à jour de textes pour :
+- Character Development
 - Generally More Research
 - Loading Screen Repository
 - Progression: Arsenal

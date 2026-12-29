@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 48 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Idéologie » (FrenchPack_Ideologie) : 51 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -33,6 +33,7 @@
   ["3844916996", "Mechanoid Hive Style"],
   ["3487031024", "Monastic Ideology Style"],
   ["3582971517", "More Altar Sizes"],
+  ["2620745910", "More Religious Origins"],
   ["2582489076", "More Ritual Rewards"],
   ["3411913071", "More Ritual Seats"],
   ["3680590908", "New Ritual Reward"],
@@ -45,6 +46,8 @@
   ["3262033797", "Ritual Size Attenuation"],
   ["2562859859", "Self Dyeing"],
   ["2880145066", "Style Change Anytime"],
+  ["2628228062", "T\u0027s Samurai Faction More Religious Origins Patch"],
+  ["2565159162", "T\u0027s Samurai Faction Styles Standalone"],
   ["3532662581", "Useful Relics"],
   ["3761384757", "Waymakers (Roads, Rails \u0026 Infrastructure Meme)"],
   ["3108763487", "Wololoo - Better Conversion and Recruitment"],

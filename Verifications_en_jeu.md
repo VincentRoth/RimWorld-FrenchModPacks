@@ -39,6 +39,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Xénotypes de Roo : scénarios (« Les Nomades minotaures », « La Tribu minotaure », « Les Bardes sabotés »…) ; noms générés de factions et de lieux minotaures et faes (« arène de le … » contracté) (lot A, 27/12).
 - [ ] Playwright : fenêtre de l'éditeur (onglets, boutons « Ajouter une stat », « Attribuer les titres »), noms longs des éléments de scénario dans l'éditeur du jeu (« condition de victoire : vendre des objets à une faction »), phrases du résumé « {0} ont {1} de chances… » (Autres, 28/12).
 - [ ] Mods de Det : noms générés, majuscules et élision : factions keshig (« Horde de … »), essaims (« Essaim d'… », élision faite par le jeu), clans nés-de-pierre (« Le clan de la Barbe »), noms de colons (« … Brisebière », « Zor 'Pince' … ») (lot B1, 28/12).
+- [ ] T's Samurai Faction : noms générés (« Shogunat Loup », « Vallée de Akira » → élision faite par le jeu ?, surnoms d'animaux), titres (« grand shogun », « daimyo céleste ») ; scénario « Ronins errants » ; narrateur « Mifune l'Infortuné » (lot B3, 29/12).
 
 ## 3. Menu Architecte et bâtiments
 
@@ -60,6 +61,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Epochs : tour de potier, âtre à suif, zone de golémancie (libellés des tâches et des recettes) ; Megafauna Bestiary : recettes à noms composés longs (« brasser une potion de foie de sanglier infernal ») (lot A, 27/12).
 - [ ] Stoneborn - Cuisine : recettes du four nain, de la marmite et du gril (« cuire de la farine en pains de roche »), description « Transforme… » (lot B1, 28/12).
 - [ ] Fabricateur avancé (Glittertech) : recettes « façonner … », cycles et énergie stockée requise ; Biological Warfare : réplicateur de virus, analyseur d'antigènes (lot B2, 29/12).
+- [ ] Foyer irori et chaudron d'extraction : recettes « cuisiner des dangos », « extraire de la bioferrite » (lot B3, 29/12).
 
 ## 5. Onglet Santé et opérations
 
@@ -132,6 +134,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] VVE : mèmes (récits au passé simple, `memeAdjective_Fem`), préceptes et pensées (« rage au volant », « aérophilie », « appel de la mer »), niveaux au masculin (Véhicules, 28/11).
 - [ ] Styles en minuscules (« astronomie », « nautien », « érotique ») ; style « Abri ancien » de VTE Variations ; tatouages en minuscules (Idéologie 28/11, ancient 07/12, Colons 27/11).
 - [ ] Onglet « rituels » de Do The Rituals Yourselves ; Waymakers : cérémonies « première pierre », « inauguration de la ligne » (nom du rituel entre guillemets) ; Breeding Ritual : lettres de fin de rituel (Idéologie, 28/11).
+- [ ] More Religious Origins : noms d'idéoligion (« Taoïsme … »), titres et divinités (« Norne du passé », « Dieu farceur »), rituel « cercle du brasier » (lot B3, 29/12).
 
 ## 10. Fiche du colon, humeur et relations
 

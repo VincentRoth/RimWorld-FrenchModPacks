@@ -57,6 +57,8 @@
     <li IfModActive="theroundhead.monasticideologystyle">1.7/T/a36d85</li>
     <!-- ezfi.altarsizes -->
     <li IfModActive="ezfi.altarsizes">1.7/T/b6b24b</li>
+    <!-- kirby.morereligiousorigins -->
+    <li IfModActive="kirby.morereligiousorigins">1.7/T/8737e6</li>
     <!-- sinnamon.moreritualrewards -->
     <li IfModActive="sinnamon.moreritualrewards">1.7/T/6555bf</li>
     <!-- toastyman.moreritualseats -->
@@ -81,6 +83,8 @@
     <li IfModActive="avilmask.selfdyeing">1.7/T/2fd471</li>
     <!-- dra.stylechangeanytime -->
     <li IfModActive="dra.stylechangeanytime">1.7/T/f911f2</li>
+    <!-- trickity.samurai.faction.morereligiousoriginspatch -->
+    <li IfModActive="trickity.samurai.faction.morereligiousoriginspatch">1.7/T/97b28e</li>
     <!-- thesepeople.usefulrelics -->
     <li IfModActive="thesepeople.usefulrelics">1.7/T/f5f1f5</li>
     <!-- mx.waymakers -->
@@ -93,11 +97,19 @@
     <li IfModActive="godsfathermixtape.worksitesexpanded">1.7/T/734bc6</li>
     <!-- sierraonline.zealot -->
     <li IfModActive="sierraonline.zealot">1.7/T/db0134</li>
+    <!-- kirby.morereligiousorigins sans trickity.samurai.faction.morereligiousoriginspatch -->
+    <li IfModActive="kirby.morereligiousorigins" IfModNotActive="trickity.samurai.faction.morereligiousoriginspatch">1.7/T/1a5843</li>
+    <!-- commun trickity.samurai.faction + trickity.samurai.faction.styles -->
+    <li IfModActive="trickity.samurai.faction,trickity.samurai.faction.styles" IfModNotActive="dibolic.FrenchModsPack.Factions">1.7/T/2aa6be</li>
     <!-- vanillaexpanded.ideo.dryads avec redmattis.dryads -->
     <li IfModActive="vanillaexpanded.ideo.dryads" IfModActiveAll="redmattis.dryads" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6e8303</li>
+    <!-- kirby.morereligiousorigins sans anthitei.athsstylenorse.style -->
+    <li IfModActive="kirby.morereligiousorigins" IfModNotActive="anthitei.athsstylenorse.style">1.7/T/925747</li>
     <!-- vanillaexpanded.vmemese avec onetimeyapper57.entitledspecialists -->
     <li IfModActive="vanillaexpanded.vmemese" IfModActiveAll="onetimeyapper57.entitledspecialists" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/c93aaa</li>
     <!-- vanillaexpanded.gravship avec onetimeyapper57.entitledspecialists -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="onetimeyapper57.entitledspecialists" IfModNotActive="dibolic.FrenchModsPack.Odyssey">1.7/T/d5f871</li>
+    <!-- trickity.samurai.faction.styles sans trickity.samurai.faction.morereligiousoriginspatch -->
+    <li IfModActive="trickity.samurai.faction.styles" IfModNotActive="trickity.samurai.faction.morereligiousoriginspatch">1.7/T/f5e8f2</li>
   </v1.7>
 </loadFolders>

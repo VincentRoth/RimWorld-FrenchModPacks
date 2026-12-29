@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Factions</packageId>
   <name>Traductions françaises - Factions, quêtes et commerce</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de factions, de quêtes, d'événements, de commerce, d'invités et de prison. Principaux mods : Eternal Pawns, Rimworld Courier, Hospitality (Continued), Research Commission, Better Traders Guild…
+  <description>Traductions françaises de mods de factions, de quêtes, d'événements, de commerce, d'invités et de prison. Principaux mods : Eternal Pawns, T's Samurai Faction, Rimworld Courier, Hospitality (Continued), Research Commission…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -70,6 +70,8 @@ Mods couverts :
 * Trader ships
 * Trader Ships - More Variety
 * Trading Options
+* T's Samurai Faction
+* T's Storyteller Mifune Misfortune
 * Uncompromising Tribal Faction
 * Unwavering Persuasion
 * Visit Settlements
@@ -141,6 +143,8 @@ Mods couverts :
     <li>automatic.traderships</li>
     <li>astryl.tradershipsmorevariety</li>
     <li>joseasoler.tradingoptions</li>
+    <li>trickity.samurai.faction</li>
+    <li>trickity.storyteller.mifune</li>
     <li>fuu.uncompromisingtribalfaction</li>
     <li>kongkim.unwaveringpersuasion</li>
     <li>ninagoblin.visitsettlements</li>
@@ -162,5 +166,6 @@ Mods couverts :
     <li>joedox.orion.hospitality.fr</li>
     <li>joedox.pb3n.simplewarrants.fr</li>
     <li>qux.traductions</li>
+    <li>samurai.faction.fr</li>
   </loadAfter>
 </ModMetaData>

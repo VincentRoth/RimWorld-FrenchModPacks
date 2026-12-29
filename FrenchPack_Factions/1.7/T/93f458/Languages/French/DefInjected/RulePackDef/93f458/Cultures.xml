@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>name->[syl][end]</li>
+    <li>syl->[SamuraiNames]</li>
+    <li>end->kami</li>
+    <li>end->rasu</li>
+    <li>end->jin</li>
+    <li>end->man</li>
+    <li>end->mi</li>
+    <li>end->koto</li>
+    <li>end->to</li>
+    <li>end->su</li>
+    <li>end->maru</li>
+    <li>end->tama</li>
+    <li>end->sai</li>
+    <li>end->san</li>
+    <li>end->pai</li>
+    <li>end->omi</li>
+    <li>end->kane</li>
+    <li>end->yomi</li>
+    <li>end->nagi</li>
+    <li>end->yume</li>
+    <li>end->no</li>
+    <li>end->moto</li>
+    <li>end->to</li>
+    <li>end->dai</li>
+    <li>end->chi</li>
+    <li>end->sui</li>
+    <li>end->mizu</li>
+    <li>end->ka</li>
+    <li>end->fu</li>
+    <li>end->ku</li>
+    <li>end->mon</li>
+    <li>end->den</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [syl] [end] [SamuraiNames] -->
+  <TSF_NamerDeitySamurai.rulePack.rulesStrings>
+    <li>name-&gt;[syl][end]</li>
+    <li>syl-&gt;[SamuraiNames]</li>
+    <li>end-&gt;kami</li>
+    <li>end-&gt;rasu</li>
+    <li>end-&gt;jin</li>
+    <li>end-&gt;man</li>
+    <li>end-&gt;mi</li>
+    <li>end-&gt;koto</li>
+    <li>end-&gt;to</li>
+    <li>end-&gt;su</li>
+    <li>end-&gt;maru</li>
+    <li>end-&gt;tama</li>
+    <li>end-&gt;sai</li>
+    <li>end-&gt;san</li>
+    <li>end-&gt;pai</li>
+    <li>end-&gt;omi</li>
+    <li>end-&gt;kane</li>
+    <li>end-&gt;yomi</li>
+    <li>end-&gt;nagi</li>
+    <li>end-&gt;yume</li>
+    <li>end-&gt;no</li>
+    <li>end-&gt;moto</li>
+    <li>end-&gt;to</li>
+    <li>end-&gt;dai</li>
+    <li>end-&gt;chi</li>
+    <li>end-&gt;sui</li>
+    <li>end-&gt;mizu</li>
+    <li>end-&gt;ka</li>
+    <li>end-&gt;fu</li>
+    <li>end-&gt;ku</li>
+    <li>end-&gt;mon</li>
+    <li>end-&gt;den</li>
+  </TSF_NamerDeitySamurai.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>cultureLeaderTitle->[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective->celestial</li>
+    <li>cultureLeaderAdjective->divine</li>
+    <li>cultureLeaderAdjective->great</li>
+    <li>cultureLeaderAdjective->high</li>
+    <li>cultureLeaderAdjective->chosen</li>
+    <li>cultureLeaderNoun->dono</li>
+    <li>cultureLeaderNoun->master</li>
+    <li>cultureLeaderNoun->shogun</li>
+    <li>cultureLeaderNoun->daimyo</li>
+    <li>cultureLeaderNoun->lord</li>
+    <li>cultureLeaderNoun->hokage</li>
+    <li>cultureLeaderNoun->leader</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [cultureLeaderAdjective] [cultureLeaderNoun] -->
+  <TSF_LeaderTitleMaker_Samurai.rulePack.rulesStrings>
+    <li>cultureLeaderTitle(p=3)-&gt;[cultureLeaderNoun] [cultureLeaderAdjective]</li>
+    <li>cultureLeaderTitle(p=2)-&gt;[cultureLeaderAdjectivePre] [cultureLeaderNoun]</li>
+    <li>cultureLeaderAdjective-&gt;céleste</li>
+    <li>cultureLeaderAdjective-&gt;divin</li>
+    <li>cultureLeaderAdjective-&gt;élu</li>
+    <li>cultureLeaderAdjectivePre-&gt;grand</li>
+    <li>cultureLeaderAdjectivePre-&gt;haut</li>
+    <li>cultureLeaderNoun-&gt;dono</li>
+    <li>cultureLeaderNoun-&gt;maître</li>
+    <li>cultureLeaderNoun-&gt;shogun</li>
+    <li>cultureLeaderNoun-&gt;daimyo</li>
+    <li>cultureLeaderNoun-&gt;seigneur</li>
+    <li>cultureLeaderNoun-&gt;hokage</li>
+    <li>cultureLeaderNoun-&gt;dirigeant</li>
+  </TSF_LeaderTitleMaker_Samurai.rulePack.rulesStrings>
+
+</LanguageData>
