@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: extracting neural stack from target. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <AC_ExtractStack.reportString>extrait la pile corticale de la cible.</AC_ExtractStack.reportString>
+
+  <!-- EN: releasing sleeve from gestator. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <AC_ReleaseSleeve.reportString>libère une enveloppe du gestator.</AC_ReleaseSleeve.reportString>
+
+  <!-- EN: starting gestation process. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <AC_StartGestationProcess.reportString>lance la gestation.</AC_StartGestationProcess.reportString>
+
+  <!-- EN: canceling gestation process. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <AC_CancelGestationProcess.reportString>annule la gestation.</AC_CancelGestationProcess.reportString>
+
+  <!-- EN: taking empty sleeve. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <AC_TakeEmptySleeve.reportString>prend une enveloppe vide.</AC_TakeEmptySleeve.reportString>
+
+  <!-- EN: hauling TargetA to gestator. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <AC_HaulCorpseToGestation.reportString>transporte TargetA au gestator.</AC_HaulCorpseToGestation.reportString>
+
+  <!-- EN: canceling body repurposing. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <AC_CancelRepurposingBody.reportString>annule la réutilisation du corps.</AC_CancelRepurposingBody.reportString>
+
+  <!-- EN: charging cuirassier belt. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <AC_ChargeCuirassierBelt.reportString>recharge une ceinture de cuirassier.</AC_ChargeCuirassierBelt.reportString>
+
+</LanguageData>

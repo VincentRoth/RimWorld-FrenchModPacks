@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ancient mechanitor complex -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_AncientComplex_Upgrades.label>ancien complexe de méchanitor</MU_AncientComplex_Upgrades.label>
+
+  <!-- EN: An ancient complex containing the corpse of a mechanitor. You can try to penetrate this dangerous structure to extract the mechanitor's mechlink for your own use. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <MU_AncientComplex_Upgrades.description>Un ancien complexe renfermant le cadavre d'un méchanitor. Vous pouvez tenter d'entrer dans cette structure dangereuse pour en extraire le mécalien du méchanitor et l'utiliser.</MU_AncientComplex_Upgrades.description>
+
+  <!-- EN: Investigate {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <MU_AncientComplex_Upgrades.approachOrderString>Enquêter sur {0}</MU_AncientComplex_Upgrades.approachOrderString>
+
+  <!-- EN: Investigating {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <MU_AncientComplex_Upgrades.approachingReportString>Enquête sur {0}.</MU_AncientComplex_Upgrades.approachingReportString>
+
+</LanguageData>

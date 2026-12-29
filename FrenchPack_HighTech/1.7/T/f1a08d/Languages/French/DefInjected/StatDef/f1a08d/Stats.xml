@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stack shredding efficiency -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 26) max=22 -->
+  <AC_StackShreddingEfficiency.label>efficacité du déchiquetage de piles</AC_StackShreddingEfficiency.label>
+
+  <!-- EN: The amount of materials yielded when this person shreds a neural stack for resources. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <AC_StackShreddingEfficiency.description>La quantité de matériaux obtenue quand cette personne déchiquette une pile corticale pour en tirer des ressources.</AC_StackShreddingEfficiency.description>
+
+</LanguageData>

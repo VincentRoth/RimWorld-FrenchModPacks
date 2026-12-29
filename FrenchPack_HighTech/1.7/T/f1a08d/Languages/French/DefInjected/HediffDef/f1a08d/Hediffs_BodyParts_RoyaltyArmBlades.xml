@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mono arm-blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_RogianArmBlade_Mono.label>bras-lame mono-moléculaire</AC_RogianArmBlade_Mono.label>
+
+  <!-- EN: a mono arm-blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_RogianArmBlade_Mono.labelNoun>un bras-lame mono-moléculaire</AC_RogianArmBlade_Mono.labelNoun>
+
+  <!-- EN: An installed crystal-metallic variation of an arm-blade, infused with mechanites that maintain a monomolecular cutting edge. It cuts through even thick armor with ease, and its light weight permits fast attacks. When retracted, neuromuscular synchronisation makes it appear and function like a normal arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_RogianArmBlade_Mono.description>Un bras-lame installé, en version cristallo-métallique imprégnée de mécanites qui entretiennent un tranchant monomoléculaire. Il transperce facilement les armures, même épaisses, et sa légèreté permet des attaques rapides. Une fois la lame rétractée, la synchronisation neuromusculaire donne au bras l'apparence et le fonctionnement d'un bras normal.</AC_RogianArmBlade_Mono.description>
+
+  <!-- EN: point -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <AC_RogianArmBlade_Mono.comps.HediffComp_MeleeWeapon.tools.point.label>pointe</AC_RogianArmBlade_Mono.comps.HediffComp_MeleeWeapon.tools.point.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <AC_RogianArmBlade_Mono.comps.HediffComp_MeleeWeapon.tools.edge.label>tranchant</AC_RogianArmBlade_Mono.comps.HediffComp_MeleeWeapon.tools.edge.label>
+
+  <!-- EN: plasma arm-blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_RogianArmBlade_Plasma.label>bras-lame plasmique</AC_RogianArmBlade_Plasma.label>
+
+  <!-- EN: a plasma arm-blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_RogianArmBlade_Plasma.labelNoun>un bras-lame plasmique</AC_RogianArmBlade_Plasma.labelNoun>
+
+  <!-- EN: An installed metal-cored variation of an arm-blade. Plasma is wrapped around the core, held in place by an energy field. Targets are sliced by the metal core and burned or ignited by the plasma sheath. When retracted, neuromuscular synchronisation makes it appear and function like a normal arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_RogianArmBlade_Plasma.description>Un bras-lame installé, en version à noyau métallique. Le plasma enveloppe le noyau, maintenu en place par un champ d'énergie. Le noyau de métal tranche la cible et la gaine de plasma la brûle ou l'enflamme. Une fois la lame rétractée, la synchronisation neuromusculaire donne au bras l'apparence et le fonctionnement d'un bras normal.</AC_RogianArmBlade_Plasma.description>
+
+  <!-- EN: point -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <AC_RogianArmBlade_Plasma.comps.HediffComp_MeleeWeapon.tools.point.label>pointe</AC_RogianArmBlade_Plasma.comps.HediffComp_MeleeWeapon.tools.point.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <AC_RogianArmBlade_Plasma.comps.HediffComp_MeleeWeapon.tools.edge.label>tranchant</AC_RogianArmBlade_Plasma.comps.HediffComp_MeleeWeapon.tools.edge.label>
+
+  <!-- EN: zeus arm-blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_RogianArmBlade_Zeus.label>bras-lame de Zeus</AC_RogianArmBlade_Zeus.label>
+
+  <!-- EN: a zeus arm-blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_RogianArmBlade_Zeus.labelNoun>un bras-lame de Zeus</AC_RogianArmBlade_Zeus.labelNoun>
+
+  <!-- EN: An installed variation of an arm-blade with an embedded EMP capacitor. Upon contact, it blasts the target with an EMP burst in addition to the physical damage. When retracted, neuromuscular synchronisation makes it appear and function like a normal arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_RogianArmBlade_Zeus.description>Un bras-lame installé, en version à condensateur IEM intégré. Au contact, il inflige à la cible une décharge IEM en plus des dégâts physiques. Une fois la lame rétractée, la synchronisation neuromusculaire donne au bras l'apparence et le fonctionnement d'un bras normal.</AC_RogianArmBlade_Zeus.description>
+
+  <!-- EN: point -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <AC_RogianArmBlade_Zeus.comps.HediffComp_MeleeWeapon.tools.point.label>pointe</AC_RogianArmBlade_Zeus.comps.HediffComp_MeleeWeapon.tools.point.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <AC_RogianArmBlade_Zeus.comps.HediffComp_MeleeWeapon.tools.edge.label>tranchant</AC_RogianArmBlade_Zeus.comps.HediffComp_MeleeWeapon.tools.edge.label>
+
+  <!-- EN: tox arm-blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_RogianArmBlade_Toxblade.label>bras-lame toxique</AC_RogianArmBlade_Toxblade.label>
+
+  <!-- EN: a tox arm-blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_RogianArmBlade_Toxblade.labelNoun>un bras-lame toxique</AC_RogianArmBlade_Toxblade.labelNoun>
+
+  <!-- EN: An installed variation of an arm-blade with an integrated acidifier fluid dispenser. Upon contact, it dispenses a small amount of acidifier and toxic vapours. The effect only lasts a few seconds and is inflicted roughly half of the time. When retracted, neuromuscular synchronisation makes it appear and function like a normal arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_RogianArmBlade_Toxblade.description>Un bras-lame installé, en version à distributeur de fluide acidifiant intégré. Au contact, il libère une petite quantité d'acidifiant et de vapeurs toxiques. L'effet ne dure que quelques secondes et se déclenche environ une fois sur deux. Une fois la lame rétractée, la synchronisation neuromusculaire donne au bras l'apparence et le fonctionnement d'un bras normal.</AC_RogianArmBlade_Toxblade.description>
+
+  <!-- EN: point -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <AC_RogianArmBlade_Toxblade.comps.HediffComp_MeleeWeapon.tools.point.label>pointe</AC_RogianArmBlade_Toxblade.comps.HediffComp_MeleeWeapon.tools.point.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <AC_RogianArmBlade_Toxblade.comps.HediffComp_MeleeWeapon.tools.edge.label>tranchant</AC_RogianArmBlade_Toxblade.comps.HediffComp_MeleeWeapon.tools.edge.label>
+
+</LanguageData>

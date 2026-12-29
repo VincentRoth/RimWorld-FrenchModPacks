@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ouroboros -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AC_Ouroboros.label>ouroboros</AC_Ouroboros.label>
+
+  <!-- EN: We are the beginning and the end, for we are beyond death. We shall live forever, from now on to the death of the universe. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AC_Ouroboros.description>Nous sommes le commencement et la fin, car nous sommes au-delà de la mort. Nous vivrons à jamais, d'aujourd'hui jusqu'à la mort de l'univers.</AC_Ouroboros.description>
+
+  <!-- EN: 
+    <li>memeAdjective->immortal</li>
+    <li>memeAdjective->endless</li>
+    <li>memeAdjective->ethernal</li>
+    <li>memeAdjective->unfading</li>
+    <li>memeAdjective->perpetual</li>
+    <li>memeAdjective->perdurable</li>
+    <li>memeLeaderNoun->constant</li>
+    <li>memeConcept->eternalism</li>
+    <li>memeConcept->immortality</li>
+    <li>memeConcept->deathlessness</li>
+    <li>memeConcept->enhancement</li>
+    <li>memeLeaderAdjective->undying</li>
+    <li>memeLeaderAdjective->everlasting</li>
+    <li>memeMoralist->installer</li>
+    <li>memeMoralist->preserver</li>
+    <li>memeMoralist->forerunner</li>
+    <li>memeMoralist->eternalist</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AC_Ouroboros.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;immortel</li>
+    <li>memeAdjective-&gt;infini</li>
+    <li>memeAdjective-&gt;éternel</li>
+    <li>memeAdjective-&gt;impérissable</li>
+    <li>memeAdjective-&gt;perpétuel</li>
+    <li>memeAdjective-&gt;pérenne</li>
+    <li>memeLeaderNoun-&gt;constant</li>
+    <li>memeConcept-&gt;éternalisme</li>
+    <li>memeConcept-&gt;immortalité</li>
+    <li>memeConcept-&gt;vie sans mort</li>
+    <li>memeConcept-&gt;amélioration</li>
+    <li>memeLeaderAdjective-&gt;immortel</li>
+    <li>memeLeaderAdjective-&gt;éternel</li>
+    <li>memeMoralist-&gt;installateur</li>
+    <li>memeMoralist-&gt;préservateur</li>
+    <li>memeMoralist-&gt;précurseur</li>
+    <li>memeMoralist-&gt;éternaliste</li>
+  </AC_Ouroboros.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>creation(tag=meme_Ouroboros)        ->[deity0_name] granted us the knowledge of how to cheat death, that we may live forever and explore the universe to our hearts content.</li>
+    <li>episode(uses=1,tag=meme_Ouroboros)  ->Human bio-engineers created sleeves of immense quality, which pleased [deity0_objective].</li>
+    <li>episode(uses=1,tag=meme_Ouroboros)  ->as [deity0_name] hoped, humanity abandoned the old structures of male and female.</li>
+    <li>lessonIntro(tag=meme_Ouroboros)         ->humanity's great future is one without death, where bodies are nothing more than vessels for our incredible intellect.</li>
+    <li>lesson(tag=meme_Ouroboros)              ->for death is nothing more than a hindrance on our road to biological perfection</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [deity0_name] [deity0_objective] -->
+  <AC_Ouroboros.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Ouroboros)        -&gt;[deity0_name] nous accorda le savoir qui permet de tromper la mort, afin que nous puissions vivre à jamais et explorer l'univers à notre guise.</li>
+    <li>episode(uses=1,tag=meme_Ouroboros)  -&gt;Des bio-ingénieurs humains créèrent des enveloppes d'une immense qualité, pour le plus grand plaisir de [deity0_name].</li>
+    <li>episode(uses=1,tag=meme_Ouroboros)  -&gt;Comme l'espérait [deity0_name], l'humanité abandonna les vieilles structures du masculin et du féminin.</li>
+    <li>lessonIntro(tag=meme_Ouroboros)         -&gt;Le grand avenir de l'humanité est un avenir sans mort, où les corps ne sont que les véhicules de notre incroyable intellect :</li>
+    <li>lesson(tag=meme_Ouroboros)              -&gt;car la mort n'est qu'une entrave sur le chemin de la perfection biologique</li>
+  </AC_Ouroboros.descriptionMaker.rules.rulesStrings>
+
+  <!-- EN: Technologism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.0.ideoName>Technologisme</AC_Ouroboros.symbolPacks.0.ideoName>
+
+  <!-- EN: technology -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.0.theme>technologie</AC_Ouroboros.symbolPacks.0.theme>
+
+  <!-- EN: technologistic -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.0.adjective>technologistique</AC_Ouroboros.symbolPacks.0.adjective>
+
+  <!-- EN: technologist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.0.member>technologiste</AC_Ouroboros.symbolPacks.0.member>
+
+  <!-- EN: Progressism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.1.ideoName>Progressisme</AC_Ouroboros.symbolPacks.1.ideoName>
+
+  <!-- EN: progress -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.1.theme>progrès</AC_Ouroboros.symbolPacks.1.theme>
+
+  <!-- EN: progressist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.1.adjective>progressiste</AC_Ouroboros.symbolPacks.1.adjective>
+
+  <!-- EN: progressor -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.1.member>progressiste</AC_Ouroboros.symbolPacks.1.member>
+
+  <!-- EN: Automatism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.2.ideoName>Automatisme</AC_Ouroboros.symbolPacks.2.ideoName>
+
+  <!-- EN: automata -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.2.theme>automates</AC_Ouroboros.symbolPacks.2.theme>
+
+  <!-- EN: automatist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.2.adjective>automatique</AC_Ouroboros.symbolPacks.2.adjective>
+
+  <!-- EN: automator -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.2.member>automatiste</AC_Ouroboros.symbolPacks.2.member>
+
+  <!-- EN: Augmentism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.3.ideoName>Augmentisme</AC_Ouroboros.symbolPacks.3.ideoName>
+
+  <!-- EN: augmentation -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.3.theme>augmentation</AC_Ouroboros.symbolPacks.3.theme>
+
+  <!-- EN: augmentist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.3.adjective>augmentiste</AC_Ouroboros.symbolPacks.3.adjective>
+
+  <!-- EN: augmentor -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_Ouroboros.symbolPacks.3.member>augmentateur</AC_Ouroboros.symbolPacks.3.member>
+
+</LanguageData>

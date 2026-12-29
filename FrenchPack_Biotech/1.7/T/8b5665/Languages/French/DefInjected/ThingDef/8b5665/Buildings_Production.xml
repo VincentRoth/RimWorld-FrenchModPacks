@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: basic upgrades assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MU_BasicUpgradesAssembler.label>assembleur d'améliorations basiques</MU_BasicUpgradesAssembler.label>
+
+  <!-- EN: A work station where low-tier mechanoid upgrades can be produced. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_BasicUpgradesAssembler.description>Un poste de travail où l'on produit des améliorations mécanoïdes de bas niveau.</MU_BasicUpgradesAssembler.description>
+
+  <!-- EN: advanced upgrades assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MU_AdvancedUpgradesAssembler.label>assembleur d'améliorations avancées</MU_AdvancedUpgradesAssembler.label>
+
+  <!-- EN: A work station where high-tier mechanoid upgrades can be produced.\n\nHigh-tier upgrades can greatly improve mechanoid characteristics, but require advanced materials. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AdvancedUpgradesAssembler.description>Un poste de travail où l'on produit des améliorations mécanoïdes de haut niveau.\n\nCelles-ci améliorent grandement les caractéristiques des mécanoïdes, mais demandent des matériaux avancés.</MU_AdvancedUpgradesAssembler.description>
+
+  <!-- EN: mech upgrader -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MU_MechUpgrader.label>caisson d'amélioration</MU_MechUpgrader.label>
+
+  <!-- EN: A special pod that can install and uninstall mechanoid upgrades. Requires mechanitor to begin process.\n\nUpgrades for installation should be in storages nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechUpgrader.description>Un caisson spécial qui installe et retire les améliorations mécanoïdes. Un méchanitor doit lancer le processus.\n\nLes améliorations à installer doivent se trouver dans des stockages à proximité.</MU_MechUpgrader.description>
+
+  <!-- EN: upgrades storage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MU_UpgradesStorage.label>stockage d'améliorations</MU_UpgradesStorage.label>
+
+  <!-- EN: This building can store upgrades and make them available for using, when placed near a mech upgrader.\n\nCan contain up to 6 upgrades. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UpgradesStorage.description>Ce bâtiment stocke des améliorations et les rend utilisables s'il est placé près d'un caisson d'amélioration.\n\nPeut contenir jusqu'à 6 améliorations.</MU_UpgradesStorage.description>
+
+  <!-- EN: large upgrades storage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MU_LargeUpgradesStorage.label>grand stockage d'améliorations</MU_LargeUpgradesStorage.label>
+
+  <!-- EN: This building can store upgrades and make them available for using, when placed near a mech upgrader.\n\nCan contain up to 18 upgrades. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_LargeUpgradesStorage.description>Ce bâtiment stocke des améliorations et les rend utilisables s'il est placé près d'un caisson d'amélioration.\n\nPeut contenir jusqu'à 18 améliorations.</MU_LargeUpgradesStorage.description>
+
+  <!-- EN: assembly centrifuge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_AssemblyCentrifuge.label>centrifugeuse d'assemblage</MU_AssemblyCentrifuge.label>
+
+  <!-- EN: Increases work speed when placed near an upgrades assembler. One assembler can use up to four centrifuges. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AssemblyCentrifuge.description>Augmente la vitesse de travail si elle est placée près d'un assembleur d'améliorations. Un assembleur peut utiliser jusqu'à quatre centrifugeuses.</MU_AssemblyCentrifuge.description>
+
+  <!-- EN: upgrades fabricator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_UpgradesFabricator.label>fabricateur d'améliorations</MU_UpgradesFabricator.label>
+
+  <!-- EN: A work station where low-tier mechanoid upgrades can be produced. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UpgradesFabricator.description>Un poste de travail où l'on produit des améliorations mécanoïdes de bas niveau.</MU_UpgradesFabricator.description>
+
+</LanguageData>

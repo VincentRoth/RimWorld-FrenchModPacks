@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: acid synthesizers -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <MU_AcidSynthesis.label>synthétiseurs d'acide</MU_AcidSynthesis.label>
+
+  <!-- EN: Create devices that can synthesize acid from twisted meat. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_AcidSynthesis.description>Créez des appareils capables de synthétiser de l'acide à partir de viande difforme.</MU_AcidSynthesis.description>
+
+  <!-- EN: 
+    <li>subject->acid synthesizers</li>
+    <li>subject_story->designed acid synthesizers</li>
+    <li>subject_gerund->crafting acid synthesizers</li>
+   -->
+  <MU_AcidSynthesis.generalRules.rulesStrings>
+    <li>subject-&gt;les synthétiseurs d'acide</li>
+    <li>subject_story-&gt;a conçu des synthétiseurs d'acide</li>
+    <li>subject_gerund-&gt;en fabriquant des synthétiseurs d'acide</li>
+  </MU_AcidSynthesis.generalRules.rulesStrings>
+
+</LanguageData>

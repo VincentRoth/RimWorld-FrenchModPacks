@@ -3,11 +3,12 @@
   <packageId>dibolic.FrenchModsPack.HighTech</packageId>
   <name>Traductions françaises - Haute technologie</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de grands mods de haute technologie : CeleTech Arsenal MKIII et ses extensions, Sunset Technology, Fray of the Fog, Ushankas Hacking Expansion. Principaux mods : CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, Fray of the Fog, Sunset Technology 3, Ushankas Glittertech Expansion…
+  <description>Traductions françaises de grands mods de haute technologie : CeleTech Arsenal MKIII et ses extensions, Sunset Technology, Fray of the Fog, Ushankas Hacking Expansion. Principaux mods : CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, Fray of the Fog, Sunset Technology 3, Altered Carbon 2: ReSleeved…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
+* Altered Carbon 2: ReSleeved
 * CeleTech Arsenal - Shuttle Extension
 * CeleTech Arsenal Expanded
 * CeleTech Arsenal MKIII
@@ -26,6 +27,7 @@ Mods couverts :
     <li>1.7</li>
   </supportedVersions>
   <loadAfter>
+    <li>hlx.ultratechalteredcarbon</li>
     <li>longrange.celetech.shuttleextension</li>
     <li>senselessfearful.celetech.arsenal.expanded</li>
     <li>tot.celetech.mkiii</li>
@@ -44,6 +46,7 @@ Mods couverts :
     <li>bobi.tradfr</li>
     <li>joedox.adaptive.storage.framework.fr</li>
     <li>joedox.fluffy.worktab.fr</li>
+    <li>joedox.hlx.ultratechalteredcarbon.fr</li>
     <li>joedox.notdvd.fraymod.fr</li>
     <li>qux.traductions</li>
   </loadAfter>

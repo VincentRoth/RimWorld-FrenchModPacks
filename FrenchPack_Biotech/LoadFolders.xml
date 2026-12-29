@@ -101,6 +101,12 @@
     <li IfModActive="lzzd.mechresonance.universalanalysis">1.7/T/c9159c</li>
     <!-- asunib.mechanoidcaravans -->
     <li IfModActive="asunib.mechanoidcaravans">1.7/T/9bd70f</li>
+    <!-- gogatio.mechanoidupgrades -->
+    <li IfModActive="gogatio.mechanoidupgrades">1.7/T/8b5665</li>
+    <!-- gogatio.mechanoidupgrades.anomaly -->
+    <li IfModActive="gogatio.mechanoidupgrades.anomaly">1.7/T/50cbff</li>
+    <!-- gogatio.mechanoidupgrades.archotech -->
+    <li IfModActive="gogatio.mechanoidupgrades.archotech">1.7/T/622a47</li>
     <!-- gondragon.mechanoidwaiter -->
     <li IfModActive="gondragon.mechanoidwaiter">1.7/T/ad9fbd</li>
     <!-- hyaukyuu.mechlinkreinforcement -->
@@ -163,6 +169,8 @@
     <li IfModActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2,mortis.apexmechanoids">1.7/T/36bab0</li>
     <!-- det.brawnum avec danzinagri.mmmm.rebalances.genetics -->
     <li IfModActive="det.brawnum" IfModActiveAll="danzinagri.mmmm.rebalances.genetics">1.7/T/48b937</li>
+    <!-- gogatio.mechanoidupgrades sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="gogatio.mechanoidupgrades" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">1.7/T/4cc653</li>
     <!-- vanillaracesexpanded.fungoid avec biomesteam.geneticsmushkin -->
     <li IfModActive="vanillaracesexpanded.fungoid" IfModActiveAll="biomesteam.geneticsmushkin" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/611da7</li>
     <!-- det.brawnum sans danzinagri.mmmm.rebalances.genetics -->
@@ -173,6 +181,10 @@
     <li IfModActive="resplice.xotr.core" IfModActiveAll="ferny.progressiongenetics">1.7/T/8d04cf</li>
     <!-- mortis.apexmechanoids avec cruesoe.progressionlessrobotics -->
     <li IfModActive="mortis.apexmechanoids" IfModActiveAll="cruesoe.progressionlessrobotics">1.7/T/a70cde</li>
+    <!-- gogatio.mechanoidupgrades avec ferny.progressionarsenal -->
+    <li IfModActive="gogatio.mechanoidupgrades" IfModActiveAll="ferny.progressionarsenal">1.7/T/a79117</li>
+    <!-- gogatio.mechanoidupgrades avec cruesoe.progressionlessarsenal -->
+    <li IfModActive="gogatio.mechanoidupgrades" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/a855df</li>
     <!-- commun biomesteam.biomescaverns + biomesteam.biomespollutedlands + biomesteam.geneticsmushkin -->
     <li IfModActive="biomesteam.biomescaverns,biomesteam.biomespollutedlands,biomesteam.geneticsmushkin" IfModNotActive="dibolic.FrenchModsPack.Biomes">1.7/T/b45161</li>
     <!-- resplice.xotr.core sans ferny.progressiongenetics -->

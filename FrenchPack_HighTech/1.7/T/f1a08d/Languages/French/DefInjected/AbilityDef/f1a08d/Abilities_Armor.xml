@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Dragoon jump -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <AC_DragoonJump.label>saut de dragoon</AC_DragoonJump.label>
+
+  <!-- EN: A variant of chrysalis armor with automatically recharging kinetic assistors and stability modules that allow the user to leap an impressive distance. Dragoon armor is less protective than standard chrysalis armor, but next-gen neuro-memetic assistors allow for improved mobility and easy flanking of hostile forces on the battlefield. \n\nIncludes a package of pain inhibitors to ensure the wearer can fulfil their objective until their dying breath. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <AC_DragoonJump.description>Une variante de l'armure chrysalide, dotée d'assistants cinétiques à recharge automatique et de modules de stabilité qui permettent de bondir à une distance impressionnante. L'armure de dragoon protège moins que l'armure chrysalide standard, mais ses assistants neuro-mémétiques de nouvelle génération améliorent la mobilité et permettent de contourner facilement les forces hostiles sur le champ de bataille.\n\nComprend un ensemble d'inhibiteurs de douleur, pour que le porteur puisse remplir son objectif jusqu'à son dernier souffle.</AC_DragoonJump.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_DragoonJump.verbProperties.label>saut</AC_DragoonJump.verbProperties.label>
+
+  <!-- EN: glide jump -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <AC_WingJumpAbility.label>saut plané</AC_WingJumpAbility.label>
+
+  <!-- EN: A single-person set of mechanical wings for short-ranged flight. With its artificial polymer muscles and guidance assistant, the jump wing allows anyone to leap distances at high speed, while staying completely silent. It recharges automatically after every use.\n\nSome ultratech worlds use them for emergency personnel to allow rapid deployment and rescue operations in difficult terrain. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <AC_WingJumpAbility.description>Un ensemble d'ailes mécaniques pour une personne, destiné au vol à courte distance. Grâce à ses muscles en polymère artificiel et à son assistant de guidage, l'aile de saut permet à n'importe qui de bondir au loin à grande vitesse, dans un silence total. Elle se recharge automatiquement après chaque usage.\n\nSur certains mondes ultratech, elle équipe les secouristes pour un déploiement rapide et des opérations de sauvetage en terrain difficile.</AC_WingJumpAbility.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_WingJumpAbility.verbProperties.label>saut</AC_WingJumpAbility.verbProperties.label>
+
+</LanguageData>

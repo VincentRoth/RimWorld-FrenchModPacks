@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: propulsion amplifier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_PropulsorAmplifier.label>amplificateur de propulsion</MU_PropulsorAmplifier.label>
+
+  <!-- EN: Amplifier for mechanoid propulsion engine. Increases speed and carried mass, but also consumes additional energy. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_PropulsorAmplifier.description>Un amplificateur pour le moteur de propulsion d'un mécanoïde. Augmente la vitesse et la masse transportée, mais consomme aussi plus d'énergie.</MU_PropulsorAmplifier.description>
+
+  <!-- EN: system merger -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MU_SystemMerger.label>fusionneur de systèmes</MU_SystemMerger.label>
+
+  <!-- EN: A special device that can be installed into mechanoid, allowing to connect and merge systems with another mechanoid, boosting its data processing and mobility, while reducing incoming damage by acting as backup for critical subsystems. Should the connection end prematurely by broadcaster's death, the receiver will suffer from severe system disruption. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_SystemMerger.description>Un appareil spécial à installer sur un mécanoïde, qui lui permet de se connecter à un autre mécanoïde et de fusionner leurs systèmes, ce qui augmente son traitement de données et sa mobilité et réduit les dégâts subis en servant de secours aux sous-systèmes critiques. Si la connexion prend fin prématurément à la mort de l'émetteur, le récepteur subit une grave perturbation de ses systèmes.</MU_SystemMerger.description>
+
+</LanguageData>

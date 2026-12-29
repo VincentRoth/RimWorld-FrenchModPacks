@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] mechanitor [complex]</li>
+    <li>questName->mechanitor [complex]</li>
+    <li>complexAdj->secret</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->old</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dusty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->complex</li>
+    <li>complex->lair</li>
+    <li>complex->base</li>
+    <li>complex->compound</li>
+    <li>complex->crypt</li>
+    <li>complex->mechplex</li>
+    <li>complex->mechsite</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <MU_OpportunitySite_AncientComplex_Upgrades.questNameRules.rulesStrings>
+    <li>questName(p=3)-&gt;[complex] [complexAdj] de méchanitor</li>
+    <li>questName-&gt;[complex] de méchanitor</li>
+    <li>complexAdj-&gt;secret</li>
+    <li>complexAdj-&gt;ancien</li>
+    <li>complexAdj-&gt;vétuste</li>
+    <li>complexAdj-&gt;caché</li>
+    <li>complexAdj-&gt;poussiéreux</li>
+    <li>complexAdj-&gt;dangereux</li>
+    <li>complexAdj-&gt;dissimulé</li>
+    <li>complex-&gt;complexe</li>
+    <li>complex-&gt;repaire</li>
+    <li>complex-&gt;bastion</li>
+    <li>complex-&gt;domaine</li>
+    <li>complex-&gt;caveau</li>
+    <li>complex-&gt;mechplexe</li>
+    <li>complex-&gt;site mécanoïde</li>
+  </MU_OpportunitySite_AncientComplex_Upgrades.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You've [discoveryDesc] of an ancient complex nearby that contains the remains of a long-dead mechanitor.\n\nMechanitors can create, control, and manipulate mechanoids for work and combat. If you can break into the complex and collect the mechanitor's corpse, you can extract their mechlink and turn one of your own colonists into a mechanitor.\n\nBe warned - these kinds of structures can contain a variety of threats, and your activity at the complex might draw unwanted attention.</li>
+    <li>discoveryDesc(discovered==false)->learned</li>
+    <li>discoveryDesc(discovered==true)->determined the location</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [discoveryDesc] -->
+  <MU_OpportunitySite_AncientComplex_Upgrades.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous avez [discoveryDesc] d'un ancien complexe dans les environs, qui abrite les restes d'un méchanitor mort depuis longtemps.\n\nLes méchanitors peuvent créer, contrôler et manipuler des mécanoïdes pour le travail et le combat. Si vous parvenez à entrer dans le complexe et à récupérer le cadavre du méchanitor, vous pourrez extraire son mécalien et faire d'un de vos colons un méchanitor.\n\nAttention, ce genre de structure peut abriter toutes sortes de menaces, et votre activité sur les lieux risque d'attirer une attention indésirable.</li>
+    <li>discoveryDesc(discovered==false)-&gt;appris l'existence</li>
+    <li>discoveryDesc(discovered==true)-&gt;déterminé l'emplacement</li>
+  </MU_OpportunitySite_AncientComplex_Upgrades.questDescriptionRules.rulesStrings>
+
+</LanguageData>

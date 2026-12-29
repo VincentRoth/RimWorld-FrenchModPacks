@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_BioferriteMiniBurner.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_BioferriteMiniBurner.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: mini-burner (bioferrite) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 24) max=22 -->
+  <MU_BioferriteMiniBurner.label>mini-brûleur (bioferrite)</MU_BioferriteMiniBurner.label>
+
+  <!-- EN: Use built-in mini-burner to create a burst of flame. It ignites anything or anyone it hits. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_BioferriteMiniBurner.description>Utilise le mini-brûleur intégré pour créer une gerbe de flammes. Elle enflamme tout ce qu'elle touche.</MU_BioferriteMiniBurner.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_BioferriteBurner.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_BioferriteBurner.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: burner (bioferrite) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <MU_BioferriteBurner.label>brûleur (bioferrite)</MU_BioferriteBurner.label>
+
+  <!-- EN: Use built-in burner to create a burst of flame. It ignites anything or anyone it hits. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_BioferriteBurner.description>Utilise le brûleur intégré pour créer une gerbe de flammes. Elle enflamme tout ce qu'elle touche.</MU_BioferriteBurner.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_BioferriteFlamethrower.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_BioferriteFlamethrower.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: flamethrower (bioferrite) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 25) max=22 -->
+  <MU_BioferriteFlamethrower.label>lance-flammes (bioferrite)</MU_BioferriteFlamethrower.label>
+
+  <!-- EN: Use built-in flamethrower to create a burst of flame. It ignites anything or anyone it hits. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_BioferriteFlamethrower.description>Utilise le lance-flammes intégré pour créer une gerbe de flammes. Elle enflamme tout ce qu'elle touche.</MU_BioferriteFlamethrower.description>
+
+</LanguageData>

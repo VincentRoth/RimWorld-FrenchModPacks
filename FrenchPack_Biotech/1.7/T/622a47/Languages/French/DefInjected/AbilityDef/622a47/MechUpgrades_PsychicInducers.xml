@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: induce psychic shock -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <MU_ArchoInducer_PsychicShock.label>induire un choc psychique</MU_ArchoInducer_PsychicShock.label>
+
+  <!-- EN: Induce psychic shock to living creature. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_ArchoInducer_PsychicShock.description>Provoque un choc psychique chez un être vivant.</MU_ArchoInducer_PsychicShock.description>
+
+  <!-- EN: induce psychic insanity -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <MU_ArchoInducer_PsychicInsanity.label>induire la folie psychique</MU_ArchoInducer_PsychicInsanity.label>
+
+  <!-- EN: Induce psychic insanity to living creature. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_ArchoInducer_PsychicInsanity.description>Provoque la folie psychique chez un être vivant.</MU_ArchoInducer_PsychicInsanity.description>
+
+</LanguageData>

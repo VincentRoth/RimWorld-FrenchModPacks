@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: haul upgrades -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MU_HaulToStorage.label>transporter des améliorations</MU_HaulToStorage.label>
+
+  <!-- EN: bank -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_HaulToStorage.verb>stocker</MU_HaulToStorage.verb>
+
+  <!-- EN: banking -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_HaulToStorage.gerund>stocke</MU_HaulToStorage.gerund>
+
+  <!-- EN: make upgrades -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MU_DoBillsUpgradeCrafter.label>fabriquer des améliorations</MU_DoBillsUpgradeCrafter.label>
+
+  <!-- EN: work -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_DoBillsUpgradeCrafter.verb>travailler à</MU_DoBillsUpgradeCrafter.verb>
+
+  <!-- EN: working at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MU_DoBillsUpgradeCrafter.gerund>travaille à</MU_DoBillsUpgradeCrafter.gerund>
+
+  <!-- EN: make things at mech gestator -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_DoBillsUpgradeFabricator.label>faire des choses au gestator</MU_DoBillsUpgradeFabricator.label>
+
+  <!-- EN: work at -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MU_DoBillsUpgradeFabricator.verb>travailler à</MU_DoBillsUpgradeFabricator.verb>
+
+  <!-- EN: working at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MU_DoBillsUpgradeFabricator.gerund>travaille à</MU_DoBillsUpgradeFabricator.gerund>
+
+</LanguageData>

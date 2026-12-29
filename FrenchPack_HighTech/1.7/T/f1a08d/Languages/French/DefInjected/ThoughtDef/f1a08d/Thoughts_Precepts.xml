@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: researcher helped -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_CharityFulfilled_Essential_IntroResearcher.stages.researcher_helped.label>chercheur aidé</AC_CharityFulfilled_Essential_IntroResearcher.stages.researcher_helped.label>
+
+  <!-- EN: We helped the wounded researcher. We really are good people! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_CharityFulfilled_Essential_IntroResearcher.stages.researcher_helped.description>Nous avons aidé le chercheur blessé. Nous sommes vraiment de bonnes personnes !</AC_CharityFulfilled_Essential_IntroResearcher.stages.researcher_helped.description>
+
+  <!-- EN: researcher helped -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_CharityFulfilled_Important_IntroResearcher.stages.researcher_helped.label>chercheur aidé</AC_CharityFulfilled_Important_IntroResearcher.stages.researcher_helped.label>
+
+  <!-- EN: We helped the wounded researcher. Helping others is important. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_CharityFulfilled_Important_IntroResearcher.stages.researcher_helped.description>Nous avons aidé le chercheur blessé. Il est important d'aider les autres.</AC_CharityFulfilled_Important_IntroResearcher.stages.researcher_helped.description>
+
+  <!-- EN: researcher helped -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_CharityFulfilled_Worthwhile_IntroResearcher.stages.researcher_helped.label>chercheur aidé</AC_CharityFulfilled_Worthwhile_IntroResearcher.stages.researcher_helped.label>
+
+  <!-- EN: We helped the wounded researcher. It was good of us. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_CharityFulfilled_Worthwhile_IntroResearcher.stages.researcher_helped.description>Nous avons aidé le chercheur blessé. C'était une bonne action.</AC_CharityFulfilled_Worthwhile_IntroResearcher.stages.researcher_helped.description>
+
+  <!-- EN: researcher not helped -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_CharityRefused_Essential_IntroResearcher.stages.researcher_not_helped.label>chercheur non aidé</AC_CharityRefused_Essential_IntroResearcher.stages.researcher_not_helped.label>
+
+  <!-- EN: We refused to help the wounded researcher. It was deeply immoral. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_CharityRefused_Essential_IntroResearcher.stages.researcher_not_helped.description>Nous avons refusé d'aider le chercheur blessé. C'était profondément immoral.</AC_CharityRefused_Essential_IntroResearcher.stages.researcher_not_helped.description>
+
+  <!-- EN: researcher not helped -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_CharityRefused_Important_IntroResearcher.stages.researcher_not_helped.label>chercheur non aidé</AC_CharityRefused_Important_IntroResearcher.stages.researcher_not_helped.label>
+
+  <!-- EN: We refused to help the wounded researcher. We should have tried harder. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_CharityRefused_Important_IntroResearcher.stages.researcher_not_helped.description>Nous avons refusé d'aider le chercheur blessé. Nous aurions dû faire plus d'efforts.</AC_CharityRefused_Important_IntroResearcher.stages.researcher_not_helped.description>
+
+  <!-- EN: researcher not helped -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_CharityRefused_Worthwhile_IntroResearcher.stages.researcher_not_helped.label>chercheur non aidé</AC_CharityRefused_Worthwhile_IntroResearcher.stages.researcher_not_helped.label>
+
+  <!-- EN: We refused to help the wounded researcher. Perhaps I am not as charitable as I thought. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_CharityRefused_Worthwhile_IntroResearcher.stages.researcher_not_helped.description>Nous avons refusé d'aider le chercheur blessé. Je ne suis peut-être pas aussi charitable que je le pensais.</AC_CharityRefused_Worthwhile_IntroResearcher.stages.researcher_not_helped.description>
+
+</LanguageData>

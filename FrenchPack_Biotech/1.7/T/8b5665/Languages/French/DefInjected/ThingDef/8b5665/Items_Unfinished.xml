@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: unfinished mechanoid upgrade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MU_UnfinishedUpgrade_Misc.label>amélioration mécanoïde inachevée</MU_UnfinishedUpgrade_Misc.label>
+
+  <!-- EN: An unfinished mechanoid upgrade. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UnfinishedUpgrade_Misc.description>Une amélioration mécanoïde inachevée.</MU_UnfinishedUpgrade_Misc.description>
+
+  <!-- EN: unfinished mechanoid chip -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MU_UnfinishedUpgrade_Chip.label>puce mécanoïde inachevée</MU_UnfinishedUpgrade_Chip.label>
+
+  <!-- EN: An unfinished mechanoid upgrade chip. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UnfinishedUpgrade_Chip.description>Une puce d'amélioration mécanoïde inachevée.</MU_UnfinishedUpgrade_Chip.description>
+
+  <!-- EN: unfinished small mecharmor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MU_UnfinishedUpgrade_Armor_Small.label>petit blindage mécanoïde inachevé</MU_UnfinishedUpgrade_Armor_Small.label>
+
+  <!-- EN: An unfinished mechanoid armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UnfinishedUpgrade_Armor_Small.description>Un blindage mécanoïde inachevé.</MU_UnfinishedUpgrade_Armor_Small.description>
+
+  <!-- EN: unfinished medium mecharmor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MU_UnfinishedUpgrade_Armor_Medium.label>blindage mécanoïde moyen inachevé</MU_UnfinishedUpgrade_Armor_Medium.label>
+
+  <!-- EN: An unfinished mechanoid armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UnfinishedUpgrade_Armor_Medium.description>Un blindage mécanoïde inachevé.</MU_UnfinishedUpgrade_Armor_Medium.description>
+
+  <!-- EN: unfinished large mecharmor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MU_UnfinishedUpgrade_Armor_Large.label>grand blindage mécanoïde inachevé</MU_UnfinishedUpgrade_Armor_Large.label>
+
+  <!-- EN: An unfinished mechanoid armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UnfinishedUpgrade_Armor_Large.description>Un blindage mécanoïde inachevé.</MU_UnfinishedUpgrade_Armor_Large.description>
+
+  <!-- EN: unfinished ultra large mecharmor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MU_UnfinishedUpgrade_Armor_UltraLarge.label>très grand blindage mécanoïde inachevé</MU_UnfinishedUpgrade_Armor_UltraLarge.label>
+
+  <!-- EN: An unfinished mechanoid armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UnfinishedUpgrade_Armor_UltraLarge.description>Un blindage mécanoïde inachevé.</MU_UnfinishedUpgrade_Armor_UltraLarge.description>
+
+  <!-- EN: unfinished mechanoid shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MU_UnfinishedUpgrade_Shield.label>bouclier mécanoïde inachevé</MU_UnfinishedUpgrade_Shield.label>
+
+  <!-- EN: An unfinished mechanoid shield. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UnfinishedUpgrade_Shield.description>Un bouclier mécanoïde inachevé.</MU_UnfinishedUpgrade_Shield.description>
+
+  <!-- EN: unfinished mechanoid module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MU_UnfinishedUpgrade_Module.label>module mécanoïde inachevé</MU_UnfinishedUpgrade_Module.label>
+
+  <!-- EN: An unfinished mechanoid module. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UnfinishedUpgrade_Module.description>Un module mécanoïde inachevé.</MU_UnfinishedUpgrade_Module.description>
+
+</LanguageData>

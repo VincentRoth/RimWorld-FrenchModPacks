@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: neural researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <AC_Researcher1.title>chercheur en neurosciences</AC_Researcher1.title>
+
+  <!-- EN: neurologist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <AC_Researcher1.titleShort>neurologue</AC_Researcher1.titleShort>
+
+  <!-- EN: [PAWN_nameDef] specialised in neural digitalization and was considered the best of the best on their home planet. When laws and ethical guidelines started to impede [PAWN_possessive] research, [PAWN_pronoun] put [PAWN_objective]self in the service of a shadowy organisation where [PAWN_pronoun] no longer had to worry about bothersome committees or the public eye and its moral outrage. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] [PAWN_objective] -->
+  <AC_Researcher1.description>[PAWN_nameDef] était spécialiste de la numérisation neuronale et passait pour l'élite de l'élite sur sa planète natale. Quand les lois et les règles d'éthique ont commencé à entraver ses recherches, [PAWN_pronoun] s'est mis[PAWN_gender ? : e : (e)] au service d'une organisation de l'ombre, où [PAWN_pronoun] n'avait plus à se soucier des comités importuns, ni du regard du public et de son indignation morale.</AC_Researcher1.description>
+
+  <!-- EN: neural researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <AC_Researcher1.titleFemale>chercheuse en neurosciences</AC_Researcher1.titleFemale>
+
+  <!-- EN: neurologist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <AC_Researcher1.titleShortFemale>neurologue</AC_Researcher1.titleShortFemale>
+
+  <!-- EN: agency digitizer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <AC_Digitizer1.title>numériseur d'agence</AC_Digitizer1.title>
+
+  <!-- EN: digitizer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <AC_Digitizer1.titleShort>numériseur</AC_Digitizer1.titleShort>
+
+  <!-- EN: [PAWN_nameDef] worked as a digitizer for a government intelligence agency, digitising prisoners, political enemies and other assets at the request of [PAWN_possessive] employer. Over the years, [PAWN_possessive] work took a mental toll on [PAWN_objective] until [PAWN_pronoun] decided to quit the agency. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] [PAWN_pronoun] -->
+  <AC_Digitizer1.description>[PAWN_nameDef] numérisait des consciences pour une agence de renseignement gouvernementale : prisonniers, ennemis politiques et autres ressources, à la demande de son employeur. Au fil des ans, ce travail a pesé sur son esprit, jusqu'à ce qu'[PAWN_pronoun] décide de quitter l'agence.</AC_Digitizer1.description>
+
+  <!-- EN: agency digitizer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <AC_Digitizer1.titleFemale>numériseuse d'agence</AC_Digitizer1.titleFemale>
+
+  <!-- EN: digitizer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <AC_Digitizer1.titleShortFemale>numériseuse</AC_Digitizer1.titleShortFemale>
+
+  <!-- EN: neural bootlegger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <AC_Digitizer2.title>trafiquant neuronal</AC_Digitizer2.title>
+
+  <!-- EN: bootlegger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <AC_Digitizer2.titleShort>trafiquant</AC_Digitizer2.titleShort>
+
+  <!-- EN: Living in the underbelly of a thriving glitterworld, [PAWN_nameDef] sold duplicated neural prints of hacked celebrities' neural backups to anyone who could afford them. [PAWN_possessive] services eventually became so well known that [PAWN_pronoun] was forced to flee [PAWN_possessive] home when lawyers and copyright enforcers started to chase [PAWN_objective] to make an example of [PAWN_nameDef]. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] [PAWN_objective] -->
+  <AC_Digitizer2.description>Dans les bas-fonds d'un monde avancé prospère, [PAWN_nameDef] vendait à qui pouvait se les offrir des copies d'empreintes neuronales, tirées des sauvegardes piratées de célébrités. Ses services sont devenus si connus qu'[PAWN_pronoun] a dû fuir son foyer quand les avocats et les défenseurs du droit d'auteur se sont lancés à ses trousses pour faire un exemple.</AC_Digitizer2.description>
+
+  <!-- EN: neural bootlegger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <AC_Digitizer2.titleFemale>trafiquante neuronale</AC_Digitizer2.titleFemale>
+
+  <!-- EN: bootlegger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <AC_Digitizer2.titleShortFemale>trafiquante</AC_Digitizer2.titleShortFemale>
+
+</LanguageData>

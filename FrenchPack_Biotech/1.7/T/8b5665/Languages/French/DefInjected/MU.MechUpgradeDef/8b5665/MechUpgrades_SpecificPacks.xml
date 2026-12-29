@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: militor upgrade pack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_UpgradePack_Militor.label>pack d'améliorations de militoïde</MU_UpgradePack_Militor.label>
+
+  <!-- EN: Pack of different upgrades for militor.\nAlso contains remote controle module that allows control outside of mechanitor command range. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_UpgradePack_Militor.description>Un pack d'améliorations diverses pour militoïde.\nContient aussi un module de contrôle à distance, qui permet de le contrôler hors de la portée de commandement du méchanitor.</MU_UpgradePack_Militor.description>
+
+  <!-- EN: scyther upgrade pack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_UpgradePack_Scyther.label>pack d'améliorations de faucheur</MU_UpgradePack_Scyther.label>
+
+  <!-- EN: Pack of different upgrades for scyther.\nAlso contains remote controle module that allows control outside of mechanitor command range. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_UpgradePack_Scyther.description>Un pack d'améliorations diverses pour faucheur.\nContient aussi un module de contrôle à distance, qui permet de le contrôler hors de la portée de commandement du méchanitor.</MU_UpgradePack_Scyther.description>
+
+  <!-- EN: tesseron upgrade pack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MU_UpgradePack_Tesseron.label>pack d'améliorations de tesseron</MU_UpgradePack_Tesseron.label>
+
+  <!-- EN: Pack of different upgrades for tesseron.\nAlso contains remote controle module that allows control outside of mechanitor command range. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_UpgradePack_Tesseron.description>Un pack d'améliorations diverses pour tesseron.\nContient aussi un module de contrôle à distance, qui permet de le contrôler hors de la portée de commandement du méchanitor.</MU_UpgradePack_Tesseron.description>
+
+</LanguageData>

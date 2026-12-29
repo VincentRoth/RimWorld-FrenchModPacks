@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: compact neural editor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <AC_CompactNeuralEditor.label>éditeur neuronal compact</AC_CompactNeuralEditor.label>
+
+  <!-- EN: A space-efficient, gravship-powered neural editor designed for use aboard gravships. It connects to a neural matrix and allows the user to modify neural stacks and perform other complex tasks, such as resetting biocoding. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_CompactNeuralEditor.description>Un éditeur neuronal peu encombrant, alimenté par le vaisseau gravitationnel et conçu pour être utilisé à son bord. Il se connecte à une matrice neuronale et permet de modifier des piles corticales et d'effectuer d'autres tâches complexes, comme la réinitialisation du biocodage.</AC_CompactNeuralEditor.description>
+
+</LanguageData>

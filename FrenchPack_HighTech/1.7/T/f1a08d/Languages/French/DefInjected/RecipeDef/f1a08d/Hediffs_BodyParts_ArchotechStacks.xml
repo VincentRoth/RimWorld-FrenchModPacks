@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Install archotech stack -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <AC_InstallEmptyArchotechStack.label>installer une pile archotech</AC_InstallEmptyArchotechStack.label>
+
+  <!-- EN: Install an empty archotech stack. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_InstallEmptyArchotechStack.description>Installer une pile archotech vide.</AC_InstallEmptyArchotechStack.description>
+
+  <!-- EN: Installing archotech stack. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_InstallEmptyArchotechStack.jobString>Installe une pile archotech.</AC_InstallEmptyArchotechStack.jobString>
+
+  <!-- EN: Install archotech stack -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <AC_InstallArchotechStack.label>installer une pile archotech</AC_InstallArchotechStack.label>
+
+  <!-- EN: Install an archotech stack. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_InstallArchotechStack.description>Installer une pile archotech.</AC_InstallArchotechStack.description>
+
+  <!-- EN: Installing archotech stack. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_InstallArchotechStack.jobString>Installe une pile archotech.</AC_InstallArchotechStack.jobString>
+
+  <!-- EN: Remove archotech stack -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <AC_RemoveArchotechStack.label>retirer une pile archotech</AC_RemoveArchotechStack.label>
+
+  <!-- EN: Remove archotech stack. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_RemoveArchotechStack.description>Retirer une pile archotech.</AC_RemoveArchotechStack.description>
+
+  <!-- EN: Removing archotech stack. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_RemoveArchotechStack.jobString>Retire une pile archotech.</AC_RemoveArchotechStack.jobString>
+
+</LanguageData>

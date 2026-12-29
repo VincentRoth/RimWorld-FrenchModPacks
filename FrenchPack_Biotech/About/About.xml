@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Biotech</packageId>
   <name>Traductions françaises - Biotech (gènes, mécanoïdes, enfants)</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Apex Mechanoids, Childhood Backstories, EBSG Framework, Genetics! Mushkin, Mechanitor Encounters…
+  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Apex Mechanoids, Mechanoid Upgrades, Childhood Backstories, EBSG Framework, Genetics! Mushkin…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -58,6 +58,9 @@ Mods couverts :
 * Mechanitor Encounters
 * Mechanitor Resonance: Universal Mech Analysis
 * Mechanoid Caravans: Rewritten
+* Mechanoid Upgrades
+* Mechanoid Upgrades - Anomaly
+* Mechanoid Upgrades - Archotech
 * Mechanoid Waiter
 * Mechlink Reinforcement
 * Mechs Command Range by Psychic Sensitivity
@@ -141,6 +144,9 @@ Mods couverts :
     <li>makinglovetomy.warqueenmechwife.allnightlong</li>
     <li>lzzd.mechresonance.universalanalysis</li>
     <li>asunib.mechanoidcaravans</li>
+    <li>gogatio.mechanoidupgrades</li>
+    <li>gogatio.mechanoidupgrades.anomaly</li>
+    <li>gogatio.mechanoidupgrades.archotech</li>
     <li>gondragon.mechanoidwaiter</li>
     <li>hyaukyuu.mechlinkreinforcement</li>
     <li>leo.mechscommandrange.psychicsensitivity</li>

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveChipTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveChipTierC.jobString>
+
+  <!-- EN: C tier chip to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MU_ImproveChipTierC.label>puce de niveau C vers B</MU_ImproveChipTierC.label>
+
+  <!-- EN: Improve C tier chip to B tier chip.\n\nYields 5 steel. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveChipTierC.description>Améliorer une puce de niveau C en puce de niveau B.\n\nRend 5 unités d'acier.</MU_ImproveChipTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveChipTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveChipTierB.jobString>
+
+  <!-- EN: B tier chip to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MU_ImproveChipTierB.label>puce de niveau B vers A</MU_ImproveChipTierB.label>
+
+  <!-- EN: Improve B tier chip to A tier chip.\n\nYields 50 silver, 1 basic and 1 advanced component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveChipTierB.description>Améliorer une puce de niveau B en puce de niveau A.\n\nRend 5 unités d'argent, 1 composant et 1 composant avancé.</MU_ImproveChipTierB.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveModuleTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveModuleTierC.jobString>
+
+  <!-- EN: C tier module to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MU_ImproveModuleTierC.label>module de niveau C vers B</MU_ImproveModuleTierC.label>
+
+  <!-- EN: Improve C tier module to B tier module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveModuleTierC.description>Améliorer un module de niveau C en module de niveau B.</MU_ImproveModuleTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveModuleTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveModuleTierB.jobString>
+
+  <!-- EN: B tier module to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MU_ImproveModuleTierB.label>module de niveau B vers A</MU_ImproveModuleTierB.label>
+
+  <!-- EN: Improve B tier module to A tier module.\n\nYields 20 steel, 1 basic and 1 advanced component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveModuleTierB.description>Améliorer un module de niveau B en module de niveau A.\n\nRend 20 unités d'acier, 1 composant et 1 composant avancé.</MU_ImproveModuleTierB.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveSmallArmorTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveSmallArmorTierC.jobString>
+
+  <!-- EN: C tier small armor to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MU_ImproveSmallArmorTierC.label>petit blindage de niveau C vers B</MU_ImproveSmallArmorTierC.label>
+
+  <!-- EN: Improve C tier small armor to B tier small armor. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveSmallArmorTierC.description>Améliorer un petit blindage de niveau C en petit blindage de niveau B.</MU_ImproveSmallArmorTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveSmallArmorTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveSmallArmorTierB.jobString>
+
+  <!-- EN: B tier small armor to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MU_ImproveSmallArmorTierB.label>petit blindage de niveau B vers A</MU_ImproveSmallArmorTierB.label>
+
+  <!-- EN: Improve B tier small armor to A tier small armor.\n\nYields 30 steel, 1 basic and 1 advanced component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveSmallArmorTierB.description>Améliorer un petit blindage de niveau B en petit blindage de niveau A.\n\nRend 30 unités d'acier, 1 composant et 1 composant avancé.</MU_ImproveSmallArmorTierB.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveMediumArmorTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveMediumArmorTierC.jobString>
+
+  <!-- EN: C tier medium armor to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MU_ImproveMediumArmorTierC.label>blindage moyen de niveau C vers B</MU_ImproveMediumArmorTierC.label>
+
+  <!-- EN: Improve C tier medium armor to B tier medium armor. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveMediumArmorTierC.description>Améliorer un blindage moyen de niveau C en blindage moyen de niveau B.</MU_ImproveMediumArmorTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveMediumArmorTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveMediumArmorTierB.jobString>
+
+  <!-- EN: B tier medium armor to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MU_ImproveMediumArmorTierB.label>blindage moyen de niveau B vers A</MU_ImproveMediumArmorTierB.label>
+
+  <!-- EN: Improve B tier medium armor to A tier medium armor.\n\nYields 30 steel, 3 basic and 1 advanced component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveMediumArmorTierB.description>Améliorer un blindage moyen de niveau B en blindage moyen de niveau A.\n\nRend 30 unités d'acier, 3 composants et 1 composant avancé.</MU_ImproveMediumArmorTierB.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveLargeArmorTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveLargeArmorTierC.jobString>
+
+  <!-- EN: C tier large armor to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MU_ImproveLargeArmorTierC.label>grand blindage de niveau C vers B</MU_ImproveLargeArmorTierC.label>
+
+  <!-- EN: Improve C tier large armor to B tier large armor.\n\nYields 1 basic component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveLargeArmorTierC.description>Améliorer un grand blindage de niveau C en grand blindage de niveau B.\n\nRend 1 composant.</MU_ImproveLargeArmorTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveLargeArmorTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveLargeArmorTierB.jobString>
+
+  <!-- EN: B tier large armor to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MU_ImproveLargeArmorTierB.label>grand blindage de niveau B vers A</MU_ImproveLargeArmorTierB.label>
+
+  <!-- EN: Improve B tier large armor to A tier large armor.\n\nYields 30 steel, 1 basic and 1 advanced component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveLargeArmorTierB.description>Améliorer un grand blindage de niveau B en grand blindage de niveau A.\n\nRend 30 unités d'acier, 1 composant et 1 composant avancé.</MU_ImproveLargeArmorTierB.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveUltraLargeArmorTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveUltraLargeArmorTierC.jobString>
+
+  <!-- EN: C tier ultra large armor to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <MU_ImproveUltraLargeArmorTierC.label>très grand blindage de niveau C vers B</MU_ImproveUltraLargeArmorTierC.label>
+
+  <!-- EN: Improve C tier ultra large armor to B tier ultra large armor. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveUltraLargeArmorTierC.description>Améliorer un très grand blindage de niveau C en très grand blindage de niveau B.</MU_ImproveUltraLargeArmorTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveUltraArmorTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveUltraArmorTierB.jobString>
+
+  <!-- EN: B tier ultra large armor to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <MU_ImproveUltraArmorTierB.label>très grand blindage de niveau B vers A</MU_ImproveUltraArmorTierB.label>
+
+  <!-- EN: Improve B tier ultra large armor to A tier ultra large armor.\n\nYields 40 steel, 2 basic and 1 advanced component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveUltraArmorTierB.description>Améliorer un très grand blindage de niveau B en très grand blindage de niveau A.\n\nRend 40 unités d'acier, 2 composants et 1 composant avancé.</MU_ImproveUltraArmorTierB.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveSmallShieldTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveSmallShieldTierC.jobString>
+
+  <!-- EN: C tier small shield to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MU_ImproveSmallShieldTierC.label>petit bouclier de niveau C vers B</MU_ImproveSmallShieldTierC.label>
+
+  <!-- EN: Improve C tier small shield to B tier small shield.\n\nYields 1 basic component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveSmallShieldTierC.description>Améliorer un petit bouclier de niveau C en petit bouclier de niveau B.\n\nRend 1 composant.</MU_ImproveSmallShieldTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveSmallShieldTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveSmallShieldTierB.jobString>
+
+  <!-- EN: B tier small shield to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MU_ImproveSmallShieldTierB.label>petit bouclier de niveau B vers A</MU_ImproveSmallShieldTierB.label>
+
+  <!-- EN: Improve B tier small armor to A tier small shield.\n\nYields 20 steel, 1 basic and 1 advanced component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveSmallShieldTierB.description>Améliorer un petit bouclier de niveau B en petit bouclier de niveau A.\n\nRend 20 unités d'acier, 1 composant et 1 composant avancé.</MU_ImproveSmallShieldTierB.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveMediumShieldTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveMediumShieldTierC.jobString>
+
+  <!-- EN: C tier medium shield to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MU_ImproveMediumShieldTierC.label>bouclier moyen de niveau C vers B</MU_ImproveMediumShieldTierC.label>
+
+  <!-- EN: Improve C tier medium shield to B tier medium shield. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveMediumShieldTierC.description>Améliorer un bouclier moyen de niveau C en bouclier moyen de niveau B.</MU_ImproveMediumShieldTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveMediumShieldTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveMediumShieldTierB.jobString>
+
+  <!-- EN: B tier medium shield to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MU_ImproveMediumShieldTierB.label>bouclier moyen de niveau B vers A</MU_ImproveMediumShieldTierB.label>
+
+  <!-- EN: Improve B tier medium shield to A tier medium shield.\n\nYields 10 steel and 1 advanced component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveMediumShieldTierB.description>Améliorer un bouclier moyen de niveau B en bouclier moyen de niveau A.\n\nRend 10 unités d'acier et 1 composant avancé.</MU_ImproveMediumShieldTierB.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveLargeShieldTierC.jobString>Charge un fabricateur d'améliorations.</MU_ImproveLargeShieldTierC.jobString>
+
+  <!-- EN: C tier large shield to B tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MU_ImproveLargeShieldTierC.label>grand bouclier de niveau C vers B</MU_ImproveLargeShieldTierC.label>
+
+  <!-- EN: Improve C tier large shield to B tier large shield.\n\nYields 1 basic component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveLargeShieldTierC.description>Améliorer un grand bouclier de niveau C en grand bouclier de niveau B.\n\nRend 1 composant.</MU_ImproveLargeShieldTierC.description>
+
+  <!-- EN: Loading upgrades fabricator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_ImproveLargeShieldTierB.jobString>Charge un fabricateur d'améliorations.</MU_ImproveLargeShieldTierB.jobString>
+
+  <!-- EN: B tier large shield to A tier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MU_ImproveLargeShieldTierB.label>grand bouclier de niveau B vers A</MU_ImproveLargeShieldTierB.label>
+
+  <!-- EN: Improve B tier large shield to A tier large shield.\n\nYields 3 basic components. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_ImproveLargeShieldTierB.description>Améliorer un grand bouclier de niveau B en grand bouclier de niveau A.\n\nRend 3 composants.</MU_ImproveLargeShieldTierB.description>
+
+</LanguageData>

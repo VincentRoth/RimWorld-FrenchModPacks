@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_UpgradesExtractor.comps.CompUsable.useLabel>Utiliser {0_label}</MU_UpgradesExtractor.comps.CompUsable.useLabel>
+
+  <!-- EN: upgrades extractor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MU_UpgradesExtractor.label>extracteur d'améliorations</MU_UpgradesExtractor.label>
+
+  <!-- EN: One-use archotech device that can extract upgrades from dead mechanoids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_UpgradesExtractor.description>Un appareil archotech à usage unique, capable d'extraire les améliorations de mécanoïdes morts.</MU_UpgradesExtractor.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_Apparel_UpgradeExtractorLance.comps.CompApparelReloadable.chargeNoun>charge</MU_Apparel_UpgradeExtractorLance.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MU_Apparel_UpgradeExtractorLance.comps.CompApparelReloadable.cooldownGerund>en recharge</MU_Apparel_UpgradeExtractorLance.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: upgrade extractor lance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MU_Apparel_UpgradeExtractorLance.label>artefact d'extraction d'améliorations</MU_Apparel_UpgradeExtractorLance.label>
+
+  <!-- EN: A limited-use archotech device. It can extract upgrades from mechanoids on distance. It has a long range, but requires line of sight and takes alot of time to activate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Apparel_UpgradeExtractorLance.description>Un appareil archotech à usage limité. Il extrait à distance les améliorations des mécanoïdes. Sa portée est longue, mais il exige une ligne de vue et met beaucoup de temps à s'activer.</MU_Apparel_UpgradeExtractorLance.description>
+
+  <!-- EN: upgrade extractor lance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MU_Apparel_UpgradeExtractorLance.verbs.upgrade_extractor_lance.label>artefact d'extraction d'améliorations</MU_Apparel_UpgradeExtractorLance.verbs.upgrade_extractor_lance.label>
+
+</LanguageData>

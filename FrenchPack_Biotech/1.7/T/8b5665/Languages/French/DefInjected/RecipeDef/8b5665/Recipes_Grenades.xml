@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make mechanoid frag grenades x10 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MU_MakeFragGrenade.label>fabriquer des grenades à fragmentation pour mécanoïdes x10</MU_MakeFragGrenade.label>
+
+  <!-- EN: Craft 10 mechanoid frag grenades. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_MakeFragGrenade.description>Fabriquer 10 grenades à fragmentation pour mécanoïdes.</MU_MakeFragGrenade.description>
+
+  <!-- EN: Making frag grenades. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_MakeFragGrenade.jobString>Fabrique des grenades à fragmentation.</MU_MakeFragGrenade.jobString>
+
+  <!-- EN: make mechanoid incendiary grenades x10 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <MU_MakeIncendiaryGrenade.label>fabriquer des grenades incendiaires pour mécanoïdes x10</MU_MakeIncendiaryGrenade.label>
+
+  <!-- EN: Craft 10 mechanoid incendiary grenades. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_MakeIncendiaryGrenade.description>Fabriquer 10 grenades incendiaires pour mécanoïdes.</MU_MakeIncendiaryGrenade.description>
+
+  <!-- EN: Making incendiary grenades. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_MakeIncendiaryGrenade.jobString>Fabrique des grenades incendiaires.</MU_MakeIncendiaryGrenade.jobString>
+
+  <!-- EN: make mechanoid EMP grenades x10 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <MU_MakeEMPGrenade.label>fabriquer des grenades IEM pour mécanoïdes x10</MU_MakeEMPGrenade.label>
+
+  <!-- EN: Craft 10 mechanoid EMP grenades. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MU_MakeEMPGrenade.description>Fabriquer 10 grenades IEM pour mécanoïdes.</MU_MakeEMPGrenade.description>
+
+  <!-- EN: Making EMP grenades. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MU_MakeEMPGrenade.jobString>Fabrique des grenades IEM.</MU_MakeEMPGrenade.jobString>
+
+</LanguageData>

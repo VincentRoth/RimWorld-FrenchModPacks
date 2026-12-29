@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: frag grenades -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MU_FragGrenades.label>grenade à fragmentation</MU_FragGrenades.label>
+
+  <!-- EN: Fragmentation grenades. This particular version is designed to be used by mechanoids. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_FragGrenades.description>Des grenades à fragmentation. Cette version est conçue pour être utilisée par des mécanoïdes.</MU_FragGrenades.description>
+
+  <!-- EN: incendiary grenades -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MU_IncendiaryGrenades.label>grenades incendiaires</MU_IncendiaryGrenades.label>
+
+  <!-- EN: Incendiary grenades. This particular version is designed to be used by mechanoids. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_IncendiaryGrenades.description>Des grenades incendiaires. Cette version est conçue pour être utilisée par des mécanoïdes.</MU_IncendiaryGrenades.description>
+
+  <!-- EN: EMP grenades -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MU_EMPGrenades.label>grenade IEM</MU_EMPGrenades.label>
+
+  <!-- EN: Electromagnetic pulse grenades damaging to electronic equipment. This particular version is designed to be used by mechanoids. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_EMPGrenades.description>Des grenades à impulsion électromagnétique, qui endommagent les équipements électroniques. Cette version est conçue pour être utilisée par des mécanoïdes.</MU_EMPGrenades.description>
+
+</LanguageData>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MU_TranscendentBite.labelNounPretty>{0} dans {1}</MU_TranscendentBite.labelNounPretty>
+
+  <!-- EN: transcendent bite -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MU_TranscendentBite.label>morsure transcendante</MU_TranscendentBite.label>
+
+  <!-- EN: a transcendent bite wound -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MU_TranscendentBite.labelNoun>une morsure transcendante</MU_TranscendentBite.labelNoun>
+
+  <!-- EN: A transcendent bite wound. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MU_TranscendentBite.description>Une blessure causée par une morsure transcendante.</MU_TranscendentBite.description>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MU_TranscendentBite.comps.HediffComp_TendDuration.labelTendedWell>bandé</MU_TranscendentBite.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: sutured -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MU_TranscendentBite.comps.HediffComp_TendDuration.labelTendedWellInner>suturé</MU_TranscendentBite.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: set -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MU_TranscendentBite.comps.HediffComp_TendDuration.labelSolidTendedWell>réduit</MU_TranscendentBite.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: transcendent bite scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MU_TranscendentBite.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice de morsure transcendante</MU_TranscendentBite.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Bitten off -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_TranscendentBite.injuryProps.destroyedLabel>Arraché(e)</MU_TranscendentBite.injuryProps.destroyedLabel>
+
+  <!-- EN: Bitten out -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_TranscendentBite.injuryProps.destroyedOutLabel>Dévoré(e)</MU_TranscendentBite.injuryProps.destroyedOutLabel>
+
+  <!-- EN: transcendent perplex -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_Perplex.label>perplexité transcendante</MU_Perplex.label>
+
+  <!-- EN: This creature is affected by space-time oscillations that teleport it chaotically, dealing some physical damage. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MU_Perplex.description>Cette créature subit des oscillations spatio-temporelles qui la téléportent de façon chaotique et lui infligent quelques dégâts physiques.</MU_Perplex.description>
+
+  <!-- EN: transcendent perplex -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_Perplex.labelNoun>perplexité transcendante</MU_Perplex.labelNoun>
+
+</LanguageData>

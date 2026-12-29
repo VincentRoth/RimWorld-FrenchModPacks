@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mechanoid upgrades -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechanoidUpgrades.label>Améliorations mécanoïdes</MU_MechanoidUpgrades.label>
+
+  <!-- EN: All installed mechanoid upgrades can be seen in the “Upgrades” tab.\n\nResearch "basic upgrades" technology in the "mechanoid upgrades" research tab and build mech upgrader to install upgrades.\n\nEnemy mechs also can arrive upgraded, the amount of their upgrades can be changed in mod settings. -->
+  <MU_MechanoidUpgrades.helpText>Toutes les améliorations installées sur un mécanoïde sont visibles dans l'onglet « Améliorations ».\n\nRecherchez la technologie « améliorations basiques » dans l'onglet de recherche « améliorations mécanoïdes », puis construisez un caisson d'amélioration pour installer des améliorations.\n\nLes mécanoïdes ennemis peuvent aussi arriver améliorés ; la quantité de leurs améliorations se règle dans les paramètres du mod.</MU_MechanoidUpgrades.helpText>
+
+  <!-- EN: Upgrades tab -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_MechUpgradeTab.label>Onglet Améliorations</MU_MechUpgradeTab.label>
+
+  <!-- EN: In «Upgrades» tab you can see all installed upgrades and their characteristics. There you can also see the upgradability stat for a specific mechanoid. The number of upgrades that can be installed depends on it. Each upgrade requires a different upgradability, that can be found in its description.\n\nNot all upgrades can be installed on all mechanoids: some require a certain body size or other features. A list of mechanoids on which specific upgrade can be installed can be seen in its description. -->
+  <MU_MechUpgradeTab.helpText>L'onglet « Améliorations » présente toutes les améliorations installées et leurs caractéristiques. Vous y trouverez aussi la capacité d'amélioration du mécanoïde, dont dépend le nombre d'améliorations installables. Chaque amélioration demande une capacité différente, indiquée dans sa description.\n\nToutes les améliorations ne conviennent pas à tous les mécanoïdes : certaines exigent une taille ou d'autres particularités. La liste des mécanoïdes compatibles figure dans la description de l'amélioration.</MU_MechUpgradeTab.helpText>
+
+  <!-- EN: Upgrades inatallation -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MU_MechUpgrader.label>Installation d'améliorations</MU_MechUpgrader.label>
+
+  <!-- EN: To upgrade your mechanoids you need to put them into mech upgrader and choose upgrades for installation by mechanitor.\n\nUpgrades should be in storage connected to upgrader to uae them.\n\nProcess will last for some time, but you can cancel it if you really need mech, all not installed upgrades will be put back into storages. -->
+  <MU_MechUpgrader.helpText>Pour améliorer vos mécanoïdes, placez-les dans un caisson d'amélioration et faites choisir les améliorations à installer par un méchanitor.\n\nLes améliorations doivent se trouver dans un stockage connecté au caisson pour être utilisables.\n\nLe processus prend un certain temps, mais vous pouvez l'annuler si vous avez vraiment besoin du mécanoïde : toutes les améliorations non installées retournent dans les stockages.</MU_MechUpgrader.helpText>
+
+</LanguageData>

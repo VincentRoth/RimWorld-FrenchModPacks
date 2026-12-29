@@ -1,0 +1,1068 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Implant stack -->
+  <AC.InstallStack>Implanter la pile</AC.InstallStack>
+
+  <!-- EN: Select a pawn or empty sleeve to implant the neural stack into via surgery. The surgery bill will automatically be created in the health tab of the selected pawn or sleeve. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.InstallStackDesc>Choisissez une personne ou une enveloppe vide à qui implanter la pile corticale par chirurgie. L'opération sera créée automatiquement dans l'onglet Santé de la personne ou de l'enveloppe choisie.</AC.InstallStackDesc>
+
+  <!-- EN: Select a pawn to implant the empty neural stack into via surgery. The surgery bill will automatically be created in the health tab of the selected pawn or sleeve. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.InstallEmptyStackDesc>Choisissez une personne à qui implanter la pile corticale vide par chirurgie. L'opération sera créée automatiquement dans l'onglet Santé de la personne ou de l'enveloppe choisie.</AC.InstallEmptyStackDesc>
+
+  <!-- EN: Implant stack -->
+  <AC.InstallArchotechStack>Implanter la pile</AC.InstallArchotechStack>
+
+  <!-- EN: Select a pawn or empty sleeve to implant the archotech stack into via surgery. The surgery bill will automatically be created in the health tab of the selected pawn or sleeve. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.InstallArchotechStackDesc>Choisissez une personne ou une enveloppe vide à qui implanter la pile archotech par chirurgie. L'opération sera créée automatiquement dans l'onglet Santé de la personne ou de l'enveloppe choisie.</AC.InstallArchotechStackDesc>
+
+  <!-- EN: Select a pawn to implant the empty archotech stack into via surgery. The surgery bill will automatically be created in the health tab of the selected pawn or sleeve. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.InstallEmptyArchotechStackDesc>Choisissez une personne à qui implanter la pile archotech vide par chirurgie. L'opération sera créée automatiquement dans l'onglet Santé de la personne ou de l'enveloppe choisie.</AC.InstallEmptyArchotechStackDesc>
+
+  <!-- EN: Auto-load -->
+  <AC.AutoLoad>Chargement auto</AC.AutoLoad>
+
+  <!-- EN: If active, haulers will automatically store this stack in a stack cache or neural matrix. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.AutoLoadDesc>Si l'option est active, les transporteurs rangent automatiquement cette pile dans une réserve de piles ou une matrice neuronale.</AC.AutoLoadDesc>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <AC.Faction>Faction</AC.Faction>
+
+  <!-- EN: Childhood -->
+  <AC.Childhood>Enfance</AC.Childhood>
+
+  <!-- EN: Adulthood -->
+  <AC.Adulthood>Âge adulte</AC.Adulthood>
+
+  <!-- EN: Chronological age -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.core) : à relire -->
+  <AC.AgeChronologicalTicks>Âge chronologique</AC.AgeChronologicalTicks>
+
+  <!-- EN: Destroying stack:\nWARNING! You are about to destroy this stack. Are you sure you want to continue? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <AC.DestroyStackConfirmation>Destruction de pile :\nATTENTION ! Vous êtes sur le point de détruire cette pile. Voulez-vous vraiment continuer ?</AC.DestroyStackConfirmation>
+
+  <!-- EN: {0} have a {1} chance of starting with a {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <AC.ScenPart_PawnsHaveNeuralStack>{0} ont {1} de chances de commencer avec : {2}.</AC.ScenPart_PawnsHaveNeuralStack>
+
+  <!-- EN: Sleeve with stack installed inside. -->
+  <AC.SleeveWithStack>Enveloppe avec une pile installée.</AC.SleeveWithStack>
+
+  <!-- EN: {PAWN_nameDef} already has a neural stack installed! -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.PawnAlreadyHasStack>{PAWN_nameDef} possède déjà une pile corticale !</AC.PawnAlreadyHasStack>
+
+  <!-- EN: {PAWN_nameDef} already has an archotech stack installed! -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.PawnAlreadyHasArchotechStack>{PAWN_nameDef} possède déjà une pile archotech !</AC.PawnAlreadyHasArchotechStack>
+
+  <!-- EN: {PAWN_nameDef} already has an archotech stack installed! -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.PawnStackCannotDowngrade>{PAWN_nameDef} possède déjà une pile archotech !</AC.PawnStackCannotDowngrade>
+
+  <!-- EN: Cannot install neural stack - neck is missing or another implant is already present. -->
+  <AC.CannotInstallStackNeckIsMissingOrAnotherImplantInstalled>Impossible d'installer la pile corticale : le cou est manquant ou un autre implant est déjà présent.</AC.CannotInstallStackNeckIsMissingOrAnotherImplantInstalled>
+
+  <!-- EN: Stack is already marked for implantation. -->
+  <AC.AlreadyMarkedForInstalling>L'implantation de cette pile est déjà prévue.</AC.AlreadyMarkedForInstalling>
+
+  <!-- EN: {PAWN_nameDef} has been overwritten by a neural stack. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.PawnDiedOfImplantingStack>L'esprit de {PAWN_nameDef} a été écrasé par une pile corticale.</AC.PawnDiedOfImplantingStack>
+
+  <!-- EN: {0} has a neural stack implanted. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.PawnHasNeutralStack>{0} porte une pile corticale.</AC.PawnHasNeutralStack>
+
+  <!-- EN: {PAWN_nameDef} has died. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.PawnDiedOfErasingStack>{PAWN_nameDef} est mort{PAWN_gender ? : e : (e)}.</AC.PawnDiedOfErasingStack>
+
+  <!-- EN: Start needlecasting -->
+  <AC.StartNeedlecasting>Lancer l'hyperdiffusion</AC.StartNeedlecasting>
+
+  <!-- EN: Select a target with a neural receiver to needlecast to. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.StartNeedlecastingDesc>Choisissez une cible équipée d'un récepteur neuronal pour l'hyperdiffusion.</AC.StartNeedlecastingDesc>
+
+  <!-- EN: End needlecasting -->
+  <AC.EndNeedlecasting>Arrêter l'hyperdiffusion</AC.EndNeedlecasting>
+
+  <!-- EN: End the current needlecasting connection. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.EndNeedlecastingDesc>Met fin à la connexion d'hyperdiffusion en cours.</AC.EndNeedlecastingDesc>
+
+  <!-- EN: Maximum needlecasting range: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.MaximumNeedlecastingRange>Portée maximale d'hyperdiffusion : {0} cases</AC.MaximumNeedlecastingRange>
+
+  <!-- EN: Current distance to casting origin: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.CurrentDistanceToCastingOrigin>Distance actuelle jusqu'au point d'émission : {0} cases</AC.CurrentDistanceToCastingOrigin>
+
+  <!-- EN: {0} is currently needlecasting into this sleeve. If the sleeve travels beyond needlecasting range, the connection will automatically end and the sleeve might be lost.\n\nMaximum needlecasting range: {1} tiles -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AC.CaravanNeedlecastingIconTooltip>{0} dirige actuellement cette enveloppe par hyperdiffusion. Si l'enveloppe s'éloigne au-delà de la portée d'hyperdiffusion, la connexion prendra fin automatiquement et l'enveloppe risque d'être perdue.\n\nPortée maximale d'hyperdiffusion : {1} cases</AC.CaravanNeedlecastingIconTooltip>
+
+  <!-- EN: Do you really want to end {0}'s needlecasting connection?\n\n{0} is currently not on your colony's local map. The sleeve {0} is connected to might be lost if there are no other colonists on the same local map as them. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.NeedlecastingDisconnectWarning>Voulez-vous vraiment mettre fin à la connexion d'hyperdiffusion de {0} ?\n\n{0} ne se trouve pas actuellement sur la carte locale de votre colonie. L'enveloppe à laquelle {0} est connecté{0_gender ? : e : (e)} risque d'être perdue si aucun autre colon n'est sur la même carte locale.</AC.NeedlecastingDisconnectWarning>
+
+  <!-- EN: {0} started needlecasting into the sleeve of {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AC.PawnStartedNeedlecastingIntoOtherPawn>{0} a lancé une hyperdiffusion vers l'enveloppe de {1}.</AC.PawnStartedNeedlecastingIntoOtherPawn>
+
+  <!-- EN: {0} started needlecasting into an empty sleeve. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.PawnStartedNeedlecastingIntoEmptySleeve>{0} a lancé une hyperdiffusion vers une enveloppe vide.</AC.PawnStartedNeedlecastingIntoEmptySleeve>
+
+  <!-- EN: {0} is no longer needlecasting. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.PawnNoLongerNeedlecasting>{0} n'est plus en hyperdiffusion.</AC.PawnNoLongerNeedlecasting>
+
+  <!-- EN: {0} stopped needlecasting. Cause: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AC.PawnStoppedNeedlecastingCause>{0} a arrêté l'hyperdiffusion. Cause : {1}</AC.PawnStoppedNeedlecastingCause>
+
+  <!-- EN: Controlled sleeve has died. -->
+  <AC.SleeveHasDied>L'enveloppe dirigée est morte.</AC.SleeveHasDied>
+
+  <!-- EN: Neural matrix has no power. -->
+  <AC.MatrixHasNoPower>La matrice neuronale n'est pas alimentée.</AC.MatrixHasNoPower>
+
+  <!-- EN: Controlled sleeve is no longer reachable. -->
+  <AC.SleeveNoLongerReachable>L'enveloppe dirigée n'est plus joignable.</AC.SleeveNoLongerReachable>
+
+  <!-- EN: {0} was removed from the crypto casket. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.WasRemovedFromCryptoCasket>{0} a quitté le caisson de cryptostase.</AC.WasRemovedFromCryptoCasket>
+
+  <!-- EN: Connection to controlled sleeve disrupted. -->
+  <AC.ConnectionDistrupted>Connexion à l'enveloppe dirigée interrompue.</AC.ConnectionDistrupted>
+
+  <!-- EN: Controlled sleeve lost. -->
+  <AC.ControlledSleeveLost>Enveloppe dirigée perdue.</AC.ControlledSleeveLost>
+
+  <!-- EN: No longer part of the {0} faction. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.NoLongerPartOfPlayerFaction>Ne fait plus partie de la faction {0}.</AC.NoLongerPartOfPlayerFaction>
+
+  <!-- EN: Caster has died. -->
+  <AC.CasterHasDied>L'émetteur est mort.</AC.CasterHasDied>
+
+  <!-- EN: Caster's stack destroyed. -->
+  <AC.CasterStackDestroyed>La pile de l'émetteur a été détruite.</AC.CasterStackDestroyed>
+
+  <!-- EN: Extract stack -->
+  <AC.DesignatorExtractStack>Extraire la pile</AC.DesignatorExtractStack>
+
+  <!-- EN: Extract stack -->
+  <AC.ExtractStack>Extraire la pile</AC.ExtractStack>
+
+  <!-- EN: Extract stacks from corpses. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.DesignatorExtractStackDesc>Extraire les piles des cadavres.</AC.DesignatorExtractStackDesc>
+
+  <!-- EN: Must designate corpses with stacks installed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <AC.MessageMustDesignateHasStack>Vous devez désigner des cadavres porteurs d'une pile.</AC.MessageMustDesignateHasStack>
+
+  <!-- EN: Empty sleeve -->
+  <AC.EmptySleeve>Enveloppe vide</AC.EmptySleeve>
+
+  <!-- EN: Sleeve Death -->
+  <AC.SleeveDeath>Mort de l'enveloppe</AC.SleeveDeath>
+
+  <!-- EN: The sleeve of {PAWN_labelShort} has died. Cause: {1}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
+  <AC.PawnDiedBecauseOf>L'enveloppe de {PAWN_labelShort} est morte. Cause : {1}.</AC.PawnDiedBecauseOf>
+
+  <!-- EN: The sleeve of {1_labelShort} has died. -->
+  <!-- Conserver tels quels : {1_labelShort} -->
+  <AC.PawnDied>L'enveloppe de {1_labelShort} est morte.</AC.PawnDied>
+
+  <!-- EN: Sleeve of -->
+  <AC.SleveOf>Enveloppe de</AC.SleveOf>
+
+  <!-- EN: Take empty sleeve to sleeve casket or medical bed. -->
+  <AC.TakeToSleeveCasketOrMedicalBed>Porter l'enveloppe vide dans un caisson à enveloppe ou un lit médical.</AC.TakeToSleeveCasketOrMedicalBed>
+
+  <!-- EN: Cannot take: No reachable, unreserved sleeve casket or medical bed at a safe temperature. -->
+  <AC.CannotTakeToSleeveCasketOrMedicalBed>Transport impossible : aucun caisson à enveloppe ni lit médical accessible, non réservé et à température sûre.</AC.CannotTakeToSleeveCasketOrMedicalBed>
+
+  <!-- EN: Grow sleeve -->
+  <AC.CreateSleeveBody>Cultiver une enveloppe</AC.CreateSleeveBody>
+
+  <!-- EN: Sleeve Customization -->
+  <AC.SleeveCustomization>Personnalisation de l'enveloppe</AC.SleeveCustomization>
+
+  <!-- EN: No Sleeve -->
+  <AC.NoSleeve>Aucune enveloppe</AC.NoSleeve>
+
+  <!-- EN: Sleeve -->
+  <AC.Sleeve>Enveloppe</AC.Sleeve>
+
+  <!-- EN: Create a new baseliner or xenotype sleeve using available xenogerms. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CreateSleeveBodyDesc>Crée une nouvelle enveloppe, humaine ou d'un xénotype, à partir des xénogermes disponibles.</AC.CreateSleeveBodyDesc>
+
+  <!-- EN: Gene options -->
+  <!-- Contexte: Option / entrée de menu -->
+  <AC.GeneOptions>Options des gènes</AC.GeneOptions>
+
+  <!-- EN: Body options -->
+  <!-- Contexte: Option / entrée de menu -->
+  <AC.BodyOptions>Options du corps</AC.BodyOptions>
+
+  <!-- EN: The selected xenogerm will be consumed in the process. If no xenogerm is selected, the sleeve will be grown as a "Baseliner". -->
+  <AC.XenogermExplanation>Le xénogerme choisi sera consommé. Si aucun xénogerme n'est choisi, l'enveloppe sera celle d'un « humain ».</AC.XenogermExplanation>
+
+  <!-- EN: Available options depend on the genes of the selected xenogerm. Chosen options will be used as active genes, while conflicting ones will be dormant. -->
+  <!-- Contexte: Option / entrée de menu -->
+  <AC.GeneOptionsExplanation>Les options disponibles dépendent des gènes du xénogerme choisi. Les options retenues seront utilisées comme gènes actifs et les gènes incompatibles seront dormants.</AC.GeneOptionsExplanation>
+
+  <!-- EN: Baseliner skin and hair colour options are always available. Chosen options will be used as active genes, while conflicting ones will be dormant. -->
+  <!-- Contexte: Option / entrée de menu -->
+  <AC.BodyOptionsExplanation>Les couleurs de peau et de cheveux des humains sont toujours disponibles. Les options retenues seront utilisées comme gènes actifs et les gènes incompatibles seront dormants.</AC.BodyOptionsExplanation>
+
+  <!-- EN: Grow non-archotech genes in xenogerm as germline genes: -->
+  <AC.ConvertGenesToGermline>Cultiver les gènes non archotech du xénogerme comme gènes germinaux :</AC.ConvertGenesToGermline>
+
+  <!-- EN: Due to lack of power, the sleeve will be lost in {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.PowerSleeveWillBeLostIn>Faute d'énergie, l'enveloppe sera perdue dans {0}.</AC.PowerSleeveWillBeLostIn>
+
+  <!-- EN: Due to lack of neutroamine, the sleeve will be lost in {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.FuelSleeveWillBeLostIn>Faute de neutroamine, l'enveloppe sera perdue dans {0}.</AC.FuelSleeveWillBeLostIn>
+
+  <!-- EN: Due to lack of neutroamine, the sleeve will begin to deteriorate in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.FuelSleeveWillBeDeteriorated>Faute de neutroamine, l'enveloppe commencera à se détériorer dans {0}</AC.FuelSleeveWillBeDeteriorated>
+
+  <!-- EN: Due to lack of neutroamine, the sleeve is deteriorating. -->
+  <AC.FuelSleeveIsDeteriorating>Faute de neutroamine, l'enveloppe se détériore.</AC.FuelSleeveIsDeteriorating>
+
+  <!-- EN: Race -->
+  <!-- Auto (mémoire de traduction, autre mod : hali.randomgenesatstart) : à relire -->
+  <AC.Race>Race</AC.Race>
+
+  <!-- EN: Xenotype -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <AC.Xenotype>Xénotype</AC.Xenotype>
+
+  <!-- EN: Sleeve quality -->
+  <AC.SleeveQuality>Qualité d'enveloppe</AC.SleeveQuality>
+
+  <!-- EN: Sleeve beauty -->
+  <AC.SleeveBeauty>Beauté de l'enveloppe</AC.SleeveBeauty>
+
+  <!-- EN: When you press Accept, a sleeve will begin growing in this sleeve gestator. During growth, it will require a constant power connection as well as a neutroamine connection via neutro pipes. When the timer finishes, the sleeve can be extracted and either used straight away or inserted into a sleeve casket. -->
+  <AC.SleeveCustomizationExplanation>Quand vous cliquez sur Accepter, la croissance d'une enveloppe commence dans ce gestator d'enveloppes. Pendant ce temps, il doit rester alimenté en électricité, ainsi qu'en neutroamine par des conduits de neutroamine. Une fois le délai écoulé, l'enveloppe peut être extraite, puis utilisée aussitôt ou placée dans un caisson à enveloppe.</AC.SleeveCustomizationExplanation>
+
+  <!-- EN: Save template -->
+  <AC.SaveTemplate>Enregistrer le modèle</AC.SaveTemplate>
+
+  <!-- EN: Load template -->
+  <AC.LoadTemplate>Charger un modèle</AC.LoadTemplate>
+
+  <!-- EN: Cancel the sleeve growing process. -->
+  <AC.CancelSleeveBodyGrowing>Annule la croissance de l'enveloppe en cours.</AC.CancelSleeveBodyGrowing>
+
+  <!-- EN: Cancel sleeve growing. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CancelSleeveBodyGrowingDesc>Annuler la croissance de l'enveloppe.</AC.CancelSleeveBodyGrowingDesc>
+
+  <!-- EN: Body shape -->
+  <AC.BodyShape>Silhouette</AC.BodyShape>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <AC.Cancel>Annuler</AC.Cancel>
+
+  <!-- EN: Growth progress:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <AC.GrowthProgress>Progression de la croissance : </AC.GrowthProgress>
+
+  <!-- EN: Hair colour -->
+  <AC.HairColour>Couleur des cheveux</AC.HairColour>
+
+  <!-- EN: Hair type -->
+  <AC.HairType>Type de cheveux</AC.HairType>
+
+  <!-- EN: Head shape -->
+  <AC.HeadShape>Forme de la tête</AC.HeadShape>
+
+  <!-- EN: Beard type -->
+  <AC.BeardType>Type de barbe</AC.BeardType>
+
+  <!-- EN: Skin colour -->
+  <AC.SkinColour>Couleur de peau</AC.SkinColour>
+
+  <!-- EN: Total time to grow: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.TimeToGrow>Durée totale de croissance : {0}</AC.TimeToGrow>
+
+  <!-- EN: Total neutroamine needed: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.GrowCost>Neutroamine totale nécessaire : {0}</AC.GrowCost>
+
+  <!-- EN: Select race -->
+  <AC.SelectRace>Choisir la race</AC.SelectRace>
+
+  <!-- EN: Clone sleeve -->
+  <AC.CloneSleeve>Cloner une enveloppe</AC.CloneSleeve>
+
+  <!-- EN: Create a sleeve based on an existing pawn, including endogenes. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CloneSleeveDesc>Crée une enveloppe à partir d'une personne existante, endogènes compris.</AC.CloneSleeveDesc>
+
+  <!-- EN: Sleeve gestator is running out of neutroamine -->
+  <AC.IsRunningOutFuel>Le gestator d'enveloppes va manquer de neutroamine</AC.IsRunningOutFuel>
+
+  <!-- EN: Sleeve gestator is running out of power -->
+  <AC.IsRunningOutPower>Le gestator d'enveloppes va manquer d'énergie</AC.IsRunningOutPower>
+
+  <!-- EN: Sleeve body in the gestator is dead -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <AC.SleeveIngestatorIsDead>Le corps dans le gestator est mort</AC.SleeveIngestatorIsDead>
+
+  <!-- EN: Repurpose corpse -->
+  <AC.RepurposeCorpse>Réutiliser un cadavre</AC.RepurposeCorpse>
+
+  <!-- EN: Repurpose a corpse that is not fully rotten and turn it into an empty sleeve. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.RepurposeCorpseDesc>Réutilise un cadavre qui n'est pas entièrement décomposé pour en faire une enveloppe vide.</AC.RepurposeCorpseDesc>
+
+  <!-- EN: Sleeve grower is occupied. -->
+  <AC.SleeveGrowerIsOccupied>Le gestator d'enveloppes est occupé.</AC.SleeveGrowerIsOccupied>
+
+  <!-- EN: Cancel repurposing corpse -->
+  <AC.CancelRepurposingCorpse>Annuler la réutilisation du cadavre</AC.CancelRepurposingCorpse>
+
+  <!-- EN: Cancel repurposing the corpse into an empty sleeve. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CancelRepurposingCorpseDesc>Annule la transformation du cadavre en enveloppe vide.</AC.CancelRepurposingCorpseDesc>
+
+  <!-- EN: Neural stack must be removed first. -->
+  <AC.NeuralStackMustBeRemovedFirst>La pile corticale doit d'abord être retirée.</AC.NeuralStackMustBeRemovedFirst>
+
+  <!-- EN: Cannot repurpose a corpse with a missing head. -->
+  <AC.CannotRepurposeCorspeWithoutHead>Impossible de réutiliser un cadavre sans tête.</AC.CannotRepurposeCorspeWithoutHead>
+
+  <!-- EN: Saved Sleeve Design could not be fully loaded. Missing required xenogerm! -->
+  <AC.SleeveDesignCouldntBeFullyLoaded>Le modèle d'enveloppe enregistré n'a pas pu être entièrement chargé. Le xénogerme requis est manquant !</AC.SleeveDesignCouldntBeFullyLoaded>
+
+  <!-- EN: {PAWN_nameDef}'s body couldn't be fully copied. The following xenogenes were skipped: {1} -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {1} -->
+  <AC.PawnBodyCouldntBeFullyCopied>Le corps de {PAWN_nameDef} n'a pas pu être entièrement copié. Les xénogènes suivants ont été ignorés : {1}</AC.PawnBodyCouldntBeFullyCopied>
+
+  <!-- EN: Start growing -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.questionableethicsenhanced) : à relire -->
+  <AC.StartGrowing>Lancer la culture</AC.StartGrowing>
+
+  <!-- EN: Sleeve gestator: Finished growing sleeve! -->
+  <AC.FinishedGrowingSleeve>Gestator d'enveloppes : croissance terminée !</AC.FinishedGrowingSleeve>
+
+  <!-- EN: Age: -->
+  <AC.SleeveAge>Âge :</AC.SleeveAge>
+
+  <!-- EN: {0} years old -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.YearsOld>{0} ans</AC.YearsOld>
+
+  <!-- EN: Psychic sensitivity -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.syrindividuality) : à relire -->
+  <AC.PsychicSensitivity>Sensibilité psychique</AC.PsychicSensitivity>
+
+  <!-- EN: Corpse repurposing is in progress. -->
+  <AC.CorpseRepurposingIsInProcess>Réutilisation d'un cadavre en cours.</AC.CorpseRepurposingIsInProcess>
+
+  <!-- EN: Sleeve growing is in progress. -->
+  <AC.SleeveGrowingIsInProcess>Croissance d'une enveloppe en cours.</AC.SleeveGrowingIsInProcess>
+
+  <!-- EN: Neural Matrix Management -->
+  <AC.NeuralMatrixManagement>Gestion de la matrice neuronale</AC.NeuralMatrixManagement>
+
+  <!-- EN: Manage Neural Matrix -->
+  <AC.ManageNeuralMatrix>Gérer la matrice neuronale</AC.ManageNeuralMatrix>
+
+  <!-- EN: Manage stacks stored or registered with the neural matrix. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.ManageNeuralMatrixDesc>Gérer les piles stockées dans la matrice neuronale ou enregistrées auprès d'elle.</AC.ManageNeuralMatrixDesc>
+
+  <!-- EN: Storage filters -->
+  <AC.StorageFilters>Filtres de stockage</AC.StorageFilters>
+
+  <!-- EN: *Allow colonist stacks -->
+  <AC.AllowColonistNeuralStacks>*Autoriser les piles de colons</AC.AllowColonistNeuralStacks>
+
+  <!-- EN: *Allow stranger stacks -->
+  <AC.AllowStrangerNeuralStacks>*Autoriser les piles d'étrangers</AC.AllowStrangerNeuralStacks>
+
+  <!-- EN: *Allow hostile stacks -->
+  <AC.AllowHostileNeuralStacks>*Autoriser les piles hostiles</AC.AllowHostileNeuralStacks>
+
+  <!-- EN: Register {0} with the neural matrix. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.TooltipTrackStack>Enregistrer {0} auprès de la matrice neuronale.</AC.TooltipTrackStack>
+
+  <!-- EN: Implant {0} into an empty sleeve. The stack will stay registered with the neural matrix and will continue to be tracked. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.TooltipImplantStack>Implanter {0} dans une enveloppe vide. La pile restera enregistrée auprès de la matrice neuronale et continuera d'être suivie.</AC.TooltipImplantStack>
+
+  <!-- EN: Drop stack onto the ground. The stack will stay registered with the neural matrix and will continue to be tracked. -->
+  <!-- Contexte: Infobulle -->
+  <AC.TooltipRemoveStack>Poser la pile au sol. Elle restera enregistrée auprès de la matrice neuronale et continuera d'être suivie.</AC.TooltipRemoveStack>
+
+  <!-- EN: Unregister {0}. It will still be stored inside the neural matrix storage, but no longer be tracked. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.TooltipStopManaging>Ne plus enregistrer {0}. La pile restera stockée dans la matrice neuronale, mais ne sera plus suivie.</AC.TooltipStopManaging>
+
+  <!-- EN: Needlecast {0} into any sleeve with an installed neural receiver. The stack will not be removed from the neural matrix. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.TooltipNeedlecast>Hyperdiffuser {0} vers une enveloppe équipée d'un récepteur neuronal. La pile ne sera pas retirée de la matrice neuronale.</AC.TooltipNeedlecast>
+
+  <!-- EN: Drop all contained stacks onto the ground. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.EjectAllNeuralStacksDesc>Pose au sol toutes les piles contenues.</AC.EjectAllNeuralStacksDesc>
+
+  <!-- EN: Eject this stack from the matrix. -->
+  <!-- Contexte: Infobulle -->
+  <AC.EjectNeuralStackTooltip>Éjecter cette pile de la matrice.</AC.EjectNeuralStackTooltip>
+
+  <!-- EN: Do you really want to eject {0}? It will be immediately ejected onto the ground nearby. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.EjectNeuralStackConfirmation>Voulez-vous vraiment éjecter {0} ? La pile sera aussitôt éjectée au sol, à proximité.</AC.EjectNeuralStackConfirmation>
+
+  <!-- EN: Erase this neural stack irreversibly. -->
+  <!-- Contexte: Infobulle -->
+  <AC.EraseNeuralStackTooltip>Effacer cette pile corticale de façon irréversible.</AC.EraseNeuralStackTooltip>
+
+  <!-- EN: Do you really want to erase {0}? It will be immediately destroyed. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.EraseNeuralStackConfirmation>Voulez-vous vraiment effacer {0} ? La pile sera aussitôt détruite.</AC.EraseNeuralStackConfirmation>
+
+  <!-- EN: Contents -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <AC.NeuralStackStorage>Contenu</AC.NeuralStackStorage>
+
+  <!-- EN: Stacks stored: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AC.NeuralStacksStored>Piles stockées : {0}/{1}</AC.NeuralStacksStored>
+
+  <!-- EN: Stacks stored: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AC.StacksStored>Piles stockées : {0} / {1}</AC.StacksStored>
+
+  <!-- EN: Stacks tracked: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.StacksTracked>Piles suivies : {0}</AC.StacksTracked>
+
+  <!-- EN: Eject this stack from the stack cache. -->
+  <!-- Contexte: Infobulle -->
+  <AC.EjectStackTooltip>Éjecter cette pile de la réserve.</AC.EjectStackTooltip>
+
+  <!-- EN: Do you really want to eject {0}? It will be immediately ejected onto the ground nearby. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.EjectStackConfirmation>Voulez-vous vraiment éjecter {0} ? La pile sera aussitôt éjectée au sol, à proximité.</AC.EjectStackConfirmation>
+
+  <!-- EN: Contents -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <AC.StackStorage>Contenu</AC.StackStorage>
+
+  <!-- EN: Stacks stored: ({0}/{1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AC.NeuralStacksInCache>Piles stockées : ({0}/{1})</AC.NeuralStacksInCache>
+
+  <!-- EN: *Allow colonist stacks -->
+  <AC.AllowColonistStacks>*Autoriser les piles de colons</AC.AllowColonistStacks>
+
+  <!-- EN: *Allow stranger stacks -->
+  <AC.AllowStrangerStacks>*Autoriser les piles d'étrangers</AC.AllowStrangerStacks>
+
+  <!-- EN: *Allow hostile stacks -->
+  <AC.AllowHostileStacks>*Autoriser les piles hostiles</AC.AllowHostileStacks>
+
+  <!-- EN: Status -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <AC.Status>État</AC.Status>
+
+  <!-- EN: Tracked -->
+  <AC.Tracked>Suivie</AC.Tracked>
+
+  <!-- EN: Untracked -->
+  <AC.Untracked>Non suivie</AC.Untracked>
+
+  <!-- EN: Sleeved -->
+  <AC.Sleeved>Dans une enveloppe</AC.Sleeved>
+
+  <!-- EN: Dead -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <AC.Dead>Mort</AC.Dead>
+
+  <!-- EN: Needlecasting -->
+  <AC.Needlecasting>En hyperdiffusion</AC.Needlecasting>
+
+  <!-- EN: Stored -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <AC.Stored>Rangée</AC.Stored>
+
+  <!-- EN: Dormant -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <AC.Dormant>Dormante</AC.Dormant>
+
+  <!-- EN: Lost -->
+  <AC.Lost>Perdue</AC.Lost>
+
+  <!-- EN: Out of range -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <AC.OutOfRange>Hors de portée</AC.OutOfRange>
+
+  <!-- EN: Low consciousness -->
+  <AC.LowConscioussness>Conscience faible</AC.LowConscioussness>
+
+  <!-- EN: Stack Information -->
+  <AC.StackInformation>Informations sur la pile</AC.StackInformation>
+
+  <!-- EN: Current status -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC.CurrentlyStatus>État actuel</AC.CurrentlyStatus>
+
+  <!-- EN: Original Gender -->
+  <AC.OriginalGender>Sexe d'origine</AC.OriginalGender>
+
+  <!-- EN: Needlecasting range -->
+  <AC.NeedlecastingRange>Portée d'hyperdiffusion</AC.NeedlecastingRange>
+
+  <!-- EN: Stack Degradation: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.StackDegradation>Dégradation de la pile : {0}</AC.StackDegradation>
+
+  <!-- EN: Eject all -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <AC.EjectAll>Tout éjecter</AC.EjectAll>
+
+  <!-- EN: Colonists -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AC.Colonists>Colons</AC.Colonists>
+
+  <!-- EN: Friendly -->
+  <!-- Auto (mémoire de traduction, autre mod : brrainz.cameraplus) : à relire -->
+  <AC.Friendly>Alliés</AC.Friendly>
+
+  <!-- EN: Hostile -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <AC.Hostile>Hostiles</AC.Hostile>
+
+  <!-- EN: Male -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vee) : à relire -->
+  <AC.Male>Homme</AC.Male>
+
+  <!-- EN: Archostack -->
+  <AC.Archostack>Archopile</AC.Archostack>
+
+  <!-- EN: Duplicates -->
+  <AC.Duplicates>Doubles</AC.Duplicates>
+
+  <!-- EN: Local only -->
+  <AC.LocalOnly>Carte locale seulement</AC.LocalOnly>
+
+  <!-- EN: Stack Configuration -->
+  <AC.StackConfiguration>Configuration de la pile</AC.StackConfiguration>
+
+  <!-- EN: Autobank Stack -->
+  <AC.AutobankStack>Stockage auto de la pile</AC.AutobankStack>
+
+  <!-- EN: Stop needlecasting {0} into {1}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AC.TooltipStopNeedlecasting>Arrêter l'hyperdiffusion de {0} vers {1}.</AC.TooltipStopNeedlecasting>
+
+  <!-- EN: Cancel implanting {0} into {1}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AC.TooltipCancelImplanting>Annuler l'implantation de {0} dans {1}.</AC.TooltipCancelImplanting>
+
+  <!-- EN: Is copy -->
+  <AC.IsCopy>Est une copie</AC.IsCopy>
+
+  <!-- EN: True -->
+  <AC.True>Oui</AC.True>
+
+  <!-- EN: False -->
+  <AC.False>Non</AC.False>
+
+  <!-- EN: Relationships of {0} unavailable. \n\nStack must be sleeved or needlecasting to show relationships. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.RelationshipsUnavailable>Relations de {0} non disponibles.\n\nLa pile doit être dans une enveloppe ou en hyperdiffusion pour afficher les relations.</AC.RelationshipsUnavailable>
+
+  <!-- EN: Needs of {0} unavailable. \n\nStack must be sleeved or needlecasting to show needs. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.NeedsUnavailable>Besoins de {0} non disponibles.\n\nLa pile doit être dans une enveloppe ou en hyperdiffusion pour afficher les besoins.</AC.NeedsUnavailable>
+
+  <!-- EN: No stacks currently registered -->
+  <AC.NoStacksRegistered>Aucune pile enregistrée</AC.NoStacksRegistered>
+
+  <!-- EN: No untracked stacks stored -->
+  <AC.NoUntrackedStacksStored>Aucune pile non suivie stockée</AC.NoUntrackedStacksStored>
+
+  <!-- EN: tile -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <AC.Tile>case</AC.Tile>
+
+  <!-- EN: Tune this casting relay to a neural matrix. Tuning will take {0} to complete. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.StackRelayTuningDesc>Régler ce relais d'hyperdiffusion sur une matrice neuronale. Le réglage prendra {0}.</AC.StackRelayTuningDesc>
+
+  <!-- EN: Retune this casting relay to another neural matrix. Retuning will take {0} to complete. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.StackRelayRetuningDesc>Régler ce relais d'hyperdiffusion sur une autre matrice neuronale. Le nouveau réglage prendra {0}.</AC.StackRelayRetuningDesc>
+
+  <!-- EN: Connected relays -->
+  <AC.ConnectedRelays>Relais connectés</AC.ConnectedRelays>
+
+  <!-- EN: Max range: -->
+  <AC.MaxRange>Portée max :</AC.MaxRange>
+
+  <!-- EN: {0} world tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.WorldTiles>{0} cases du monde</AC.WorldTiles>
+
+  <!-- EN: Call psylink neuroformers -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AC.CommandCallsNeuroformers>Appeler des neuro-formateurs de lien psychique</AC.CommandCallsNeuroformers>
+
+  <!-- EN: Install body parts -->
+  <AC.SetBodyParts>Installer des parties du corps</AC.SetBodyParts>
+
+  <!-- EN: Copy -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <AC.Copy>Copie</AC.Copy>
+
+  <!-- EN: Original -->
+  <AC.Original>Original</AC.Original>
+
+  <!-- EN: Search -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaprefabs) : à relire -->
+  <AC.Search>Rechercher</AC.Search>
+
+  <!-- EN: Add filter -->
+  <AC.AddFilter>Ajouter un filtre</AC.AddFilter>
+
+  <!-- EN: Is empty sleeve -->
+  <AC.IsEmptySleeve>Est une enveloppe vide</AC.IsEmptySleeve>
+
+  <!-- EN: Charge cuirassier belt -->
+  <AC.ChargeCuirassierBelt>Recharger la ceinture de cuirassier</AC.ChargeCuirassierBelt>
+
+  <!-- EN: Needlecasting -->
+  <AC.NeedlecastingCaster>En hyperdiffusion</AC.NeedlecastingCaster>
+
+  <!-- EN: Used for needlecasting by {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.NeedlecastingTarget>Utilisée en hyperdiffusion par {0}</AC.NeedlecastingTarget>
+
+  <!-- EN: A cuirassier belt that will attempt to stop incoming projectiles or shrapnel, while not preventing the wearer from firing out. Just like a regular shield belt, it is susceptible to EMP.\n\nCuirassier belts do not recharge themselves; they need to be manually charged from a power grid, using batteries, rechargers or exposed conduits. -->
+  <!-- Contexte: Infobulle -->
+  <AC.CuirassierBeltTooltip>Une ceinture de cuirassier, qui tente d'arrêter les projectiles et les éclats sans empêcher son porteur de tirer. Comme un bouclier d'énergie classique, elle est sensible aux IEM.\n\nLes ceintures de cuirassier ne se rechargent pas d'elles-mêmes : il faut les recharger à la main sur un réseau électrique, à l'aide de batteries, de rechargeurs ou de conduits apparents.</AC.CuirassierBeltTooltip>
+
+  <!-- EN: Cannot use: No Neural Matrix nearby. -->
+  <AC.NoConnectedMatrix>Utilisation impossible : pas de matrice neuronale à proximité.</AC.NoConnectedMatrix>
+
+  <!-- EN: Cannot use: Connected Neural Matrix is not powered. -->
+  <AC.ConnectedMatrixHasNoPower>Utilisation impossible : la matrice neuronale connectée n'est pas alimentée.</AC.ConnectedMatrixHasNoPower>
+
+  <!-- EN: Warning: The stack you are trying to factory reset does not belong to your faction.\n\nIf you erase the content from a non-colonist stack from another faction, their entire faction may become your enemy. -->
+  <AC.WipingFriendlyStackWarning>Attention : la pile dont vous voulez rétablir la configuration d'usine n'appartient pas à votre faction.\n\nSi vous effacez le contenu d'une pile d'une autre faction, toute cette faction peut devenir votre ennemie.</AC.WipingFriendlyStackWarning>
+
+  <!-- EN: Warning: The stack you are trying to duplicate does not belong to your faction.\n\nIf you make a copy of the content from a non-colonist stack from another faction, their entire faction may become your enemy. -->
+  <AC.DuplicatingFriendlyStackWarning>Attention : la pile que vous voulez dupliquer n'appartient pas à votre faction.\n\nSi vous copiez le contenu d'une pile d'une autre faction, toute cette faction peut devenir votre ennemie.</AC.DuplicatingFriendlyStackWarning>
+
+  <!-- EN: The stack you are trying to edit does not belong to your faction.\n\nIf you edit the content from a non-colonist stack from another faction, their entire faction may become your enemy. -->
+  <AC.EditingFriendlyStackWarning>La pile que vous voulez modifier n'appartient pas à votre faction.\n\nSi vous modifiez le contenu d'une pile d'une autre faction, toute cette faction peut devenir votre ennemie.</AC.EditingFriendlyStackWarning>
+
+  <!-- EN: This stack is already scheduled for resetting at a neural editor. Remove the bill to add a new operation. -->
+  <AC.AlreadyOrderedToWipeStack>La réinitialisation de cette pile est déjà prévue à un éditeur neuronal. Supprimez l'ordre pour ajouter une nouvelle opération.</AC.AlreadyOrderedToWipeStack>
+
+  <!-- EN: This stack is already scheduled for editing at a neural editor. Remove the bill to add a new operation. -->
+  <AC.AlreadyOrderedToEditStack>La modification de cette pile est déjà prévue à un éditeur neuronal. Supprimez l'ordre pour ajouter une nouvelle opération.</AC.AlreadyOrderedToEditStack>
+
+  <!-- EN: This stack is already scheduled for duplication at a neural editor. Remove the bill to add a new operation. -->
+  <AC.AlreadyOrderedToDuplicateStack>La duplication de cette pile est déjà prévue à un éditeur neuronal. Supprimez l'ordre pour ajouter une nouvelle opération.</AC.AlreadyOrderedToDuplicateStack>
+
+  <!-- EN: This stack is already scheduled for restoration at a neural editor. Remove the bill to add a new operation. -->
+  <AC.AlreadyOrderedToRestoreStack>La restauration de cette pile est déjà prévue à un éditeur neuronal. Supprimez l'ordre pour ajouter une nouvelle opération.</AC.AlreadyOrderedToRestoreStack>
+
+  <!-- EN: This biocoded item is already scheduled for resetting at a neural editor. Remove the bill to add a new operation. -->
+  <AC.AlreadyOrderedToResetBiocodedThing>La réinitialisation de cet objet biocodé est déjà prévue à un éditeur neuronal. Supprimez l'ordre pour ajouter une nouvelle opération.</AC.AlreadyOrderedToResetBiocodedThing>
+
+  <!-- EN: This persona weapon is already scheduled for unbonding at a neural editor. Remove the bill to add a new operation. -->
+  <AC.AlreadyOrderedToUnboundPersonaThing>La rupture du lien de cette arme consciente est déjà prévue à un éditeur neuronal. Supprimez l'ordre pour ajouter une nouvelle opération.</AC.AlreadyOrderedToUnboundPersonaThing>
+
+  <!-- EN: Resetting biocoded equipment: Failed, {0} destroyed! -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.ResettingBiocodedFailed>Réinitialisation de l'équipement biocodé : échec, objet détruit : {0} !</AC.ResettingBiocodedFailed>
+
+  <!-- EN: Resetting biocoded equipment: Successful! {0} is unlocked. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.ResettingBiocodedSuccess>Réinitialisation de l'équipement biocodé : réussite ! Objet déverrouillé : {0}.</AC.ResettingBiocodedSuccess>
+
+  <!-- EN: Unbonding persona weapon: Failed, {0} destroyed! -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.UnbondingPersonaFailed>Rupture du lien de l'arme consciente : échec, arme détruite : {0} !</AC.UnbondingPersonaFailed>
+
+  <!-- EN: Unbonding persona weapon: Successful! {0} is unbound. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.UnbondingPersonaSuccess>Rupture du lien de l'arme consciente : réussite ! Arme déliée : {0}.</AC.UnbondingPersonaSuccess>
+
+  <!-- EN: Edit Neural Stack -->
+  <AC.EditNeuralStack>Modifier la pile corticale</AC.EditNeuralStack>
+
+  <!-- EN: Neural Stacks feature advanced encryption to prevent outside forces from messing with the stored consciousness. Known exploits allow for some data to be edited and rewritten at the cost of stack degradation. -->
+  <AC.NeuralStackEditExplanation>Les piles corticales sont dotées d'un chiffrement avancé qui empêche toute intervention extérieure sur la conscience stockée. Des failles connues permettent de modifier et de réécrire certaines données, au prix d'une dégradation de la pile.</AC.NeuralStackEditExplanation>
+
+  <!-- EN: Backstories -->
+  <!-- Auto (mémoire de traduction, autre mod : m00nl1ght.worldtechlevel) : à relire -->
+  <AC.Backstories>Histoires</AC.Backstories>
+
+  <!-- EN: No disabled work types -->
+  <AC.NoDisabledWorkTypes>Aucun type de travail désactivé</AC.NoDisabledWorkTypes>
+
+  <!-- EN: No skill penalties -->
+  <AC.NoSkillPenalties>Aucun malus de compétence</AC.NoSkillPenalties>
+
+  <!-- EN: Faction allegiance -->
+  <AC.FactionAllegiance>Allégeance de faction</AC.FactionAllegiance>
+
+  <!-- EN: Remove unwaveringly loyal trait: -->
+  <AC.RemoveUnwaveringLoyalTrait>Supprimer la loyauté inébranlable :</AC.RemoveUnwaveringLoyalTrait>
+
+  <!-- EN: Ideology -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <AC.Ideology>Idéologie</AC.Ideology>
+
+  <!-- EN: Belief -->
+  <AC.Belief>Croyance</AC.Belief>
+
+  <!-- EN: Certainty -->
+  <!-- Auto (mémoire de traduction, autre mod : lazyfridaystudio.uirethemed.ideology) : à relire -->
+  <AC.Certainty>Certitude</AC.Certainty>
+
+  <!-- EN: Changing a pawn's ideology will also remove any associated roles from them. -->
+  <AC.ChangingPawnIdeologyWarning>Changer l'idéologie d'une personne lui retire aussi les rôles qui y sont associés.</AC.ChangingPawnIdeologyWarning>
+
+  <!-- EN: Total time to edit: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.TotalTimeToEdit>Durée totale de la modification : {0}</AC.TotalTimeToEdit>
+
+  <!-- EN: Expected stack degradation: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.TotalStackDegradation>Dégradation prévue de la pile : {0}</AC.TotalStackDegradation>
+
+  <!-- EN: WARNING: The more you edit, the higher the stack degradation will be, causing the stored pawn's consciousness to become more and more unstable. Stack degradation will go away over time after the stack is installed in a body, but this can take years. -->
+  <AC.Tutorial>ATTENTION : plus vous modifiez, plus la pile se dégrade et plus la conscience de la personne stockée devient instable. La dégradation s'estompe avec le temps une fois la pile installée dans un corps, mais cela peut prendre des années.</AC.Tutorial>
+
+  <!-- EN: Reset all -->
+  <AC.ResetAll>Tout réinitialiser</AC.ResetAll>
+
+  <!-- EN: Start editing -->
+  <AC.StartEditing>Lancer la modification</AC.StartEditing>
+
+  <!-- EN: Cancel stack reset -->
+  <AC.CancelStackReset>Annuler la réinitialisation de la pile</AC.CancelStackReset>
+
+  <!-- EN: Cancel resetting the neural stack. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CancelStackResetDesc>Annule la réinitialisation de la pile corticale.</AC.CancelStackResetDesc>
+
+  <!-- EN: Cancel stack edit -->
+  <AC.CancelStackEdit>Annuler la modification de la pile</AC.CancelStackEdit>
+
+  <!-- EN: Cancel editing the neural stack. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CancelStackEditDesc>Annule la modification de la pile corticale.</AC.CancelStackEditDesc>
+
+  <!-- EN: Cancel stack duplication -->
+  <AC.CancelStackDuplication>Annuler la duplication de la pile</AC.CancelStackDuplication>
+
+  <!-- EN: Cancel stack duplication. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CancelStackDuplicationDesc>Annule la duplication de la pile.</AC.CancelStackDuplicationDesc>
+
+  <!-- EN: Cancel biocoding reset. -->
+  <AC.CancelBiocodingReset>Annuler la réinitialisation du biocodage.</AC.CancelBiocodingReset>
+
+  <!-- EN: Cancel resetting the biocoded item. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CancelBiocodingResetDesc>Annule la réinitialisation de l'objet biocodé.</AC.CancelBiocodingResetDesc>
+
+  <!-- EN: {PAWN_nameDef} successfully duplicated the neural stack. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.SuccessfullyDuplicatedStack>{PAWN_nameDef} a réussi à dupliquer la pile corticale.</AC.SuccessfullyDuplicatedStack>
+
+  <!-- EN: Cannot {0} while needlecasting. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.CannotModifyWhileNeedlecasting>Impossible en hyperdiffusion : {0}.</AC.CannotModifyWhileNeedlecasting>
+
+  <!-- EN: Cancel persona unbonding. -->
+  <AC.CancelUnbondingPersona>Annuler la rupture du lien de conscience.</AC.CancelUnbondingPersona>
+
+  <!-- EN: Cancel unbonding the persona weapon. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CancelUnbondingPersonaDesc>Annule la rupture du lien de l'arme consciente.</AC.CancelUnbondingPersonaDesc>
+
+  <!-- EN: Enable Stack Spawning -->
+  <AC.EnableStackSpawning>Activer l'apparition des piles</AC.EnableStackSpawning>
+
+  <!-- EN: If disabled, Neural Stacks and Archostacks will NOT spawn on any pawns. You can still craft them, get them as rewards or trade for them. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.EnableStackSpawningDesc>Si l'option est désactivée, les piles corticales et les archopiles n'apparaissent PLUS sur les personnages. Vous pouvez toujours les fabriquer, les recevoir en récompense ou en acheter.</AC.EnableStackSpawningDesc>
+
+  <!-- EN: Enable techstack requirements in research projects -->
+  <AC.EnableTechstackRequirement>Exiger des schémas techniques pour les projets de recherche</AC.EnableTechstackRequirement>
+
+  <!-- EN: Only affects Royalty owners! -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.EnableTechstackRequirementDesc>Ne concerne que les possesseurs de Royalty !</AC.EnableTechstackRequirementDesc>
+
+  <!-- EN: Time to grow sleeve multiplier: -->
+  <AC.TimeToGrowSleeveMultiplier>Multiplicateur de durée de croissance des enveloppes :</AC.TimeToGrowSleeveMultiplier>
+
+  <!-- EN: Multiplier for the overall time needed to grow a new sleeve. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.TimeToGrowSleeveMultiplierDesc>Multiplicateur de la durée totale de croissance d'une nouvelle enveloppe.</AC.TimeToGrowSleeveMultiplierDesc>
+
+  <!-- EN: Cost to grow sleeve multiplier: -->
+  <AC.CostToGrowSleeveMultiplier>Multiplicateur de coût de croissance des enveloppes :</AC.CostToGrowSleeveMultiplier>
+
+  <!-- EN: Multiplier for the overall neutroamine cost needed to grow a new sleeve. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.CostToGrowSleeveMultiplierDesc>Multiplicateur de la neutroamine totale nécessaire à la croissance d'une nouvelle enveloppe.</AC.CostToGrowSleeveMultiplierDesc>
+
+  <!-- EN: Enable Stack Degradation -->
+  <AC.EnableStackDegradation>Activer la dégradation des piles</AC.EnableStackDegradation>
+
+  <!-- EN: If disabled, Neural Stacks can be edited to your heart's content without having to worry about stack degradation. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.EnableStackDegradationDesc>Si l'option est désactivée, les piles corticales peuvent être modifiées à volonté, sans se soucier de leur dégradation.</AC.EnableStackDegradationDesc>
+
+  <!-- EN: Stack editing time gain multiplier: -->
+  <AC.StackEditEditTimeValueMultiplier>Multiplicateur de durée de modification des piles :</AC.StackEditEditTimeValueMultiplier>
+
+  <!-- EN: Multiplier for the overall stack editing time. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.StackEditEditTimeValueMultiplierDesc>Multiplicateur de la durée totale de modification des piles.</AC.StackEditEditTimeValueMultiplierDesc>
+
+  <!-- EN: Stack Degradation gain multiplier: -->
+  <AC.StackEditDegradationValueMultiplier>Multiplicateur de dégradation des piles :</AC.StackEditDegradationValueMultiplier>
+
+  <!-- EN: Multiplies the overall stack degradation that is accumulated through editing. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.StackEditDegradationValueMultiplierDesc>Multiplie la dégradation totale que la pile accumule lors des modifications.</AC.StackEditDegradationValueMultiplierDesc>
+
+  <!-- EN: Enable Archo Stack editing -->
+  <AC.EnableArchostackEditing>Activer la modification des archopiles</AC.EnableArchostackEditing>
+
+  <!-- EN: Allows you to edit the content of Archo Stacks. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.EnableArchostackEditingDesc>Permet de modifier le contenu des archopiles.</AC.EnableArchostackEditingDesc>
+
+  <!-- EN: Colonist stack needs extracting. -->
+  <AC.ColonistStackNeedsExtracting>La pile d'un colon doit être extraite.</AC.ColonistStackNeedsExtracting>
+
+  <!-- EN: These colonists are incapacitated on the ground:\n\n{0}\nSend another colonist to rescue them and carry them back to bed.\n\n(To rescue, select another colonist, then right-click on the victim and select Rescue.) -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.ColonistStackNeedsExtractingDesc>Ces colons sont à terre et hors d'état d'agir :\n\n{0}\nEnvoyez un autre colon les secourir et les ramener au lit.\n\n(Pour secourir, sélectionnez un autre colon, puis faites un clic droit sur la victime et choisissez Secourir.)</AC.ColonistStackNeedsExtractingDesc>
+
+  <!-- EN: Sleeve death doesn't cause gear to be tainted -->
+  <AC.SleeveDeathDoesNotCauseGearTainting>La mort de l'enveloppe ne souille pas l'équipement</AC.SleeveDeathDoesNotCauseGearTainting>
+
+  <!-- EN: Selling neural stacks can create duplicates -->
+  <AC.EnableSoldNeuralStacksCreatingPawnDuplicates>Vendre des piles corticales peut créer des doubles</AC.EnableSoldNeuralStacksCreatingPawnDuplicates>
+
+  <!-- EN: text.todo -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.EnableSoldNeuralStacksCreatingPawnDuplicatesDesc>Texte à venir</AC.EnableSoldNeuralStacksCreatingPawnDuplicatesDesc>
+
+  <!-- EN: Enable neural stacks spawning in ancient dangers -->
+  <AC.EnableNeuralStacksInAncientDangers>Activer l'apparition de piles corticales dans les anciens dangers</AC.EnableNeuralStacksInAncientDangers>
+
+  <!-- EN: text.todo -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.EnableNeuralStacksInAncientDangersDesc>Texte à venir</AC.EnableNeuralStacksInAncientDangersDesc>
+
+  <!-- EN: Enable single-use mental fuses -->
+  <AC.SingleUseMentalFuses>Activer les fusibles mentaux à usage unique</AC.SingleUseMentalFuses>
+
+  <!-- EN: If enabled, mental fuses will "blow" when triggered, requiring a new one to be installed. -->
+  <!-- Contexte: Description / infobulle -->
+  <AC.SingleUseMentalFusesDesc>Si l'option est active, un fusible mental « saute » quand il se déclenche et il faut en installer un nouveau.</AC.SingleUseMentalFusesDesc>
+
+  <!-- EN: Enable "pop" when single-use mental fuses blow. -->
+  <AC.SingleUseMentalFusePop>Activer le « pop » quand un fusible mental à usage unique saute.</AC.SingleUseMentalFusePop>
+
+  <!-- EN: Cannot install stacks into androids without a neural module. -->
+  <AC.CannotInstallStackOnAndroidWithoutNeuralModule>Impossible d'installer une pile sur un androïde sans module neuronal.</AC.CannotInstallStackOnAndroidWithoutNeuralModule>
+
+  <!-- EN: Cannot install an empty stack into an empty sleeve. -->
+  <AC.CannotInstallEmptyStackInEmptySleeve>Impossible d'installer une pile vide dans une enveloppe vide.</AC.CannotInstallEmptyStackInEmptySleeve>
+
+  <!-- EN: Cannot install stacks into this race: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <AC.CannotInstallStackInBodyOfThisRace>Impossible d'installer une pile sur cette race : {0}.</AC.CannotInstallStackInBodyOfThisRace>
+
+  <!-- EN: Cannot install stacks into non-humanlikes. -->
+  <AC.CannotInstallStackInNonHumanlikes>Impossible d'installer une pile sur un non-humanoïde.</AC.CannotInstallStackInNonHumanlikes>
+
+  <!-- EN: Cannot install an active stack into children. -->
+  <AC.CannotInstallActiveStackInChildren>Impossible d'installer une pile active sur un enfant.</AC.CannotInstallActiveStackInChildren>
+
+  <!-- EN: Cannot install stack: Already has a stack installed. -->
+  <AC.CannotInstallAlreadyHaveStack>Installation impossible : une pile est déjà installée.</AC.CannotInstallAlreadyHaveStack>
+
+  <!-- EN: requires artificial parent part -->
+  <AC.RequiresArtificalParentPart>partie parente artificielle requise</AC.RequiresArtificalParentPart>
+
+  <!-- EN: Cannot implant: Remote stack present. -->
+  <AC.CannotInstallNeuralStackWithRemoteStack>Implantation impossible : récepteur neuronal présent.</AC.CannotInstallNeuralStackWithRemoteStack>
+
+  <!-- EN: Cannot implant: Stack present. -->
+  <AC.CannotInstallRemoteStackWithNeuralStack>Implantation impossible : pile présente.</AC.CannotInstallRemoteStackWithNeuralStack>
+
+  <!-- EN: {PAWN_nameDef} has no sleeve. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.PawnHasNoSleeve>{PAWN_nameDef} n'a pas d'enveloppe.</AC.PawnHasNoSleeve>
+
+  <!-- EN: Mental fuse ({PAWN_nameDef}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <AC.TriggeredMentalFuseLabel>Fusible mental ({PAWN_nameDef})</AC.TriggeredMentalFuseLabel>
+
+  <!-- EN: {PAWN_nameDef}'s mental fuse has triggered, preventing a mental break. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.TriggeredMentalFuseText>Le fusible mental de {PAWN_nameDef} s'est déclenché et a évité une crise de nerfs.</AC.TriggeredMentalFuseText>
+
+  <!-- EN: Mental fuse trauma -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC.MentalFuseTraumaLabel>Traumatisme du fusible mental</AC.MentalFuseTraumaLabel>
+
+  <!-- EN: {PAWN_nameDef}'s mental fuse has caused permanent damage to {PAWN_possessive} brain. This damage has caused {PAWN_objective} to develop strange savant-like abilities. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_objective} -->
+  <AC.MentalFuseTraumaText>Le fusible mental de {PAWN_nameDef} a causé des dommages permanents à son cerveau. Ces dommages ont fait naître chez {PAWN_objective} d'étranges facultés, semblables à celles d'un savant.</AC.MentalFuseTraumaText>
+
+  <!-- EN: {PAWN_nameDef}'s mental fuse has been destroyed, and will require replacement. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.MentalFuseBlownText>Le fusible mental de {PAWN_nameDef} a été détruit et devra être remplacé.</AC.MentalFuseBlownText>
+
+  <!-- EN: Requires an installed neural stack. -->
+  <AC.RequiresNeuralStackInstalled>Nécessite une pile corticale installée.</AC.RequiresNeuralStackInstalled>
+
+  <!-- EN: Create neural stack -->
+  <AC.CreateNeuralStack>Créer une pile corticale</AC.CreateNeuralStack>
+
+  <!-- EN: Create skilltrainer -->
+  <AC.CreateSkilltrainer>Créer un neuro-entraîneur</AC.CreateSkilltrainer>
+
+  <!-- EN: Create psytrainer -->
+  <AC.CreatePsytrainer>Créer un entraîneur psychique</AC.CreatePsytrainer>
+
+  <!-- EN: Insufficient skill levels -->
+  <AC.NotSufficientSkillLevels>Niveaux de compétence insuffisants</AC.NotSufficientSkillLevels>
+
+  <!-- EN: No psycaster abilities -->
+  <AC.NoPsycasterAbilities>Aucune capacité psychique</AC.NoPsycasterAbilities>
+
+  <!-- EN: Neural stack creation completed for {PAWN_nameDef}. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.CreatingNeuralStackCompleted>Création de la pile corticale terminée pour {PAWN_nameDef}.</AC.CreatingNeuralStackCompleted>
+
+  <!-- EN: Skilltrainer creation completed for {PAWN_nameDef}. {PAWN_nameDef}'s brain has been destroyed by the neural connector. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.CreatingSkilltrainerCompleted>Création du neuro-entraîneur terminée pour {PAWN_nameDef}. Le connecteur neuronal a détruit son cerveau.</AC.CreatingSkilltrainerCompleted>
+
+  <!-- EN: Psytrainer creation completed for {PAWN_nameDef}. {PAWN_nameDef}'s brain has been destroyed by the neural connector. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.CreatingPsytrainerCompleted>Création de l'entraîneur psychique terminée pour {PAWN_nameDef}. Le connecteur neuronal a détruit son cerveau.</AC.CreatingPsytrainerCompleted>
+
+  <!-- EN: Scanning {PAWN_nameDef} to create a skilltrainer will kill {PAWN_objective}. Are you sure you want to continue?\n\nScanning {PAWN_nameDef} will create a skilltrainer for one of the following skills:\n{1} -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_objective} {1} -->
+  <AC.ConfirmSkilltrainerPawn>Numériser {PAWN_nameDef} pour créer un neuro-entraîneur entraînera sa mort. Voulez-vous vraiment continuer ?\n\nNumériser {PAWN_nameDef} créera un neuro-entraîneur pour l'une des compétences suivantes :\n{1}</AC.ConfirmSkilltrainerPawn>
+
+  <!-- EN: Scanning {PAWN_nameDef} to create a psytrainer will kill {PAWN_objective}. Are you sure you want to continue?\n\nScanning {PAWN_nameDef} will create a psytrainer for one of the following abilities:\n{1} -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_objective} {1} -->
+  <AC.ConfirmPsytrainerPawn>Numériser {PAWN_nameDef} pour créer un entraîneur psychique entraînera sa mort. Voulez-vous vraiment continuer ?\n\nNumériser {PAWN_nameDef} créera un entraîneur psychique pour l'une des capacités suivantes :\n{1}</AC.ConfirmPsytrainerPawn>
+
+  <!-- EN: Cancelling a skilltrainer process will still kill {PAWN_nameDef}. Are you sure you want to continue? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.ConfirmCancelSkilltrainerPawn>Même annulée, la création d'un neuro-entraîneur tuera {PAWN_nameDef}. Voulez-vous vraiment continuer ?</AC.ConfirmCancelSkilltrainerPawn>
+
+  <!-- EN: Cancelling a psytrainer process will still kill {PAWN_nameDef}. Are you sure you want to continue? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.ConfirmCancelPsytrainerPawn>Même annulée, la création d'un entraîneur psychique tuera {PAWN_nameDef}. Voulez-vous vraiment continuer ?</AC.ConfirmCancelPsytrainerPawn>
+
+  <!-- EN: Already registered with the selected neural matrix -->
+  <AC.AlreadyRegisteredToMatrix>Déjà enregistrée auprès de la matrice neuronale choisie</AC.AlreadyRegisteredToMatrix>
+
+  <!-- EN: Stack of {PAWN_nameDef} successfully registered with the neural matrix. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.RegisteringStackCompleted>La pile de {PAWN_nameDef} a été enregistrée auprès de la matrice neuronale.</AC.RegisteringStackCompleted>
+
+  <!-- EN: Register stack -->
+  <AC.RegisterStack>Enregistrer la pile</AC.RegisterStack>
+
+  <!-- EN: {PAWN_nameDef}'s brain has been destroyed by the neural connector. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.MessagePawnKilledNeuralConnector>Le connecteur neuronal a détruit le cerveau de {PAWN_nameDef}.</AC.MessagePawnKilledNeuralConnector>
+
+  <!-- EN: Creating a skilltrainer from {PAWN_nameDef} -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.CreatingSkillTrainer>Création d'un neuro-entraîneur à partir de {PAWN_nameDef}</AC.CreatingSkillTrainer>
+
+  <!-- EN: Creating a psytrainer for {PAWN_labelShort} -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <AC.CreatingPsytrainer>Création d'un entraîneur psychique à partir de {PAWN_labelShort}</AC.CreatingPsytrainer>
+
+  <!-- EN: Registering the stack of {PAWN_nameDef} -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <AC.RegisteringStack>Enregistrement de la pile de {PAWN_nameDef}</AC.RegisteringStack>
+
+  <!-- EN: Once imprinted to a user, the weapon cannot be used by anyone else until its biocoding is reset again. Are you sure you want to equip this item? -->
+  <AC.BiocodableEquipWarning>Une fois l'empreinte d'un utilisateur prise, personne d'autre ne pourra utiliser l'arme tant que son biocodage n'aura pas été réinitialisé. Voulez-vous vraiment équiper cet objet ?</AC.BiocodableEquipWarning>
+
+  <!-- EN: Biocoding: Ready to imprint. -->
+  <AC.BiocodingNotYetImprinted>Biocodage : prêt pour l'empreinte.</AC.BiocodingNotYetImprinted>
+
+</LanguageData>

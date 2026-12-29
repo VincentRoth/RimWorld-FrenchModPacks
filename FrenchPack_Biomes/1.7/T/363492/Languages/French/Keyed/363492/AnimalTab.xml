@@ -77,7 +77,7 @@
   <!-- EN: Showing {0} animals\n\nClick to show {1} animals -->
   <!-- Contexte: Infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
-  <AnimalTab.FilterTip>{0} animaux affichés\n\nCliquez pour afficher {1} animaux</AnimalTab.FilterTip>
+  <AnimalTab.FilterTip>Animaux affichés : {0}\n\nCliquez pour afficher : {1}</AnimalTab.FilterTip>
 
   <!-- EN: Showing animals trained in {0}\n\nClick to change filter -->
   <!-- Contexte: Infobulle -->
@@ -100,7 +100,7 @@
 
   <!-- EN: {0} of {1} animals shown -->
   <!-- Conserver tels quels : {0} {1} -->
-  <AnimalTab.XofYShown>{0} animaux affichés sur {1}</AnimalTab.XofYShown>
+  <AnimalTab.XofYShown>Animaux affichés : {0} sur {1}</AnimalTab.XofYShown>
 
   <!-- EN: Showing animals bonded with {0}\n\nClick to change filter -->
   <!-- Conserver tels quels : {0} -->

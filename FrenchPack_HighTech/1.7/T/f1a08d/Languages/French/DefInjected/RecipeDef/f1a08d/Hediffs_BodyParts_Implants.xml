@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install voice synthesizer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <AC_InstallVoiceSynthesizer.label>installer un synthétiseur vocal</AC_InstallVoiceSynthesizer.label>
+
+  <!-- EN: Install a voice synthesizer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_InstallVoiceSynthesizer.description>Installer un synthétiseur vocal.</AC_InstallVoiceSynthesizer.description>
+
+  <!-- EN: Installing voice synthesizer. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_InstallVoiceSynthesizer.jobString>Installe un synthétiseur vocal.</AC_InstallVoiceSynthesizer.jobString>
+
+  <!-- EN: remove voice synthesizer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <AC_RemoveVoiceSynthesizer.label>retirer un synthétiseur vocal</AC_RemoveVoiceSynthesizer.label>
+
+  <!-- EN: Remove voice synthesizer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_RemoveVoiceSynthesizer.description>Retirer un synthétiseur vocal.</AC_RemoveVoiceSynthesizer.description>
+
+  <!-- EN: Removing voice synthesizer. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_RemoveVoiceSynthesizer.jobString>Retire un synthétiseur vocal.</AC_RemoveVoiceSynthesizer.jobString>
+
+  <!-- EN: install mental fuse -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <AC_InstallMentalFuse.label>installer un fusible mental</AC_InstallMentalFuse.label>
+
+  <!-- EN: Install a mental fuse. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_InstallMentalFuse.description>Installer un fusible mental.</AC_InstallMentalFuse.description>
+
+  <!-- EN: Installing mental fuse. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_InstallMentalFuse.jobString>Installe un fusible mental.</AC_InstallMentalFuse.jobString>
+
+  <!-- EN: remove mental fuse -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <AC_RemoveMentalFuse.label>retirer un fusible mental</AC_RemoveMentalFuse.label>
+
+  <!-- EN: Remove mental fuse. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_RemoveMentalFuse.description>Retirer un fusible mental.</AC_RemoveMentalFuse.description>
+
+  <!-- EN: Removing mental fuse. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_RemoveMentalFuse.jobString>Retire un fusible mental.</AC_RemoveMentalFuse.jobString>
+
+  <!-- EN: install dreamcatcher -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <AC_InstallDreamcatcher.label>installer un attrape-rêves</AC_InstallDreamcatcher.label>
+
+  <!-- EN: Install a dreamcatcher. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_InstallDreamcatcher.description>Installer un attrape-rêves.</AC_InstallDreamcatcher.description>
+
+  <!-- EN: Installing dreamcatcher. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_InstallDreamcatcher.jobString>Installe un attrape-rêves.</AC_InstallDreamcatcher.jobString>
+
+  <!-- EN: remove dreamcatcher -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <AC_RemoveDreamcatcher.label>retirer un attrape-rêves</AC_RemoveDreamcatcher.label>
+
+  <!-- EN: Remove dreamcatcher. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_RemoveDreamcatcher.description>Retirer un attrape-rêves.</AC_RemoveDreamcatcher.description>
+
+  <!-- EN: Removing dreamcatcher. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_RemoveDreamcatcher.jobString>Retire un attrape-rêves.</AC_RemoveDreamcatcher.jobString>
+
+</LanguageData>

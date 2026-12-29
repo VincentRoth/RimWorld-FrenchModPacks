@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: gastro-analize chip tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MU_MechChip_GastroAnalize_A.label>puce de gastro-analyse niveau A</MU_MechChip_GastroAnalize_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives cooking speed increase and prevents food poisoning. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_GastroAnalize_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente la vitesse de cuisine et empêche les intoxications alimentaires.</MU_MechChip_GastroAnalize_A.description>
+
+  <!-- EN: gastro-analize chip tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MU_MechChip_GastroAnalize_B.label>puce de gastro-analyse niveau B</MU_MechChip_GastroAnalize_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a cooking speed increase and decreases food poisoning chance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_GastroAnalize_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente la vitesse de cuisine et réduit le risque d'intoxication alimentaire.</MU_MechChip_GastroAnalize_B.description>
+
+  <!-- EN: production chip tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MU_MechChip_Production_A.label>puce de production niveau A</MU_MechChip_Production_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a work speed increase and increases quality of things created by mechanoid. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Production_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente la vitesse de travail et la qualité des objets créés par le mécanoïde.</MU_MechChip_Production_A.description>
+
+  <!-- EN: production chip tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MU_MechChip_Production_B.label>puce de production niveau B</MU_MechChip_Production_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a work speed increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Production_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente la vitesse de travail.</MU_MechChip_Production_B.description>
+
+  <!-- EN: medical chip tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_MechChip_Medical_A.label>puce médicale niveau A</MU_MechChip_Medical_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large increase to all medical characteristics. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Medical_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Améliore fortement toutes les caractéristiques médicales.</MU_MechChip_Medical_A.description>
+
+  <!-- EN: medical chip tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_MechChip_Medical_B.label>puce médicale niveau B</MU_MechChip_Medical_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium increase to all medical characteristics. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Medical_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Améliore moyennement toutes les caractéristiques médicales.</MU_MechChip_Medical_B.description>
+
+  <!-- EN: remote control chip -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_RemoteControlChip.label>puce de contrôle à distance</MU_RemoteControlChip.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Mechanoid with it can be controlled even outside of mechanitor command range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_RemoteControlChip.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Le mécanoïde qui la porte peut être contrôlé même hors de la portée de commandement du méchanitor.</MU_RemoteControlChip.description>
+
+</LanguageData>

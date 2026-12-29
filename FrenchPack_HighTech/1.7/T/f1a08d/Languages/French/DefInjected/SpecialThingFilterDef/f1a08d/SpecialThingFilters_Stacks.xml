@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: allow colonist stacks -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_AllowStacksColonist.label>autoriser les piles de colons</AC_AllowStacksColonist.label>
+
+  <!-- EN: Allow the stacks of colonists. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <AC_AllowStacksColonist.description>Autorise les piles des colons.</AC_AllowStacksColonist.description>
+
+  <!-- EN: allow stranger stacks -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_AllowStacksStranger.label>autoriser les piles d'étrangers</AC_AllowStacksStranger.label>
+
+  <!-- EN: Allow the stacks of strangers. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <AC_AllowStacksStranger.description>Autorise les piles des étrangers.</AC_AllowStacksStranger.description>
+
+  <!-- EN: allow hostile stacks -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <AC_AllowStacksHostile.label>autoriser les piles hostiles</AC_AllowStacksHostile.label>
+
+  <!-- EN: Allow the stacks of hostiles and enemies. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <AC_AllowStacksHostile.description>Autorise les piles des hostiles et des ennemis.</AC_AllowStacksHostile.description>
+
+</LanguageData>

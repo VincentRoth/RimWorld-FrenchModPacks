@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shield booster -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MU_ShieldBooster.label>amplificateur de bouclier</MU_ShieldBooster.label>
+
+  <!-- EN: An advanced discharger device that allow to conduct large amount of energy in the shield system, making it much more durable to damage for a short period of time.\n\nThe main conductor gets overload when device is active, so it requires components for recharging.\n\nThe effect scales based on mechanoid body size. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_ShieldBooster.description>Un déchargeur avancé, capable de faire passer une grande quantité d'énergie dans le système de bouclier et de le rendre bien plus résistant aux dégâts pendant une courte période.\n\nLe conducteur principal est surchargé quand l'appareil est actif : il faut des composants pour le recharger.\n\nL'effet dépend de la taille du mécanoïde.</MU_ShieldBooster.description>
+
+  <!-- EN: reinforced leg actuators -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MU_LegActuators.label>actionneurs de jambes renforcés</MU_LegActuators.label>
+
+  <!-- EN: Reinforced leg actuators for ultraheavy mechanoid. Greatly increase movement speed. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_LegActuators.description>Des actionneurs de jambes renforcés pour mécanoïde ultra-lourd. Augmentent grandement la vitesse de déplacement.</MU_LegActuators.description>
+
+  <!-- EN: urchin mini-gestator -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_UrchinSpawner.label>mini-gestator de rejetons</MU_UrchinSpawner.label>
+
+  <!-- EN: A mini-gestator unit which can create war urchins. Require steel for gestation. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_UrchinSpawner.description>Un mini-gestator capable de créer des rejetons de guerre. La gestation nécessite de l'acier.</MU_UrchinSpawner.description>
+
+  <!-- EN: jump launcher -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MU_JumpLauncher.label>propulseur</MU_JumpLauncher.label>
+
+  <!-- EN: Jump launcher that allows to jump to a distant location. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_JumpLauncher.description>Un propulseur qui permet de sauter vers un endroit éloigné.</MU_JumpLauncher.description>
+
+  <!-- EN: medicine kit -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_MedicineKit.label>trousse de soins</MU_MedicineKit.label>
+
+  <!-- EN: A first aid kit that can be installed in mechanoid. Can be used to tend living creatures. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MedicineKit.description>Une trousse de premiers secours à installer sur un mécanoïde. Permet de soigner des êtres vivants.</MU_MedicineKit.description>
+
+  <!-- EN: frequency amplifier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MU_FrequencyAmplifier.label>amplificateur de fréquence</MU_FrequencyAmplifier.label>
+
+  <!-- EN: Amplifier for mechanoid graser generator. Increases beam density and focusing speed, but consumes significant additional energy. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_FrequencyAmplifier.description>Un amplificateur pour le générateur graser d'un mécanoïde. Augmente la densité du rayon et sa vitesse de focalisation, mais consomme beaucoup plus d'énergie.</MU_FrequencyAmplifier.description>
+
+</LanguageData>

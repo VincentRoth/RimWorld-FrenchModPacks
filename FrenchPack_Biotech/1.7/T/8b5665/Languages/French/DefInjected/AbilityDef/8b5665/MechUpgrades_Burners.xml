@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_ChemfuelMiniBurner.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_ChemfuelMiniBurner.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: mini-burner -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <MU_ChemfuelMiniBurner.label>mini-brûleur</MU_ChemfuelMiniBurner.label>
+
+  <!-- EN: Use built-in mini-burner to spew stream of burning fuel. It ignites anything or anyone it hits, and also form flamming pools on the ground. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_ChemfuelMiniBurner.description>Utilise le mini-brûleur intégré pour cracher un jet de carburant enflammé. Il enflamme tout ce qu'il touche et forme des flaques de feu au sol.</MU_ChemfuelMiniBurner.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_ChemfuelBurner.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_ChemfuelBurner.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: burner -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <MU_ChemfuelBurner.label>brûleur</MU_ChemfuelBurner.label>
+
+  <!-- EN: Use built-in burner to spew stream of burning fuel. It ignites anything or anyone it hits, and also form flamming pools on the ground. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_ChemfuelBurner.description>Utilise le brûleur intégré pour cracher un jet de carburant enflammé. Il enflamme tout ce qu'il touche et forme des flaques de feu au sol.</MU_ChemfuelBurner.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_ChemfuelFlamethrower.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_ChemfuelFlamethrower.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: flamethrower -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MU_ChemfuelFlamethrower.label>lance-flammes</MU_ChemfuelFlamethrower.label>
+
+  <!-- EN: Use built-in flamethrower to spew long stream of burning fuel. It ignites anything or anyone it hits, and also form flamming pools on the ground. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_ChemfuelFlamethrower.description>Utilise le lance-flammes intégré pour cracher un long jet de carburant enflammé. Il enflamme tout ce qu'il touche et forme des flaques de feu au sol.</MU_ChemfuelFlamethrower.description>
+
+</LanguageData>

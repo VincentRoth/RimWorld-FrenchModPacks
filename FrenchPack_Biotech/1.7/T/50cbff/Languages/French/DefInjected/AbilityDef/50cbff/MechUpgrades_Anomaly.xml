@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: acid spit -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <MU_AcidSpit.label>crachat d'acide</MU_AcidSpit.label>
+
+  <!-- EN: Use acid spitter to spray stored acid. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_AcidSpit.description>Utilise le cracheur d'acide pour projeter l'acide stocké.</MU_AcidSpit.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_AcidSpit.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_AcidSpit.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: acid spew -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <MU_AcidSpew.label>jet d'acide</MU_AcidSpew.label>
+
+  <!-- EN: Use acid synthesizer to spray stored acid. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_AcidSpew.description>Utilise le synthétiseur d'acide pour projeter l'acide stocké.</MU_AcidSpew.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_AcidSpew.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_AcidSpew.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: deploy flare -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MU_LaunchDisruptorFlare.label>déployer la fusée</MU_LaunchDisruptorFlare.label>
+
+  <!-- EN: Launch disruptor flare. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_LaunchDisruptorFlare.description>Lance une fusée disruptive.</MU_LaunchDisruptorFlare.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_LaunchDisruptorFlare.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_LaunchDisruptorFlare.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: deploy deadlife dust -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <MU_LaunchDeadlifeGrenade.label>déployer la poussière de résurrection</MU_LaunchDeadlifeGrenade.label>
+
+  <!-- EN: Launch deadlife dust grenade. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_LaunchDeadlifeGrenade.description>Lance une grenade de poussière de résurrection.</MU_LaunchDeadlifeGrenade.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_LaunchDeadlifeGrenade.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_LaunchDeadlifeGrenade.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: revenant invisibility -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_RevenantInvisibility.label>invisibilité de revenant</MU_RevenantInvisibility.label>
+
+  <!-- EN: Use the invisibility module to temporarily turn invisible. The prosthetic manipulates the visual centers of those nearby, letting the user pass unnoticed. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_RevenantInvisibility.description>Utilise le module d'invisibilité pour devenir temporairement invisible. La prothèse manipule les centres visuels des personnes proches et laisse l'utilisateur passer inaperçu.</MU_RevenantInvisibility.description>
+
+</LanguageData>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install neural receiver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <AC_InstallRemoteStack.label>installer un récepteur neuronal</AC_InstallRemoteStack.label>
+
+  <!-- EN: Install a neural receiver. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_InstallRemoteStack.description>Installer un récepteur neuronal.</AC_InstallRemoteStack.description>
+
+  <!-- EN: Installing neural receiver. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_InstallRemoteStack.jobString>Installe un récepteur neuronal.</AC_InstallRemoteStack.jobString>
+
+  <!-- EN: remove neural receiver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <AC_RemoveRemoteStack.label>retirer un récepteur neuronal</AC_RemoveRemoteStack.label>
+
+  <!-- EN: Remove neural receiver. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_RemoveRemoteStack.description>Retirer un récepteur neuronal.</AC_RemoveRemoteStack.description>
+
+  <!-- EN: Removing neural receiver. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_RemoveRemoteStack.jobString>Retire un récepteur neuronal.</AC_RemoveRemoteStack.jobString>
+
+</LanguageData>

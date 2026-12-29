@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hayabusa armor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <AC_Apparel_HayabusaArmor.label>armure hayabusa</AC_Apparel_HayabusaArmor.label>
+
+  <!-- EN: A suit of true next-generation power armor. It offers unrivalled protection over chrysalis power armor and protects its wearer even in the most dangerous environments. Its self-repairing molecular plasteel integration is beyond what known fabrication processes are able to construct and the suit lining has been infused with crypo-bleed technology.\n\nWhile it is impossible to know for sure, given the number of armor ability modules added, this suit of power armor most likely served as a prototype armor platform for some sort of glitterworld mega-corp. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_Apparel_HayabusaArmor.description>Une armure assistée de véritable nouvelle génération. Elle offre une protection sans égale, supérieure à celle de l'armure chrysalide, et protège son porteur même dans les environnements les plus dangereux. Son intégration moléculaire de plastacier autoréparateur dépasse ce que les procédés de fabrication connus peuvent réaliser, et la doublure de la combinaison est imprégnée de technologie à purge cryogénique.\n\nOn ne peut en être sûr, mais au vu du nombre de modules de capacité ajoutés, cette armure assistée a très probablement servi de plateforme prototype à une mégacorporation d'un monde avancé.</AC_Apparel_HayabusaArmor.description>
+
+  <!-- EN: hayabusa helmet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <AC_Apparel_HayabusaHelmet.label>casque hayabusa</AC_Apparel_HayabusaHelmet.label>
+
+  <!-- EN: A true next-generation power armor helmet. Its self-repairing molecular plasteel integration is beyond known fabrication techniques and the default on-board processors have been replaced by an experimental on-board persona. A complex visual and targeting system for near-360-degree viewing angles and tactical telemetry feed allows for near-inhuman aiming speed and accuracy, including real-time aim assist.\n\nWhile it is impossible to know for sure, this helmet most likely served as a prototype armor platform for some sort of glitterworld mega-corp. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_Apparel_HayabusaHelmet.description>Un casque d'armure assistée de véritable nouvelle génération. Son intégration moléculaire de plastacier autoréparateur dépasse les techniques de fabrication connues, et les processeurs embarqués d'origine ont été remplacés par une conscience embarquée expérimentale. Un système complexe de vision et de ciblage, avec un champ de près de 360 degrés et un flux de télémétrie tactique, permet une vitesse et une précision de visée presque inhumaines, aide à la visée en temps réel comprise.\n\nOn ne peut en être sûr, mais ce casque a très probablement servi de plateforme prototype à une mégacorporation d'un monde avancé.</AC_Apparel_HayabusaHelmet.description>
+
+</LanguageData>

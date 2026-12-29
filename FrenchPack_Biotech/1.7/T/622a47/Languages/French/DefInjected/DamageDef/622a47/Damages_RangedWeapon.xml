@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: transcendent bite -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <MU_TranscendentBite.label>morsure transcendante</MU_TranscendentBite.label>
+
+  <!-- EN: {0} has been bitten to death from another dimension. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <MU_TranscendentBite.deathMessage>{0} a été victime d'une morsure mortelle venue d'une autre dimension.</MU_TranscendentBite.deathMessage>
+
+  <!-- EN: transcendent bite -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <MU_TranscendentBite_Perplex.label>morsure transcendante</MU_TranscendentBite_Perplex.label>
+
+  <!-- EN: {0} has been bitten to death from another dimension. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <MU_TranscendentBite_Perplex.deathMessage>{0} a été victime d'une morsure mortelle venue d'une autre dimension.</MU_TranscendentBite_Perplex.deathMessage>
+
+  <!-- EN: vaporize -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : det.spacerarsenal) : à relire -->
+  <MU_TranscendentVaporize.label>vaporisation</MU_TranscendentVaporize.label>
+
+  <!-- EN: {0} has been vaporized by extreme heat. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <MU_TranscendentVaporize.deathMessage>{0} a été vaporis{0_gender ? é : ée : é(e)} par une chaleur extrême.</MU_TranscendentVaporize.deathMessage>
+
+</LanguageData>

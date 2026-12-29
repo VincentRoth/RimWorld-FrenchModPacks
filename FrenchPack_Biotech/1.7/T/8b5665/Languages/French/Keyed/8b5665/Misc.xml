@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Choose upgrades -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MU_UpgradeConfig_Label>Choisir les améliorations</MU_UpgradeConfig_Label>
+
+  <!-- EN: No upgrades -->
+  <MU_NoUpgradesInside>Aucune amélioration</MU_NoUpgradesInside>
+
+  <!-- EN: Upgrades -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <MU_TabUpgrades>Améliorations</MU_TabUpgrades>
+
+  <!-- EN: Should mechanoid automatically reload upgrades. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_AutoReload_Desc>Indique si le mécanoïde recharge automatiquement ses améliorations.</MU_AutoReload_Desc>
+
+  <!-- EN: Generate mechs with upgrades -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_GenerateWithUpgrades>Générer des mécanoïdes améliorés</MU_Setting_GenerateWithUpgrades>
+
+  <!-- EN: Allow mechanoid generation with upgrades. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_GenerateWithUpgrades_Desc>Permet de générer des mécanoïdes avec des améliorations.</MU_Setting_GenerateWithUpgrades_Desc>
+
+  <!-- EN: Chance for generation with upgrades -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_ChanceForUpgrades>Chances d'apparition avec des améliorations</MU_Setting_ChanceForUpgrades>
+
+  <!-- EN: How often mechanoids will be generated with upgrades.\n\nFreshly manufactured mechanoids won't be affected. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_ChanceForUpgrades_Desc>Fréquence à laquelle les mécanoïdes sont générés avec des améliorations.\n\nLes mécanoïdes tout juste fabriqués ne sont pas concernés.</MU_Setting_ChanceForUpgrades_Desc>
+
+  <!-- EN: Minimum amount of upgrades -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_MinPercent>Quantité minimale d'améliorations</MU_Setting_MinPercent>
+
+  <!-- EN: Minimum amount of upgrades for mechanoid generation. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_MinPercent_Desc>Quantité minimale d'améliorations des mécanoïdes générés.</MU_Setting_MinPercent_Desc>
+
+  <!-- EN: Maximum amount of upgrades -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_MaxPercent>Quantité maximale d'améliorations</MU_Setting_MaxPercent>
+
+  <!-- EN: Maximum amount of upgrades for mechanoid generation. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_MaxPercent_Desc>Quantité maximale d'améliorations des mécanoïdes générés.</MU_Setting_MaxPercent_Desc>
+
+  <!-- EN: Chance for preset combination -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_CombinationsCommonality>Chances de combinaison prédéfinie</MU_Setting_CombinationsCommonality>
+
+  <!-- EN: How often mechanoids will spawn with preset combinations of upgrades. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_CombinationsCommonality_Desc>Fréquence à laquelle les mécanoïdes apparaissent avec des combinaisons d'améliorations prédéfinies.</MU_Setting_CombinationsCommonality_Desc>
+
+  <!-- EN: Extra loot -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_ExtraButcherProducts>Butin supplémentaire</MU_Setting_ExtraButcherProducts>
+
+  <!-- EN: Allow extra resources after shredding of upgraded mechs. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_ExtraButcherProducts_Desc>Permet d'obtenir des ressources supplémentaires en déchiquetant des mécanoïdes améliorés.</MU_Setting_ExtraButcherProducts_Desc>
+
+  <!-- EN: Chance for extra loot -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_ChanceForExtraLoot>Chances de butin supplémentaire</MU_Setting_ChanceForExtraLoot>
+
+  <!-- EN: Chance for extra resources after shredding of upgraded mechs.\n\nThis chance applies for each upgrade. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_ChanceForExtraLoot_Desc>Chances d'obtenir des ressources supplémentaires en déchiquetant des mécanoïdes améliorés.\n\nCes chances s'appliquent à chaque amélioration.</MU_Setting_ChanceForExtraLoot_Desc>
+
+  <!-- EN: Amount of extra loot -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_ExtraLootAmount>Quantité de butin supplémentaire</MU_Setting_ExtraLootAmount>
+
+  <!-- EN: Amount of extra resources after shredding of upgraded mechs. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_ExtraLootAmount_Desc>Quantité de ressources supplémentaires obtenues en déchiquetant des mécanoïdes améliorés.</MU_Setting_ExtraLootAmount_Desc>
+
+  <!-- EN: Base upgradability -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_BaseUpgradability>Capacité d'amélioration de base</MU_Setting_BaseUpgradability>
+
+  <!-- EN: Base upgradability value.\n\nFinal value calculation includes body size and weight class factors. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Setting_BaseUpgradability_Desc>Valeur de base de la capacité d'amélioration.\n\nLa valeur finale tient compte de la taille et de la catégorie de poids.</MU_Setting_BaseUpgradability_Desc>
+
+  <!-- EN: Warning! Change of value significantly affects balance. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MU_Setting_BaseUpgradability_Warning>Attention ! Changer cette valeur modifie fortement l'équilibre du jeu.</MU_Setting_BaseUpgradability_Warning>
+
+  <!-- EN: Waiting -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <MU_Upgrader_WaitingForOrder>Attente</MU_Upgrader_WaitingForOrder>
+
+  <!-- EN: Waiting for mechanoid -->
+  <MU_Upgrader_WaitingForMechanoid>En attente d'un mécanoïde</MU_Upgrader_WaitingForMechanoid>
+
+  <!-- EN: Waiting for mechanitor -->
+  <MU_Upgrader_WaitingForMechanitor>En attente d'un méchanitor</MU_Upgrader_WaitingForMechanitor>
+
+  <!-- EN: Time left -->
+  <!-- Auto (mémoire de traduction, autre mod : botchjob.profaned) : à relire -->
+  <MU_Upgrader_TimeLeft>Temps restant</MU_Upgrader_TimeLeft>
+
+  <!-- EN: all upgrades -->
+  <MU_AllOperations>toutes les améliorations</MU_AllOperations>
+
+  <!-- EN: current upgrade -->
+  <MU_ThisOperation>amélioration en cours</MU_ThisOperation>
+
+  <!-- EN: Begin process -->
+  <MU_ConfigureUpgrades>Lancer le processus</MU_ConfigureUpgrades>
+
+  <!-- EN: Steel -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.betterbeggars) : à relire -->
+  <MU_MechCarrier_Title>Acier</MU_MechCarrier_Title>
+
+  <!-- EN: How many steel mini-gestator has to create war urchins. -->
+  <!-- Contexte: Infobulle -->
+  <MU_MechCarrier_Tooltip>Quantité d'acier dont le mini-gestator dispose pour créer des rejetons de guerre.</MU_MechCarrier_Tooltip>
+
+  <!-- EN: mini-gestator -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MU_MechCarrier_Label>mini-gestator</MU_MechCarrier_Label>
+
+  <!-- EN: Cannot create upgrades set -->
+  <MU_CannotCreateSet>Impossible de créer un ensemble d'améliorations</MU_CannotCreateSet>
+
+  <!-- EN: Save as -->
+  <MU_SaveAs>Enregistrer sous</MU_SaveAs>
+
+  <!-- EN: Hide not installable -->
+  <MU_HideNotInstallable>Masquer les non installables</MU_HideNotInstallable>
+
+</LanguageData>

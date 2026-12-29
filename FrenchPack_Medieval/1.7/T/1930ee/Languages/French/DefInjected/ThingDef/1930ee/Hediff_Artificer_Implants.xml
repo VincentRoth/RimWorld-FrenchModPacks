@@ -14,7 +14,7 @@
 
   <!-- EN: A neural implant which gives a mechanitor an additional control group. Additionally, the sublink slightly increases the work speed of any mechanoids controlled by the mechanitor.\n\nThis standard-tier sublink can only increase the control group count up to 3. To go higher, a higher-tier sublink implant must be used.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VR_Artificer_ControlSublink.description>Un implant neural qui donne à un artificier un groupe de contrôle supplémentaire. Le sous-lien augmente aussi légèrement la vitesse de travail de tous ses automates.\n\nCe sous-lien standard ne peut porter le nombre de groupes de contrôle qu'à 3. Pour aller plus loin, il faut un sous-lien de niveau supérieur.\n\nIl peut s'installer soi-même, sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter son effet.</VR_Artificer_ControlSublink.description>
+  <VR_Artificer_ControlSublink.description>Un implant neuronal qui donne à un artificier un groupe de contrôle supplémentaire. Le sous-lien augmente aussi légèrement la vitesse de travail de tous ses automates.\n\nCe sous-lien standard ne peut porter le nombre de groupes de contrôle qu'à 3. Pour aller plus loin, il faut un sous-lien de niveau supérieur.\n\nIl peut s'installer soi-même, sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter son effet.</VR_Artificer_ControlSublink.description>
 
   <!-- EN: Implant high sublink -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -29,7 +29,7 @@
 
   <!-- EN: A neural implant which gives a mechanitor an additional control group. Additionally, the sublink slightly increases the work speed of any mechanoids controlled by the mechanitor.\n\nThis high-tier implant can increase the control group count up to 6.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VR_Artificer_ControlSublinkHigh.description>Un implant neural qui donne à un artificier un groupe de contrôle supplémentaire. Le sous-lien augmente aussi légèrement la vitesse de travail de tous ses automates.\n\nCet implant avancé peut porter le nombre de groupes de contrôle à 6.\n\nIl peut s'installer soi-même, sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter son effet.</VR_Artificer_ControlSublinkHigh.description>
+  <VR_Artificer_ControlSublinkHigh.description>Un implant neuronal qui donne à un artificier un groupe de contrôle supplémentaire. Le sous-lien augmente aussi légèrement la vitesse de travail de tous ses automates.\n\nCet implant avancé peut porter le nombre de groupes de contrôle à 6.\n\nIl peut s'installer soi-même, sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter son effet.</VR_Artificer_ControlSublinkHigh.description>
 
   <!-- EN: Implant {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->

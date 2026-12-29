@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mini-burner -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MU_ChemfuelMiniBurner.label>mini-brûleur</MU_ChemfuelMiniBurner.label>
+
+  <!-- EN: A chemfuel-powered mini-burner unit which can be installed into mechanoid. Generates a stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The mini-burner requires refueling after every use. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_ChemfuelMiniBurner.description>Un mini-brûleur alimenté au chemfuel, à installer sur un mécanoïde. Il produit un jet de flammes à partir de chemfuel hautement inflammable, qui forme des flaques de feu au sol. Le mini-brûleur doit être ravitaillé après chaque utilisation.</MU_ChemfuelMiniBurner.description>
+
+  <!-- EN: burner -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MU_ChemfuelBurner.label>brûleur</MU_ChemfuelBurner.label>
+
+  <!-- EN: A chemfuel-powered burner unit which can be installed into mechanoid. Generates a stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The burner unit can be used twice before refueling. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_ChemfuelBurner.description>Un brûleur alimenté au chemfuel, à installer sur un mécanoïde. Il produit un jet de flammes à partir de chemfuel hautement inflammable, qui forme des flaques de feu au sol. Le brûleur peut servir deux fois avant d'être ravitaillé.</MU_ChemfuelBurner.description>
+
+  <!-- EN: flamethrower -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_ChemfuelFlamethrower.label>lance-flammes</MU_ChemfuelFlamethrower.label>
+
+  <!-- EN: A chemfuel-powered flamethrower unit which can be installed into mechanoid. Generates a long stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The flamethrower unit can be used five times before refueling. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_ChemfuelFlamethrower.description>Un lance-flammes alimenté au chemfuel, à installer sur un mécanoïde. Il produit un long jet de flammes à partir de chemfuel hautement inflammable, qui forme des flaques de feu au sol. Le lance-flammes peut servir cinq fois avant d'être ravitaillé.</MU_ChemfuelFlamethrower.description>
+
+</LanguageData>

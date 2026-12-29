@@ -1763,7 +1763,7 @@
   <LandingZone_ImportanceState_Priority>Priorité</LandingZone_ImportanceState_Priority>
 
   <!-- EN: Bucket View -->
-  <LandingZone_Workspace_BucketView>Vue par compartiments</LandingZone_Workspace_BucketView>
+  <LandingZone_Workspace_BucketView>Compartiments</LandingZone_Workspace_BucketView>
 
   <!-- EN: Visual bucket-based filter configuration with drag-and-drop and OR grouping -->
   <!-- Contexte: Infobulle -->
@@ -1782,7 +1782,7 @@
   <LandingZone_Workspace_PaletteHeader>Palette de filtres</LandingZone_Workspace_PaletteHeader>
 
   <!-- EN: Click 'Add' to place a filter in a bucket -->
-  <LandingZone_Workspace_PaletteHint>Cliquez sur « Ajouter » pour placer un filtre dans un compartiment</LandingZone_Workspace_PaletteHint>
+  <LandingZone_Workspace_PaletteHint>« Ajouter » : place un filtre dans un compartiment</LandingZone_Workspace_PaletteHint>
 
   <!-- EN: Search filters... -->
   <LandingZone_Workspace_SearchPlaceholder>Chercher des filtres...</LandingZone_Workspace_SearchPlaceholder>
@@ -1870,10 +1870,10 @@
   <LandingZone_Workspace_LogicSummary_Empty>Aucun filtre configuré</LandingZone_Workspace_LogicSummary_Empty>
 
   <!-- EN: Filters AND together; select 2+ and 'Group as OR' for any-of -->
-  <LandingZone_Workspace_BucketInlineHint>Les filtres sont combinés par ET ; choisissez-en 2 ou plus et « Grouper en OU » pour « l'un de »</LandingZone_Workspace_BucketInlineHint>
+  <LandingZone_Workspace_BucketInlineHint>Filtres combinés par ET ; choisissez-en 2+ et « Groupe OU » : l'un de</LandingZone_Workspace_BucketInlineHint>
 
   <!-- EN: Group as OR -->
-  <LandingZone_Workspace_GroupAsOr>Grouper en OU</LandingZone_Workspace_GroupAsOr>
+  <LandingZone_Workspace_GroupAsOr>Groupe OU</LandingZone_Workspace_GroupAsOr>
 
   <!-- EN: Combine {0} selected filters into an OR group (any match satisfies) -->
   <!-- Contexte: Infobulle -->
@@ -1941,7 +1941,7 @@
   <LandingZone_Workspace_ClauseHint>Clauses combinées par OU ; éléments à l'intérieur par ET (groupes OU autorisés)</LandingZone_Workspace_ClauseHint>
 
   <!-- EN: Clear All -->
-  <LandingZone_Workspace_ClearAll>Tout effacer</LandingZone_Workspace_ClearAll>
+  <LandingZone_Workspace_ClearAll>Effacer</LandingZone_Workspace_ClearAll>
 
   <!-- EN: Reset all buckets to empty -->
   <!-- Contexte: Infobulle -->
@@ -1955,7 +1955,7 @@
   <LandingZone_Workspace_Cleared>Tous les filtres ont été effacés.</LandingZone_Workspace_Cleared>
 
   <!-- EN: Save Preset... -->
-  <LandingZone_Workspace_SavePreset>Enregistrer le préréglage...</LandingZone_Workspace_SavePreset>
+  <LandingZone_Workspace_SavePreset>Enregistrer...</LandingZone_Workspace_SavePreset>
 
   <!-- EN: Save current filter configuration as a reusable preset -->
   <!-- Contexte: Infobulle -->

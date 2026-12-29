@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Nano storage drive: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Nanodisque de stockage : {RESEARCH} débloqué</AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: By studying the nano storage drive data, {PAWN_labelShort} has acquired the insight needed for the neural digitalization and sleeve gestation research projects: {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {RESEARCH} -->
+  <AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant les données du nanodisque de stockage, {PAWN_labelShort} a acquis les connaissances nécessaires aux projets de recherche sur la numérisation neuronale et la gestation d'enveloppes : {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser les bureaux de recherche pour découvrir comment exploiter cette technologie.</AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: Analyze the nano storage drive data. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser les données du nanodisque de stockage.</AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze nano storage drive -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.jobString>Analyse un nanodisque de stockage</AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.jobString>
+
+  <!-- EN: Choose who should analyze this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisissez qui doit l'analyser.</AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</AC_NanoStorageDrive.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: nano storage drive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <AC_NanoStorageDrive.label>nanodisque de stockage</AC_NanoStorageDrive.label>
+
+  <!-- EN: An advanced, self-repairing, multi-dimensional optical data storage drive containing a vast amount of knowledge.\n\nA researcher can study the data on the drive to unlock neural digitalization and sleeve gestation research. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_NanoStorageDrive.description>Un disque optique multidimensionnel avancé et autoréparateur, qui contient une immense quantité de connaissances.\n\nUn chercheur peut étudier les données du disque pour débloquer les recherches sur la numérisation neuronale et la gestation d'enveloppes.</AC_NanoStorageDrive.description>
+
+</LanguageData>

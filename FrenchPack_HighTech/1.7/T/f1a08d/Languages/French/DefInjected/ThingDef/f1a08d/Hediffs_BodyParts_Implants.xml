@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: voice synthesizer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <AC_VoiceSynthesizer.label>synthétiseur vocal</AC_VoiceSynthesizer.label>
+
+  <!-- EN: A nano-mesh controlled by a visual/tactile neural interface. It allows for dynamic adaptations of the user's vocal cords to adapt their voice to a more attractive or dominant tone, enhancing their ability to speak. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_VoiceSynthesizer.description>Un nano-maillage contrôlé par une interface neuronale visuelle et tactile. Il adapte de façon dynamique les cordes vocales de l'utilisateur pour donner à sa voix un ton plus séduisant ou plus dominant, ce qui améliore son élocution.</AC_VoiceSynthesizer.description>
+
+  <!-- EN: mental fuse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <AC_MentalFuse.label>fusible mental</AC_MentalFuse.label>
+
+  <!-- EN: A non-intelligent microcomputer monitoring the user's emotional state passively. If a mental break is detected, it will cause a split-second state of unconsciousness to prevent it. While effective, the technology is imperfect and has a low risk of damaging the user’s brain. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_MentalFuse.description>Un micro-ordinateur non intelligent qui surveille passivement l'état émotionnel de l'utilisateur. S'il détecte une crise de nerfs, il provoque une perte de conscience d'une fraction de seconde pour l'empêcher. Bien qu'efficace, cette technologie est imparfaite et présente un faible risque d'endommager le cerveau de l'utilisateur.</AC_MentalFuse.description>
+
+  <!-- EN: dreamcatcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <AC_Dreamcatcher.label>attrape-rêves</AC_Dreamcatcher.label>
+
+  <!-- EN: A near-intelligent microcomputer which automatically analyses new memories when the user is asleep. It will boost positive memories, making them last longer, while trying to suppress negative ones. As a positive side effect, the user will always experience pleasant dreams. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_Dreamcatcher.description>Un micro-ordinateur quasi intelligent qui analyse automatiquement les nouveaux souvenirs pendant le sommeil de l'utilisateur. Il renforce les souvenirs positifs pour qu'ils durent plus longtemps et tente de réprimer les négatifs. Effet secondaire bienvenu : l'utilisateur fait toujours des rêves agréables.</AC_Dreamcatcher.description>
+
+</LanguageData>

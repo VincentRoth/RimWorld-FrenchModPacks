@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanoid frag grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MU_Proj_Grenade_Frag.label>grenade à fragmentation mécanoïde</MU_Proj_Grenade_Frag.label>
+
+  <!-- EN: mechanoid frag grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MU_Weapon_Grenade_Frag.label>grenade à fragmentation mécanoïde</MU_Weapon_Grenade_Frag.label>
+
+  <!-- EN: An advanced frag grenade designed to be used by mechanoids.\nStill can be used by humans. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Weapon_Grenade_Frag.description>Une grenade à fragmentation avancée, conçue pour être utilisée par des mécanoïdes.\nLes humains peuvent tout de même s'en servir.</MU_Weapon_Grenade_Frag.description>
+
+  <!-- EN: Body -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <MU_Weapon_Grenade_Frag.tools.Body.label>corps</MU_Weapon_Grenade_Frag.tools.Body.label>
+
+  <!-- EN: throw frag grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_Weapon_Grenade_Frag.verbs.throw_frag_grenade.label>jeter une grenade à fragmentation</MU_Weapon_Grenade_Frag.verbs.throw_frag_grenade.label>
+
+  <!-- EN: mechanoid EMP grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MU_Proj_Grenade_EMP.label>grenade IEM mécanoïde</MU_Proj_Grenade_EMP.label>
+
+  <!-- EN: mechanoid EMP grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MU_Weapon_Grenade_EMP.label>grenade IEM mécanoïde</MU_Weapon_Grenade_EMP.label>
+
+  <!-- EN: An advanced EMP grenade designed to be used by mechanoids.\nStill can be used by humans. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Weapon_Grenade_EMP.description>Une grenade IEM avancée, conçue pour être utilisée par des mécanoïdes.\nLes humains peuvent tout de même s'en servir.</MU_Weapon_Grenade_EMP.description>
+
+  <!-- EN: Body -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <MU_Weapon_Grenade_EMP.tools.Body.label>corps</MU_Weapon_Grenade_EMP.tools.Body.label>
+
+  <!-- EN: throw EMP grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_Weapon_Grenade_EMP.verbs.throw_EMP_grenade.label>jeter une grenade IEM</MU_Weapon_Grenade_EMP.verbs.throw_EMP_grenade.label>
+
+  <!-- EN: mechanoid incendiary grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MU_Proj_Grenade_Incendiary.label>grenade incendiaire mécanoïde</MU_Proj_Grenade_Incendiary.label>
+
+  <!-- EN: mechanoid incendiary grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MU_Weapon_Grenade_Incendiary.label>grenade incendiaire mécanoïde</MU_Weapon_Grenade_Incendiary.label>
+
+  <!-- EN: An advanced frag grenade designed to be used by mechanoids.\nStill can be used by humans. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Weapon_Grenade_Incendiary.description>Une grenade incendiaire avancée, conçue pour être utilisée par des mécanoïdes.\nLes humains peuvent tout de même s'en servir.</MU_Weapon_Grenade_Incendiary.description>
+
+  <!-- EN: Body -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <MU_Weapon_Grenade_Incendiary.tools.Body.label>corps</MU_Weapon_Grenade_Incendiary.tools.Body.label>
+
+  <!-- EN: throw incendiary grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MU_Weapon_Grenade_Incendiary.verbs.throw_incendiary_grenade.label>lancer une grenade incendiaire</MU_Weapon_Grenade_Incendiary.verbs.throw_incendiary_grenade.label>
+
+</LanguageData>

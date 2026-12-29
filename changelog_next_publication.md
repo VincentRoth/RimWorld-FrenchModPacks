@@ -1,8 +1,10 @@
 # Alpha
 Mise à jour de textes pour :
 - Alpha Bees
+- Alpha Books
 - Alpha Genes
 - Alpha Implants
+- Alpha Memes
 
 # Anomaly
 Ajout de :
@@ -10,6 +12,7 @@ Ajout de :
 
 Mise à jour de textes pour :
 - Better Distress Call
+- Genderbending Corrupted Obelisk
 
 # Aoba
 Ajout de :
@@ -25,8 +28,10 @@ Ajout de :
 - Erin's Fluffy Fauna
 
 Mise à jour de textes pour :
+- Animal Tab — Unofficial Update
 - Biomes! Bees
 - Biomes! Caverns
+- LandingZone
 
 # Biotech
 Ajout de :
@@ -42,9 +47,15 @@ Ajout de :
 - Erin's Experiment (Expie)
 - Erin's Fenrisúlfr
 - Erin's Rhy'aeth
+- Mechanoid Upgrades
+- Mechanoid Upgrades - Anomaly
+- Mechanoid Upgrades - Archotech
 
 Mise à jour de textes pour :
 - Archotech Genetics
+- Mechlink Reinforcement
+- ReSplice: Charmweavers
+- Xenoforge Gene Pack
 
 # Construction
 Ajout de :
@@ -83,6 +94,11 @@ Ajout de :
 - T's Samurai Faction Styles Standalone
 - T's Samurai Faction More Religious Origins Patch
 
+Mise à jour de textes pour :
+- Breeding Ritual
+- Do The Rituals Yourselves
+- Genomics (Continued)
+
 # Interface
 Ajout de :
 - Nice Inventory Tab
@@ -90,17 +106,24 @@ Ajout de :
 - Nice Research Tab
 
 Mise à jour de textes pour :
+- [LFS] UI Rethemed - Animals
 - [LFS] UI Rethemed - Colonist Card
 - [LFS] UI Rethemed - Core
 - [LFS] UI Rethemed - Factions
 - [LFS] UI Rethemed - Ideology
 - [LFS] UI Rethemed - Info Card
 - [LFS] UI Rethemed - Research
+- [LFS] UI Rethemed - Wildlife
 - Keyz' Allow Utilities
+- Modern Notifications
+- Pawn Editor Forked
+- Preset Work Schedules
+- Sleek Work Schedule Tab
 - Some more jobs
 
 # haute technologie
 Ajout de :
+- Altered Carbon 2: ReSleeved
 - Ushankas Biological Warfare
 - Ushankas Glittertech Expansion
 - Ushankas Luciferium Expansion
@@ -110,7 +133,9 @@ Ajout de :
 Ajout de :
 - Det's Battle Meds
 Mise à jour de textes pour :
+- Integrated Implants
 - Medical Expansion - Vaccines
+- Medical System Expansion 2
 
 # Médiéval
 Ajout de :
@@ -125,7 +150,10 @@ Ajout de :
 - Stoneborn - Yulespite
 
 Mise à jour de textes pour :
+- A RimWorld of Magic: Aetheric
+- DragonBond
 - Epochs - Golems
+- Fantasy Biotech
 - Medieval Overhaul
 - Medieval Overhaul: House Ignivar
 - Medieval Overhaul: House Roxmont
@@ -137,6 +165,7 @@ Ajout de :
 
 Mise à jour de textes pour :
 - Biotech for Gravship
+- Psychic Anchor
 
 # Other
 Ajout de :
@@ -159,6 +188,7 @@ Mise à jour de textes pour :
 
 # Progression
 Mise à jour de textes pour :
+- Better Architect Menu
 - Character Development
 - Generally More Research
 - Loading Screen Repository
@@ -174,6 +204,7 @@ Mise à jour de textes pour :
 - Progression: Power
 - Progression: Production
 - Progression: Robotics
+- Progression: Scenarios
 - Progression: Storage
 - Progression: Vehicles
 - Progression: Verticality
@@ -197,6 +228,8 @@ Mise à jour de textes pour :
 Mise à jour de textes pour :
 - Vanilla Expanded Framework
 - Vanilla Factions Expanded - Medieval 2
+- Vanilla Ideology Expanded - Memes and Structures
+- Vanilla Races Expanded - Highmate
 - Vanilla Ranching Expanded
 
 # Véhicules

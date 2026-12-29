@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: small shield tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_Shield_Small_A.label>petit bouclier niveau A</MU_Shield_Small_A.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Small_A.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Small_A.description>
+
+  <!-- EN: small shield tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_Shield_Small_B.label>petit bouclier niveau B</MU_Shield_Small_B.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Small_B.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Small_B.description>
+
+  <!-- EN: small shield tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_Shield_Small_C.label>petit bouclier niveau C</MU_Shield_Small_C.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Small_C.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Small_C.description>
+
+  <!-- EN: medium shield tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Shield_Medium_A.label>bouclier moyen niveau A</MU_Shield_Medium_A.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Medium_A.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Medium_A.description>
+
+  <!-- EN: medium shield tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Shield_Medium_B.label>bouclier moyen niveau B</MU_Shield_Medium_B.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Medium_B.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Medium_B.description>
+
+  <!-- EN: medium shield tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Shield_Medium_C.label>bouclier moyen niveau C</MU_Shield_Medium_C.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Medium_C.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Medium_C.description>
+
+  <!-- EN: large shield tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_Shield_Large_A.label>grand bouclier niveau A</MU_Shield_Large_A.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Large_A.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Large_A.description>
+
+  <!-- EN: large shield tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_Shield_Large_B.label>grand bouclier niveau B</MU_Shield_Large_B.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Large_B.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Large_B.description>
+
+  <!-- EN: large shield tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_Shield_Large_C.label>grand bouclier niveau C</MU_Shield_Large_C.label>
+
+  <!-- EN: A projectile-repulsion device which can be installed into a mechanoid. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks. It shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Shield_Large_C.description>Un appareil qui repousse les projectiles, à installer sur un mécanoïde. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps. Il se coupe instantanément s'il est touché par une IEM.</MU_Shield_Large_C.description>
+
+</LanguageData>

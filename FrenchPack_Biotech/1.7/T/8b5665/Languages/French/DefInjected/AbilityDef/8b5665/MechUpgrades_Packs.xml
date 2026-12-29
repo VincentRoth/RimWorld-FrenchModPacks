@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: firefoam pop -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_FirefoamPopPack.label>écume ignifuge</MU_FirefoamPopPack.label>
+
+  <!-- EN: Release a fire-retardant foam in a circular area. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_FirefoamPopPack.description>Libérer une mousse ignifuge sur une zone circulaire.</MU_FirefoamPopPack.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_FirefoamPopPack.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_FirefoamPopPack.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: smoke pop -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <MU_SmokePopPack.label>fumigène</MU_SmokePopPack.label>
+
+  <!-- EN: Release compressed smoke from concealed vents. Smoke reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_SmokePopPack.description>Libère de la fumée comprimée par des évents dissimulés. La fumée réduit la précision de tout tir qui la traverse et empêche totalement les tourelles de verrouiller leur cible.</MU_SmokePopPack.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_SmokePopPack.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_SmokePopPack.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+</LanguageData>

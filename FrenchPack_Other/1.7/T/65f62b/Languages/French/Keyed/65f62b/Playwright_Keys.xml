@@ -140,7 +140,7 @@
   <Playwright.ConfirmResetSummary>Voulez-vous vraiment remettre le nom et les descriptions aux valeurs par défaut de l'origine ?</Playwright.ConfirmResetSummary>
 
   <!-- EN: Close without saving -->
-  <Playwright.CloseWithoutSaving>Fermer sans enregistrer</Playwright.CloseWithoutSaving>
+  <Playwright.CloseWithoutSaving>Ne pas enregistrer</Playwright.CloseWithoutSaving>
 
   <!-- EN: No, keep Origin -->
   <Playwright.NoKeepOrigin>Non, garder l'origine</Playwright.NoKeepOrigin>
@@ -974,7 +974,7 @@
   <Playwright.Components.SpecialConditions.XenotypeSwap.Help>Remplacement de xénotypes rapide et rudimentaire. Remplace les xénotypes choisis par d'autres quand le personnage est généré (sans effet sur une implantation chez un personnage existant). Même si cela fonctionne, je recommande plutôt WorldBuilder ou Xenotype Spawn Control pour les xénotypes non personnalisés.\n\nUtilisez « Ajouter un remplacement » pour remplacer un xénotype du jeu par un autre xénotype du jeu, ou « Ajouter un remplacement personnalisé » pour remplacer un xénotype du jeu par l'un de vos xénotypes personnalisés enregistrés.\n\nExemple : vous pouvez remplacer tous les néandertaliens par des hussards, tous les humains par des savants, ou tous les sanguophages par votre propre version du sanguophage.\n\nRemarque : le jeu exige que certains personnages générés soient capables de certaines choses, par exemple qu'un chef de faction soit capable de violence. En cas d'échec, le jeu génère un personnage normal et inscrit une erreur sans conséquence dans le journal.\n\nLes raids tiennent compte des xénotypes dans le calcul des points de raid : remplacer un xénotype par un autre ne rend donc pas les raids trop faibles ou trop puissants.</Playwright.Components.SpecialConditions.XenotypeSwap.Help>
 
   <!-- EN: Disable Mechanoid Signal -->
-  <Playwright.Components.SpecialConditions.DisableMechanoidSignal>Désactiver le signal mécanoïde</Playwright.Components.SpecialConditions.DisableMechanoidSignal>
+  <Playwright.Components.SpecialConditions.DisableMechanoidSignal>Sans signal mécanoïde</Playwright.Components.SpecialConditions.DisableMechanoidSignal>
 
   <!-- EN: Disables the Odyssey Mechanoid Signal quest. -->
   <!-- Contexte: Description / infobulle -->

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: small cargo cell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MU_CargoCell_Small.label>petite cellule de fret</MU_CargoCell_Small.label>
+
+  <!-- EN: Small cargo cell that can be installed in mechanoid. Increases carried weight, but also affects energy consumption. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_CargoCell_Small.description>Une petite cellule de fret à installer sur un mécanoïde. Augmente le poids transporté, mais aussi la consommation d'énergie.</MU_CargoCell_Small.description>
+
+  <!-- EN: double cargo cell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MU_CargoCell_Double.label>double cellule de fret</MU_CargoCell_Double.label>
+
+  <!-- EN: Two small cargo cells that can be installed in mechanoid. Increase carried weight, but also affects energy consumption. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_CargoCell_Double.description>Deux petites cellules de fret à installer sur un mécanoïde. Augmentent le poids transporté, mais aussi la consommation d'énergie.</MU_CargoCell_Double.description>
+
+  <!-- EN: large cargo cell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MU_CargoCell_Large.label>grande cellule de fret</MU_CargoCell_Large.label>
+
+  <!-- EN: Large cargo cell that can be installed in mechanoid. Increases carried weight, but also affects energy consumption. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_CargoCell_Large.description>Une grande cellule de fret à installer sur un mécanoïde. Augmente le poids transporté, mais aussi la consommation d'énergie.</MU_CargoCell_Large.description>
+
+</LanguageData>

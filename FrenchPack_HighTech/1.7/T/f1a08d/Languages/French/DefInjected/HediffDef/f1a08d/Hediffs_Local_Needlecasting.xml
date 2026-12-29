@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: degradation -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_StackDegradation.label>dégradation</AC_StackDegradation.label>
+
+  <!-- EN: stack degradation -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_StackDegradation.labelNoun>une dégradation de la pile</AC_StackDegradation.labelNoun>
+
+  <!-- EN: Neural stack degradation caused by an unauthorized, aggressive edit. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_StackDegradation.description>Dégradation de la pile corticale due à une modification agressive et non autorisée.</AC_StackDegradation.description>
+
+  <!-- EN: needlecasting stasis -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <AC_NeedlecastingStasis.label>stase d'hyperdiffusion</AC_NeedlecastingStasis.label>
+
+  <!-- EN: A temporary comatose state that minimises metabolic activity while the caster operates a remote sleeve. The original body reawakens seamlessly once the connection is severed, resuming normal biological functions as the consciousness returns. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_NeedlecastingStasis.description>Un état comateux temporaire qui réduit au minimum l'activité métabolique pendant que l'émetteur dirige une enveloppe à distance. Le corps d'origine se réveille sans heurt dès que la connexion est coupée et reprend ses fonctions biologiques normales au retour de la conscience.</AC_NeedlecastingStasis.description>
+
+  <!-- EN: active -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AC_NeedlecastingStasis.stages.active.label>active</AC_NeedlecastingStasis.stages.active.label>
+
+  <!-- EN: needlecasting stasis -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <AC_NeedlecastingStasis.labelNoun>stase d'hyperdiffusion</AC_NeedlecastingStasis.labelNoun>
+
+  <!-- EN: needlecasting sickness -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_NeedlecastingSickness.label>mal de l'hyperdiffusion</AC_NeedlecastingSickness.label>
+
+  <!-- EN: After-effects of needlecasting. Upon severing the connection, the body takes time to restart and rebalance its natural metabolic processes. While this is ongoing, the caster suffers from nausea and slight dizziness for a short time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_NeedlecastingSickness.description>Contrecoup de l'hyperdiffusion. Une fois la connexion coupée, le corps met du temps à relancer et à rééquilibrer ses processus métaboliques naturels. Entre-temps, l'émetteur souffre brièvement de nausées et de légers vertiges.</AC_NeedlecastingSickness.description>
+
+  <!-- EN: wearing off -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_NeedlecastingSickness.stages.wearing_off.label>se dissipe</AC_NeedlecastingSickness.stages.wearing_off.label>
+
+  <!-- EN: disoriented -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <AC_NeedlecastingSickness.stages.disoriented.label>désorientation</AC_NeedlecastingSickness.stages.disoriented.label>
+
+  <!-- EN: needlecasting sickness -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_NeedlecastingSickness.labelNoun>mal de l'hyperdiffusion</AC_NeedlecastingSickness.labelNoun>
+
+</LanguageData>

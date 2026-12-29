@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: voice synthesizer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_VoiceSynthesizer.label>synthétiseur vocal</AC_VoiceSynthesizer.label>
+
+  <!-- EN: a voice synthesizer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <AC_VoiceSynthesizer.labelNoun>un synthétiseur vocal</AC_VoiceSynthesizer.labelNoun>
+
+  <!-- EN: An installed voice synthesizer. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_VoiceSynthesizer.description>Un synthétiseur vocal installé.</AC_VoiceSynthesizer.description>
+
+  <!-- EN: mental fuse -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_MentalFuse.label>fusible mental</AC_MentalFuse.label>
+
+  <!-- EN: a mental fuse -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_MentalFuse.labelNoun>un fusible mental</AC_MentalFuse.labelNoun>
+
+  <!-- EN: An installed mental fuse. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_MentalFuse.description>Un fusible mental installé.</AC_MentalFuse.description>
+
+  <!-- EN: dreamcatcher -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_Dreamcatcher.label>attrape-rêves</AC_Dreamcatcher.label>
+
+  <!-- EN: a dreamcatcher -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_Dreamcatcher.labelNoun>un attrape-rêves</AC_Dreamcatcher.labelNoun>
+
+  <!-- EN: An installed dreamcatcher. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_Dreamcatcher.description>Un attrape-rêves installé.</AC_Dreamcatcher.description>
+
+</LanguageData>

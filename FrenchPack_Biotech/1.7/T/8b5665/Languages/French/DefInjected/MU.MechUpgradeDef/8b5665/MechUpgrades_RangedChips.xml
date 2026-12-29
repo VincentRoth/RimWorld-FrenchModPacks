@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: accuracy chip tier A -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_MechChip_Ranged_A.label>puce de précision niveau A</MU_MechChip_Ranged_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large shooting accuracy increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Ranged_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente fortement la précision de tir.</MU_MechChip_Ranged_A.description>
+
+  <!-- EN: accuracy chip tier B -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_MechChip_Ranged_B.label>puce de précision niveau B</MU_MechChip_Ranged_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium shooting accuracy increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Ranged_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente moyennement la précision de tir.</MU_MechChip_Ranged_B.description>
+
+  <!-- EN: accuracy chip tier C -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MU_MechChip_Ranged_C.label>puce de précision niveau C</MU_MechChip_Ranged_C.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a a small shooting accuracy increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Ranged_C.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente légèrement la précision de tir.</MU_MechChip_Ranged_C.description>
+
+  <!-- EN: reload chip tier A -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechChip_Reload_A.label>puce de rechargement niveau A</MU_MechChip_Reload_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large reload speed increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Reload_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente fortement la vitesse de rechargement.</MU_MechChip_Reload_A.description>
+
+  <!-- EN: reload chip tier B -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechChip_Reload_B.label>puce de rechargement niveau B</MU_MechChip_Reload_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium reload speed increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Reload_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente moyennement la vitesse de rechargement.</MU_MechChip_Reload_B.description>
+
+  <!-- EN: reload chip tier C -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechChip_Reload_C.label>puce de rechargement niveau C</MU_MechChip_Reload_C.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a a small reload speed increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Reload_C.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente légèrement la vitesse de rechargement.</MU_MechChip_Reload_C.description>
+
+  <!-- EN: aiming chip tier A -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechChip_Aiming_A.label>puce de visée niveau A</MU_MechChip_Aiming_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large aiming speed increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Aiming_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente fortement la vitesse de visée.</MU_MechChip_Aiming_A.description>
+
+  <!-- EN: aiming chip tier B -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechChip_Aiming_B.label>puce de visée niveau B</MU_MechChip_Aiming_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium aiming speed increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Aiming_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente moyennement la vitesse de visée.</MU_MechChip_Aiming_B.description>
+
+  <!-- EN: aiming chip tier C -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechChip_Aiming_C.label>puce de visée niveau C</MU_MechChip_Aiming_C.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a a small aiming speed increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Aiming_C.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente légèrement la vitesse de visée.</MU_MechChip_Aiming_C.description>
+
+  <!-- EN: range increase chip tier A -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MU_MechChip_Range_A.label>puce de portée niveau A</MU_MechChip_Range_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large ranged weapon range increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Range_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente fortement la portée des armes à distance.</MU_MechChip_Range_A.description>
+
+  <!-- EN: range increase chip tier B -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MU_MechChip_Range_B.label>puce de portée niveau B</MU_MechChip_Range_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium ranged weapon range increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Range_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente moyennement la portée des armes à distance.</MU_MechChip_Range_B.description>
+
+  <!-- EN: range increase chip tier C -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MU_MechChip_Range_C.label>puce de portée niveau C</MU_MechChip_Range_C.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a a small ranged weapon range increase. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechChip_Range_C.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente légèrement la portée des armes à distance.</MU_MechChip_Range_C.description>
+
+</LanguageData>

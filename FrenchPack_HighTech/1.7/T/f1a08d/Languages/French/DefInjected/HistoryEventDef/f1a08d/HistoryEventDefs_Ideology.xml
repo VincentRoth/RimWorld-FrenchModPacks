@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: installed neural stack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_InstalledNeuralStack.label>pile corticale installée</AC_InstalledNeuralStack.label>
+
+  <!-- EN: researcher saved -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_CharityFulfilled_Researcher.label>chercheur sauvé</AC_CharityFulfilled_Researcher.label>
+
+  <!-- EN: researcher refused -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_CharityRefused_Researcher.label>chercheur refusé</AC_CharityRefused_Researcher.label>
+
+</LanguageData>

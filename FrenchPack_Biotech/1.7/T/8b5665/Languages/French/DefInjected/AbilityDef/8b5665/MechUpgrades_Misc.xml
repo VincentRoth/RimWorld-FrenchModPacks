@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shield boost -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MU_ShieldBoost.label>amplification de bouclier</MU_ShieldBoost.label>
+
+  <!-- EN: Use the shield booster to enhance mechanoid shield, making it much more durable for a short period of time.\n\nThe effect scales based on mechanoid body size. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_ShieldBoost.description>Utilise l'amplificateur de bouclier pour renforcer le bouclier d'un mécanoïde et le rendre bien plus résistant pendant une courte période.\n\nL'effet dépend de la taille du mécanoïde.</MU_ShieldBoost.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_ShieldBoost.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_ShieldBoost.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: jump launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_JumpLauncher.label>propulseur</MU_JumpLauncher.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_JumpLauncher.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_JumpLauncher.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: Jump to a distant location using a jump launcher. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_JumpLauncher.description>Saute vers un endroit éloigné à l'aide d'un propulseur.</MU_JumpLauncher.description>
+
+  <!-- EN: use medicine kit -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <MU_MedicineKit.label>utiliser une trousse de soins</MU_MedicineKit.label>
+
+  <!-- EN: Use installed medical kit to tend wounds of living creature. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_MedicineKit.description>Utilise la trousse de soins installée pour soigner les blessures d'un être vivant.</MU_MedicineKit.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_MedicineKit.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_MedicineKit.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+</LanguageData>

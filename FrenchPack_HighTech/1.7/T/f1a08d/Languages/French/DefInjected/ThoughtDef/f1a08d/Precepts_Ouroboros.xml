@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: neural stack installed -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_Stacking_Central_Stack.stages.neural_stack_installed.label>pile corticale installée</AC_Stacking_Central_Stack.stages.neural_stack_installed.label>
+
+  <!-- EN: I have a stack, as any human should. The world is right, and I am as I should be. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Stacking_Central_Stack.stages.neural_stack_installed.description>J'ai une pile, comme tout humain devrait en avoir. Le monde est en ordre et je suis comme je dois être.</AC_Stacking_Central_Stack.stages.neural_stack_installed.description>
+
+  <!-- EN: archotech stack installed -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AC_Stacking_Central_ArchotechStack.stages.archotech_stack_installed.label>pile archotech installée</AC_Stacking_Central_ArchotechStack.stages.archotech_stack_installed.label>
+
+  <!-- EN: I have a stack, as any human should. The world is right, and I am as I should be. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Stacking_Central_ArchotechStack.stages.archotech_stack_installed.description>J'ai une pile, comme tout humain devrait en avoir. Le monde est en ordre et je suis comme je dois être.</AC_Stacking_Central_ArchotechStack.stages.archotech_stack_installed.description>
+
+  <!-- EN: no stack installed -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_Stacking_Central_NoStack.stages.no_stack_installed.label>aucune pile installée</AC_Stacking_Central_NoStack.stages.no_stack_installed.label>
+
+  <!-- EN: I have no stack installed in me. This is wrong! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Stacking_Central_NoStack.stages.no_stack_installed.description>Je n'ai aucune pile en moi. Ce n'est pas normal !</AC_Stacking_Central_NoStack.stages.no_stack_installed.description>
+
+  <!-- EN: installed stack -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_Stacking_Central_Stack_Social.stages.installed_stack.label>pile installée</AC_Stacking_Central_Stack_Social.stages.installed_stack.label>
+
+  <!-- EN: installed stack -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_Stacking_Central_Stack_Social.stages.installed_stack.labelSocial>pile installée</AC_Stacking_Central_Stack_Social.stages.installed_stack.labelSocial>
+
+  <!-- EN: no installed stack -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_Stacking_Central_NoStack_Social.stages.no_installed_stack.label>aucune pile installée</AC_Stacking_Central_NoStack_Social.stages.no_installed_stack.label>
+
+  <!-- EN: no installed stack -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_Stacking_Central_NoStack_Social.stages.no_installed_stack.labelSocial>aucune pile installée</AC_Stacking_Central_NoStack_Social.stages.no_installed_stack.labelSocial>
+
+  <!-- EN: neural stack installed -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_Stacking_Preferred_Stack.stages.neural_stack_installed.label>pile corticale installée</AC_Stacking_Preferred_Stack.stages.neural_stack_installed.label>
+
+  <!-- EN: I have a stack installed. Death shall not take me this easily now. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Stacking_Preferred_Stack.stages.neural_stack_installed.description>J'ai une pile installée. La mort ne m'emportera plus si facilement.</AC_Stacking_Preferred_Stack.stages.neural_stack_installed.description>
+
+  <!-- EN: archotech stack installed -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AC_Stacking_Preferred_ArchotechStack.stages.archotech_stack_installed.label>pile archotech installée</AC_Stacking_Preferred_ArchotechStack.stages.archotech_stack_installed.label>
+
+  <!-- EN: I have a stack installed. Death shall not take me this easily now. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Stacking_Preferred_ArchotechStack.stages.archotech_stack_installed.description>J'ai une pile installée. La mort ne m'emportera plus si facilement.</AC_Stacking_Preferred_ArchotechStack.stages.archotech_stack_installed.description>
+
+  <!-- EN: no stack installed -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_Stacking_Preferred_NoStack.stages.no_stack_installed.label>aucune pile installée</AC_Stacking_Preferred_NoStack.stages.no_stack_installed.label>
+
+  <!-- EN: I would feel a lot safer with a stack inside my neck. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Stacking_Preferred_NoStack.stages.no_stack_installed.description>Je me sentirais bien plus en sécurité avec une pile dans le cou.</AC_Stacking_Preferred_NoStack.stages.no_stack_installed.description>
+
+  <!-- EN: installed stack -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_Stacking_Preferred_Stack_Social.stages.installed_stack.label>pile installée</AC_Stacking_Preferred_Stack_Social.stages.installed_stack.label>
+
+  <!-- EN: installed stack -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_Stacking_Preferred_Stack_Social.stages.installed_stack.labelSocial>pile installée</AC_Stacking_Preferred_Stack_Social.stages.installed_stack.labelSocial>
+
+  <!-- EN: no installed stack -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_Stacking_Preferred_NoStack_Social.stages.no_installed_stack.label>aucune pile installée</AC_Stacking_Preferred_NoStack_Social.stages.no_installed_stack.label>
+
+  <!-- EN: no installed stack -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_Stacking_Preferred_NoStack_Social.stages.no_installed_stack.labelSocial>aucune pile installée</AC_Stacking_Preferred_NoStack_Social.stages.no_installed_stack.labelSocial>
+
+  <!-- EN: neural stack installed -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_Stacking_Despised_Stack.stages.neural_stack_installed.label>pile corticale installée</AC_Stacking_Despised_Stack.stages.neural_stack_installed.label>
+
+  <!-- EN: I have a stack installed. It's an abhorrent offense against everything I believe! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Stacking_Despised_Stack.stages.neural_stack_installed.description>J'ai une pile installée. C'est une offense abominable à tout ce en quoi je crois !</AC_Stacking_Despised_Stack.stages.neural_stack_installed.description>
+
+  <!-- EN: archotech stack installed -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AC_Stacking_Despised_ArchotechStack.stages.archotech_stack_installed.label>pile archotech installée</AC_Stacking_Despised_ArchotechStack.stages.archotech_stack_installed.label>
+
+  <!-- EN: I have a stack installed. It's an abhorrent offense against everything I believe! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Stacking_Despised_ArchotechStack.stages.archotech_stack_installed.description>J'ai une pile installée. C'est une offense abominable à tout ce en quoi je crois !</AC_Stacking_Despised_ArchotechStack.stages.archotech_stack_installed.description>
+
+  <!-- EN: installed stack -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_Stacking_Despised_Stack_Social.stages.installed_stack.label>pile installée</AC_Stacking_Despised_Stack_Social.stages.installed_stack.label>
+
+  <!-- EN: installed stack -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_Stacking_Despised_Stack_Social.stages.installed_stack.labelSocial>pile installée</AC_Stacking_Despised_Stack_Social.stages.installed_stack.labelSocial>
+
+  <!-- EN: awful sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_Sleeving_Demanded_Sleeved.stages.awful_sleeve.label>enveloppe horrible</AC_Sleeving_Demanded_Sleeved.stages.awful_sleeve.label>
+
+  <!-- EN: My sleeve is of awful quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Demanded_Sleeved.stages.awful_sleeve.description>Mon enveloppe est de qualité horrible.</AC_Sleeving_Demanded_Sleeved.stages.awful_sleeve.description>
+
+  <!-- EN: poor sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Demanded_Sleeved.stages.poor_sleeve.label>enveloppe médiocre</AC_Sleeving_Demanded_Sleeved.stages.poor_sleeve.label>
+
+  <!-- EN: My sleeve is of poor quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Demanded_Sleeved.stages.poor_sleeve.description>Mon enveloppe est de qualité médiocre.</AC_Sleeving_Demanded_Sleeved.stages.poor_sleeve.description>
+
+  <!-- EN: normal sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_Sleeving_Demanded_Sleeved.stages.normal_sleeve.label>enveloppe normale</AC_Sleeving_Demanded_Sleeved.stages.normal_sleeve.label>
+
+  <!-- EN: good sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Demanded_Sleeved.stages.good_sleeve.label>bonne enveloppe</AC_Sleeving_Demanded_Sleeved.stages.good_sleeve.label>
+
+  <!-- EN: My sleeve is of good quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Demanded_Sleeved.stages.good_sleeve.description>Mon enveloppe est de bonne qualité.</AC_Sleeving_Demanded_Sleeved.stages.good_sleeve.description>
+
+  <!-- EN: excellent sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_Sleeving_Demanded_Sleeved.stages.excellent_sleeve.label>excellente enveloppe</AC_Sleeving_Demanded_Sleeved.stages.excellent_sleeve.label>
+
+  <!-- EN: My sleeve is of excellent quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Demanded_Sleeved.stages.excellent_sleeve.description>Mon enveloppe est d'excellente qualité.</AC_Sleeving_Demanded_Sleeved.stages.excellent_sleeve.description>
+
+  <!-- EN: masterwork sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_Sleeving_Demanded_Sleeved.stages.masterwork_sleeve.label>enveloppe merveille</AC_Sleeving_Demanded_Sleeved.stages.masterwork_sleeve.label>
+
+  <!-- EN: My sleeve is of masterwork quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Demanded_Sleeved.stages.masterwork_sleeve.description>Mon enveloppe est une merveille.</AC_Sleeving_Demanded_Sleeved.stages.masterwork_sleeve.description>
+
+  <!-- EN: legendary sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_Sleeving_Demanded_Sleeved.stages.legendary_sleeve.label>enveloppe légendaire</AC_Sleeving_Demanded_Sleeved.stages.legendary_sleeve.label>
+
+  <!-- EN: My sleeve is of legendary quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Demanded_Sleeved.stages.legendary_sleeve.description>Mon enveloppe est de qualité légendaire.</AC_Sleeving_Demanded_Sleeved.stages.legendary_sleeve.description>
+
+  <!-- EN: awful sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.awful_sleeve.label>enveloppe horrible</AC_Sleeving_Demanded_Sleeved_Social.stages.awful_sleeve.label>
+
+  <!-- EN: poor sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.poor_sleeve.label>enveloppe médiocre</AC_Sleeving_Demanded_Sleeved_Social.stages.poor_sleeve.label>
+
+  <!-- EN: normal sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.normal_sleeve.label>enveloppe normale</AC_Sleeving_Demanded_Sleeved_Social.stages.normal_sleeve.label>
+
+  <!-- EN: good sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.good_sleeve.label>bonne enveloppe</AC_Sleeving_Demanded_Sleeved_Social.stages.good_sleeve.label>
+
+  <!-- EN: excellent sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.excellent_sleeve.label>excellente enveloppe</AC_Sleeving_Demanded_Sleeved_Social.stages.excellent_sleeve.label>
+
+  <!-- EN: masterwork sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.masterwork_sleeve.label>enveloppe merveille</AC_Sleeving_Demanded_Sleeved_Social.stages.masterwork_sleeve.label>
+
+  <!-- EN: legendary sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.legendary_sleeve.label>enveloppe légendaire</AC_Sleeving_Demanded_Sleeved_Social.stages.legendary_sleeve.label>
+
+  <!-- EN: awful sleeve -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.awful_sleeve.labelSocial>enveloppe horrible</AC_Sleeving_Demanded_Sleeved_Social.stages.awful_sleeve.labelSocial>
+
+  <!-- EN: poor sleeve -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.poor_sleeve.labelSocial>enveloppe médiocre</AC_Sleeving_Demanded_Sleeved_Social.stages.poor_sleeve.labelSocial>
+
+  <!-- EN: good sleeve -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.good_sleeve.labelSocial>bonne enveloppe</AC_Sleeving_Demanded_Sleeved_Social.stages.good_sleeve.labelSocial>
+
+  <!-- EN: excellent sleeve -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.excellent_sleeve.labelSocial>excellente enveloppe</AC_Sleeving_Demanded_Sleeved_Social.stages.excellent_sleeve.labelSocial>
+
+  <!-- EN: masterwork sleeve -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.masterwork_sleeve.labelSocial>enveloppe merveille</AC_Sleeving_Demanded_Sleeved_Social.stages.masterwork_sleeve.labelSocial>
+
+  <!-- EN: legendary sleeve -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_Sleeving_Demanded_Sleeved_Social.stages.legendary_sleeve.labelSocial>enveloppe légendaire</AC_Sleeving_Demanded_Sleeved_Social.stages.legendary_sleeve.labelSocial>
+
+  <!-- EN: sleeveless -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_Sleeving_Demanded_Sleeveless_Social.stages.sleeveless.label>sans enveloppe</AC_Sleeving_Demanded_Sleeveless_Social.stages.sleeveless.label>
+
+  <!-- EN: sleeveless -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_Sleeving_Demanded_Sleeveless_Social.stages.sleeveless.labelSocial>sans enveloppe</AC_Sleeving_Demanded_Sleeveless_Social.stages.sleeveless.labelSocial>
+
+  <!-- EN: awful sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_Sleeving_Preferred_Sleeved.stages.awful_sleeve.label>enveloppe horrible</AC_Sleeving_Preferred_Sleeved.stages.awful_sleeve.label>
+
+  <!-- EN: My sleeve is of awful quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Preferred_Sleeved.stages.awful_sleeve.description>Mon enveloppe est de qualité horrible.</AC_Sleeving_Preferred_Sleeved.stages.awful_sleeve.description>
+
+  <!-- EN: poor sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Preferred_Sleeved.stages.poor_sleeve.label>enveloppe médiocre</AC_Sleeving_Preferred_Sleeved.stages.poor_sleeve.label>
+
+  <!-- EN: My sleeve is of poor quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Preferred_Sleeved.stages.poor_sleeve.description>Mon enveloppe est de qualité médiocre.</AC_Sleeving_Preferred_Sleeved.stages.poor_sleeve.description>
+
+  <!-- EN: normal quality sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_Sleeving_Preferred_Sleeved.stages.normal_quality_sleeve.label>enveloppe de qualité normale</AC_Sleeving_Preferred_Sleeved.stages.normal_quality_sleeve.label>
+
+  <!-- EN: good sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Preferred_Sleeved.stages.good_sleeve.label>bonne enveloppe</AC_Sleeving_Preferred_Sleeved.stages.good_sleeve.label>
+
+  <!-- EN: My sleeve is of good quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Preferred_Sleeved.stages.good_sleeve.description>Mon enveloppe est de bonne qualité.</AC_Sleeving_Preferred_Sleeved.stages.good_sleeve.description>
+
+  <!-- EN: excellent sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_Sleeving_Preferred_Sleeved.stages.excellent_sleeve.label>excellente enveloppe</AC_Sleeving_Preferred_Sleeved.stages.excellent_sleeve.label>
+
+  <!-- EN: My sleeve is of excellent quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Preferred_Sleeved.stages.excellent_sleeve.description>Mon enveloppe est d'excellente qualité.</AC_Sleeving_Preferred_Sleeved.stages.excellent_sleeve.description>
+
+  <!-- EN: masterwork sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_Sleeving_Preferred_Sleeved.stages.masterwork_sleeve.label>enveloppe merveille</AC_Sleeving_Preferred_Sleeved.stages.masterwork_sleeve.label>
+
+  <!-- EN: My sleeve is of masterwork quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Preferred_Sleeved.stages.masterwork_sleeve.description>Mon enveloppe est une merveille.</AC_Sleeving_Preferred_Sleeved.stages.masterwork_sleeve.description>
+
+  <!-- EN: legendary sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_Sleeving_Preferred_Sleeved.stages.legendary_sleeve.label>enveloppe légendaire</AC_Sleeving_Preferred_Sleeved.stages.legendary_sleeve.label>
+
+  <!-- EN: My sleeve is of legendary quality. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Preferred_Sleeved.stages.legendary_sleeve.description>Mon enveloppe est de qualité légendaire.</AC_Sleeving_Preferred_Sleeved.stages.legendary_sleeve.description>
+
+  <!-- EN: sleeved -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AC_Sleeving_Despised_Sleeved.stages.sleeved.label>dans une enveloppe</AC_Sleeving_Despised_Sleeved.stages.sleeved.label>
+
+  <!-- EN: I am forced to live in a body that was not given to me by nature. This is horrible and against my beliefs. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Despised_Sleeved.stages.sleeved.description>Je suis condamné{PAWN_gender ? : e : (e)} à vivre dans un corps que la nature ne m'a pas donné. C'est horrible et contraire à mes croyances.</AC_Sleeving_Despised_Sleeved.stages.sleeved.description>
+
+  <!-- EN: uses sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Despised_Sleeved_Social.stages.uses_sleeve.label>utilise une enveloppe</AC_Sleeving_Despised_Sleeved_Social.stages.uses_sleeve.label>
+
+  <!-- EN: uses sleeve -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Sleeving_Despised_Sleeved_Social.stages.uses_sleeve.labelSocial>utilise une enveloppe</AC_Sleeving_Despised_Sleeved_Social.stages.uses_sleeve.labelSocial>
+
+  <!-- EN: cross sleeved -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_Sleeving_Despised_CrossSleeving.stages.cross_sleeved.label>enveloppe de l'autre sexe</AC_Sleeving_Despised_CrossSleeving.stages.cross_sleeved.label>
+
+  <!-- EN: I am forced to live in a body of the opposite gender. This is horrible and against my beliefs. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_Sleeving_Despised_CrossSleeving.stages.cross_sleeved.description>Je suis condamné{PAWN_gender ? : e : (e)} à vivre dans un corps du sexe opposé. C'est horrible et contraire à mes croyances.</AC_Sleeving_Despised_CrossSleeving.stages.cross_sleeved.description>
+
+  <!-- EN: cross sleeved -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_Sleeving_Despised_CrossSleeving_Social.stages.cross_sleeved.label>enveloppe de l'autre sexe</AC_Sleeving_Despised_CrossSleeving_Social.stages.cross_sleeved.label>
+
+  <!-- EN: cross sleeved -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_Sleeving_Despised_CrossSleeving_Social.stages.cross_sleeved.labelSocial>enveloppe de l'autre sexe</AC_Sleeving_Despised_CrossSleeving_Social.stages.cross_sleeved.labelSocial>
+
+  <!-- EN: enlightened duplicate -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_StackDuplicating_Enlightened_ForOriginal_Social.stages.enlightened_duplicate.label>double éclairé</AC_StackDuplicating_Enlightened_ForOriginal_Social.stages.enlightened_duplicate.label>
+
+  <!-- EN: enlightened duplicate -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_StackDuplicating_Enlightened_ForOriginal_Social.stages.enlightened_duplicate.labelSocial>double éclairé</AC_StackDuplicating_Enlightened_ForOriginal_Social.stages.enlightened_duplicate.labelSocial>
+
+  <!-- EN: enlightened original -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <AC_StackDuplicating_Enlightened_ForCopy_Social.stages.enlightened_original.label>original éclairé</AC_StackDuplicating_Enlightened_ForCopy_Social.stages.enlightened_original.label>
+
+  <!-- EN: enlightened original -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <AC_StackDuplicating_Enlightened_ForCopy_Social.stages.enlightened_original.labelSocial>original éclairé</AC_StackDuplicating_Enlightened_ForCopy_Social.stages.enlightened_original.labelSocial>
+
+  <!-- EN: has copy -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AC_StackDuplicating_Enlightened_Social.stages.has_copy.label>a une copie</AC_StackDuplicating_Enlightened_Social.stages.has_copy.label>
+
+  <!-- EN: has copy -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AC_StackDuplicating_Enlightened_Social.stages.has_copy.labelSocial>a une copie</AC_StackDuplicating_Enlightened_Social.stages.has_copy.labelSocial>
+
+  <!-- EN: soulless duplicate -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_StackDuplicating_Horrible_ForOriginal_Social.stages.soulless_duplicate.label>double sans âme</AC_StackDuplicating_Horrible_ForOriginal_Social.stages.soulless_duplicate.label>
+
+  <!-- EN: soulless duplicate -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_StackDuplicating_Horrible_ForOriginal_Social.stages.soulless_duplicate.labelSocial>double sans âme</AC_StackDuplicating_Horrible_ForOriginal_Social.stages.soulless_duplicate.labelSocial>
+
+  <!-- EN: shattered soul -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_StackDuplicating_Horrible_ForCopy_Social.stages.shattered_soul.label>âme brisée</AC_StackDuplicating_Horrible_ForCopy_Social.stages.shattered_soul.label>
+
+  <!-- EN: shattered soul -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_StackDuplicating_Horrible_ForCopy_Social.stages.shattered_soul.labelSocial>âme brisée</AC_StackDuplicating_Horrible_ForCopy_Social.stages.shattered_soul.labelSocial>
+
+  <!-- EN: has copy -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AC_StackDuplicating_Horrible_Social.stages.has_copy.label>a une copie</AC_StackDuplicating_Horrible_Social.stages.has_copy.label>
+
+  <!-- EN: has copy -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AC_StackDuplicating_Horrible_Social.stages.has_copy.labelSocial>a une copie</AC_StackDuplicating_Horrible_Social.stages.has_copy.labelSocial>
+
+  <!-- EN: xeno sleeved -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_XenoSleeving_Despised_Xenosleeved.stages.xeno_sleeved.label>enveloppe d'un autre xénotype</AC_XenoSleeving_Despised_Xenosleeved.stages.xeno_sleeved.label>
+
+  <!-- EN: My body does not reflect the one I was born with. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_XenoSleeving_Despised_Xenosleeved.stages.xeno_sleeved.description>Mon corps ne correspond pas à celui de ma naissance.</AC_XenoSleeving_Despised_Xenosleeved.stages.xeno_sleeved.description>
+
+  <!-- EN: xeno sleeved -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_XenoSleeving_Despised_Xenosleeved_Social.stages.xeno_sleeved.label>enveloppe d'un autre xénotype</AC_XenoSleeving_Despised_Xenosleeved_Social.stages.xeno_sleeved.label>
+
+  <!-- EN: xeno sleeved -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_XenoSleeving_Despised_Xenosleeved_Social.stages.xeno_sleeved.labelSocial>enveloppe d'un autre xénotype</AC_XenoSleeving_Despised_Xenosleeved_Social.stages.xeno_sleeved.labelSocial>
+
+  <!-- EN: race sleeved -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_RaceSleeving_Despised_Racesleeved.stages.race_sleeved.label>enveloppe d'une autre race</AC_RaceSleeving_Despised_Racesleeved.stages.race_sleeved.label>
+
+  <!-- EN: My body does not reflect the one I was born with. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_RaceSleeving_Despised_Racesleeved.stages.race_sleeved.description>Mon corps ne correspond pas à celui de ma naissance.</AC_RaceSleeving_Despised_Racesleeved.stages.race_sleeved.description>
+
+  <!-- EN: race sleeved -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_RaceSleeving_Despised_Racesleeved_Social.stages.race_sleeved.label>enveloppe d'une autre race</AC_RaceSleeving_Despised_Racesleeved_Social.stages.race_sleeved.label>
+
+  <!-- EN: race sleeved -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_RaceSleeving_Despised_Racesleeved_Social.stages.race_sleeved.labelSocial>enveloppe d'une autre race</AC_RaceSleeving_Despised_Racesleeved_Social.stages.race_sleeved.labelSocial>
+
+</LanguageData>

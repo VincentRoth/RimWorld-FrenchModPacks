@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chrysalis helmet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <AC_Apparel_ChrysalisHelmet.label>casque chrysalide</AC_Apparel_ChrysalisHelmet.label>
+
+  <!-- EN: An advanced power armor helmet, with a solid plasteel-weave shell and complex visual system for near-360-degree viewing angles and tactical telemetry feed, including aim assist. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_Apparel_ChrysalisHelmet.description>Un casque d'armure assistée avancé, doté d'une solide coque en trame de plastacier et d'un système visuel complexe, qui offre un champ de vision de près de 360 degrés et un flux de télémétrie tactique, aide à la visée comprise.</AC_Apparel_ChrysalisHelmet.description>
+
+  <!-- EN: fusilier helmet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <AC_Apparel_FusilierHelmet.label>casque de fusilier</AC_Apparel_FusilierHelmet.label>
+
+  <!-- EN: dragoon helmet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <AC_Apparel_DragoonHelmet.label>casque de dragoon</AC_Apparel_DragoonHelmet.label>
+
+  <!-- EN: A variant of the chrysalis armor helmet with a simple classifier AI, to analyze terrain composition and guide the user, effectively eliminating terrain movement penalties. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_Apparel_DragoonHelmet.description>Une variante du casque de l'armure chrysalide, dotée d'une IA de classification simple qui analyse la composition du terrain et guide l'utilisateur, ce qui supprime les malus de déplacement liés au terrain.</AC_Apparel_DragoonHelmet.description>
+
+  <!-- EN: lancier helmet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <AC_Apparel_LancierHelmet.label>casque de lancier</AC_Apparel_LancierHelmet.label>
+
+  <!-- EN: A variant of the chrysalis armor helmet with a specialised set of ballistic rangefinder arrays including an advanced classifier AI, to analyse optimal aiming solutions and firing patterns, as well as allowing the user to see in darkness and smoky conditions. Unlike other equipment based on the chrysalis-line, this helmet offers far less protection. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_Apparel_LancierHelmet.description>Une variante du casque de l'armure chrysalide, dotée d'un ensemble spécialisé de télémètres balistiques et d'une IA de classification avancée, qui analyse les solutions de visée et les cadences de tir optimales et permet de voir dans l'obscurité et la fumée. Contrairement aux autres équipements de la gamme chrysalide, ce casque protège bien moins.</AC_Apparel_LancierHelmet.description>
+
+  <!-- EN: enviro suit helmet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <AC_EnviroSuitHelmet.label>casque de combinaison environnementale</AC_EnviroSuitHelmet.label>
+
+  <!-- EN: A lightly armored, impermeable, airtight helmet with hyperweave lining designed for work in extreme conditions. Provides full protection against heat, cold, psychic and toxic effects alongside the enviro suit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_EnviroSuitHelmet.description>Un casque légèrement blindé, imperméable et étanche, doublé d'hyperfibre et conçu pour travailler dans des conditions extrêmes. Porté avec la combinaison environnementale, il protège entièrement de la chaleur, du froid et des effets psychiques et toxiques.</AC_EnviroSuitHelmet.description>
+
+</LanguageData>

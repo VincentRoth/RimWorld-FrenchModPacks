@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: researcher -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_ResearcherRefugee.label>chercheur</AC_ResearcherRefugee.label>
+
+  <!-- EN: researcher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_ResearcherRefugee.labelPlural>chercheurs</AC_ResearcherRefugee.labelPlural>
+
+  <!-- EN: researcher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_ResearcherRefugee.labelMale>chercheur</AC_ResearcherRefugee.labelMale>
+
+  <!-- EN: researcher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_ResearcherRefugee.labelMalePlural>chercheurs</AC_ResearcherRefugee.labelMalePlural>
+
+  <!-- EN: researcher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_ResearcherRefugee.labelFemale>chercheuse</AC_ResearcherRefugee.labelFemale>
+
+  <!-- EN: researcher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_ResearcherRefugee.labelFemalePlural>chercheuse</AC_ResearcherRefugee.labelFemalePlural>
+
+</LanguageData>

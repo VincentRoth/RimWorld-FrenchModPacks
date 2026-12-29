@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cuirassier belt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <AC_CuirassierBelt.label>ceinture de cuirassier</AC_CuirassierBelt.label>
+
+  <!-- EN: An advanced ultratech projectile-repulsion device. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks or heat. This model does not prevent the wearer from firing out, but still shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_CuirassierBelt.description>Un appareil ultratech avancé qui repousse les projectiles. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne fait rien contre les attaques au corps à corps ni la chaleur. Ce modèle n'empêche pas son porteur de tirer, mais se coupe quand même instantanément s'il est touché par une IEM.</AC_CuirassierBelt.description>
+
+</LanguageData>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sleeve casket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <AC_SleeveCasket.label>caisson à enveloppe</AC_SleeveCasket.label>
+
+  <!-- EN: A specialised, enclosed sarcophagus-like suspender, designed to maintain a sleeve in a state of suspended animation while still permitting medical access for procedures such as implant installations or bionic enhancements. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_SleeveCasket.description>Un caisson de suspension spécialisé et fermé, semblable à un sarcophage, conçu pour maintenir une enveloppe en animation suspendue tout en permettant les interventions médicales, comme la pose d'implants ou les améliorations bioniques.</AC_SleeveCasket.description>
+
+  <!-- EN: sleeve gestator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <AC_SleeveGestator.label>gestator d'enveloppes</AC_SleeveGestator.label>
+
+  <!-- EN: An exceedingly complex vat of nutrients that is capable of gestating sleeves, empty shells without a mind of their own. Neutroamine is used in order to grow the body through its different stages and the incubator must remain powered throughout this process. Should it lose power for extended periods, the gestation process will fail. \n\nSimple, low-grade sleeves can be churned out quite quickly for minimal resources. However, more complex and sophisticated sleeves take longer and require more nutrients to ensure the body is properly formed. \n\nOnce the sleeve has finished growing, it should be extracted and cared for as it is incapable of independent movement or thought, including feeding itself. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_SleeveGestator.description>Une cuve de nutriments extrêmement complexe, capable de concevoir des enveloppes, des corps vides sans esprit propre. La neutroamine sert à faire grandir le corps à ses différents stades, et l'incubateur doit rester alimenté tout au long du processus. S'il est privé d'énergie trop longtemps, la gestation échoue.\n\nLes enveloppes simples et bas de gamme peuvent être produites assez vite, à peu de frais. Les enveloppes plus complexes et sophistiquées demandent plus de temps et de nutriments pour que le corps se forme correctement.\n\nUne fois sa croissance terminée, l'enveloppe doit être extraite et prise en charge, car elle est incapable de bouger, de penser ou même de se nourrir par elle-même.</AC_SleeveGestator.description>
+
+  <!-- EN: Neutroamine -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.android) : à relire -->
+  <AC_SleeveGestator.comps.CompRefuelable.fuelLabel>neutroamine</AC_SleeveGestator.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Neutroamine -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.android) : à relire -->
+  <AC_SleeveGestator.comps.CompRefuelable.fuelGizmoLabel>neutroamine</AC_SleeveGestator.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot grow: Needs neutroamine -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <AC_SleeveGestator.comps.CompRefuelable.outOfFuelMessage>Croissance impossible : manque de neutroamine</AC_SleeveGestator.comps.CompRefuelable.outOfFuelMessage>
+
+</LanguageData>

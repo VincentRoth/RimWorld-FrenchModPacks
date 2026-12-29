@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Factor from user -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MU_StatsReport_FactorFromHolder>Facteur de l'utilisateur</MU_StatsReport_FactorFromHolder>
+
+  <!-- EN: Upgradable mech -->
+  <MU_IsUpgradableMechanoid>Mécanoïde améliorable</MU_IsUpgradableMechanoid>
+
+  <!-- EN: This mechanoid can be upgraded. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_IsUpgradableMechanoid_Desc>Ce mécanoïde peut être amélioré.</MU_IsUpgradableMechanoid_Desc>
+
+  <!-- EN: Upgrades -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <MU_UpgradesInsideMech>Améliorations</MU_UpgradesInsideMech>
+
+  <!-- EN: Installed upgrades. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_UpgradesInsideMech_Desc>Améliorations installées.</MU_UpgradesInsideMech_Desc>
+
+  <!-- EN: Offsets from upgrades -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MU_StatOffsetsFromUpgrades>Décalages des améliorations</MU_StatOffsetsFromUpgrades>
+
+  <!-- EN: Factors from upgrades -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MU_StatFactorsFromUpgrades>Facteurs des améliorations</MU_StatFactorsFromUpgrades>
+
+  <!-- EN: Gives personal shield -->
+  <MU_GivesPersonalShield>Fournit un bouclier personnel</MU_GivesPersonalShield>
+
+  <!-- EN: This upgrade creates shield bubble around mechanoid. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_GivesPersonalShield_Desc>Cette amélioration crée une bulle protectrice autour du mécanoïde.</MU_GivesPersonalShield_Desc>
+
+  <!-- EN: Command range -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MU_CommandRange>Portée de commandement</MU_CommandRange>
+
+  <!-- EN: Range around mechanoid where other mechs can be controlled. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~79 car. (EN: 59) max=79 -->
+  <MU_CommandRange_Desc>Portée autour du mécanoïde dans laquelle d'autres mécanoïdes peuvent être contrôlés.</MU_CommandRange_Desc>
+
+  <!-- EN: Upgrade points -->
+  <MU_UpgradePoints>Points d'amélioration</MU_UpgradePoints>
+
+  <!-- EN: Upgradability which this upgrade takes. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_UpgradePoints_Desc>La capacité d'amélioration qu'occupe cette amélioration.</MU_UpgradePoints_Desc>
+
+  <!-- EN: Allows remote control -->
+  <MU_AllowsRemoteControl>Permet le contrôle à distance</MU_AllowsRemoteControl>
+
+  <!-- EN: With this upgrade mechanoid can be controlled outside of command range. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_AllowsRemoteControl_Desc>Avec cette amélioration, le mécanoïde peut être contrôlé hors de la portée de commandement.</MU_AllowsRemoteControl_Desc>
+
+  <!-- EN: minimum body size -->
+  <MU_MinBodySize>taille minimale</MU_MinBodySize>
+
+  <!-- EN: This upgrade is only for mechs with body size equal or larger than this value. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_MinBodySize_Desc>Cette amélioration est réservée aux mécanoïdes de taille égale ou supérieure à cette valeur.</MU_MinBodySize_Desc>
+
+  <!-- EN: maximum body size -->
+  <MU_MaxBodySize>taille maximale</MU_MaxBodySize>
+
+  <!-- EN: This upgrade is only for mechs with body size smaller than this value. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_MaxBodySize_Desc>Cette amélioration est réservée aux mécanoïdes de taille inférieure à cette valeur.</MU_MaxBodySize_Desc>
+
+  <!-- EN: Upgradable mechs -->
+  <MU_MechanoidsToAdd>Mécanoïdes améliorables</MU_MechanoidsToAdd>
+
+  <!-- EN: Mechanoids which can be upgraded with this upgrade. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_MechanoidsToAdd_Desc>Les mécanoïdes sur lesquels cette amélioration peut être installée.</MU_MechanoidsToAdd_Desc>
+
+  <!-- EN: Reload cost -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MU_Stat_ReloadCost>Coût de recharge</MU_Stat_ReloadCost>
+
+  <!-- EN: The amount of items required to reload this object once. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_Stat_ReloadCost_Desc>La quantité d'objets nécessaire pour recharger cet objet une fois.</MU_Stat_ReloadCost_Desc>
+
+  <!-- EN: Quality offset -->
+  <MU_QualityOffset>Décalage de qualité</MU_QualityOffset>
+
+  <!-- EN: Quality offset to crafting or construction. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_QualityOffset_Desc>Décalage de qualité pour la fabrication ou la construction.</MU_QualityOffset_Desc>
+
+</LanguageData>

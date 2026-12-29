@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: different sleeve xenotype -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AC_WrongXenotype.stages.different_sleeve_xenotype.label>enveloppe d'un xénotype différent</AC_WrongXenotype.stages.different_sleeve_xenotype.label>
+
+  <!-- EN: The xenotype of my sleeve is not my own. This feels wrong. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_WrongXenotype.stages.different_sleeve_xenotype.description>Le xénotype de mon enveloppe n'est pas le mien. Cela ne va pas.</AC_WrongXenotype.stages.different_sleeve_xenotype.description>
+
+  <!-- EN: different sleeve gender -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AC_WrongGender.stages.different_sleeve_gender.label>enveloppe d'un sexe différent</AC_WrongGender.stages.different_sleeve_gender.label>
+
+  <!-- EN: The gender of my sleeve is not my own. This feels wrong. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_WrongGender.stages.different_sleeve_gender.description>Le sexe de mon enveloppe n'est pas le mien. Cela ne va pas.</AC_WrongGender.stages.different_sleeve_gender.description>
+
+  <!-- EN: I am pregnant! -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_WrongGenderPregnant.stages.I_am_pregnant.label>enceinte !</AC_WrongGenderPregnant.stages.I_am_pregnant.label>
+
+  <!-- EN: I'm pregnant but my sleeve is the wrong gender. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_WrongGenderPregnant.stages.I_am_pregnant.description>J'attends un enfant, mais mon enveloppe n'est pas du bon sexe.</AC_WrongGenderPregnant.stages.I_am_pregnant.description>
+
+  <!-- EN: New sleeve -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_NewSleeve.stages.New_sleeve.label>nouvelle enveloppe</AC_NewSleeve.stages.New_sleeve.label>
+
+  <!-- EN: I have a new body. This will take some getting used to. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_NewSleeve.stages.New_sleeve.description>J'ai un nouveau corps. Il va falloir que je m'y habitue.</AC_NewSleeve.stages.New_sleeve.description>
+
+  <!-- EN: I am a duplicate! -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_JustCopy.stages.I_am_a_duplicate.label>je suis un double !</AC_JustCopy.stages.I_am_a_duplicate.label>
+
+  <!-- EN: I am nothing more than a copy... What even am I? -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_JustCopy.stages.I_am_a_duplicate.description>Je ne suis rien de plus qu'une copie... Que suis-je, au juste ?</AC_JustCopy.stages.I_am_a_duplicate.description>
+
+  <!-- EN: Lost my spouse -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_LostMySpouse.stages.Lost_my_spouse.label>conjoint perdu</AC_LostMySpouse.stages.Lost_my_spouse.label>
+
+  <!-- EN: My spouse stayed with my original, but I still love them. This isn't fair... -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_LostMySpouse.stages.Lost_my_spouse.description>Mon conjoint est resté avec mon original, mais je l'aime encore. Ce n'est pas juste...</AC_LostMySpouse.stages.Lost_my_spouse.description>
+
+  <!-- EN: Lost my fiance -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_LostMyFiance.stages.Lost_my_fiance.label>fiancé perdu</AC_LostMyFiance.stages.Lost_my_fiance.label>
+
+  <!-- EN: My fiance stayed with my original, but I still love them. This isn't fair... -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_LostMyFiance.stages.Lost_my_fiance.description>Mon fiancé est resté avec mon original, mais je l'aime encore. Ce n'est pas juste...</AC_LostMyFiance.stages.Lost_my_fiance.description>
+
+  <!-- EN: Lost my lover -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_LostMyLover.stages.Lost_my_lover.label>amant perdu</AC_LostMyLover.stages.Lost_my_lover.label>
+
+  <!-- EN: My lover stayed with my original, but I still love them. This isn't fair... -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_LostMyLover.stages.Lost_my_lover.description>Mon amant est resté avec mon original, mais je l'aime encore. Ce n'est pas juste...</AC_LostMyLover.stages.Lost_my_lover.description>
+
+  <!-- EN: my original version {0} died -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <AC_MyOriginalDied.stages.my_original_version_died.label>mort de ma version originale {0}</AC_MyOriginalDied.stages.my_original_version_died.label>
+
+  <!-- EN: My original copy is dead. I am alone again. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_MyOriginalDied.stages.my_original_version_died.description>Mon original est mort. Me voilà de nouveau dans la solitude.</AC_MyOriginalDied.stages.my_original_version_died.description>
+
+  <!-- EN: my original version {0} is missing -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <AC_MyOriginalLost.stages.my_original_version_is_missing.label>ma version originale {0} a disparu</AC_MyOriginalLost.stages.my_original_version_is_missing.label>
+
+  <!-- EN: My original copy has gone missing. I hope they will get back to us someday. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_MyOriginalLost.stages.my_original_version_is_missing.description>Mon original a disparu. J'espère qu'il nous reviendra un jour.</AC_MyOriginalLost.stages.my_original_version_is_missing.description>
+
+  <!-- EN: killed my original -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_KilledMyOriginal.stages.killed_my_original.label>a tué mon original</AC_KilledMyOriginal.stages.killed_my_original.label>
+
+  <!-- EN: killed my original -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_KilledMyOriginal.stages.killed_my_original.labelSocial>a tué mon original</AC_KilledMyOriginal.stages.killed_my_original.labelSocial>
+
+  <!-- EN: my copy {0} died -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_MyCopyDied.stages.my_copy_died.label>mort de ma copie {0}</AC_MyCopyDied.stages.my_copy_died.label>
+
+  <!-- EN: My copy is dead. I am alone again. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_MyCopyDied.stages.my_copy_died.description>Ma copie est morte. Me voilà de nouveau dans la solitude.</AC_MyCopyDied.stages.my_copy_died.description>
+
+  <!-- EN: my copy {0} is missing -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_MyCopyLost.stages.my_copy_is_missing.label>ma copie {0} a disparu</AC_MyCopyLost.stages.my_copy_is_missing.label>
+
+  <!-- EN: My copy has gone missing. I hope they will get back to us someday. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_MyCopyLost.stages.my_copy_is_missing.description>Ma copie a disparu. J'espère qu'elle nous reviendra un jour.</AC_MyCopyLost.stages.my_copy_is_missing.description>
+
+  <!-- EN: killed my copy -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_KilledMyCopy.stages.killed_my_copy.label>a tué ma copie</AC_KilledMyCopy.stages.killed_my_copy.label>
+
+  <!-- EN: killed my copy -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_KilledMyCopy.stages.killed_my_copy.labelSocial>a tué ma copie</AC_KilledMyCopy.stages.killed_my_copy.labelSocial>
+
+  <!-- EN: different sleeve race -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_WrongRace.stages.different_sleeve_race.label>enveloppe d'une race différente</AC_WrongRace.stages.different_sleeve_race.label>
+
+  <!-- EN: The race of my sleeve is not my own. This feels wrong. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_WrongRace.stages.different_sleeve_race.description>La race de mon enveloppe n'est pas la mienne. Cela ne va pas.</AC_WrongRace.stages.different_sleeve_race.description>
+
+</LanguageData>

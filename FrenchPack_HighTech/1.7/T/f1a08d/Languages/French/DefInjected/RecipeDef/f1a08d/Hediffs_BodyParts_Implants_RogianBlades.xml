@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Install arm-blade -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <AC_InstallRogianArmBlade.label>installer un bras-lame</AC_InstallRogianArmBlade.label>
+
+  <!-- EN: Install an arm-blade. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_InstallRogianArmBlade.description>Installer un bras-lame.</AC_InstallRogianArmBlade.description>
+
+  <!-- EN: Installing arm-blade. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_InstallRogianArmBlade.jobString>Installe un bras-lame.</AC_InstallRogianArmBlade.jobString>
+
+  <!-- EN: remove arm-blade -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <AC_RemoveRogianArmBlade.label>retirer un bras-lame</AC_RemoveRogianArmBlade.label>
+
+  <!-- EN: Remove arm-blade. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_RemoveRogianArmBlade.description>Retirer un bras-lame.</AC_RemoveRogianArmBlade.description>
+
+  <!-- EN: Removing arm-blade. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_RemoveRogianArmBlade.jobString>Retire un bras-lame.</AC_RemoveRogianArmBlade.jobString>
+
+</LanguageData>

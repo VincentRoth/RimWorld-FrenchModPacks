@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mini-burner (bioferrite) -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MU_BioferriteMiniBurner.label>mini-brûleur (bioferrite)</MU_BioferriteMiniBurner.label>
+
+  <!-- EN: A bioferrite-powered mini-burner unit which can be installed into mechanoid. Generates a blast of flame from pressurized bioferrite charges. The mini-burner unit requires refueling after every use. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_BioferriteMiniBurner.description>Un mini-brûleur alimenté à la bioferrite, à installer sur un mécanoïde. Il produit une gerbe de flammes à partir de charges de bioferrite sous pression. Le mini-brûleur doit être ravitaillé après chaque utilisation.</MU_BioferriteMiniBurner.description>
+
+  <!-- EN: burner (bioferrite) -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MU_BioferriteBurner.label>brûleur (bioferrite)</MU_BioferriteBurner.label>
+
+  <!-- EN: A bioferrite-powered burner unit which can be installed into mechanoid. Generates a blast of flame from pressurized bioferrite charges. The burner unit can be used twice before refueling. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_BioferriteBurner.description>Un brûleur alimenté à la bioferrite, à installer sur un mécanoïde. Il produit une gerbe de flammes à partir de charges de bioferrite sous pression. Le brûleur peut servir deux fois avant d'être ravitaillé.</MU_BioferriteBurner.description>
+
+  <!-- EN: flamethrower (bioferrite) -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MU_BioferriteFlamethrower.label>lance-flammes (bioferrite)</MU_BioferriteFlamethrower.label>
+
+  <!-- EN: A bioferrite-powered flamethrower unit which can be installed into mechanoid. Generates a blast of flame from pressurized bioferrite charges. The flamethrower unit can be used five times before refueling. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_BioferriteFlamethrower.description>Un lance-flammes alimenté à la bioferrite, à installer sur un mécanoïde. Il produit une gerbe de flammes à partir de charges de bioferrite sous pression. Le lance-flammes peut servir cinq fois avant d'être ravitaillé.</MU_BioferriteFlamethrower.description>
+
+</LanguageData>

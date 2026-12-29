@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: system merger -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 13) max=26 -->
+  <MU_SystemMerger.label>fusionneur de systèmes</MU_SystemMerger.label>
+
+  <!-- EN: Create devices that can merge mechanoid systems, enhancing various characteristics. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_SystemMerger.description>Créez des appareils capables de fusionner les systèmes de mécanoïdes et d'améliorer diverses caractéristiques.</MU_SystemMerger.description>
+
+  <!-- EN: 
+    <li>subject->system merger</li>
+    <li>subject_story->designed advanced merging devices</li>
+    <li>subject_gerund->crafting system merger</li>
+   -->
+  <MU_SystemMerger.generalRules.rulesStrings>
+    <li>subject-&gt;la fusion de systèmes</li>
+    <li>subject_story-&gt;a conçu des appareils de fusion avancés</li>
+    <li>subject_gerund-&gt;en fabriquant des fusionneurs de systèmes</li>
+  </MU_SystemMerger.generalRules.rulesStrings>
+
+</LanguageData>

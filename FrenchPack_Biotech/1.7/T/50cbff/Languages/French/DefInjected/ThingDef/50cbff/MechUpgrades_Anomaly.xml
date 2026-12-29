@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: acid spitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <MU_AcidSpitter.label>cracheur d'acide</MU_AcidSpitter.label>
+
+  <!-- EN: A small tank with pipe system that can be installed into mechanoid. It gives ability to create, store and spew acid. Requires twisted meat for acid synthesis. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AcidSpitter.description>Un petit réservoir à tuyauterie, à installer sur un mécanoïde. Il permet de créer, de stocker et de cracher de l'acide. La synthèse de l'acide nécessite de la viande difforme.</MU_AcidSpitter.description>
+
+  <!-- EN: acid synthesizer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MU_AcidSynthesizer.label>synthétiseur d'acide</MU_AcidSynthesizer.label>
+
+  <!-- EN: A tank with pipe system that can be installed into mechanoid. It gives ability to create, store and spew acid. Requires twisted meat for acid synthesis. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AcidSynthesizer.description>Un réservoir à tuyauterie, à installer sur un mécanoïde. Il permet de créer, de stocker et de cracher de l'acide. La synthèse de l'acide nécessite de la viande difforme.</MU_AcidSynthesizer.description>
+
+  <!-- EN: disruptor flare pack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_DisruptorFlares.label>pack de fusées disruptives</MU_DisruptorFlares.label>
+
+  <!-- EN: A utility pack that shoots disruptor flares. On impact, the flare burns a capsule of bioferrite, which creates a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_DisruptorFlares.description>Un pack utilitaire qui tire des fusées disruptives. À l'impact, la fusée brûle une capsule de bioferrite, ce qui crée un flash lumineux et une perturbation psychique locale. Les créatures psycho-sensibles sont étourdies, celles qui sont invisibles sont révélées, et leur conscience comme leur vitesse de déplacement sont réduites un court moment. La fusée continue ensuite de brûler et éclaire une large zone pendant un certain temps.</MU_DisruptorFlares.description>
+
+  <!-- EN: deadlife pack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_DeadlifePack.label>pack de résurrection</MU_DeadlifePack.label>
+
+  <!-- EN: A utility pack that launches a capsule which explodes into deadlife dust. The dust animates human and animal corpses as shamblers that will only attack your enemies.\n\nDeadlife dust is composed of microscopic machine-like archites which hang in the air. Where they touch a corpse, they induce a chaotic and violent resurrection. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_DeadlifePack.description>Un pack utilitaire qui lance une capsule, laquelle explose en poussière de résurrection. La poussière anime les cadavres humains et animaux et en fait des zombies qui n'attaquent que vos ennemis.\n\nLa poussière de résurrection se compose d'archites microscopiques, semblables à des machines, qui restent en suspension dans l'air. Au contact d'un cadavre, ils provoquent une résurrection chaotique et violente.</MU_DeadlifePack.description>
+
+  <!-- EN: invisibility module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_InvisibilityModule.label>module d'invisibilité</MU_InvisibilityModule.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid, giving an ability to become invisible. The module uses revenant spine to manipulate the visual centers of those nearby, letting the user pass unnoticed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_InvisibilityModule.description>Un module spécial qui peut être installé dans un mécanoïde et lui permet de devenir invisible. Le module utilise une colonne de revenant pour manipuler les centres visuels des personnes proches et laisse l'utilisateur passer inaperçu.</MU_InvisibilityModule.description>
+
+</LanguageData>

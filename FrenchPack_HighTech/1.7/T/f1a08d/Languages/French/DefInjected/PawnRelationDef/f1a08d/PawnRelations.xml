@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Original -->
+  <!-- Contexte: PawnRelationDef : nom de relation (onglet Social) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AC_Original.label>original</AC_Original.label>
+
+  <!-- EN: Original -->
+  <!-- Contexte: PawnRelationDef : nom de relation (onglet Social) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AC_Original.labelFemale>originale</AC_Original.labelFemale>
+
+  <!-- EN: Copy -->
+  <!-- Contexte: PawnRelationDef : nom de relation (onglet Social) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AC_Copy.label>copie</AC_Copy.label>
+
+  <!-- EN: Copy -->
+  <!-- Contexte: PawnRelationDef : nom de relation (onglet Social) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AC_Copy.labelFemale>copie</AC_Copy.labelFemale>
+
+</LanguageData>

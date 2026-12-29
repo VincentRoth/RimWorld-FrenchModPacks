@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: killed faction member with archotech stack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <AC_UsedArchotechStack.label>membre de faction porteur d'une pile archotech tué</AC_UsedArchotechStack.label>
+
+  <!-- EN: edited stack of faction member -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <AC_EditedStack.label>pile d'un membre de faction modifiée</AC_EditedStack.label>
+
+  <!-- EN: erased stack of faction member -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <AC_ErasedStackEvent.label>pile d'un membre de faction effacée</AC_ErasedStackEvent.label>
+
+  <!-- EN: duplicated stack of faction member -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <AC_DuplicatedStackEvent.label>pile d'un membre de faction dupliquée</AC_DuplicatedStackEvent.label>
+
+  <!-- EN: installed stack into faction member -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <AC_InstalledEmptyStackEvent.label>pile installée sur un membre de faction</AC_InstalledEmptyStackEvent.label>
+
+  <!-- EN: resleeved faction member's stack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <AC_InstalledNeuralStackEvent.label>pile d'un membre de faction réenveloppée</AC_InstalledNeuralStackEvent.label>
+
+  <!-- EN: resleeved faction member's stack into low-quality sleeve -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~75 car. (EN: 56) max=75 -->
+  <AC_InstalledNeuralStackLowQualitySleeveEvent.label>pile d'un membre de faction réenveloppée dans un corps de basse qualité</AC_InstalledNeuralStackLowQualitySleeveEvent.label>
+
+</LanguageData>

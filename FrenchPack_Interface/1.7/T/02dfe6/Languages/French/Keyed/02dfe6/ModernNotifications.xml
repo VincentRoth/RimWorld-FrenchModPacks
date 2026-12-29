@@ -18,7 +18,7 @@
   <MN_AppearanceHeader>Apparence</MN_AppearanceHeader>
 
   <!-- EN: Turn this on under Surfaces to configure it. -->
-  <MN_SurfaceDisabledNote>Activez-la dans Surfaces pour la configurer.</MN_SurfaceDisabledNote>
+  <MN_SurfaceDisabledNote>À activer dans Surfaces pour pouvoir la configurer.</MN_SurfaceDisabledNote>
 
   <!-- EN: Styled messages -->
   <!-- Contexte: Message affiché en haut à gauche -->
@@ -93,8 +93,7 @@
   <MN_RowSeason>Ligne saison</MN_RowSeason>
 
   <!-- EN: Active conditions -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
-  <MN_RowConditions>Conditions d'activation</MN_RowConditions>
+  <MN_RowConditions>Conditions en cours</MN_RowConditions>
 
   <!-- EN: FPS / TPS meter -->
   <MN_RowPerf>Compteur IPS / TPS</MN_RowPerf>

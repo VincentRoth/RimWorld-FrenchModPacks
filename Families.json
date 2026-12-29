@@ -994,6 +994,10 @@
         "summary":  "French translations for large high-tech mods: CeleTech Arsenal MKIII and its extensions, Sunset Technology, Fray of the Fog, Ushankas Hacking Expansion.",
         "mods":  [
                      {
+                         "packageId":  "hlx.ultratechalteredcarbon",
+                         "name":  "Altered Carbon 2: ReSleeved"
+                     },
+                     {
                          "packageId":  "longrange.celetech.shuttleextension",
                          "name":  "CeleTech Arsenal - Shuttle Extension"
                      },
@@ -2164,6 +2168,18 @@
                      {
                          "packageId":  "asunib.mechanoidcaravans",
                          "name":  "Mechanoid Caravans: Rewritten"
+                     },
+                     {
+                         "packageId":  "gogatio.mechanoidupgrades",
+                         "name":  "Mechanoid Upgrades"
+                     },
+                     {
+                         "packageId":  "gogatio.mechanoidupgrades.anomaly",
+                         "name":  "Mechanoid Upgrades - Anomaly"
+                     },
+                     {
+                         "packageId":  "gogatio.mechanoidupgrades.archotech",
+                         "name":  "Mechanoid Upgrades - Archotech"
                      },
                      {
                          "packageId":  "gondragon.mechanoidwaiter",

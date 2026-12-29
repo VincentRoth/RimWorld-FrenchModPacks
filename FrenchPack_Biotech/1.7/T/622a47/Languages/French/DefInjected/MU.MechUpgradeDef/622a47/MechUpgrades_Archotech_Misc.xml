@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: archoteleporter -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MU_ArchoTeleporter.label>archotéléporteur</MU_ArchoTeleporter.label>
+
+  <!-- EN: An archotech device that can be installed into mechanoid. It allows to teleport things and creatures. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_ArchoTeleporter.description>Un appareil archotech à installer sur un mécanoïde. Il permet de téléporter des objets et des créatures.</MU_ArchoTeleporter.description>
+
+  <!-- EN: perplex turret -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MU_PerplexTurret.label>tourelle de perplexité</MU_PerplexTurret.label>
+
+  <!-- EN: An archotech turret that can be mounted on mechanoid. It shoots transcendent shots that gives perplex effect. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_PerplexTurret.description>Une tourelle archotech à monter sur un mécanoïde. Elle tire des projectiles transcendants qui plongent leur cible dans la perplexité.</MU_PerplexTurret.description>
+
+  <!-- EN: perplex repeater -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MU_PerplexRepeater.label>répéteur de perplexité</MU_PerplexRepeater.label>
+
+  <!-- EN: An archotech device that can be installed into mechanoid. It can shoot transcendent shots that gives perplex effect. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_PerplexRepeater.description>Un appareil archotech à installer sur un mécanoïde. Il tire des projectiles transcendants qui plongent leur cible dans la perplexité.</MU_PerplexRepeater.description>
+
+  <!-- EN: archo exterminator -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_ArchoExterminator.label>archo-exterminateur</MU_ArchoExterminator.label>
+
+  <!-- EN: An archotech device that can be installed into mechanoid. It allows to launch a large bolt of energy which generates a high-temperature explosion. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_ArchoExterminator.description>Un appareil archotech à installer sur un mécanoïde. Il lance une grande décharge d'énergie qui produit une explosion à haute température.</MU_ArchoExterminator.description>
+
+</LanguageData>

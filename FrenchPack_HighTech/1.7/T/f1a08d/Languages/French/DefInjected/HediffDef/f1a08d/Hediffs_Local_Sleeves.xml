@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: empty sleeve -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_EmptySleeve.label>enveloppe vide</AC_EmptySleeve.label>
+
+  <!-- EN: An empty sleeve. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_EmptySleeve.description>Une enveloppe vide.</AC_EmptySleeve.description>
+
+  <!-- EN: empty -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AC_EmptySleeve.stages.empty.label>vide</AC_EmptySleeve.stages.empty.label>
+
+  <!-- EN: empty sleeve -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_EmptySleeve.labelNoun>enveloppe vide</AC_EmptySleeve.labelNoun>
+
+  <!-- EN: sleeve shock -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_SleeveShock.label>choc d'enveloppe</AC_SleeveShock.label>
+
+  <!-- EN: A dissonance between the host body and the transferred consciousness. It typically manifests with disorientation, impaired motor functions and nausea as the new consciousness adjusts to its physical vessel.\nOver time, the consciousness and the sleeve harmonize as the brain adapts to its new physical form, reducing symptoms and restoring full functionality. The adjustment period varies by individual. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_SleeveShock.description>Une dissonance entre le corps hôte et la conscience transférée. Elle se manifeste en général par une désorientation, des troubles moteurs et des nausées, le temps que la nouvelle conscience s'habitue à son véhicule physique.\nPeu à peu, la conscience et l'enveloppe s'harmonisent : le cerveau s'adapte à sa nouvelle forme physique, les symptômes s'atténuent et toutes les fonctions reviennent. La durée d'adaptation varie selon les individus.</AC_SleeveShock.description>
+
+  <!-- EN: A temporary sickness that arises when a transferred consciousness struggles to adapt to a new physical body, initially causing symptoms like disorientation and nausea. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <AC_SleeveShock.descriptionShort>Un malaise temporaire qui survient quand une conscience transférée peine à s'adapter à un nouveau corps, avec au début des symptômes comme la désorientation et les nausées.</AC_SleeveShock.descriptionShort>
+
+  <!-- EN: wearing off -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_SleeveShock.stages.wearing_off.label>se dissipe</AC_SleeveShock.stages.wearing_off.label>
+
+  <!-- EN: irritated -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AC_SleeveShock.stages.irritated.label>irritation</AC_SleeveShock.stages.irritated.label>
+
+  <!-- EN: sleeve shock -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_SleeveShock.labelNoun>choc d'enveloppe</AC_SleeveShock.labelNoun>
+
+</LanguageData>

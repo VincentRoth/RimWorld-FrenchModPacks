@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: neural matrix -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <AC_NeuralMatrix.label>matrice neuronale</AC_NeuralMatrix.label>
+
+  <!-- EN: A highly advanced and complex quantum computing array, designed for a multitude of tasks, including the storage and management of neural stacks. Neural stacks stored inside can needlecast and remotely control any sleeve with a remote stack installed.\n\nA vast number of buildings can be connected to it to expand a neural matrix's functionality. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_NeuralMatrix.description>Un ensemble de calcul quantique très avancé et complexe, conçu pour une multitude de tâches, dont le stockage et la gestion des piles corticales. Les piles corticales qu'elle contient peuvent recourir à l'hyperdiffusion et diriger à distance toute enveloppe équipée d'un récepteur neuronal.\n\nDe nombreux bâtiments peuvent y être connectés pour étendre les fonctions d'une matrice neuronale.</AC_NeuralMatrix.description>
+
+  <!-- EN: neural editor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <AC_NeuralEditor.label>éditeur neuronal</AC_NeuralEditor.label>
+
+  <!-- EN: A sophisticated workbench that connects to a neural matrix and allows the user to interface with it. Allows the modification of neural stacks and other complex tasks, like resetting biocoding. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_NeuralEditor.description>Un poste de travail sophistiqué qui se connecte à une matrice neuronale et permet à l'utilisateur de s'y interfacer. Permet de modifier des piles corticales et d'effectuer d'autres tâches complexes, comme la réinitialisation du biocodage.</AC_NeuralEditor.description>
+
+  <!-- EN: neural connector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <AC_NeuralConnector.label>connecteur neuronal</AC_NeuralConnector.label>
+
+  <!-- EN: A sleek, ergonomic chair that allows for interfacing with an active neural stack that is inside a sleeve. Requires being connected to a neural matrix to work. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_NeuralConnector.description>Un fauteuil ergonomique aux lignes épurées, qui permet de s'interfacer avec une pile corticale active située dans une enveloppe. Doit être connecté à une matrice neuronale pour fonctionner.</AC_NeuralConnector.description>
+
+  <!-- EN: casting relay -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <AC_CastingRelay.label>relais d'hyperdiffusion</AC_CastingRelay.label>
+
+  <!-- EN: A needlecasting range amplifier. Casting relays must be connected to a neural matrix to function. This will extend the needlecasting range by 5 world tiles, allowing for operation further away from a neural matrix. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_CastingRelay.description>Un amplificateur de portée d'hyperdiffusion. Les relais d'hyperdiffusion doivent être connectés à une matrice neuronale pour fonctionner. Augmente la portée d'hyperdiffusion de 5 cases du monde, pour agir plus loin d'une matrice neuronale.</AC_CastingRelay.description>
+
+  <!-- EN: stack cache -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <AC_StackCache.label>réserve de piles</AC_StackCache.label>
+
+  <!-- EN: This building can store stacks safely. When powered and connected to a neural matrix, it allows stored stacks to needlecast and slowly mend corruption. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_StackCache.description>Ce bâtiment peut stocker des piles en toute sécurité. Alimenté et connecté à une matrice neuronale, il permet aux piles stockées de recourir à l'hyperdiffusion et répare lentement leur corruption.</AC_StackCache.description>
+
+</LanguageData>

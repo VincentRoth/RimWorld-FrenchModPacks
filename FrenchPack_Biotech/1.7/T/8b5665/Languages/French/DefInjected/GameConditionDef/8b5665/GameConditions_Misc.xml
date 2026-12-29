@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: reinforced mechs -->
+  <!-- Contexte: GameConditionDef : nom de condition (bandeau en haut à droite) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MU_MechAdvancement.label>mécanoïdes renforcés</MU_MechAdvancement.label>
+
+  <!-- EN: All mechanoids are upgraded. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <MU_MechAdvancement.description>Tous les mécanoïdes sont améliorés.</MU_MechAdvancement.description>
+
+  <!-- EN: all mechanoids will be upgraded -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <MU_MechAdvancement.descriptionFuture>tous les mécanoïdes seront améliorés</MU_MechAdvancement.descriptionFuture>
+
+  <!-- EN: All mechanoids now have upgrades. -->
+  <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
+  <MU_MechAdvancement.letterText>Tous les mécanoïdes possèdent désormais des améliorations.</MU_MechAdvancement.letterText>
+
+</LanguageData>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shred neural stack -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <AC_ShredNeuralStacks.label>déchiqueter une pile corticale</AC_ShredNeuralStacks.label>
+
+  <!-- EN: Shred a neural stack to try to salvage usable material. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_ShredNeuralStacks.description>Déchiqueter une pile corticale pour tenter d'en récupérer des matériaux utilisables.</AC_ShredNeuralStacks.description>
+
+  <!-- EN: Shredding neural stack. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_ShredNeuralStacks.jobString>Déchiquette une pile corticale.</AC_ShredNeuralStacks.jobString>
+
+  <!-- EN: Smash neural stack -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <AC_SmashNeuralStacks.label>briser une pile corticale</AC_SmashNeuralStacks.label>
+
+  <!-- EN: Smash a neural stack with simple hand tools to salvage usable material. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_SmashNeuralStacks.description>Briser une pile corticale avec de simples outils à main pour en récupérer des matériaux utilisables.</AC_SmashNeuralStacks.description>
+
+  <!-- EN: Smashing neural stack. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_SmashNeuralStacks.jobString>Brise une pile corticale.</AC_SmashNeuralStacks.jobString>
+
+  <!-- EN: Reset biocoding -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <AC_ResetBiocodedThings.label>réinitialiser un biocodage</AC_ResetBiocodedThings.label>
+
+  <!-- EN: Reset biocoded equipment to factory settings, allowing for bonding with a new person.\n\nIf unsuccessful, the item may break. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_ResetBiocodedThings.description>Rétablir la configuration d'usine d'un équipement biocodé, pour qu'il puisse être lié à une nouvelle personne.\n\nEn cas d'échec, l'objet peut se briser.</AC_ResetBiocodedThings.description>
+
+  <!-- EN: Resetting biocoded things. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_ResetBiocodedThings.jobString>Réinitialise un objet biocodé.</AC_ResetBiocodedThings.jobString>
+
+  <!-- EN: Unbind persona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <AC_UnboundPersona.label>délier une conscience</AC_UnboundPersona.label>
+
+  <!-- EN: Unbind a persona weapon from its current user, allowing for bonding with a new person.\n\nIf unsuccessful, the item may break. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AC_UnboundPersona.description>Délier une arme consciente de son utilisateur actuel, pour qu'elle puisse se lier à une nouvelle personne.\n\nEn cas d'échec, l'objet peut se briser.</AC_UnboundPersona.description>
+
+  <!-- EN: Unbinding persona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AC_UnboundPersona.jobString>Délie une conscience.</AC_UnboundPersona.jobString>
+
+</LanguageData>

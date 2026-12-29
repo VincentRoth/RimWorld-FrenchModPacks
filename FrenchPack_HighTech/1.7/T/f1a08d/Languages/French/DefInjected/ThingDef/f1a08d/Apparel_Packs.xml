@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: glide pack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <AC_Apparel_WingJump.label>pack planeur</AC_Apparel_WingJump.label>
+
+  <!-- EN: A single-person set of mechanical wings for short-ranged flight. With its artificial polymer muscles and guidance assistant, the jump wing allows anyone to leap distances at high speed, while staying completely silent. It recharges automatically after every use.\n\nSome ultratech worlds use them for emergency personnel to allow rapid deployment and rescue operations in difficult terrain. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_Apparel_WingJump.description>Un ensemble d'ailes mécaniques pour une personne, destiné au vol à courte distance. Grâce à ses muscles en polymère artificiel et à son assistant de guidage, l'aile de saut permet à n'importe qui de bondir au loin à grande vitesse, dans un silence total. Elle se recharge automatiquement après chaque usage.\n\nSur certains mondes ultratech, elle équipe les secouristes pour un déploiement rapide et des opérations de sauvetage en terrain difficile.</AC_Apparel_WingJump.description>
+
+</LanguageData>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Insert mechanoid -->
+  <!-- Auto (mémoire de traduction, autre mod : asunib.lazarusmechanisation) : à relire -->
+  <MU_InsertMech>Insérer un mécanoïde</MU_InsertMech>
+
+  <!-- EN: Insert a mechanoid into the mech upgrader. After insertion mechanitor should begin upgrade process. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_InsertMech_Desc>Insérez un mécanoïde dans le caisson d'amélioration. Un méchanitor doit ensuite lancer l'amélioration.</MU_InsertMech_Desc>
+
+  <!-- EN: Cancel upgrade -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MU_CommandCancelWaiting>Annuler l'amélioration</MU_CommandCancelWaiting>
+
+  <!-- EN: Cancel the upgrade process. The contained mechanoid will be ejected. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~91 car. (EN: 68) max=91 -->
+  <MU_CommandCancelWaiting_Desc>Annule l'amélioration. Le mécanoïde contenu sera éjecté.</MU_CommandCancelWaiting_Desc>
+
+  <!-- EN: Cancel process -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <MU_CommandCancelUpgrading>Annuler le processus</MU_CommandCancelUpgrading>
+
+  <!-- EN: Cancel the upgrade process. The contained mechanoid will be ejected. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~91 car. (EN: 68) max=91 -->
+  <MU_CommandCancelUpgrading_Desc>Annule l'amélioration. Le mécanoïde contenu sera éjecté.</MU_CommandCancelUpgrading_Desc>
+
+  <!-- EN: Force reload... -->
+  <MU_ForceReload>Forcer le rechargement...</MU_ForceReload>
+
+  <!-- EN: Force mechanoid to reload one of upgrades that need reload. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_ForceReload_Desc>Force le mécanoïde à recharger une des améliorations qui en ont besoin.</MU_ForceReload_Desc>
+
+  <!-- EN: Switch mech booster -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MU_MechBooster_Label>Changer le booster</MU_MechBooster_Label>
+
+  <!-- EN: Switch mech booster to another mode. -->
+  <!-- Contexte: Description / infobulle -->
+  <MU_MechBooster_Desc>Passe le booster mech dans un autre mode.</MU_MechBooster_Desc>
+
+</LanguageData>

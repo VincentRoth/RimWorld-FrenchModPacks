@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mech upgrades drop -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechUpgradesNormal.label>Largage d'améliorations mécanoïdes</MU_MechUpgradesNormal.label>
+
+  <!-- EN: Receive 4 random C tier upgrades, 2 random B tier upgrades and 2 other random upgrades. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechUpgradesNormal.description>Recevez 4 améliorations aléatoires de niveau C, 2 de niveau B et 2 autres améliorations aléatoires.</MU_MechUpgradesNormal.description>
+
+  <!-- EN: Mech upgrades drop -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechUpgradesGood.label>Largage d'améliorations mécanoïdes</MU_MechUpgradesGood.label>
+
+  <!-- EN: Receive 6 random C tier upgrades, 2 random B tier upgrades, 1 random A tier upgrade and 4 other random upgrades. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechUpgradesGood.description>Recevez 6 améliorations aléatoires de niveau C, 2 de niveau B, 1 de niveau A et 4 autres améliorations aléatoires.</MU_MechUpgradesGood.description>
+
+  <!-- EN: Mech upgrades drop -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechUpgradesExcellent.label>Largage d'améliorations mécanoïdes</MU_MechUpgradesExcellent.label>
+
+  <!-- EN: Receive 4 random C tier upgrades, 4 random B tier upgrades, 4 random A tier upgrade and 6 other random upgrades. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechUpgradesExcellent.description>Recevez 4 améliorations aléatoires de niveau C, 4 de niveau B, 4 de niveau A et 6 autres améliorations aléatoires.</MU_MechUpgradesExcellent.description>
+
+  <!-- EN: Mech upgrades drop -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_MechUpgradesLegendary.label>Largage d'améliorations mécanoïdes</MU_MechUpgradesLegendary.label>
+
+  <!-- EN: Receive 6 random C tier upgrades, 10 random B tier upgrades, 6 random A tier upgrade and 15 other random upgrades. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MechUpgradesLegendary.description>Recevez 6 améliorations aléatoires de niveau C, 10 de niveau B, 6 de niveau A et 15 autres améliorations aléatoires.</MU_MechUpgradesLegendary.description>
+
+</LanguageData>

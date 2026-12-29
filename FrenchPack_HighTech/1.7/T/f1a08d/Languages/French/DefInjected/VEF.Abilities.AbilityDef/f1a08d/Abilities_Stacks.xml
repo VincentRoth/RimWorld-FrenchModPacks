@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stack skip -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <AC_ArchotechStackSkip.label>téléportation de pile</AC_ArchotechStackSkip.label>
+
+  <!-- EN: Skip the archotech stack into the target's body, taking control over it. Kills the target and the sleeve the archostack is currently in. This is useful if the current sleeve is near death. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <AC_ArchotechStackSkip.description>Téléporte la pile archotech dans le corps de la cible pour en prendre le contrôle. Tue la cible et l'enveloppe où se trouve l'archopile. Utile si l'enveloppe actuelle est proche de la mort.</AC_ArchotechStackSkip.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <AC_ArchotechStackSkip.jobReportString>Utilise la capacité : {0}</AC_ArchotechStackSkip.jobReportString>
+
+</LanguageData>

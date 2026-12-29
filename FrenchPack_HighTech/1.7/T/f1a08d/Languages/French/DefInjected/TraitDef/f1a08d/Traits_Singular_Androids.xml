@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shellwalker -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_Shellwalker.degreeDatas.shellwalker.label>porte-coque</AC_Shellwalker.degreeDatas.shellwalker.label>
+
+  <!-- EN: {PAWN_nameDef} prefers shells over sleeves. {PAWN_pronoun} doesn’t care how often {PAWN_pronoun} switches shells or what shell {PAWN_pronoun} is currently riding, but will be unhappy in a sleeve. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <AC_Shellwalker.degreeDatas.shellwalker.description>{PAWN_nameDef} préfère les coques aux enveloppes. Peu lui importe la fréquence des changements ou la coque qu'{PAWN_pronoun} occupe en ce moment, mais vivre dans une enveloppe lui déplaira.</AC_Shellwalker.degreeDatas.shellwalker.description>
+
+  <!-- EN: shellwalker -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <AC_Shellwalker.degreeDatas.shellwalker.labelFemale>porte-coque</AC_Shellwalker.degreeDatas.shellwalker.labelFemale>
+
+</LanguageData>

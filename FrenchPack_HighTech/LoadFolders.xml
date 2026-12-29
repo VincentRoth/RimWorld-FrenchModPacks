@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.7>
+    <!-- hlx.ultratechalteredcarbon -->
+    <li IfModActive="hlx.ultratechalteredcarbon">1.7/T/f1a08d</li>
     <!-- longrange.celetech.shuttleextension -->
     <li IfModActive="longrange.celetech.shuttleextension">1.7/T/270b77</li>
     <!-- senselessfearful.celetech.arsenal.expanded -->
@@ -31,14 +33,28 @@
     <li IfModActive="ushanka.necroaarchovirus">1.7/T/5df284</li>
     <!-- ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics + fire.hacking -->
     <li IfModActive="ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,fire.hacking">1.7/T/0274ad</li>
+    <!-- hlx.ultratechalteredcarbon avec cruesoe.progressionlessbionics -->
+    <li IfModActive="hlx.ultratechalteredcarbon" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/157cf6</li>
     <!-- ushanka.luciferiumexpansion sans ferny.betterarchitect -->
     <li IfModActive="ushanka.luciferiumexpansion" IfModNotActive="ferny.betterarchitect">1.7/T/16fced</li>
+    <!-- hlx.ultratechalteredcarbon sans vanillaexpanded.vfea -->
+    <li IfModActive="hlx.ultratechalteredcarbon" IfModNotActive="vanillaexpanded.vfea">1.7/T/2299f6</li>
+    <!-- hlx.ultratechalteredcarbon sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="hlx.ultratechalteredcarbon" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/3d0012</li>
     <!-- fire.hacking avec ferny.progressionbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="ferny.progressionbionics">1.7/T/863d4c</li>
     <!-- commun fire.hacking + ushanka.hackingexpansion -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion">1.7/T/8cf578</li>
     <!-- fire.hacking sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="fire.hacking" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/91a9b9</li>
+    <!-- hlx.ultratechalteredcarbon sans danzinagri.mmmm.rebalances.equipment -->
+    <li IfModActive="hlx.ultratechalteredcarbon" IfModNotActive="danzinagri.mmmm.rebalances.equipment">1.7/T/9260cb</li>
+    <!-- hlx.ultratechalteredcarbon avec danzinagri.mmmm.rebalances.equipment -->
+    <li IfModActive="hlx.ultratechalteredcarbon" IfModActiveAll="danzinagri.mmmm.rebalances.equipment">1.7/T/b6fa79</li>
+    <!-- hlx.ultratechalteredcarbon avec vanillaexpanded.vfea -->
+    <li IfModActive="vanillaexpanded.vfea" IfModActiveAll="hlx.ultratechalteredcarbon">1.7/T/b9c1dc</li>
+    <!-- hlx.ultratechalteredcarbon avec ferny.progressionbionics -->
+    <li IfModActive="hlx.ultratechalteredcarbon" IfModActiveAll="ferny.progressionbionics">1.7/T/c0e0f4</li>
     <!-- commun fire.hacking + ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/c76163</li>
     <!-- ushanka.glittertechexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics -->

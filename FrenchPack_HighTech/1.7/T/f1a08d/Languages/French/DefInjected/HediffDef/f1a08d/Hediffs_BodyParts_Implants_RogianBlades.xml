@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: arm-blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AC_RogianArmBlade.label>bras-lame</AC_RogianArmBlade.label>
+
+  <!-- EN: an arm-blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_RogianArmBlade.labelNoun>un bras-lame</AC_RogianArmBlade.labelNoun>
+
+  <!-- EN: An installed arm-blade. Razor-sharp, retractable and powered by silenced nano-motors which replace the radius and ulna. When extended, the blade allows for devastating attacks, offering unparalleled swiftness and precision. When retracted, neuromuscular synchronisation makes it appear and function like a normal arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_RogianArmBlade.description>Un bras-lame installé. Tranchante comme un rasoir, rétractable et mue par des nanomoteurs silencieux qui remplacent le radius et le cubitus, la lame déployée permet des attaques dévastatrices, d'une rapidité et d'une précision inégalées. Une fois la lame rétractée, la synchronisation neuromusculaire donne au bras l'apparence et le fonctionnement d'un bras normal.</AC_RogianArmBlade.description>
+
+  <!-- EN: arm blade (point) -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <AC_RogianArmBlade.comps.HediffComp_MeleeWeapon.tools.arm_blade_point.label>bras-lame (pointe)</AC_RogianArmBlade.comps.HediffComp_MeleeWeapon.tools.arm_blade_point.label>
+
+  <!-- EN: arm blade (edge) -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <AC_RogianArmBlade.comps.HediffComp_MeleeWeapon.tools.arm_blade_edge.label>bras-lame (tranchant)</AC_RogianArmBlade.comps.HediffComp_MeleeWeapon.tools.arm_blade_edge.label>
+
+</LanguageData>

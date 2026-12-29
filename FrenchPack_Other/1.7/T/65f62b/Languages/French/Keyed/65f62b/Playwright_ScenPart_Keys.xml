@@ -21,13 +21,13 @@
 
   <!-- EN: {0} have a {1} chance to start with {2} Honor with {3} -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <Playwright.ScenParts.StartWithHonor.Summary>{0} ont {1} de chances de commencer avec {2} d'honneur auprès de la faction {3}</Playwright.ScenParts.StartWithHonor.Summary>
+  <Playwright.ScenParts.StartWithHonor.Summary>{0} : {1} de chances de commencer avec {2} d'honneur auprès de la faction {3}</Playwright.ScenParts.StartWithHonor.Summary>
 
   <!-- EN: {0} have a {1} chance to start with {2} Honor with {3} (with bestowed titles) -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <!-- Limite: ~103 car. (EN: 77) max=103 -->
-  <Playwright.ScenParts.StartWithHonor.Summary.WithTitles>{0} ont {1} de chances de commencer avec {2} d'honneur auprès de la faction {3} (titres accordés)</Playwright.ScenParts.StartWithHonor.Summary.WithTitles>
+  <Playwright.ScenParts.StartWithHonor.Summary.WithTitles>{0} : {1} de chances de commencer avec {2} d'honneur auprès de la faction {3} (titres accordés)</Playwright.ScenParts.StartWithHonor.Summary.WithTitles>
 
   <!-- EN: Faction -->
   <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
@@ -136,7 +136,7 @@
 
   <!-- EN: {0} have a {1} chance to start with a Level {2} Psylink. -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <Playwright.ScenParts.ForcedPsylinkLevel.Summary>{0} ont {1} de chances de commencer avec un lien psychique de niveau {2}.</Playwright.ScenParts.ForcedPsylinkLevel.Summary>
+  <Playwright.ScenParts.ForcedPsylinkLevel.Summary>{0} : {1} de chances de commencer avec un lien psychique de niveau {2}.</Playwright.ScenParts.ForcedPsylinkLevel.Summary>
 
   <!-- EN: Forced implant -->
   <Playwright.ScenParts.ForcedImplant>Implant forcé</Playwright.ScenParts.ForcedImplant>
@@ -162,11 +162,11 @@
 
   <!-- EN: {0} have a {1} chance to have a {2} implant. -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <Playwright.ScenParts.ForcedImplant.Summary>{0} ont {1} de chances d'avoir l'implant suivant : {2}.</Playwright.ScenParts.ForcedImplant.Summary>
+  <Playwright.ScenParts.ForcedImplant.Summary>{0} : {1} de chances d'avoir l'implant suivant : {2}.</Playwright.ScenParts.ForcedImplant.Summary>
 
   <!-- EN: {0} have a {1} chance to have a {3} {2} implant. -->
   <!-- Conserver tels quels : {0} {1} {3} {2} -->
-  <Playwright.ScenParts.ForcedImplant.SummarySided>{0} ont {1} de chances d'avoir l'implant suivant : {2} ({3}).</Playwright.ScenParts.ForcedImplant.SummarySided>
+  <Playwright.ScenParts.ForcedImplant.SummarySided>{0} : {1} de chances d'avoir l'implant suivant : {2} ({3}).</Playwright.ScenParts.ForcedImplant.SummarySided>
 
   <!-- EN: Replace Xenotype -->
   <Playwright.ScenParts.ReplaceXenotype>Remplacer un xénotype</Playwright.ScenParts.ReplaceXenotype>
@@ -182,7 +182,7 @@
 
   <!-- EN: {0} have a {1} chance to have {2} xenotype replaced with {3}. -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <Playwright.ScenParts.ReplaceXenotype.Summary>{0} ont {1} de chances que leur xénotype {2} soit remplacé par {3}.</Playwright.ScenParts.ReplaceXenotype.Summary>
+  <Playwright.ScenParts.ReplaceXenotype.Summary>{0} : {1} de chances que leur xénotype {2} soit remplacé par {3}.</Playwright.ScenParts.ReplaceXenotype.Summary>
 
   <!-- EN: Replace Xenotype With Custom -->
   <Playwright.ScenParts.ReplaceXenotypeWithCustom>Remplacer par un xénotype personnalisé</Playwright.ScenParts.ReplaceXenotypeWithCustom>
@@ -198,7 +198,7 @@
 
   <!-- EN: {0} have a {1} chance for {2} xenotype to be replaced with custom xenotype {3}. -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <Playwright.ScenParts.ReplaceXenotypeWithCustom.Summary>{0} ont {1} de chances que leur xénotype {2} soit remplacé par le xénotype personnalisé {3}.</Playwright.ScenParts.ReplaceXenotypeWithCustom.Summary>
+  <Playwright.ScenParts.ReplaceXenotypeWithCustom.Summary>{0} : {1} de chances que leur xénotype {2} soit remplacé par le xénotype personnalisé {3}.</Playwright.ScenParts.ReplaceXenotypeWithCustom.Summary>
 
   <!-- EN: No colonist rerolls -->
   <Playwright.ScenParts.NoColonistRerolls>Colons impossibles à relancer</Playwright.ScenParts.NoColonistRerolls>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: allow corpses with upgrades -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MU_AllowCorpsesWithUpgrades.label>autoriser les corps avec des améliorations</MU_AllowCorpsesWithUpgrades.label>
+
+  <!-- EN: Allow dead bodies of mechanoids with upgrades. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_AllowCorpsesWithUpgrades.description>Autorise les corps de mécanoïdes porteurs d'améliorations.</MU_AllowCorpsesWithUpgrades.description>
+
+  <!-- EN: allow tierless -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MU_AllowNonTier.label>autoriser sans niveau</MU_AllowNonTier.label>
+
+  <!-- EN: Allow upgrades without tier. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_AllowNonTier.description>Autorise les améliorations sans niveau.</MU_AllowNonTier.description>
+
+  <!-- EN: allow C tier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_AllowCTier.label>autoriser le niveau C</MU_AllowCTier.label>
+
+  <!-- EN: Allow upgrades of C tier. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_AllowCTier.description>Autorise les améliorations de niveau C.</MU_AllowCTier.description>
+
+  <!-- EN: allow B tier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_AllowBTier.label>autoriser le niveau B</MU_AllowBTier.label>
+
+  <!-- EN: Allow upgrades of B tier. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_AllowBTier.description>Autorise les améliorations de niveau B.</MU_AllowBTier.description>
+
+  <!-- EN: allow A tier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_AllowATier.label>autoriser le niveau A</MU_AllowATier.label>
+
+  <!-- EN: Allow upgrades of A tier. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_AllowATier.description>Autorise les améliorations de niveau A.</MU_AllowATier.description>
+
+  <!-- EN: allow S tier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_AllowSTier.label>autoriser le niveau S</MU_AllowSTier.label>
+
+  <!-- EN: Allow upgrades of S tier. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_AllowSTier.description>Autorise les améliorations de niveau S.</MU_AllowSTier.description>
+
+</LanguageData>

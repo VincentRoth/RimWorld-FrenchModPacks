@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: changing upgrades at TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MU_ConfigureUpgrades.reportString>change les améliorations dans TargetA.</MU_ConfigureUpgrades.reportString>
+
+  <!-- EN: banking TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MU_CarryUpgradeToStorage.reportString>stocke TargetA.</MU_CarryUpgradeToStorage.reportString>
+
+  <!-- EN: reloading using TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MU_ReloadUpgrade.reportString>recharge avec TargetA.</MU_ReloadUpgrade.reportString>
+
+</LanguageData>

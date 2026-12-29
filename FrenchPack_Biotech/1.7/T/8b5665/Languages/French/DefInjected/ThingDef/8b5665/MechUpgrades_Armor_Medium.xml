@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: medium mech armor tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MU_MechArmor_Medium_C.label>blindage mécanoïde moyen niveau C</MU_MechArmor_Medium_C.label>
+
+  <!-- EN: Universal armor for a medium mechanoid. Gives a small increase in protection against penetrating and crushing damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechArmor_Medium_C.description>Un blindage universel pour mécanoïde de moyenne taille. Augmente légèrement la protection contre les dégâts perforants et contondants.</MU_MechArmor_Medium_C.description>
+
+  <!-- EN: medium mech armor tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MU_MechArmor_Medium_B.label>blindage mécanoïde moyen niveau B</MU_MechArmor_Medium_B.label>
+
+  <!-- EN: Universal armor for a medium mechanoid. Gives a medium increase in protection against penetrating and crushing damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechArmor_Medium_B.description>Un blindage universel pour mécanoïde de moyenne taille. Augmente moyennement la protection contre les dégâts perforants et contondants.</MU_MechArmor_Medium_B.description>
+
+  <!-- EN: medium mech armor tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MU_MechArmor_Medium_A.label>blindage mécanoïde moyen niveau A</MU_MechArmor_Medium_A.label>
+
+  <!-- EN: Universal armor for a medium mechanoid. Gives a large increase in protection against penetrating and crushing damage.\n\nStandard armor technology allows to reduce even non-reflected damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechArmor_Medium_A.description>Un blindage universel pour mécanoïde de moyenne taille. Augmente fortement la protection contre les dégâts perforants et contondants.\n\nLa technologie de blindage standard réduit même les dégâts non déviés.</MU_MechArmor_Medium_A.description>
+
+</LanguageData>

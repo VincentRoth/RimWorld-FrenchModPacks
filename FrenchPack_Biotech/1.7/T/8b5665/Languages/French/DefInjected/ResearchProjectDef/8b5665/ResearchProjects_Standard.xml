@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: standard upgrades -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <MU_StandardUpgrades.label>améliorations standard</MU_StandardUpgrades.label>
+
+  <!-- EN: Create standard upgrades for mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_StandardUpgrades.description>Créez des améliorations standard pour vos mécanoïdes.</MU_StandardUpgrades.description>
+
+  <!-- EN: 
+    <li>subject->standard mechanoid upgrades</li>
+    <li>subject_story->created standard upgrades for mechanoids</li>
+    <li>subject_gerund->crafting standard upgrades</li>
+   -->
+  <MU_StandardUpgrades.generalRules.rulesStrings>
+    <li>subject-&gt;les améliorations mécanoïdes standard</li>
+    <li>subject_story-&gt;a créé des améliorations standard pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des améliorations standard</li>
+  </MU_StandardUpgrades.generalRules.rulesStrings>
+
+  <!-- EN: standard mechanoid chips -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 24) max=26 -->
+  <MU_StandardChips.label>puces mécanoïdes standard</MU_StandardChips.label>
+
+  <!-- EN: Create standard mechanoid chips. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_StandardChips.description>Créez des puces mécanoïdes standard.</MU_StandardChips.description>
+
+  <!-- EN: 
+    <li>subject->standard chips</li>
+    <li>subject_story->programmed chips to upgrade mechanoids</li>
+    <li>subject_gerund->crafting standard chips</li>
+   -->
+  <MU_StandardChips.generalRules.rulesStrings>
+    <li>subject-&gt;les puces standard</li>
+    <li>subject_story-&gt;a programmé des puces pour améliorer les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des puces standard</li>
+  </MU_StandardChips.generalRules.rulesStrings>
+
+  <!-- EN: standard mechanoid modules -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 26) max=26 -->
+  <MU_StandardModules.label>modules mécanoïdes standard</MU_StandardModules.label>
+
+  <!-- EN: Create standard mechanoid modules. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_StandardModules.description>Créez des modules mécanoïdes standard.</MU_StandardModules.description>
+
+  <!-- EN: 
+    <li>subject->standard modules</li>
+    <li>subject_story->created special modules for mechanoids</li>
+    <li>subject_gerund->crafting standard modules</li>
+   -->
+  <MU_StandardModules.generalRules.rulesStrings>
+    <li>subject-&gt;les modules standard</li>
+    <li>subject_story-&gt;a créé des modules spéciaux pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des modules standard</li>
+  </MU_StandardModules.generalRules.rulesStrings>
+
+  <!-- EN: standard mechanoid armor -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 24) max=26 -->
+  <MU_StandardArmor.label>blindage mécanoïde standard</MU_StandardArmor.label>
+
+  <!-- EN: Create standard mechanoid armor. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_StandardArmor.description>Créez un blindage mécanoïde standard.</MU_StandardArmor.description>
+
+  <!-- EN: 
+    <li>subject->mechanoid upgrades</li>
+    <li>subject_story->created armor for assault mechanoids</li>
+    <li>subject_gerund->crafting mechanoid upgrades</li>
+   -->
+  <MU_StandardArmor.generalRules.rulesStrings>
+    <li>subject-&gt;les améliorations mécanoïdes</li>
+    <li>subject_story-&gt;a créé un blindage pour les mécanoïdes d'assaut</li>
+    <li>subject_gerund-&gt;en fabriquant des améliorations mécanoïdes</li>
+  </MU_StandardArmor.generalRules.rulesStrings>
+
+  <!-- EN: standard mechanoid shields -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 26) max=26 -->
+  <MU_StandardShields.label>boucliers mécanoïdes standard</MU_StandardShields.label>
+
+  <!-- EN: Create standard mechanoid shields. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_StandardShields.description>Créez des boucliers mécanoïdes standard.</MU_StandardShields.description>
+
+  <!-- EN: 
+    <li>subject->standard mechanoid shields</li>
+    <li>subject_story->created shields for assault mechanoids</li>
+    <li>subject_gerund->crafting standard shields</li>
+   -->
+  <MU_StandardShields.generalRules.rulesStrings>
+    <li>subject-&gt;les boucliers mécanoïdes standard</li>
+    <li>subject_story-&gt;a créé des boucliers pour les mécanoïdes d'assaut</li>
+    <li>subject_gerund-&gt;en fabriquant des boucliers standard</li>
+  </MU_StandardShields.generalRules.rulesStrings>
+
+  <!-- EN: jump launcher -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 13) max=26 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MU_JumpLauncher.label>propulseur</MU_JumpLauncher.label>
+
+  <!-- EN: Create sipmle jump launchers for mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_JumpLauncher.description>Créez des propulseurs simples pour vos mécanoïdes.</MU_JumpLauncher.description>
+
+  <!-- EN: 
+    <li>subject->mechanoid jump launchers</li>
+    <li>subject_story->created jump launchers for mechanoids</li>
+    <li>subject_gerund->creating jump launchers for mechanoids</li>
+   -->
+  <MU_JumpLauncher.generalRules.rulesStrings>
+    <li>subject-&gt;les propulseurs pour mécanoïdes</li>
+    <li>subject_story-&gt;a créé des propulseurs pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en créant des propulseurs pour mécanoïdes</li>
+  </MU_JumpLauncher.generalRules.rulesStrings>
+
+  <!-- EN: command repeaters -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <MU_CommandExtenders.label>répéteurs de commandement</MU_CommandExtenders.label>
+
+  <!-- EN: Create devices which rebroadcast mechanitor's commands, creating additional control areas. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_CommandExtenders.description>Créez des appareils qui retransmettent les ordres du méchanitor et créent des zones de contrôle supplémentaires.</MU_CommandExtenders.description>
+
+  <!-- EN: 
+    <li>subject->portable command range extenders</li>
+    <li>subject_story->extended command range for battle mechanitors</li>
+    <li>subject_gerund->crafting command range extenders</li>
+   -->
+  <MU_CommandExtenders.generalRules.rulesStrings>
+    <li>subject-&gt;les amplificateurs portables de portée de commandement</li>
+    <li>subject_story-&gt;a étendu la portée de commandement des méchanitors de combat</li>
+    <li>subject_gerund-&gt;en fabriquant des amplificateurs de portée de commandement</li>
+  </MU_CommandExtenders.generalRules.rulesStrings>
+
+  <!-- EN: upgrades fabricator -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 19) max=26 -->
+  <MU_UpgradeFabricator.label>fabricateur d'améliorations</MU_UpgradeFabricator.label>
+
+  <!-- EN: Create devices which can fabricate lower tier upgrades into higher tiers automatically. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_UpgradeFabricator.description>Créez des appareils capables de transformer automatiquement des améliorations de bas niveau en améliorations de niveau supérieur.</MU_UpgradeFabricator.description>
+
+  <!-- EN: 
+    <li>subject->upgrades improver</li>
+    <li>subject_story->improved B tier upgrades into A tier</li>
+    <li>subject_gerund->improving upgrades</li>
+   -->
+  <MU_UpgradeFabricator.generalRules.rulesStrings>
+    <li>subject-&gt;le perfectionnement des améliorations</li>
+    <li>subject_story-&gt;a fait passer des améliorations du niveau B au niveau A</li>
+    <li>subject_gerund-&gt;en perfectionnant des améliorations</li>
+  </MU_UpgradeFabricator.generalRules.rulesStrings>
+
+</LanguageData>

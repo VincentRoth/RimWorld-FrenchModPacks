@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mini-turret -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MU_MiniTurret.label>mini-tourelle</MU_MiniTurret.label>
+
+  <!-- EN: Small defence turret that can be mounted on mechanoid. Has lower range and accuracy than stationary variants. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_MiniTurret.description>Une petite tourelle défensive à monter sur un mécanoïde. Sa portée et sa précision sont inférieures à celles des versions fixes.</MU_MiniTurret.description>
+
+</LanguageData>

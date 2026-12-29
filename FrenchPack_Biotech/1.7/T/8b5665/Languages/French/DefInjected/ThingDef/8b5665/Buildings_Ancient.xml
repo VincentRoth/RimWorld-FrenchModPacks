@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ancient assembly centrifuge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MU_AncientAssemblyCentrifuge.label>ancienne centrifugeuse d'assemblage</MU_AncientAssemblyCentrifuge.label>
+
+  <!-- EN: An ancient toxifier generator. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfepropsanddecor) : à relire -->
+  <MU_AncientAssemblyCentrifuge.description>Une ancienne centrifugeuse d'assemblage. Les pièces de valeur manquent, et tout le reste est trop dégradé pour servir.</MU_AncientAssemblyCentrifuge.description>
+
+  <!-- EN: ancient mech upgrader -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MU_AncientMechUpgrader.label>ancien caisson d'amélioration</MU_AncientMechUpgrader.label>
+
+  <!-- EN: An ancient mech upgrader. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AncientMechUpgrader.description>Un ancien caisson d'amélioration. Les pièces de valeur manquent, et tout le reste est trop dégradé pour servir.</MU_AncientMechUpgrader.description>
+
+  <!-- EN: ancient basic upgrades assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MU_AncientBasicUpgradesAssembler.label>ancien assembleur d'améliorations basiques</MU_AncientBasicUpgradesAssembler.label>
+
+  <!-- EN: An ancient basic upgrades assembler. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AncientBasicUpgradesAssembler.description>Un ancien assembleur d'améliorations basiques. Les pièces de valeur manquent, et tout le reste est trop dégradé pour servir.</MU_AncientBasicUpgradesAssembler.description>
+
+  <!-- EN: ancient advanced upgrades assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <MU_AncientAdvancedUpgradesAssembler.label>ancien assembleur d'améliorations avancées</MU_AncientAdvancedUpgradesAssembler.label>
+
+  <!-- EN: An ancient advanced upgrades assembler. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AncientAdvancedUpgradesAssembler.description>Un ancien assembleur d'améliorations avancées. Les pièces de valeur manquent, et tout le reste est trop dégradé pour servir.</MU_AncientAdvancedUpgradesAssembler.description>
+
+  <!-- EN: ancient upgrades storage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MU_AncientUpgradesStorage.label>ancien stockage d'améliorations</MU_AncientUpgradesStorage.label>
+
+  <!-- EN: An ancient upgrades storage. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AncientUpgradesStorage.description>Un ancien stockage d'améliorations. Les pièces de valeur manquent, et tout le reste est trop dégradé pour servir.</MU_AncientUpgradesStorage.description>
+
+  <!-- EN: ancient large upgrades storage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MU_AncientLargeUpgradesStorage.label>ancien grand stockage d'améliorations</MU_AncientLargeUpgradesStorage.label>
+
+  <!-- EN: An ancient large upgrades storage. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_AncientLargeUpgradesStorage.description>Un ancien grand stockage d'améliorations. Les pièces de valeur manquent, et tout le reste est trop dégradé pour servir.</MU_AncientLargeUpgradesStorage.description>
+
+  <!-- EN: ancient light -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_AncientEmergencyLight.label>ancienne lumière</MU_AncientEmergencyLight.label>
+
+  <!-- EN: An ancient light containing a long-lasting battery. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_AncientEmergencyLight.description>Une ancienne lumière contenant une batterie de longue durée.</MU_AncientEmergencyLight.description>
+
+  <!-- EN: ancient facility entrance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MU_AncientFacilityEntrance.label>entrée d'ancienne installation</MU_AncientFacilityEntrance.label>
+
+  <!-- EN: The entrance to a long-abandoned subterranean facility. Hack it to open the hatch. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <MU_AncientFacilityEntrance.description>L'entrée d'une installation souterraine abandonnée depuis longtemps. Piratez-la pour ouvrir la trappe.</MU_AncientFacilityEntrance.description>
+
+  <!-- EN: Hack to open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_AncientFacilityEntrance.comps.CompHackable.notHackedInspectString>Pirater pour ouvrir.</MU_AncientFacilityEntrance.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_AncientFacilityEntrance.comps.CompHackable.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</MU_AncientFacilityEntrance.comps.CompHackable.hackedMessage>
+
+  <!-- EN: ancient facility exit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MU_AncientFacilityExit.label>sortie d'ancienne installation</MU_AncientFacilityExit.label>
+
+  <!-- EN: A ladder which links to the surface hatch above. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_AncientFacilityExit.description>Une échelle qui permet d'accéder à la trappe supérieure qui mène à la surface.</MU_AncientFacilityExit.description>
+
+</LanguageData>

@@ -217,6 +217,8 @@
     <li IfModActive="vanillaexpanded.viehar" IfModActiveAll="ferny.progressionattire" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/1267bf</li>
     <!-- commun cruesoe.progressionlessfactories + ferny.progressionfactories -->
     <li IfModActive="cruesoe.progressionlessfactories,ferny.progressionfactories">1.7/T/14152f</li>
+    <!-- hlx.ultratechalteredcarbon avec cruesoe.progressionlessbionics -->
+    <li IfModActive="hlx.ultratechalteredcarbon" IfModActiveAll="cruesoe.progressionlessbionics" IfModNotActive="dibolic.FrenchModsPack.HighTech">1.7/T/157cf6</li>
     <!-- vanillaexpanded.vbrewe avec cruesoe.progressionlesskitchen -->
     <li IfModActive="vanillaexpanded.vbrewe" IfModActiveAll="cruesoe.progressionlesskitchen" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/158234</li>
     <!-- vanillastorytellersexpanded.winstonwave avec ferny.progressionstorytellers -->
@@ -569,6 +571,10 @@
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule" IfModActiveAll="cruesoe.progressionlessattire" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/a68fab</li>
     <!-- mortis.apexmechanoids avec cruesoe.progressionlessrobotics -->
     <li IfModActive="mortis.apexmechanoids" IfModActiveAll="cruesoe.progressionlessrobotics" IfModNotActive="dibolic.FrenchModsPack.Biotech">1.7/T/a70cde</li>
+    <!-- gogatio.mechanoidupgrades avec ferny.progressionarsenal -->
+    <li IfModActive="gogatio.mechanoidupgrades" IfModActiveAll="ferny.progressionarsenal" IfModNotActive="dibolic.FrenchModsPack.Biotech">1.7/T/a79117</li>
+    <!-- gogatio.mechanoidupgrades avec cruesoe.progressionlessarsenal -->
+    <li IfModActive="gogatio.mechanoidupgrades" IfModActiveAll="cruesoe.progressionlessarsenal" IfModNotActive="dibolic.FrenchModsPack.Biotech">1.7/T/a855df</li>
     <!-- sarg.alphacrafts avec cruesoe.progressionlesskitchen -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="cruesoe.progressionlesskitchen" IfModNotActive="dibolic.FrenchModsPack.Alpha">1.7/T/a92774</li>
     <!-- vanillaexpanded.vfecore avec ferny.progressionstorage -->
@@ -631,6 +637,8 @@
     <li IfModActive="vanillaexpanded.vfea" IfModActiveAll="ferny.progressionscenarios">1.7/T/bf09ed</li>
     <!-- ferny.captureexpansion avec cruesoe.progressionlessfurniture -->
     <li IfModActive="ferny.captureexpansion" IfModActiveAll="cruesoe.progressionlessfurniture">1.7/T/bf0fbf</li>
+    <!-- hlx.ultratechalteredcarbon avec ferny.progressionbionics -->
+    <li IfModActive="hlx.ultratechalteredcarbon" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.HighTech">1.7/T/c0e0f4</li>
     <!-- vanillaquestsexpanded.ancients avec ferny.progressionscenarios -->
     <li IfModActive="vanillaquestsexpanded.ancients" IfModActiveAll="ferny.progressionscenarios" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/c0fc7c</li>
     <!-- vanillaexpanded.vfeproduction avec ferny.progressionproduction -->

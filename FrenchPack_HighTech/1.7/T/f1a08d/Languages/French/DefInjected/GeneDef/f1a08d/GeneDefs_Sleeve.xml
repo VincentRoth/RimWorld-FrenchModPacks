@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Awful quality -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_SleeveQuality_Awful.label>qualité horrible</AC_SleeveQuality_Awful.label>
+
+  <!-- EN: Carriers of this gene had their bodies artificially gestated. As little effort as possible was put into it, resulting in awful quality. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AC_SleeveQuality_Awful.description>Le corps des porteurs de ce gène a été conçu artificiellement. On y a consacré le moins d'efforts possible, d'où une qualité horrible.</AC_SleeveQuality_Awful.description>
+
+  <!-- EN: Poor quality -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_SleeveQuality_Poor.label>qualité médiocre</AC_SleeveQuality_Poor.label>
+
+  <!-- EN: Carriers of this gene had their bodies artificially gestated. Little effort was put into it, resulting in poor quality. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AC_SleeveQuality_Poor.description>Le corps des porteurs de ce gène a été conçu artificiellement. On y a consacré peu d'efforts, d'où une qualité médiocre.</AC_SleeveQuality_Poor.description>
+
+  <!-- EN: Normal quality -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_SleeveQuality_Normal.label>qualité normale</AC_SleeveQuality_Normal.label>
+
+  <!-- EN: Carriers of this gene had their bodies artificially gestated. Enough effort was put into it to result in normal quality. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AC_SleeveQuality_Normal.description>Le corps des porteurs de ce gène a été conçu artificiellement. On y a consacré assez d'efforts pour obtenir une qualité normale.</AC_SleeveQuality_Normal.description>
+
+  <!-- EN: Good quality -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_SleeveQuality_Good.label>bonne qualité</AC_SleeveQuality_Good.label>
+
+  <!-- EN: Carriers of this gene had their bodies artificially gestated. Above-average effort was put into it, resulting in good quality. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AC_SleeveQuality_Good.description>Le corps des porteurs de ce gène a été conçu artificiellement. On y a consacré plus d'efforts que la moyenne, d'où une bonne qualité.</AC_SleeveQuality_Good.description>
+
+  <!-- EN: Excellent quality -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_SleeveQuality_Excellent.label>excellente qualité</AC_SleeveQuality_Excellent.label>
+
+  <!-- EN: Carriers of this gene had their bodies artificially gestated. A good amount of effort was put into it, resulting in excellent quality. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AC_SleeveQuality_Excellent.description>Le corps des porteurs de ce gène a été conçu artificiellement. On y a consacré beaucoup d'efforts, d'où une excellente qualité.</AC_SleeveQuality_Excellent.description>
+
+  <!-- EN: Masterwork quality -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_SleeveQuality_Masterwork.label>qualité merveille</AC_SleeveQuality_Masterwork.label>
+
+  <!-- EN: Carriers of this gene had their bodies artificially gestated. A lot of effort was put into it, resulting in masterwork quality. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AC_SleeveQuality_Masterwork.description>Le corps des porteurs de ce gène a été conçu artificiellement. On y a consacré énormément d'efforts, d'où une qualité digne d'une merveille.</AC_SleeveQuality_Masterwork.description>
+
+  <!-- EN: Legendary quality -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_SleeveQuality_Legendary.label>qualité légendaire</AC_SleeveQuality_Legendary.label>
+
+  <!-- EN: Carriers of this gene had their bodies artificially gestated. An extreme amount of effort was put into it, resulting in legendary quality. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AC_SleeveQuality_Legendary.description>Le corps des porteurs de ce gène a été conçu artificiellement. On y a consacré des efforts extrêmes, d'où une qualité légendaire.</AC_SleeveQuality_Legendary.description>
+
+</LanguageData>

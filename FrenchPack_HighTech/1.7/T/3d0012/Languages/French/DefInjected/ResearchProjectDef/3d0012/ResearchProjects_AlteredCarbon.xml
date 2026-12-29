@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: neural digitalization -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <AC_NeuralDigitalization.label>numérisation neuronale</AC_NeuralDigitalization.label>
+  <!-- EN: Delve into neural technologies to create implants that can house a fully digitised human consciousness.\n\nYou can get the nano storage drive from quests; there is no other way to unlock this research. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AC_NeuralDigitalization.description>Explorez les technologies neuronales pour créer des implants capables d'abriter une conscience humaine entièrement numérisée.\n\nLe nanodisque de stockage s'obtient par des quêtes ; il n'existe aucun autre moyen de débloquer cette recherche.</AC_NeuralDigitalization.description>
+  <!-- EN: vocal synthesis -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <AC_VocalSynthesis.label>synthèse vocale</AC_VocalSynthesis.label>
+  <!-- EN: Craft bionic implants that enhance vocal capabilities, making them more effective for social interactions. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AC_VocalSynthesis.description>Fabriquez des implants bioniques qui améliorent les capacités vocales et rendent les échanges sociaux plus efficaces.</AC_VocalSynthesis.description>
+  <!-- EN: mental fortification -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <AC_MentalFortification.label>fortification mentale</AC_MentalFortification.label>
+  <!-- EN: Craft brain implants that safeguard the user against mental breaks. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AC_MentalFortification.description>Fabriquez des implants cérébraux qui protègent leur utilisateur des crises de nerfs.</AC_MentalFortification.description>
+  <!-- EN: REM-sleep enhancement -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <AC_REMEnchanment.label>amélioration du sommeil paradoxal</AC_REMEnchanment.label>
+  <!-- EN: Craft brain implants that enhance the user’s REM sleep, promoting deeper and more restorative rest. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AC_REMEnchanment.description>Fabriquez des implants cérébraux qui améliorent le sommeil paradoxal de leur utilisateur, pour un repos plus profond et plus réparateur.</AC_REMEnchanment.description>
+  <!-- EN: rogian armaments -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <AC_RogianArmaments.label>armement rogien</AC_RogianArmaments.label>
+  <!-- EN: Craft specialized bionic limb replacements designed for combat that do not hinder the user’s ability to function in day-to-day life. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AC_RogianArmaments.description>Fabriquez des prothèses bioniques spécialisées, conçues pour le combat, qui ne gênent pas leur utilisateur dans la vie de tous les jours.</AC_RogianArmaments.description></LanguageData>

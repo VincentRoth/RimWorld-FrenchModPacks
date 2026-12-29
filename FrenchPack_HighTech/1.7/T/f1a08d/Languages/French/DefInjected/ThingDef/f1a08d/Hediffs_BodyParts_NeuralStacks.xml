@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: empty neural stack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <AC_EmptyNeuralStack.label>pile corticale vide</AC_EmptyNeuralStack.label>
+
+  <!-- EN: An ultratech neural implant which can store a human consciousness, commonly referred to as a neural. Once implanted directly into a person's spine in the neck, it will download their consciousness and safely store it. While the death of an organic or inorganic body is no longer a concern, the implant is a fragile piece of technology, so blunt force trauma and bullets to the neck area should be avoided at all costs.\n\nExtremely rare, heavily restricted and hard to produce, these implants are rare on non-ultratech worlds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_EmptyNeuralStack.description>Un implant neuronal ultratech qui peut stocker une conscience humaine, couramment appelé pile corticale. Une fois implanté directement dans la colonne vertébrale, au niveau du cou, il télécharge la conscience de la personne et la conserve en sécurité. La mort d'un corps organique ou inorganique n'est alors plus un souci, mais l'implant reste fragile : il faut à tout prix éviter les chocs violents et les balles dans la région du cou.\n\nExtrêmement rares, strictement réglementés et difficiles à produire, ces implants se rencontrent peu en dehors des mondes ultratech.</AC_EmptyNeuralStack.description>
+
+  <!-- EN: neural stack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <AC_ActiveNeuralStack.label>pile corticale</AC_ActiveNeuralStack.label>
+
+  <!-- EN: An ultratech neural implant with a human consciousness stored on it, commonly referred to as a neural. Can be implanted directly into a person's or sleeve’s spine in the neck to bring back the person stored on the stack. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_ActiveNeuralStack.description>Un implant neuronal ultratech sur lequel est stockée une conscience humaine, couramment appelé pile corticale. Il peut être implanté directement dans la colonne vertébrale d'une personne ou d'une enveloppe, au niveau du cou, pour ramener la personne stockée sur la pile.</AC_ActiveNeuralStack.description>
+
+</LanguageData>

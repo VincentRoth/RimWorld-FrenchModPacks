@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: teleportation -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <MU_ArchoTeleportation.label>téléportation</MU_ArchoTeleportation.label>
+
+  <!-- EN: Teleport the target to a desired position not too far from its starting point. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <MU_ArchoTeleportation.description>Téléporte la cible à l'endroit voulu, pas trop loin de son point de départ.</MU_ArchoTeleportation.description>
+
+  <!-- EN: perplex burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <MU_Perplex.label>salve de perplexité</MU_Perplex.label>
+
+  <!-- EN: Fire a burst of perplex shots. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_Perplex.description>Tire une salve de tirs de perplexité.</MU_Perplex.description>
+
+  <!-- EN: archo exterminator -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <MU_ArchoExterminator.label>archo-exterminateur</MU_ArchoExterminator.label>
+
+  <!-- EN: Launch a large bolt of energy which generates a high-temperature explosion. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_ArchoExterminator.description>Lance un grand trait d'énergie qui génère une explosion à haute température.</MU_ArchoExterminator.description>
+
+</LanguageData>

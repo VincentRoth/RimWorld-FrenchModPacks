@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: repair module tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Module_Repair_A.label>module de réparation niveau A</MU_Module_Repair_A.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid repair system, making it more efficient. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Repair_A.description>Un module spécial qui peut être installé dans le système de réparation d'un mécanoïde, pour le rendre plus efficace.</MU_Module_Repair_A.description>
+
+  <!-- EN: repair module tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Module_Repair_B.label>module de réparation niveau B</MU_Module_Repair_B.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid repair system, making it more efficient. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Repair_B.description>Un module spécial qui peut être installé dans le système de réparation d'un mécanoïde, pour le rendre plus efficace.</MU_Module_Repair_B.description>
+
+  <!-- EN: repair module tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Module_Repair_C.label>module de réparation niveau C</MU_Module_Repair_C.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid repair system, making it more efficient. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Repair_C.description>Un module spécial qui peut être installé dans le système de réparation d'un mécanoïde, pour le rendre plus efficace.</MU_Module_Repair_C.description>
+
+  <!-- EN: melee damage module tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MU_Module_Melee_A.label>module de dégâts de mêlée niveau A</MU_Module_Melee_A.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid, giving a large melee damage increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Melee_A.description>Un module spécial qui peut être installé dans un mécanoïde. Augmente fortement les dégâts de mêlée.</MU_Module_Melee_A.description>
+
+  <!-- EN: melee damage module tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MU_Module_Melee_B.label>module de dégâts de mêlée niveau B</MU_Module_Melee_B.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid, giving a medium melee damage increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Melee_B.description>Un module spécial qui peut être installé dans un mécanoïde. Augmente moyennement les dégâts de mêlée.</MU_Module_Melee_B.description>
+
+  <!-- EN: melee damage module tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MU_Module_Melee_C.label>module de dégâts de mêlée niveau C</MU_Module_Melee_C.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid, giving a small melee damage increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Melee_C.description>Un module spécial qui peut être installé dans un mécanoïde. Augmente légèrement les dégâts de mêlée.</MU_Module_Melee_C.description>
+
+  <!-- EN: ranged damage module tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MU_Module_Ranged_A.label>module de dégâts à distance niveau A</MU_Module_Ranged_A.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid ammo control system, giving a large ranged damage increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Ranged_A.description>Un module spécial qui peut être installé dans le système de contrôle des munitions d'un mécanoïde. Augmente fortement les dégâts à distance.</MU_Module_Ranged_A.description>
+
+  <!-- EN: ranged damage module tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MU_Module_Ranged_B.label>module de dégâts à distance niveau B</MU_Module_Ranged_B.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid ammo control system, giving a medium ranged damage increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Ranged_B.description>Un module spécial qui peut être installé dans le système de contrôle des munitions d'un mécanoïde. Augmente moyennement les dégâts à distance.</MU_Module_Ranged_B.description>
+
+  <!-- EN: ranged damage module tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MU_Module_Ranged_C.label>module de dégâts à distance niveau C</MU_Module_Ranged_C.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid ammo control system, giving a small ranged damage increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Ranged_C.description>Un module spécial qui peut être installé dans le système de contrôle des munitions d'un mécanoïde. Augmente légèrement les dégâts à distance.</MU_Module_Ranged_C.description>
+
+  <!-- EN: shield module tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Module_Shield_A.label>module de bouclier niveau A</MU_Module_Shield_A.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid shield core, giving a large max energy increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Shield_A.description>Un module spécial qui peut être installé dans le noyau de bouclier d'un mécanoïde. Augmente fortement l'énergie maximale.</MU_Module_Shield_A.description>
+
+  <!-- EN: shield module tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Module_Shield_B.label>module de bouclier niveau B</MU_Module_Shield_B.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid shield core, giving a medium max energy increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Shield_B.description>Un module spécial qui peut être installé dans le noyau de bouclier d'un mécanoïde. Augmente moyennement l'énergie maximale.</MU_Module_Shield_B.description>
+
+  <!-- EN: shield module tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MU_Module_Shield_C.label>module de bouclier niveau C</MU_Module_Shield_C.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid shield core, giving a small max energy increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Shield_C.description>Un module spécial qui peut être installé dans le noyau de bouclier d'un mécanoïde. Augmente légèrement l'énergie maximale.</MU_Module_Shield_C.description>
+
+  <!-- EN: durability module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MU_Module_Robust.label>module de durabilité</MU_Module_Robust.label>
+
+  <!-- EN: A special module, that can be installed into mechanoid, increasing it's durability. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_Module_Robust.description>Un module spécial qui peut être installé dans un mécanoïde. Augmente sa durabilité.</MU_Module_Robust.description>
+
+</LanguageData>

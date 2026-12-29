@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Free mind -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AC_FreeMind.degreeDatas.Free_mind.label>esprit libre</AC_FreeMind.degreeDatas.Free_mind.label>
+
+  <!-- EN: {PAWN_nameDef} has always seen {PAWN_possessive} body as nothing more than a vessel. {PAWN_pronoun} does not care about the gender, age or looks of {PAWN_possessive} body. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} -->
+  <AC_FreeMind.degreeDatas.Free_mind.description>{PAWN_nameDef} n'a jamais vu dans son corps qu'un simple véhicule. {PAWN_pronoun} ne se soucie ni de son sexe, ni de son âge, ni de son apparence.</AC_FreeMind.degreeDatas.Free_mind.description>
+
+  <!-- EN: Free mind -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <AC_FreeMind.degreeDatas.Free_mind.labelFemale>esprit libre</AC_FreeMind.degreeDatas.Free_mind.labelFemale>
+
+  <!-- EN: Sleever -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AC_Sleever.degreeDatas.Sleever.label>change-enveloppe</AC_Sleever.degreeDatas.Sleever.label>
+
+  <!-- EN: {PAWN_nameDef} can change {PAWN_possessive} sleeves as easily as someone else may change their clothes. {PAWN_pronoun} doesn’t care how often {PAWN_pronoun} switches sleeves or what sleeve {PAWN_pronoun} is currently riding. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} -->
+  <AC_Sleever.degreeDatas.Sleever.description>{PAWN_nameDef} change d'enveloppe aussi facilement que d'autres changent de vêtements. Peu lui importe la fréquence de ces changements ou l'enveloppe qu'{PAWN_pronoun} occupe en ce moment.</AC_Sleever.degreeDatas.Sleever.description>
+
+  <!-- EN: Sleever -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <AC_Sleever.degreeDatas.Sleever.labelFemale>change-enveloppe</AC_Sleever.degreeDatas.Sleever.labelFemale>
+
+</LanguageData>

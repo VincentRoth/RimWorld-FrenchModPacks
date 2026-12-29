@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_FragGrenades.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_FragGrenades.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: throw frag grenade -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <MU_FragGrenades.label>lancer une grenade à fragmentation</MU_FragGrenades.label>
+
+  <!-- EN: Throw frag grenade. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_FragGrenades.description>Lance une grenade à fragmentation.</MU_FragGrenades.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_IncendiaryGrenades.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_IncendiaryGrenades.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: throw incendiary grenade -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 24) max=22 -->
+  <MU_IncendiaryGrenades.label>lancer une grenade incendiaire</MU_IncendiaryGrenades.label>
+
+  <!-- EN: Throw incendiary grenade. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_IncendiaryGrenades.description>Lance une grenade incendiaire.</MU_IncendiaryGrenades.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MU_EMPGrenades.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>charge</MU_EMPGrenades.comps.CompAbilityEffect_ReloadableUpgrade.chargeNoun>
+
+  <!-- EN: throw EMP grenade -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <MU_EMPGrenades.label>lancer une grenade IEM</MU_EMPGrenades.label>
+
+  <!-- EN: Throw EMP grenade. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_EMPGrenades.description>Lance une grenade IEM.</MU_EMPGrenades.description>
+
+</LanguageData>

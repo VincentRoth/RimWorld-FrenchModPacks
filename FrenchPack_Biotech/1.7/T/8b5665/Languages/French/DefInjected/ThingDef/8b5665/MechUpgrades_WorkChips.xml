@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: work chip tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MU_MechChip_Work_A.label>puce de travail niveau A</MU_MechChip_Work_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large work speed increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Work_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente fortement la vitesse de travail.</MU_MechChip_Work_A.description>
+
+  <!-- EN: work chip tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MU_MechChip_Work_B.label>puce de travail niveau B</MU_MechChip_Work_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium work speed increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Work_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente moyennement la vitesse de travail.</MU_MechChip_Work_B.description>
+
+  <!-- EN: work chip tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MU_MechChip_Work_C.label>puce de travail niveau C</MU_MechChip_Work_C.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small work speed increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Work_C.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente légèrement la vitesse de travail.</MU_MechChip_Work_C.description>
+
+  <!-- EN: speed chip tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MU_MechChip_Speed_A.label>puce de vitesse niveau A</MU_MechChip_Speed_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large movement speed increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Speed_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente fortement la vitesse de déplacement.</MU_MechChip_Speed_A.description>
+
+  <!-- EN: speed chip tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MU_MechChip_Speed_B.label>puce de vitesse niveau B</MU_MechChip_Speed_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium movement speed increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Speed_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente moyennement la vitesse de déplacement.</MU_MechChip_Speed_B.description>
+
+  <!-- EN: speed chip tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MU_MechChip_Speed_C.label>puce de vitesse niveau C</MU_MechChip_Speed_C.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives CL movement speed increase. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Speed_C.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Augmente légèrement la vitesse de déplacement.</MU_MechChip_Speed_C.description>
+
+  <!-- EN: energy chip tier A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MU_MechChip_Energy_A.label>puce d'énergie niveau A</MU_MechChip_Energy_A.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large energy usage decrease. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Energy_A.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Réduit fortement la consommation d'énergie.</MU_MechChip_Energy_A.description>
+
+  <!-- EN: energy chip tier B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MU_MechChip_Energy_B.label>puce d'énergie niveau B</MU_MechChip_Energy_B.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium energy usage decrease. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Energy_B.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Réduit moyennement la consommation d'énergie.</MU_MechChip_Energy_B.description>
+
+  <!-- EN: energy chip tier C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MU_MechChip_Energy_C.label>puce d'énergie niveau C</MU_MechChip_Energy_C.label>
+
+  <!-- EN: A small chip, that can be installed into mechanoid brain. Gives CL energy usage decrease. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_MechChip_Energy_C.description>Une petite puce qui peut être installée dans le cerveau d'un mécanoïde. Réduit légèrement la consommation d'énergie.</MU_MechChip_Energy_C.description>
+
+</LanguageData>

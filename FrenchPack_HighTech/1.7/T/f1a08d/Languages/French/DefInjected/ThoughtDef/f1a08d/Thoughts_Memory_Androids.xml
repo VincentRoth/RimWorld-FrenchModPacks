@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shell body -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AC_NewShell.stages.shell_body.label>corps coque</AC_NewShell.stages.shell_body.label>
+
+  <!-- EN: I am in an android body. This feels so different. I will need time to get used to it. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_NewShell.stages.shell_body.description>Je suis dans un corps d'androïde. C'est si différent. Il me faudra du temps pour m'y habituer.</AC_NewShell.stages.shell_body.description>
+
+  <!-- EN: different shell gender -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_WrongShellGender.stages.different_shell_gender.label>coque d'un autre sexe</AC_WrongShellGender.stages.different_shell_gender.label>
+
+  <!-- EN: The gender of my shell is not my own. This feels wrong. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_WrongShellGender.stages.different_shell_gender.description>Le sexe de ma coque n'est pas le mien. Cela ne va pas.</AC_WrongShellGender.stages.different_shell_gender.description>
+
+  <!-- EN: New shell -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AC_WantsShell.stages.New_shell.label>nouvelle coque</AC_WantsShell.stages.New_shell.label>
+
+  <!-- EN: I am not in an android body. This feels so different. I will need time to get used to it. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AC_WantsShell.stages.New_shell.description>Je ne suis pas dans un corps d'androïde. C'est si différent. Il me faudra du temps pour m'y habituer.</AC_WantsShell.stages.New_shell.description>
+
+</LanguageData>

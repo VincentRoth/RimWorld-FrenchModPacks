@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Not controlled -->
+  <MU_IsNotControlled>Non contrôlé</MU_IsNotControlled>
+
+  <!-- EN: Not mechanitor -->
+  <MU_IsNotMechanitor>N'est pas un méchanitor</MU_IsNotMechanitor>
+
+  <!-- EN: No mechanoids -->
+  <MU_NoPawns>Aucun mécanoïde</MU_NoPawns>
+
+  <!-- EN: No mechanitor -->
+  <MU_NoMechanitor>Aucun méchanitor</MU_NoMechanitor>
+
+  <!-- EN: Cannot manipulate -->
+  <MU_CannotReload_CannotManipulate>Manipulation impossible</MU_CannotReload_CannotManipulate>
+
+  <!-- EN: Cannot hold enough resource -->
+  <MU_CannotReload_NoStackSpace>Ne peut pas contenir assez de ressources</MU_CannotReload_NoStackSpace>
+
+  <!-- EN: no enough resource -->
+  <MU_CannotReload_NoEnoughAmmo>pas assez de ressources</MU_CannotReload_NoEnoughAmmo>
+
+  <!-- EN: No enough free upgradability -->
+  <MU_CannotAdd_NotEnoughPoints>Capacité d'amélioration libre insuffisante</MU_CannotAdd_NotEnoughPoints>
+
+  <!-- EN: Wrong mech weight class -->
+  <MU_CannotAdd_WrongMechClass>Mauvaise catégorie de poids</MU_CannotAdd_WrongMechClass>
+
+  <!-- EN: Mech is too large -->
+  <MU_CannotAdd_BiggerSize>Mécanoïde trop grand</MU_CannotAdd_BiggerSize>
+
+  <!-- EN: Mech is too small -->
+  <MU_CannotAdd_SmallerSize>Mécanoïde trop petit</MU_CannotAdd_SmallerSize>
+
+  <!-- EN: Wrong mech -->
+  <MU_CannotAdd_WrongMech>Mécanoïde inadapté</MU_CannotAdd_WrongMech>
+
+  <!-- EN: Has same upgrade -->
+  <MU_CannotAdd_SameUpgrade>Possède déjà cette amélioration</MU_CannotAdd_SameUpgrade>
+
+  <!-- EN: Has conflicting upgrade: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MU_CannotAdd_SameTags>Amélioration incompatible présente : {0}</MU_CannotAdd_SameTags>
+
+  <!-- EN: No required body part -->
+  <MU_CannotAdd_NoRequiredBodyPart>Partie du corps requise absente</MU_CannotAdd_NoRequiredBodyPart>
+
+  <!-- EN: Has conflicting body part -->
+  <MU_CannotAdd_HaveConflictingBodyPart>Partie du corps incompatible présente</MU_CannotAdd_HaveConflictingBodyPart>
+
+  <!-- EN: Cannot do required work type -->
+  <MU_CannotAdd_NoRequiredWorkType>Ne peut pas faire le type de travail requis</MU_CannotAdd_NoRequiredWorkType>
+
+  <!-- EN: Can do conflicting work type -->
+  <MU_CannotAdd_HaveConflictingWorkType>Peut faire un type de travail incompatible</MU_CannotAdd_HaveConflictingWorkType>
+
+  <!-- EN: Isn't worker mechanoid -->
+  <MU_CannotAdd_IsNotWorker>N'est pas un mécanoïde travailleur</MU_CannotAdd_IsNotWorker>
+
+  <!-- EN: Is worker mechanoid -->
+  <MU_CannotAdd_IsWorker>Est un mécanoïde travailleur</MU_CannotAdd_IsWorker>
+
+  <!-- EN: Wrong mech -->
+  <MU_CannotAdd_IsNotRangedFighter>Mécanoïde inadapté</MU_CannotAdd_IsNotRangedFighter>
+
+  <!-- EN: Wrong mech -->
+  <MU_CannotAdd_IsRangedFighter>Mécanoïde inadapté</MU_CannotAdd_IsRangedFighter>
+
+  <!-- EN: No shield -->
+  <MU_CannotAdd_NoShieldComp>Pas de bouclier</MU_CannotAdd_NoShieldComp>
+
+  <!-- EN: Has shield -->
+  <MU_CannotAdd_HasShieldComp>Possède un bouclier</MU_CannotAdd_HasShieldComp>
+
+  <!-- EN: Ability on cooldown -->
+  <MU_OnCooldown>Capacité en recharge</MU_OnCooldown>
+
+  <!-- EN: Some upgrades from this set cannot be installed on this mechanoid -->
+  <MU_CannotAddSet_CannotAddUpgrade>Certaines améliorations de cet ensemble ne peuvent pas être installées sur ce mécanoïde</MU_CannotAddSet_CannotAddUpgrade>
+
+  <!-- EN: No enough upgrades for the whole set -->
+  <MU_CannotAddSet_NoUpgrade>Pas assez d'améliorations pour l'ensemble complet</MU_CannotAddSet_NoUpgrade>
+
+</LanguageData>

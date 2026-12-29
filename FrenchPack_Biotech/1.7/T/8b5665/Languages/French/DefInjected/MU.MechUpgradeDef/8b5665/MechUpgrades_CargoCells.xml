@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: small cargo cell -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MU_CargoCell_Small.label>petite cellule de fret</MU_CargoCell_Small.label>
+
+  <!-- EN: Small cargo cell that can be installed in mechanoid. Increases carried weight, but also affects energy consumption. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_CargoCell_Small.description>Une petite cellule de fret à installer sur un mécanoïde. Augmente le poids transporté, mais aussi la consommation d'énergie.</MU_CargoCell_Small.description>
+
+  <!-- EN: double cargo cell -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MU_CargoCell_Double.label>double cellule de fret</MU_CargoCell_Double.label>
+
+  <!-- EN: Two small cargo cells that can be installed in mechanoid. Increase carried weight, but also affects energy consumption. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_CargoCell_Double.description>Deux petites cellules de fret à installer sur un mécanoïde. Augmentent le poids transporté, mais aussi la consommation d'énergie.</MU_CargoCell_Double.description>
+
+  <!-- EN: large cargo cell -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MU_CargoCell_Large.label>grande cellule de fret</MU_CargoCell_Large.label>
+
+  <!-- EN: Large cargo cell that can be installed in mechanoid. Increases carried weight, but also affects energy consumption. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MU_CargoCell_Large.description>Une grande cellule de fret à installer sur un mécanoïde. Augmente le poids transporté, mais aussi la consommation d'énergie.</MU_CargoCell_Large.description>
+
+</LanguageData>

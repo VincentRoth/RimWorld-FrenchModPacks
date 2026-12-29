@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: frag grenades -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_FragGrenades.label>grenade à fragmentation</MU_FragGrenades.label>
+
+  <!-- EN: Fragmentation grenades. This particular version is designed to be used by mechanoids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_FragGrenades.description>Des grenades à fragmentation. Cette version est conçue pour être utilisée par des mécanoïdes.</MU_FragGrenades.description>
+
+  <!-- EN: frag grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_FragGrenade.label>grenade à fragmentation</MU_FragGrenade.label>
+
+  <!-- EN: incendiary grenades -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MU_IncendiaryGrenades.label>grenades incendiaires</MU_IncendiaryGrenades.label>
+
+  <!-- EN: Incendiary grenades. This particular version is designed to be used by mechanoids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_IncendiaryGrenades.description>Des grenades incendiaires. Cette version est conçue pour être utilisée par des mécanoïdes.</MU_IncendiaryGrenades.description>
+
+  <!-- EN: incendiary grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_IncendiaryGrenade.label>grenade incendiaire</MU_IncendiaryGrenade.label>
+
+  <!-- EN: EMP grenades -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_EMPGrenades.label>grenade IEM</MU_EMPGrenades.label>
+
+  <!-- EN: Electromagnetic pulse grenades damaging to electronic equipment. This particular version is designed to be used by mechanoids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MU_EMPGrenades.description>Des grenades à impulsion électromagnétique, qui endommagent les équipements électroniques. Cette version est conçue pour être utilisée par des mécanoïdes.</MU_EMPGrenades.description>
+
+  <!-- EN: EMP grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MU_EMPGrenade.label>grenade IEM</MU_EMPGrenade.label>
+
+</LanguageData>

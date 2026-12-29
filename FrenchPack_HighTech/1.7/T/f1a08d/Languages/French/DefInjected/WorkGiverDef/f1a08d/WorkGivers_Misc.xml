@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Haul stacks -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_HaulNeuralStacksToStorage.label>transporter les piles</AC_HaulNeuralStacksToStorage.label>
+
+  <!-- EN: bank -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_HaulNeuralStacksToStorage.verb>stocker</AC_HaulNeuralStacksToStorage.verb>
+
+  <!-- EN: banking -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_HaulNeuralStacksToStorage.gerund>stocke</AC_HaulNeuralStacksToStorage.gerund>
+
+  <!-- EN: Extracting stack -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_ExtractStack.label>extraire une pile</AC_ExtractStack.label>
+
+  <!-- EN: extract stack -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <AC_ExtractStack.verb>extraire la pile</AC_ExtractStack.verb>
+
+  <!-- EN: extracting stack -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <AC_ExtractStack.gerund>extrait la pile</AC_ExtractStack.gerund>
+
+  <!-- EN: Start gestation process -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AC_StartGestationProcess.label>lancer la gestation</AC_StartGestationProcess.label>
+
+  <!-- EN: start gestation process -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <AC_StartGestationProcess.verb>lancer la gestation</AC_StartGestationProcess.verb>
+
+  <!-- EN: starting gestation process at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <AC_StartGestationProcess.gerund>lance la gestation à</AC_StartGestationProcess.gerund>
+
+  <!-- EN: Cancel gestation process -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <AC_CancelGestationProcess.label>annuler la gestation</AC_CancelGestationProcess.label>
+
+  <!-- EN: cancel gestation process -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <AC_CancelGestationProcess.verb>annuler la gestation</AC_CancelGestationProcess.verb>
+
+  <!-- EN: canceling gestation process at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <AC_CancelGestationProcess.gerund>annule la gestation à</AC_CancelGestationProcess.gerund>
+
+  <!-- EN: Haul corpse to sleeve grower -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <AC_HaulCorpseToSleeveGrower.label>transporter un corps au gestator d'enveloppes</AC_HaulCorpseToSleeveGrower.label>
+
+  <!-- EN: haul corpse to -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <AC_HaulCorpseToSleeveGrower.verb>transporter un corps vers</AC_HaulCorpseToSleeveGrower.verb>
+
+  <!-- EN: hauling corpse to -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <AC_HaulCorpseToSleeveGrower.gerund>transporte un corps vers</AC_HaulCorpseToSleeveGrower.gerund>
+
+  <!-- EN: Cancel repurposing body -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AC_CancelRepurposingBody.label>annuler la réutilisation du corps</AC_CancelRepurposingBody.label>
+
+  <!-- EN: cancel repurposing body -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <AC_CancelRepurposingBody.verb>annuler la réutilisation du corps</AC_CancelRepurposingBody.verb>
+
+  <!-- EN: canceling repurposing body at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <AC_CancelRepurposingBody.gerund>annule la réutilisation du corps à</AC_CancelRepurposingBody.gerund>
+
+  <!-- EN: Neural editing -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_DoNeuralEditing.label>édition neuronale</AC_DoNeuralEditing.label>
+
+  <!-- EN: neural editing -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <AC_DoNeuralEditing.verb>faire de l'édition neuronale</AC_DoNeuralEditing.verb>
+
+  <!-- EN: neural editing at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <AC_DoNeuralEditing.gerund>fait de l'édition neuronale à</AC_DoNeuralEditing.gerund>
+
+  <!-- EN: enter neural connector -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AC_EnterNeuralConnector.label>entrer dans le connecteur neuronal</AC_EnterNeuralConnector.label>
+
+  <!-- EN: enter -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <AC_EnterNeuralConnector.verb>entrer</AC_EnterNeuralConnector.verb>
+
+  <!-- EN: entering -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <AC_EnterNeuralConnector.gerund>entre</AC_EnterNeuralConnector.gerund>
+
+  <!-- EN: haul to -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_HaulToNeuralConnector.verb>transporter vers</AC_HaulToNeuralConnector.verb>
+
+  <!-- EN: hauling to -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_HaulToNeuralConnector.gerund>transporte vers</AC_HaulToNeuralConnector.gerund>
+
+  <!-- EN: Haul resources to neural connector -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <AC_HaulToNeuralConnector.label>transporter des ressources au connecteur neuronal</AC_HaulToNeuralConnector.label>
+
+  <!-- EN: carry to neural connector -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AC_CarryToNeuralConnector.label>porter au connecteur neuronal</AC_CarryToNeuralConnector.label>
+
+  <!-- EN: carry -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_CarryToNeuralConnector.verb>porter</AC_CarryToNeuralConnector.verb>
+
+  <!-- EN: carrying -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <AC_CarryToNeuralConnector.gerund>porte</AC_CarryToNeuralConnector.gerund>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Empty archotech stack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <AC_EmptyArchotechStack.label>pile archotech vide</AC_EmptyArchotechStack.label>
+
+  <!-- EN: A neural implant built by an archotech which can store a human consciousness, commonly referred to as a neural. Once implanted directly into a person's spine in the neck, it will download their consciousness and safely store it. Unlike common neural implants, it is far more robust, will carry psylinks between bodies and, if needed, act on its own to protect whoever's consciousness is stored inside it. Its internal workings are a mystery to all human minds, even those lucky or cursed enough to become its new inhabitant. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_EmptyArchotechStack.description>Un implant neuronal construit par une archotech, qui peut stocker une conscience humaine, couramment appelé pile corticale. Une fois implanté directement dans la colonne vertébrale, au niveau du cou, il télécharge la conscience de la personne et la conserve en sécurité. Contrairement aux implants neuronaux courants, il est bien plus robuste, transporte les liens psychiques d'un corps à l'autre et, au besoin, agit de lui-même pour protéger la conscience qu'il abrite. Son fonctionnement interne est un mystère pour tous les esprits humains, même ceux qui ont la chance, ou la malédiction, d'en devenir le nouvel habitant.</AC_EmptyArchotechStack.description>
+
+  <!-- EN: Archotech stack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <AC_ActiveArchotechStack.label>pile archotech</AC_ActiveArchotechStack.label>
+
+  <!-- EN: An archotech neural implant with a human consciousness stored on it, commonly referred to as a neural. Can be implanted directly into a person's or sleeve’s spine in the neck to bring back the person stored on the stack. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AC_ActiveArchotechStack.description>Un implant neuronal archotech sur lequel est stockée une conscience humaine, couramment appelé pile corticale. Il peut être implanté directement dans la colonne vertébrale d'une personne ou d'une enveloppe, au niveau du cou, pour ramener la personne stockée sur la pile.</AC_ActiveArchotechStack.description>
+
+</LanguageData>

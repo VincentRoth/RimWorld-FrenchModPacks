@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced upgrades -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <MU_AdvancedUpgrades.label>améliorations avancées</MU_AdvancedUpgrades.label>
+
+  <!-- EN: Create advanced upgrades for mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_AdvancedUpgrades.description>Créez des améliorations avancées pour vos mécanoïdes.</MU_AdvancedUpgrades.description>
+
+  <!-- EN: 
+    <li>subject->advanced mech upgrades</li>
+    <li>subject_story->created advanced for mechanoids</li>
+    <li>subject_gerund->crafting advanced upgrades</li>
+   -->
+  <MU_AdvancedUpgrades.generalRules.rulesStrings>
+    <li>subject-&gt;les améliorations mécanoïdes avancées</li>
+    <li>subject_story-&gt;a créé des améliorations avancées pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des améliorations avancées</li>
+  </MU_AdvancedUpgrades.generalRules.rulesStrings>
+
+  <!-- EN: advanced mechanoid chips -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 24) max=26 -->
+  <MU_AdvancedChips.label>puces mécanoïdes avancées</MU_AdvancedChips.label>
+
+  <!-- EN: Create advanced mechanoid chips. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_AdvancedChips.description>Créez des puces mécanoïdes avancées.</MU_AdvancedChips.description>
+
+  <!-- EN: 
+    <li>subject->advanced mech upgrades</li>
+    <li>subject_story->created advanced chips for mechanoids</li>
+    <li>subject_gerund->crafting advanced upgrades</li>
+   -->
+  <MU_AdvancedChips.generalRules.rulesStrings>
+    <li>subject-&gt;les améliorations mécanoïdes avancées</li>
+    <li>subject_story-&gt;a créé des puces avancées pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des améliorations avancées</li>
+  </MU_AdvancedChips.generalRules.rulesStrings>
+
+  <!-- EN: advanced mechanoid modules -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 26) max=26 -->
+  <MU_AdvancedModules.label>modules mécanoïdes avancés</MU_AdvancedModules.label>
+
+  <!-- EN: Create advanced mechanoid modules. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_AdvancedModules.description>Créez des modules mécanoïdes avancés.</MU_AdvancedModules.description>
+
+  <!-- EN: 
+    <li>subject->standard modules</li>
+    <li>subject_story->created advanced modules for mechanoids</li>
+    <li>subject_gerund->crafting standard modules</li>
+   -->
+  <MU_AdvancedModules.generalRules.rulesStrings>
+    <li>subject-&gt;les modules standard</li>
+    <li>subject_story-&gt;a créé des modules avancés pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des modules standard</li>
+  </MU_AdvancedModules.generalRules.rulesStrings>
+
+  <!-- EN: advanced mechanoid armor -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 24) max=26 -->
+  <MU_AdvancedArmor.label>blindage mécanoïde avancé</MU_AdvancedArmor.label>
+
+  <!-- EN: Create advanced mechanoid armor. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_AdvancedArmor.description>Créez un blindage mécanoïde avancé.</MU_AdvancedArmor.description>
+
+  <!-- EN: 
+    <li>subject->advanced mech upgrades</li>
+    <li>subject_story->created advanced armor for mechanoids</li>
+    <li>subject_gerund->crafting advanced upgrades</li>
+   -->
+  <MU_AdvancedArmor.generalRules.rulesStrings>
+    <li>subject-&gt;les améliorations mécanoïdes avancées</li>
+    <li>subject_story-&gt;a créé un blindage avancé pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des améliorations avancées</li>
+  </MU_AdvancedArmor.generalRules.rulesStrings>
+
+  <!-- EN: advanced mechanoid shields -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 26) max=26 -->
+  <MU_AdvancedShields.label>boucliers mécanoïdes avancés</MU_AdvancedShields.label>
+
+  <!-- EN: Create advanced mechanoid shields. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_AdvancedShields.description>Créez des boucliers mécanoïdes avancés.</MU_AdvancedShields.description>
+
+  <!-- EN: 
+    <li>subject->advanced mechanoid shields</li>
+    <li>subject_story->created shields for assault mechanoids</li>
+    <li>subject_gerund->crafting advanced shields</li>
+   -->
+  <MU_AdvancedShields.generalRules.rulesStrings>
+    <li>subject-&gt;les boucliers mécanoïdes avancés</li>
+    <li>subject_story-&gt;a créé des boucliers pour les mécanoïdes d'assaut</li>
+    <li>subject_gerund-&gt;en fabriquant des boucliers avancés</li>
+  </MU_AdvancedShields.generalRules.rulesStrings>
+
+  <!-- EN: shield booster -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <MU_ShieldBooster.label>amplificateur de bouclier</MU_ShieldBooster.label>
+
+  <!-- EN: Create advanced shield boosters that make shield much more durable to damage for a short period of time. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_ShieldBooster.description>Créez des amplificateurs de bouclier avancés, qui rendent les boucliers bien plus résistants aux dégâts pendant une courte période.</MU_ShieldBooster.description>
+
+  <!-- EN: 
+    <li>subject->shield boosters</li>
+    <li>subject_story->created shield boosters for mechanoids</li>
+    <li>subject_gerund->crafting advanced upgrades</li>
+   -->
+  <MU_ShieldBooster.generalRules.rulesStrings>
+    <li>subject-&gt;les amplificateurs de bouclier</li>
+    <li>subject_story-&gt;a créé des amplificateurs de bouclier pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des améliorations avancées</li>
+  </MU_ShieldBooster.generalRules.rulesStrings>
+
+</LanguageData>

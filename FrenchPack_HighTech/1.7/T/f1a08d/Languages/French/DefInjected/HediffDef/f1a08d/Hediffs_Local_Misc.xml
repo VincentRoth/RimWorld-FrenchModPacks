@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: crypto stasis -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_CryptoStasis.label>cryptostase</AC_CryptoStasis.label>
+
+  <!-- EN: crypto stasis -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_CryptoStasis.labelNoun>cryptostase</AC_CryptoStasis.labelNoun>
+
+  <!-- EN: Active effect of the sleeve casket's suspension systems. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_CryptoStasis.description>Effet actif des systèmes de suspension du caisson à enveloppe.</AC_CryptoStasis.description>
+
+  <!-- EN: pain protection -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_PainProtection.label>protection contre la douleur</AC_PainProtection.label>
+
+  <!-- EN: pain protection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_PainProtection.labelNoun>protection contre la douleur</AC_PainProtection.labelNoun>
+
+  <!-- EN: Dampened pain receptors due to usage of chrysalis-class armor. Vastly enhances the wearer's ability to tolerate injury and nullifies pain sensitivity, allowing for greater physical resilience. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_PainProtection.description>Les récepteurs de la douleur sont atténués par le port d'une armure de classe chrysalide. Le porteur supporte bien mieux les blessures et ne ressent plus la douleur, ce qui accroît sa résistance physique.</AC_PainProtection.description>
+
+  <!-- EN: scanning sickness -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_ScanningSickness.label>maladie de la numérisation</AC_ScanningSickness.label>
+
+  <!-- EN: This person was scanned by a neural connector, which has caused light disturbances in the neural stack's connection to their brain, which will take time to resolve themselves. There won't be any long-term damage. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_ScanningSickness.description>Cette personne a été numérisée par un connecteur neuronal, ce qui a légèrement perturbé la connexion entre la pile corticale et son cerveau. Ces troubles mettront du temps à disparaître, mais ne laisseront aucun dommage durable.</AC_ScanningSickness.description>
+
+  <!-- EN: scanning sickness -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_ScanningSickness.labelNoun>maladie de la numérisation</AC_ScanningSickness.labelNoun>
+
+  <!-- EN: brain trauma -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AC_BrainTrauma.label>traumatisme cérébral</AC_BrainTrauma.label>
+
+  <!-- EN: a brain trauma -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AC_BrainTrauma.labelNoun>un traumatisme cérébral</AC_BrainTrauma.labelNoun>
+
+  <!-- EN: A brain injury resulting in loss of communication, forgetfulness, and involuntary motor functions. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_BrainTrauma.description>Une lésion cérébrale qui entraîne une perte de la communication, des oublis et des mouvements involontaires.</AC_BrainTrauma.description>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <AC_Deterioration.labelNounPretty>{0} dans {1}</AC_Deterioration.labelNounPretty>
+
+  <!-- EN: deterioration -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AC_Deterioration.label>détérioration</AC_Deterioration.label>
+
+  <!-- EN: a deterioration -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_Deterioration.labelNoun>une détérioration</AC_Deterioration.labelNoun>
+
+  <!-- EN: A deterioration. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_Deterioration.description>Une détérioration.</AC_Deterioration.description>
+
+  <!-- EN: deteriorated -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <AC_Deterioration.injuryProps.destroyedLabel>détérioré</AC_Deterioration.injuryProps.destroyedLabel>
+
+  <!-- EN: deteriorated -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <AC_Deterioration.injuryProps.destroyedOutLabel>détérioré</AC_Deterioration.injuryProps.destroyedOutLabel>
+
+</LanguageData>

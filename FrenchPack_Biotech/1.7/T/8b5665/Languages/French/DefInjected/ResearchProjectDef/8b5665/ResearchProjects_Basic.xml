@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: basic upgrades -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <MU_BasicUpgrades.label>améliorations basiques</MU_BasicUpgrades.label>
+
+  <!-- EN: Create and install basic upgrades for mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_BasicUpgrades.description>Créez et installez des améliorations basiques pour vos mécanoïdes.</MU_BasicUpgrades.description>
+
+  <!-- EN: 
+    <li>subject->mechanoid upgrades</li>
+    <li>subject_story->created first prototype of mech upgrade</li>
+    <li>subject_gerund->upgrading mechanoids</li>
+   -->
+  <MU_BasicUpgrades.generalRules.rulesStrings>
+    <li>subject-&gt;les améliorations mécanoïdes</li>
+    <li>subject_story-&gt;a créé le premier prototype d'amélioration mécanoïde</li>
+    <li>subject_gerund-&gt;en améliorant des mécanoïdes</li>
+  </MU_BasicUpgrades.generalRules.rulesStrings>
+
+  <!-- EN: basic mechanoid chips -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <MU_BasicChips.label>puces mécanoïdes basiques</MU_BasicChips.label>
+
+  <!-- EN: Create basic mechanoid chips. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_BasicChips.description>Créez des puces mécanoïdes basiques.</MU_BasicChips.description>
+
+  <!-- EN: 
+    <li>subject->basic chips</li>
+    <li>subject_story->programmed chips to upgrade mechanoids</li>
+    <li>subject_gerund->crafting basic chips</li>
+   -->
+  <MU_BasicChips.generalRules.rulesStrings>
+    <li>subject-&gt;les puces basiques</li>
+    <li>subject_story-&gt;a programmé des puces pour améliorer les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des puces basiques</li>
+  </MU_BasicChips.generalRules.rulesStrings>
+
+  <!-- EN: basic mechanoid modules -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <MU_BasicModules.label>modules mécanoïdes basiques</MU_BasicModules.label>
+
+  <!-- EN: Create basic mechanoid modules. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_BasicModules.description>Créez des modules mécanoïdes basiques.</MU_BasicModules.description>
+
+  <!-- EN: 
+    <li>subject->basic modules</li>
+    <li>subject_story->created special modules for mechanoids</li>
+    <li>subject_gerund->crafting basic modules</li>
+   -->
+  <MU_BasicModules.generalRules.rulesStrings>
+    <li>subject-&gt;les modules basiques</li>
+    <li>subject_story-&gt;a créé des modules spéciaux pour les mécanoïdes</li>
+    <li>subject_gerund-&gt;en fabriquant des modules basiques</li>
+  </MU_BasicModules.generalRules.rulesStrings>
+
+  <!-- EN: basic mechanoid armor -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <MU_BasicArmor.label>blindage mécanoïde basique</MU_BasicArmor.label>
+
+  <!-- EN: Create basic mechanoid armor. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_BasicArmor.description>Créez un blindage mécanoïde basique.</MU_BasicArmor.description>
+
+  <!-- EN: 
+    <li>subject->basic mechanoid armor</li>
+    <li>subject_story->created armor for assault mechanoids</li>
+    <li>subject_gerund->crafting basic armor</li>
+   -->
+  <MU_BasicArmor.generalRules.rulesStrings>
+    <li>subject-&gt;le blindage mécanoïde basique</li>
+    <li>subject_story-&gt;a créé un blindage pour les mécanoïdes d'assaut</li>
+    <li>subject_gerund-&gt;en fabriquant des blindages basiques</li>
+  </MU_BasicArmor.generalRules.rulesStrings>
+
+  <!-- EN: basic mechanoid shields -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <MU_BasicShields.label>boucliers mécanoïdes basiques</MU_BasicShields.label>
+
+  <!-- EN: Create basic mechanoid shields. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_BasicShields.description>Créez des boucliers mécanoïdes basiques.</MU_BasicShields.description>
+
+  <!-- EN: 
+    <li>subject->basic mechanoid shields</li>
+    <li>subject_story->created shields for assault mechanoids</li>
+    <li>subject_gerund->crafting basic shields</li>
+   -->
+  <MU_BasicShields.generalRules.rulesStrings>
+    <li>subject-&gt;les boucliers mécanoïdes basiques</li>
+    <li>subject_story-&gt;a créé des boucliers pour les mécanoïdes d'assaut</li>
+    <li>subject_gerund-&gt;en fabriquant des boucliers basiques</li>
+  </MU_BasicShields.generalRules.rulesStrings>
+
+  <!-- EN: built-in burners -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <MU_Burners.label>brûleurs intégrés</MU_Burners.label>
+
+  <!-- EN: Create compact flamethrowers for mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_Burners.description>Créez des lance-flammes compacts pour vos mécanoïdes.</MU_Burners.description>
+
+  <!-- EN: 
+    <li>subject->built-in flame weapons</li>
+    <li>subject_story->moved into the development of microelectronics</li>
+    <li>subject_gerund->crafting flamethrowers</li>
+   -->
+  <MU_Burners.generalRules.rulesStrings>
+    <li>subject-&gt;les armes à flammes intégrées</li>
+    <li>subject_story-&gt;s'est lancé dans le développement de la microélectronique</li>
+    <li>subject_gerund-&gt;en fabriquant des lance-flammes</li>
+  </MU_Burners.generalRules.rulesStrings>
+
+  <!-- EN: mechanoid grenades -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MU_Grenades.label>grenades mécanoïdes</MU_Grenades.label>
+
+  <!-- EN: Create grenades for mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MU_Grenades.description>Créez des grenades pour vos mécanoïdes.</MU_Grenades.description>
+
+  <!-- EN: 
+    <li>subject->grenades for mechanoids</li>
+    <li>subject_story->equipped mechanoids with grenades</li>
+    <li>subject_gerund->creating grenades for mechanoids</li>
+   -->
+  <MU_Grenades.generalRules.rulesStrings>
+    <li>subject-&gt;les grenades pour mécanoïdes</li>
+    <li>subject_story-&gt;a équipé des mécanoïdes de grenades</li>
+    <li>subject_gerund-&gt;en créant des grenades pour mécanoïdes</li>
+  </MU_Grenades.generalRules.rulesStrings>
+
+</LanguageData>

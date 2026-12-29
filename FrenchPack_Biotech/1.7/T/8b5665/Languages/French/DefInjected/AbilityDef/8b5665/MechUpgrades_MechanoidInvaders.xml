@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: system merge -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MU_SystemMerge.label>fusion de systèmes</MU_SystemMerge.label>
+
+  <!-- EN: Connect and merge systems with another mechanoid, boosting its data processing and mobility, while reducing incoming damage by acting as backup for critical subsystems. Should the connection end prematurely by broadcaster's death, the receiver will suffer from severe system disruption. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MU_SystemMerge.description>Se connecte à un autre mécanoïde et fusionne leurs systèmes, ce qui augmente son traitement de données et sa mobilité et réduit les dégâts subis en servant de secours aux sous-systèmes critiques. Si la connexion prend fin prématurément à la mort de l'émetteur, le récepteur subit une grave perturbation de ses systèmes.</MU_SystemMerge.description>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MU_SystemMerge.verbProperties.label>interconnexion système</MU_SystemMerge.verbProperties.label>
+
+</LanguageData>

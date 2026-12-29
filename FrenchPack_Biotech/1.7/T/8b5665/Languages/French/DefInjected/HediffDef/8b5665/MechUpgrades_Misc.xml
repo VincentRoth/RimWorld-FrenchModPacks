@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shield boost -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_ShieldBoost.label>amplification de bouclier</MU_ShieldBoost.label>
+
+  <!-- EN: This mechanoid shield is boosted by overcharge of core casing.\n\nThe boost makes shield much more durable, but also consumes energy and requires components for another use. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MU_ShieldBoost.description>Le bouclier de ce mécanoïde est amplifié par une surcharge du noyau.\n\nL'amplification rend le bouclier bien plus résistant, mais consomme de l'énergie et demande des composants avant d'être réutilisée.</MU_ShieldBoost.description>
+
+  <!-- EN: shield boost -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MU_ShieldBoost.labelNoun>amplification de bouclier</MU_ShieldBoost.labelNoun>
+
+</LanguageData>
