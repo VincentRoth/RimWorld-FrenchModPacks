@@ -19,10 +19,20 @@
     <li IfModActive="fire.hacking">1.7/T/d6a41a</li>
     <!-- sunsetmoderteam.sunsettechnology3 -->
     <li IfModActive="sunsetmoderteam.sunsettechnology3">1.7/T/86d44c</li>
+    <!-- ushanka.biologicalwarfare -->
+    <li IfModActive="ushanka.biologicalwarfare">1.7/T/9cd9d6</li>
+    <!-- ushanka.glittertechexpansion -->
+    <li IfModActive="ushanka.glittertechexpansion">1.7/T/a426c3</li>
     <!-- ushanka.hackingexpansion -->
     <li IfModActive="ushanka.hackingexpansion">1.7/T/d551de</li>
+    <!-- ushanka.luciferiumexpansion -->
+    <li IfModActive="ushanka.luciferiumexpansion">1.7/T/acced2</li>
+    <!-- ushanka.necroaarchovirus -->
+    <li IfModActive="ushanka.necroaarchovirus">1.7/T/5df284</li>
     <!-- ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics + fire.hacking -->
     <li IfModActive="ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,fire.hacking">1.7/T/0274ad</li>
+    <!-- ushanka.luciferiumexpansion sans ferny.betterarchitect -->
+    <li IfModActive="ushanka.luciferiumexpansion" IfModNotActive="ferny.betterarchitect">1.7/T/16fced</li>
     <!-- fire.hacking avec ferny.progressionbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="ferny.progressionbionics">1.7/T/863d4c</li>
     <!-- commun fire.hacking + ushanka.hackingexpansion -->
@@ -31,6 +41,12 @@
     <li IfModActive="fire.hacking" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/91a9b9</li>
     <!-- commun fire.hacking + ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/c76163</li>
+    <!-- ushanka.glittertechexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="ushanka.glittertechexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/c814d4</li>
+    <!-- ushanka.glittertechexpansion avec cruesoe.progressionlessbionics -->
+    <li IfModActive="ushanka.glittertechexpansion" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/d17575</li>
+    <!-- ushanka.glittertechexpansion avec ferny.progressionbionics -->
+    <li IfModActive="ushanka.glittertechexpansion" IfModActiveAll="ferny.progressionbionics">1.7/T/dba42c</li>
     <!-- fire.hacking avec cruesoe.progressionlessbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/fd3bb4</li>
   </v1.7>

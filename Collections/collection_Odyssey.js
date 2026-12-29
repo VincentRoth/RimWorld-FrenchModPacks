@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Odyssey » (FrenchPack_Odyssey) : 56 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Odyssey » (FrenchPack_Odyssey) : 57 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -38,6 +38,7 @@
   ["3523146525", "Mechanitor Orbital Platform"],
   ["3714981583", "More Gravship Workbenches"],
   ["3530182181", "Odysseus Vacsuit Set"],
+  ["3844977589", "Odyssey Additions"],
   ["3525851843", "Odyssey Transport Shuttle"],
   ["3528001139", "Orca Shuttle"],
   ["3551163285", "Post-Odyssey Gravcore and Mechanoids"],

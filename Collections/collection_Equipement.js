@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 32 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 38 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -10,13 +10,16 @@
   ["3552813398", "Cat\u0027s Boots and Gloves"],
   ["2296697286", "Dubs Apparel Tweaks"],
   ["3038525914", "Dynamic Weapon Cooldown"],
+  ["3538728067", "Impact Weaponry - Reloaded"],
   ["3203280763", "Jewelry"],
   ["735241897", "MendAndRecycle"],
   ["2863308112", "More Persona Traits"],
   ["3586669021", "More Reasonable Mortars"],
   ["3759609767", "Non-Lethal Traps"],
+  ["3222694245", "Phase Weaponry"],
   ["3402467889", "Prisoner Jumpsuits"],
   ["3430584657", "Proper Polearms"],
+  ["3077879089", "Pulse Weaponry"],
   ["3283748512", "Reloadable Rockets (Continued)"],
   ["2799808270", "River\u0027s Tribal Mittens"],
   ["2797271174", "River\u0027s Tribal Shoes"],
@@ -25,6 +28,7 @@
   ["2652962609", "Simple Sidearms - Switch Weapon"],
   ["1522429439", "Slave Outfits [1.7]"],
   ["2636621800", "Smart Turret Covering"],
+  ["3247891820", "Spacer Arsenal"],
   ["3589495626", "Spacer Pack - Repackaged"],
   ["3269174665", "Spacer Shields"],
   ["3040600773", "Stylized Slave Collars and Headgears"],
@@ -32,7 +36,9 @@
   ["2972704114", "Thrumbo Plushie"],
   ["3522976063", "Tinkering Bench and Biohacking Station"],
   ["2890481507", "T\u0027s Conversion Staff"],
+  ["3273371966", "Vanilla Arsenal"],
   ["3246196440", "Vanilla Prestige Specialist Armours Reworked"],
+  ["3551721422", "Volt Weaponry"],
   ["3525168205", "Wall Mounted Turrets Version 2"],
   ["3523918992", "Wasp Trap/Pack + Sentry Trap/Pack"]
   ];

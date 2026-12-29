@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Equipement</packageId>
   <name>Traductions françaises - Armes et équipement</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods d'armes, d'armures, de vêtements et d'équipement. Principaux mods : More Persona Traits, Simple sidearms, Wall Mounted Turrets Version 2, Jewelry, Spacer Pack - Repackaged…
+  <description>Traductions françaises de mods d'armes, d'armures, de vêtements et d'équipement. Principaux mods : More Persona Traits, Simple sidearms, Wall Mounted Turrets Version 2, Spacer Arsenal, Jewelry…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -14,13 +14,16 @@ Mods couverts :
 * Cat's Boots and Gloves
 * Dubs Apparel Tweaks
 * Dynamic Weapon Cooldown
+* Impact Weaponry - Reloaded
 * Jewelry
 * MendAndRecycle
 * More Persona Traits
 * More Reasonable Mortars
 * Non-Lethal Traps
+* Phase Weaponry
 * Prisoner Jumpsuits
 * Proper Polearms
+* Pulse Weaponry
 * Reloadable Rockets (Continued)
 * River's Tribal Mittens
 * River's Tribal Shoes
@@ -29,6 +32,7 @@ Mods couverts :
 * Simple Sidearms - Switch Weapon
 * Slave Outfits [1.7]
 * Smart Turret Covering
+* Spacer Arsenal
 * Spacer Pack - Repackaged
 * Spacer Shields
 * Stylized Slave Collars and Headgears
@@ -36,7 +40,9 @@ Mods couverts :
 * Thrumbo Plushie
 * Tinkering Bench and Biohacking Station
 * T's Conversion Staff
+* Vanilla Arsenal
 * Vanilla Prestige Specialist Armours Reworked
+* Volt Weaponry
 * Wall Mounted Turrets Version 2
 * Wasp Trap/Pack + Sentry Trap/Pack</description>
   <supportedVersions>
@@ -49,13 +55,16 @@ Mods couverts :
     <li>catlover366.bootsandgloves</li>
     <li>dubwise.dubsappareltweaks</li>
     <li>pixelbirb.dwc</li>
+    <li>detvisor.impactweaponryreloaded</li>
     <li>kikohi.jewelry</li>
     <li>notfood.mendandrecycle</li>
     <li>arquebus.morepersonatraits</li>
     <li>cn.morereasonablemortars</li>
     <li>siggi.nonlethaltraps</li>
+    <li>det.phaseweaponry</li>
     <li>ocarina.prisonerjumpsuits</li>
     <li>lovelydoveymating.withmysuccubuswife.uuuuu</li>
+    <li>detvisor.pulseweaponry</li>
     <li>zal.rocketreloading</li>
     <li>river.tribal.mittens</li>
     <li>river.tribal.shoes</li>
@@ -64,6 +73,7 @@ Mods couverts :
     <li>syrus.simplesidearmsswitchweapon</li>
     <li>usgiyi.slaveoutfits</li>
     <li>denev.smartturretcovering</li>
+    <li>det.spacerarsenal</li>
     <li>notdvd.spacerpack2</li>
     <li>lts.ps</li>
     <li>gerrymon.stylizedslavecollar</li>
@@ -71,11 +81,14 @@ Mods couverts :
     <li>arquebus.thrumboplushie</li>
     <li>propickelz.tinkerbench</li>
     <li>trickity.conversion.staff</li>
+    <li>det.vanillaarsenal</li>
     <li>prestigespecialistarmours.final</li>
+    <li>det.voltweaponry</li>
     <li>honeybadger.wallmountedturretsversiontwo</li>
     <li>craftableodysseytraps.sentinel</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
+    <li>det.weaponry.fr</li>
     <li>joedox.dismarzero.vgp.vgpgardenresources.fr</li>
     <li>joedox.kikohi.jewelry.fr</li>
     <li>joedox.lts.ps.fr</li>

@@ -1030,8 +1030,24 @@
                          "name":  "Sunset Technology 3"
                      },
                      {
+                         "packageId":  "ushanka.biologicalwarfare",
+                         "name":  "Ushankas Biological Warfare"
+                     },
+                     {
+                         "packageId":  "ushanka.glittertechexpansion",
+                         "name":  "Ushankas Glittertech Expansion"
+                     },
+                     {
                          "packageId":  "ushanka.hackingexpansion",
                          "name":  "Ushankas Hacking Expansion"
+                     },
+                     {
+                         "packageId":  "ushanka.luciferiumexpansion",
+                         "name":  "Ushankas Luciferium Expansion"
+                     },
+                     {
+                         "packageId":  "ushanka.necroaarchovirus",
+                         "name":  "Ushankas Necroa Archovirus"
                      }
                  ]
     },
@@ -1718,6 +1734,10 @@
                          "name":  "Odysseus Vacsuit Set"
                      },
                      {
+                         "packageId":  "det.odysseyadditions",
+                         "name":  "Odyssey Additions"
+                     },
+                     {
                          "packageId":  "toshtaru.odyssey.transport.shuttle",
                          "name":  "Odyssey Transport Shuttle"
                      },
@@ -2398,6 +2418,10 @@
                          "name":  "Death Rattle Continued [1.2+]"
                      },
                      {
+                         "packageId":  "det.battlemeds",
+                         "name":  "Det\u0027s Battle Meds"
+                     },
+                     {
                          "packageId":  "v1024.ebframework",
                          "name":  "Elite Bionics Framework"
                      },
@@ -2538,6 +2562,10 @@
                          "name":  "Dynamic Weapon Cooldown"
                      },
                      {
+                         "packageId":  "detvisor.impactweaponryreloaded",
+                         "name":  "Impact Weaponry - Reloaded"
+                     },
+                     {
                          "packageId":  "kikohi.jewelry",
                          "name":  "Jewelry"
                      },
@@ -2558,12 +2586,20 @@
                          "name":  "Non-Lethal Traps"
                      },
                      {
+                         "packageId":  "det.phaseweaponry",
+                         "name":  "Phase Weaponry"
+                     },
+                     {
                          "packageId":  "ocarina.prisonerjumpsuits",
                          "name":  "Prisoner Jumpsuits"
                      },
                      {
                          "packageId":  "lovelydoveymating.withmysuccubuswife.uuuuu",
                          "name":  "Proper Polearms"
+                     },
+                     {
+                         "packageId":  "detvisor.pulseweaponry",
+                         "name":  "Pulse Weaponry"
                      },
                      {
                          "packageId":  "zal.rocketreloading",
@@ -2598,6 +2634,10 @@
                          "name":  "Smart Turret Covering"
                      },
                      {
+                         "packageId":  "det.spacerarsenal",
+                         "name":  "Spacer Arsenal"
+                     },
+                     {
                          "packageId":  "notdvd.spacerpack2",
                          "name":  "Spacer Pack - Repackaged"
                      },
@@ -2626,8 +2666,16 @@
                          "name":  "T\u0027s Conversion Staff"
                      },
                      {
+                         "packageId":  "det.vanillaarsenal",
+                         "name":  "Vanilla Arsenal"
+                     },
+                     {
                          "packageId":  "prestigespecialistarmours.final",
                          "name":  "Vanilla Prestige Specialist Armours Reworked"
+                     },
+                     {
+                         "packageId":  "det.voltweaponry",
+                         "name":  "Volt Weaponry"
                      },
                      {
                          "packageId":  "honeybadger.wallmountedturretsversiontwo",
@@ -2992,6 +3040,10 @@
                      {
                          "packageId":  "llunak.improvedautoslaughter",
                          "name":  "Improved Auto Slaughter"
+                     },
+                     {
+                         "packageId":  "natsuki.manipulatorbeam",
+                         "name":  "Manipulator Beam Emitter"
                      },
                      {
                          "packageId":  "tleno.marketablecraftsmanship",

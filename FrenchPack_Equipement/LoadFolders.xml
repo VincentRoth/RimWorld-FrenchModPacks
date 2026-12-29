@@ -13,6 +13,8 @@
     <li IfModActive="dubwise.dubsappareltweaks">1.7/T/374821</li>
     <!-- pixelbirb.dwc -->
     <li IfModActive="pixelbirb.dwc">1.7/T/7c94c2</li>
+    <!-- detvisor.impactweaponryreloaded -->
+    <li IfModActive="detvisor.impactweaponryreloaded">1.7/T/06f149</li>
     <!-- kikohi.jewelry -->
     <li IfModActive="kikohi.jewelry">1.7/T/fbdd4b</li>
     <!-- notfood.mendandrecycle -->
@@ -23,10 +25,14 @@
     <li IfModActive="cn.morereasonablemortars">1.7/T/6e5fef</li>
     <!-- siggi.nonlethaltraps -->
     <li IfModActive="siggi.nonlethaltraps">1.7/T/f4e1a8</li>
+    <!-- det.phaseweaponry -->
+    <li IfModActive="det.phaseweaponry">1.7/T/903dc9</li>
     <!-- ocarina.prisonerjumpsuits -->
     <li IfModActive="ocarina.prisonerjumpsuits">1.7/T/bdbbfd</li>
     <!-- lovelydoveymating.withmysuccubuswife.uuuuu -->
     <li IfModActive="lovelydoveymating.withmysuccubuswife.uuuuu">1.7/T/3855b3</li>
+    <!-- detvisor.pulseweaponry -->
+    <li IfModActive="detvisor.pulseweaponry">1.7/T/8e35e8</li>
     <!-- zal.rocketreloading -->
     <li IfModActive="zal.rocketreloading">1.7/T/9a30bc</li>
     <!-- river.tribal.shoes -->
@@ -41,6 +47,8 @@
     <li IfModActive="usgiyi.slaveoutfits">1.7/T/46c401</li>
     <!-- denev.smartturretcovering -->
     <li IfModActive="denev.smartturretcovering">1.7/T/20f654</li>
+    <!-- det.spacerarsenal -->
+    <li IfModActive="det.spacerarsenal">1.7/T/fef0c6</li>
     <!-- notdvd.spacerpack2 -->
     <li IfModActive="notdvd.spacerpack2">1.7/T/f383c7</li>
     <!-- lts.ps -->
@@ -55,16 +63,26 @@
     <li IfModActive="propickelz.tinkerbench">1.7/T/89b9a4</li>
     <!-- trickity.conversion.staff -->
     <li IfModActive="trickity.conversion.staff">1.7/T/c1efa4</li>
+    <!-- det.vanillaarsenal -->
+    <li IfModActive="det.vanillaarsenal">1.7/T/8bb94b</li>
     <!-- prestigespecialistarmours.final -->
     <li IfModActive="prestigespecialistarmours.final">1.7/T/70b7c4</li>
+    <!-- det.voltweaponry -->
+    <li IfModActive="det.voltweaponry">1.7/T/d57127</li>
     <!-- honeybadger.wallmountedturretsversiontwo -->
     <li IfModActive="honeybadger.wallmountedturretsversiontwo">1.7/T/2d49af</li>
     <!-- craftableodysseytraps.sentinel -->
     <li IfModActive="craftableodysseytraps.sentinel">1.7/T/ea3a69</li>
+    <!-- detvisor.pulseweaponry avec cruesoe.progressionlessarsenal -->
+    <li IfModActive="detvisor.pulseweaponry" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/16925f</li>
     <!-- river.tribal.mittens avec ferny.progressionattire -->
     <li IfModActive="river.tribal.mittens" IfModActiveAll="ferny.progressionattire">1.7/T/1e60d9</li>
     <!-- commun zal.heavyweaponsreloading + zal.rocketreloading -->
     <li IfModActive="zal.heavyweaponsreloading,zal.rocketreloading">1.7/T/1fa2ce</li>
+    <!-- det.phaseweaponry avec ferny.progressionarsenal -->
+    <li IfModActive="det.phaseweaponry" IfModActiveAll="ferny.progressionarsenal">1.7/T/26fe2b</li>
+    <!-- detvisor.impactweaponryreloaded avec cruesoe.progressionlessarsenal -->
+    <li IfModActive="detvisor.impactweaponryreloaded" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/33605b</li>
     <!-- commun oskarpotocki.vanillafactionsexpanded.core + zal.heavyweaponsreloading + zal.rocketreloading -->
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,zal.heavyweaponsreloading,zal.rocketreloading">1.7/T/347f45</li>
     <!-- vanillaexpanded.vwe avec lovelydoveymating.withmysuccubuswife.uuuuu -->
@@ -75,8 +93,18 @@
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/54cbff</li>
     <!-- river.tribal.mittens sans cruesoe.progressionlessattire + ferny.progressionattire -->
     <li IfModActive="river.tribal.mittens" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/56491e</li>
+    <!-- det.phaseweaponry sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="det.phaseweaponry" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">1.7/T/7ca3ea</li>
+    <!-- detvisor.impactweaponryreloaded sans cruesoe.progressionlessarsenal -->
+    <li IfModActive="detvisor.impactweaponryreloaded" IfModNotActive="cruesoe.progressionlessarsenal">1.7/T/889d05</li>
+    <!-- detvisor.pulseweaponry sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="detvisor.pulseweaponry" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">1.7/T/8edf91</li>
+    <!-- det.phaseweaponry avec cruesoe.progressionlessarsenal -->
+    <li IfModActive="det.phaseweaponry" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/befe2d</li>
     <!-- trickity.conversion.staff avec lyn.magicalconversionstaff -->
     <li IfModActive="trickity.conversion.staff" IfModActiveAll="lyn.magicalconversionstaff">1.7/T/c31837</li>
+    <!-- detvisor.pulseweaponry avec ferny.progressionarsenal -->
+    <li IfModActive="detvisor.pulseweaponry" IfModActiveAll="ferny.progressionarsenal">1.7/T/cb6a1a</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped">1.7/T/d72eae</li>
     <!-- vanillaexpanded.vwe avec zal.rocketreloading -->

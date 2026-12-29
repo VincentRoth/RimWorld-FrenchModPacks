@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Haute technologie » (FrenchPack_HighTech) : 11 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Haute technologie » (FrenchPack_HighTech) : 15 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -13,7 +13,11 @@
   ["3466051591", "Fray of the Fog"],
   ["3726804813", "Hacking Expansion: Research Overhaul"],
   ["3601719516", "Sunset Technology 3"],
-  ["3573344880", "Ushankas Hacking Expansion"]
+  ["3221550806", "Ushankas Biological Warfare"],
+  ["3522676478", "Ushankas Glittertech Expansion"],
+  ["3573344880", "Ushankas Hacking Expansion"],
+  ["3227008885", "Ushankas Luciferium Expansion"],
+  ["3531035748", "Ushankas Necroa Archovirus"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {
     console.error('Ouvrir la page « Modifier la collection » (managecollection) en tant que proprietaire.');

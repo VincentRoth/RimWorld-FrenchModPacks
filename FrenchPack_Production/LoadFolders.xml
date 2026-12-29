@@ -25,6 +25,8 @@
     <li IfModActive="gatc.hemosteel">1.7/T/c6a8f7</li>
     <!-- llunak.improvedautoslaughter -->
     <li IfModActive="llunak.improvedautoslaughter">1.7/T/602339</li>
+    <!-- natsuki.manipulatorbeam -->
+    <li IfModActive="natsuki.manipulatorbeam">1.7/T/8161ed</li>
     <!-- tleno.marketablecraftsmanship -->
     <li IfModActive="tleno.marketablecraftsmanship">1.7/T/f3b4ad</li>
     <!-- uuugggg.miningpriority -->
@@ -55,12 +57,18 @@
     <li IfModActive="talias.furnace">1.7/T/783049</li>
     <!-- puremj.mjrimmods.vanillafixhaulafterslaughter -->
     <li IfModActive="puremj.mjrimmods.vanillafixhaulafterslaughter">1.7/T/9c18ea</li>
+    <!-- natsuki.manipulatorbeam avec cruesoe.progressionlessproduction -->
+    <li IfModActive="natsuki.manipulatorbeam" IfModActiveAll="cruesoe.progressionlessproduction">1.7/T/04f45e</li>
     <!-- dubwise.dubsbadhygiene avec wyr3d.worthlessjunkadjusted -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="wyr3d.worthlessjunkadjusted" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/2defa3</li>
     <!-- oskarpotocki.vfe.classical avec talias.furnace -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="talias.furnace" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/9b9243</li>
     <!-- vr.fantasy.biotech avec wyr3d.worthlessjunkadjusted -->
     <li IfModActive="vr.fantasy.biotech" IfModActiveAll="wyr3d.worthlessjunkadjusted" IfModNotActive="dibolic.FrenchModsPack.Medieval">1.7/T/9c4822</li>
+    <!-- natsuki.manipulatorbeam avec ferny.progressionproduction -->
+    <li IfModActive="natsuki.manipulatorbeam" IfModActiveAll="ferny.progressionproduction">1.7/T/9cd5b9</li>
+    <!-- natsuki.manipulatorbeam sans cruesoe.progressionlessproduction + ferny.progressionproduction -->
+    <li IfModActive="natsuki.manipulatorbeam" IfModNotActive="cruesoe.progressionlessproduction,ferny.progressionproduction">1.7/T/cd689c</li>
     <!-- commun chrisb.craftablegravcoremechhips + chrisb.recipesoftherim -->
     <li IfModActive="chrisb.craftablegravcoremechhips,chrisb.recipesoftherim" IfModNotActive="dibolic.FrenchModsPack.Odyssey">1.7/T/db6ab1</li>
     <!-- commun puremj.mjrimmods.smartmeditation + puremj.mjrimmods.vanillafixhaulafterslaughter -->

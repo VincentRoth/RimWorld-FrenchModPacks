@@ -59,6 +59,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Medical Expansion - Vaccines : recettes « fabriquer 5 … » et « par lots », « fiole » (Médecine 29/11, termes 08/12).
 - [ ] Epochs : tour de potier, âtre à suif, zone de golémancie (libellés des tâches et des recettes) ; Megafauna Bestiary : recettes à noms composés longs (« brasser une potion de foie de sanglier infernal ») (lot A, 27/12).
 - [ ] Stoneborn - Cuisine : recettes du four nain, de la marmite et du gril (« cuire de la farine en pains de roche »), description « Transforme… » (lot B1, 28/12).
+- [ ] Fabricateur avancé (Glittertech) : recettes « façonner … », cycles et énergie stockée requise ; Biological Warfare : réplicateur de virus, analyseur d'antigènes (lot B2, 29/12).
 
 ## 5. Onglet Santé et opérations
 
@@ -69,6 +70,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] More Useful Injection : noms « potentiel : … » en minuscules (Médecine, 29/11).
 - [ ] Spacer Pack 2 : blessure « arrachement » (skipwound, raccourci) (Équipement, 28/11).
 - [ ] Epochs - Golems : opérations sur un golem (« insérer un booster d'attaque », « désactiver et démonter ») (lot A, 27/12).
+- [ ] Glittertech, Battle Meds, Biological Warfare : opérations « installer une peau en or », commandes « S'injecter un vaccin (grippe) », « S'administrer une injection d'adrénaline » (lot B2, 29/12).
 
 ## 6. Fiches d'information (objets, créatures, armes, véhicules)
 
@@ -121,6 +123,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Animal Tab : filtres et colonne « dresseur » (Biomes, 27/11).
 - [ ] Emplois du temps (Preset Work Schedules, Sleek Work Schedule Tab) : heures « {0}:00 » ; l'espace insécable devant « :00 » a été retirée à la main, à refaire si la typographie est relancée (Interface, 28/11).
 - [ ] LFS UI Rethemed (23 mods, 24/12/2026) : sur chaque onglet du thème, regarder les en-têtes de colonnes, étiquettes et boutons (textes longs coupés ?) : Travail (attribution automatique, modèles, priorités horaires, pinceau), Animaux, Faune, Assignations (silhouette, teintures), Planning ; petites étiquettes d'état accordées au nom qu'elles qualifient (« Prête », « Verrouillée », « Détenue ») ; barre principale (date, réglages) ; fenêtre des sauvegardes ; paramètres de Core.
+- [ ] Onglets de recherche « technologie avancée », « luciferium » et « guerre biologique » (lot B2, 29/12).
 
 ## 9. Idéologie et rituels
 
@@ -175,6 +178,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Giddy-Up : zones (glossaire, 07/12).
 - [ ] Better Autocasting : mots-clés de noms de stockage (« enchant », « mend », « thrall », « construct ») gardés en anglais, le code les cherche tels quels (Psycasts, 28/11).
 - [ ] RimSaves (fenêtre de sauvegarde : tri, aperçu, « Supprimer la sélection »), No Job Authors, Use Bedrolls, Raids For Me, Best Mix, Tending Takes Time : réglages traduits ; « {0} sélectionnées {1} » de RimSaves, sens de {1} non vérifié (inclus le 09/12).
+- [ ] Manipulator Beam Emitter : réglages (libellés longs « Charger capsules de transport et navettes ») (lot B2, 29/12).
 
 ## 13. Sans écran précis (à voir quand ça se présente)
 

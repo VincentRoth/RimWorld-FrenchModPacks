@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Production</packageId>
   <name>Traductions françaises - Production et travail</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de production, de fabrication et de travail. Principaux mods : More Useful Materials, Recipes of the Rim, Axen's Power Priority, More Useful Materials VFEFactory Patch, [WYD] Worthless Junk (Adjusted)…
+  <description>Traductions françaises de mods de production, de fabrication et de travail. Principaux mods : More Useful Materials, Recipes of the Rim, Manipulator Beam Emitter, Axen's Power Priority, More Useful Materials VFEFactory Patch…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -20,6 +20,7 @@ Mods couverts :
 * De-generalize Work
 * Hemomaterials
 * Improved Auto Slaughter
+* Manipulator Beam Emitter
 * Marketable Craftsmanship
 * Mining Priority (Continued)
 * More Useful Materials
@@ -51,6 +52,7 @@ Mods couverts :
     <li>alias.degeneralizework</li>
     <li>gatc.hemosteel</li>
     <li>llunak.improvedautoslaughter</li>
+    <li>natsuki.manipulatorbeam</li>
     <li>tleno.marketablecraftsmanship</li>
     <li>uuugggg.miningpriority</li>
     <li>cn.moreusefulmaterials</li>

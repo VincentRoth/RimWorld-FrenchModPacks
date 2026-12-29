@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.HighTech</packageId>
   <name>Traductions françaises - Haute technologie</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de grands mods de haute technologie : CeleTech Arsenal MKIII et ses extensions, Sunset Technology, Fray of the Fog, Ushankas Hacking Expansion. Principaux mods : CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, Fray of the Fog, Sunset Technology 3, Ushankas Hacking Expansion…
+  <description>Traductions françaises de grands mods de haute technologie : CeleTech Arsenal MKIII et ses extensions, Sunset Technology, Fray of the Fog, Ushankas Hacking Expansion. Principaux mods : CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, Fray of the Fog, Sunset Technology 3, Ushankas Glittertech Expansion…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -17,7 +17,11 @@ Mods couverts :
 * Fray of the Fog
 * Hacking Expansion: Research Overhaul
 * Sunset Technology 3
-* Ushankas Hacking Expansion</description>
+* Ushankas Biological Warfare
+* Ushankas Glittertech Expansion
+* Ushankas Hacking Expansion
+* Ushankas Luciferium Expansion
+* Ushankas Necroa Archovirus</description>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -31,7 +35,11 @@ Mods couverts :
     <li>notdvd.fraymod</li>
     <li>fire.hacking</li>
     <li>sunsetmoderteam.sunsettechnology3</li>
+    <li>ushanka.biologicalwarfare</li>
+    <li>ushanka.glittertechexpansion</li>
     <li>ushanka.hackingexpansion</li>
+    <li>ushanka.luciferiumexpansion</li>
+    <li>ushanka.necroaarchovirus</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
     <li>joedox.adaptive.storage.framework.fr</li>

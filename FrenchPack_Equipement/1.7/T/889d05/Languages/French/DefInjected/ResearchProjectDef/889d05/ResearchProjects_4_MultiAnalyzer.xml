@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: impact-tip munitions -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <DV_ImpactShot.label>munitions à pointe d'impact</DV_ImpactShot.label>
+  <!-- EN: Build heavy weapons that utilize impact-tip cartridges, which  explode on collision. Note that these also require advanced components. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DV_ImpactShot.description>Vous permet de fabriquer des armes lourdes à cartouches à pointe d'impact, qui explosent au contact. Elles nécessitent aussi des composants avancés.</DV_ImpactShot.description></LanguageData>

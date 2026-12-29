@@ -1,3 +1,7 @@
+# Alpha
+Mise à jour de textes pour :
+- Alpha Bees
+
 # Anomaly
 Mise à jour de textes pour :
 - Better Distress Call
@@ -5,8 +9,15 @@ Mise à jour de textes pour :
 # Aoba
 Ajout de :
 - Ascension Megacorp - Craftable Equipments
+
 Mise à jour de textes pour :
+- Ancient urban ruins
 - Cinders of the Embergarden
+
+# Biomes
+Mise à jour de textes pour :
+- Biomes! Bees
+- Biomes! Caverns
 
 # Biotech
 Ajout de :
@@ -25,14 +36,33 @@ Mise à jour de textes pour :
 Mise à jour de textes pour :
 - Walls are solid
 
+# Equipement
+Ajout de :
+- Impact Weaponry - Reloaded
+- Phase Weaponry
+- Pulse Weaponry
+- Spacer Arsenal
+- Vanilla Arsenal
+- Volt Weaponry
+
 # Interface
 Mise à jour de textes pour :
-- [LFS] UI Rethemed - Core
-- [LFS] UI Rethemed - Info Card
 - [LFS] UI Rethemed - Colonist Card
+- [LFS] UI Rethemed - Core
+- [LFS] UI Rethemed - Factions
+- [LFS] UI Rethemed - Info Card
 - Some more jobs
 
+# haute technologie
+Ajout de :
+- Ushankas Biological Warfare
+- Ushankas Glittertech Expansion
+- Ushankas Luciferium Expansion
+- Ushankas Necroa Archovirus
+
 # Médecine
+Ajout de :
+- Det's Battle Meds
 Mise à jour de textes pour :
 - Medical Expansion - Vaccines
 
@@ -45,8 +75,18 @@ Ajout de :
 - Stoneborn - Yulespite
 
 Mise à jour de textes pour :
+- Epochs - Golems
 - Medieval Overhaul
+- Medieval Overhaul: House Ignivar
 - Medieval Overhaul: House Roxmont, en rapport à ProgressionLESS: Attire
+- Medieval Overhaul: House Zahir
+
+# Odyssey
+Ajout de :
+- Odyssey Additions
+
+Mise à jour de textes pour :
+- Biotech for Gravship
 
 # Other
 Ajout de :
@@ -55,18 +95,43 @@ Ajout de :
 Mise à jour de textes pour :
 - [FSF] FrozenSnowFox Tweaks
 
+# Production
+Ajout de :
+- Manipulator Beam Emitter
+
+Mise à jour de textes pour :
+- Talias Brewery
+
 # Progression
 Mise à jour de textes pour :
+- Generally More Research
+- Loading Screen Repository
+- Progression: Arsenal
+- Progression: Attire
+- Progression: Bionics
+- Progression: Drugs
+- Progression: Gravship
+- Progression: Kitchen
+- Progression: Production
+- Progression: Storage
+- Progression: Warrants
 - ProgressionLESS: Arsenal
 - ProgressionLESS: Attire
+- ProgressionLESS: Bionics
+- ProgressionLESS: Drugs
+- ProgressionLESS: Production
+- ProgressionLESS: Storage
 
 # Psycasts
 Mise à jour de textes pour :
+- Better autocasting for Vanilla Psycasts Expanded
 - Psychic Sensitivity Affects More (VPE)
+- VPE - Biohazard | Biosoother
 
 # VE
 Mise à jour de textes pour :
 - Vanilla Expanded Framework
+- Vanilla Factions Expanded - Medieval 2
 - Vanilla Ranching Expanded
 
 # Véhicules

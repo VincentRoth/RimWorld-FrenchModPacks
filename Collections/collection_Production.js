@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 28 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 29 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -16,6 +16,7 @@
   ["2011655761", "De-generalize Work"],
   ["3620637509", "Hemomaterials"],
   ["3378091537", "Improved Auto Slaughter"],
+  ["3683998684", "Manipulator Beam Emitter"],
   ["3713340324", "Marketable Craftsmanship"],
   ["3610712721", "Mining Priority (Continued)"],
   ["3734307960", "More Useful Materials"],

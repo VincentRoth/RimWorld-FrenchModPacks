@@ -24,7 +24,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/ThingDef[defName="talias_FermentingBarrel"]//optionalNames/li[normalize-space(.)="Mead Fermenting Barrel"]</xpath>
-    <value><li>fût de fermentation d'hydromel</li></value>
+    <value><li>baril de fermentation d'hydromel</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
@@ -44,7 +44,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/ThingDef[defName="talias_FermentingBarrel"]//optionalNames/li[normalize-space(.)="Gorewine Barrel"]</xpath>
-    <value><li>fût de vin de sang</li></value>
+    <value><li>baril de vin de sang</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>

@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 37 objets attendus, dont le pack de la famille, generes le 2026-12-28.
+// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 38 objets attendus, dont le pack de la famille, generes le 2026-12-29.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -13,6 +13,7 @@
   ["2937201140", "Choose Your Medicine"],
   ["3587732096", "Crypto Bionics [Forked]"],
   ["2896207870", "Death Rattle Continued [1.2+]"],
+  ["2900636604", "Det\u0027s Battle Meds"],
   ["1665403571", "Elite Bionics Framework"],
   ["2008970276", "EPOE-Forked: Royalty DLC expansion"],
   ["1949064302", "Expanded Prosthetics and Organ Engineering - Forked"],
