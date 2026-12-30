@@ -439,3 +439,7 @@ Rien à y vérifier à l'écran : travail déjà suivi au §4 de `Dette.md`, not
 - Progression : survol des recherches et des menus de ferny, rien de particulier (27/11).
 - Visible Cybernetics et Integrated Implants : « An installed crafter appendage… » / « An installed extra Hellclaw Arm… » répétés par l'anglais dans des descriptions d'autres objets, traduit fidèlement (Médecine, 29/11) ; messages de mise à niveau modulaire (trois formulations dans trois mods).
 - Marketable Craftsmanship : titres d'affiches encore en anglais, à traduire (`Dette.md` §4, décision du 06/12).
+
+### Termes officiels alignés (30/12/2026)
+
+« corporatiste » → « corporatif » (Alpha Prefabs, VIE - Memes and Structures) ou « des mégacorporations » (VFE - Pirates) ; « vitesse de travail globale » → « vitesse générale de travail » (A RimWorld of Magic: Aetheric) ; « balise commerciale » → « balise de commerce » (Fantasy Biotech). « Accumulation de toxines » gardé dans EPOE Forked: Royalty : l'anglais parle des toxines du cerveau pendant le sommeil, pas de l'affection *toxic buildup*. Dernier point de la liste du 27/12/2026.

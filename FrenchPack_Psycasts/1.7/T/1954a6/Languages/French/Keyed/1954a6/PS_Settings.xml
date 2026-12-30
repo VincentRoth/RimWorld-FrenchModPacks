@@ -76,6 +76,9 @@
   <!-- Contexte: Infobulle -->
   <PS_SetPsyLevelsPerSkillTip>Empêche de mettre tous les points dans un seul pouvoir trop tôt. À 3, un psylanceur de niveau 30 peut monter un seul pouvoir au niveau 10.</PS_SetPsyLevelsPerSkillTip>
 
+  <!-- EN: Psylink Level Matters is active. Its settings determine the level required to learn a psycast. This slider controls how high you can raise a learned ability. -->
+  <PS_SetPsyLevelsPerSkillPLM>Psylink Level Matters est actif. Ses réglages déterminent le niveau requis pour apprendre un pouvoir psychique. Ce curseur limite le niveau auquel vous pouvez monter un pouvoir déjà appris.</PS_SetPsyLevelsPerSkillPLM>
+
   <!-- EN: Psycaster stats go up on their own -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~47 car. (EN: 34) max=47 -->

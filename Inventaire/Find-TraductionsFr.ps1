@@ -139,7 +139,9 @@ if (-not $NoWeb) {
 }
 
 # ---------- 3. détails actuels et classement ----------
-$all = @($cand.Keys) + @($webIds | Where-Object { -not $cand.Contains($_) })
+# Nos propres publications (familles du pack, mods Dibolic) ne sont pas des traductions tierces (30/12/2026).
+$own = @{}; foreach ($r0 in (Split-Path $here -Parent), (Split-Path (Split-Path $here -Parent) -Parent)) { Get-ChildItem $r0 -Directory | ForEach-Object { $pf = Join-Path $_.FullName 'About\PublishedFileId.txt'; if (Test-Path -LiteralPath $pf) { $own[([IO.File]::ReadAllText($pf)).Trim()] = 1 } } }
+$all = @(@($cand.Keys) + @($webIds | Where-Object { -not $cand.Contains($_) }) | Where-Object { -not $own[$_] })
 Write-Host "Détails Steam de $($all.Count) article(s)..."
 $det = Invoke-Details $all
 $rows = foreach ($id in $all) {

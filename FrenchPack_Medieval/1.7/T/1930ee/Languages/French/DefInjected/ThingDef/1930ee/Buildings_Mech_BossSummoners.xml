@@ -45,10 +45,10 @@
   <!-- EN: trade beacon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <VR_Steam_TradeBeacon.label>balise commerciale</VR_Steam_TradeBeacon.label>
+  <VR_Steam_TradeBeacon.label>balise de commerce</VR_Steam_TradeBeacon.label>
 
   <!-- EN: Required for tonal displacement trading. You can only sell goods if they're near an trade beacon. Can be placed indoors. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VR_Steam_TradeBeacon.description>Nécessaire à l'échange par déplacement tonal. Vous ne pouvez vendre que les marchandises situées près d'une balise commerciale. Peut être placée à l'intérieur.</VR_Steam_TradeBeacon.description>
+  <VR_Steam_TradeBeacon.description>Nécessaire à l'échange par déplacement tonal. Vous ne pouvez vendre que les marchandises situées près d'une balise de commerce. Peut être placée à l'intérieur.</VR_Steam_TradeBeacon.description>
 
 </LanguageData>

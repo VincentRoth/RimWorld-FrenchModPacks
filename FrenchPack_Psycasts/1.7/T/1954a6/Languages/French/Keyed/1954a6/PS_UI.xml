@@ -629,10 +629,6 @@
   <!-- EN: Consonance -->
   <PS_Branch_Consonance>Consonance</PS_Branch_Consonance>
 
-  <!-- EN:  receives bonuses from: -->
-  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
-  <PS_TipRecvSuffix> reçoit des bonus de :</PS_TipRecvSuffix>
-
   <!-- EN: Damage -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -705,94 +701,80 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <PS_Stat_SummonCount>Invocations</PS_Stat_SummonCount>
 
-  <!-- EN: {0} per level -->
-  <!-- Conserver tels quels : {0} -->
-  <PS_PerLevel>{0} par niveau</PS_PerLevel>
+  <!-- EN: Offensive -->
+  <PS_Role_Offensive>Offensif</PS_Role_Offensive>
 
-  <!-- EN: +{0} charges per level -->
-  <!-- Conserver tels quels : {0} -->
-  <PS_ChargesPerLevel>+{0} charges par niveau</PS_ChargesPerLevel>
+  <!-- EN: Control -->
+  <PS_Role_Control>Contrôle</PS_Role_Control>
 
-  <!-- EN:   (now {0}) -->
-  <!-- Espaces à conserver : 2 espaces au début (texte assemblé par le code) -->
-  <!-- Conserver tels quels : {0} -->
-  <PS_NowParen>  (actuellement {0})</PS_NowParen>
+  <!-- EN: Boon -->
+  <PS_Role_Boon>Bienfait</PS_Role_Boon>
 
-  <!-- EN: Lv{0} → +{1} charges -->
+  <!-- EN: Utility -->
+  <PS_Role_Neutral>Utilitaire</PS_Role_Neutral>
+
+  <!-- EN: Level -->
+  <PS_TipLevel>Niveau</PS_TipLevel>
+
+  <!-- EN: Psyfocus -->
+  <PS_TipPsyfocus>Concentration psychique</PS_TipPsyfocus>
+
+  <!-- EN: Heat -->
+  <PS_TipHeat>Échauffement</PS_TipHeat>
+
+  <!-- EN: Cast time -->
+  <PS_TipCastTime>Temps de lancement</PS_TipCastTime>
+
+  <!-- EN: Refund -->
+  <PS_TipRefund>Remboursement</PS_TipRefund>
+
+  <!-- EN: Boosted by, per level -->
+  <PS_TipBoostedBy>Renforcé par (par niveau)</PS_TipBoostedBy>
+
+  <!-- EN: Boosted by, total -->
+  <PS_TipBoostedByTotal>Renforcé par (total)</PS_TipBoostedByTotal>
+
+  <!-- EN: {0} capped -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_TipCapped>{0} (max)</PS_TipCapped>
+
+  <!-- EN: Boosts -->
+  <PS_TipBoosts>Renforce</PS_TipBoosts>
+
+  <!-- EN: Lv {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_TipLv>Niv. {0}</PS_TipLv>
+
+  <!-- EN: Hold Alt -->
+  <PS_TipHoldAlt>Maintenez Alt</PS_TipHoldAlt>
+
+  <!-- EN: Psycaster level {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PS_TipNeedLevel>Niveau de psylanceur {0}</PS_TipNeedLevel>
+
+  <!-- EN: {0}: level {1} -->
   <!-- Conserver tels quels : {0} {1} -->
-  <PS_LvCharges>Niv{0} → +{1} charges</PS_LvCharges>
+  <PS_TipPawnLevel>{0} : niveau {1}</PS_TipPawnLevel>
 
-  <!-- EN: Lv0 → +{0}/lvl charges -->
+  <!-- EN: Requires {0} -->
   <!-- Conserver tels quels : {0} -->
-  <PS_Lv0Charges>Niv0 → +{0}/niv charges</PS_Lv0Charges>
+  <PS_TipRequires>Nécessite : {0}</PS_TipRequires>
 
-  <!-- EN: Lv{0} → {1} -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <PS_LvValue>Niv{0} → {1}</PS_LvValue>
+  <!-- EN: Path locked -->
+  <PS_TipPathLocked>Voie verrouillée</PS_TipPathLocked>
 
-  <!-- EN: and {0} more -->
+  <!-- EN: Learn -->
+  <PS_TipLearn>Apprendre</PS_TipLearn>
+
+  <!-- EN: Raise to {0} -->
   <!-- Conserver tels quels : {0} -->
-  <PS_AndMore>et {0} de plus</PS_AndMore>
+  <PS_TipRaise>Monter au niveau {0}</PS_TipRaise>
 
-  <!-- EN: {0} also empowers:  {1} -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <PS_AlsoEmpowers>{0} renforce aussi :  {1}</PS_AlsoEmpowers>
+  <!-- EN: 1 point -->
+  <PS_TipOnePoint>1 point</PS_TipOnePoint>
 
-  <!-- EN: Each level: {0} (primary) -->
-  <!-- Conserver tels quels : {0} -->
-  <PS_EachLevelPrimary>Par niveau : {0} (principale)</PS_EachLevelPrimary>
-
-  <!-- EN: Skill level -->
-  <PS_TipSkillLevel>Niveau de compétence</PS_TipSkillLevel>
-
-  <!-- EN: Current effects: -->
-  <PS_TipCurrentEffects>Effets actuels :</PS_TipCurrentEffects>
-
-  <!-- EN: No path-mates that synergize this skill. -->
-  <PS_TipNoMates>Aucune compétence de la voie en synergie avec celle-ci.</PS_TipNoMates>
-
-  <!-- EN: +{0} more… -->
-  <!-- Conserver tels quels : {0} -->
-  <PS_TipMoreRows>+{0} de plus...</PS_TipMoreRows>
-
-  <!-- EN: ⇧  Hold Shift for synergies and details -->
-  <PS_TipHoldShift>⇧  Maintenez Maj pour les synergies et le détail</PS_TipHoldShift>
-
-  <!-- EN: psyfocus -->
-  <PS_TipPsyfocus>concentration psychique</PS_TipPsyfocus>
-
-  <!-- EN: heat -->
-  <PS_TipHeat>échauffement</PS_TipHeat>
-
-  <!-- EN: Cast cost -->
-  <PS_TipCastCost>Coût de lancement</PS_TipCastCost>
-
-  <!-- EN: Cost / level -->
-  <PS_TipCostPerLevel>Coût / niveau</PS_TipCostPerLevel>
-
-  <!-- EN: +{0} psyfocus and heat -->
-  <!-- Conserver tels quels : {0} -->
-  <PS_TipCostPerLevelVal>+{0} de concentration psychique et d'échauffement</PS_TipCostPerLevelVal>
-
-  <!-- EN: Max level {0} reached -->
-  <!-- Conserver tels quels : {0} -->
-  <PS_TipMaxLevel>Niveau max {0} atteint</PS_TipMaxLevel>
-
-  <!-- EN: Required level: {0} -->
-  <!-- Conserver tels quels : {0} -->
-  <PS_TipReqLevel>Niveau requis : {0}</PS_TipReqLevel>
-
-  <!-- EN: Not learned - unlock in the tree to start leveling -->
-  <PS_TipNotLearned>Non appris : débloquez-le dans l'arbre pour commencer à le monter</PS_TipNotLearned>
-
-  <!-- EN: Click to invest  •  Shift-click skips confirm -->
-  <PS_TipClickInvest>Cliquez pour investir  •  Maj+clic passe la confirmation</PS_TipClickInvest>
-
-  <!-- EN: Locked - raise your psycaster level -->
-  <PS_TipLockedLevel>Verrouillé : montez votre niveau de psylanceur</PS_TipLockedLevel>
-
-  <!-- EN: Maximum level reached -->
-  <PS_TipMaxReached>Niveau maximal atteint</PS_TipMaxReached>
+  <!-- EN: Max level -->
+  <PS_TipMaxReached>Niveau maximal</PS_TipMaxReached>
 
   <!-- EN: Blast radius -->
   <PS_FxBlastRadius>Rayon de l'explosion</PS_FxBlastRadius>
