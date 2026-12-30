@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: synaptic regulator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <FSFImplantBrainConsciousness.label>régulateur synaptique</FSFImplantBrainConsciousness.label>
+
+  <!-- EN: A low-intelligent microcomputer that monitors the brain activity of its host. After assessing the host, it works with them to take over the brain functionality the host’s brain is incapable of. In doing so it’s able restore the host’s brain functionality back to what can be considered normal. Due to how the unit functions it strictly regulates a host’s consciousness allowing it to neither rise nor fall regardless of outside factors.  The implant itself is widely used in less developed worlds who have trouble curing brain injuries.  It is also sometimes used by military organizations to keep soldiers up and fighting even if they develop head injuries during the line of duty. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFImplantBrainConsciousness.description>Un micro-ordinateur peu intelligent qui surveille l'activité cérébrale de son hôte. Après avoir évalué l'hôte, il prend en charge avec lui les fonctions que son cerveau ne peut plus assurer. Il peut ainsi ramener le fonctionnement cérébral de l'hôte à ce que l'on peut considérer comme normal. De par son fonctionnement, l'unité régule strictement la conscience de l'hôte, qui ne peut ni augmenter ni baisser, quels que soient les facteurs extérieurs. L'implant est très répandu sur les mondes moins développés, qui peinent à soigner les lésions cérébrales. Des organisations militaires l'utilisent aussi parfois pour garder des soldats debout et en état de combattre même s'ils sont blessés à la tête en service.</FSFImplantBrainConsciousness.description>
+
+</LanguageData>

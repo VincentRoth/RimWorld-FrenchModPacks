@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make halteres -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Rimbody_MakeHalteres.label>fabriquer des haltères antiques</Rimbody_MakeHalteres.label>
+
+  <!-- EN: make halteres. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Rimbody_MakeHalteres.description>Fabrique des haltères antiques.</Rimbody_MakeHalteres.description>
+
+  <!-- EN: making halteres. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Rimbody_MakeHalteres.jobString>Fabrique des haltères antiques.</Rimbody_MakeHalteres.jobString>
+
+</LanguageData>

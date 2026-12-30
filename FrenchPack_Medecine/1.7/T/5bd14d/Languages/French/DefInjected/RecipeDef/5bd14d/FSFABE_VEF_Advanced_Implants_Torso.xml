@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make resurrection core -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <FSFImplantTorsoResurrect.label>fabriquer un noyau de résurrection</FSFImplantTorsoResurrect.label>
+
+  <!-- EN: Make a resurrection core. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <FSFImplantTorsoResurrect.description>Fabrique un noyau de résurrection.</FSFImplantTorsoResurrect.description>
+
+  <!-- EN: Making resurrection core. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <FSFImplantTorsoResurrect.jobString>Fabrique un noyau de résurrection.</FSFImplantTorsoResurrect.jobString>
+
+  <!-- EN: install resurrection core -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallFSFImplantTorsoResurrect.label>installer un noyau de résurrection</InstallFSFImplantTorsoResurrect.label>
+
+  <!-- EN: Install a resurrection core. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantTorsoResurrect.description>Installe un noyau de résurrection.</InstallFSFImplantTorsoResurrect.description>
+
+  <!-- EN: Installing resurrection core. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantTorsoResurrect.jobString>Installe un noyau de résurrection.</InstallFSFImplantTorsoResurrect.jobString>
+
+  <!-- EN: remove and destroy resurrection core -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <RemoveFSFImplantTorsoResurrect.label>retirer et détruire un noyau de résurrection</RemoveFSFImplantTorsoResurrect.label>
+
+  <!-- EN: Remove and destroy resurrection core. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantTorsoResurrect.description>Retire et détruit un noyau de résurrection.</RemoveFSFImplantTorsoResurrect.description>
+
+  <!-- EN: Removing and destroying resurrection core. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantTorsoResurrect.jobString>Retire et détruit un noyau de résurrection.</RemoveFSFImplantTorsoResurrect.jobString>
+
+</LanguageData>

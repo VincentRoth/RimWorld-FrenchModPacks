@@ -69,67 +69,67 @@
   <!-- EN: install animal prosthetic spine -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <AI_AnimalProstheticSpine.label>installer une prothèse de colonne vertébrale animale</AI_AnimalProstheticSpine.label>
+  <AI_AnimalProstheticSpine.label>installer une prothèse vertébrale animale</AI_AnimalProstheticSpine.label>
 
   <!-- EN: Install an animal prosthetic spine. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <AI_AnimalProstheticSpine.description>Installer une prothèse de colonne vertébrale animale.</AI_AnimalProstheticSpine.description>
+  <AI_AnimalProstheticSpine.description>Installer une prothèse vertébrale animale.</AI_AnimalProstheticSpine.description>
 
   <!-- EN: Installing animal prosthetic spine. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <AI_AnimalProstheticSpine.jobString>Installe une prothèse de colonne vertébrale animale.</AI_AnimalProstheticSpine.jobString>
+  <AI_AnimalProstheticSpine.jobString>Installe une prothèse vertébrale animale.</AI_AnimalProstheticSpine.jobString>
 
   <!-- EN: install animal prosthetic stomach -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <AI_AnimalProstheticStomach.label>installer une prothèse d'estomac animale</AI_AnimalProstheticStomach.label>
+  <AI_AnimalProstheticStomach.label>installer une prothèse gastrique animale</AI_AnimalProstheticStomach.label>
 
   <!-- EN: Install an animal prosthetic stomach. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <AI_AnimalProstheticStomach.description>Installer une prothèse d'estomac animale.</AI_AnimalProstheticStomach.description>
+  <AI_AnimalProstheticStomach.description>Installer une prothèse gastrique animale.</AI_AnimalProstheticStomach.description>
 
   <!-- EN: Installing animal prosthetic stomach. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <AI_AnimalProstheticStomach.jobString>Installe une prothèse d'estomac animale.</AI_AnimalProstheticStomach.jobString>
+  <AI_AnimalProstheticStomach.jobString>Installe une prothèse gastrique animale.</AI_AnimalProstheticStomach.jobString>
 
   <!-- EN: install animal prosthetic lung -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <AI_AnimalProstheticLung.label>installer une prothèse de poumon animale</AI_AnimalProstheticLung.label>
+  <AI_AnimalProstheticLung.label>installer une prothèse pulmonaire animale</AI_AnimalProstheticLung.label>
 
   <!-- EN: Install an animal prosthetic lung. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <AI_AnimalProstheticLung.description>Installer une prothèse de poumon animale.</AI_AnimalProstheticLung.description>
+  <AI_AnimalProstheticLung.description>Installer une prothèse pulmonaire animale.</AI_AnimalProstheticLung.description>
 
   <!-- EN: Installing animal prosthetic lung. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <AI_AnimalProstheticLung.jobString>Installe une prothèse de poumon animale.</AI_AnimalProstheticLung.jobString>
+  <AI_AnimalProstheticLung.jobString>Installe une prothèse pulmonaire animale.</AI_AnimalProstheticLung.jobString>
 
   <!-- EN: install animal prosthetic kidney -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <AI_AnimalProstheticKidney.label>installer une prothèse de rein animale</AI_AnimalProstheticKidney.label>
+  <AI_AnimalProstheticKidney.label>installer une prothèse rénale animale</AI_AnimalProstheticKidney.label>
 
   <!-- EN: Install an animal prosthetic kidney. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <AI_AnimalProstheticKidney.description>Installer une prothèse de rein animale.</AI_AnimalProstheticKidney.description>
+  <AI_AnimalProstheticKidney.description>Installer une prothèse rénale animale.</AI_AnimalProstheticKidney.description>
 
   <!-- EN: Installing animal prosthetic kidney. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <AI_AnimalProstheticKidney.jobString>Installe une prothèse de rein animale.</AI_AnimalProstheticKidney.jobString>
+  <AI_AnimalProstheticKidney.jobString>Installe une prothèse rénale animale.</AI_AnimalProstheticKidney.jobString>
 
   <!-- EN: install animal prosthetic liver -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <AI_AnimalProstheticLiver.label>installer une prothèse de foie animale</AI_AnimalProstheticLiver.label>
+  <AI_AnimalProstheticLiver.label>installer une prothèse hépatique animale</AI_AnimalProstheticLiver.label>
 
   <!-- EN: Install an animal prosthetic liver. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <AI_AnimalProstheticLiver.description>Installer une prothèse de foie animale.</AI_AnimalProstheticLiver.description>
+  <AI_AnimalProstheticLiver.description>Installer une prothèse hépatique animale.</AI_AnimalProstheticLiver.description>
 
   <!-- EN: Installing animal prosthetic liver. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <AI_AnimalProstheticLiver.jobString>Installe une prothèse de foie animale.</AI_AnimalProstheticLiver.jobString>
+  <AI_AnimalProstheticLiver.jobString>Installe une prothèse hépatique animale.</AI_AnimalProstheticLiver.jobString>
 
   <!-- EN: install animal prosthetic beak -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

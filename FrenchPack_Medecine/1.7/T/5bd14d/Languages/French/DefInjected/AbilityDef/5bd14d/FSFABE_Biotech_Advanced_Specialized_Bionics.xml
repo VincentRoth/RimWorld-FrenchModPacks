@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: administer medical care -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <FSFAdvBionicMedic.label>soins médicaux</FSFAdvBionicMedic.label>
+
+  <!-- EN: Use special glands in the wrists to secrete a medical gel to quickly tend someone's wounds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFAdvBionicMedic.description>Utilise des glandes spéciales dans les poignets pour sécréter un gel médical et soigner rapidement les blessures de quelqu'un.</FSFAdvBionicMedic.description>
+
+  <!-- EN: acid spray -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicAcidJaw.label>pulvérisation d'acide</FSFAdvBionicAcidJaw.label>
+
+  <!-- EN: Spray a sticky acid substance from the mouth all over the target area. The acid will stick to targets and burn them over time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFAdvBionicAcidJaw.description>Pulvérise par la bouche une substance acide collante sur toute la zone cible. L'acide colle aux cibles et les brûle au fil du temps.</FSFAdvBionicAcidJaw.description>
+
+  <!-- EN: fire spew -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicFlameJaw.label>crache feu</FSFAdvBionicFlameJaw.label>
+
+  <!-- EN: Spit a stream of sticky, flammable bile from the mouth. The bile can ignite anything or anyone it hits, and also form flaming pools on the ground. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabooks) : à relire -->
+  <FSFAdvBionicFlameJaw.description>Crache un jet de bile collante et inflammable. La bile peut enflammer tout ce qu'elle touche et former des flaques enflammées au sol.</FSFAdvBionicFlameJaw.description>
+
+</LanguageData>

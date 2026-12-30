@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: revenant invisibility -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicRevenantInvisibility.label>invisibilité de revenant</FSFAdvBionicRevenantInvisibility.label>
+
+  <!-- EN: Use the advanced bionic revenant spine to temporarily turn invisible. The bionic manipulates the visual centers of those nearby, letting the user pass unnoticed. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFAdvBionicRevenantInvisibility.description>Utilise la colonne de revenant bionique avancée pour devenir temporairement invisible. La bionique manipule les centres visuels des personnes proches, ce qui permet à l'utilisateur de passer inaperçu.</FSFAdvBionicRevenantInvisibility.description>
+
+</LanguageData>

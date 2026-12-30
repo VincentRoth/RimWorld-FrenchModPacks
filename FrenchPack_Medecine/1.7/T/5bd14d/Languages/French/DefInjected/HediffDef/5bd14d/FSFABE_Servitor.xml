@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: servitor module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFImplantBrainServitor.label>module de serviteur</FSFImplantBrainServitor.label>
+
+  <!-- EN: a servitor module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFImplantBrainServitor.labelNoun>un module de serviteur</FSFImplantBrainServitor.labelNoun>
+
+  <!-- EN: An installed servitor module.  Upon finishing reconditioning the host it provides the following benefits.\n\nProvides +1000 mood.\nRemoves the feeling of pain.\nRemoves the need for recreation.\nPrevents inspirations.\nPrevents mental breaks.\nPrevents starting social fights.\nPrevents forming opinions of others.\nPrevents bonding with animals. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantBrainServitor.description>Un module de serviteur installé. Une fois l'hôte reconditionné, il apporte les avantages suivants.\n\nDonne +1000 d'humeur.\nSupprime la sensation de douleur.\nSupprime le besoin de loisirs.\nEmpêche les inspirations.\nEmpêche les crises de nerfs.\nEmpêche de déclencher des bagarres.\nEmpêche de se forger une opinion des autres.\nEmpêche de se lier aux animaux.</FSFImplantBrainServitor.description>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-0.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-0.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-1.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-1.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-2.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-2.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-3.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-3.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-4.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-4.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-5.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-5.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-6.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-6.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-7.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-7.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-8.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-8.label>
+
+  <!-- EN: reconditioning host -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFImplantBrainServitor.stages.reconditioning_host-9.label>reconditionnement de l'hôte</FSFImplantBrainServitor.stages.reconditioning_host-9.label>
+
+  <!-- EN: servitor module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFImplantBrainServitorBaby.label>module de serviteur</FSFImplantBrainServitorBaby.label>
+
+  <!-- EN: a servitor module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFImplantBrainServitorBaby.labelNoun>un module de serviteur</FSFImplantBrainServitorBaby.labelNoun>
+
+  <!-- EN: An installed servitor module.  Due to being installed when the host was only an infant it has done irreparable damage to their psyche causing them to acknowledge the Servitor Module as a normal part of their existence.\n\nProvides +1000 mood.\nRemoves the feeling of pain.\nRemoves the need for recreation.\nPrevents inspirations.\nPrevents mental breaks.\nPrevents starting social fights.\nPrevents forming opinions of others.\nPrevents bonding with animals. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantBrainServitorBaby.description>Un module de serviteur installé. Installé alors que l'hôte n'était qu'un nourrisson, il a causé des dégâts irréparables à son esprit, au point que l'hôte considère le module de serviteur comme une partie normale de son existence.\n\nDonne +1000 d'humeur.\nSupprime la sensation de douleur.\nSupprime le besoin de loisirs.\nEmpêche les inspirations.\nEmpêche les crises de nerfs.\nEmpêche de déclencher des bagarres.\nEmpêche de se forger une opinion des autres.\nEmpêche de se lier aux animaux.</FSFImplantBrainServitorBaby.description>
+
+  <!-- EN: depersonalization -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFServitorDepersonalization.label>dépersonnalisation</FSFServitorDepersonalization.label>
+
+  <!-- EN: After having their servitor module removed this person is experiencing a case of depersonalization.  They feel disconnected from the world, their body, their thoughts and their feelings.  It’s going to take some time for them to return to normal and overcome the trauma they endured under the servitor module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFServitorDepersonalization.description>Depuis le retrait de son module de serviteur, cette personne souffre de dépersonnalisation. Elle se sent coupée du monde, de son corps, de ses pensées et de ses émotions. Il lui faudra du temps pour revenir à la normale et surmonter le traumatisme subi sous l'emprise du module de serviteur.</FSFServitorDepersonalization.description>
+
+  <!-- EN: depersonalization -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFServitorDepersonalization.labelNoun>dépersonnalisation</FSFServitorDepersonalization.labelNoun>
+
+</LanguageData>

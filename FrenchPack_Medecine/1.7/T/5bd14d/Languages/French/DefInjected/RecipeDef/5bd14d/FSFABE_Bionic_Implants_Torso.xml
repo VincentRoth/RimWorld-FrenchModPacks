@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install omni-link hacking implant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <InstallFSFImplantHacking.label>installer un implant de piratage Omni-Link</InstallFSFImplantHacking.label>
+
+  <!-- EN: Install a omni-link hacking implant. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantHacking.description>Installe un implant de piratage Omni-Link.</InstallFSFImplantHacking.description>
+
+  <!-- EN: Installing omni-link hacking implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantHacking.jobString>Installe un implant de piratage Omni-Link.</InstallFSFImplantHacking.jobString>
+
+  <!-- EN: remove omni-link hacking implant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <RemoveFSFImplantHacking.label>retirer un implant de piratage Omni-Link</RemoveFSFImplantHacking.label>
+
+  <!-- EN: Remove omni-link hacking implant. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantHacking.description>Retire un implant de piratage Omni-Link.</RemoveFSFImplantHacking.description>
+
+  <!-- EN: Removing omni-link hacking implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantHacking.jobString>Retire un implant de piratage Omni-Link.</RemoveFSFImplantHacking.jobString>
+
+</LanguageData>

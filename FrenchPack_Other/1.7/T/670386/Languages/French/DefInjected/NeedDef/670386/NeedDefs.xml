@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: energy -->
+  <!-- Contexte: NeedDef : nom du besoin (onglet Besoins, barre) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_EnergyNeed.label>énergie</Asimov_EnergyNeed.label>
+
+  <!-- EN: Energy is the amount of electrical power stored inside the pawn. If it is at zero, the pawn will switch to emergency power mode and soon deactivate if not charged. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Asimov_EnergyNeed.description>L'énergie est la quantité d'électricité stockée dans le personnage. À zéro, il passe en mode d'alimentation de secours et se désactive bientôt s'il n'est pas rechargé.</Asimov_EnergyNeed.description>
+
+</LanguageData>

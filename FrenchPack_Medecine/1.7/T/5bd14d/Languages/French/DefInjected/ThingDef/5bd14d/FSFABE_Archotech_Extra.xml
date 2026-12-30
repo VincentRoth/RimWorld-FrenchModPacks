@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Archotech Power Arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FSFArchotechPowerArm.label>bras motorisé archotech</FSFArchotechPowerArm.label>
+
+  <!-- EN: An artifical arm built by an archotech fitted with retractable wrist blades. It's strong enough to crush a thick hardwood branch in its hand, and precise enough to write a sonnet on a grain of rice. It looks and feels like natural flesh, but it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFArchotechPowerArm.description>Un bras artificiel construit par un archotech et muni de lames rétractables au poignet. Il est assez fort pour écraser une épaisse branche dans sa main, et assez précis pour écrire un poème sur un grain de riz. Il ressemble à s'y méprendre à de la chair naturelle, mais il est plus difficile à endommager que le plastacier. Même s'il est endommagé, il s'autorépare. Son fonctionnement interne est un mystère pour tout esprit humain.</FSFArchotechPowerArm.description>
+
+  <!-- EN: archotech power core -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <FSFArchotechPowerCore.label>noyau énergétique archotech</FSFArchotechPowerCore.label>
+
+  <!-- EN: An advanced artificial stomach built by an archotech. It uses some unknown system to replaces the body’s need for food and water. It looks and feels like natural flesh, but it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFArchotechPowerCore.description>Un estomac artificiel avancé construit par un archotech. Il utilise un système inconnu pour remplacer le besoin de nourriture et d'eau du corps. Il ressemble à s'y méprendre à de la chair naturelle, mais il est plus difficile à endommager que le plastacier. Même s'il est endommagé, il s'autorépare. Son fonctionnement interne est un mystère pour tout esprit humain.</FSFArchotechPowerCore.description>
+
+</LanguageData>

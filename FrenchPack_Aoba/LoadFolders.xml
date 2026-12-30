@@ -201,6 +201,8 @@
     <li IfModActive="aoba.deadmanswitch.expedition" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/b1d8c8</li>
     <!-- aoba.deadmanswitch.core sans ceteam.combatextended + ceteam.combatextendedarmory + ceteam.combatextendedguns -->
     <li IfModActive="aoba.deadmanswitch.core" IfModNotActive="ceteam.combatextended,ceteam.combatextendedarmory,ceteam.combatextendedguns">1.7/T/b589d5</li>
+    <!-- aoba.deadmanswitch.core avec frozensnowfox.complexjobs sans frozensnowfox.complexjobs -->
+    <li IfModActive="frozensnowfox.complexjobs" IfModActiveAll="aoba.deadmanswitch.core" IfModNotActive="frozensnowfox.complexjobs">1.7/T/ba5400</li>
     <!-- aoba.deadmanswitch.expedition sans vanillaexpanded.gravship -->
     <li IfModActive="aoba.deadmanswitch.expedition" IfModNotActive="vanillaexpanded.gravship">1.7/T/bc5f4c</li>
     <!-- aoba.fortress.industrial.concrete.teddy.extension.patch sans aoba.fortress.industrial + daniangione.ultimatepatcher.concrete -->
@@ -230,7 +232,7 @@
     <!-- breadmo.cinders avec erdelf.humanoidalienraces -->
     <li IfModActive="erdelf.humanoidalienraces" IfModActiveAll="breadmo.cinders">1.7/T/dda55f</li>
     <!-- aoba.deadmanswitch.core avec frozensnowfox.complexjobs -->
-    <li IfModActive="frozensnowfox.complexjobs" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/df45c7</li>
+    <li IfModActive="aoba.deadmanswitch.core" IfModActiveAll="frozensnowfox.complexjobs">1.7/T/df45c7</li>
     <!-- aoba.fortress.industrial.citadel avec aoba.fortress.industrial.nucleardawn + ceteam.combatextended + oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.vikings + sarg.alphaanimals + vanillaexpanded.vcooke + vanillaexpanded.vee + vanillaexpanded.vfesecurity + vanillaexpanded.vgeneticse -->
     <li IfModActive="aoba.fortress.industrial.nucleardawn,ceteam.combatextended,oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.vikings,sarg.alphaanimals,vanillaexpanded.vcooke,vanillaexpanded.vee,vanillaexpanded.vfesecurity,vanillaexpanded.vgeneticse" IfModActiveAll="aoba.fortress.industrial.citadel">1.7/T/e18a25</li>
     <!-- xmb.ancientthreat.mo avec cruesoe.progressionlessattire -->

@@ -56,15 +56,15 @@
   <!-- EN: install animal acid spray -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <AI_AnimalAcidSpray.label>installer un jet d'acide animal</AI_AnimalAcidSpray.label>
+  <AI_AnimalAcidSpray.label>installer une pulvérisation d'acide animale</AI_AnimalAcidSpray.label>
 
   <!-- EN: Install an animal acid spray. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <AI_AnimalAcidSpray.description>Installer un jet d'acide animal.</AI_AnimalAcidSpray.description>
+  <AI_AnimalAcidSpray.description>Installer une pulvérisation d'acide animale.</AI_AnimalAcidSpray.description>
 
   <!-- EN: Installing animal acid spray. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <AI_AnimalAcidSpray.jobString>Installe un jet d'acide animal.</AI_AnimalAcidSpray.jobString>
+  <AI_AnimalAcidSpray.jobString>Installe une pulvérisation d'acide animale.</AI_AnimalAcidSpray.jobString>
 
   <!-- EN: install animal foam spray -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

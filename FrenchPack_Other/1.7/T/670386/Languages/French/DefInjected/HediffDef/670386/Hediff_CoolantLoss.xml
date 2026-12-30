@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: coolant loss -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Asimov_CoolantLoss.label>perte de liquide de refroidissement</Asimov_CoolantLoss.label>
+
+  <!-- EN: If this pawn loses enough coolant it will die, much in the same way humans die from blood loss. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Asimov_CoolantLoss.description>Si ce personnage perd trop de liquide de refroidissement, il mourra, tout comme un humain meurt d'une perte de sang.</Asimov_CoolantLoss.description>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Asimov_CoolantLoss.stages.minor-0.label>mineure</Asimov_CoolantLoss.stages.minor-0.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Asimov_CoolantLoss.stages.minor-1.label>mineure</Asimov_CoolantLoss.stages.minor-1.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Asimov_CoolantLoss.stages.moderate.label>modérée</Asimov_CoolantLoss.stages.moderate.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_CoolantLoss.stages.severe.label>sévère</Asimov_CoolantLoss.stages.severe.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_CoolantLoss.stages.extreme.label>extrême</Asimov_CoolantLoss.stages.extreme.label>
+
+  <!-- EN: coolant loss -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Asimov_CoolantLoss.labelNoun>perte de liquide de refroidissement</Asimov_CoolantLoss.labelNoun>
+
+  <!-- EN: energy shortage -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Asimov_EnergyShortage.label>pénurie d'énergie</Asimov_EnergyShortage.label>
+
+  <!-- EN: This pawn is suffering from an energy shortage, it will die without an energy supply soon. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Asimov_EnergyShortage.description>Ce personnage souffre d'une pénurie d'énergie. Sans alimentation, il mourra bientôt.</Asimov_EnergyShortage.description>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_EnergyShortage.stages.extreme.label>extrême</Asimov_EnergyShortage.stages.extreme.label>
+
+  <!-- EN: energy shortage -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Asimov_EnergyShortage.labelNoun>pénurie d'énergie</Asimov_EnergyShortage.labelNoun>
+
+  <!-- EN: energy failure -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Asimov_EnergyFailure.label>panne d'énergie</Asimov_EnergyFailure.label>
+
+  <!-- EN: This pawn ran out of energy and has shut down, permanently. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <Asimov_EnergyFailure.description>Ce personnage n'a plus d'énergie et s'est éteint définitivement.</Asimov_EnergyFailure.description>
+
+  <!-- EN: energy failure -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Asimov_EnergyFailure.labelNoun>panne d'énergie</Asimov_EnergyFailure.labelNoun>
+
+</LanguageData>

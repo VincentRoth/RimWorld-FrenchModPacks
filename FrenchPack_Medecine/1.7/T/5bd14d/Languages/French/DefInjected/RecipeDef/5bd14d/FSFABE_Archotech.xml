@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install archotech ear -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechEar.label>installer une oreille archotech</InstallFSFArchotechEar.label>
+
+  <!-- EN: Install an archotech ear. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechEar.description>Installe une oreille archotech.</InstallFSFArchotechEar.description>
+
+  <!-- EN: Installing archotech ear. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechEar.jobString>Installe une oreille archotech.</InstallFSFArchotechEar.jobString>
+
+  <!-- EN: install archotech jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechJaw.label>installer une mâchoire archotech</InstallFSFArchotechJaw.label>
+
+  <!-- EN: Install an archotech jaw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechJaw.description>Installe une mâchoire archotech.</InstallFSFArchotechJaw.description>
+
+  <!-- EN: Installing archotech jaw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechJaw.jobString>Installe une mâchoire archotech.</InstallFSFArchotechJaw.jobString>
+
+  <!-- EN: install archotech spine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechSpine.label>installer une colonne vertébrale archotech</InstallFSFArchotechSpine.label>
+
+  <!-- EN: Install an archotech spine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechSpine.description>Installe une colonne vertébrale archotech.</InstallFSFArchotechSpine.description>
+
+  <!-- EN: Installing archotech spine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechSpine.jobString>Installe une colonne vertébrale archotech.</InstallFSFArchotechSpine.jobString>
+
+  <!-- EN: install archotech heart -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechHeart.label>installer un cœur archotech</InstallFSFArchotechHeart.label>
+
+  <!-- EN: Install an archotech heart. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechHeart.description>Installe un cœur archotech.</InstallFSFArchotechHeart.description>
+
+  <!-- EN: Installing archotech heart. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechHeart.jobString>Installe un cœur archotech.</InstallFSFArchotechHeart.jobString>
+
+  <!-- EN: install archotech lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechLung.label>installer un poumon archotech</InstallFSFArchotechLung.label>
+
+  <!-- EN: Install an archotech lung. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechLung.description>Installe un poumon archotech.</InstallFSFArchotechLung.description>
+
+  <!-- EN: Installing archotech lung. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechLung.jobString>Installe un poumon archotech.</InstallFSFArchotechLung.jobString>
+
+  <!-- EN: install archotech kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechKidney.label>installer un rein archotech</InstallFSFArchotechKidney.label>
+
+  <!-- EN: Install an archotech kidney. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechKidney.description>Installe un rein archotech.</InstallFSFArchotechKidney.description>
+
+  <!-- EN: Installing archotech kidney. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechKidney.jobString>Installe un rein archotech.</InstallFSFArchotechKidney.jobString>
+
+  <!-- EN: install archotech liver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechLiver.label>installer un foie archotech</InstallFSFArchotechLiver.label>
+
+  <!-- EN: Install an archotech liver. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechLiver.description>Installe un foie archotech.</InstallFSFArchotechLiver.description>
+
+  <!-- EN: Installing archotech liver. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechLiver.jobString>Installe un foie archotech.</InstallFSFArchotechLiver.jobString>
+
+  <!-- EN: install archotech stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechStomach.label>installer un estomac archotech</InstallFSFArchotechStomach.label>
+
+  <!-- EN: Install an archotech stomach. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechStomach.description>Installe un estomac archotech.</InstallFSFArchotechStomach.description>
+
+  <!-- EN: Installing archotech stomach. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFArchotechStomach.jobString>Installe un estomac archotech.</InstallFSFArchotechStomach.jobString>
+
+</LanguageData>

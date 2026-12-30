@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Nurse -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 5) max=10 -->
+  <FSFNurse.labelShort>infirmier</FSFNurse.labelShort>
+
+  <!-- EN: Nurse -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <FSFNurse.pawnLabel>Infirmier</FSFNurse.pawnLabel>
+
+  <!-- EN: Nursing -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFNurse.gerundLabel>soins infirmiers</FSFNurse.gerundLabel>
+
+  <!-- EN: Care for the sick, bring them food, cheer them up, and perform assigned duties. Nurses will care for colonists, prisoners and animals. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFNurse.description>Soigner les malades, leur apporter à manger, leur remonter le moral et accomplir les tâches assignées. Les infirmiers s'occupent des colons, des prisonniers et des animaux.</FSFNurse.description>
+
+  <!-- EN: Care for -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFNurse.verb>Soigner</FSFNurse.verb>
+
+  <!-- EN: Surgeon -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 7) max=10 -->
+  <FSFSurgeon.labelShort>chirurgien</FSFSurgeon.labelShort>
+
+  <!-- EN: Surgeon -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <FSFSurgeon.pawnLabel>Chirurgien</FSFSurgeon.pawnLabel>
+
+  <!-- EN: Operating -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFSurgeon.gerundLabel>opérations</FSFSurgeon.gerundLabel>
+
+  <!-- EN: Perform surgeries on colonists, prisoners and animals. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFSurgeon.description>Opérer les colons, les prisonniers et les animaux.</FSFSurgeon.description>
+
+  <!-- EN: Operate on -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFSurgeon.verb>Opérer</FSFSurgeon.verb>
+
+  <!-- EN: Rearm -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 5) max=10 -->
+  <FSFRearming.labelShort>réarmeur</FSFRearming.labelShort>
+
+  <!-- EN: Rearmer -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFRearming.pawnLabel>Réarmeur</FSFRearming.pawnLabel>
+
+  <!-- EN: Rearming -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFRearming.gerundLabel>réarmement</FSFRearming.gerundLabel>
+
+  <!-- EN: Rearm defenses such as turrets and traps. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFRearming.description>Réarmer les défenses, comme les tourelles et les pièges.</FSFRearming.description>
+
+  <!-- EN: Rearm -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFRearming.verb>Réarmer</FSFRearming.verb>
+
+  <!-- EN: Train -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 5) max=10 -->
+  <FSFTraining.labelShort>entraîneur</FSFTraining.labelShort>
+
+  <!-- EN: Trainer -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFTraining.pawnLabel>Entraîneur</FSFTraining.pawnLabel>
+
+  <!-- EN: Training -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFTraining.gerundLabel>dressage</FSFTraining.gerundLabel>
+
+  <!-- EN: Tame wild animals and train domesticated animals. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFTraining.description>Apprivoiser les animaux sauvages et dresser les animaux domestiques.</FSFTraining.description>
+
+  <!-- EN: Train -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFTraining.verb>Dresser</FSFTraining.verb>
+
+  <!-- EN: Butcher -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 7) max=10 -->
+  <FSFButcher.labelShort>boucher</FSFButcher.labelShort>
+
+  <!-- EN: Butcherer -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFButcher.pawnLabel>Boucher</FSFButcher.pawnLabel>
+
+  <!-- EN: Butchering -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FSFButcher.gerundLabel>boucherie</FSFButcher.gerundLabel>
+
+  <!-- EN: Create kibble and butcher meat. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFButcher.description>Fabriquer des croquettes et dépecer les carcasses.</FSFButcher.description>
+
+  <!-- EN: Butcher -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFButcher.verb>Dépecer</FSFButcher.verb>
+
+  <!-- EN: Repair -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <FSFRepair.labelShort>réparateur</FSFRepair.labelShort>
+
+  <!-- EN: Repairer -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFRepair.pawnLabel>Réparateur</FSFRepair.pawnLabel>
+
+  <!-- EN: Repairing -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFRepair.gerundLabel>réparation</FSFRepair.gerundLabel>
+
+  <!-- EN: Repair damaged or broken-down buildings and objects. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFRepair.description>Réparer les bâtiments et objets endommagés ou en panne.</FSFRepair.description>
+
+  <!-- EN: Repair -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <FSFRepair.verb>Réparer</FSFRepair.verb>
+
+  <!-- EN: Deconstruct -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 11) max=10 -->
+  <FSFDeconstruct.labelShort>démonteur</FSFDeconstruct.labelShort>
+
+  <!-- EN: Deconstructor -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FSFDeconstruct.pawnLabel>Démonteur</FSFDeconstruct.pawnLabel>
+
+  <!-- EN: Deconstructing -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFDeconstruct.gerundLabel>démontage</FSFDeconstruct.gerundLabel>
+
+  <!-- EN: Uninstall or deconstruct buildings, objects, floors and roofs. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFDeconstruct.description>Désinstaller ou démonter les bâtiments, objets, sols et toits.</FSFDeconstruct.description>
+
+  <!-- EN: Deconstruct -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFDeconstruct.verb>Démonter</FSFDeconstruct.verb>
+
+  <!-- EN: Harvest -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 7) max=10 -->
+  <FSFHarvesting.labelShort>récolteur</FSFHarvesting.labelShort>
+
+  <!-- EN: Harvester -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFHarvesting.pawnLabel>Récolteur</FSFHarvesting.pawnLabel>
+
+  <!-- EN: harvesting -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FSFHarvesting.gerundLabel>récolte</FSFHarvesting.gerundLabel>
+
+  <!-- EN: Harvest grown plants. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFHarvesting.description>Récolter les plantes arrivées à maturité.</FSFHarvesting.description>
+
+  <!-- EN: Harvest -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFHarvesting.verb>Récolter</FSFHarvesting.verb>
+
+  <!-- EN: Drill -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 5) max=10 -->
+  <FSFDrilling.labelShort>foreur</FSFDrilling.labelShort>
+
+  <!-- EN: Driller -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFDrilling.pawnLabel>Foreur</FSFDrilling.pawnLabel>
+
+  <!-- EN: Drilling -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFDrilling.gerundLabel>forage</FSFDrilling.gerundLabel>
+
+  <!-- EN: Use deep drills to drill for resources. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFDrilling.description>Extraire des ressources avec les foreuses profondes.</FSFDrilling.description>
+
+  <!-- EN: Drill -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFDrilling.verb>Forer</FSFDrilling.verb>
+
+  <!-- EN: Drugs -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 5) max=10 -->
+  <FSFDrugs.labelShort>chimiste</FSFDrugs.labelShort>
+
+  <!-- EN: Chemist -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <FSFDrugs.pawnLabel>Chimiste</FSFDrugs.pawnLabel>
+
+  <!-- EN: Drugs -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <FSFDrugs.gerundLabel>chimie</FSFDrugs.gerundLabel>
+
+  <!-- EN: Craft drugs at work stations. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFDrugs.description>Fabriquer des drogues aux postes de travail.</FSFDrugs.description>
+
+  <!-- EN: Craft at -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFDrugs.verb>Fabriquer</FSFDrugs.verb>
+
+  <!-- EN: Machining -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 9) max=10 -->
+  <FSFMachining.labelShort>usineur</FSFMachining.labelShort>
+
+  <!-- EN: Machinist -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFMachining.pawnLabel>Usineur</FSFMachining.pawnLabel>
+
+  <!-- EN: Machining -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFMachining.gerundLabel>usinage</FSFMachining.gerundLabel>
+
+  <!-- EN: Create weapons and tools from raw materials at a machining table. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFMachining.description>Fabriquer des armes et des outils à partir de matières premières à l'établi d'assemblage.</FSFMachining.description>
+
+  <!-- EN: Machine at -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFMachining.verb>Usiner</FSFMachining.verb>
+
+  <!-- EN: Fabricate -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 9) max=10 -->
+  <FSFFabrication.labelShort>assembleur</FSFFabrication.labelShort>
+
+  <!-- EN: Fabricator -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FSFFabrication.pawnLabel>Assembleur</FSFFabrication.pawnLabel>
+
+  <!-- EN: Fabricating -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <FSFFabrication.gerundLabel>assemblage</FSFFabrication.gerundLabel>
+
+  <!-- EN: Create weapons, armour, bionics and components from raw materials at a fabrication bench. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFFabrication.description>Fabriquer des armes, des armures, des bioniques et des composants à partir de matières premières à l'atelier de fabrication.</FSFFabrication.description>
+
+  <!-- EN: Fabricate at -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFFabrication.verb>Assembler</FSFFabrication.verb>
+
+  <!-- EN: Refine -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <FSFRefining.labelShort>raffineur</FSFRefining.labelShort>
+
+  <!-- EN: Refiner -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFRefining.pawnLabel>Raffineur</FSFRefining.pawnLabel>
+
+  <!-- EN: Refining -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFRefining.gerundLabel>raffinage</FSFRefining.gerundLabel>
+
+  <!-- EN: Refine materials at a refinery. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFRefining.description>Raffiner des matériaux à la raffinerie.</FSFRefining.description>
+
+  <!-- EN: Refine -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFRefining.verb>Raffiner</FSFRefining.verb>
+
+  <!-- EN: Production -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 10) max=10 -->
+  <FSFProduction.labelShort>producteur</FSFProduction.labelShort>
+
+  <!-- EN: Producer -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFProduction.pawnLabel>Producteur</FSFProduction.pawnLabel>
+
+  <!-- EN: Producing -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFProduction.gerundLabel>production</FSFProduction.gerundLabel>
+
+  <!-- EN: Perform general production work producing various goods.  This typically involves filling and emptying production objects or performing simple tasks. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFProduction.description>Effectuer des travaux de production variés pour obtenir divers biens. Il s'agit surtout de remplir et de vider des appareils de production ou d'effectuer des tâches simples.</FSFProduction.description>
+
+  <!-- EN: Produce -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFProduction.verb>Produire</FSFProduction.verb>
+
+  <!-- EN: Smelt -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 5) max=10 -->
+  <FSFSmelt.labelShort>fondeur</FSFSmelt.labelShort>
+
+  <!-- EN: Smelter -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFSmelt.pawnLabel>Fondeur</FSFSmelt.pawnLabel>
+
+  <!-- EN: Smelting -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFSmelt.gerundLabel>fonte</FSFSmelt.gerundLabel>
+
+  <!-- EN: Operate smelters to perform tasks such as melting down slag or weapons. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFSmelt.description>Utiliser les fonderies pour des tâches comme fondre des scories ou des armes.</FSFSmelt.description>
+
+  <!-- EN: Smelt -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFSmelt.verb>Fondre</FSFSmelt.verb>
+
+  <!-- EN: Stone Cut -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 9) max=10 -->
+  <FSFStoneCut.labelShort>tailleur de pierre</FSFStoneCut.labelShort>
+
+  <!-- EN: Stonecutter -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <FSFStoneCut.pawnLabel>Tailleur de pierre</FSFStoneCut.pawnLabel>
+
+  <!-- EN: Stonecutting -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FSFStoneCut.gerundLabel>taille de pierre</FSFStoneCut.gerundLabel>
+
+  <!-- EN: Create blocks of stone from rock chunks. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFStoneCut.description>Tailler des blocs de pierre dans les morceaux de roche.</FSFStoneCut.description>
+
+  <!-- EN: Stone Cut -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFStoneCut.verb>Tailler la pierre</FSFStoneCut.verb>
+
+  <!-- EN: Transport -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 9) max=10 -->
+  <FSFTransport.labelShort>logisticien</FSFTransport.labelShort>
+
+  <!-- EN: Transport Handler -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFTransport.pawnLabel>Logisticien</FSFTransport.pawnLabel>
+
+  <!-- EN: Transporting -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FSFTransport.gerundLabel>logistique</FSFTransport.gerundLabel>
+
+  <!-- EN: Prepare and unload transport pods, caravans and vehicles. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFTransport.description>Préparer et décharger les capsules de transport, les caravanes et les véhicules.</FSFTransport.description>
+
+  <!-- EN: Transport -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFTransport.verb>Transporter</FSFTransport.verb>
+
+  <!-- EN: Mortuary -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 8) max=10 -->
+  <FSFCremating.labelShort>croque-mort</FSFCremating.labelShort>
+
+  <!-- EN: Mortuary Worker -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFCremating.pawnLabel>Croque-mort</FSFCremating.pawnLabel>
+
+  <!-- EN: Working -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFCremating.gerundLabel>traitement des morts</FSFCremating.gerundLabel>
+
+  <!-- EN: Perform various tasks relating to dead bodies. Such as operating the crematorium or campfire to burn apparel, drugs and bodies. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFCremating.description>Effectuer diverses tâches liées aux cadavres, comme utiliser le crématorium ou le feu de camp pour brûler des vêtements, des drogues et des corps.</FSFCremating.description>
+
+  <!-- EN: Work -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFCremating.verb>Travailler</FSFCremating.verb>
+
+  <!-- EN: Deliver -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 7) max=10 -->
+  <FSFDeliver.labelShort>livreur</FSFDeliver.labelShort>
+
+  <!-- EN: Hauler -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFDeliver.pawnLabel>Livreur</FSFDeliver.pawnLabel>
+
+  <!-- EN: delivering -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FSFDeliver.gerundLabel>livraison</FSFDeliver.gerundLabel>
+
+  <!-- EN: Deliver resources to construction projects. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFDeliver.description>Livrer les ressources aux chantiers de construction.</FSFDeliver.description>
+
+  <!-- EN: Delivering -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFDeliver.verb>Livrer</FSFDeliver.verb>
+
+  <!-- EN: haul -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 4) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFHauling.labelShort>transporteur</FSFHauling.labelShort>
+
+  <!-- EN: Hauler -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFHauling.pawnLabel>Transporteur</FSFHauling.pawnLabel>
+
+  <!-- EN: hauling -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFHauling.gerundLabel>transport</FSFHauling.gerundLabel>
+
+  <!-- EN: Carry things to where they need to be. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFHauling.description>Porter les choses là où elles doivent être.</FSFHauling.description>
+
+  <!-- EN: Haul -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFHauling.verb>Transporter</FSFHauling.verb>
+
+  <!-- EN: Scan -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 4) max=10 -->
+  <FSFScan.labelShort>prospecteur</FSFScan.labelShort>
+
+  <!-- EN: Scanner -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFScan.pawnLabel>Prospecteur</FSFScan.pawnLabel>
+
+  <!-- EN: scanning -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFScan.gerundLabel>prospection</FSFScan.gerundLabel>
+
+  <!-- EN: Perform complex work to achieve goals such as finding resources below the ground or in the world. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFScan.description>Effectuer un travail complexe pour atteindre des objectifs, comme trouver des ressources sous terre ou ailleurs dans le monde.</FSFScan.description>
+
+  <!-- EN: Scan at -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFScan.verb>Prospecter</FSFScan.verb>
+
+</LanguageData>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Body fat -->
+  <RimbodyBodyFat>Masse grasse</RimbodyBodyFat>
+
+  <!-- EN: Physical activities will help pawns lose fat. Sedentary jobs, not as much. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyFatTooltip>Les activités physiques aident les personnages à perdre de la graisse. Les travaux sédentaires, beaucoup moins.</RimbodyFatTooltip>
+
+  <!-- EN: Muscle mass -->
+  <RimbodyMuscleMass>Masse musculaire</RimbodyMuscleMass>
+
+  <!-- EN: How much muscle this person has on their body. When resting, gain will convert into muscle. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyMuscleTooltip>Quantité de muscle de cette personne. Au repos, les gains se transforment en muscle.</RimbodyMuscleTooltip>
+
+  <!-- EN: During exertion or labor, the areas used will accumulate fatigue. Exercises that use areas of the body that have accumulated fatigue are less effective.\n\nParts fatigue\n\nShoulders: ({0}%)\nChest: ({1}%)\nBiceps: ({2}%)\nTriceps: ({3}%)\nBack: ({4}%)\nCore: ({5}%)\nGlutes: ({6}%)\nQuads: ({7}%)\nHamstrings: ({8}%) -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} {7} {8} -->
+  <RimbodyFatigueTooltip>Lors d'un effort ou d'un travail, les zones sollicitées accumulent de la fatigue. Les exercices qui sollicitent des zones du corps fatiguées sont moins efficaces.\n\nFatigue par zone\n\nÉpaules : ({0} %)\nPectoraux : ({1} %)\nBiceps : ({2} %)\nTriceps : ({3} %)\nDos : ({4} %)\nAbdominaux : ({5} %)\nFessiers : ({6} %)\nQuadriceps : ({7} %)\nIschio-jambiers : ({8} %)</RimbodyFatigueTooltip>
+
+  <!-- EN: Treadmill run -->
+  <treadmill_name>Course sur tapis</treadmill_name>
+
+  <!-- EN: Bench press -->
+  <benchpress_name>Développé couché</benchpress_name>
+
+  <!-- EN: Swissball leg lift -->
+  <sbll_name>Relevé de jambes sur ballon</sbll_name>
+
+  <!-- EN: Bicep curl -->
+  <bicepcurl_name>Curl biceps</bicepcurl_name>
+
+  <!-- EN: Overhead shoulder press -->
+  <overheadshoulderpress_name>Développé militaire</overheadshoulderpress_name>
+
+  <!-- EN: Kettlebell swing -->
+  <kettlebellswing_name>Swing de kettlebell</kettlebellswing_name>
+
+  <!-- EN: Reactive training -->
+  <reactivetraining_name>Entraînement réactif</reactivetraining_name>
+
+</LanguageData>

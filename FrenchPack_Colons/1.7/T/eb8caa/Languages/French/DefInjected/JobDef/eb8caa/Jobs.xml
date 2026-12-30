@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Jogging. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_Jogging.reportString>fait du jogging.</Rimbody_Jogging.reportString>
+
+  <!-- EN: Doing Pushups. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoStrengthPushUps.reportString>fait des pompes.</Rimbody_DoStrengthPushUps.reportString>
+
+  <!-- EN: Lifting Chunk. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoChunkLifting.reportString>soulève un bloc de roche.</Rimbody_DoChunkLifting.reportString>
+
+  <!-- EN: Doing Chunk overhead press. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoChunkOverheadPress.reportString>fait du développé militaire avec un bloc de roche.</Rimbody_DoChunkOverheadPress.reportString>
+
+  <!-- EN: Doing Chunk squats. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoChunkSquats.reportString>fait des squats avec un bloc de roche.</Rimbody_DoChunkSquats.reportString>
+
+  <!-- EN: Doing Plank -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoBodyWeightPlank.reportString>fait du gainage.</Rimbody_DoBodyWeightPlank.reportString>
+
+  <!-- EN: Doing strength work out. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoStrengthLifting.reportString>fait un entraînement de force.</Rimbody_DoStrengthLifting.reportString>
+
+  <!-- EN: Doing balanced work out. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoBalanceLifting.reportString>fait un entraînement d'équilibre.</Rimbody_DoBalanceLifting.reportString>
+
+  <!-- EN: Doing strength work out. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoStrengthBuilding.reportString>fait un entraînement de force.</Rimbody_DoStrengthBuilding.reportString>
+
+  <!-- EN: Doing balanced work out. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoBalanceBuilding.reportString>fait un entraînement d'équilibre.</Rimbody_DoBalanceBuilding.reportString>
+
+  <!-- EN: Doing cardio work out. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_DoCardioBuilding.reportString>fait un entraînement de cardio.</Rimbody_DoCardioBuilding.reportString>
+
+  <!-- EN: recovering. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_RecoverWander.reportString>récupère.</Rimbody_RecoverWander.reportString>
+
+  <!-- EN: recovering. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Rimbody_RecoverWait.reportString>récupère.</Rimbody_RecoverWait.reportString>
+
+</LanguageData>

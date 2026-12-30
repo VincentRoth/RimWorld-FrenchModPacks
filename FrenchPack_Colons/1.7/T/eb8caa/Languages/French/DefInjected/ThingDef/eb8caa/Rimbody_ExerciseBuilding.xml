@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: weight rack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Rimbody_WeightRack.label>râtelier à poids</Rimbody_WeightRack.label>
+
+  <!-- EN: A sturdy rack used to store weights. Keeps equipment organized and easily accessible, improving workout efficiency of nearby workout equipment by allowing quick access to different weights. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_WeightRack.description>Un solide râtelier pour ranger des poids. Il garde le matériel en ordre et à portée de main, ce qui améliore l'efficacité d'entraînement des équipements de sport voisins grâce à un accès rapide à différents poids.</Rimbody_WeightRack.description>
+
+  <!-- EN: flat bench -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Rimbody_FlatBench.label>banc plat</Rimbody_FlatBench.label>
+
+  <!-- EN: A simple bench for your character to sit or lie on while using exercise equipment. It provides stability, increasing workout efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_FlatBench.description>Un simple banc sur lequel s'asseoir ou s'allonger pour utiliser l'équipement de sport. Il apporte de la stabilité et améliore l'efficacité d'entraînement.</Rimbody_FlatBench.description>
+
+  <!-- EN: exercise mat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Rimbody_ExerciseMat.label>tapis d'exercice</Rimbody_ExerciseMat.label>
+
+  <!-- EN: A cushioned mat for floor-based workouts. It enhances comfort and safety during exercises like yoga, stretching, or core training, increasing efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_ExerciseMat.description>Un tapis rembourré pour les exercices au sol. Il améliore le confort et la sécurité pendant le yoga, les étirements ou le renforcement des abdominaux, et donc l'efficacité.</Rimbody_ExerciseMat.description>
+
+  <!-- EN: treadmill -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Rimbody_Treadmill.label>tapis de course</Rimbody_Treadmill.label>
+
+  <!-- EN: An indoor cardio machine that simulates walking or running. Ideal for improving stamina and cardiovascular health. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_Treadmill.description>Un appareil de cardio d'intérieur qui simule la marche ou la course. Idéal pour améliorer l'endurance et la santé cardiovasculaire.</Rimbody_Treadmill.description>
+
+  <!-- EN: exercise bike -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Rimbody_ExerciseBike.label>vélo d'appartement</Rimbody_ExerciseBike.label>
+
+  <!-- EN: A stationary bike used for cardio training. Builds endurance and works the glutes and thighs more intensely than running. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_ExerciseBike.description>Un vélo fixe utilisé pour l'entraînement de cardio. Il développe l'endurance et fait travailler les fessiers et les cuisses plus intensément que la course.</Rimbody_ExerciseBike.description>
+
+  <!-- EN: weight bench set -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Rimbody_WeightBench.label>banc de musculation</Rimbody_WeightBench.label>
+
+  <!-- EN: A sturdy bench designed for performing bench presses, allowing users to safely lift heavy weights while targeting the chest, shoulders, and triceps. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_WeightBench.description>Un banc solide conçu pour le développé couché. Il permet de soulever des poids lourds en toute sécurité en faisant travailler les pectoraux, les épaules et les triceps.</Rimbody_WeightBench.description>
+
+  <!-- EN: barbell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Rimbody_Barbell.label>barre d'haltère</Rimbody_Barbell.label>
+
+  <!-- EN: A long metal bar with adjustable weight plates on either side. Essential for heavy strength training such as squats and deadlifts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_Barbell.description>Une longue barre métallique avec des disques de poids réglables de chaque côté. Indispensable pour la musculation lourde, comme les squats et le soulevé de terre.</Rimbody_Barbell.description>
+
+  <!-- EN: primitive barbell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Rimbody_PrimitiveBarbell.label>barre d'haltère primitive</Rimbody_PrimitiveBarbell.label>
+
+  <!-- EN: A rudimentary barbell crafted from stone and wood. Used for various strength training exercises. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_PrimitiveBarbell.description>Une barre d'haltère rudimentaire faite de pierre et de bois. Elle sert à divers exercices de musculation.</Rimbody_PrimitiveBarbell.description>
+
+  <!-- EN: pull up bars -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Rimbody_PullupBars.label>barres de traction</Rimbody_PullupBars.label>
+
+  <!-- EN: A bar fixed at a height to support bodyweight exercises such as pull-ups and dips to strengthen the back, arms, and core muscles. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_PullupBars.description>Une barre fixée en hauteur pour les exercices au poids du corps, comme les tractions et les dips, qui renforcent le dos, les bras et les abdominaux.</Rimbody_PullupBars.description>
+
+  <!-- EN: spinning dummy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Rimbody_SpinningDummy.label>mannequin rotatif</Rimbody_SpinningDummy.label>
+
+  <!-- EN: A rotating combat dummy used for agility, timing, and striking drills. Helps improve reflexes and balance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_SpinningDummy.description>Un mannequin de combat rotatif pour travailler l'agilité, le timing et les frappes. Il aide à améliorer les réflexes et l'équilibre.</Rimbody_SpinningDummy.description>
+
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Clear Snow -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 10) max=10 -->
+  <FSFSnow.labelShort>déneigeur</FSFSnow.labelShort>
+
+  <!-- EN: Shoveller -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFSnow.pawnLabel>Déneigeur</FSFSnow.pawnLabel>
+
+  <!-- EN: clearing -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFSnow.gerundLabel>déneigement</FSFSnow.gerundLabel>
+
+  <!-- EN: Clear snow in the home area. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFSnow.description>Dégager la neige dans la zone de la base.</FSFSnow.description>
+
+  <!-- EN: Clear -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFSnow.verb>Déneiger</FSFSnow.verb>
+
+</LanguageData>

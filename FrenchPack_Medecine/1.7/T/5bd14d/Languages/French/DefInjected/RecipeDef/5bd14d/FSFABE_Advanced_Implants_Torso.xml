@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install thermoregulator module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <InstallFSFImplantTorsoClimateControl.label>installer un module thermorégulateur</InstallFSFImplantTorsoClimateControl.label>
+
+  <!-- EN: Install a thermoregulator module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantTorsoClimateControl.description>Installe un module thermorégulateur.</InstallFSFImplantTorsoClimateControl.description>
+
+  <!-- EN: Installing thermoregulator module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantTorsoClimateControl.jobString>Installe un module thermorégulateur.</InstallFSFImplantTorsoClimateControl.jobString>
+
+  <!-- EN: remove thermoregulator module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <RemoveFSFImplantTorsoClimateControl.label>retirer un module thermorégulateur</RemoveFSFImplantTorsoClimateControl.label>
+
+  <!-- EN: Remove thermoregulator module -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantTorsoClimateControl.description>Retire un module thermorégulateur.</RemoveFSFImplantTorsoClimateControl.description>
+
+  <!-- EN: Removing thermoregulator module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantTorsoClimateControl.jobString>Retire un module thermorégulateur.</RemoveFSFImplantTorsoClimateControl.jobString>
+
+  <!-- EN: install environmental filter -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <InstallFSFImplantTorsoRespirator.label>installer un filtre environnemental</InstallFSFImplantTorsoRespirator.label>
+
+  <!-- EN: Install a environmental filter. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantTorsoRespirator.description>Installe un filtre environnemental.</InstallFSFImplantTorsoRespirator.description>
+
+  <!-- EN: Installing environmental filter. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantTorsoRespirator.jobString>Installe un filtre environnemental.</InstallFSFImplantTorsoRespirator.jobString>
+
+  <!-- EN: remove environmental filter -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <RemoveFSFImplantTorsoRespirator.label>retirer un filtre environnemental</RemoveFSFImplantTorsoRespirator.label>
+
+  <!-- EN: Remove environmental filter. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantTorsoRespirator.description>Retire un filtre environnemental.</RemoveFSFImplantTorsoRespirator.description>
+
+  <!-- EN: Removing environmental filter. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantTorsoRespirator.jobString>Retire un filtre environnemental.</RemoveFSFImplantTorsoRespirator.jobString>
+
+  <!-- EN: install EMP shield -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <InstallFSFImplantEMPShield.label>installer un bouclier IEM</InstallFSFImplantEMPShield.label>
+
+  <!-- EN: Install a EMP shield. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantEMPShield.description>Installe un bouclier IEM.</InstallFSFImplantEMPShield.description>
+
+  <!-- EN: Installing EMP shield. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantEMPShield.jobString>Installe un bouclier IEM.</InstallFSFImplantEMPShield.jobString>
+
+  <!-- EN: remove EMP shield -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <RemoveFSFImplantEMPShield.label>retirer un bouclier IEM</RemoveFSFImplantEMPShield.label>
+
+  <!-- EN: Remove EMP shield. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantEMPShield.description>Retire un bouclier IEM.</RemoveFSFImplantEMPShield.description>
+
+  <!-- EN: Removing EMP shield. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantEMPShield.jobString>Retire un bouclier IEM.</RemoveFSFImplantEMPShield.jobString>
+
+</LanguageData>

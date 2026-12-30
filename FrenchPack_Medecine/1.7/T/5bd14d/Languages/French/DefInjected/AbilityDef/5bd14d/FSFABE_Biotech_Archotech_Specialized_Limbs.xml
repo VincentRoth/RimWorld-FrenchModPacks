@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: administer medical care -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <FSFArchotechMedic.label>soins médicaux</FSFArchotechMedic.label>
+
+  <!-- EN: Use special glands in the wrists to secrete a medical gel to quickly tend someone's wounds. The gel itself is filled with short lived mechanites that promote healing. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFArchotechMedic.description>Utilise des glandes spéciales dans les poignets pour sécréter un gel médical et soigner rapidement les blessures de quelqu'un. Le gel est rempli de mécanites à courte durée de vie qui favorisent la guérison.</FSFArchotechMedic.description>
+
+  <!-- EN: administer healing serum -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 24) max=22 -->
+  <FSFArchotechHealSerum.label>sérum de guérison</FSFArchotechHealSerum.label>
+
+  <!-- EN: Simply through touch a dose of super mechanites can be passed through pores in the skin.  The mechanites are tuned to heal health conditions, they will target and heal the single worst health condition affecting someone at any given time. It works even on health conditions that would otherwise be incurable. The mechanites can even transmute themselves into organic matter, forming new limbs or organs as needed. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFArchotechHealSerum.description>Un simple contact suffit pour transmettre une dose de super-mécanites par les pores de la peau. Les mécanites sont réglées pour guérir les affections : elles ciblent et guérissent la pire affection dont souffre une personne à un moment donné. Cela fonctionne même sur des affections autrement incurables. Les mécanites peuvent même se transmuter en matière organique et former de nouveaux membres ou organes selon les besoins.</FSFArchotechHealSerum.description>
+
+</LanguageData>

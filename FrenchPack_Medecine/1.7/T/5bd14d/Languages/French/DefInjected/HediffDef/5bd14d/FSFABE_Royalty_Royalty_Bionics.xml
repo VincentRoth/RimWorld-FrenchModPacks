@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: gastro-analyzer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- FR du jeu de base : gastro-analyseur -->
+  <!-- Auto (officiel) : à relire -->
+  <GastroAnalyzer.label>gastro-analyseur</GastroAnalyzer.label>
+
+  <!-- EN: a gastro-analyzer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- FR du jeu de base : un gastro-analyseur -->
+  <!-- Auto (officiel) : à relire -->
+  <GastroAnalyzer.labelNoun>un gastro-analyseur</GastroAnalyzer.labelNoun>
+
+  <!-- EN: An installed gastro-analyzer. Enhances the sense of smell, with a focus towards food-related smells. A multi-layered ultrafine absorption mesh detects compounds in the air. A microprocessor formats the readings into an olfactory nerve signal to send to the brain through a nerve-link interface. The result is that the user can smell foods with a depth, richness, and precision unknown among unenhanced humans, allowing them to cook more effectively. The whole unit is small enough to be installed in the nose without affecting the user's appearance. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- FR du jeu de base : Un gastro-analyseur installé. -->
+  <GastroAnalyzer.description>Un gastro-analyseur installé. Améliore le sens de l'odorat, en mettant l'accent sur les odeurs liées à l'alimentation. Un maillage d'absorption ultrafine et multicouche détecte les composés dans l'air. Un microprocesseur formate les lectures en un signal nerveux olfactif à envoyer au cerveau via une interface de liaison neuronale. Le résultat est que l'utilisateur peut sentir les aliments avec une profondeur, une richesse et une précision inconnues chez les humains non améliorés, ce qui leur permet de cuisiner plus efficacement. L'ensemble est suffisamment petit pour être installé dans le nez sans affecter l'apparence de l'utilisateur.</GastroAnalyzer.description>
+
+</LanguageData>

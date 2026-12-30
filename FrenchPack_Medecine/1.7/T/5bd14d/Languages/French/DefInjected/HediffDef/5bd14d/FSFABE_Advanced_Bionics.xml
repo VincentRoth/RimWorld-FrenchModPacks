@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionic ear -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicEar.label>oreille bionique avancée</FSFAdvBionicEar.label>
+
+  <!-- EN: a advanced bionic ear -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicEar.labelNoun>une oreille bionique avancée</FSFAdvBionicEar.labelNoun>
+
+  <!-- EN: An installed advanced bionic ear.  A highly advanced artificial ear made using cutting edge ultratech techniques.  It provides high quality and precise audio filtering allowing the user to pick out or block specific sounds amidst an assortment of noises.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicEar.description>Une oreille bionique avancée installée. Une oreille artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Elle filtre le son avec précision et qualité, ce qui permet à l'utilisateur d'isoler ou de bloquer des sons précis au milieu de bruits variés. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, elle se répare au fil du temps.</FSFAdvBionicEar.description>
+
+  <!-- EN: advanced bionic eye -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicEye.label>œil bionique avancé</FSFAdvBionicEye.label>
+
+  <!-- EN: an advanced bionic eye -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicEye.labelNoun>un œil bionique avancé</FSFAdvBionicEye.labelNoun>
+
+  <!-- EN: An installed advanced bionic eye.  A highly advanced artificial eye made using cutting edge ultratech techniques.  It provides high quality visual acuity with zoom functionality and the ability to switch vision modes to view spectrums normally not visible to the naked eye.  It’s fitted with a low intelligent microcomputer which helps highlight useful visual information.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicEye.description>Un œil bionique avancé installé. Un œil artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une excellente acuité visuelle, un zoom et la possibilité de changer de mode de vision pour voir des spectres normalement invisibles à l'œil nu. Il est équipé d'un micro-ordinateur peu intelligent qui met en évidence les informations visuelles utiles. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.</FSFAdvBionicEye.description>
+
+  <!-- EN: advanced bionic jaw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicJaw.label>mâchoire bionique avancée</FSFAdvBionicJaw.label>
+
+  <!-- EN: a advanced bionic jaw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicJaw.labelNoun>une mâchoire bionique avancée</FSFAdvBionicJaw.labelNoun>
+
+  <!-- EN: An installed advanced bionic jaw.  A highly advanced artificial jaw made using cutting edge ultratech techniques.  It has a crushing strength capable of shattering bones and crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicJaw.description>Une mâchoire bionique avancée installée. Une mâchoire artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Sa puissance d'écrasement peut briser des os et broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, elle se répare au fil du temps.</FSFAdvBionicJaw.description>
+
+  <!-- EN: teeth -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFAdvBionicJaw.comps.HediffComp_VerbGiver.tools.teeth.label>dents</FSFAdvBionicJaw.comps.HediffComp_VerbGiver.tools.teeth.label>
+
+  <!-- EN: advanced bionic arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicArm.label>bras bionique avancé</FSFAdvBionicArm.label>
+
+  <!-- EN: an advanced bionic arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicArm.labelNoun>un bras bionique avancé</FSFAdvBionicArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicArm.description>Un bras bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.</FSFAdvBionicArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: advanced bionic spine -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicSpine.label>colonne vertébrale bionique avancée</FSFAdvBionicSpine.label>
+
+  <!-- EN: a advanced bionic spine -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicSpine.labelNoun>une colonne vertébrale bionique avancée</FSFAdvBionicSpine.labelNoun>
+
+  <!-- EN: An installed advanced bionic spine.  A highly advanced artificial spine made using cutting edge ultratech techniques.  It provides a significant increase to flexibility and movement allowing a much larger degree of motion than a regular spine.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicSpine.description>Une colonne vertébrale bionique avancée installée. Une colonne vertébrale artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Elle améliore nettement la souplesse et le mouvement, avec une amplitude bien plus grande que celle d'une colonne vertébrale ordinaire. Elle est aussi dure que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.</FSFAdvBionicSpine.description>
+
+  <!-- EN: advanced bionic heart -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFAdvBionicHeart.label>cœur bionique avancé</FSFAdvBionicHeart.label>
+
+  <!-- EN: a advanced bionic heart -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FSFAdvBionicHeart.labelNoun>un cœur bionique avancé</FSFAdvBionicHeart.labelNoun>
+
+  <!-- EN: An installed advanced bionic heart.  A highly advanced artificial heart made using cutting edge ultratech techniques.  It’s synthetic muscle fibres simulates a realistic heartbeat.  While its enhanced blood pumping improves consciousness, helps with movement and promotes a better night’s rest.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicHeart.description>Un cœur bionique avancé installé. Un cœur artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Ses fibres musculaires synthétiques simulent un rythme cardiaque réaliste. Son pompage sanguin amélioré augmente la conscience, facilite le mouvement et favorise un meilleur repos nocturne. Il est aussi dur que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.</FSFAdvBionicHeart.description>
+
+  <!-- EN: advanced bionic lung -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFAdvBionicLung.label>poumon bionique avancé</FSFAdvBionicLung.label>
+
+  <!-- EN: a advanced bionic lung -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FSFAdvBionicLung.labelNoun>un poumon bionique avancé</FSFAdvBionicLung.labelNoun>
+
+  <!-- EN: An installed advanced bionic lung.  A highly advanced artificial lung made using cutting edge ultratech techniques.  It provides enhanced breathing which improves consciousness, helps with movement and promotes a better night’s rest.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nIt’s microfilters reduce the intake of environmental toxins allowing the user to survive longer in polluted environments.  Additionally, it negates the irritation of acidic smoke and prevents lung rot in this lung. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicLung.description>Un poumon bionique avancé installé. Un poumon artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il améliore la respiration, ce qui augmente la conscience, facilite le mouvement et favorise un meilleur repos nocturne. Il est aussi dur que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.\n\nSes microfiltres réduisent l'absorption de toxines environnementales, ce qui permet à l'utilisateur de survivre plus longtemps dans les milieux pollués. De plus, il supprime l'irritation due à la fumée acide et empêche la pourriture pulmonaire dans ce poumon.</FSFAdvBionicLung.description>
+
+  <!-- EN: advanced bionic kidney -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FSFAdvBionicKidney.label>rein bionique avancé</FSFAdvBionicKidney.label>
+
+  <!-- EN: a advanced bionic kidney -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <FSFAdvBionicKidney.labelNoun>un rein bionique avancé</FSFAdvBionicKidney.labelNoun>
+
+  <!-- EN: An installed advanced bionic kidney.  A highly advanced artificial kidney made using cutting edge ultratech techniques.  It provides enhanced blood filtration which helps fight against diseases and infections.  Using a series of nanofilters, it can rapidly remove a vast range of toxins from the blood, making it effective against environmental toxins, venoms, and injected poisons.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicKidney.description>Un rein bionique avancé installé. Un rein artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il améliore la filtration du sang, ce qui aide à combattre les maladies et les infections. Une série de nanofiltres lui permet d'éliminer rapidement du sang un large éventail de toxines : il est efficace contre les toxines environnementales, les venins et les poisons injectés. Il est aussi dur que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.</FSFAdvBionicKidney.description>
+
+  <!-- EN: advanced bionic liver -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFAdvBionicLiver.label>foie bionique avancé</FSFAdvBionicLiver.label>
+
+  <!-- EN: a advanced bionic liver -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FSFAdvBionicLiver.labelNoun>un foie bionique avancé</FSFAdvBionicLiver.labelNoun>
+
+  <!-- EN: An installed advanced bionic liver.  A highly advanced artificial liver made using cutting edge ultratech techniques.  It provides enhanced blood filtration which helps fight against diseases and infections.  It also provides enhanced metabolism which helps promote a better night’s rest.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicLiver.description>Un foie bionique avancé installé. Un foie artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il améliore la filtration du sang, ce qui aide à combattre les maladies et les infections. Il améliore aussi le métabolisme, ce qui favorise un meilleur repos nocturne. Il est aussi dur que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.</FSFAdvBionicLiver.description>
+
+  <!-- EN: advanced bionic stomach -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FSFAdvBionicStomach.label>estomac bionique avancé</FSFAdvBionicStomach.label>
+
+  <!-- EN: a advanced bionic stomach -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvBionicStomach.labelNoun>un estomac bionique avancé</FSFAdvBionicStomach.labelNoun>
+
+  <!-- EN: An installed advanced bionic stomach.  A highly advanced artificial stomach made using cutting edge ultratech techniques.  It provides enhanced metabolism which helps promote a better night’s rest.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicStomach.description>Un estomac bionique avancé installé. Un estomac artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il améliore le métabolisme, ce qui favorise un meilleur repos nocturne. Il est aussi dur que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.</FSFAdvBionicStomach.description>
+
+  <!-- EN: advanced bionic leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicLeg.label>jambe bionique avancée</FSFAdvBionicLeg.label>
+
+  <!-- EN: an advanced bionic leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFAdvBionicLeg.labelNoun>une jambe bionique avancée</FSFAdvBionicLeg.labelNoun>
+
+  <!-- EN: An installed advanced bionic leg.  A highly advanced artificial leg made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with speed fast enough to keep pace with cars.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicLeg.description>Une jambe bionique avancée installée. Une jambe artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Elle offre une motricité fluide, précise au micromètre, et une vitesse suffisante pour suivre des voitures. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, elle se répare au fil du temps.</FSFAdvBionicLeg.description>
+
+  <!-- EN: positronic brain -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFAdvBionicBrain.label>cerveau positronique</FSFAdvBionicBrain.label>
+
+  <!-- EN: a positronic brain -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FSFAdvBionicBrain.labelNoun>un cerveau positronique</FSFAdvBionicBrain.labelNoun>
+
+  <!-- EN: An installed positronic brain.  A highly advanced artificial brain made using cutting edge ultratech techniques.  This sophisticated computation device is designed to house a human or artificial intelligence.  Its design elevates a person’s consciousness to an entirely new level greatly increasing their cognitive abilities.  It’s primarily used to transfer a person’s consciousness to fight against the slow endless march of time and its effects on organic body parts.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nWarning: Due to the nature of its design it is incompatible with brain implants. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicBrain.description>Un cerveau positronique installé. Un cerveau artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Ce dispositif de calcul sophistiqué est conçu pour accueillir une intelligence humaine ou artificielle. Sa conception élève la conscience d'une personne à un tout autre niveau et augmente considérablement ses capacités cognitives. Il sert surtout à transférer la conscience d'une personne pour lutter contre la lente et interminable marche du temps et ses effets sur les organes biologiques. Il est aussi dur que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.\n\nAvertissement : de par sa conception, il est incompatible avec les implants cérébraux.</FSFAdvBionicBrain.description>
+
+</LanguageData>

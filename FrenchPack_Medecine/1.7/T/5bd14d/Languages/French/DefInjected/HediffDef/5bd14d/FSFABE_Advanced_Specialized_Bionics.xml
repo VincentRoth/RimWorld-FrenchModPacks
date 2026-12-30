@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionic construction arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <FSFAdvBionicConstructionArm.label>bras de construction bionique avancé</FSFAdvBionicConstructionArm.label>
+
+  <!-- EN: a advanced bionic construction arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <FSFAdvBionicConstructionArm.labelNoun>un bras de construction bionique avancé</FSFAdvBionicConstructionArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic construction arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm houses a wide range of tools commonly used in a variety of construction tasks attached to telescoping appendages capable of independent movement.  It allows the user to perform several tasks simultaneously greatly increasing their working speed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicConstructionArm.description>Un bras de construction bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras renferme de nombreux outils couramment utilisés dans les travaux de construction, fixés à des appendices télescopiques capables de bouger de façon indépendante. L'utilisateur peut ainsi effectuer plusieurs tâches à la fois, ce qui augmente considérablement sa vitesse de travail.</FSFAdvBionicConstructionArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicConstructionArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicConstructionArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: advanced bionic chef arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <FSFAdvBionicCookingArm.label>bras de cuisine bionique avancé</FSFAdvBionicCookingArm.label>
+
+  <!-- EN: a advanced bionic chef arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFAdvBionicCookingArm.labelNoun>un bras de cuisine bionique avancé</FSFAdvBionicCookingArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic chef arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm houses a wide range of tools commonly used in a variety of culinary tasks attached to telescoping finger-like appendages capable of independent movement.  It allows the user to perform several tasks simultaneously greatly increasing their working speed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicCookingArm.description>Un bras de cuisine bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras renferme de nombreux outils couramment utilisés en cuisine, fixés à des appendices télescopiques en forme de doigts capables de bouger de façon indépendante. L'utilisateur peut ainsi effectuer plusieurs tâches à la fois, ce qui augmente considérablement sa vitesse de travail.</FSFAdvBionicCookingArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicCookingArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicCookingArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: advanced bionic production arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <FSFAdvBionicCraftingArm.label>bras de production bionique avancé</FSFAdvBionicCraftingArm.label>
+
+  <!-- EN: a advanced bionic production arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <FSFAdvBionicCraftingArm.labelNoun>un bras de production bionique avancé</FSFAdvBionicCraftingArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic production arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm houses a wide range of tools commonly used in a variety of production tasks attached to telescoping finger-like appendages capable of independent movement.  It allows the user to perform several tasks simultaneously greatly increasing their working speed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicCraftingArm.description>Un bras de production bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras renferme de nombreux outils couramment utilisés dans les travaux de production, fixés à des appendices télescopiques en forme de doigts capables de bouger de façon indépendante. L'utilisateur peut ainsi effectuer plusieurs tâches à la fois, ce qui augmente considérablement sa vitesse de travail.</FSFAdvBionicCraftingArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicCraftingArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicCraftingArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: advanced bionic power arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvBionicPowerArm.label>bras motorisé bionique avancé</FSFAdvBionicPowerArm.label>
+
+  <!-- EN: a advanced bionic power arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicPowerArm.labelNoun>un bras motorisé bionique avancé</FSFAdvBionicPowerArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic power arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm has a reinforced design for enhanced durability and makes use of an isolated self-charging power system to significantly increase the strength beyond the normal output for use in close quarters combat.  It houses a retractable crystal-metallic blade infused with mechanites that maintains a mono-molecular cutting edge for cleaving through ultratech armor. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicPowerArm.description>Un bras motorisé bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras a une structure renforcée pour plus de durabilité et utilise un système d'alimentation isolé et autorechargeable qui porte sa force bien au-delà de la normale pour le combat rapproché. Il renferme une lame rétractable en cristal métallique imprégnée de mécanites, qui conserve un tranchant monomoléculaire capable de fendre les armures ultratech.</FSFAdvBionicPowerArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicPowerArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicPowerArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFAdvBionicPowerArm.comps.HediffComp_VerbGiver.tools.edge.label>tranchant</FSFAdvBionicPowerArm.comps.HediffComp_VerbGiver.tools.edge.label>
+
+  <!-- EN: point -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFAdvBionicPowerArm.comps.HediffComp_VerbGiver.tools.point.label>pointe</FSFAdvBionicPowerArm.comps.HediffComp_VerbGiver.tools.point.label>
+
+  <!-- EN: advanced bionic breaching arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FSFAdvBionicBreachArm.label>bras d'effraction bionique avancé</FSFAdvBionicBreachArm.label>
+
+  <!-- EN: a advanced bionic breaching arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <FSFAdvBionicBreachArm.labelNoun>un bras d'effraction bionique avancé</FSFAdvBionicBreachArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic breaching arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm has a reinforced design for enhanced durability and makes use of an isolated self-charging power system to significantly increase the strength beyond the normal output for use in close quarters combat and demolition.  Upon impact the hand vents out a concussion force from the pores on the skin which specializes in demolishing walls and structures. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicBreachArm.description>Un bras d'effraction bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras a une structure renforcée pour plus de durabilité et utilise un système d'alimentation isolé et autorechargeable qui porte sa force bien au-delà de la normale pour le combat rapproché et la démolition. À l'impact, la main libère par les pores de la peau une onde de choc idéale pour démolir les murs et les structures.</FSFAdvBionicBreachArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicBreachArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicBreachArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: advanced bionic shocker arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicTaserArm.label>bras électrochoc bionique avancé</FSFAdvBionicTaserArm.label>
+
+  <!-- EN: a advanced bionic shocker arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FSFAdvBionicTaserArm.labelNoun>un bras électrochoc bionique avancé</FSFAdvBionicTaserArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic shocker arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm has a reinforced design for enhanced durability and makes use of an isolated self-charging power system to unleash a devastating electrical shock capable of rendering even large animals unconscious.  Its only design flaw is the unit requires a few moments to gather the necessary energy to discharge an attack which leaves the user temporarily vulnerable.  It’s also capable of unleashing low level electromagnetic pulses through impacts without interfering with the unit’s primary function.\n\nNote: Rimworld has a built-in instant death chance when enemies are downed that scales with population.  To bypass this mechanic and use this bionic without randomly killing enemies you'll need to use a mod or tweak your storyteller settings to remove the instant down chance. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicTaserArm.description>Un bras électrochoc bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras a une structure renforcée pour plus de durabilité et utilise un système d'alimentation isolé et autorechargeable pour libérer une décharge électrique dévastatrice, capable d'assommer même les grands animaux. Son seul défaut de conception : il lui faut quelques instants pour accumuler l'énergie nécessaire à une attaque, ce qui laisse l'utilisateur temporairement vulnérable. Il peut aussi émettre de faibles impulsions électromagnétiques lors des impacts, sans perturber sa fonction principale.\n\nRemarque : RimWorld comporte une probabilité de mort instantanée des ennemis mis à terre, qui augmente avec la population. Pour contourner ce mécanisme et utiliser cette bionique sans tuer des ennemis au hasard, il faut utiliser un mod ou modifier les paramètres du narrateur pour supprimer cette probabilité.</FSFAdvBionicTaserArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicTaserArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicTaserArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: advanced bionic shocker jaw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicTaserJaw.label>mâchoire électrochoc bionique avancée</FSFAdvBionicTaserJaw.label>
+
+  <!-- EN: a advanced bionic shocker jaw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FSFAdvBionicTaserJaw.labelNoun>une mâchoire électrochoc bionique avancée</FSFAdvBionicTaserJaw.labelNoun>
+
+  <!-- EN: An installed advanced shocker jaw.  A highly advanced artificial jaw made using cutting edge ultratech techniques.  It has a crushing strength capable of shattering bones and crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe jaw has a reinforced design for enhanced durability and makes use of an isolated self-charging power system to unleash a devastating electrical shock capable of rendering even large animals unconscious.  Its only design flaw is the unit requires a few moments to gather the necessary energy to discharge an attack which leaves the user temporarily vulnerable.  It’s also capable of unleashing low level electromagnetic pulses through bites without interfering with the unit’s primary function.\n\nNote: Rimworld has a built-in instant death chance when enemies are downed that scales with population.  To bypass this mechanic and use this bionic without randomly killing enemies you'll need to use a mod or tweak your storyteller settings to remove the instant down chance. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicTaserJaw.description>Une mâchoire électrochoc bionique avancée installée. Une mâchoire artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Sa puissance d'écrasement peut briser des os et broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, elle se répare au fil du temps.\n\nLa mâchoire a une structure renforcée pour plus de durabilité et utilise un système d'alimentation isolé et autorechargeable pour libérer une décharge électrique dévastatrice, capable d'assommer même les grands animaux. Son seul défaut de conception : il lui faut quelques instants pour accumuler l'énergie nécessaire à une attaque, ce qui laisse l'utilisateur temporairement vulnérable. Elle peut aussi émettre de faibles impulsions électromagnétiques lors des morsures, sans perturber sa fonction principale.\n\nRemarque : RimWorld comporte une probabilité de mort instantanée des ennemis mis à terre, qui augmente avec la population. Pour contourner ce mécanisme et utiliser cette bionique sans tuer des ennemis au hasard, il faut utiliser un mod ou modifier les paramètres du narrateur pour supprimer cette probabilité.</FSFAdvBionicTaserJaw.description>
+
+  <!-- EN: teeth -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFAdvBionicTaserJaw.comps.HediffComp_VerbGiver.tools.teeth.label>dents</FSFAdvBionicTaserJaw.comps.HediffComp_VerbGiver.tools.teeth.label>
+
+  <!-- EN: electric shock -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <FSFEffectTaser.label>décharge électrique</FSFEffectTaser.label>
+
+  <!-- EN: The lingering effects of an immense electrical shock that incapacitates a target. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFEffectTaser.description>Les effets persistants d'une énorme décharge électrique qui neutralise la cible.</FSFEffectTaser.description>
+
+  <!-- EN: electric shock -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <FSFEffectTaser.labelNoun>une décharge électrique</FSFEffectTaser.labelNoun>
+
+  <!-- EN: advanced bionic cleaner leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicCleanerLeg.label>jambe nettoyeuse bionique avancée</FSFAdvBionicCleanerLeg.label>
+
+  <!-- EN: a advanced bionic cleaner leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FSFAdvBionicCleanerLeg.labelNoun>une jambe nettoyeuse bionique avancée</FSFAdvBionicCleanerLeg.labelNoun>
+
+  <!-- EN: An installed advanced bionic cleaner leg.  A highly advanced artificial leg made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with speed fast enough to keep pace with cars.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe leg houses a wide range of tools commonly used in a variety of cleaning tasks attached to telescoping appendages capable of independent movement.  It allows the user to perform several tasks simultaneously greatly increasing their working speed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicCleanerLeg.description>Une jambe nettoyeuse bionique avancée installée. Une jambe artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Elle offre une motricité fluide, précise au micromètre, et une vitesse suffisante pour suivre des voitures. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, elle se répare au fil du temps.\n\nLa jambe renferme de nombreux outils couramment utilisés dans les travaux de nettoyage, fixés à des appendices télescopiques capables de bouger de façon indépendante. L'utilisateur peut ainsi effectuer plusieurs tâches à la fois, ce qui augmente considérablement sa vitesse de travail.</FSFAdvBionicCleanerLeg.description>
+
+  <!-- EN: advanced bionic power leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvBionicPowerLeg.label>jambe motorisée bionique avancée</FSFAdvBionicPowerLeg.label>
+
+  <!-- EN: a advanced bionic power leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicPowerLeg.labelNoun>une jambe motorisée bionique avancée</FSFAdvBionicPowerLeg.labelNoun>
+
+  <!-- EN: An installed advanced bionic power leg.  A highly advanced artificial leg made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with speed fast enough to keep pace with cars.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe leg has a reinforced design for enhanced durability and makes use of an isolated self-charging power system to significantly increase the strength beyond the normal output for use in close quarters combat.  It houses sets of retractable crystal-metallic spikes in the knee and foot; they’re infused with mechanites that maintains a mono-molecular cutting edge for cleaving through ultratech armor. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicPowerLeg.description>Une jambe motorisée bionique avancée installée. Une jambe artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Elle offre une motricité fluide, précise au micromètre, et une vitesse suffisante pour suivre des voitures. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, elle se répare au fil du temps.\n\nLa jambe a une structure renforcée pour plus de durabilité et utilise un système d'alimentation isolé et autorechargeable qui porte sa force bien au-delà de la normale pour le combat rapproché. Elle renferme des pointes rétractables en cristal métallique dans le genou et le pied ; imprégnées de mécanites, elles conservent un tranchant monomoléculaire capable de fendre les armures ultratech.</FSFAdvBionicPowerLeg.description>
+
+  <!-- EN: kick -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <FSFAdvBionicPowerLeg.comps.HediffComp_VerbGiver.tools.kick.label>pied</FSFAdvBionicPowerLeg.comps.HediffComp_VerbGiver.tools.kick.label>
+
+  <!-- EN: knee spikes -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <FSFAdvBionicPowerLeg.comps.HediffComp_VerbGiver.tools.knee_spikes.label>pics de genou</FSFAdvBionicPowerLeg.comps.HediffComp_VerbGiver.tools.knee_spikes.label>
+
+  <!-- EN: foot spikes -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <FSFAdvBionicPowerLeg.comps.HediffComp_VerbGiver.tools.foot_spikes.label>pics de pied</FSFAdvBionicPowerLeg.comps.HediffComp_VerbGiver.tools.foot_spikes.label>
+
+</LanguageData>

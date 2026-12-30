@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: process seeds -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FSFProcessSeeds.label>traiter des graines</FSFProcessSeeds.label>
+
+  <!-- EN: process -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <FSFProcessSeeds.verb>traiter</FSFProcessSeeds.verb>
+
+  <!-- EN: processing at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : salvador143.mthings.geysers) : à relire -->
+  <FSFProcessSeeds.gerund>traite de la matière à</FSFProcessSeeds.gerund>
+
+  <!-- EN: extract vegetable milks -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vplantsemore) : à relire -->
+  <FSFVCE_DoBillsVegMilkExtractor.label>extraire des laits végétaux</FSFVCE_DoBillsVegMilkExtractor.label>
+
+  <!-- EN: extract vegetable milk -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vplantsemore) : à relire -->
+  <FSFVCE_DoBillsVegMilkExtractor.verb>extraire du lait végétal</FSFVCE_DoBillsVegMilkExtractor.verb>
+
+  <!-- EN: extracting vegetable milk at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vplantsemore) : à relire -->
+  <FSFVCE_DoBillsVegMilkExtractor.gerund>extrait du lait végétal sur</FSFVCE_DoBillsVegMilkExtractor.gerund>
+
+  <!-- EN: work at canning machine -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <FSFVCE_DoBillsCanning.label>travailler à la machine à conserves</FSFVCE_DoBillsCanning.label>
+
+  <!-- EN: can food -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <FSFVCE_DoBillsCanning.verb>mettre en conserve</FSFVCE_DoBillsCanning.verb>
+
+  <!-- EN: canning food at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <FSFVCE_DoBillsCanning.gerund>met en conserve</FSFVCE_DoBillsCanning.gerund>
+
+  <!-- EN: cook on meat mincer -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : farxmai2.vfestandalone) : à relire -->
+  <FSFFFE_DoBillsMeatMincer.label>cuisiner au hachoir à viande</FSFFFE_DoBillsMeatMincer.label>
+
+  <!-- EN: cook -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <FSFFFE_DoBillsMeatMincer.verb>cuisiner à</FSFFFE_DoBillsMeatMincer.verb>
+
+  <!-- EN: cooking at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFFFE_DoBillsMeatMincer.gerund>cuisine</FSFFFE_DoBillsMeatMincer.gerund>
+
+  <!-- EN: work on condiments at prep table -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <FSFVCE_DoBillsPrep.label>préparer des condiments à la table à condiments</FSFVCE_DoBillsPrep.label>
+
+  <!-- EN: prep condiments -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <FSFVCE_DoBillsPrep.verb>préparer des condiments</FSFVCE_DoBillsPrep.verb>
+
+  <!-- EN: working on condiments at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <FSFVCE_DoBillsPrep.gerund>prépare des condiments</FSFVCE_DoBillsPrep.gerund>
+
+  <!-- EN: brew at espresso machine -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vbrewecandt) : à relire -->
+  <FSFVBE_DoBillsEspressoMachine.label>préparer à la machine à expresso</FSFVBE_DoBillsEspressoMachine.label>
+
+  <!-- EN: brew -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vbrewecandt) : à relire -->
+  <FSFVBE_DoBillsEspressoMachine.verb>préparer</FSFVBE_DoBillsEspressoMachine.verb>
+
+  <!-- EN: brew at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vbrewecandt) : à relire -->
+  <FSFVBE_DoBillsEspressoMachine.gerund>prépare</FSFVBE_DoBillsEspressoMachine.gerund>
+
+</LanguageData>

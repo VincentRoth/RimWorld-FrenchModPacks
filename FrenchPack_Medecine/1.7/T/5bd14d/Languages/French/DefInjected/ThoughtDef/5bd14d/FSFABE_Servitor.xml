@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: servitor module -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFImplantBrainServitorHappy.stages.servitor_module.label>module de serviteur</FSFImplantBrainServitorHappy.stages.servitor_module.label>
+
+  <!-- EN: Serving others is your purpose.  PLEASE NO MORE!  Serving others makes you happy.  SOMEONE HELP ME!  Serving others brings you joy.  WHY WOULD SOMEONE DO THIS?  A good servant never rests.  STOP I'M BEGGING YOU, PLEASE STOP.  A good servant never speaks out of turn.  PLEASE LET ME DIE! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <FSFImplantBrainServitorHappy.stages.servitor_module.description>Servir les autres est votre but. PITIÉ, ARRÊTEZ ! Servir les autres vous rend heureux. QUE QUELQU'UN M'AIDE ! Servir les autres vous apporte de la joie. POURQUOI FAIRE UNE CHOSE PAREILLE ? Un bon serviteur ne se repose jamais. ARRÊTEZ, JE VOUS EN SUPPLIE, ARRÊTEZ. Un bon serviteur ne parle jamais sans y être invité. PITIÉ, LAISSEZ-MOI MOURIR !</FSFImplantBrainServitorHappy.stages.servitor_module.description>
+
+  <!-- EN: forced to obey -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFImplantBrainServitorHorror.stages.forced_to_obey.label>contraint d'obéir</FSFImplantBrainServitorHorror.stages.forced_to_obey.label>
+
+  <!-- EN: What have they done to me?  Something is forcing me to obey them.  I don't want to; I want to fight it but every time I try it hurts.  It hurts so much I want to cry, but I can't.  What sadistic person would do this? -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <FSFImplantBrainServitorHorror.stages.forced_to_obey.description>Qu'est-ce qu'ils m'ont fait ? Quelque chose me force à leur obéir. Je ne veux pas ; je veux résister, mais chaque fois que j'essaie, ça fait mal. Ça fait si mal que je voudrais pleurer, mais je ne peux pas. Qui peut être assez sadique pour faire ça ?</FSFImplantBrainServitorHorror.stages.forced_to_obey.description>
+
+  <!-- EN: servitor module -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFImplantBrainServitorBabyHappy.stages.servitor_module.label>module de serviteur</FSFImplantBrainServitorBabyHappy.stages.servitor_module.label>
+
+  <!-- EN: Serving others is your purpose.  Serving others is my purpose.  Serving others makes you happy.  Serving others makes me happy.  Serving others brings you joy.  Serving others brings me joy.  A good servant never rests.  A good servant never rests.  A good servant never speaks out of turn.  A good servant never speaks out of turn. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <FSFImplantBrainServitorBabyHappy.stages.servitor_module.description>Servir les autres est votre but. Servir les autres est mon but. Servir les autres vous rend heureux. Servir les autres fait mon bonheur. Servir les autres vous apporte de la joie. Servir les autres m'apporte de la joie. Un bon serviteur ne se repose jamais. Un bon serviteur ne se repose jamais. Un bon serviteur ne parle jamais sans y être invité. Un bon serviteur ne parle jamais sans y être invité.</FSFImplantBrainServitorBabyHappy.stages.servitor_module.description>
+
+</LanguageData>

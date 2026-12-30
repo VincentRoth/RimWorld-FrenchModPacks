@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install gastro-analyzer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- FR du jeu de base : installer un gastro-analyseur -->
+  <!-- Auto (officiel) : à relire -->
+  <InstallGastroAnalyzer.label>installer un gastro-analyseur</InstallGastroAnalyzer.label>
+
+  <!-- EN: Install a gastro-analyzer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Installer un gastro-analyseur. -->
+  <!-- Auto (officiel) : à relire -->
+  <InstallGastroAnalyzer.description>Installe un gastro-analyseur.</InstallGastroAnalyzer.description>
+
+  <!-- EN: Installing gastro-analyzer. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Installe un gastro-analyseur. -->
+  <!-- Auto (officiel) : à relire -->
+  <InstallGastroAnalyzer.jobString>Installe un gastro-analyseur.</InstallGastroAnalyzer.jobString>
+
+</LanguageData>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: reproduction controller -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FSFImplantReproduction.label>contrôleur de reproduction</FSFImplantReproduction.label>
+
+  <!-- EN: a reproduction controller -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFImplantReproduction.labelNoun>un contrôleur de reproduction</FSFImplantReproduction.labelNoun>
+
+  <!-- EN: An installed reproduction controller.  A small internal module designed to control the body’s reproduction functions.  Through the use of synthetic hormones and nanomachines the module is able to alter the user’s body achieving complete control of their organic functions relating to reproduction.\n\nThe implant will rapidly replenish a person's ovum allowing repeated extraction.  Also during pregnancy the implant will keep the body and its hormones in a stable state preventing resulting issues such as morning sickness and fluctuating moods. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantReproduction.description>Un contrôleur de reproduction installé. Un petit module interne conçu pour contrôler les fonctions reproductives du corps. Grâce à des hormones synthétiques et à des nanomachines, le module peut modifier le corps de l'utilisateur et contrôler entièrement ses fonctions organiques liées à la reproduction.\n\nL'implant renouvelle rapidement les ovules d'une personne, ce qui permet des prélèvements répétés. De plus, pendant la grossesse, l'implant maintient le corps et ses hormones dans un état stable, ce qui évite des désagréments comme les nausées matinales et les sautes d'humeur.</FSFImplantReproduction.description>
+
+  <!-- EN: reproduction controller (control interface) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <FSFReproductionController.label>contrôleur de reproduction (interface de contrôle)</FSFReproductionController.label>
+
+  <!-- EN: The control interface of the reproduction controller has been temporarily activated. It will automatically deactivate after some time has passed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFReproductionController.description>L'interface de contrôle du contrôleur de reproduction est temporairement activée. Elle se désactivera automatiquement au bout d'un certain temps.</FSFReproductionController.description>
+
+  <!-- EN: reproduction controller (control interface) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <FSFReproductionController.labelNoun>contrôleur de reproduction (interface de contrôle)</FSFReproductionController.labelNoun>
+
+  <!-- EN: fertile (reproduction controller) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <FSFReproductionControllerFertile.label>fertile (contrôleur de reproduction)</FSFReproductionControllerFertile.label>
+
+  <!-- EN: Through the use of the reproduction controller the user has been temporarily given enhanced fertility. This effect can be removed by reconfiguring the reproduction controller. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFReproductionControllerFertile.description>Le contrôleur de reproduction donne temporairement à l'utilisateur une fertilité accrue. Cet effet peut être retiré en reconfigurant le contrôleur de reproduction.</FSFReproductionControllerFertile.description>
+
+  <!-- EN: fertile (reproduction controller) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <FSFReproductionControllerFertile.labelNoun>fertile (contrôleur de reproduction)</FSFReproductionControllerFertile.labelNoun>
+
+  <!-- EN: sterile (reproduction controller) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <FSFReproductionControllerSterile.label>stérile (contrôleur de reproduction)</FSFReproductionControllerSterile.label>
+
+  <!-- EN: Through the use of the reproduction controller the user has been rendered temporarily sterile. This effect can be removed by reconfiguring the reproduction controller. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFReproductionControllerSterile.description>Le contrôleur de reproduction rend l'utilisateur temporairement stérile. Cet effet peut être retiré en reconfigurant le contrôleur de reproduction.</FSFReproductionControllerSterile.description>
+
+  <!-- EN: sterile (reproduction controller) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <FSFReproductionControllerSterile.labelNoun>stérile (contrôleur de reproduction)</FSFReproductionControllerSterile.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Suppression module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FSFImplantBrainSuppression.label>module de répression</FSFImplantBrainSuppression.label>
+
+  <!-- EN: a suppression module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFImplantBrainSuppression.labelNoun>un module de répression</FSFImplantBrainSuppression.labelNoun>
+
+  <!-- EN: An installed suppression module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantBrainSuppression.description>Un module de répression installé.</FSFImplantBrainSuppression.description>
+
+</LanguageData>

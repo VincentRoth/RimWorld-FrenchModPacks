@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Conserver tels quels : {PATIENT_labelShort} -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFServitorSurgeryOutcome.outcomes.1.letterLabel>Échec de la chirurgie sur {PATIENT_labelShort}</FSFServitorSurgeryOutcome.outcomes.1.letterLabel>
+
+  <!-- EN: {SURGEON_labelShort} has committed a fatal error while operating on {PATIENT_labelShort} because of the special challenges of: {RECIPE_label}. -->
+  <!-- Conserver tels quels : {SURGEON_labelShort} {PATIENT_labelShort} {RECIPE_label} -->
+  <FSFServitorSurgeryOutcome.outcomes.1.letterText>{SURGEON_labelShort} a commis une erreur fatale en opérant {PATIENT_labelShort}, à cause du défi représenté par : {RECIPE_label}.</FSFServitorSurgeryOutcome.outcomes.1.letterText>
+
+  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Conserver tels quels : {PATIENT_labelShort} -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFServitorSurgeryOutcome.outcomes.2.letterLabel>Échec de la chirurgie sur {PATIENT_labelShort}</FSFServitorSurgeryOutcome.outcomes.2.letterLabel>
+
+  <!-- EN: {SURGEON_labelShort} has failed catastrophically while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
+  <!-- Conserver tels quels : {SURGEON_labelShort} {PATIENT_labelShort} {RECIPE_label} -->
+  <FSFServitorSurgeryOutcome.outcomes.2.letterText>{SURGEON_labelShort} a échoué de manière catastrophique en opérant {PATIENT_labelShort} ({RECIPE_label}).</FSFServitorSurgeryOutcome.outcomes.2.letterText>
+
+  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Conserver tels quels : {PATIENT_labelShort} -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFServitorSurgeryOutcome.outcomes.3.letterLabel>Échec de la chirurgie sur {PATIENT_labelShort}</FSFServitorSurgeryOutcome.outcomes.3.letterLabel>
+
+  <!-- EN: {SURGEON_labelShort} has failed in a ridiculous way while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
+  <!-- Conserver tels quels : {SURGEON_labelShort} {PATIENT_labelShort} {RECIPE_label} -->
+  <FSFServitorSurgeryOutcome.outcomes.3.letterText>{SURGEON_labelShort} a échoué de manière ridicule en opérant {PATIENT_labelShort} ({RECIPE_label}).</FSFServitorSurgeryOutcome.outcomes.3.letterText>
+
+  <!-- EN: Surgery failed on {PATIENT_labelShort} -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Conserver tels quels : {PATIENT_labelShort} -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFServitorSurgeryOutcome.outcomes.4.letterLabel>Échec de la chirurgie sur {PATIENT_labelShort}</FSFServitorSurgeryOutcome.outcomes.4.letterLabel>
+
+  <!-- EN: {SURGEON_labelShort} has failed in a minor way while operating on {PATIENT_labelShort} ({RECIPE_label}). -->
+  <!-- Conserver tels quels : {SURGEON_labelShort} {PATIENT_labelShort} {RECIPE_label} -->
+  <FSFServitorSurgeryOutcome.outcomes.4.letterText>{SURGEON_labelShort} a commis une erreur mineure en opérant {PATIENT_labelShort} ({RECIPE_label}).</FSFServitorSurgeryOutcome.outcomes.4.letterText>
+
+</LanguageData>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: thermoregulator module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FSFImplantTorsoClimateControl.label>module thermorégulateur</FSFImplantTorsoClimateControl.label>
+
+  <!-- EN: a thermoregulator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFImplantTorsoClimateControl.labelNoun>un thermorégulateur</FSFImplantTorsoClimateControl.labelNoun>
+
+  <!-- EN: An installed thermoregulator.  An implant designed to help regulate the bodies temperature allowing a person to endure harsher cold and heat without ill effects.  The implant integrates seamlessly with the body's natural systems, employing a combination of microthermal regulators and advanced bio-coolants. The implant constantly monitors the body's core temperature through a network of nanosensors embedded in the skin and circulatory system. When exposed to high temperatures, the system activates micro-cooling channels that dissipate heat by circulating a special coolant through the body. Conversely, in cold environments, the implant triggers a micro-heating mechanism, increasing blood flow and gently warming tissues to maintain a stable internal temperature. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantTorsoClimateControl.description>Un thermorégulateur installé. Un implant qui aide à réguler la température du corps et permet de supporter sans séquelles des froids et des chaleurs plus rudes. L'implant s'intègre parfaitement aux systèmes naturels du corps grâce à des régulateurs microthermiques et des bioréfrigérants avancés. Il surveille en permanence la température interne du corps grâce à un réseau de nanocapteurs intégrés à la peau et au système circulatoire. En cas de forte chaleur, le système active des canaux de microrefroidissement qui dissipent la chaleur en faisant circuler un réfrigérant spécial dans le corps. À l'inverse, dans le froid, l'implant déclenche un mécanisme de microchauffage qui augmente la circulation sanguine et réchauffe doucement les tissus pour maintenir une température interne stable.</FSFImplantTorsoClimateControl.description>
+
+  <!-- EN: environmental filter -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFImplantTorsoRespirator.label>filtre environnemental</FSFImplantTorsoRespirator.label>
+
+  <!-- EN: a environmental filter -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FSFImplantTorsoRespirator.labelNoun>un filtre environnemental</FSFImplantTorsoRespirator.labelNoun>
+
+  <!-- EN: An installed environmental filter.  A small internal module connected to the respiratory system that filters the incoming air of environmental toxins and gases.  The gathered toxins are later harmlessly excreted from the body.  The implant allows the user to survive longer in polluted environments.  Additionally, it negates the irritation of acidic smoke and prevents lung rot. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantTorsoRespirator.description>Un filtre environnemental installé. Un petit module interne relié au système respiratoire, qui débarrasse l'air inspiré des toxines et des gaz présents dans l'environnement. Les toxines recueillies sont ensuite évacuées du corps sans danger. L'implant permet à l'utilisateur de survivre plus longtemps dans les milieux pollués. De plus, il supprime l'irritation due à la fumée acide et empêche la pourriture pulmonaire.</FSFImplantTorsoRespirator.description>
+
+  <!-- EN: EMP shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FSFImplantEMPShield.label>bouclier IEM</FSFImplantEMPShield.label>
+
+  <!-- EN: a EMP shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FSFImplantEMPShield.labelNoun>un bouclier IEM</FSFImplantEMPShield.labelNoun>
+
+  <!-- EN: An installed EMP shield.  A full-body internal defense system designed to safeguard from electrical surges, such as those caused by EMP blasts, lightning strikes and electroshock weapons.  Upon detecting a surge, the system temporarily isolates and disables all bionic components to prevent permanent damage.  This emergency shutdown can briefly disrupt the user's motor functions and cognitive focus, leading to momentary disorientation and loss of task awareness. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantEMPShield.description>Un bouclier IEM installé. Un système de défense interne couvrant tout le corps, conçu pour protéger des surtensions électriques, comme celles provoquées par les explosions IEM, la foudre et les armes à électrochoc. Dès qu'il détecte une surtension, le système isole et désactive temporairement tous les composants bioniques pour éviter des dégâts permanents. Cet arrêt d'urgence peut perturber brièvement les fonctions motrices et la concentration de l'utilisateur, qui se retrouve un instant désorienté et perd le fil de sa tâche.</FSFImplantEMPShield.description>
+
+</LanguageData>

@@ -55,6 +55,10 @@
     <li IfModActive="llunak.pathfindingavoidance">1.7/T/0d995b</li>
     <!-- alma.reparableartificialparts -->
     <li IfModActive="alma.reparableartificialparts">1.7/T/48feca</li>
+    <!-- maux36.rimbody -->
+    <li IfModActive="maux36.rimbody">1.7/T/eb8caa</li>
+    <!-- ferny.rimbodyintegrationpatch -->
+    <li IfModActive="ferny.rimbodyintegrationpatch">1.7/T/d6edd4</li>
     <!-- mianreplicate.romanceandintimacyontherim -->
     <li IfModActive="mianreplicate.romanceandintimacyontherim">1.7/T/bb0157</li>
     <!-- telardo.romanceontherim -->
@@ -107,6 +111,10 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="wyr3d.worthlessjunkadjusted">1.7/T/2defa3</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlessbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/3e31c0</li>
+    <!-- maux36.rimbody sans ferny.rimbodyintegrationpatch -->
+    <li IfModActive="maux36.rimbody" IfModNotActive="ferny.rimbodyintegrationpatch">1.7/T/3ec768</li>
+    <!-- commun ferny.rimbodyintegrationpatch + maux36.rimbody -->
+    <li IfModActive="ferny.rimbodyintegrationpatch,maux36.rimbody">1.7/T/4079f6</li>
     <!-- dubwise.dubsbadhygiene sans wyr3d.worthlessjunkadjusted -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="wyr3d.worthlessjunkadjusted">1.7/T/40d2e9</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
@@ -117,6 +125,8 @@
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim">1.7/T/54cbff</li>
     <!-- dubwise.dubsbadhygiene sans ferny.progressionwater -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="ferny.progressionwater">1.7/T/57d1c5</li>
+    <!-- maux36.rimbody avec ferny.generallymoreresearch -->
+    <li IfModActive="maux36.rimbody" IfModActiveAll="ferny.generallymoreresearch">1.7/T/694d63</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionbionics">1.7/T/6a8438</li>
     <!-- dubwise.dubsbadhygiene avec cixwow.helixienboiler -->
@@ -147,5 +157,7 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesstemperature">1.7/T/e694b2</li>
     <!-- dubwise.dubsbadhygiene avec ferny.betterarchitect -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.betterarchitect">1.7/T/e6e40b</li>
+    <!-- maux36.rimbody sans ferny.generallymoreresearch -->
+    <li IfModActive="maux36.rimbody" IfModNotActive="ferny.generallymoreresearch">1.7/T/f5489d</li>
   </v1.7>
 </loadFolders>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionic drill arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvBionicDrillArm.label>bras de forage bionique avancé</FSFAdvBionicDrillArm.label>
+
+  <!-- EN: a advanced bionic drill arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicDrillArm.labelNoun>un bras de forage bionique avancé</FSFAdvBionicDrillArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic drill arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm features a built-in snake drill, which allows the miner to rapidly find and exploit weak lines in the rock. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicDrillArm.description>Un bras de forage bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras comporte un foret serpentin intégré, qui permet au mineur de trouver et d'exploiter rapidement les lignes de fracture dans la roche.</FSFAdvBionicDrillArm.description>
+
+  <!-- EN: drill -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicDrillArm.comps.HediffComp_VerbGiver.tools.drill.label>foret</FSFAdvBionicDrillArm.comps.HediffComp_VerbGiver.tools.drill.label>
+
+  <!-- EN: advanced bionic field arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvBionicFieldArm.label>bras vert bionique avancé</FSFAdvBionicFieldArm.label>
+
+  <!-- EN: a advanced bionic field arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicFieldArm.labelNoun>un bras vert bionique avancé</FSFAdvBionicFieldArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic field arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm houses a wide range of tools commonly used in a variety of agriculture tasks attached to telescoping appendages capable of independent movement.  It allows the user to simultaneously harvest from several points on the same plant, or precisely sow several holes at once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicFieldArm.description>Un bras vert bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras renferme de nombreux outils couramment utilisés dans les travaux agricoles, fixés à des appendices télescopiques capables de bouger de façon indépendante. L'utilisateur peut récolter à plusieurs endroits à la fois sur la même plante, ou semer avec précision dans plusieurs trous à la fois.</FSFAdvBionicFieldArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicFieldArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicFieldArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+</LanguageData>

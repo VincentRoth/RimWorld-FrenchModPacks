@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionic medic arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvBionicMedicArm.label>bras médical bionique avancé</FSFAdvBionicMedicArm.label>
+
+  <!-- EN: a advanced bionic medic arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicMedicArm.labelNoun>un bras médical bionique avancé</FSFAdvBionicMedicArm.labelNoun>
+
+  <!-- EN: An installed advanced bionic medic arm.  A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm houses a wide range of surgical tools attached to telescoping appendages capable of independent movement.  It allows the user to perform several tasks simultaneously greatly increasing their working speed.  It’s also fitted with a small self-replenishing medical gel system that can be secreted from the wrists to rapidly tend wounds. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicMedicArm.description>Un bras médical bionique avancé installé. Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras renferme de nombreux outils chirurgicaux, fixés à des appendices télescopiques capables de bouger de façon indépendante. L'utilisateur peut ainsi effectuer plusieurs tâches à la fois, ce qui augmente considérablement sa vitesse de travail. Il est aussi équipé d'un petit réservoir de gel médical qui se renouvelle seul ; le gel est sécrété par les poignets pour soigner rapidement les blessures.</FSFAdvBionicMedicArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFAdvBionicMedicArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFAdvBionicMedicArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: advanced bionic acid jaw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <FSFAdvBionicAcidJaw.label>mâchoire acide bionique avancée</FSFAdvBionicAcidJaw.label>
+
+  <!-- EN: a advanced bionic acid jaw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFAdvBionicAcidJaw.labelNoun>une mâchoire acide bionique avancée</FSFAdvBionicAcidJaw.labelNoun>
+
+  <!-- EN: An installed advanced bionic acid jaw.  A highly advanced artificial jaw made using cutting edge ultratech techniques.  It has a crushing strength capable of shattering bones and crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe jaw has a reinforced design for enhanced durability and housed within it is small self-replenishing pouch of acid.  This pouch allows the user to discharge acid to enhance their bite.  By expending a large amount of the acid stored within the user can even spray acid in front of them. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicAcidJaw.description>Une mâchoire acide bionique avancée installée. Une mâchoire artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Sa puissance d'écrasement peut briser des os et broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, elle se répare au fil du temps.\n\nLa mâchoire a une structure renforcée pour plus de durabilité et renferme une petite poche d'acide qui se renouvelle seule. Cette poche permet à l'utilisateur de libérer de l'acide pour renforcer sa morsure. En dépensant une grande partie de l'acide stocké, l'utilisateur peut même en pulvériser devant lui.</FSFAdvBionicAcidJaw.description>
+
+  <!-- EN: teeth -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFAdvBionicAcidJaw.comps.HediffComp_VerbGiver.tools.teeth.label>dents</FSFAdvBionicAcidJaw.comps.HediffComp_VerbGiver.tools.teeth.label>
+
+  <!-- EN: advanced bionic flame jaw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvBionicFlameJaw.label>mâchoire incendiaire bionique avancée</FSFAdvBionicFlameJaw.label>
+
+  <!-- EN: a advanced bionic flame jaw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvBionicFlameJaw.labelNoun>une mâchoire incendiaire bionique avancée</FSFAdvBionicFlameJaw.labelNoun>
+
+  <!-- EN: An installed advanced bionic flame jaw.  A highly advanced artificial jaw made using cutting edge ultratech techniques.  It has a crushing strength capable of shattering bones and crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe jaw has a reinforced design for enhanced durability and housed within it is small self-replenishing pouch of chemfuel.  This pouch allows the user to discharge flames to enhance their bite.  By expending a large amount of the chemfuel stored within the user can even spew a long jet of flames in front of them. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicFlameJaw.description>Une mâchoire incendiaire bionique avancée installée. Une mâchoire artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Sa puissance d'écrasement peut briser des os et broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, elle se répare au fil du temps.\n\nLa mâchoire a une structure renforcée pour plus de durabilité et renferme une petite poche de chemfuel qui se renouvelle seule. Cette poche permet à l'utilisateur de libérer des flammes pour renforcer sa morsure. En dépensant une grande partie du chemfuel stocké, l'utilisateur peut même cracher un long jet de flammes devant lui.</FSFAdvBionicFlameJaw.description>
+
+  <!-- EN: teeth -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFAdvBionicFlameJaw.comps.HediffComp_VerbGiver.tools.teeth.label>dents</FSFAdvBionicFlameJaw.comps.HediffComp_VerbGiver.tools.teeth.label>
+
+</LanguageData>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: reproduction controller interface -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 33) max=22 -->
+  <FSFReproductionController.label>interface de reproduction</FSFReproductionController.label>
+
+  <!-- EN: Temporarily enables the control interface of the reproduction controller. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionController.description>Active temporairement l'interface de contrôle du contrôleur de reproduction.</FSFReproductionController.description>
+
+  <!-- EN: induce lactation -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <FSFReproductionControllerLactation.label>provoquer la lactation</FSFReproductionControllerLactation.label>
+
+  <!-- EN: Artificially induces lactation in the user, allowing them to immediately breastfeed infants. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionControllerLactation.description>Provoque artificiellement la lactation chez l'utilisateur, qui peut aussitôt allaiter des nourrissons.</FSFReproductionControllerLactation.description>
+
+  <!-- EN: remove lactation -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <FSFReproductionControllerRemoveLactation.label>arrêter la lactation</FSFReproductionControllerRemoveLactation.label>
+
+  <!-- EN: Manipulates the user’s body causing them to immediately stop lactating. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionControllerRemoveLactation.description>Agit sur le corps de l'utilisateur pour arrêter immédiatement la lactation.</FSFReproductionControllerRemoveLactation.description>
+
+  <!-- EN: induces fertility -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <FSFReproductionControllerFertile.label>stimuler la fertilité</FSFReproductionControllerFertile.label>
+
+  <!-- EN: Artificially enhances the fertility of the user. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionControllerFertile.description>Augmente artificiellement la fertilité de l'utilisateur.</FSFReproductionControllerFertile.description>
+
+  <!-- EN: remove fertility enhancement -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 28) max=22 -->
+  <FSFReproductionControllerRemoveFertile.label>annuler la stimulation</FSFReproductionControllerRemoveFertile.label>
+
+  <!-- EN: Returns the user’s fertility back to its normal biological level. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionControllerRemoveFertile.description>Ramène la fertilité de l'utilisateur à son niveau biologique normal.</FSFReproductionControllerRemoveFertile.description>
+
+  <!-- EN: induce sterility -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <FSFReproductionControllerSterile.label>provoquer la stérilité</FSFReproductionControllerSterile.label>
+
+  <!-- EN: Artificially induces sterility in the user. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionControllerSterile.description>Provoque artificiellement la stérilité de l'utilisateur.</FSFReproductionControllerSterile.description>
+
+  <!-- EN: remove sterility adjustment -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 27) max=22 -->
+  <FSFReproductionControllerRemoveSterile.label>annuler la stérilité</FSFReproductionControllerRemoveSterile.label>
+
+  <!-- EN: Returns the user’s fertility back to its normal biological level. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionControllerRemoveSterile.description>Ramène la fertilité de l'utilisateur à son niveau biologique normal.</FSFReproductionControllerRemoveSterile.description>
+
+  <!-- EN: induce pregnancy -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <FSFReproductionControllerPregnancy.label>provoquer une grossesse</FSFReproductionControllerPregnancy.label>
+
+  <!-- EN: Through the use of advanced artificial fertility procedures and some of the user’s dna the reproduction controller induces a stable and healthy pregnancy in the user without a donor or partner. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionControllerPregnancy.description>Grâce à des procédés avancés de fécondation artificielle et à un peu d'ADN de l'utilisateur, le contrôleur de reproduction provoque une grossesse stable et saine, sans donneur ni partenaire.</FSFReproductionControllerPregnancy.description>
+
+  <!-- EN: terminate pregnancy -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <FSFReproductionControllerRemovePregnancy.label>interrompre la grossesse</FSFReproductionControllerRemovePregnancy.label>
+
+  <!-- EN: Terminates the user’s current pregnancy. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFReproductionControllerRemovePregnancy.description>Interrompt la grossesse en cours de l'utilisateur.</FSFReproductionControllerRemovePregnancy.description>
+
+</LanguageData>

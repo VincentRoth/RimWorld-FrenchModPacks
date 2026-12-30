@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: energy rate multiplier -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <Asimov_EnergyMultiplier.label>multiplicateur de consommation d'énergie</Asimov_EnergyMultiplier.label>
+
+  <!-- EN: A multiplier on how quickly a pawn loses energy. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <Asimov_EnergyMultiplier.description>Multiplicateur de la vitesse à laquelle un personnage perd de l'énergie.</Asimov_EnergyMultiplier.description>
+
+  <!-- EN: energy rate offset -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <Asimov_EnergyOffset.label>modificateur de consommation d'énergie</Asimov_EnergyOffset.label>
+
+  <!-- EN: An offset applied to the user's energy use rate. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <Asimov_EnergyOffset.description>Valeur ajoutée à la consommation d'énergie de l'utilisateur.</Asimov_EnergyOffset.description>
+
+</LanguageData>

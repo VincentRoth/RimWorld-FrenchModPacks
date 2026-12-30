@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: archotech medic arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FSFArchotechMedicArm.label>bras médical archotech</FSFArchotechMedicArm.label>
+
+  <!-- EN: An artificial arm built by an archotech. It's strong enough to crush a thick hardwood branch in its hand, and precise enough to write a sonnet on a grain of rice. It looks and feels like natural flesh, but it's harder to damage than plasteel. Even if it is harmed, it repairs itself over time. Its internal workings are a mystery to all human minds. \n\nThe arm houses a wide range of surgical tools attached to telescoping appendages capable of independent movement.  It allows the user to perform several tasks simultaneously greatly increasing their working speed.  It’s fitted with a small self-replenishing medical gel system that can be secreted from the wrists to rapidly tend wounds.  It also has a self-replenishing reservoir of super mechanites that can cure otherwise incurable ailments and regenerate missing pieces of the body. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFArchotechMedicArm.description>Un bras artificiel construit par un archotech. Il est assez fort pour écraser une épaisse branche dans sa main, et assez précis pour écrire un poème sur un grain de riz. Il ressemble à s'y méprendre à de la chair naturelle, mais il est plus difficile à endommager que le plastacier. Même s'il est endommagé, il s'autorépare. Son fonctionnement interne est un mystère pour tout esprit humain.\n\nLe bras renferme de nombreux outils chirurgicaux, fixés à des appendices télescopiques capables de bouger de façon indépendante. L'utilisateur peut ainsi effectuer plusieurs tâches à la fois, ce qui augmente considérablement sa vitesse de travail. Il est équipé d'un petit réservoir de gel médical qui se renouvelle seul ; le gel est sécrété par les poignets pour soigner rapidement les blessures. Il possède aussi un réservoir de super-mécanites qui se renouvelle seul ; ces mécanites peuvent guérir des maux autrement incurables et régénérer des parties manquantes du corps.</FSFArchotechMedicArm.description>
+
+</LanguageData>

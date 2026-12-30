@@ -55,6 +55,7 @@ Rien en attente (chargement et rapport contrôlés le 28/12/2026, voir `Dette_hi
 - [ ] Vaccines : maladies inventées (Kindred-Dick, Hansen-Kampff, Voight-Bernstein = nom propre seul ; « fièvre de New Resch », « oripathie » ; necroa inchangé) ; objets « vaccin (X) », « nanovaccin (X) », « archovaccin (X) » ; noms provisoires des recherches (« immunologie de base »…) (Médecine, 29/11).
 - [ ] Epochs - Golems : opérations sur un golem (« insérer un booster d'attaque », « désactiver et démonter ») (lot A, 27/12).
 - [ ] Glittertech, Battle Meds, Biological Warfare : opérations « installer une peau en or », commandes « S'injecter un vaccin (grippe) », « S'administrer une injection d'adrénaline » (lot B2, 29/12).
+- [ ] Advanced Bionics Expansion : libellés longs des opérations (« administrer un sérum de mécanites de renforcement de l'immunité ») (30/12).
 
 ## 6. Fiches d'information (objets, créatures, armes, véhicules)
 
@@ -90,6 +91,7 @@ Rien en attente (chargement et rapport contrôlés le 28/12/2026, voir `Dette_hi
 - [ ] VPE : noms des voies (empathe, chronopathe…), « portail » (skipdoor), golems (constructs), descriptions officielles de Royalty, Ideology et Anomaly reprises quand VPE les recopie (Psycasts, 28/11).
 - [ ] We Are United : menu « Proposer de rejoindre la colonie / les siens », bulles « Réussite / Échec\n{0} de chance » sur deux lignes ; Use Bedrolls : « Remballer le lit » (inclus le 09/12).
 - [ ] Mechanoid Upgrades : onglet « Améliorations », boutons de recharge et du caisson d'amélioration, noms longs des améliorations (« très grand blindage mécanoïde niveau A ») (lot C2, 29/12).
+- [ ] Advanced Bionics Expansion : boutons raccourcis (« interface de l'IA », « interface du syntoniseur », « interface de reproduction ») (30/12).
 
 ## 8. Onglets Travail, Recherche, Animaux, Emploi du temps
 
@@ -97,6 +99,7 @@ Rien en attente (chargement et rapport contrôlés le 28/12/2026, voir `Dette_hi
 - [ ] Onglet Recherche : recherches de ferny (Progression, 27/11) (Construction, 27/11).
 - [ ] LFS UI Rethemed (23 mods, 24/12/2026) : sur chaque onglet du thème, regarder les en-têtes de colonnes, étiquettes et boutons (textes longs coupés ?) : Travail (attribution automatique, modèles, priorités horaires, pinceau), Animaux, Faune, Assignations (silhouette, teintures), Planning ; petites étiquettes d'état accordées au nom qu'elles qualifient (« Prête », « Verrouillée », « Détenue ») ; barre principale (date, réglages) ; fenêtre des sauvegardes ; paramètres de Core.
 - [ ] Onglets de recherche « technologie avancée », « luciferium » et « guerre biologique » (lot B2, 29/12).
+- [ ] Complex Jobs : en-têtes des nouvelles colonnes de travail (« tailleur de pierre », « convertisseur », « apprivoiseur » : largeur), fiche du colon et tri (30/12).
 
 ## 9. Idéologie et rituels
 
@@ -142,6 +145,7 @@ Rien en attente (chargement et rapport contrôlés le 28/12/2026, voir `Dette_hi
 - [ ] Fortified : compagnies de DMS Ancient Corps (« Équipe antichar ») affichées telles quelles, majuscule gardée ; sinon les passer en minuscule et retirer `Fortified.CompanyDef` de `$capsTypes` dans `Audit-Dette.ps1` (majuscules, 08/12).
 - [ ] RimSaves (fenêtre de sauvegarde : tri, aperçu, « Supprimer la sélection »), No Job Authors, Use Bedrolls, Raids For Me : réglages traduits ; « {0} sélectionnées {1} » de RimSaves, sens de {1} non vérifié (inclus le 09/12).
 - [ ] Manipulator Beam Emitter : réglages (libellés longs « Charger capsules de transport et navettes ») (lot B2, 29/12).
+- [ ] Complex Jobs et Advanced Bionics Expansion : menus XML Extensions ; LWM's Deep Storage : réglages, « ({0} max. par objet : {1} kg) » dans l'onglet Contenu (30/12).
 
 ## 13. Sans écran précis (à voir quand ça se présente)
 

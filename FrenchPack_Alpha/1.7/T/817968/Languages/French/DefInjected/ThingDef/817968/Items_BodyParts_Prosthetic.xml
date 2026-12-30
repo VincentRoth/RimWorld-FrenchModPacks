@@ -49,47 +49,47 @@
   <!-- EN: animal prosthetic spine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <AI_AnimalProstheticSpine.label>prothèse de colonne vertébrale animale</AI_AnimalProstheticSpine.label>
+  <AI_AnimalProstheticSpine.label>prothèse vertébrale animale</AI_AnimalProstheticSpine.label>
 
   <!-- EN: An animal prosthetic spine consisting of basic materials and rudimentary construction, offering modest support and mobility enhancement. Worse than an undamaged natural spine. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <AI_AnimalProstheticSpine.description>Une prothèse de colonne vertébrale animale, faite de matériaux de base et de construction rudimentaire, qui offre un soutien et un gain de mobilité modestes. Moins bonne qu'une colonne vertébrale naturelle intacte.</AI_AnimalProstheticSpine.description>
+  <AI_AnimalProstheticSpine.description>Une prothèse vertébrale animale, faite de matériaux de base et de construction rudimentaire, qui offre un soutien et un gain de mobilité modestes. Moins bonne qu'une colonne vertébrale naturelle intacte.</AI_AnimalProstheticSpine.description>
 
   <!-- EN: animal prosthetic stomach -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <AI_AnimalProstheticStomach.label>prothèse d'estomac animale</AI_AnimalProstheticStomach.label>
+  <AI_AnimalProstheticStomach.label>prothèse gastrique animale</AI_AnimalProstheticStomach.label>
 
   <!-- EN: An animal prosthetic stomach constructed from rudimentary materials, providing minimal digestive support. It lacks advanced features and offers a simple solution for basic nutrient processing, although it is worse than an undamaged natural stomach. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <AI_AnimalProstheticStomach.description>Une prothèse d'estomac animale, faite de matériaux rudimentaires, qui offre un soutien digestif minimal. Sans fonctions avancées, c'est une solution simple pour le traitement de base des nutriments, mais elle est moins bonne qu'un estomac naturel intact.</AI_AnimalProstheticStomach.description>
+  <AI_AnimalProstheticStomach.description>Une prothèse gastrique animale, faite de matériaux rudimentaires, qui offre un soutien digestif minimal. Sans fonctions avancées, c'est une solution simple pour le traitement de base des nutriments, mais elle est moins bonne qu'un estomac naturel intact.</AI_AnimalProstheticStomach.description>
 
   <!-- EN: animal prosthetic lung -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <AI_AnimalProstheticLung.label>prothèse de poumon animale</AI_AnimalProstheticLung.label>
+  <AI_AnimalProstheticLung.label>prothèse pulmonaire animale</AI_AnimalProstheticLung.label>
 
   <!-- EN: An animal prosthetic lung made with simple components, offering basic respiratory support. Despite its simplicity, it aids in oxygenation to a limited extent, supporting the animal's breathing function. Worse than an undamaged natural lung. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <AI_AnimalProstheticLung.description>Une prothèse de poumon animale, faite de composants simples, qui offre un soutien respiratoire de base. Malgré sa simplicité, elle aide dans une certaine mesure à l'oxygénation et soutient la fonction respiratoire de l'animal. Moins bonne qu'un poumon naturel intact.</AI_AnimalProstheticLung.description>
+  <AI_AnimalProstheticLung.description>Une prothèse pulmonaire animale, faite de composants simples, qui offre un soutien respiratoire de base. Malgré sa simplicité, elle aide dans une certaine mesure à l'oxygénation et soutient la fonction respiratoire de l'animal. Moins bonne qu'un poumon naturel intact.</AI_AnimalProstheticLung.description>
 
   <!-- EN: animal prosthetic kidney -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <AI_AnimalProstheticKidney.label>prothèse de rein animale</AI_AnimalProstheticKidney.label>
+  <AI_AnimalProstheticKidney.label>prothèse rénale animale</AI_AnimalProstheticKidney.label>
 
   <!-- EN: An animal prosthetic kidney providing elementary filtration capabilities. Though lacking complexity, it offers a simple solution for waste removal, aiding in maintaining basic metabolic balance. Worse than an undamaged natural kidney. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <AI_AnimalProstheticKidney.description>Une prothèse de rein animale, qui offre des capacités de filtration élémentaires. Sans grande complexité, c'est une solution simple pour éliminer les déchets et maintenir un équilibre métabolique de base. Moins bonne qu'un rein naturel intact.</AI_AnimalProstheticKidney.description>
+  <AI_AnimalProstheticKidney.description>Une prothèse rénale animale, qui offre des capacités de filtration élémentaires. Sans grande complexité, c'est une solution simple pour éliminer les déchets et maintenir un équilibre métabolique de base. Moins bonne qu'un rein naturel intact.</AI_AnimalProstheticKidney.description>
 
   <!-- EN: animal prosthetic liver -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <AI_AnimalProstheticLiver.label>prothèse de foie animale</AI_AnimalProstheticLiver.label>
+  <AI_AnimalProstheticLiver.label>prothèse hépatique animale</AI_AnimalProstheticLiver.label>
 
   <!-- EN: An animal prosthetic liver offering rudimentary detoxification functions. Despite its simplicity, it provides a straightforward solution for metabolic regulation. Worse than an undamaged natural liver. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <AI_AnimalProstheticLiver.description>Une prothèse de foie animale, qui offre des fonctions de détoxification rudimentaires. Malgré sa simplicité, c'est une solution directe pour la régulation métabolique. Moins bonne qu'un foie naturel intact.</AI_AnimalProstheticLiver.description>
+  <AI_AnimalProstheticLiver.description>Une prothèse hépatique animale, qui offre des fonctions de détoxification rudimentaires. Malgré sa simplicité, c'est une solution directe pour la régulation métabolique. Moins bonne qu'un foie naturel intact.</AI_AnimalProstheticLiver.description>
 
   <!-- EN: animal prosthetic beak -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

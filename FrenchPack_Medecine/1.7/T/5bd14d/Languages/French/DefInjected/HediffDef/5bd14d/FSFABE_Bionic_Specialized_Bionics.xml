@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bionic construction arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FSFBionicConstructionArm.label>bras de construction bionique</FSFBionicConstructionArm.label>
+
+  <!-- EN: a bionic construction arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFBionicConstructionArm.labelNoun>un bras de construction bionique</FSFBionicConstructionArm.labelNoun>
+
+  <!-- EN: An installed bionic construction arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFBionicConstructionArm.description>Un bras de construction bionique installé.</FSFBionicConstructionArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFBionicConstructionArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFBionicConstructionArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: bionic chef arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFBionicCookingArm.label>bras de cuisine bionique</FSFBionicCookingArm.label>
+
+  <!-- EN: a bionic chef arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFBionicCookingArm.labelNoun>un bras de cuisine bionique</FSFBionicCookingArm.labelNoun>
+
+  <!-- EN: An installed bionic chef arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFBionicCookingArm.description>Un bras de cuisine bionique installé.</FSFBionicCookingArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFBionicCookingArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFBionicCookingArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: bionic production arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFBionicCraftingArm.label>bras de production bionique</FSFBionicCraftingArm.label>
+
+  <!-- EN: a bionic production arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FSFBionicCraftingArm.labelNoun>un bras de production bionique</FSFBionicCraftingArm.labelNoun>
+
+  <!-- EN: An installed bionic production arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFBionicCraftingArm.description>Un bras de production bionique installé.</FSFBionicCraftingArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFBionicCraftingArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFBionicCraftingArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: bionic power arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFBionicPowerArm.label>bras motorisé bionique</FSFBionicPowerArm.label>
+
+  <!-- EN: a bionic power arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FSFBionicPowerArm.labelNoun>un bras motorisé bionique</FSFBionicPowerArm.labelNoun>
+
+  <!-- EN: An installed bionic power arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFBionicPowerArm.description>Un bras motorisé bionique installé.</FSFBionicPowerArm.description>
+
+  <!-- EN: claw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFBionicPowerArm.comps.HediffComp_VerbGiver.tools.claw.label>griffe</FSFBionicPowerArm.comps.HediffComp_VerbGiver.tools.claw.label>
+
+  <!-- EN: bionic breaching arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFBionicBreachArm.label>bras d'effraction bionique</FSFBionicBreachArm.label>
+
+  <!-- EN: a bionic breaching arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FSFBionicBreachArm.labelNoun>un bras d'effraction bionique</FSFBionicBreachArm.labelNoun>
+
+  <!-- EN: An installed bionic breaching arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFBionicBreachArm.description>Un bras d'effraction bionique installé.</FSFBionicBreachArm.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFBionicBreachArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFBionicBreachArm.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: bionic cleaner leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FSFBionicCleanerLeg.label>jambe nettoyeuse bionique</FSFBionicCleanerLeg.label>
+
+  <!-- EN: a bionic cleaner leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFBionicCleanerLeg.labelNoun>une jambe nettoyeuse bionique</FSFBionicCleanerLeg.labelNoun>
+
+  <!-- EN: An installed bionic cleaner leg. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFBionicCleanerLeg.description>Une jambe nettoyeuse bionique installée.</FSFBionicCleanerLeg.description>
+
+</LanguageData>

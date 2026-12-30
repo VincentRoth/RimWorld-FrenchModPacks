@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: workout efficiency -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <Rimbody_WorkoutEfficiency.label>efficacité d'entraînement</Rimbody_WorkoutEfficiency.label>
+
+  <!-- EN: How effective this object is at helping workouts. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <Rimbody_WorkoutEfficiency.description>Efficacité avec laquelle cet objet facilite l'entraînement.</Rimbody_WorkoutEfficiency.description>
+
+</LanguageData>

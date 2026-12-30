@@ -1362,10 +1362,6 @@
                          "name":  "Restrict Undrawn Apparel"
                      },
                      {
-                         "packageId":  "ferny.rimbodyintegrationpatch",
-                         "name":  "Rimbody Vanilla-Style Integration Patch"
-                     },
-                     {
                          "packageId":  "ferny.rominaready",
                          "name":  "Romina Ready - Progression Storytellers"
                      },
@@ -2422,6 +2418,10 @@
         "summary":  "French translations for medical, implant, prosthetic and biosculpter mods.",
         "mods":  [
                      {
+                         "packageId":  "frozensnowfox.advancedbionicsexpansion",
+                         "name":  "[FSF] Advanced Bionics Expansion"
+                     },
+                     {
                          "packageId":  "rh2.bcds.first.aid",
                          "name":  "[RH2] BCD: First Aid"
                      },
@@ -2912,6 +2912,10 @@
                      {
                          "packageId":  "asf.deepstorage",
                          "name":  "LWM\u0027s Adaptive Deep Storage"
+                     },
+                     {
+                         "packageId":  "lwm.deepstorage",
+                         "name":  "LWM\u0027s Deep Storage"
                      },
                      {
                          "packageId":  "animal.bedsnew",
@@ -3596,6 +3600,14 @@
                      {
                          "packageId":  "alma.reparableartificialparts",
                          "name":  "Reparable Artificial Parts"
+                     },
+                     {
+                         "packageId":  "maux36.rimbody",
+                         "name":  "Rimbody"
+                     },
+                     {
+                         "packageId":  "ferny.rimbodyintegrationpatch",
+                         "name":  "Rimbody Vanilla-Style Integration Patch"
                      },
                      {
                          "packageId":  "mianreplicate.romanceandintimacyontherim",
@@ -4418,6 +4430,10 @@
                          "name":  "[DR] Where\u0027s My Treasure"
                      },
                      {
+                         "packageId":  "frozensnowfox.complexjobs",
+                         "name":  "[FSF] Complex Jobs"
+                     },
+                     {
                          "packageId":  "lazyfridaystudio.uirethemed.animals",
                          "name":  "[LFS] UI Rethemed - Animals"
                      },
@@ -4892,6 +4908,10 @@
                      {
                          "packageId":  "og.automaticpowerswitch",
                          "name":  "[Og] Automatic Power Switch"
+                     },
+                     {
+                         "packageId":  "neronix17.asimov",
+                         "name":  "Asimov"
                      },
                      {
                          "packageId":  "danzinagri.mmmm.convergence.genetics",

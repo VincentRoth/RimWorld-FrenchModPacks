@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: artistic module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFAIModuleArtistic.label>module artistique</FSFAIModuleArtistic.label>
+
+  <!-- EN: An installed artistic module.  The artistic module enriches the AI Assistant with an extensive knowledge of art techniques, styles, and historical references.  It allows the AI Assistant to provide real-time guidance, inspiration, and feedback to help the user develop their artistic skills and produce captivating works of art.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleArtistic.description>Un module artistique installé. Le module artistique enrichit l'assistant IA d'une vaste connaissance des techniques, des styles et des références historiques de l'art. L'assistant IA peut ainsi fournir des conseils, de l'inspiration et des retours en temps réel pour aider l'utilisateur à développer ses talents artistiques et à produire des œuvres captivantes.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleArtistic.description>
+
+  <!-- EN: artistic module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFAIModuleArtistic.labelNoun>module artistique</FSFAIModuleArtistic.labelNoun>
+
+</LanguageData>

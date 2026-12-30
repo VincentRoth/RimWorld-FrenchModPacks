@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: AI assistant -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FSFAIModuleCore.label>assistant IA</FSFAIModuleCore.label>
+
+  <!-- EN: An installed AI assistant.  The AI Assistant is an advanced, multi-functional tool designed to support the daily tasks and well-being of the user.  It comes in the form of a microcomputer that attaches directly to the user's brain.  Initially the AI Assistant is only equipped with some basic functionalities.  However, its true potential is unlocked through the installation of specialized software modules, which greatly expand its functionality and enables it to offer expert guidance in a wide range of fields.\n\nFor ease-of-use the microcomputer is designed to be self-installable via a small handheld injector.  After injection the unit releases a web of ultrafine wires across the host’s brain to thoroughly attach and integrate itself with the host.  Due to the way the AI assistant microcomputer integrates itself with the host it cannot be removed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleCore.description>Un assistant IA installé. L'assistant IA est un outil avancé et polyvalent conçu pour faciliter les tâches quotidiennes de l'utilisateur et veiller à son bien-être. Il se présente sous la forme d'un micro-ordinateur qui se fixe directement au cerveau de l'utilisateur. Au départ, l'assistant IA ne dispose que de quelques fonctions de base. Son véritable potentiel se révèle toutefois avec l'installation de modules logiciels spécialisés, qui étendent considérablement ses fonctions et lui permettent d'offrir des conseils d'expert dans de nombreux domaines.\n\nPour simplifier son utilisation, le micro-ordinateur est conçu pour être installé soi-même à l'aide d'un petit injecteur portatif. Après l'injection, l'unité déploie un réseau de fils ultrafins dans le cerveau de l'hôte pour s'y fixer et s'y intégrer entièrement. À cause de la façon dont le micro-ordinateur de l'assistant IA s'intègre à l'hôte, il ne peut pas être retiré.</FSFAIModuleCore.description>
+
+  <!-- EN: AI assistant -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FSFAIModuleCore.labelNoun>assistant IA</FSFAIModuleCore.labelNoun>
+
+  <!-- EN: AI assistant (control interface) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <FSFAIModuleCoreControls.label>assistant IA (interface de contrôle)</FSFAIModuleCoreControls.label>
+
+  <!-- EN: The control interface of the AI assistant has been temporarily activated.  It will automatically deactivate after some time has passed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleCoreControls.description>L'interface de contrôle de l'assistant IA est temporairement activée. Elle se désactivera automatiquement au bout d'un certain temps.</FSFAIModuleCoreControls.description>
+
+  <!-- EN: AI assistant (control interface) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <FSFAIModuleCoreControls.labelNoun>assistant IA (interface de contrôle)</FSFAIModuleCoreControls.labelNoun>
+
+  <!-- EN: painstopper (AI assistant) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFAIModuleCorePainstopper.label>analgésique (assistant IA)</FSFAIModuleCorePainstopper.label>
+
+  <!-- EN: Through the use of the AI assistant the user has had their perception of pain completely nullified. This effect can be removed by reconfiguring the AI assistant. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleCorePainstopper.description>L'assistant IA a complètement supprimé la perception de la douleur de l'utilisateur. Cet effet peut être retiré en reconfigurant l'assistant IA.</FSFAIModuleCorePainstopper.description>
+
+  <!-- EN: painstopper (AI assistant) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFAIModuleCorePainstopper.labelNoun>analgésique (assistant IA)</FSFAIModuleCorePainstopper.labelNoun>
+
+  <!-- EN: animals module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFAIModuleAnimals.label>module d'animaux</FSFAIModuleAnimals.label>
+
+  <!-- EN: An installed animals module.  The animals module enriches the AI Assistant with a vast database of animal-related information.  This includes detailed profiles on animal species, their behaviors, dietary needs, habitats, and breeding patterns.  It allows the AI Assistant to provide instant insights and strategic advice to the user when interacting with animals.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleAnimals.description>Un module d'animaux installé. Le module d'animaux enrichit l'assistant IA d'une vaste base de données sur les animaux. Elle comprend des profils détaillés des espèces animales, de leur comportement, de leurs besoins alimentaires, de leurs habitats et de leur reproduction. L'assistant IA peut ainsi fournir à l'utilisateur des informations immédiates et des conseils stratégiques lorsqu'il s'occupe d'animaux.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleAnimals.description>
+
+  <!-- EN: animals module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFAIModuleAnimals.labelNoun>module d'animaux</FSFAIModuleAnimals.labelNoun>
+
+  <!-- EN: construction module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFAIModuleConstruction.label>module de construction</FSFAIModuleConstruction.label>
+
+  <!-- EN: An installed construction module.  The construction module enriches the AI Assistant with a comprehensive library of architectural designs, structural engineering principles, and advanced building techniques.  It allows the AI Assistant to provide real-time guidance and visual feedback on construction projects, from planning and material selection to execution and maintenance.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleConstruction.description>Un module de construction installé. Le module de construction enrichit l'assistant IA d'une bibliothèque complète de plans d'architecture, de principes de génie civil et de techniques de construction avancées. L'assistant IA peut ainsi fournir des conseils et des repères visuels en temps réel sur les projets de construction, de la planification et du choix des matériaux à l'exécution et à l'entretien.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleConstruction.description>
+
+  <!-- EN: construction module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFAIModuleConstruction.labelNoun>module de construction</FSFAIModuleConstruction.labelNoun>
+
+  <!-- EN: cooking module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFAIModuleCooking.label>module de cuisine</FSFAIModuleCooking.label>
+
+  <!-- EN: An installed cooking module.  The cooking module enriches the AI Assistant with an extensive database of recipes, cooking techniques, and nutritional information.  It allows the AI Assistant to provide detailed culinary guidance and creative meal planning to improve the quality and variety of food.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleCooking.description>Un module de cuisine installé. Le module de cuisine enrichit l'assistant IA d'une vaste base de données de recettes, de techniques culinaires et d'informations nutritionnelles. L'assistant IA peut ainsi fournir des conseils culinaires détaillés et des menus créatifs pour améliorer la qualité et la variété de la nourriture.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleCooking.description>
+
+  <!-- EN: cooking module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFAIModuleCooking.labelNoun>module de cuisine</FSFAIModuleCooking.labelNoun>
+
+  <!-- EN: crafting module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFAIModuleCrafting.label>module d'artisanat</FSFAIModuleCrafting.label>
+
+  <!-- EN: An installed crafting module.  The crafting module enriches the AI Assistant with an extensive database of crafting techniques, schematics, and materials science.  It allows the AI Assistant to provide real-time guidance and visual feedback to improve the craftsmanship and efficiency of production processes.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleCrafting.description>Un module d'artisanat installé. Le module d'artisanat enrichit l'assistant IA d'une vaste base de données de techniques d'artisanat, de schémas et de science des matériaux. L'assistant IA peut ainsi fournir des conseils et des repères visuels en temps réel pour améliorer le savoir-faire et l'efficacité de la production.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleCrafting.description>
+
+  <!-- EN: crafting module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFAIModuleCrafting.labelNoun>module d'artisanat</FSFAIModuleCrafting.labelNoun>
+
+  <!-- EN: intellectual module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFAIModuleIntellectual.label>module intellectuel</FSFAIModuleIntellectual.label>
+
+  <!-- EN: An installed intellectual module.  The intellectual module enriches the AI Assistant with a vast repository of scientific knowledge, research methodologies, and advanced technological operations.  It allows the AI Assistant to provide detailed insights, procedural guidance, and real-time analytical support to boost the efficiency and accuracy of intellectual endeavors.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleIntellectual.description>Un module intellectuel installé. Le module intellectuel enrichit l'assistant IA d'un vaste ensemble de connaissances scientifiques, de méthodes de recherche et de procédés technologiques avancés. L'assistant IA peut ainsi fournir des informations détaillées, des procédures et une aide à l'analyse en temps réel pour améliorer l'efficacité et la précision des travaux intellectuels.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleIntellectual.description>
+
+  <!-- EN: intellectual module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFAIModuleIntellectual.labelNoun>module intellectuel</FSFAIModuleIntellectual.labelNoun>
+
+  <!-- EN: medical module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFAIModuleMedical.label>module médical</FSFAIModuleMedical.label>
+
+  <!-- EN: An installed medical module.  The medical module enriches the AI Assistant with an extensive medical database, diagnostic algorithms, and procedural protocols.  It allows the AI Assistant to provide real-time medical advice, detailed treatment plans, and proactive health management to ensure the well-being of patients.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleMedical.description>Un module médical installé. Le module médical enrichit l'assistant IA d'une vaste base de données médicales, d'algorithmes de diagnostic et de protocoles de soins. L'assistant IA peut ainsi fournir des conseils médicaux en temps réel, des plans de traitement détaillés et un suivi préventif pour veiller au bien-être des patients.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleMedical.description>
+
+  <!-- EN: medical module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFAIModuleMedical.labelNoun>module médical</FSFAIModuleMedical.labelNoun>
+
+  <!-- EN: mining module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FSFAIModuleMining.label>module de minage</FSFAIModuleMining.label>
+
+  <!-- EN: An installed mining module.  The mining module enriches the AI Assistant with advanced geological analysis, extraction techniques, and safety protocols.  It allows the AI Assistant to provide real-time guidance and strategic insights to maximize resource yield and minimize operational risks.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleMining.description>Un module de minage installé. Le module de minage enrichit l'assistant IA d'analyses géologiques avancées, de techniques d'extraction et de protocoles de sécurité. L'assistant IA peut ainsi fournir des conseils et des informations stratégiques en temps réel pour maximiser le rendement et réduire les risques au minimum.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleMining.description>
+
+  <!-- EN: mining module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FSFAIModuleMining.labelNoun>module de minage</FSFAIModuleMining.labelNoun>
+
+  <!-- EN: Melee module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FSFAIModuleMelee.label>module de corps à corps</FSFAIModuleMelee.label>
+
+  <!-- EN: An installed Melee module.  The Melee module enriches the AI Assistant with a comprehensive database of combat techniques, tactical maneuvers, and situational strategies.  It allows the AI Assistant to provide real-time tactical advice, training simulations, and performance feedback to improve the combat readiness and proficiency of the user.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleMelee.description>Un module de corps à corps installé. Le module de corps à corps enrichit l'assistant IA d'une base de données complète de techniques de combat, de manœuvres tactiques et de stratégies adaptées aux situations. L'assistant IA peut ainsi fournir des conseils tactiques en temps réel, des simulations d'entraînement et une évaluation des performances pour améliorer la préparation au combat et la maîtrise de l'utilisateur.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleMelee.description>
+
+  <!-- EN: Melee module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FSFAIModuleMelee.labelNoun>module de corps à corps</FSFAIModuleMelee.labelNoun>
+
+  <!-- EN: plants module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FSFAIModulePlants.label>module de plantes</FSFAIModulePlants.label>
+
+  <!-- EN: An installed plants module.  The plant module enriches the AI Assistant with comprehensive knowledge of agronomy and horticulture.  It allows the AI Assistant to provide real-time guidance, strategic planning, and performance feedback to maximize crop yields and maintain soil health.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModulePlants.description>Un module de plantes installé. Le module de plantes enrichit l'assistant IA de connaissances complètes en agronomie et en horticulture. L'assistant IA peut ainsi fournir des conseils en temps réel, une planification stratégique et une évaluation des performances pour maximiser les récoltes et préserver la santé du sol.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModulePlants.description>
+
+  <!-- EN: plants module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FSFAIModulePlants.labelNoun>module de plantes</FSFAIModulePlants.labelNoun>
+
+  <!-- EN: shooting module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFAIModuleShooting.label>module de tir</FSFAIModuleShooting.label>
+
+  <!-- EN: An installed shooting module.  The shooting module enriches the AI Assistant with an extensive database of shooting techniques, ballistics, and tactical strategies.  It allows the AI Assistant to provide real-time targeting assistance, training simulations, and performance analysis to enhance shooting proficiency and combat readiness.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleShooting.description>Un module de tir installé. Le module de tir enrichit l'assistant IA d'une vaste base de données de techniques de tir, de balistique et de stratégies tactiques. L'assistant IA peut ainsi fournir une aide à la visée en temps réel, des simulations d'entraînement et une analyse des performances pour améliorer la maîtrise du tir et la préparation au combat.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleShooting.description>
+
+  <!-- EN: shooting module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFAIModuleShooting.labelNoun>module de tir</FSFAIModuleShooting.labelNoun>
+
+  <!-- EN: social module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FSFAIModuleSocial.label>module social</FSFAIModuleSocial.label>
+
+  <!-- EN: An installed social module.  The social module enriches the AI Assistant with a comprehensive understanding of social dynamics, communication techniques, and conflict resolution strategies.  It allows the AI Assistant to provide real-time guidance, training, and feedback to enhance social interactions and community building.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAIModuleSocial.description>Un module social installé. Le module social enrichit l'assistant IA d'une compréhension complète des dynamiques sociales, des techniques de communication et de la résolution des conflits. L'assistant IA peut ainsi fournir des conseils, un entraînement et des retours en temps réel pour améliorer les interactions sociales et la vie en communauté.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleSocial.description>
+
+  <!-- EN: social module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FSFAIModuleSocial.labelNoun>module social</FSFAIModuleSocial.labelNoun>
+
+</LanguageData>

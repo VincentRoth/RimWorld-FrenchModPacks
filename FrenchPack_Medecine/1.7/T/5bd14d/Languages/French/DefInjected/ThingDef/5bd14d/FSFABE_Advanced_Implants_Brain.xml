@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: addiction assistant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FSFImplantBrainAddiction.label>assistant de sevrage</FSFImplantBrainAddiction.label>
+
+  <!-- EN: A low-intelligent microcomputer that monitors the body and brain activity of its host.  It intercepts harmful side-effects of drug withdrawals preventing the host from feeling any negative side effects from not indulging in their addictions.  This implant is commonly used on more developed worlds to help people become free of drug addictions.\n\nWarning: This implant does not work with Luciferium. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFImplantBrainAddiction.description>Un micro-ordinateur peu intelligent qui surveille l'activité du corps et du cerveau de son hôte. Il intercepte les effets néfastes du sevrage : l'hôte ne ressent aucun effet négatif lorsqu'il ne cède pas à ses addictions. Cet implant est couramment utilisé sur les mondes plus développés pour aider les gens à se libérer de la drogue.\n\nAvertissement : cet implant n'agit pas sur le luciferium.</FSFImplantBrainAddiction.description>
+
+  <!-- EN: neural intrusion interface -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <FSFImplantHackingAdv.label>interface d'intrusion neuronale</FSFImplantHackingAdv.label>
+
+  <!-- EN: A cutting-edge cybernetic implant engineered for seamless neural integration, allowing users to hack systems at the speed of thought.  The Neural Intrusion Interface deploys microscopic neural tendrils and nanofiber conduits that directly link to the user’s brain and sensory pathways, eliminating latency and enabling highly intuitive, almost instinctual control over intrusion processes.\n\nThe implant boasts quantum-grade encryption spoofing and advanced adaptive cloaking algorithms, dramatically increasing hacking stealth and reducing the risk of detection even by intelligent security AIs.  Wireless penetration is near-limitless, while its dynamic interface can auto-configure to any signal or protocol without the need for manual intervention. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFImplantHackingAdv.description>Un implant cybernétique de pointe conçu pour une intégration neuronale parfaite, qui permet de pirater des systèmes à la vitesse de la pensée. L'interface d'intrusion neuronale déploie des filaments neuronaux microscopiques et des conduits en nanofibres reliés directement au cerveau et aux voies sensorielles de l'utilisateur, ce qui supprime la latence et permet un contrôle très intuitif, presque instinctif, des intrusions.\n\nL'implant dispose d'une usurpation de chiffrement de niveau quantique et d'algorithmes avancés de camouflage adaptatif, qui améliorent considérablement la discrétion du piratage et réduisent le risque de détection, même par des IA de sécurité intelligentes. Sa pénétration sans fil est presque illimitée, et son interface dynamique se configure d'elle-même pour tout signal ou protocole, sans intervention manuelle.</FSFImplantHackingAdv.description>
+
+  <!-- EN: recreation module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FSFImplantBrainRecreation.label>module de loisirs</FSFImplantBrainRecreation.label>
+
+  <!-- EN: A low-intelligent microcomputer that monitors the brain activity of its host. By periodically intercepting and altering signals in the brain it allows a person to find joy in whatever they are doing. While it’s not as dangerous and harmful as joywires it has the detrimental effect of making a person unable to gain true joy or fulfillment from something which would otherwise be beneficial to their mood. Due to such a detrimental side effect this implant is typically only used in questionable military organizations and black companies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFImplantBrainRecreation.description>Un micro-ordinateur peu intelligent qui surveille l'activité cérébrale de son hôte. En interceptant et en modifiant périodiquement les signaux du cerveau, il permet à une personne de trouver de la joie dans tout ce qu'elle fait. S'il n'est pas aussi dangereux et nocif que l'implant du bonheur, il a pour défaut d'empêcher de tirer une vraie joie ou un vrai épanouissement de ce qui améliorerait normalement l'humeur. À cause de cet effet secondaire, cet implant n'est généralement utilisé que par des organisations militaires douteuses et des compagnies de l'ombre.</FSFImplantBrainRecreation.description>
+
+</LanguageData>

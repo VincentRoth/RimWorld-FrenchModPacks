@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionic bladder -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <FSFAdvBionicBladder.label>vessie bionique avancée</FSFAdvBionicBladder.label>
+
+  <!-- EN: A highly advanced artificial bladder made using cutting edge ultratech techniques.  Its chemical recycling system breaks down waste products from the body into molecules which are recycled with the remainder released as gas.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFAdvBionicBladder.description>Une vessie artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Son système de recyclage chimique décompose les déchets du corps en molécules qui sont recyclées, le reste étant évacué sous forme de gaz. Elle est aussi dure que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.</FSFAdvBionicBladder.description>
+
+  <!-- EN: advanced hygiene enhancer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <FSFAdvHygieneEnhancer.label>activateur d'hygiène avancé</FSFAdvHygieneEnhancer.label>
+
+  <!-- EN: The implant monitors the host’s personal hygiene and periodically releases mechanites to break down dead skin cells, other detritus on the skin and hair which is then released harmlessly into the air. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFAdvHygieneEnhancer.description>L'implant surveille l'hygiène personnelle de l'hôte et libère périodiquement des mécanites qui décomposent les cellules mortes et les autres débris présents sur la peau et les cheveux, ensuite relâchés dans l'air sans danger.</FSFAdvHygieneEnhancer.description>
+
+</LanguageData>

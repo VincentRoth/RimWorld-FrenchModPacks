@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: armor-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFImplantMechanitesArmor.label>mécanites de renforcement de l'armure</FSFImplantMechanitesArmor.label>
+
+  <!-- EN: armor-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFImplantMechanitesArmor.labelNoun>mécanites de renforcement de l'armure</FSFImplantMechanitesArmor.labelNoun>
+
+  <!-- EN: A swarm of armor-enhancing mechanites.  A dose of semi-coherent mechanites which modifies muscle and tissue to create a durable subdermal layer of armour in order to protect the host.\n\nFor ease-of-use the mechanites are designed to be self-installable via a small handheld injector.  Due to how mechanites work only one strain can exist harmoniously inside the host’s body.  Upon injection any existing strain will be eliminated by the newly injected mechanites.  It is possible to remove mechanite strains entirely from a host, however it requires an expensive and difficult surgery. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantMechanitesArmor.description>Un essaim de mécanites de renforcement de l'armure. Une dose de mécanites semi-cohérentes qui modifient les muscles et les tissus pour créer une couche d'armure sous-cutanée durable afin de protéger l'hôte.\n\nPour simplifier leur utilisation, les mécanites sont conçues pour être installées soi-même à l'aide d'un petit injecteur portatif. À cause du fonctionnement des mécanites, une seule souche peut vivre en harmonie dans le corps de l'hôte. À l'injection, toute souche présente est éliminée par les nouvelles mécanites. Il est possible de retirer entièrement les souches de mécanites d'un hôte, mais cela exige une opération coûteuse et difficile.</FSFImplantMechanitesArmor.description>
+
+  <!-- EN: immunity-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FSFImplantMechanitesImmunity.label>mécanites de renforcement de l'immunité</FSFImplantMechanitesImmunity.label>
+
+  <!-- EN: immunity-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FSFImplantMechanitesImmunity.labelNoun>mécanites de renforcement de l'immunité</FSFImplantMechanitesImmunity.labelNoun>
+
+  <!-- EN: A swarm of immunity-enhancing mechanites.  A dose of semi-coherent mechanites which travel throughout the body in order to fight off diseases within the host.  While mechanite strains normally conflict with one another this one is designed to remain in sleep mode the majority of the time and only awaken temporarily to deal with threats to the host’s health.  As such it’s able to coexist with other more aggressive mechanite strains.  Unfortunately, this has the downside of the mechanites being unable to remain active long enough to fight off existing conditions that have had time to take hold in the host’s system.\n\nFor ease-of-use the mechanites are designed to be self-installable via a small handheld injector.  It is possible to remove mechanite strains entirely from a host, however it requires an expensive and difficult surgery. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantMechanitesImmunity.description>Un essaim de mécanites de renforcement de l'immunité. Une dose de mécanites semi-cohérentes qui parcourent le corps pour combattre les maladies de l'hôte. Alors que les souches de mécanites entrent normalement en conflit entre elles, celle-ci est conçue pour rester en veille la plupart du temps et ne s'éveiller que temporairement, quand la santé de l'hôte est menacée. Elle peut donc coexister avec d'autres souches plus agressives. Malheureusement, ces mécanites ne peuvent pas rester actives assez longtemps pour combattre les affections qui ont déjà eu le temps de s'installer dans l'organisme de l'hôte.\n\nPour simplifier leur utilisation, les mécanites sont conçues pour être installées soi-même à l'aide d'un petit injecteur portatif. Il est possible de retirer entièrement les souches de mécanites d'un hôte, mais cela exige une opération coûteuse et difficile.</FSFImplantMechanitesImmunity.description>
+
+  <!-- EN: sense-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFImplantMechanitesSensory.label>mécanites de renforcement des sens</FSFImplantMechanitesSensory.label>
+
+  <!-- EN: sense-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFImplantMechanitesSensory.labelNoun>mécanites de renforcement des sens</FSFImplantMechanitesSensory.labelNoun>
+
+  <!-- EN: A swarm of sense-enhancing mechanites.  A dose of semi-coherent mechanites which reside in the nervous system and are designed to augment the host's senses.  This is the stable and safe form of what’s commonly known as sensory mechanites.\n\nFor ease-of-use the mechanites are designed to be self-installable via a small handheld injector.  Due to how mechanites work only one strain can exist harmoniously inside the host’s body.  Upon injection any existing strain will be eliminated by the newly injected mechanites.  It is possible to remove mechanite strains entirely from a host, however it requires an expensive and difficult surgery. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantMechanitesSensory.description>Un essaim de mécanites de renforcement des sens. Une dose de mécanites semi-cohérentes qui résident dans le système nerveux et sont conçues pour améliorer les sens de l'hôte. C'est la forme stable et sûre de ce que l'on appelle couramment les mécanites sensorielles.\n\nPour simplifier leur utilisation, les mécanites sont conçues pour être installées soi-même à l'aide d'un petit injecteur portatif. À cause du fonctionnement des mécanites, une seule souche peut vivre en harmonie dans le corps de l'hôte. À l'injection, toute souche présente est éliminée par les nouvelles mécanites. Il est possible de retirer entièrement les souches de mécanites d'un hôte, mais cela exige une opération coûteuse et difficile.</FSFImplantMechanitesSensory.description>
+
+  <!-- EN: speed-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFImplantMechanitesSpeed.label>mécanites de renforcement de la vitesse</FSFImplantMechanitesSpeed.label>
+
+  <!-- EN: speed-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FSFImplantMechanitesSpeed.labelNoun>mécanites de renforcement de la vitesse</FSFImplantMechanitesSpeed.labelNoun>
+
+  <!-- EN: A swarm of speed-enhancing mechanites.  A dose of semi-coherent mechanites which develop fibrous links in muscle tissue in order to augment the host's speed.\n\nFor ease-of-use the mechanites are designed to be self-installable via a small handheld injector.  Due to how mechanites work only one strain can exist harmoniously inside the host’s body.  Upon injection any existing strain will be eliminated by the newly injected mechanites.  It is possible to remove mechanite strains entirely from a host, however it requires an expensive and difficult surgery. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantMechanitesSpeed.description>Un essaim de mécanites de renforcement de la vitesse. Une dose de mécanites semi-cohérentes qui développent des liaisons fibreuses dans les tissus musculaires pour augmenter la vitesse de l'hôte.\n\nPour simplifier leur utilisation, les mécanites sont conçues pour être installées soi-même à l'aide d'un petit injecteur portatif. À cause du fonctionnement des mécanites, une seule souche peut vivre en harmonie dans le corps de l'hôte. À l'injection, toute souche présente est éliminée par les nouvelles mécanites. Il est possible de retirer entièrement les souches de mécanites d'un hôte, mais cela exige une opération coûteuse et difficile.</FSFImplantMechanitesSpeed.description>
+
+  <!-- EN: strength-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FSFImplantMechanitesStrength.label>mécanites de renforcement de la force</FSFImplantMechanitesStrength.label>
+
+  <!-- EN: strength-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FSFImplantMechanitesStrength.labelNoun>mécanites de renforcement de la force</FSFImplantMechanitesStrength.labelNoun>
+
+  <!-- EN: A swarm of strength-enhancing mechanites.  A dose of semi-coherent mechanites which develop fibrous links in muscle tissue in order to augment the host's strength.  This is the stable and safe form of what’s commonly known as fibrous mechanites.\n\nFor ease-of-use the mechanites are designed to be self-installable via a small handheld injector.  Due to how mechanites work only one strain can exist harmoniously inside the host’s body.  Upon injection any existing strain will be eliminated by the newly injected mechanites.  It is possible to remove mechanite strains entirely from a host, however it requires an expensive and difficult surgery. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantMechanitesStrength.description>Un essaim de mécanites de renforcement de la force. Une dose de mécanites semi-cohérentes qui développent des liaisons fibreuses dans les tissus musculaires pour augmenter la force de l'hôte. C'est la forme stable et sûre de ce que l'on appelle couramment les mécanites fibreuses.\n\nPour simplifier leur utilisation, les mécanites sont conçues pour être installées soi-même à l'aide d'un petit injecteur portatif. À cause du fonctionnement des mécanites, une seule souche peut vivre en harmonie dans le corps de l'hôte. À l'injection, toute souche présente est éliminée par les nouvelles mécanites. Il est possible de retirer entièrement les souches de mécanites d'un hôte, mais cela exige une opération coûteuse et difficile.</FSFImplantMechanitesStrength.description>
+
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: psychic attuner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- FR du jeu de base : sensibilisateur psychique -->
+  <PsychicSensitizer.label>syntoniseur psychique</PsychicSensitizer.label>
+
+  <!-- EN: This brain implant interfaces with the parts of the brain related to psychic phenomena.  It has several different modes and depending on the mode active it can act as a psychic sensitizer which increases psychic sensitivity, psychic dampener which blocks all psychic sensitivity or psychic heatsink which helps rapidly cool neural heat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Cet implant cérébral stimule la croissance dans les régions du cerveau liées à l'interaction psychique, augmentant ainsi la sensibilité psychique. -->
+  <PsychicSensitizer.description>Cet implant cérébral se connecte aux régions du cerveau liées aux phénomènes psychiques. Il possède plusieurs modes. Selon le mode actif, il peut servir de sensibilisateur psychique, qui augmente la sensibilité psychique, d'atténuateur psychique, qui bloque toute sensibilité psychique, ou de dissipateur psychique, qui aide à évacuer rapidement l'échauffement neuronal.</PsychicSensitizer.description>
+
+</LanguageData>

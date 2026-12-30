@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dumbbells -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Rimbody_Dumbbells.label>haltères</Rimbody_Dumbbells.label>
+
+  <!-- EN: Compact weights for versatile strength training. They help target specific muscle groups. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_Dumbbells.description>Des poids compacts pour une musculation polyvalente. Ils aident à cibler des groupes musculaires précis.</Rimbody_Dumbbells.description>
+
+  <!-- EN: halteres -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Rimbody_Halteres.label>haltères antiques</Rimbody_Halteres.label>
+
+  <!-- EN: A handheld weight used in ancient times, utilized for various exercises to strengthen muscles. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_Halteres.description>Un poids tenu en main, utilisé dans l'Antiquité pour divers exercices destinés à renforcer les muscles.</Rimbody_Halteres.description>
+
+  <!-- EN: kettlebell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Rimbody_Kettlebell.label>kettlebell</Rimbody_Kettlebell.label>
+
+  <!-- EN: A cast-iron weight with a handle, used for dynamic strength exercises. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_Kettlebell.description>Un poids en fonte muni d'une poignée, utilisé pour des exercices de force dynamiques.</Rimbody_Kettlebell.description>
+
+  <!-- EN: exercise ball -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Rimbody_ExerciseBall.label>ballon d'exercice</Rimbody_ExerciseBall.label>
+
+  <!-- EN: An inflatable, resilient ball used for yoga and fitness exercises to improve balance, core strength, and flexibility. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Rimbody_ExerciseBall.description>Un ballon gonflable et résistant, utilisé pour le yoga et la gymnastique afin d'améliorer l'équilibre, la force des abdominaux et la souplesse.</Rimbody_ExerciseBall.description>
+
+</LanguageData>

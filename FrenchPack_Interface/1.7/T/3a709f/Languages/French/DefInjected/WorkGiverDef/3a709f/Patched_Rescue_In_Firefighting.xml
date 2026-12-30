@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: rescue downed allies to bed -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFFirefighterRescue.label>secourir et ramener les alliés au lit</FSFFirefighterRescue.label>
+
+  <!-- EN: rescue -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <FSFFirefighterRescue.verb>secourir</FSFFirefighterRescue.verb>
+
+  <!-- EN: rescuing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <FSFFirefighterRescue.gerund>secourt</FSFFirefighterRescue.gerund>
+
+  <!-- EN: rescue downed allies across level -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <FSFMF_RescueDownedAcrossLevel.label>secourir les alliés à terre d'un étage à l'autre</FSFMF_RescueDownedAcrossLevel.label>
+
+  <!-- EN: rescue -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <FSFMF_RescueDownedAcrossLevel.verb>secourir</FSFMF_RescueDownedAcrossLevel.verb>
+
+  <!-- EN: rescuing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <FSFMF_RescueDownedAcrossLevel.gerund>secourt</FSFMF_RescueDownedAcrossLevel.gerund>
+
+</LanguageData>

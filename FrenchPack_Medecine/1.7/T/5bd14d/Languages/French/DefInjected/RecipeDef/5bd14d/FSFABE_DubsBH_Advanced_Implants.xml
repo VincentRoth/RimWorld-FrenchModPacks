@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install advanced bionic bladder -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <InstallFSFAdvBionicBladder.label>installer une vessie bionique avancée</InstallFSFAdvBionicBladder.label>
+
+  <!-- EN: Install a advanced bionic bladder. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFAdvBionicBladder.description>Installe une vessie bionique avancée.</InstallFSFAdvBionicBladder.description>
+
+  <!-- EN: Installing advanced bionic bladder. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFAdvBionicBladder.jobString>Installe une vessie bionique avancée.</InstallFSFAdvBionicBladder.jobString>
+
+  <!-- EN: remove advanced bionic bladder -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <RemoveFSFAdvBionicBladder.label>retirer une vessie bionique avancée</RemoveFSFAdvBionicBladder.label>
+
+  <!-- EN: Remove advanced bionic bladder. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFAdvBionicBladder.description>Retire une vessie bionique avancée.</RemoveFSFAdvBionicBladder.description>
+
+  <!-- EN: Removing advanced bionic bladder. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFAdvBionicBladder.jobString>Retire une vessie bionique avancée.</RemoveFSFAdvBionicBladder.jobString>
+
+  <!-- EN: install advanced hygiene enhancer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <InstallFSFAdvHygieneEnhancer.label>installer un activateur d'hygiène avancé</InstallFSFAdvHygieneEnhancer.label>
+
+  <!-- EN: Install a advanced hygiene enhancer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFAdvHygieneEnhancer.description>Installe un activateur d'hygiène avancé.</InstallFSFAdvHygieneEnhancer.description>
+
+  <!-- EN: Installing advanced hygiene enhancer. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFAdvHygieneEnhancer.jobString>Installe un activateur d'hygiène avancé.</InstallFSFAdvHygieneEnhancer.jobString>
+
+  <!-- EN: remove advanced hygiene enhancer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <RemoveFSFAdvHygieneEnhancer.label>retirer un activateur d'hygiène avancé</RemoveFSFAdvHygieneEnhancer.label>
+
+  <!-- EN: Remove advanced hygiene enhancer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFAdvHygieneEnhancer.description>Retire un activateur d'hygiène avancé.</RemoveFSFAdvHygieneEnhancer.description>
+
+  <!-- EN: Removing advanced hygiene enhancer. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFAdvHygieneEnhancer.jobString>Retire un activateur d'hygiène avancé.</RemoveFSFAdvHygieneEnhancer.jobString>
+
+</LanguageData>

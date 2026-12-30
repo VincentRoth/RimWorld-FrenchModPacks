@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: omni-link hacking implant -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFImplantHacking.label>implant de piratage Omni-Link</FSFImplantHacking.label>
+
+  <!-- EN: a omni-link hacking implant -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFImplantHacking.labelNoun>un implant de piratage Omni-Link</FSFImplantHacking.labelNoun>
+
+  <!-- EN: An installed omni-link hacking implant.  A rugged, all-purpose hacking module designed for adaptability in the vast expanse of space.  The Omni-Link implant features a configurable retractable data jack, stored discreetly within a subdermal compartment near the lower rib cage, capable of interfacing with a wide range of terminals, locks, and security devices.  Wireless connectivity is included for systems without physical access points, though its range and encryption are limited compared to more advanced models.\n\nWhile reliable and versatile, it lacks direct neural integration, requiring manual input through connected devices.  It’s hacking stealth algorithms are basic, offering only minimal protection against detection, making careful timing essential during use. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantHacking.description>Un implant de piratage Omni-Link installé. Un module de piratage robuste et polyvalent, conçu pour s'adapter à l'immensité de l'espace. L'implant Omni-Link possède une prise de données rétractable et configurable, rangée discrètement dans un compartiment sous-cutané près du bas de la cage thoracique et capable de se connecter à toutes sortes de terminaux, de serrures et de dispositifs de sécurité. Une connexion sans fil est prévue pour les systèmes sans point d'accès physique, mais sa portée et son chiffrement sont limités par rapport aux modèles plus avancés.\n\nS'il est fiable et polyvalent, il n'a pas d'intégration neuronale directe et exige une saisie manuelle au moyen d'appareils connectés. Ses algorithmes de discrétion sont rudimentaires et n'offrent qu'une protection minimale contre la détection : il faut bien choisir son moment pour l'utiliser.</FSFImplantHacking.description>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxAdvancedBionicsExpansionSettings"]//li[normalize-space(label)="Ultratech Orbital Trader"]/label</xpath>
+    <value><label>Marchand orbital ultratech</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxAdvancedBionicsExpansionSettings"]//li[normalize-space(text)="Enables an Ultratech Orbital Trader with a customisable commonality that sells Advanced Bionics, Servitors and other ultratech goods."]/text</xpath>
+    <value><text>Active un marchand orbital ultratech, à la fréquence réglable, qui vend des bioniques avancées, des serviteurs et d'autres marchandises ultratech.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxAdvancedBionicsExpansionSettings"]//li[normalize-space(text)="This setting applies a balance patch to Save Our Ship 2's Archotech bionics changing the balance of them to fit the design philosophy used in Advanced Bionics Expansion. Which is that for the most part stat bonuses should come from the resulting body parts efficiency rating rather than custom stats. In many cases this is a direct downgrade as it removes numerous bonuses featured on SOS2's bionics."]/text</xpath>
+    <value><text>Ce paramètre applique un correctif d'équilibrage aux bioniques archotech de Save Our Ship 2, pour les adapter à la philosophie d'Advanced Bionics Expansion : pour l'essentiel, les bonus de statistiques doivent venir de l'efficacité de la partie du corps obtenue plutôt que de statistiques personnalisées. Dans bien des cas, c'est un affaiblissement pur et simple, car de nombreux bonus des bioniques de SOS2 sont supprimés.</text></value>
+  </Operation>
+</Patch>

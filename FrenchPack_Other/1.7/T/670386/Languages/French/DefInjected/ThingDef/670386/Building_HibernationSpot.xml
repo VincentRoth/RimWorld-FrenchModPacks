@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hibernation spot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Asimov_HibernationSpot.label>emplacement d'hibernation</Asimov_HibernationSpot.label>
+
+  <!-- EN: Designated location for pawns that have an energy need to hibernate in for conserving power, they will not leave until instructed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Asimov_HibernationSpot.description>Un emplacement où les personnages ayant un besoin d'énergie peuvent hiberner pour économiser leur énergie. Ils n'en partent que sur ordre.</Asimov_HibernationSpot.description>
+
+</LanguageData>

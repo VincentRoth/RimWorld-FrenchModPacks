@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Big Shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_BigShelf.label>grande étagère</LWM_BigShelf.label>
+
+  <!-- EN: A shelf for storing miscellaneous items, from artillery shells to artwork, from bionic arms to bricks, from chairs to corpses.  It doesn't ask questions, it just stores things.\n\nItems stored in this will not deteriorate, even if outside.\n\nThis shelf holds more than the regular one, and is not limited by weight (use your own judgement). -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_BigShelf.description>Une étagère pour stocker des objets divers : des obus d'artillerie aux œuvres d'art, des bras bioniques aux briques, des chaises aux cadavres. Elle ne pose pas de questions, elle stocke.\n\nLes objets rangés ici ne se détériorent pas, même à l'extérieur.\n\nCette étagère contient plus que l'étagère ordinaire et n'est pas limitée en poids (à vous de juger).</LWM_BigShelf.description>
+
+  <!-- EN: Very Big Shelves -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <LWM_VeryBigShelf.label>étagères hautes</LWM_VeryBigShelf.label>
+
+  <!-- EN: A set of tall covered shelves for storing miscellaneous items, from artillery shells to artwork, from bionic arms to bricks, from chairs to corpses.  It doesn't ask questions, it just stores things.\n\nPawns access the top shelves using a small rolling ladder (currently not pitured), so while many things can be stored here, it can take a while if you're putting a lot of tiny bottles on the top shelf.  Items stored in this will not deteriorate, even if outside.\n\nNote:  Use your own judgement about what you put here.  Grand Sculptures?  Probably don't ACTUALLY fit.  But if that's what you want here, you play you! I say go for it! -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_VeryBigShelf.description>Un ensemble de hautes étagères couvertes pour stocker des objets divers : des obus d'artillerie aux œuvres d'art, des bras bioniques aux briques, des chaises aux cadavres. Elles ne posent pas de questions, elles stockent.\n\nLes colons accèdent aux étagères du haut par une petite échelle roulante (non représentée pour l'instant) : on peut y ranger beaucoup de choses, mais cela prend du temps si vous mettez plein de petits flacons tout en haut. Les objets rangés ici ne se détériorent pas, même à l'extérieur.\n\nRemarque : à vous de juger de ce que vous y mettez. Les sculptures monumentales ? Elles ne tiennent sans doute pas VRAIMENT. Mais si c'est ce que vous voulez, faites comme bon vous semble !</LWM_VeryBigShelf.description>
+
+  <!-- EN: Meal Tray Rack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_MealRack.label>chariot à plateaux</LWM_MealRack.label>
+
+  <!-- EN: This is a tall tray rack; haulers carry meals and treats here for storage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_MealRack.description>Un haut chariot à plateaux où les transporteurs rangent les repas et les friandises.</LWM_MealRack.description>
+
+  <!-- EN: Food Basket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Food_Basket.label>panier à nourriture</LWM_Food_Basket.label>
+
+  <!-- EN: A mini-granary for storing raw food and plant matter. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Food_Basket.description>Un mini-grenier pour stocker des aliments crus et des matières végétales.</LWM_Food_Basket.description>
+
+  <!-- EN: Meat Hook -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Meat_Hook.label>crochet à viande</LWM_Meat_Hook.label>
+
+  <!-- EN: A tall metal frame with several hooks hanging from chains.  A simple crank allows hoisting several hanging things into the air.  A way to store the dead bodies of fellow animals you have killed, before cutting them up and consuming their flesh.  You monster.\n\nNote that you can only fit so many giant corpses into one space, even if you stack them.  The frame will only hold so much weight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_Meat_Hook.description>Un haut cadre métallique avec plusieurs crochets pendus à des chaînes. Une simple manivelle permet de hisser plusieurs charges. Une façon de conserver les corps des animaux, vos semblables, que vous avez tués, avant de les découper et de consommer leur chair. Monstre.\n\nOn ne peut faire tenir qu'un certain nombre de cadavres géants dans un même espace, même empilés. Le cadre ne supporte qu'un certain poids.</LWM_Meat_Hook.description>
+
+  <!-- EN: Hayloft -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Hayloft.label>grenier à foin</LWM_Hayloft.label>
+
+  <!-- EN: "A hayloft is a space above a barn, stable or cow-shed, traditionally used for storage of hay or other fodder for the animals below. Haylofts were used mainly before the widespread use of industrial sized farm machinery allowed creating very large haybales that cannot be easily lifted for storing..."  - -Encyclopedia Galactica\n\nLet's be honest here.  Unless you're using some farming mods I don't know about, your colonists are probably making piles of hay by hand, which is slow, backbreaking labor.  You know what?  Most farming is slow, backbreaking labor, and your colonists can't even hire migrant workers from other colonies.  Treat farmers and farm workers with respect: they work a lot harder than YOU do ;) Amazing people, good food.\n\nThis structure can be used to store hay, silage, and various other plant materials off of damp floors.  You probably want to build it under a (very tall) roof. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_Hayloft.description>« Le grenier à foin est un espace situé au-dessus d'une grange, d'une écurie ou d'une étable, qui sert traditionnellement à stocker le foin ou le fourrage des animaux qui vivent en dessous. Les greniers à foin étaient surtout utilisés avant que les machines agricoles industrielles ne permettent de faire de très grosses bottes, difficiles à soulever pour les stocker... » - Encyclopedia Galactica\n\nSoyons honnêtes. À moins que vous n'utilisiez des mods agricoles que je ne connais pas, vos colons font sans doute leurs tas de foin à la main, un travail lent et éreintant. Vous savez quoi ? La plupart des travaux agricoles sont lents et éreintants, et vos colons ne peuvent même pas embaucher de saisonniers d'autres colonies. Traitez les agriculteurs et les ouvriers agricoles avec respect : ils travaillent bien plus dur que VOUS ;) Des gens formidables, de la bonne nourriture.\n\nCette structure sert à stocker du foin, de l'ensilage et d'autres matières végétales à l'abri des sols humides. Mieux vaut la construire sous un toit (très haut).</LWM_Hayloft.description>
+
+  <!-- EN: Hampers -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_FabricHamper.label>paniers en tissu</LWM_FabricHamper.label>
+
+  <!-- EN: This is a set of hampers made out of fabric.  The various pockets allow storing large amounts of diverse small items with ease.\n\nIf you really want to store fabric in bags, see the mod settings! -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_FabricHamper.description>Un ensemble de paniers en tissu. Leurs nombreuses poches permettent de ranger facilement de grandes quantités de petits objets variés.\n\nSi vous tenez vraiment à ranger du tissu dans des sacs, voyez les paramètres du mod !</LWM_FabricHamper.description>
+
+  <!-- EN: Pallet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Pallet.label>palette</LWM_Pallet.label>
+
+  <!-- EN: A flat pallet for packing things.  Does not protect against the weather.  Sometimes difficult to manage, but useful nonetheless. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_Pallet.description>Une palette plate pour emballer des choses. Ne protège pas des intempéries. Parfois peu commode, mais utile.</LWM_Pallet.description>
+
+  <!-- EN: Pallet with wrapping -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <LWM_Pallet_Covered.label>palette bâchée</LWM_Pallet_Covered.label>
+
+  <!-- EN: A flat pallet for packing things.  Wrapping things up in thick oilcloth keeps items secure and organized.  You can pack more types of things on this pallet because you can wrap items together, altho this slows you down a little. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_Pallet_Covered.description>Une palette plate pour emballer des choses. Une épaisse toile cirée garde les objets protégés et en ordre. On peut mettre plus de types d'objets sur cette palette, car on peut les emballer ensemble, même si cela prend un peu plus de temps.</LWM_Pallet_Covered.description>
+
+  <!-- EN: Skip -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_DeepStorage_Skip.label>benne</LWM_DeepStorage_Skip.label>
+
+  <!-- EN: A large metal bin for tossing heavy things in.  These skips are not covered; they are open to the weather.\n\nNote: tossing large amounts of steel in willy-nilly means that it takes a while to find the steel you want later.  The mod author has abstracted that as a longer time for storing large stacks of items.  Pretend your pawns have to climb in and stack everything so the doggies can pick it up easily. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_DeepStorage_Skip.description>Une grande benne métallique pour y jeter des choses lourdes. Elle n'est pas couverte et reste exposée aux intempéries.\n\nRemarque : jeter en vrac de grandes quantités d'acier oblige à chercher longtemps celui que l'on veut. L'auteur du mod a représenté cela par un temps de rangement plus long pour les grandes piles. Imaginez que vos colons doivent grimper dedans et tout empiler pour que les toutous s'y retrouvent facilement.</LWM_DeepStorage_Skip.description>
+
+  <!-- EN: Medicine Cabinet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Medicine_Cabinet.label>armoire à pharmacie</LWM_Medicine_Cabinet.label>
+
+  <!-- EN: A set of cabinets and shelves for stocking medicines and drugs.  Recommended: keep an eye on children. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_Medicine_Cabinet.description>Un ensemble d'armoires et d'étagères pour conserver les médicaments et les drogues. Conseil : surveillez les enfants.</LWM_Medicine_Cabinet.description>
+
+  <!-- EN: Clothing Rack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Clothing_Rack.label>portant à vêtements</LWM_Clothing_Rack.label>
+
+  <!-- EN: A covered rack for storing clothing for easy, quick access and a tidy room. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Clothing_Rack.description>Un portant couvert pour ranger les vêtements, faciles d'accès dans une pièce bien tenue.</LWM_Clothing_Rack.description>
+
+  <!-- EN: Safe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : asf.deepstorage) : à relire -->
+  <LWM_Safe.label>coffre-fort</LWM_Safe.label>
+
+  <!-- EN: A secure, lockable box for safely storing valuables against theft and/or damage from fire.\n\nNote: protection from fire not yet implemented) -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LWM_Safe.description>Un coffre verrouillable pour mettre les objets de valeur à l'abri du vol et du feu.\n\nRemarque : la protection contre le feu n'est pas encore en place.</LWM_Safe.description>
+
+</LanguageData>

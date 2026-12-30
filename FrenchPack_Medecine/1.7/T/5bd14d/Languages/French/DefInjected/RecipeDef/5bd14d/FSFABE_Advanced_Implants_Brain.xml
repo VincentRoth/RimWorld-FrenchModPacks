@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install addiction assistant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <InstallFSFImplantBrainAddiction.label>installer un assistant de sevrage</InstallFSFImplantBrainAddiction.label>
+
+  <!-- EN: Install a addiction assistant. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantBrainAddiction.description>Installe un assistant de sevrage.</InstallFSFImplantBrainAddiction.description>
+
+  <!-- EN: Installing addiction assistant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantBrainAddiction.jobString>Installe un assistant de sevrage.</InstallFSFImplantBrainAddiction.jobString>
+
+  <!-- EN: remove addiction assistant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <RemoveFSFImplantBrainAddiction.label>retirer un assistant de sevrage</RemoveFSFImplantBrainAddiction.label>
+
+  <!-- EN: Remove addiction assistant. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantBrainAddiction.description>Retire un assistant de sevrage.</RemoveFSFImplantBrainAddiction.description>
+
+  <!-- EN: Removing addiction assistant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantBrainAddiction.jobString>Retire un assistant de sevrage.</RemoveFSFImplantBrainAddiction.jobString>
+
+  <!-- EN: install neural intrusion interface -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <InstallFSFImplantHackingAdv.label>installer une interface d'intrusion neuronale</InstallFSFImplantHackingAdv.label>
+
+  <!-- EN: Install a neural intrusion interface. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantHackingAdv.description>Installe une interface d'intrusion neuronale.</InstallFSFImplantHackingAdv.description>
+
+  <!-- EN: Installing neural intrusion interface. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantHackingAdv.jobString>Installe une interface d'intrusion neuronale.</InstallFSFImplantHackingAdv.jobString>
+
+  <!-- EN: remove neural intrusion interface -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <RemoveFSFImplantHackingAdv.label>retirer une interface d'intrusion neuronale</RemoveFSFImplantHackingAdv.label>
+
+  <!-- EN: Remove neural intrusion interface. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantHackingAdv.description>Retire une interface d'intrusion neuronale.</RemoveFSFImplantHackingAdv.description>
+
+  <!-- EN: Removing neural intrusion interface. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantHackingAdv.jobString>Retire une interface d'intrusion neuronale.</RemoveFSFImplantHackingAdv.jobString>
+
+  <!-- EN: install recreation module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallFSFImplantBrainRecreation.label>installer un module de loisirs</InstallFSFImplantBrainRecreation.label>
+
+  <!-- EN: Install a recreation module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantBrainRecreation.description>Installe un module de loisirs.</InstallFSFImplantBrainRecreation.description>
+
+  <!-- EN: Installing recreation module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantBrainRecreation.jobString>Installe un module de loisirs.</InstallFSFImplantBrainRecreation.jobString>
+
+  <!-- EN: remove recreation module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <RemoveFSFImplantBrainRecreation.label>retirer un module de loisirs</RemoveFSFImplantBrainRecreation.label>
+
+  <!-- EN: Remove recreation module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantBrainRecreation.description>Retire un module de loisirs.</RemoveFSFImplantBrainRecreation.description>
+
+  <!-- EN: Removing recreation module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantBrainRecreation.jobString>Retire un module de loisirs.</RemoveFSFImplantBrainRecreation.jobString>
+
+</LanguageData>

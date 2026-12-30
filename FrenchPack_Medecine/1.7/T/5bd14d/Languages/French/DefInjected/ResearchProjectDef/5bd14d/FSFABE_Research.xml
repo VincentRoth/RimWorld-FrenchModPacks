@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Advanced Bionics -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <FSFAdvancedBionics.label>bioniques avancées</FSFAdvancedBionics.label>
+
+  <!-- EN: Craft high-tech bionic body parts to replace lost limbs and eyes. Requires a skilled doctor to attach. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <FSFAdvancedBionics.description>Vous permet de fabriquer des parties du corps bioniques de haute technologie pour remplacer des membres et des yeux perdus. Leur pose exige un médecin compétent.</FSFAdvancedBionics.description>
+
+  <!-- EN: 
+    <li>subject->advanced bionic replacements</li>
+    <li>subject_story->worked in a clinic on a glitterworld helping transhumanists replace their organic body parts with advanced bionics</li>
+    <li>subject_story->volunteered to test various advanced bionic prototypes to help further ongoing research</li>
+    <li>subject_story->became a living legend on a medieval world due to their inhuman abilities granted by advanced bionics</li>
+    <li>subject_gerund->constructing advanced bionic replacements</li>
+    <li>subject_gerund->utilizing advanced bionic body parts</li>
+   -->
+  <FSFAdvancedBionics.generalRules.rulesStrings>
+    <li>subject-&gt;les prothèses bioniques avancées</li>
+    <li>subject_story-&gt;a travaillé dans une clinique d'un monde scintillant, où des transhumanistes faisaient remplacer leurs organes par des bioniques avancées</li>
+    <li>subject_story-&gt;a testé volontairement divers prototypes de bioniques avancées pour faire progresser la recherche</li>
+    <li>subject_story-&gt;est devenu une légende vivante sur un monde médiéval grâce aux capacités inhumaines que lui donnaient ses bioniques avancées</li>
+    <li>subject_gerund-&gt;en fabriquant des prothèses bioniques avancées</li>
+    <li>subject_gerund-&gt;en utilisant des parties du corps bioniques avancées</li>
+  </FSFAdvancedBionics.generalRules.rulesStrings>
+
+  <!-- EN: Advanced Specialized Bionics -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 28) max=26 -->
+  <FSFAdvancedSpecializedLimbs.label>bioniques spécialisées</FSFAdvancedSpecializedLimbs.label>
+
+  <!-- EN: Craft high-tech specialized bionic limbs built for specific purposes - both combat and labor. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <FSFAdvancedSpecializedLimbs.description>Vous permet de fabriquer des membres bioniques spécialisés de haute technologie, conçus pour des usages précis, au combat comme au travail.</FSFAdvancedSpecializedLimbs.description>
+
+  <!-- EN: 
+    <li>subject->advanced specialized bionics</li>
+    <li>subject_story->participated in corporate espionage to steal plans for experimental bionics</li>
+    <li>subject_story->worked as a researcher for the military to develop advanced specialised combat bionics</li>
+    <li>subject_story->used advanced specialized bionics to rule over people as a god on a tribal world</li>
+    <li>subject_gerund->constructing advanced specialized bionics</li>
+    <li>subject_gerund->utilizing advanced specialized body parts</li>
+   -->
+  <FSFAdvancedSpecializedLimbs.generalRules.rulesStrings>
+    <li>subject-&gt;les bioniques spécialisées avancées</li>
+    <li>subject_story-&gt;a participé à de l'espionnage industriel pour voler des plans de bioniques expérimentales</li>
+    <li>subject_story-&gt;a travaillé comme chercheur pour l'armée afin de mettre au point des bioniques de combat spécialisées avancées</li>
+    <li>subject_story-&gt;a utilisé des bioniques spécialisées avancées pour régner comme un dieu sur un monde tribal</li>
+    <li>subject_gerund-&gt;en fabriquant des bioniques spécialisées avancées</li>
+    <li>subject_gerund-&gt;en utilisant des parties du corps spécialisées avancées</li>
+  </FSFAdvancedSpecializedLimbs.generalRules.rulesStrings>
+
+  <!-- EN: Mechanite Serums -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <FSFMechaniteSerums.label>sérums de mécanites</FSFMechaniteSerums.label>
+
+  <!-- EN: Craft self-replicating mechanites to enhance the body is various ways. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <FSFMechaniteSerums.description>Vous permet de fabriquer des mécanites autoréplicatives qui améliorent le corps de diverses façons.</FSFMechaniteSerums.description>
+
+  <!-- EN: 
+    <li>subject->mechanite serums</li>
+    <li>subject_story->studied mutated strains of mechanites on low tech worlds</li>
+    <li>subject_story->worked as a lab technician that manufactured mechanite strains for soldiers</li>
+    <li>subject_story->fought against activist groups to legalise mechanite serums for the general population</li>
+    <li>subject_gerund->fabricating mechanite serums</li>
+   -->
+  <FSFMechaniteSerums.generalRules.rulesStrings>
+    <li>subject-&gt;les sérums de mécanites</li>
+    <li>subject_story-&gt;a étudié des souches mutantes de mécanites sur des mondes peu avancés</li>
+    <li>subject_story-&gt;a travaillé dans un laboratoire qui fabriquait des souches de mécanites pour les soldats</li>
+    <li>subject_story-&gt;s'est battu contre des groupes militants pour légaliser les sérums de mécanites auprès du grand public</li>
+    <li>subject_gerund-&gt;en fabriquant des sérums de mécanites</li>
+  </FSFMechaniteSerums.generalRules.rulesStrings>
+
+  <!-- EN: Environmental Implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 22) max=26 -->
+  <FSFEnvironmentalImplants.label>implants environnementaux</FSFEnvironmentalImplants.label>
+
+  <!-- EN: Craft high-tech implants that assist in dealing with environmental hazards. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <FSFEnvironmentalImplants.description>Vous permet de fabriquer des implants de haute technologie qui aident à affronter les dangers de l'environnement.</FSFEnvironmentalImplants.description>
+
+  <!-- EN: 
+    <li>subject->environmental implants</li>
+    <li>subject_story->explored hazardous environments across numerous worlds by making use of environmental implants</li>
+    <li>subject_story->survived after crashlanding on a heavily polluted world thanks to environmental implants</li>
+    <li>subject_story->worked as a lab technician manufacturing environmental implants for interstellar mining companies</li>
+    <li>subject_gerund->crafting environmental implants</li>
+   -->
+  <FSFEnvironmentalImplants.generalRules.rulesStrings>
+    <li>subject-&gt;les implants environnementaux</li>
+    <li>subject_story-&gt;a exploré des milieux dangereux sur de nombreux mondes à l'aide d'implants environnementaux</li>
+    <li>subject_story-&gt;a survécu à un atterrissage forcé sur un monde très pollué grâce à des implants environnementaux</li>
+    <li>subject_story-&gt;a travaillé dans un laboratoire qui fabriquait des implants environnementaux pour des compagnies minières interstellaires</li>
+    <li>subject_gerund-&gt;en fabriquant des implants environnementaux</li>
+  </FSFEnvironmentalImplants.generalRules.rulesStrings>
+
+  <!-- EN: Advanced Brain Implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <FSFAdvancedBrainImplants.label>implants cérébraux avancés</FSFAdvancedBrainImplants.label>
+
+  <!-- EN: Craft high-tech brain implants that assist the user in processing information. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <FSFAdvancedBrainImplants.description>Vous permet de fabriquer des implants cérébraux de haute technologie qui aident l'utilisateur à traiter l'information.</FSFAdvancedBrainImplants.description>
+
+  <!-- EN: 
+    <li>subject->advanced brain implants</li>
+    <li>subject_story->ran a rehab clinic on a glitterworld that made use of advanced brain implants to beat chemical addictions</li>
+    <li>subject_story->worked as a manager at a black company that used advanced brain implants to enslave their workers</li>
+    <li>subject_story->worked as a counsellor for ex-soldiers who had their lives ruined by advanced bionic implants</li>
+    <li>subject_gerund->crafting advanced brain implants</li>
+   -->
+  <FSFAdvancedBrainImplants.generalRules.rulesStrings>
+    <li>subject-&gt;les implants cérébraux avancés</li>
+    <li>subject_story-&gt;a dirigé, sur un monde scintillant, une clinique de désintoxication qui utilisait des implants cérébraux avancés contre les addictions</li>
+    <li>subject_story-&gt;a été responsable dans une compagnie de l'ombre qui asservissait ses employés à l'aide d'implants cérébraux avancés</li>
+    <li>subject_story-&gt;a conseillé d'anciens soldats dont la vie avait été ruinée par des implants bioniques avancés</li>
+    <li>subject_gerund-&gt;en fabriquant des implants cérébraux avancés</li>
+  </FSFAdvancedBrainImplants.generalRules.rulesStrings>
+
+  <!-- EN: AI Assistant Microcomputer -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 26) max=26 -->
+  <FSFAIModule.label>micro-ordinateur IA</FSFAIModule.label>
+
+  <!-- EN: Craft a specialised microcomputer implant for housing an artificial intelligence that can interact with the user and craft software modules to expand upon its initial knowledgebase. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <FSFAIModule.description>Vous permet de fabriquer un micro-ordinateur implantable spécialisé, qui héberge une intelligence artificielle capable d'interagir avec l'utilisateur, ainsi que des modules logiciels pour étendre ses connaissances de départ.</FSFAIModule.description>
+
+  <!-- EN: 
+    <li>subject->AI assistants</li>
+    <li>subject_story->participated in unethical research to create intelligent, lifelike AI assistants</li>
+    <li>subject_story->studied the effects of AI assistants aiding people on low tech worlds</li>
+    <li>subject_story->coached soldiers how to properly make use of AI assistants during the line of duty</li>
+    <li>subject_gerund->creating AI assistants</li>
+   -->
+  <FSFAIModule.generalRules.rulesStrings>
+    <li>subject-&gt;les assistants IA</li>
+    <li>subject_story-&gt;a participé à des recherches contraires à l'éthique pour créer des assistants IA intelligents et plus vrais que nature</li>
+    <li>subject_story-&gt;a étudié les effets des assistants IA venant en aide aux habitants de mondes peu avancés</li>
+    <li>subject_story-&gt;a appris à des soldats à bien utiliser leur assistant IA en service</li>
+    <li>subject_gerund-&gt;en créant des assistants IA</li>
+  </FSFAIModule.generalRules.rulesStrings>
+
+</LanguageData>

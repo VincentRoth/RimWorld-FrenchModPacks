@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Smooth -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <FSFSmoothing.labelShort>lisseur</FSFSmoothing.labelShort>
+
+  <!-- EN: Smoother -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFSmoothing.pawnLabel>Lisseur</FSFSmoothing.pawnLabel>
+
+  <!-- EN: smoothing -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FSFSmoothing.gerundLabel>lissage</FSFSmoothing.gerundLabel>
+
+  <!-- EN: Smooth stone floors and walls. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFSmoothing.description>Lisser les sols et les murs de pierre.</FSFSmoothing.description>
+
+  <!-- EN: Smooth -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFSmoothing.verb>Lisser</FSFSmoothing.verb>
+
+</LanguageData>

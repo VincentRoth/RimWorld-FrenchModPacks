@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: FrozenSnowFox Complex Jobs -->
+  <!-- Contexte: menu XML Extensions FrozenSnowFoxComplexJobsSettings (label, ex. label) -->
+  <DFP_XE_aa3b1b_cb59c75cc5>FrozenSnowFox Complex Jobs</DFP_XE_aa3b1b_cb59c75cc5>
+
+  <!-- EN: For any changed settings to take effect the game must be restarted.\nIf you enable new Worktypes midsave you must replace your existing mechanoids for them to get the new Worktypes. -->
+  <!-- Contexte: menu XML Extensions FrozenSnowFoxComplexJobsSettings (text, ex. settings.1.text), clé posée par le mod -->
+  <FSFComplexJobsModWarning>Vous devez redémarrer le jeu pour que les changements de paramètres prennent effet.\nSi vous activez de nouveaux types de travail en cours de partie, vous devez remplacer vos mécanoïdes existants pour qu'ils en disposent.</FSFComplexJobsModWarning>
+
+  <!-- EN: Complex Jobs Settings -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxComplexJobsSettings (text, ex. settings.4.text), clé posée par le mod -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFComplexJobsSettingsTitle>Paramètres de Complex Jobs</FSFComplexJobsSettingsTitle>
+
+  <!-- EN: Anomaly Tasks In Dark Study -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxComplexJobsSettings (label, ex. settings.6.label), clé posée par le mod -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFComplexJobsAnomalyTasksInDarkStudyTitle>Tâches d'Anomaly dans Études occultes</FSFComplexJobsAnomalyTasksInDarkStudyTitle>
+
+</LanguageData>

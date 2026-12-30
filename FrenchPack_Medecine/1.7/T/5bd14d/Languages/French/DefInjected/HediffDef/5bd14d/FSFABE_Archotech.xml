@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: archotech ear -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechEar.label>oreille archotech</FSFArchotechEar.label>
+
+  <!-- EN: a archotech ear -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFArchotechEar.labelNoun>une oreille archotech</FSFArchotechEar.labelNoun>
+
+  <!-- EN: An installed archotech ear. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFArchotechEar.description>Une oreille archotech installée.</FSFArchotechEar.description>
+
+  <!-- EN: archotech jaw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechJaw.label>mâchoire archotech</FSFArchotechJaw.label>
+
+  <!-- EN: a archotech jaw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFArchotechJaw.labelNoun>une mâchoire archotech</FSFArchotechJaw.labelNoun>
+
+  <!-- EN: An installed archotech jaw. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFArchotechJaw.description>Une mâchoire archotech installée.</FSFArchotechJaw.description>
+
+  <!-- EN: teeth -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechJaw.comps.HediffComp_VerbGiver.tools.teeth.label>dents</FSFArchotechJaw.comps.HediffComp_VerbGiver.tools.teeth.label>
+
+  <!-- EN: archotech spine -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechSpine.label>colonne vertébrale archotech</FSFArchotechSpine.label>
+
+  <!-- EN: a archotech spine -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFArchotechSpine.labelNoun>une colonne vertébrale archotech</FSFArchotechSpine.labelNoun>
+
+  <!-- EN: An installed archotech spine. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFArchotechSpine.description>Une colonne vertébrale archotech installée.</FSFArchotechSpine.description>
+
+  <!-- EN: archotech heart -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechHeart.label>cœur archotech</FSFArchotechHeart.label>
+
+  <!-- EN: a archotech heart -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFArchotechHeart.labelNoun>un cœur archotech</FSFArchotechHeart.labelNoun>
+
+  <!-- EN: An installed archotech heart. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFArchotechHeart.description>Un cœur archotech installé.</FSFArchotechHeart.description>
+
+  <!-- EN: archotech lung -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechLung.label>poumon archotech</FSFArchotechLung.label>
+
+  <!-- EN: a archotech lung -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFArchotechLung.labelNoun>un poumon archotech</FSFArchotechLung.labelNoun>
+
+  <!-- EN: An installed archotech lung. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFArchotechLung.description>Un poumon archotech installé.</FSFArchotechLung.description>
+
+  <!-- EN: archotech kidney -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechKidney.label>rein archotech</FSFArchotechKidney.label>
+
+  <!-- EN: a archotech kidney -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FSFArchotechKidney.labelNoun>un rein archotech</FSFArchotechKidney.labelNoun>
+
+  <!-- EN: An installed archotech kidney. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFArchotechKidney.description>Un rein archotech installé.</FSFArchotechKidney.description>
+
+  <!-- EN: archotech liver -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechLiver.label>foie archotech</FSFArchotechLiver.label>
+
+  <!-- EN: a archotech liver -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFArchotechLiver.labelNoun>un foie archotech</FSFArchotechLiver.labelNoun>
+
+  <!-- EN: An installed archotech liver. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFArchotechLiver.description>Un foie archotech installé.</FSFArchotechLiver.description>
+
+  <!-- EN: archotech stomach -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <FSFArchotechStomach.label>estomac archotech</FSFArchotechStomach.label>
+
+  <!-- EN: a archotech stomach -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFArchotechStomach.labelNoun>un estomac archotech</FSFArchotechStomach.labelNoun>
+
+  <!-- EN: An installed archotech stomach. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFArchotechStomach.description>Un estomac archotech installé.</FSFArchotechStomach.description>
+
+</LanguageData>

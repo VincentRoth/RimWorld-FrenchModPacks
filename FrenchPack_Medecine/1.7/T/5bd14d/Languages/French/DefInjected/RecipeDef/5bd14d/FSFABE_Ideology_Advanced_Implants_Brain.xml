@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install darklight module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallFSFImplantBrainDarklight.label>installer un module de lumière sombre</InstallFSFImplantBrainDarklight.label>
+
+  <!-- EN: Install a darklight module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantBrainDarklight.description>Installe un module de lumière sombre.</InstallFSFImplantBrainDarklight.description>
+
+  <!-- EN: Installing darklight module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantBrainDarklight.jobString>Installe un module de lumière sombre.</InstallFSFImplantBrainDarklight.jobString>
+
+  <!-- EN: remove darklight module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <RemoveFSFImplantBrainDarklight.label>retirer un module de lumière sombre</RemoveFSFImplantBrainDarklight.label>
+
+  <!-- EN: Remove darklight module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantBrainDarklight.description>Retire un module de lumière sombre.</RemoveFSFImplantBrainDarklight.description>
+
+  <!-- EN: Removing darklight module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantBrainDarklight.jobString>Retire un module de lumière sombre.</RemoveFSFImplantBrainDarklight.jobString>
+
+</LanguageData>

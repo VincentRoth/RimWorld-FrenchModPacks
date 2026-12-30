@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install immortality core -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallFSFArchotechImplantTorsoImmortal.label>installer un noyau d'immortalité</InstallFSFArchotechImplantTorsoImmortal.label>
+
+  <!-- EN: Install a immortality core. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFArchotechImplantTorsoImmortal.description>Installe un noyau d'immortalité.</InstallFSFArchotechImplantTorsoImmortal.description>
+
+  <!-- EN: Installing immortality core. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFArchotechImplantTorsoImmortal.jobString>Installe un noyau d'immortalité.</InstallFSFArchotechImplantTorsoImmortal.jobString>
+
+  <!-- EN: remove and destroy immortality core -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <RemoveFSFArchotechImplantTorsoImmortal.label>retirer et détruire un noyau d'immortalité</RemoveFSFArchotechImplantTorsoImmortal.label>
+
+  <!-- EN: Remove and destroy immortality core. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFArchotechImplantTorsoImmortal.description>Retire et détruit un noyau d'immortalité.</RemoveFSFArchotechImplantTorsoImmortal.description>
+
+  <!-- EN: Removing and destroying immortality core. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFArchotechImplantTorsoImmortal.jobString>Retire et détruit un noyau d'immortalité.</RemoveFSFArchotechImplantTorsoImmortal.jobString>
+
+</LanguageData>

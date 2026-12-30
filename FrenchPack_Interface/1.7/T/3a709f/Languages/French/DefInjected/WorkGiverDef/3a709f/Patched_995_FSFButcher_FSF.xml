@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: work at ancient cooking station -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <FSFVFEA_DoBillsAncientCookingStation.label>travailler à l'ancien poste de cuisine</FSFVFEA_DoBillsAncientCookingStation.label>
+
+  <!-- EN: work -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFVFEA_DoBillsAncientCookingStation.verb>travailler à</FSFVFEA_DoBillsAncientCookingStation.verb>
+
+  <!-- EN: working at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <FSFVFEA_DoBillsAncientCookingStation.gerund>travaille à</FSFVFEA_DoBillsAncientCookingStation.gerund>
+
+</LanguageData>

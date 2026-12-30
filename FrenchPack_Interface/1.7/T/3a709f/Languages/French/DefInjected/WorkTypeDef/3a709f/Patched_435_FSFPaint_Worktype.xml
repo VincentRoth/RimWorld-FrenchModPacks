@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Paint -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 5) max=10 -->
+  <FSFPaint.labelShort>peintre</FSFPaint.labelShort>
+
+  <!-- EN: Painter -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <FSFPaint.pawnLabel>Peintre</FSFPaint.pawnLabel>
+
+  <!-- EN: painting -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FSFPaint.gerundLabel>peinture</FSFPaint.gerundLabel>
+
+  <!-- EN: Paint floors, walls and items. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFPaint.description>Peindre les sols, les murs et les objets.</FSFPaint.description>
+
+  <!-- EN: Paint -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <FSFPaint.verb>Peindre</FSFPaint.verb>
+
+</LanguageData>

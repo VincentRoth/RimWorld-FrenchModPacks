@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.7>
+    <!-- frozensnowfox.advancedbionicsexpansion -->
+    <li IfModActive="frozensnowfox.advancedbionicsexpansion">1.7/T/5bd14d</li>
     <!-- rh2.bcds.first.aid -->
     <li IfModActive="rh2.bcds.first.aid">1.7/T/699a17</li>
     <!-- seti.victor.animabodies -->
@@ -75,6 +77,8 @@
     <li IfModActive="ghastly.visualcybernetics">1.7/T/515226</li>
     <!-- lts.i avec cruesoe.progressionlessbionics -->
     <li IfModActive="lts.i" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/07bf31</li>
+    <!-- frozensnowfox.advancedbionicsexpansion avec imranfish.xmlextensions -->
+    <li IfModActive="imranfish.xmlextensions" IfModActiveAll="frozensnowfox.advancedbionicsexpansion">1.7/T/0e1d00</li>
     <!-- lts.i sans ferny.progressionbionics -->
     <li IfModActive="lts.i" IfModNotActive="ferny.progressionbionics">1.7/T/1102b5</li>
     <!-- vat.epoeforked sans mse2.core -->
@@ -110,7 +114,7 @@
     <!-- vat.epoeforkedroyalty sans ferny.progressionbionics sans mse2.core -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="ferny.progressionbionics,mse2.core">1.7/T/6d7411</li>
     <!-- vat.epoeforked avec frozensnowfox.advancedbionicsexpansion -->
-    <li IfModActive="frozensnowfox.advancedbionicsexpansion" IfModActiveAll="vat.epoeforked">1.7/T/789e70</li>
+    <li IfModActive="vat.epoeforked" IfModActiveAll="frozensnowfox.advancedbionicsexpansion">1.7/T/789e70</li>
     <!-- vat.epoeforked avec ferny.progressionbionics -->
     <li IfModActive="vat.epoeforked" IfModActiveAll="ferny.progressionbionics">1.7/T/799c13</li>
     <!-- vat.epoeforkedroyalty avec ferny.progressionbionics -->

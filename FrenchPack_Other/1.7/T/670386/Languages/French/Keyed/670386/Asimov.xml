@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Automatons -->
+  <Asimov.Automatons>Automates</Asimov.Automatons>
+
+  <!-- EN: {0} disabled by {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Asimov.WorkDisabledByProgramming>{0} désactivé par {1}</Asimov.WorkDisabledByProgramming>
+
+  <!-- EN: Crafting -->
+  <!-- Auto (mémoire de traduction, autre mod : torann.arimworldofmagic) : à relire -->
+  <Asimov.TabAutoCraft>Artisanat</Asimov.TabAutoCraft>
+
+  <!-- EN: Skills -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <Asimov.TabSkills>Compétences</Asimov.TabSkills>
+
+  <!-- EN: Set Production -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <Asimov.SetAutoBill>Choisir la production</Asimov.SetAutoBill>
+
+  <!-- EN: Repeats current production recipe. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <Asimov.RepeatAutoBillTip>Répète la recette de production en cours.</Asimov.RepeatAutoBillTip>
+
+  <!-- EN: Cancels current production recipe. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <Asimov.DeleteAutoBillTip>Annule la recette de production en cours.</Asimov.DeleteAutoBillTip>
+
+  <!-- EN: Random Automaton -->
+  <Asimov.RandomAutomaton>Automate aléatoire</Asimov.RandomAutomaton>
+
+  <!-- EN: Rename automaton -->
+  <Asimov.RenameAutomaton>Renommer l'automate</Asimov.RenameAutomaton>
+
+  <!-- EN: Charge from energy source -->
+  <Asimov.ConsumeEnergySource>Se recharger à une source d'énergie</Asimov.ConsumeEnergySource>
+
+  <!-- EN: No connected batteries, will not be able to charge. -->
+  <Asimov.NoConnectedBatteries>Aucune batterie connectée, recharge impossible.</Asimov.NoConnectedBatteries>
+
+  <!-- EN: Recharge -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Asimov.GoRechargeLabel>Se recharger</Asimov.GoRechargeLabel>
+
+  <!-- EN: Seek out and recharge from the closest available charging socket/platform. -->
+  <!-- Contexte: Description / infobulle -->
+  <Asimov.GoRechargeDescription>Va se recharger à la prise ou à la plateforme de recharge disponible la plus proche.</Asimov.GoRechargeDescription>
+
+  <!-- EN: No drained Chargepacks found. -->
+  <Asimov.NoEmptyChargepacksFound>Aucun bloc d'énergie vide trouvé.</Asimov.NoEmptyChargepacksFound>
+
+  <!-- EN: Begin Recharging -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Asimov.BeginProcessingEarlyLabel>Lancer la recharge</Asimov.BeginProcessingEarlyLabel>
+
+  <!-- EN: Allows you to manually begin the recharging process if there aren't enough empty chargepacks to fill the machine. There is no downside to doing so, other than it being a smaller quantity recharged in this run of the device. -->
+  <!-- Contexte: Description / infobulle -->
+  <Asimov.BeginProcessingEarlyDesc>Permet de lancer la recharge manuellement s'il n'y a pas assez de blocs d'énergie vides pour remplir la machine. Il n'y a aucun inconvénient à le faire, si ce n'est que moins de blocs seront rechargés pendant ce cycle.</Asimov.BeginProcessingEarlyDesc>
+
+  <!-- EN: Current State: -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Asimov.CurrentState>État actuel :</Asimov.CurrentState>
+
+  <!-- EN: Inactive -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <Asimov.State_Inactive>Inactif</Asimov.State_Inactive>
+
+  <!-- EN: Awaiting Depleted Chargepacks -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <Asimov.State_AwaitingInput>En attente de blocs d'énergie vides</Asimov.State_AwaitingInput>
+
+  <!-- EN: Recharging {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Asimov.State_Working>Recharge de {0}</Asimov.State_Working>
+
+  <!-- EN: Finished -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <Asimov.State_Finished>Terminé</Asimov.State_Finished>
+
+  <!-- EN: Resetting... -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Asimov.State_ProductRemoved>Réinitialisation...</Asimov.State_ProductRemoved>
+
+  <!-- EN: Invalid -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <Asimov.State_Invalid>Invalide</Asimov.State_Invalid>
+
+  <!-- EN: Need Charging Options -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Asimov.NeedChargingOptions>Moyens de recharge nécessaires</Asimov.NeedChargingOptions>
+
+  <!-- EN: You have automatons in your colony that need some way to charge their energy need, depending on what is available to them you'll need some form of Chagepack Charger, Chargepad or Wireless Charger. Just having some chargepacks without a way to recharge them is not a long term solution and will not satisfy this alert.\n\nIn the meantime to prevent them draining completely you can use Hibernation Spots, where they'll automatically go when they are low on energy and cannot charge, you can also instruct them to hibernate on a spot once placed.\n\nThis alert can be disabled in the Asimov settings. -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Asimov.NeedChargingOptionsExplanation>Votre colonie compte des automates qui doivent pouvoir satisfaire leur besoin d'énergie. Selon ce qui vous est accessible, il vous faut un chargeur de blocs d'énergie, une plateforme de recharge ou un chargeur sans fil. Avoir quelques blocs d'énergie sans moyen de les recharger n'est pas une solution à long terme et ne suffit pas à lever cette alerte.\n\nEn attendant, pour éviter qu'ils ne se vident complètement, vous pouvez utiliser des emplacements d'hibernation : ils s'y rendent automatiquement quand leur énergie est basse et qu'ils ne peuvent pas se recharger. Vous pouvez aussi leur ordonner d'hiberner sur un emplacement déjà placé.\n\nCette alerte peut être désactivée dans les paramètres d'Asimov.</Asimov.NeedChargingOptionsExplanation>
+
+  <!-- EN: Cannot Draft (Running on Emergency Power) -->
+  <Asimov.CannotDraftEmergencyPower>Mobilisation impossible (alimentation de secours)</Asimov.CannotDraftEmergencyPower>
+
+  <!-- EN: Cannot draft (Downed) -->
+  <Asimov.CannotDraftDownedAutomaton>Mobilisation impossible (à terre)</Asimov.CannotDraftDownedAutomaton>
+
+  <!-- EN: Repair {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <Asimov.Repair>Réparer {0}</Asimov.Repair>
+
+  <!-- EN: Cannot Repair {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Asimov.CannotRepair>Impossible de réparer {0}</Asimov.CannotRepair>
+
+  <!-- EN: Not Required -->
+  <Asimov.RepairNotRequired>Pas nécessaire</Asimov.RepairNotRequired>
+
+  <!-- EN: Hibernate {0} Here -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <Asimov.Hibernate>Mettre {0} en hibernation ici</Asimov.Hibernate>
+
+  <!-- EN: Hibernate {0} Here till fully repaired -->
+  <!-- Conserver tels quels : {0} -->
+  <Asimov.HibernateTillRepaired>Mettre {0} en hibernation ici jusqu'à réparation complète</Asimov.HibernateTillRepaired>
+
+  <!-- EN: Cannot Hibernate (no power) -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <Asimov.HibernateFailNoPower>Hibernation impossible (pas d'électricité)</Asimov.HibernateFailNoPower>
+
+  <!-- EN: Cannot Hibernate (can't reach) -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <Asimov.HibernateFailReserveOrReach>Hibernation impossible (inaccessible)</Asimov.HibernateFailReserveOrReach>
+
+  <!-- EN: Cannot Hibernate (unknown reason) -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <Asimov.HibernateFail>Hibernation impossible (raison inconnue)</Asimov.HibernateFail>
+
+  <!-- EN: Hibernate -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Asimov.GoHibernateLabel>Hiberner</Asimov.GoHibernateLabel>
+
+  <!-- EN: Seek out and hibernate at the closest available hibernation spot. -->
+  <!-- Contexte: Description / infobulle -->
+  <Asimov.GoHibernateDescription>Va hiberner à l'emplacement d'hibernation disponible le plus proche.</Asimov.GoHibernateDescription>
+
+  <!-- EN: Auto Hibernate -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Asimov.AutoHibernateLabel>Hibernation automatique</Asimov.AutoHibernateLabel>
+
+  <!-- EN: If enabled, when energy is low and no power source is available the pawn can use, they will seek a hibernation spot instead. -->
+  <!-- Contexte: Description / infobulle -->
+  <Asimov.AutoHibernateDescription>Si cette option est activée, quand son énergie est basse et qu'aucune source d'énergie utilisable n'est disponible, le personnage cherche un emplacement d'hibernation.</Asimov.AutoHibernateDescription>
+
+  <!-- EN: {0} is going to hibernate due to a lack of energy and no usable sources. -->
+  <!-- Conserver tels quels : {0} -->
+  <Asimov.LowEnergyHibernation>{0} va hiberner, faute d'énergie et de source utilisable.</Asimov.LowEnergyHibernation>
+
+  <!-- EN: No reachable and unreserved hibernation spot found. -->
+  <Asimov.NoHibernationSpot>Aucun emplacement d'hibernation accessible et non réservé trouvé.</Asimov.NoHibernationSpot>
+
+  <!-- EN: Assign spot to a specific automaton, only they will hibernate/charge here. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~99 car. (EN: 74) max=99 -->
+  <Asimov.CommandAutomatonSpotOwnerDesc>Attribue l'emplacement à un automate précis : lui seul pourra y hiberner ou s'y recharger.</Asimov.CommandAutomatonSpotOwnerDesc>
+
+  <!-- EN: Primary Color -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Asimov.FirstColorLabel>Couleur principale</Asimov.FirstColorLabel>
+
+  <!-- EN: Changes the primary colour of the pawn. -->
+  <!-- Contexte: Description / infobulle -->
+  <Asimov.FirstColorDescription>Change la couleur principale du personnage.</Asimov.FirstColorDescription>
+
+  <!-- EN: Secondary Color -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : avilmask.selfdyeing) : à relire -->
+  <Asimov.SecondColorLabel>Couleur secondaire</Asimov.SecondColorLabel>
+
+  <!-- EN: Changes the secondary colour of the pawn. -->
+  <!-- Contexte: Description / infobulle -->
+  <Asimov.SecondColorDescription>Change la couleur secondaire du personnage.</Asimov.SecondColorDescription>
+
+  <!-- EN: Color Picker -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Asimov.ColorTitle>Sélecteur de couleur</Asimov.ColorTitle>
+
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <Asimov.Apply>Appliquer</Asimov.Apply>
+
+  <!-- EN: Hexcode -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Asimov.HexLabel>Code hexadécimal</Asimov.HexLabel>
+
+  <!-- EN: Hex color code is not valid. -->
+  <Asimov.HexColorCodeIsIllFormer>Le code hexadécimal de la couleur n'est pas valide.</Asimov.HexColorCodeIsIllFormer>
+
+  <!-- EN: Energy Need -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Asimov.Setting_EnergyNeedLabel>Besoin d'énergie</Asimov.Setting_EnergyNeedLabel>
+
+  <!-- EN: Low should always be more than Desperate, best is to separate them by 5-10% at minimum. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Asimov.Setting_EnergyNeedNote>Le seuil bas doit toujours être supérieur au seuil critique ; l'idéal est de les séparer d'au moins 5 à 10 %.</Asimov.Setting_EnergyNeedNote>
+
+  <!-- EN: Low Threshold: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <Asimov.Setting_LowThreshold>Seuil bas : {0}</Asimov.Setting_LowThreshold>
+
+  <!-- EN: The level at which automatons with an energy need will begin considering looking to recharge but prioritize work. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Asimov.Setting_LowThresholdNote>Niveau auquel les automates ayant un besoin d'énergie commencent à envisager de se recharger, tout en donnant la priorité au travail.</Asimov.Setting_LowThresholdNote>
+
+  <!-- EN: Desperate Threshold: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <Asimov.Setting_DesperateThreshold>Seuil critique : {0}</Asimov.Setting_DesperateThreshold>
+
+  <!-- EN: The level at which automatons with an energy need will prioritize looking to recharge over their current tasks. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Asimov.Setting_DesperateThresholdNote>Niveau auquel les automates ayant un besoin d'énergie donnent la priorité à la recharge sur leurs tâches en cours.</Asimov.Setting_DesperateThresholdNote>
+
+  <!-- EN: Energy Drain Multiplier: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <Asimov.Setting_EnergyDrainRate>Multiplicateur de consommation d'énergie : {0}</Asimov.Setting_EnergyDrainRate>
+
+  <!-- EN: Force Enable Energy Tech -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Asimov.Setting_ForceShowTechnology>Forcer l'activation des technologies d'énergie</Asimov.Setting_ForceShowTechnology>
+
+  <!-- EN: Force the chargepacks, chargepads, wireless chargers and hibernation spots to be active regardless of if any automatons are found that need them. If you need to use this you may have worse problems. -->
+  <!-- Contexte: Description / infobulle -->
+  <Asimov.Setting_ForceShowTechnologyDesc>Force l'activation des blocs d'énergie, des plateformes de recharge, des chargeurs sans fil et des emplacements d'hibernation, même si aucun automate n'en a besoin. Si vous devez utiliser cette option, vous avez peut-être des problèmes plus graves.</Asimov.Setting_ForceShowTechnologyDesc>
+
+  <!-- EN: Charging Options Alert -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Asimov.Setting_ChargingOptionsAlert>Alerte sur les moyens de recharge</Asimov.Setting_ChargingOptionsAlert>
+
+  <!-- EN: If enabled (default), the game will now display an alert if you have automatons requiring charging, but no options available for sustainable recharging. Having a chargepack charger, chargepad, or wireless charger on the map is enough to satisfy the alert. -->
+  <!-- Contexte: Description / infobulle -->
+  <Asimov.Setting_ChargingOptionsAlertDesc>Si cette option est activée (par défaut), le jeu affiche une alerte quand vous avez des automates à recharger, mais aucun moyen de recharge durable. Un chargeur de blocs d'énergie, une plateforme de recharge ou un chargeur sans fil sur la carte suffit à lever l'alerte.</Asimov.Setting_ChargingOptionsAlertDesc>
+
+</LanguageData>

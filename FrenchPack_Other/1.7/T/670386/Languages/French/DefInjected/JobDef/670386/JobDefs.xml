@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hibernating at TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Asimov_Hibernate.reportString>hiberne à TargetA.</Asimov_Hibernate.reportString>
+
+  <!-- EN: hibernating at TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Asimov_HibernateTillRepaired.reportString>hiberne à TargetA.</Asimov_HibernateTillRepaired.reportString>
+
+  <!-- EN: repairing TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_RepairAutomaton.reportString>répare TargetA.</Asimov_RepairAutomaton.reportString>
+
+  <!-- EN: recharging at TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Asimov_RechargeFromSocket.reportString>se recharge à TargetA.</Asimov_RechargeFromSocket.reportString>
+
+  <!-- EN: recharging from TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Asimov_ConsumeEnergySource.reportString>se recharge avec TargetA.</Asimov_ConsumeEnergySource.reportString>
+
+  <!-- EN: recharging TargetB with TargetA. -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <Asimov_ConsumeEnergySource.modExtensions.0.extraReportString>recharge TargetB avec TargetA.</Asimov_ConsumeEnergySource.modExtensions.0.extraReportString>
+
+  <!-- EN: hauling TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.recycling) : à relire -->
+  <Asimov_FillAutoCrafter.reportString>transporte TargetA.</Asimov_FillAutoCrafter.reportString>
+
+  <!-- EN: inserting chargepacks. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Asimov_InsertChargepacks.reportString>insère des blocs d'énergie.</Asimov_InsertChargepacks.reportString>
+
+  <!-- EN: removing chargepacks. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <Asimov_RemoveChargepacks.reportString>retire des blocs d'énergie.</Asimov_RemoveChargepacks.reportString>
+
+</LanguageData>

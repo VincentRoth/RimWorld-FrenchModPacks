@@ -147,8 +147,6 @@
     <li IfModActive="ferny.resourcedeliveryhelper">1.7/T/653e36</li>
     <!-- ferny.restrictundrawnapparel -->
     <li IfModActive="ferny.restrictundrawnapparel">1.7/T/da14e7</li>
-    <!-- ferny.rimbodyintegrationpatch -->
-    <li IfModActive="ferny.rimbodyintegrationpatch">1.7/T/d6edd4</li>
     <!-- ferny.rominaready -->
     <li IfModActive="ferny.rominaready">1.7/T/e8c2bf</li>
     <!-- ferny.storagestatsindescription -->
@@ -193,6 +191,8 @@
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule" IfModActiveAll="ferny.progressionscenarios" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/07ec7a</li>
     <!-- biomesteam.biomesfossils avec ferny.progressionhospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModActiveAll="ferny.progressionhospitality" IfModNotActive="dibolic.FrenchModsPack.Biomes">1.7/T/08bdcd</li>
+    <!-- lwm.deepstorage avec ferny.betterarchitect -->
+    <li IfModActive="lwm.deepstorage" IfModActiveAll="ferny.betterarchitect" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/08d5bc</li>
     <!-- commun cruesoe.progressionlessproduction + ferny.progressionproduction -->
     <li IfModActive="cruesoe.progressionlessproduction,ferny.progressionproduction">1.7/T/08fee2</li>
     <!-- vanillaexpanded.vgeneticse avec ferny.progressionbionics -->
@@ -415,6 +415,8 @@
     <li IfModActive="ferny.captureexpansion" IfModNotActive="cruesoe.progressionlessfurniture">1.7/T/64437a</li>
     <!-- oskarpotocki.vfe.insectoid2 avec ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="ferny.progressionscenarios" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/651817</li>
+    <!-- maux36.rimbody avec ferny.generallymoreresearch -->
+    <li IfModActive="maux36.rimbody" IfModActiveAll="ferny.generallymoreresearch" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/694d63</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/6a8438</li>
     <!-- smxrez.sastarfireboss avec cruesoe.progressionlessrobotics -->

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: psychic-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <FSFImplantMechanitesPsychic.label>mécanites de renforcement psychique</FSFImplantMechanitesPsychic.label>
+
+  <!-- EN: psychic-enhancing mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <FSFImplantMechanitesPsychic.labelNoun>mécanites de renforcement psychique</FSFImplantMechanitesPsychic.labelNoun>
+
+  <!-- EN: A swarm of psychic-enhancing mechanites.  A dose of semi-coherent mechanites which work as a conduit across the body to enhance the hosts psychic abilities.\n\nFor ease-of-use the mechanites are designed to be self-installable via a small handheld injector.  Due to how mechanites work only one strain can exist harmoniously inside the host’s body.  Upon injection any existing strain will be eliminated by the newly injected mechanites.  It is possible to remove mechanite strains entirely from a host, however it requires an expensive and difficult surgery. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFImplantMechanitesPsychic.description>Un essaim de mécanites de renforcement psychique. Une dose de mécanites semi-cohérentes qui servent de conduit à travers le corps pour améliorer les capacités psychiques de l'hôte.\n\nPour simplifier leur utilisation, les mécanites sont conçues pour être installées soi-même à l'aide d'un petit injecteur portatif. À cause du fonctionnement des mécanites, une seule souche peut vivre en harmonie dans le corps de l'hôte. À l'injection, toute souche présente est éliminée par les nouvelles mécanites. Il est possible de retirer entièrement les souches de mécanites d'un hôte, mais cela exige une opération coûteuse et difficile.</FSFImplantMechanitesPsychic.description>
+
+</LanguageData>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prosthetic eye -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFProstheticEye.label>prothèse oculaire</FSFProstheticEye.label>
+
+  <!-- EN: a prosthetic eye -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFProstheticEye.labelNoun>une prothèse oculaire</FSFProstheticEye.labelNoun>
+
+  <!-- EN: An installed prosthetic eye. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFProstheticEye.description>Une prothèse oculaire installée.</FSFProstheticEye.description>
+
+  <!-- EN: prosthetic hand -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <FSFProstheticHand.label>prothèse de main</FSFProstheticHand.label>
+
+  <!-- EN: a prosthetic hand -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <FSFProstheticHand.labelNoun>une prothèse de main</FSFProstheticHand.labelNoun>
+
+  <!-- EN: An installed prosthetic hand. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <FSFProstheticHand.description>Une prothèse de main installée.</FSFProstheticHand.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFProstheticHand.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFProstheticHand.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: prosthetic foot -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <FSFProstheticFoot.label>prothèse de pied</FSFProstheticFoot.label>
+
+  <!-- EN: a prosthetic foot -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <FSFProstheticFoot.labelNoun>une prothèse de pied</FSFProstheticFoot.labelNoun>
+
+  <!-- EN: An installed prosthetic foot. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <FSFProstheticFoot.description>Une prothèse de pied installée.</FSFProstheticFoot.description>
+
+  <!-- EN: prosthetic spine -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFProstheticSpine.label>prothèse vertébrale</FSFProstheticSpine.label>
+
+  <!-- EN: a prosthetic spine -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFProstheticSpine.labelNoun>une prothèse vertébrale</FSFProstheticSpine.labelNoun>
+
+  <!-- EN: An installed prosthetic spine. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFProstheticSpine.description>Une prothèse vertébrale installée.</FSFProstheticSpine.description>
+
+  <!-- EN: prosthetic lung -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFSimpleProstheticLung.label>prothèse pulmonaire</FSFSimpleProstheticLung.label>
+
+  <!-- EN: a prosthetic lung -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFSimpleProstheticLung.labelNoun>une prothèse pulmonaire</FSFSimpleProstheticLung.labelNoun>
+
+  <!-- EN: An installed prosthetic lung. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFSimpleProstheticLung.description>Une prothèse pulmonaire installée.</FSFSimpleProstheticLung.description>
+
+  <!-- EN: prosthetic kidney -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FSFSimpleProstheticKidney.label>prothèse rénale</FSFSimpleProstheticKidney.label>
+
+  <!-- EN: a prosthetic kidney -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFSimpleProstheticKidney.labelNoun>une prothèse rénale</FSFSimpleProstheticKidney.labelNoun>
+
+  <!-- EN: An installed prosthetic kidney. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFSimpleProstheticKidney.description>Une prothèse rénale installée.</FSFSimpleProstheticKidney.description>
+
+  <!-- EN: prosthetic liver -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFSimpleProstheticLiver.label>prothèse hépatique</FSFSimpleProstheticLiver.label>
+
+  <!-- EN: a prosthetic liver -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFSimpleProstheticLiver.labelNoun>une prothèse hépatique</FSFSimpleProstheticLiver.labelNoun>
+
+  <!-- EN: An installed prosthetic liver. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFSimpleProstheticLiver.description>Une prothèse hépatique installée.</FSFSimpleProstheticLiver.description>
+
+  <!-- EN: prosthetic stomach -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FSFSimpleProstheticStomach.label>prothèse gastrique</FSFSimpleProstheticStomach.label>
+
+  <!-- EN: a prosthetic stomach -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <FSFSimpleProstheticStomach.labelNoun>une prothèse gastrique</FSFSimpleProstheticStomach.labelNoun>
+
+  <!-- EN: An installed prosthetic stomach. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFSimpleProstheticStomach.description>Une prothèse gastrique installée.</FSFSimpleProstheticStomach.description>
+
+</LanguageData>

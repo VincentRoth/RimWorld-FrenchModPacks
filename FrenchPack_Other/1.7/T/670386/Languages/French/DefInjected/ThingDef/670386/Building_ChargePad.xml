@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chargepad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Asimov_ChargePad.label>plateforme de recharge</Asimov_ChargePad.label>
+
+  <!-- EN: Charging pad used automatically by rechargable automatons. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Asimov_ChargePad.description>Une plateforme de recharge que les automates rechargeables utilisent automatiquement.</Asimov_ChargePad.description>
+
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Body Fat -->
+  <RimbodyBodyFat>Masse grasse</RimbodyBodyFat>
+  <!-- EN: The amount of Fat. Physical activities will help pawns lose fat. Sedentary jobs, not so much. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyFatTooltip>Quantité de graisse. Les activités physiques aident les personnages à perdre de la graisse. Les travaux sédentaires, beaucoup moins.</RimbodyFatTooltip>
+  <!-- EN: Muscle Mass -->
+  <RimbodyMuscleMass>Masse musculaire</RimbodyMuscleMass>
+  <!-- EN: The amount of muscle. The bar above shows how much muscle the pawn has gained. When they rest, the gain will convert into muscle. -->
+  <!-- Contexte: Infobulle -->
+  <RimbodyMuscleTooltip>Quantité de muscle. La barre au-dessus indique les gains musculaires du personnage. Au repos, ces gains se transforment en muscle.</RimbodyMuscleTooltip>
+  <!-- EN: As a pawn works out or do labor, the areas used will accumulate fatigue. Exercises that use fatigued areas are less effective.\n\nParts Fatigue\n\nShoulders: ({0}%)\nChest: ({1}%)\nBiceps: ({2}%)\nTriceps: ({3}%)\nBack: ({4}%)\nCore: ({5}%)\nGlutes: ({6}%)\nQuads: ({7}%)\nHamstrings: ({8}%) -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} {7} {8} -->
+  <RimbodyFatigueTooltip>Quand un personnage s'entraîne ou travaille, les zones sollicitées accumulent de la fatigue. Les exercices qui sollicitent des zones fatiguées sont moins efficaces.\n\nFatigue par zone\n\nÉpaules : ({0} %)\nPectoraux : ({1} %)\nBiceps : ({2} %)\nTriceps : ({3} %)\nDos : ({4} %)\nAbdominaux : ({5} %)\nFessiers : ({6} %)\nQuadriceps : ({7} %)\nIschio-jambiers : ({8} %)</RimbodyFatigueTooltip>
+  <!-- EN: Treadmill Run -->
+  <treadmill_name>Course sur tapis</treadmill_name>
+  <!-- EN: Bench Press -->
+  <benchpress_name>Développé couché</benchpress_name>
+  <!-- EN: Swissball Leg Lift -->
+  <sbll_name>Relevé de jambes sur ballon</sbll_name>
+  <!-- EN: Bicep Curl -->
+  <bicepcurl_name>Curl biceps</bicepcurl_name>
+  <!-- EN: Overhead Shoulder Press -->
+  <overheadshoulderpress_name>Développé militaire</overheadshoulderpress_name>
+  <!-- EN: Kettlebell Swing -->
+  <kettlebellswing_name>Swing de kettlebell</kettlebellswing_name>
+  <!-- EN: Reactive Training -->
+  <reactivetraining_name>Entraînement réactif</reactivetraining_name></LanguageData>

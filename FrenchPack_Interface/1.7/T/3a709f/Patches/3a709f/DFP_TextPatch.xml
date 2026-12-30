@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Moves all the Anomaly related tasks from other worktypes into Dark Study and changes the worktype requirements to include Social."]/text</xpath>
+    <value><text>Déplace toutes les tâches liées à Anomaly des autres types de travail vers Études occultes et ajoute Social aux compétences requises.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Drafted Work Tasks"]/label</xpath>
+    <value><label>Travail en étant mobilisé</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)=concat("Changes all work tasks so they can be done while drafted. Making it so you no longer need to undraft and redraft pawns to perform a task.\", "nNote: A few tasks may still not be usable while being drafted and some tasks may forcibly undraft a pawn to perform them.")]/text</xpath>
+    <value><text>Permet d'effectuer toutes les tâches en étant mobilisé. Vous n'avez plus besoin de démobiliser puis de remobiliser les personnages pour une tâche.\nRemarque : quelques tâches peuvent rester impossibles en étant mobilisé, et certaines peuvent forcer la démobilisation du personnage.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Rescue In Firefighting"]/label</xpath>
+    <value><label>Secours dans la lutte contre les incendies</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)=concat("Adds a duplicated task of Rescue to Firefighting. This will cause people on the firefighting worktype to first rescue downed allies before attempting to fight fires.\", "nNote: Although this is intended to be an alternative to the Rescue worktype both options can be enabled without issue.")]/text</xpath>
+    <value><text>Ajoute à la lutte contre les incendies une copie de la tâche de secours. Les pompiers secourent ainsi d'abord les alliés à terre avant d'essayer d'éteindre les feux.\nRemarque : cette option est conçue comme une alternative au type de travail Secouriste, mais les deux peuvent être activées sans problème.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Ideoligion Roles Are Capable"]/label</xpath>
+    <value><label>Rôles d'idéoligion aptes à tout</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Removes all the disabled worktypes and weapon restrictions from all ideoligion roles."]/text</xpath>
+    <value><text>Supprime tous les types de travail désactivés et toutes les restrictions d'armes de tous les rôles d'idéoligion.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Mechanoids Are Capable"]/label</xpath>
+    <value><label>Mécanoïdes aptes à tout</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)=concat("Changes the canBeDoneByMechs field on all work type tasks from false to true.\", "nNote: Some tasks break the game without code to further patch the task. These tasks are not included for obvious reasons.")]/text</xpath>
+    <value><text>Passe le champ canBeDoneByMechs de toutes les tâches de false à true.\nRemarque : certaines tâches cassent le jeu si du code ne les corrige pas davantage. Elles ne sont pas incluses, pour des raisons évidentes.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Slaves Are Capable"]/label</xpath>
+    <value><label>Esclaves aptes à tout</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Allows Slaves to do all Worktypes except for Warden."]/text</xpath>
+    <value><text>Permet aux esclaves d'effectuer tous les types de travail, sauf Geôlier.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Warcaskets Are Capable"]/label</xpath>
+    <value><label>Sarcophages de guerre aptes à tout</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Allows Warcaskets to do all Worktypes."]/text</xpath>
+    <value><text>Permet aux porteurs de sarcophage de guerre d'effectuer tous les types de travail.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Clear Pollution Worktype"]/label</xpath>
+    <value><label>Type de travail Dépollueur</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Clear Pollution Worktype which moves the Clear Pollution task to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Dépollueur, qui regroupe à part la tâche de dépollution.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Clear Snow Worktype"]/label</xpath>
+    <value><label>Type de travail Déneigeur</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Clear Snow Worktype which moves the Clear Snow task to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Déneigeur, qui regroupe à part la tâche de déneigement.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Convert Worktype"]/label</xpath>
+    <value><label>Type de travail Convertisseur</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Convert Worktype which moves the Convert task to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Convertisseur, qui regroupe à part la tâche de conversion.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Hack Worktype"]/label</xpath>
+    <value><label>Type de travail Pirate</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Hack Worktype which moves all Hack related tasks to their own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Pirate, qui regroupe à part toutes les tâches de piratage.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Mechanoids Worktype"]/label</xpath>
+    <value><label>Type de travail Méchanitor</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Mechanoids Worktype which moves all Mechanoid related tasks to their own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Méchanitor, qui regroupe à part toutes les tâches liées aux mécanoïdes.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Merge Worktype"]/label</xpath>
+    <value><label>Type de travail Regroupeur</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Merge Worktype which moves the Merge task from Hauling to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Regroupeur, qui sépare du transport la tâche de regroupement des piles.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Paint Worktype"]/label</xpath>
+    <value><label>Type de travail Peintre</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Paint Worktype which moves all Paint related tasks to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Peintre, qui regroupe à part toutes les tâches de peinture.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Pruning Worktype"]/label</xpath>
+    <value><label>Type de travail Élagueur</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Pruning Worktype which moves all Pruning related tasks to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Élagueur, qui regroupe à part toutes les tâches d'élagage.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Rescue Worktype"]/label</xpath>
+    <value><label>Type de travail Secouriste</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Rescue Worktype which adds its own unique tasks focused on rescuing downed allies."]/text</xpath>
+    <value><text>Active le type de travail Secouriste, qui ajoute ses propres tâches consacrées au secours des alliés à terre.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Self Tend Worktype"]/label</xpath>
+    <value><label>Type de travail Auto-soins</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Self Tend Worktype which moves all self tending related tasks to its own Worktype. For pawns to Self Tend they must still have the Self Tend option enabled. This worktype is intended to allow pawns to Self Tend without doing Doctoring work on others."]/text</xpath>
+    <value><text>Active le type de travail Auto-soins, qui regroupe à part toutes les tâches d'auto-soin. Pour se soigner eux-mêmes, les personnages doivent toujours avoir l'option Auto-soin activée. Ce type de travail leur permet de se soigner sans soigner les autres en tant que médecins.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Slaughter Worktype"]/label</xpath>
+    <value><label>Type de travail Abatteur</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Slaughter Worktype which moves all animal slaughtering related tasks to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Abatteur, qui regroupe à part toutes les tâches d'abattage d'animaux.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Smoothing Worktype"]/label</xpath>
+    <value><label>Type de travail Lisseur</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Smoothing Worktype which moves all smoothing surfaces related tasks to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Lisseur, qui regroupe à part toutes les tâches de lissage des surfaces.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Taming Worktype"]/label</xpath>
+    <value><label>Type de travail Apprivoiseur</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Taming Worktype which moves all animal taming related tasks to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Apprivoiseur, qui regroupe à part toutes les tâches d'apprivoisement d'animaux.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(label)="Teach Worktype"]/label</xpath>
+    <value><label>Type de travail Enseignant</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxComplexJobsSettings"]//li[normalize-space(text)="Enables the Teach Worktype which moves the Teach Children task from Childcare to its own Worktype."]/text</xpath>
+    <value><text>Active le type de travail Enseignant, qui sépare de Nourrice la tâche d'instruction des enfants.</text></value>
+  </Operation>
+</Patch>

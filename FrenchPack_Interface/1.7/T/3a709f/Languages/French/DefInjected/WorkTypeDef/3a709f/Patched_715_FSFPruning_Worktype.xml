@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Prune -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 5) max=10 -->
+  <FSFPruning.labelShort>élagueur</FSFPruning.labelShort>
+
+  <!-- EN: Pruner -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <FSFPruning.pawnLabel>Élagueur</FSFPruning.pawnLabel>
+
+  <!-- EN: pruning -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <FSFPruning.gerundLabel>élagage</FSFPruning.gerundLabel>
+
+  <!-- EN: Prune trees. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFPruning.description>Élaguer les arbres.</FSFPruning.description>
+
+  <!-- EN: Prune -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <FSFPruning.verb>Élaguer</FSFPruning.verb>
+
+</LanguageData>

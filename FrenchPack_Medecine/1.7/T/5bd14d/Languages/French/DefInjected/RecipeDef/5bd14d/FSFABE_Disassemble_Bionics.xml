@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: disassemble bionic -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <FSFDisassembleBionic.label>démonter une bionique</FSFDisassembleBionic.label>
+
+  <!-- EN: Use a variety of tools to carefully disassemble bionics into their base components. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <FSFDisassembleBionic.description>Utiliser divers outils pour démonter soigneusement des bioniques en composants de base.</FSFDisassembleBionic.description>
+
+  <!-- EN: Disassembling bionic. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <FSFDisassembleBionic.jobString>Démonte une bionique.</FSFDisassembleBionic.jobString>
+
+</LanguageData>

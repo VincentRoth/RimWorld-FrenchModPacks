@@ -3,6 +3,8 @@
   <v1.7>
     <!-- mjcg.wheresmytreasure -->
     <li IfModActive="mjcg.wheresmytreasure">1.7/T/01ca90</li>
+    <!-- frozensnowfox.complexjobs -->
+    <li IfModActive="frozensnowfox.complexjobs">1.7/T/3a709f</li>
     <!-- lazyfridaystudio.uirethemed.animals -->
     <li IfModActive="lazyfridaystudio.uirethemed.animals">1.7/T/c2edb5</li>
     <!-- lazyfridaystudio.uirethemed.architect -->
@@ -257,6 +259,8 @@
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/d72eae</li>
     <!-- name.krypt.rimworld.pawntablegrouped sans fluffy.worktab -->
     <li IfModActive="name.krypt.rimworld.pawntablegrouped" IfModNotActive="fluffy.worktab">1.7/T/d9fe4e</li>
+    <!-- aoba.deadmanswitch.core avec frozensnowfox.complexjobs -->
+    <li IfModActive="aoba.deadmanswitch.core" IfModActiveAll="frozensnowfox.complexjobs" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/df45c7</li>
     <!-- name.krypt.rimworld.pawntablegrouped avec fluffy.worktab -->
     <li IfModActive="fluffy.worktab" IfModActiveAll="name.krypt.rimworld.pawntablegrouped">1.7/T/ebd37e</li>
   </v1.7>

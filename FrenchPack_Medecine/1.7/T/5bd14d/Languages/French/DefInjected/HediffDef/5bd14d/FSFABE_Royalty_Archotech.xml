@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: psychic attuner -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- FR du jeu de base : sensibilisateur psychique -->
+  <PsychicSensitizer.label>syntoniseur psychique</PsychicSensitizer.label>
+
+  <!-- EN: a psychic attuner -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- FR du jeu de base : un sensibilisateur psychique -->
+  <PsychicSensitizer.labelNoun>un syntoniseur psychique</PsychicSensitizer.labelNoun>
+
+  <!-- EN: An installed psychic attuner implant with a control interface to change its active setting. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- FR du jeu de base : Un implant de sensibilisateur psychique installé. -->
+  <PsychicSensitizer.description>Un syntoniseur psychique installé, doté d'une interface de contrôle pour changer son réglage actif.</PsychicSensitizer.description>
+
+  <!-- EN: psychic attuner (control interface) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <FSFPsychicAttunerControls.label>syntoniseur psychique (interface de contrôle)</FSFPsychicAttunerControls.label>
+
+  <!-- EN: The control interface of the psychic attuner has been temporarily activated.  It will automatically deactivate after some time has passed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFPsychicAttunerControls.description>L'interface de contrôle du syntoniseur psychique est temporairement activée. Elle se désactivera automatiquement au bout d'un certain temps.</FSFPsychicAttunerControls.description>
+
+  <!-- EN: psychic attuner (control interface) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <FSFPsychicAttunerControls.labelNoun>syntoniseur psychique (interface de contrôle)</FSFPsychicAttunerControls.labelNoun>
+
+  <!-- EN: psychic sensitizer (psychic attuner) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <FSFPsychicAttunerSensitizer.label>sensibilisateur psychique (syntoniseur psychique)</FSFPsychicAttunerSensitizer.label>
+
+  <!-- EN: Through the use of the psychic attuner the user has been given extra psychic sensitivity which increases how psychically sensitive the user is. This effect can be removed by reconfiguring the the psychic attuner. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFPsychicAttunerSensitizer.description>Le syntoniseur psychique donne à l'utilisateur une sensibilité psychique supplémentaire. Cet effet peut être retiré en reconfigurant le syntoniseur psychique.</FSFPsychicAttunerSensitizer.description>
+
+  <!-- EN: psychic sensitizer (psychic attuner) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <FSFPsychicAttunerSensitizer.labelNoun>sensibilisateur psychique (syntoniseur psychique)</FSFPsychicAttunerSensitizer.labelNoun>
+
+  <!-- EN: psychic dampener (psychic attuner) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <FSFPsychicAttunerDampener.label>atténuateur psychique (syntoniseur psychique)</FSFPsychicAttunerDampener.label>
+
+  <!-- EN: Through the use of the psychic attuner the user has been given psychic dampening which blocks all psychic sensitivity for the user. This effect can be removed by reconfiguring the the psychic attuner. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFPsychicAttunerDampener.description>Le syntoniseur psychique donne à l'utilisateur une atténuation psychique qui bloque toute sa sensibilité psychique. Cet effet peut être retiré en reconfigurant le syntoniseur psychique.</FSFPsychicAttunerDampener.description>
+
+  <!-- EN: psychic dampener (psychic attuner) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <FSFPsychicAttunerDampener.labelNoun>atténuateur psychique (syntoniseur psychique)</FSFPsychicAttunerDampener.labelNoun>
+
+  <!-- EN: psychic heatsink (psychic attuner) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <FSFPsychicAttunerHeatSink.label>dissipateur psychique (syntoniseur psychique)</FSFPsychicAttunerHeatSink.label>
+
+  <!-- EN: Through the use of the psychic attuner the user has been given a psychic heatsink effect which helps rapidly cool neural heat for the user. This effect can be removed by reconfiguring the the psychic attuner. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFPsychicAttunerHeatSink.description>Le syntoniseur psychique donne à l'utilisateur un effet de dissipateur psychique qui aide à évacuer rapidement son échauffement neuronal. Cet effet peut être retiré en reconfigurant le syntoniseur psychique.</FSFPsychicAttunerHeatSink.description>
+
+  <!-- EN: psychic heatsink (psychic attuner) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <FSFPsychicAttunerHeatSink.labelNoun>dissipateur psychique (syntoniseur psychique)</FSFPsychicAttunerHeatSink.labelNoun>
+
+</LanguageData>

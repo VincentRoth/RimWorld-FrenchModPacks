@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: self tend -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 9) max=10 -->
+  <FSFSelfTend.labelShort>auto-soins</FSFSelfTend.labelShort>
+
+  <!-- EN: Doctor -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFSelfTend.pawnLabel>Médecin</FSFSelfTend.pawnLabel>
+
+  <!-- EN: doctoring -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFSelfTend.gerundLabel>auto-soins</FSFSelfTend.gerundLabel>
+
+  <!-- EN: Perform first aid on themselves. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <FSFSelfTend.description>Se donner les premiers soins.</FSFSelfTend.description>
+
+  <!-- EN: Care for -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFSelfTend.verb>Soigner</FSFSelfTend.verb>
+
+</LanguageData>

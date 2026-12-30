@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install bionic lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicLung.label>installer un poumon bionique</InstallFSFBionicLung.label>
+
+  <!-- EN: Install a bionic lung. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicLung.description>Installe un poumon bionique.</InstallFSFBionicLung.description>
+
+  <!-- EN: Installing bionic lung. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicLung.jobString>Installe un poumon bionique.</InstallFSFBionicLung.jobString>
+
+  <!-- EN: install bionic kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicKidney.label>installer un rein bionique</InstallFSFBionicKidney.label>
+
+  <!-- EN: Install a bionic kidney. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicKidney.description>Installe un rein bionique.</InstallFSFBionicKidney.description>
+
+  <!-- EN: Installing bionic kidney. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicKidney.jobString>Installe un rein bionique.</InstallFSFBionicKidney.jobString>
+
+  <!-- EN: install bionic liver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicLiver.label>installer un foie bionique</InstallFSFBionicLiver.label>
+
+  <!-- EN: Install a bionic liver. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicLiver.description>Installe un foie bionique.</InstallFSFBionicLiver.description>
+
+  <!-- EN: Installing bionic liver. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <InstallFSFBionicLiver.jobString>Installe un foie bionique.</InstallFSFBionicLiver.jobString>
+
+</LanguageData>

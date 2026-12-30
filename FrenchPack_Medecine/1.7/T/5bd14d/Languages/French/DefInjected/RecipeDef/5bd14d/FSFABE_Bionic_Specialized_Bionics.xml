@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install bionic construction arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <InstallFSFBionicConstructionArm.label>installer un bras de construction bionique</InstallFSFBionicConstructionArm.label>
+
+  <!-- EN: Install a bionic construction arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFBionicConstructionArm.description>Installe un bras de construction bionique.</InstallFSFBionicConstructionArm.description>
+
+  <!-- EN: Installing bionic construction arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFBionicConstructionArm.jobString>Installe un bras de construction bionique.</InstallFSFBionicConstructionArm.jobString>
+
+  <!-- EN: install bionic chef arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <InstallFSFBionicCookingArm.label>installer un bras de cuisine bionique</InstallFSFBionicCookingArm.label>
+
+  <!-- EN: Install a bionic chef arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFBionicCookingArm.description>Installe un bras de cuisine bionique.</InstallFSFBionicCookingArm.description>
+
+  <!-- EN: Installing bionic chef arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFBionicCookingArm.jobString>Installe un bras de cuisine bionique.</InstallFSFBionicCookingArm.jobString>
+
+  <!-- EN: install bionic production arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <InstallFSFBionicCraftingArm.label>installer un bras de production bionique</InstallFSFBionicCraftingArm.label>
+
+  <!-- EN: Install a bionic production arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFBionicCraftingArm.description>Installe un bras de production bionique.</InstallFSFBionicCraftingArm.description>
+
+  <!-- EN: Installing bionic production arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFBionicCraftingArm.jobString>Installe un bras de production bionique.</InstallFSFBionicCraftingArm.jobString>
+
+  <!-- EN: install bionic power arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallFSFBionicPowerArm.label>installer un bras motorisé bionique</InstallFSFBionicPowerArm.label>
+
+  <!-- EN: Install a bionic power arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFBionicPowerArm.description>Installe un bras motorisé bionique.</InstallFSFBionicPowerArm.description>
+
+  <!-- EN: Installing bionic power arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFBionicPowerArm.jobString>Installe un bras motorisé bionique.</InstallFSFBionicPowerArm.jobString>
+
+  <!-- EN: install bionic breaching arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <InstallFSFBionicBreachArm.label>installer un bras d'effraction bionique</InstallFSFBionicBreachArm.label>
+
+  <!-- EN: Install a bionic breaching arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFBionicBreachArm.description>Installe un bras d'effraction bionique.</InstallFSFBionicBreachArm.description>
+
+  <!-- EN: Installing bionic breaching arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFBionicBreachArm.jobString>Installe un bras d'effraction bionique.</InstallFSFBionicBreachArm.jobString>
+
+  <!-- EN: install bionic cleaner leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <InstallFSFBionicCleanerLeg.label>installer une jambe nettoyeuse bionique</InstallFSFBionicCleanerLeg.label>
+
+  <!-- EN: Install a bionic cleaner leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFBionicCleanerLeg.description>Installe une jambe nettoyeuse bionique.</InstallFSFBionicCleanerLeg.description>
+
+  <!-- EN: Installing bionic cleaner leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFBionicCleanerLeg.jobString>Installe une jambe nettoyeuse bionique.</InstallFSFBionicCleanerLeg.jobString>
+
+</LanguageData>

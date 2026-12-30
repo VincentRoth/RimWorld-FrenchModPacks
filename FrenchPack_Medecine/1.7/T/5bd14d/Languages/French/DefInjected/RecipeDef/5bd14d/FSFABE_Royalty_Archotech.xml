@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install psychic attuner -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- FR du jeu de base : installer un sensibilisateur psychique -->
+  <InstallPsychicSensitizer.label>installer un syntoniseur psychique</InstallPsychicSensitizer.label>
+
+  <!-- EN: Install a psychic attuner. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Installer un sensibilisateur psychique. -->
+  <InstallPsychicSensitizer.description>Installe un syntoniseur psychique.</InstallPsychicSensitizer.description>
+
+  <!-- EN: Installing psychic attuner. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Installe un sensibilisateur psychique. -->
+  <InstallPsychicSensitizer.jobString>Installe un syntoniseur psychique.</InstallPsychicSensitizer.jobString>
+
+  <!-- EN: remove psychic attuner -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- FR du jeu de base : retirer un sensibilisateur psychique -->
+  <RemovePsychicSensitizer.label>retirer un syntoniseur psychique</RemovePsychicSensitizer.label>
+
+  <!-- EN: Remove psychic attuner. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Retirer un sensibilisateur psychique. -->
+  <RemovePsychicSensitizer.description>Retire un syntoniseur psychique.</RemovePsychicSensitizer.description>
+
+  <!-- EN: Removing psychic attuner. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Retire un sensibilisateur psychique. -->
+  <RemovePsychicSensitizer.jobString>Retire un syntoniseur psychique.</RemovePsychicSensitizer.jobString>
+
+</LanguageData>

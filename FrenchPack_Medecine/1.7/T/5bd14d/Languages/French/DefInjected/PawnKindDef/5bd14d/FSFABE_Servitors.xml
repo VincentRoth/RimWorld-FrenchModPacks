@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankFemale.label>serviteur vierge</FSFServitorBlankFemale.label>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankFemale.labelPlural>serviteurs vierges</FSFServitorBlankFemale.labelPlural>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankFemale.labelMale>serviteur vierge</FSFServitorBlankFemale.labelMale>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankFemale.labelMalePlural>serviteurs vierges</FSFServitorBlankFemale.labelMalePlural>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankFemale.labelFemale>servante vierge</FSFServitorBlankFemale.labelFemale>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankFemale.labelFemalePlural>servantes vierges</FSFServitorBlankFemale.labelFemalePlural>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankMale.label>serviteur vierge</FSFServitorBlankMale.label>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankMale.labelPlural>serviteurs vierges</FSFServitorBlankMale.labelPlural>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankMale.labelMale>serviteur vierge</FSFServitorBlankMale.labelMale>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankMale.labelMalePlural>serviteurs vierges</FSFServitorBlankMale.labelMalePlural>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankMale.labelFemale>servante vierge</FSFServitorBlankMale.labelFemale>
+
+  <!-- EN: blank servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FSFServitorBlankMale.labelFemalePlural>servantes vierges</FSFServitorBlankMale.labelFemalePlural>
+
+  <!-- EN: animals servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorAnimals.label>serviteur dresseur</FSFServitorAnimals.label>
+
+  <!-- EN: animals servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorAnimals.labelPlural>serviteurs dresseurs</FSFServitorAnimals.labelPlural>
+
+  <!-- EN: animals servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorAnimals.labelMale>serviteur dresseur</FSFServitorAnimals.labelMale>
+
+  <!-- EN: animals servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorAnimals.labelMalePlural>serviteurs dresseurs</FSFServitorAnimals.labelMalePlural>
+
+  <!-- EN: animals servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorAnimals.labelFemale>servante dresseuse</FSFServitorAnimals.labelFemale>
+
+  <!-- EN: animals servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorAnimals.labelFemalePlural>servantes dresseuses</FSFServitorAnimals.labelFemalePlural>
+
+  <!-- EN: combat servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorCombat.label>serviteur de combat</FSFServitorCombat.label>
+
+  <!-- EN: combat servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorCombat.labelPlural>serviteurs de combat</FSFServitorCombat.labelPlural>
+
+  <!-- EN: combat servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorCombat.labelMale>serviteur de combat</FSFServitorCombat.labelMale>
+
+  <!-- EN: combat servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorCombat.labelMalePlural>serviteurs de combat</FSFServitorCombat.labelMalePlural>
+
+  <!-- EN: combat servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorCombat.labelFemale>servante de combat</FSFServitorCombat.labelFemale>
+
+  <!-- EN: combat servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorCombat.labelFemalePlural>servantes de combat</FSFServitorCombat.labelFemalePlural>
+
+  <!-- EN: construction servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorConstruction.label>serviteur de construction</FSFServitorConstruction.label>
+
+  <!-- EN: construction servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorConstruction.labelPlural>serviteurs de construction</FSFServitorConstruction.labelPlural>
+
+  <!-- EN: construction servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorConstruction.labelMale>serviteur de construction</FSFServitorConstruction.labelMale>
+
+  <!-- EN: construction servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorConstruction.labelMalePlural>serviteurs de construction</FSFServitorConstruction.labelMalePlural>
+
+  <!-- EN: construction servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorConstruction.labelFemale>servante de construction</FSFServitorConstruction.labelFemale>
+
+  <!-- EN: construction servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorConstruction.labelFemalePlural>servantes de construction</FSFServitorConstruction.labelFemalePlural>
+
+  <!-- EN: cooking servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorCooking.label>serviteur cuisinier</FSFServitorCooking.label>
+
+  <!-- EN: cooking servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorCooking.labelPlural>serviteurs cuisiniers</FSFServitorCooking.labelPlural>
+
+  <!-- EN: cooking servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorCooking.labelMale>serviteur cuisinier</FSFServitorCooking.labelMale>
+
+  <!-- EN: cooking servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorCooking.labelMalePlural>serviteurs cuisiniers</FSFServitorCooking.labelMalePlural>
+
+  <!-- EN: cooking servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorCooking.labelFemale>servante cuisinière</FSFServitorCooking.labelFemale>
+
+  <!-- EN: cooking servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorCooking.labelFemalePlural>servantes cuisinières</FSFServitorCooking.labelFemalePlural>
+
+  <!-- EN: production servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFServitorCrafting.label>serviteur de production</FSFServitorCrafting.label>
+
+  <!-- EN: production servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFServitorCrafting.labelPlural>serviteurs de production</FSFServitorCrafting.labelPlural>
+
+  <!-- EN: production servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFServitorCrafting.labelMale>serviteur de production</FSFServitorCrafting.labelMale>
+
+  <!-- EN: production servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFServitorCrafting.labelMalePlural>serviteurs de production</FSFServitorCrafting.labelMalePlural>
+
+  <!-- EN: production servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFServitorCrafting.labelFemale>servante de production</FSFServitorCrafting.labelFemale>
+
+  <!-- EN: production servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFServitorCrafting.labelFemalePlural>servantes de production</FSFServitorCrafting.labelFemalePlural>
+
+  <!-- EN: intellectual servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorIntellectual.label>serviteur intellectuel</FSFServitorIntellectual.label>
+
+  <!-- EN: intellectual servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorIntellectual.labelPlural>serviteurs intellectuels</FSFServitorIntellectual.labelPlural>
+
+  <!-- EN: intellectual servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorIntellectual.labelMale>serviteur intellectuel</FSFServitorIntellectual.labelMale>
+
+  <!-- EN: intellectual servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorIntellectual.labelMalePlural>serviteurs intellectuels</FSFServitorIntellectual.labelMalePlural>
+
+  <!-- EN: intellectual servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorIntellectual.labelFemale>servante intellectuelle</FSFServitorIntellectual.labelFemale>
+
+  <!-- EN: intellectual servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FSFServitorIntellectual.labelFemalePlural>servantes intellectuelles</FSFServitorIntellectual.labelFemalePlural>
+
+  <!-- EN: medical servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorMedical.label>serviteur médical</FSFServitorMedical.label>
+
+  <!-- EN: medical servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorMedical.labelPlural>serviteurs médicaux</FSFServitorMedical.labelPlural>
+
+  <!-- EN: medical servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorMedical.labelMale>serviteur médical</FSFServitorMedical.labelMale>
+
+  <!-- EN: medical servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorMedical.labelMalePlural>serviteurs médicaux</FSFServitorMedical.labelMalePlural>
+
+  <!-- EN: medical servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorMedical.labelFemale>servante médicale</FSFServitorMedical.labelFemale>
+
+  <!-- EN: medical servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FSFServitorMedical.labelFemalePlural>servantes médicales</FSFServitorMedical.labelFemalePlural>
+
+  <!-- EN: mining servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorMining.label>serviteur mineur</FSFServitorMining.label>
+
+  <!-- EN: mining servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorMining.labelPlural>serviteurs mineurs</FSFServitorMining.labelPlural>
+
+  <!-- EN: mining servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorMining.labelMale>serviteur mineur</FSFServitorMining.labelMale>
+
+  <!-- EN: mining servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorMining.labelMalePlural>serviteurs mineurs</FSFServitorMining.labelMalePlural>
+
+  <!-- EN: mining servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorMining.labelFemale>servante mineuse</FSFServitorMining.labelFemale>
+
+  <!-- EN: mining servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorMining.labelFemalePlural>servantes mineuses</FSFServitorMining.labelFemalePlural>
+
+  <!-- EN: plants servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorPlants.label>serviteur fermier</FSFServitorPlants.label>
+
+  <!-- EN: plants servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorPlants.labelPlural>serviteurs fermiers</FSFServitorPlants.labelPlural>
+
+  <!-- EN: plants servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorPlants.labelMale>serviteur fermier</FSFServitorPlants.labelMale>
+
+  <!-- EN: plants servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorPlants.labelMalePlural>serviteurs fermiers</FSFServitorPlants.labelMalePlural>
+
+  <!-- EN: plants servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorPlants.labelFemale>servante fermière</FSFServitorPlants.labelFemale>
+
+  <!-- EN: plants servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorPlants.labelFemalePlural>servantes fermières</FSFServitorPlants.labelFemalePlural>
+
+  <!-- EN: entertainer servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFServitorSocial.label>serviteur animateur</FSFServitorSocial.label>
+
+  <!-- EN: entertainer servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFServitorSocial.labelPlural>serviteurs animateurs</FSFServitorSocial.labelPlural>
+
+  <!-- EN: entertainer servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFServitorSocial.labelMale>serviteur animateur</FSFServitorSocial.labelMale>
+
+  <!-- EN: entertainer servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFServitorSocial.labelMalePlural>serviteurs animateurs</FSFServitorSocial.labelMalePlural>
+
+  <!-- EN: entertainer servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFServitorSocial.labelFemale>servante animatrice</FSFServitorSocial.labelFemale>
+
+  <!-- EN: entertainer servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FSFServitorSocial.labelFemalePlural>servantes animatrices</FSFServitorSocial.labelFemalePlural>
+
+  <!-- EN: deluxe servitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorDeluxe.label>serviteur de luxe</FSFServitorDeluxe.label>
+
+  <!-- EN: deluxe servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorDeluxe.labelPlural>serviteurs de luxe</FSFServitorDeluxe.labelPlural>
+
+  <!-- EN: deluxe servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorDeluxe.labelMale>serviteur de luxe</FSFServitorDeluxe.labelMale>
+
+  <!-- EN: deluxe servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorDeluxe.labelMalePlural>serviteurs de luxe</FSFServitorDeluxe.labelMalePlural>
+
+  <!-- EN: deluxe servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorDeluxe.labelFemale>servante de luxe</FSFServitorDeluxe.labelFemale>
+
+  <!-- EN: deluxe servitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFServitorDeluxe.labelFemalePlural>servantes de luxe</FSFServitorDeluxe.labelFemalePlural>
+
+</LanguageData>

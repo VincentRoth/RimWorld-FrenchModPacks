@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: haul to charger -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Asimov_InsertChargepacks.label>approvisionner le chargeur</Asimov_InsertChargepacks.label>
+
+  <!-- EN: fill -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : redmattis.geneextractor) : à relire -->
+  <Asimov_InsertChargepacks.verb>remplir</Asimov_InsertChargepacks.verb>
+
+  <!-- EN: filling -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_InsertChargepacks.gerund>remplit</Asimov_InsertChargepacks.gerund>
+
+  <!-- EN: empty charger -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Asimov_RemoveChargepacks.label>vider le chargeur</Asimov_RemoveChargepacks.label>
+
+  <!-- EN: fill -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : redmattis.geneextractor) : à relire -->
+  <Asimov_RemoveChargepacks.verb>vider</Asimov_RemoveChargepacks.verb>
+
+  <!-- EN: filling -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_RemoveChargepacks.gerund>vide</Asimov_RemoveChargepacks.gerund>
+
+  <!-- EN: repair subject -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Asimov_RepairOthers.label>réparer un sujet</Asimov_RepairOthers.label>
+
+  <!-- EN: repair -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_RepairOthers.verb>réparer</Asimov_RepairOthers.verb>
+
+  <!-- EN: repairing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_RepairOthers.gerund>répare</Asimov_RepairOthers.gerund>
+
+  <!-- EN: repair self -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Asimov_RepairSelf.label>se réparer</Asimov_RepairSelf.label>
+
+  <!-- EN: repair -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_RepairSelf.verb>réparer</Asimov_RepairSelf.verb>
+
+  <!-- EN: repairing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_RepairSelf.gerund>répare</Asimov_RepairSelf.gerund>
+
+</LanguageData>

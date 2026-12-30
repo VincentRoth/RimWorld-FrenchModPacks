@@ -83,6 +83,8 @@
     <li IfModActive="amegakull.amelutereplacer">1.7/T/42cc32</li>
     <!-- asf.deepstorage -->
     <li IfModActive="asf.deepstorage">1.7/T/de79c0</li>
+    <!-- lwm.deepstorage -->
+    <li IfModActive="lwm.deepstorage">1.7/T/249d50</li>
     <!-- animal.bedsnew -->
     <li IfModActive="animal.bedsnew">1.7/T/b3c11a</li>
     <!-- happycam.multianalyzers -->
@@ -161,8 +163,12 @@
     <li IfModActive="adaptive.primitivestorage" IfModActiveAll="ferny.progressionstorage">1.7/T/0007c5</li>
     <!-- adaptive.primitivestorage sans cruesoe.progressionlessstorage + ferny.progressionstorage -->
     <li IfModActive="adaptive.primitivestorage" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">1.7/T/057e40</li>
+    <!-- lwm.deepstorage avec ferny.betterarchitect -->
+    <li IfModActive="lwm.deepstorage" IfModActiveAll="ferny.betterarchitect">1.7/T/08d5bc</li>
     <!-- meat.thezoneguitar sans amegakull.amelutereplacer -->
     <li IfModActive="meat.thezoneguitar" IfModNotActive="amegakull.amelutereplacer">1.7/T/0a2ed2</li>
+    <!-- lwm.deepstorage sans ferny.betterarchitect -->
+    <li IfModActive="lwm.deepstorage" IfModNotActive="ferny.betterarchitect">1.7/T/10ba0e</li>
     <!-- mos.victoriandecorations sans ferny.decorintoprops -->
     <li IfModActive="mos.victoriandecorations" IfModNotActive="ferny.decorintoprops">1.7/T/125409</li>
     <!-- commun oskarpotocki.vanillavehiclesexpanded + reel.expanded.storage -->

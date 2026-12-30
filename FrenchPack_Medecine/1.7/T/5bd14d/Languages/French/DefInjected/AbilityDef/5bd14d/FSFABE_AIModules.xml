@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: AI assistant control interface -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 30) max=22 -->
+  <FSFAIModuleCoreControls.label>interface de l'IA</FSFAIModuleCoreControls.label>
+
+  <!-- EN: Temporarily enables the control interface for the AI assistant allowing various settings to be enabled. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFAIModuleCoreControls.description>Active temporairement l'interface de contrôle de l'assistant IA, qui permet de changer divers réglages.</FSFAIModuleCoreControls.description>
+
+  <!-- EN: enable painstopper -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <FSFAIModuleCorePainstopperOn.label>activer l'analgésique</FSFAIModuleCorePainstopperOn.label>
+
+  <!-- EN: Enables the painstopper function which completely nullifies the users perception of pain. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFAIModuleCorePainstopperOn.description>Active la fonction analgésique, qui supprime complètement la perception de la douleur de l'utilisateur.</FSFAIModuleCorePainstopperOn.description>
+
+  <!-- EN: disable painstopper -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <FSFAIModuleCorePainstopperOff.label>désactiver l'analgésique</FSFAIModuleCorePainstopperOff.label>
+
+  <!-- EN: Disables the painstopper function allowing the user to once again perceive the sensation of pain. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFAIModuleCorePainstopperOff.description>Désactive la fonction analgésique : l'utilisateur perçoit de nouveau la douleur.</FSFAIModuleCorePainstopperOff.description>
+
+</LanguageData>

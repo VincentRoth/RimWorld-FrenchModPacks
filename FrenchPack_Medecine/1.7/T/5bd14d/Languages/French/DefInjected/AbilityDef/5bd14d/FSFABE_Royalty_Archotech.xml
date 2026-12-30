@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: psychic attuner control interface -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 33) max=22 -->
+  <FSFPsychicAttunerControls.label>interface du syntoniseur</FSFPsychicAttunerControls.label>
+
+  <!-- EN: Temporarily enables the control interface for the psychic attuner allowing a new mode to be selected. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFPsychicAttunerControls.description>Active temporairement l'interface de contrôle du syntoniseur psychique, qui permet de choisir un nouveau mode.</FSFPsychicAttunerControls.description>
+
+  <!-- EN: psychic sensitizer -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <FSFPsychicAttunerSensitizer.label>sensibilisateur psychique</FSFPsychicAttunerSensitizer.label>
+
+  <!-- EN: Sets the psychic attuner to the psychic sensitizer mode which provides the user with extra psychic sensitivity. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFPsychicAttunerSensitizer.description>Règle le syntoniseur psychique en mode sensibilisateur psychique, qui donne à l'utilisateur une sensibilité psychique supplémentaire.</FSFPsychicAttunerSensitizer.description>
+
+  <!-- EN: psychic dampener -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <FSFPsychicAttunerDampener.label>atténuateur psychique</FSFPsychicAttunerDampener.label>
+
+  <!-- EN: Sets the psychic attuner to the psychic dampener mode which completely blocks all psychic sensitivity for the user. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFPsychicAttunerDampener.description>Règle le syntoniseur psychique en mode atténuateur psychique, qui bloque complètement la sensibilité psychique de l'utilisateur.</FSFPsychicAttunerDampener.description>
+
+  <!-- EN: psychic heatsink -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <FSFPsychicAttunerHeatSink.label>dissipateur psychique</FSFPsychicAttunerHeatSink.label>
+
+  <!-- EN: Sets the psychic attuner to the psychic heatsink mode which helps rapidly cool neural heat for the user. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <FSFPsychicAttunerHeatSink.description>Règle le syntoniseur psychique en mode dissipateur psychique, qui aide à évacuer rapidement l'échauffement neuronal de l'utilisateur.</FSFPsychicAttunerHeatSink.description>
+
+</LanguageData>

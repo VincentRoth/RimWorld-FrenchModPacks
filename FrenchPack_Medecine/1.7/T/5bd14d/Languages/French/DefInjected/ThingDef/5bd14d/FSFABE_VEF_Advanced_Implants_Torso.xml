@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: resurrection core -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FSFImplantTorsoResurrect.label>noyau de résurrection</FSFImplantTorsoResurrect.label>
+
+  <!-- EN: A small durable core which contains a one-use super-dose of mechanites tuned to resurrect the dead. After the host dies, the core will sustain their mind and, when they choose, rebuild their body. The flesh will rapidly reform, replacing missing organs and healing wounds. The process is not perfect and may cause scarring or other health complications. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFImplantTorsoResurrect.description>Un petit noyau résistant qui contient une super-dose à usage unique de mécanites réglées pour ressusciter les morts. Après la mort de l'hôte, le noyau maintient son esprit et, quand l'hôte le décide, reconstruit son corps. La chair se reforme rapidement, remplaçant les organes manquants et guérissant les blessures. Le processus n'est pas parfait et peut provoquer des cicatrices ou d'autres complications de santé.</FSFImplantTorsoResurrect.description>
+
+</LanguageData>

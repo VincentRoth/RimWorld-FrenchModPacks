@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionic drill arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <FSFAdvBionicDrillArm.label>bras de forage bionique avancé</FSFAdvBionicDrillArm.label>
+
+  <!-- EN: A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm features a built-in snake drill, which allows the miner to rapidly find and exploit weak lines in the rock. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFAdvBionicDrillArm.description>Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras comporte un foret serpentin intégré, qui permet au mineur de trouver et d'exploiter rapidement les lignes de fracture dans la roche.</FSFAdvBionicDrillArm.description>
+
+  <!-- EN: advanced bionic field arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <FSFAdvBionicFieldArm.label>bras vert bionique avancé</FSFAdvBionicFieldArm.label>
+
+  <!-- EN: A highly advanced artificial arm made using cutting edge ultratech techniques.  It provides smooth micrometre precision motor control with strength capable of crushing hardwood branches.  The synthetic flesh looks and feels just like natural flesh, but it’s as hard as plasteel.  Through the use of a lattice-dust healing system its capable of repairing itself over time.\n\nThe arm houses a wide range of tools commonly used in a variety of agriculture tasks attached to telescoping appendages capable of independent movement.  It allows the user to simultaneously harvest from several points on the same plant, or precisely sow several holes at once. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFAdvBionicFieldArm.description>Un bras artificiel très avancé, fabriqué grâce à des techniques ultratech de pointe. Il offre une motricité fluide, précise au micromètre, et une force capable de broyer des branches de bois dur. La chair synthétique ressemble à s'y méprendre à de la chair naturelle, mais elle est aussi dure que le plastacier. Grâce à un système d'autoréparation, il se répare au fil du temps.\n\nLe bras renferme de nombreux outils couramment utilisés dans les travaux agricoles, fixés à des appendices télescopiques capables de bouger de façon indépendante. L'utilisateur peut récolter à plusieurs endroits à la fois sur la même plante, ou semer avec précision dans plusieurs trous à la fois.</FSFAdvBionicFieldArm.description>
+
+</LanguageData>

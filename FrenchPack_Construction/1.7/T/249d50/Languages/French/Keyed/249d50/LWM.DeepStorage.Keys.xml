@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: No items are currently stored here. -->
+  <NoItemsAreStoredHere>Aucun objet n'est stocké ici pour l'instant.</NoItemsAreStoredHere>
+
+  <!-- EN: Total: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <LWM_DS_Total>Total : {0}</LWM_DS_Total>
+
+  <!-- EN: {0} per cell -->
+  <!-- Conserver tels quels : {0} -->
+  <LWM_DS_PerCell>{0} par case</LWM_DS_PerCell>
+
+  <!-- EN: {0} total; {1} per cell -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LWM_DS_TotalAndPerCell>{0} au total ; {1} par case</LWM_DS_TotalAndPerCell>
+
+  <!-- EN: {0}kg -->
+  <!-- Conserver tels quels : {0} -->
+  <LWM_DS_kg>{0} kg</LWM_DS_kg>
+
+  <!-- EN: {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LWM_DS_BulkEtcOf>{0} {1}</LWM_DS_BulkEtcOf>
+
+  <!-- EN: The {0} is now called {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LWM_DSU_GainsName>{0} : le nouveau nom est {1}.</LWM_DSU_GainsName>
+
+  <!-- EN: This is now called a {0} again. -->
+  <!-- Conserver tels quels : {0} -->
+  <LWM_DSU_DefaultName>Ceci porte de nouveau le nom {0}.</LWM_DSU_DefaultName>
+
+  <!-- EN: storage unit settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <LWM.StorageUnitSettings>paramètres du meuble de stockage</LWM.StorageUnitSettings>
+
+  <!-- EN: You may change the settings for this storage unit. For example, you may rename it, or change the maximum number of items stored in it.\n\nNOTE: Changes will only affect this particular {0} (and its storage group) -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <LWM.StorageUnitSettingsDesc>Vous pouvez changer les paramètres de ce meuble de stockage. Par exemple, vous pouvez le renommer ou modifier le nombre maximal d'objets qu'il peut contenir.\n\nREMARQUE : les changements ne concernent que ce meuble ({0}) et son groupe de stockage.</LWM.StorageUnitSettingsDesc>
+
+  <!-- EN: All storage units must be in the same Storage Group to edit settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <LWM.SettingsDiabledNotInGroup>Tous les meubles de stockage doivent faire partie du même groupe de stockage pour modifier les paramètres</LWM.SettingsDiabledNotInGroup>
+
+  <!-- EN: {0} / {1} with total {2} of {3} / {4} kg -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <LWM.ContentsHeaderMaxMass>{0} / {1}, pour un total de {2} sur {3} / {4} kg</LWM.ContentsHeaderMaxMass>
+
+  <!-- EN: {0} / {1} with total {2} of {3} kg -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <LWM.ContentsHeaderMax>{0} / {1}, pour un total de {2} sur {3} kg</LWM.ContentsHeaderMax>
+
+  <!-- EN: {0} / {1}, max {2}, with total {3} of {4} kg -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <!-- Limite: ~60 car. (EN: 44) max=60 -->
+  <LWM.ContentsHeaderMinMax>{0} / {1}, max. {2}, pour un total de {3} sur {4} kg</LWM.ContentsHeaderMinMax>
+
+  <!-- EN: {0} stacks, max {1}, limited with total {2} of {3} kg -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~71 car. (EN: 53) max=71 -->
+  <LWM.ContentsHeaderStacksMax>{0} piles, max. {1}, limité à un total de {2} sur {3} kg</LWM.ContentsHeaderStacksMax>
+
+  <!-- EN: {0} items, max {1} (limited by {2}), with total {2} of {3} kg -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~82 car. (EN: 61) max=82 -->
+  <LWM.ContentsHeaderItemsMax>{0} objets, max. {1} (limité par {2}), pour un total de {2} sur {3} kg</LWM.ContentsHeaderItemsMax>
+
+  <!-- EN: Drop this item onto the floor so colonists can interact with it more easily.\n\nIf you find this button adds clutter and is not useful, you can turn it off in the mod settings. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM.ContentsDropDesc>Dépose cet objet au sol pour que les colons puissent y accéder plus facilement.\n\nSi ce bouton vous encombre sans vous être utile, vous pouvez le désactiver dans les paramètres du mod.</LWM.ContentsDropDesc>
+
+  <!-- EN: ew -->
+  <LWM.AlreadyRottenShort>beurk</LWM.AlreadyRottenShort>
+
+  <!-- EN: This is already rotten -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM.AlreadyRottenDesc>C'est déjà pourri</LWM.AlreadyRottenDesc>
+
+  <!-- EN: This item is frozen but would rot in {0} days if it were at {1}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LWM.DaysUntilRotFrozenAndTwentyOneDesc>Cet objet est congelé, mais pourrirait en {0} jours à {1}.</LWM.DaysUntilRotFrozenAndTwentyOneDesc>
+
+  <!-- EN: Even at {0} this item would not rot for a long time! -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <LWM.DaysUntilWillNotRotSoonDesc>Même à {0}, cet objet ne pourrirait pas avant longtemps !</LWM.DaysUntilWillNotRotSoonDesc>
+
+  <!-- EN: This item would rot in {0} days if it were at {1}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LWM.DaysUntilRotColdAndTwentyOneDesc>Cet objet pourrirait en {0} jours à {1}.</LWM.DaysUntilRotColdAndTwentyOneDesc>
+
+  <!-- EN: {0} stacks -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : adaptive.storage.framework) : à relire -->
+  <LWM.XStacks>{0} piles</LWM.XStacks>
+
+  <!-- EN: {0} items -->
+  <!-- Conserver tels quels : {0} -->
+  <LWM.XItems>{0} objets</LWM.XItems>
+
+  <!-- EN:     (Cannot store items above a {0} of {1} kg) -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <LWM.ContentsHeaderMaxSize>    ({0} max. par objet : {1} kg)</LWM.ContentsHeaderMaxSize>
+
+  <!-- EN:   {0} is using this. -->
+  <!-- Espaces à conserver : 2 espaces au début (texte assemblé par le code) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <LWM.ContentsHeaderPawnUsing>  Utilisé par {0}.</LWM.ContentsHeaderPawnUsing>
+
+  <!-- EN:   This is being used by: {0}. -->
+  <!-- Espaces à conserver : 2 espaces au début (texte assemblé par le code) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <LWM.ContentsHeaderPawnsUsing>  Utilisé par : {0}.</LWM.ContentsHeaderPawnsUsing>
+
+  <!-- EN: empty -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <LWM_DS_Empty>vide</LWM_DS_Empty>
+
+  <!-- EN: maximum number of stacks per cell -->
+  <!-- Auto (mémoire de traduction, autre mod : adaptive.storage.framework) : à relire -->
+  <LWM_DS_maxNumStacks>nombre maximal de piles par case</LWM_DS_maxNumStacks>
+
+  <!-- EN: The maximum number of stacks that can go in a single space.  Buildings two-cells large will have twice as much storage capacity.\n\nNote that other factors may reduce storage capacity. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : adaptive.storage.framework) : à relire -->
+  <LWM_DS_maxNumStacksDesc>Le nombre maximal de piles que peut contenir une case. Les meubles de deux cases ont une capacité deux fois plus grande.\n\nD'autres facteurs peuvent réduire cette capacité.</LWM_DS_maxNumStacksDesc>
+
+  <!-- EN: minimum number of stacks per cell -->
+  <LWM_DS_minNumStacks>nombre minimal de piles par case</LWM_DS_minNumStacks>
+
+  <!-- EN: The minimum number of items that can be stored in a single space.\n\nNo matter what, this storage unit can store at least {0} items. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <LWM_DS_minNumStacksDesc>Le nombre minimal d'objets que peut contenir une case.\n\nDans tous les cas, ce meuble de stockage peut contenir au moins {0} objets.</LWM_DS_minNumStacksDesc>
+
+  <!-- EN: maximum total mass -->
+  <LWM_DS_maxTotalMass>masse totale maximale</LWM_DS_maxTotalMass>
+
+  <!-- EN: The maximum mass that the storage unit can hold.  Once the unit is full, no more items can be added (altho most units can always store a minimum of at least two items.)  Note that if the building is more than one cell large, this limit is divided evenly among all the cells. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_maxTotalMassDesc>La masse maximale que le meuble de stockage peut supporter. Une fois plein, on ne peut plus rien y ajouter (même si la plupart des meubles peuvent toujours contenir au moins deux objets). Si le meuble occupe plus d'une case, cette limite est répartie également entre toutes les cases.</LWM_DS_maxTotalMassDesc>
+
+  <!-- EN: maximum mass of any stored item -->
+  <LWM_DS_maxMassOfStoredItem>masse maximale d'un objet stocké</LWM_DS_maxMassOfStoredItem>
+
+  <!-- EN: The maximum mass of any given item that can be stored in this unit.  Vanilla RimWorld doesn't have any stat for "size" so mass is used.  If you are using the Combat Extended mod, they have a "Bulk" stat that is used instead.\n\nThe basic idea is the same: some items are too big to easily fit here. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_maxMassOfStoredItemDesc>La masse maximale d'un objet pouvant être rangé dans ce meuble. RimWorld n'a pas de statistique de « taille », c'est donc la masse qui est utilisée. Avec le mod Combat Extended, c'est sa statistique d'encombrement (« Bulk ») qui est utilisée.\n\nL'idée de base est la même : certains objets sont trop gros pour tenir facilement ici.</LWM_DS_maxMassOfStoredItemDesc>
+
+  <!-- EN: Storable Categories -->
+  <LWM_DS_allowedCategories>Catégories stockables</LWM_DS_allowedCategories>
+
+  <!-- EN: These are the categories that this unit is designed to store.\n\nIf you are using a mod besides LWM's Deep Storage, this might not be perfectly accurate.  Also note: specific items may or may not fit for other reasons. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_allowedCategoriesDesc>Ce sont les catégories que ce meuble est conçu pour stocker.\n\nSi vous utilisez un mod autre que LWM's Deep Storage, cette liste peut ne pas être tout à fait exacte. Certains objets peuvent aussi tenir ou non pour d'autres raisons.</LWM_DS_allowedCategoriesDesc>
+
+  <!-- EN: Storable Items -->
+  <LWM_DS_allowedDefs>Objets stockables</LWM_DS_allowedDefs>
+
+  <!-- EN: These are items that this unit is designed to store.\n\nIf you are using a mod besides LWM's Deep Storage, this might not be perfectly accurate.  Also note: specific items may or may not fit for other reasons. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_allowedDefsDesc>Ce sont les objets que ce meuble est conçu pour stocker.\n\nSi vous utilisez un mod autre que LWM's Deep Storage, cette liste peut ne pas être tout à fait exacte. Certains objets peuvent aussi tenir ou non pour d'autres raisons.</LWM_DS_allowedDefsDesc>
+
+  <!-- EN:   but not -->
+  <!-- Espaces à conserver : 2 espaces au début (texte assemblé par le code) -->
+  <LWM_DS_disallowedStuff>  mais pas</LWM_DS_disallowedStuff>
+
+  <!-- EN: You might think these items would be storable in this type of unit, but you would be wrong.  They cannot be stored here.\n\nIf you are using a mod besides LWM's Deep Storage, this might not be perfectly accurate.  Also note: specific items may or may not fit for other reasons. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_disallowedStuffDesc>On pourrait croire que ces objets se rangent dans ce type de meuble, mais non : ils ne peuvent pas être stockés ici.\n\nSi vous utilisez un mod autre que LWM's Deep Storage, cette liste peut ne pas être tout à fait exacte. Certains objets peuvent aussi tenir ou non pour d'autres raisons.</LWM_DS_disallowedStuffDesc>
+
+</LanguageData>

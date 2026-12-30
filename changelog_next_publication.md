@@ -62,14 +62,19 @@ Mise en cohérence de textes pour :
 - ReSplice: Charmweavers
 - Xenoforge Gene Pack
 
+# Colons
+Ajout de :
+- Rimbody
+
 # Construction
 Ajout de :
 - As above, So below II
-- Reel's Expanded Storage
 - Decorations and dishes at Gorgeous banquet
 - Erin's Cottage Collection
-- Victorian decorations
 - Erin's Japanese Furniture
+- LWM's Deep Storage
+- Reel's Expanded Storage
+- Victorian decorations
 
 Mise en cohérence de textes pour :
 - Walls are solid
@@ -106,8 +111,9 @@ Mise en cohérence de textes pour :
 
 # Interface
 Ajout de :
-- Nice Inventory Tab
+- [FSF] Complex Jobs
 - Nice Health Tab
+- Nice Inventory Tab
 - Nice Research Tab
 
 Mise à jour de textes suite à la mise à jour du mod :
@@ -138,12 +144,14 @@ Ajout de :
 
 # Médecine
 Ajout de :
+- [FSF] Advanced Bionics Expansion
 - Det's Battle Meds
 
 Mise à jour de textes suite à la mise à jour du mod :
 - Medical Expansion - Vaccines
 
 Mise en cohérence de textes pour :
+- EPOE Forked
 - Integrated Implants
 - Medical System Expansion 2
 
@@ -179,6 +187,7 @@ Mise en cohérence de textes pour :
 
 # Other
 Ajout de :
+- Asimov
 - Many Many Many Mods Modularized - Rebalances - Equipment
 - Many Many Many Mods Modularized - Rebalances - Genetics
 - Many Many Many Mods Modularized - Rebalances - Other

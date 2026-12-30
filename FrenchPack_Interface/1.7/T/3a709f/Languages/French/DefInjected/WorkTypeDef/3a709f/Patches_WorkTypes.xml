@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Treat the sick. Doctors will care for colonists, prisoners and animals. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Soigner les malades, leur apporter de la nourriture, les réconforter et effectuer les opérations chirurgicales. Les médecins prendront soin des colons et des prisonniers. -->
+  <Doctor.description>Soigner les malades. Les médecins s'occupent des colons, des prisonniers et des animaux.</Doctor.description>
+
+  <!-- EN: Manage, chat with, and recruit prisoners. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Gérer, nourrir, tenir compagnie et recruter les prisonniers. -->
+  <Warden.description>Gérer et recruter les prisonniers, et leur tenir compagnie.</Warden.description>
+
+  <!-- EN: Harvest resources from and slaughter animals. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Apprivoiser les animaux, les entraîner, les nourrir, les abattre et récolter les produits animaliers tels que les œufs et le lait. -->
+  <Handling.description>Récolter les produits des animaux et les abattre.</Handling.description>
+
+  <!-- EN: Prepare meals. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Préparer les repas et dépecer les carcasses. -->
+  <Cooking.description>Préparer les repas.</Cooking.description>
+
+  <!-- EN: Build things that you've designated. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Construire les éléments spécifiés et réparer les objets endommagés. -->
+  <Construction.description>Construire les éléments spécifiés.</Construction.description>
+
+  <!-- EN: Prepare soil for growing and plant seeds. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Planter et récolter dans les champs. -->
+  <Growing.description>Préparer le sol pour la culture et planter les graines.</Growing.description>
+
+  <!-- EN: Digging. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Creuser les zones désignées pour le minage. -->
+  <Mining.description>Creuser.</Mining.description>
+
+  <!-- EN: Create weapons and tools from raw materials as a blacksmith. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Créer des armes et des outils à partir de matières premières, soit comme forgeron, soit par usinage. Également réparer les mécanoïdes, si le colon est un méchanitor. -->
+  <Smithing.description>Forger des armes et des outils à partir de matières premières.</Smithing.description>
+
+  <!-- EN: Do general crafting work at crafting work stations. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Effectuer les travaux peu qualifiés aux postes de travail. Cela inclut la taille de pierre, la fonte, et davantage. -->
+  <Crafting.description>Effectuer des travaux d'artisanat courants aux postes d'artisanat.</Crafting.description>
+
+  <!-- EN: Maintenance -->
+  <!-- Contexte: WorkTypeDef : en-tête de colonne de l'onglet Travail (TRÈS court, ~8-10 car.) -->
+  <!-- Limite: ~10 car. (EN: 11) max=10 -->
+  <!-- FR du jeu de base : transporteur -->
+  <Hauling.labelShort>maintenance</Hauling.labelShort>
+
+  <!-- EN: Maintenance Worker -->
+  <!-- Contexte: WorkTypeDef : intitulé du métier (ex. « Artiste » ), fiche du colon -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- FR du jeu de base : Transporteur -->
+  <Hauling.pawnLabel>Agent de maintenance</Hauling.pawnLabel>
+
+  <!-- EN: Maintaining -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- FR du jeu de base : transport -->
+  <Hauling.gerundLabel>maintenance</Hauling.gerundLabel>
+
+  <!-- EN: Perform various tasks to ensure upkeep and maintenance of systems, such as refueling, delivering and overall system care. -->
+  <!-- Contexte: WorkTypeDef : infobulle de l'en-tête de colonne (onglet Travail) -->
+  <!-- FR du jeu de base : Porter les choses là où elles doivent être. -->
+  <Hauling.description>Effectuer diverses tâches d'entretien et de maintenance des systèmes, comme le ravitaillement, la livraison et l'entretien général.</Hauling.description>
+
+  <!-- EN: Maintain -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <!-- FR du jeu de base : Transporter -->
+  <Hauling.verb>Entretenir</Hauling.verb>
+
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionic bladder -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FSFAdvBionicBladder.label>vessie bionique avancée</FSFAdvBionicBladder.label>
+
+  <!-- EN: a advanced bionic bladder -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvBionicBladder.labelNoun>une vessie bionique avancée</FSFAdvBionicBladder.labelNoun>
+
+  <!-- EN: An installed advanced bionic bladder.  A highly advanced artificial bladder made using cutting edge ultratech techniques.  Its chemical recycling system breaks down waste products from the body into molecules which are recycled with the remainder released as gas.  It’s as hard as plasteel and through the use of a lattice-dust healing system its capable of repairing itself over time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvBionicBladder.description>Une vessie bionique avancée installée. Une vessie artificielle très avancée, fabriquée grâce à des techniques ultratech de pointe. Son système de recyclage chimique décompose les déchets du corps en molécules qui sont recyclées, le reste étant évacué sous forme de gaz. Elle est aussi dure que le plastacier et, grâce à un système d'autoréparation, se répare au fil du temps.</FSFAdvBionicBladder.description>
+
+  <!-- EN: advanced hygiene enhancer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FSFAdvHygieneEnhancer.label>activateur d'hygiène avancé</FSFAdvHygieneEnhancer.label>
+
+  <!-- EN: a advanced hygiene enhancer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FSFAdvHygieneEnhancer.labelNoun>un activateur d'hygiène avancé</FSFAdvHygieneEnhancer.labelNoun>
+
+  <!-- EN: An installed advanced hygiene enhancer.  The implant monitors the host’s personal hygiene and periodically releases mechanites to break down dead skin cells, other detritus on the skin and hair which is then released harmlessly into the air. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <FSFAdvHygieneEnhancer.description>Un activateur d'hygiène avancé installé. L'implant surveille l'hygiène personnelle de l'hôte et libère périodiquement des mécanites qui décomposent les cellules mortes et les autres débris présents sur la peau et les cheveux, ensuite relâchés dans l'air sans danger.</FSFAdvHygieneEnhancer.description>
+
+</LanguageData>

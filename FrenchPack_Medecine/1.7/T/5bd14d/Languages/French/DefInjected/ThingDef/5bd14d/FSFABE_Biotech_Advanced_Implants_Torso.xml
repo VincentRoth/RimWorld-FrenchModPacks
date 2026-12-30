@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: reproduction controller -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <FSFImplantReproduction.label>contrôleur de reproduction</FSFImplantReproduction.label>
+
+  <!-- EN: A small internal module designed to control the body’s reproduction functions.  Through the use of synthetic hormones and nanomachines the module is able to alter the user’s body achieving complete control of their organic functions relating to reproduction.\n\nDuring pregnancy the implant will keep the body and its hormones in a stable state preventing resulting issues such as morning sickness and fluctuating moods. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFImplantReproduction.description>Un petit module interne conçu pour contrôler les fonctions reproductives du corps. Grâce à des hormones synthétiques et à des nanomachines, le module peut modifier le corps de l'utilisateur et contrôler entièrement ses fonctions organiques liées à la reproduction.\n\nPendant la grossesse, l'implant maintient le corps et ses hormones dans un état stable, ce qui évite des désagréments comme les nausées matinales et les sautes d'humeur.</FSFImplantReproduction.description>
+
+</LanguageData>

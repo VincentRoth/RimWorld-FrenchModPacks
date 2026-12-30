@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: energy -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_Energy.label>énergie</Asimov_Energy.label>
+
+  <!-- EN: draft -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_DraftAutomaton.label>mobilisation</Asimov_DraftAutomaton.label>
+
+  <!-- EN: allowed area -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <Asimov_AllowedAreaAutomaton.label>zone autorisée</Asimov_AllowedAreaAutomaton.label>
+
+  <!-- EN: Allowed areas only apply for automatons while doing autonomous tasks. -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AllowedAreaAutomaton.headerTip>Les zones autorisées ne s'appliquent aux automates que lorsqu'ils effectuent des tâches autonomes.</Asimov_AllowedAreaAutomaton.headerTip>
+
+  <!-- EN: firefight -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Firefighter.headerTip>pompier</Asimov_AutomatonWork_Firefighter.headerTip>
+
+  <!-- EN: doctor -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Doctor.headerTip>médecin</Asimov_AutomatonWork_Doctor.headerTip>
+
+  <!-- EN: basic -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_BasicWorker.headerTip>manutention</Asimov_AutomatonWork_BasicWorker.headerTip>
+
+  <!-- EN: childcare -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Childcare.headerTip>nourrice</Asimov_AutomatonWork_Childcare.headerTip>
+
+  <!-- EN: warden -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Warden.headerTip>geôlier</Asimov_AutomatonWork_Warden.headerTip>
+
+  <!-- EN: handling -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Handling.headerTip>dresseur</Asimov_AutomatonWork_Handling.headerTip>
+
+  <!-- EN: cook -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Cooking.headerTip>cuisinier</Asimov_AutomatonWork_Cooking.headerTip>
+
+  <!-- EN: hunt -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Hunting.headerTip>chasseur</Asimov_AutomatonWork_Hunting.headerTip>
+
+  <!-- EN: construct -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Construction.headerTip>constructeur</Asimov_AutomatonWork_Construction.headerTip>
+
+  <!-- EN: grow -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Growing.headerTip>fermier</Asimov_AutomatonWork_Growing.headerTip>
+
+  <!-- EN: mine -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Mining.headerTip>mineur</Asimov_AutomatonWork_Mining.headerTip>
+
+  <!-- EN: plant cut -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_PlantCutting.headerTip>forestier</Asimov_AutomatonWork_PlantCutting.headerTip>
+
+  <!-- EN: smith -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Smith.headerTip>forgeron</Asimov_AutomatonWork_Smith.headerTip>
+
+  <!-- EN: tailor -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Tailoring.headerTip>couturier</Asimov_AutomatonWork_Tailoring.headerTip>
+
+  <!-- EN: art -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Art.headerTip>art</Asimov_AutomatonWork_Art.headerTip>
+
+  <!-- EN: craft -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Crafting.headerTip>artisan</Asimov_AutomatonWork_Crafting.headerTip>
+
+  <!-- EN: fish -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Fishing.headerTip>pêcheur</Asimov_AutomatonWork_Fishing.headerTip>
+
+  <!-- EN: haul -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Hauling.headerTip>transporteur</Asimov_AutomatonWork_Hauling.headerTip>
+
+  <!-- EN: clean -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Cleaning.headerTip>nettoyeur</Asimov_AutomatonWork_Cleaning.headerTip>
+
+  <!-- EN: research -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Research.headerTip>chercheur</Asimov_AutomatonWork_Research.headerTip>
+
+  <!-- EN: quarry -->
+  <!-- Contexte: Infobulle -->
+  <Asimov_AutomatonWork_Quarry.headerTip>carrier</Asimov_AutomatonWork_Quarry.headerTip>
+
+</LanguageData>

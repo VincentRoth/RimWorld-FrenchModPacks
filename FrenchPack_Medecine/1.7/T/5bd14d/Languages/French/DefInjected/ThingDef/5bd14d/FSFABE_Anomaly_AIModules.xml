@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Install artistic module -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FSFAIModuleArtistic.comps.CompUsableImplant.useLabel>Installer le module artistique</FSFAIModuleArtistic.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: AI assistant artistic module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <FSFAIModuleArtistic.label>module artistique d'assistant IA</FSFAIModuleArtistic.label>
+
+  <!-- EN: The artistic module enriches the AI Assistant with an extensive knowledge of art techniques, styles, and historical references.  It allows the AI Assistant to provide real-time guidance, inspiration, and feedback to help the user develop their artistic skills and produce captivating works of art.\n\nFor ease-of-use AI modules are packaged in a small handheld device.  When in close proximity with an AI assistant microcomputer the unit can be enabled to wirelessly transfer its data.  Due to the way the modules are designed however, they can only be used once. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FSFAIModuleArtistic.description>Le module artistique enrichit l'assistant IA d'une vaste connaissance des techniques, des styles et des références historiques de l'art. L'assistant IA peut ainsi fournir des conseils, de l'inspiration et des retours en temps réel pour aider l'utilisateur à développer ses talents artistiques et à produire des œuvres captivantes.\n\nPour simplifier leur utilisation, les modules d'IA sont fournis dans un petit appareil portatif. À proximité immédiate du micro-ordinateur d'un assistant IA, l'appareil peut être activé pour transférer ses données sans fil. De par leur conception, les modules ne peuvent toutefois servir qu'une seule fois.</FSFAIModuleArtistic.description>
+
+</LanguageData>

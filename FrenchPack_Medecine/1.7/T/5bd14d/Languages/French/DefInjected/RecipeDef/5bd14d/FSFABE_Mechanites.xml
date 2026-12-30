@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: administer armor-enhancing mechanite serum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <InstallFSFImplantMechanitesArmor.label>administrer un sérum de mécanites de renforcement de l'armure</InstallFSFImplantMechanitesArmor.label>
+
+  <!-- EN: Administer a armor-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantMechanitesArmor.description>Administre un sérum de mécanites de renforcement de l'armure.</InstallFSFImplantMechanitesArmor.description>
+
+  <!-- EN: Administering armor-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantMechanitesArmor.jobString>Administre un sérum de mécanites de renforcement de l'armure.</InstallFSFImplantMechanitesArmor.jobString>
+
+  <!-- EN: remove and destroy armor-enhancing mechanites -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <RemoveFSFImplantMechanitesArmor.label>retirer et détruire des mécanites de renforcement de l'armure</RemoveFSFImplantMechanitesArmor.label>
+
+  <!-- EN: Remove and destroy armor-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantMechanitesArmor.description>Retire et détruit des mécanites de renforcement de l'armure.</RemoveFSFImplantMechanitesArmor.description>
+
+  <!-- EN: Removing and destroying armor-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantMechanitesArmor.jobString>Retire et détruit des mécanites de renforcement de l'armure.</RemoveFSFImplantMechanitesArmor.jobString>
+
+  <!-- EN: administer immunity-enhancing mechanite serum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <InstallFSFImplantMechanitesImmunity.label>administrer un sérum de mécanites de renforcement de l'immunité</InstallFSFImplantMechanitesImmunity.label>
+
+  <!-- EN: Administer a immunity-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantMechanitesImmunity.description>Administre un sérum de mécanites de renforcement de l'immunité.</InstallFSFImplantMechanitesImmunity.description>
+
+  <!-- EN: Administering immunity-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantMechanitesImmunity.jobString>Administre un sérum de mécanites de renforcement de l'immunité.</InstallFSFImplantMechanitesImmunity.jobString>
+
+  <!-- EN: remove and destroy immunity-enhancing mechanites -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~65 car. (EN: 48) max=65 soft -->
+  <RemoveFSFImplantMechanitesImmunity.label>retirer et détruire des mécanites de renforcement de l'immunité</RemoveFSFImplantMechanitesImmunity.label>
+
+  <!-- EN: Remove and destroy immunity-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantMechanitesImmunity.description>Retire et détruit des mécanites de renforcement de l'immunité.</RemoveFSFImplantMechanitesImmunity.description>
+
+  <!-- EN: Removing and destroying immunity-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantMechanitesImmunity.jobString>Retire et détruit des mécanites de renforcement de l'immunité.</RemoveFSFImplantMechanitesImmunity.jobString>
+
+  <!-- EN: administer sense-enhancing mechanite serum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <InstallFSFImplantMechanitesSensory.label>administrer un sérum de mécanites de renforcement des sens</InstallFSFImplantMechanitesSensory.label>
+
+  <!-- EN: Administer a sense-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantMechanitesSensory.description>Administre un sérum de mécanites de renforcement des sens.</InstallFSFImplantMechanitesSensory.description>
+
+  <!-- EN: Administering sense-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantMechanitesSensory.jobString>Administre un sérum de mécanites de renforcement des sens.</InstallFSFImplantMechanitesSensory.jobString>
+
+  <!-- EN: remove and destroy sense-enhancing mechanites -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <RemoveFSFImplantMechanitesSensory.label>retirer et détruire des mécanites de renforcement des sens</RemoveFSFImplantMechanitesSensory.label>
+
+  <!-- EN: Remove and destroy sense-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantMechanitesSensory.description>Retire et détruit des mécanites de renforcement des sens.</RemoveFSFImplantMechanitesSensory.description>
+
+  <!-- EN: Removing and destroying sense-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantMechanitesSensory.jobString>Retire et détruit des mécanites de renforcement des sens.</RemoveFSFImplantMechanitesSensory.jobString>
+
+  <!-- EN: administer speed-enhancing mechanite serum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <InstallFSFImplantMechanitesSpeed.label>administrer un sérum de mécanites de renforcement de la vitesse</InstallFSFImplantMechanitesSpeed.label>
+
+  <!-- EN: Administer a speed-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantMechanitesSpeed.description>Administre un sérum de mécanites de renforcement de la vitesse.</InstallFSFImplantMechanitesSpeed.description>
+
+  <!-- EN: Administering speed-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantMechanitesSpeed.jobString>Administre un sérum de mécanites de renforcement de la vitesse.</InstallFSFImplantMechanitesSpeed.jobString>
+
+  <!-- EN: remove and destroy speed-enhancing mechanites -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <RemoveFSFImplantMechanitesSpeed.label>retirer et détruire des mécanites de renforcement de la vitesse</RemoveFSFImplantMechanitesSpeed.label>
+
+  <!-- EN: Remove and destroy speed-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantMechanitesSpeed.description>Retire et détruit des mécanites de renforcement de la vitesse.</RemoveFSFImplantMechanitesSpeed.description>
+
+  <!-- EN: Removing and destroying speed-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantMechanitesSpeed.jobString>Retire et détruit des mécanites de renforcement de la vitesse.</RemoveFSFImplantMechanitesSpeed.jobString>
+
+  <!-- EN: administer strength-enhancing mechanite serum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <InstallFSFImplantMechanitesStrength.label>administrer un sérum de mécanites de renforcement de la force</InstallFSFImplantMechanitesStrength.label>
+
+  <!-- EN: Administer a strength-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantMechanitesStrength.description>Administre un sérum de mécanites de renforcement de la force.</InstallFSFImplantMechanitesStrength.description>
+
+  <!-- EN: Administering strength-enhancing mechanite serum. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantMechanitesStrength.jobString>Administre un sérum de mécanites de renforcement de la force.</InstallFSFImplantMechanitesStrength.jobString>
+
+  <!-- EN: remove and destroy strength-enhancing mechanites -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~65 car. (EN: 48) max=65 soft -->
+  <RemoveFSFImplantMechanitesStrength.label>retirer et détruire des mécanites de renforcement de la force</RemoveFSFImplantMechanitesStrength.label>
+
+  <!-- EN: Remove and destroy strength-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantMechanitesStrength.description>Retire et détruit des mécanites de renforcement de la force.</RemoveFSFImplantMechanitesStrength.description>
+
+  <!-- EN: Removing and destroying strength-enhancing mechanites. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantMechanitesStrength.jobString>Retire et détruit des mécanites de renforcement de la force.</RemoveFSFImplantMechanitesStrength.jobString>
+
+</LanguageData>

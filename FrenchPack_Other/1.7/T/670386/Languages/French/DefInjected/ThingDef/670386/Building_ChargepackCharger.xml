@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chargepack charger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Asimov_ChargepackCharger.label>chargeur de blocs d'énergie</Asimov_ChargepackCharger.label>
+
+  <!-- EN: Charging array used to bulk recharge chargepacks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Asimov_ChargepackCharger.description>Une station de charge servant à recharger des blocs d'énergie en grande quantité.</Asimov_ChargepackCharger.description>
+
+</LanguageData>

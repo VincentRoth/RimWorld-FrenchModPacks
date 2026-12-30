@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: This setting is ignored due to mod {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LWMDSignoredDueTo>Ce paramètre est ignoré à cause du mod {0}</LWMDSignoredDueTo>
+
+  <!-- EN: Vanilla Shelf Balance -->
+  <LWMDSVanillaShelves>Équilibrage des étagères du jeu de base</LWMDSVanillaShelves>
+
+  <!-- EN: Vanilla Shelves cost 20 by default. Vanilla stools cost 25 by default. This seems to me rather silly... Real world cheap shelves cost considerably more than real world cheap chairs. While a full grown pawn weighs more than 2 suits of plate mail armor, shelves are much taller than a stool...  The shelves(20) even cost less than a table(28), despite needing 3(or 4) levels! I feel 60 material is a more reasonable amount. BUT - you can go with vanilla value of 20 if you want :) -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSVanillaShelvesDesc>Par défaut, les étagères du jeu de base coûtent 20, et les tabourets 25. Cela me paraît un peu absurde... Dans la réalité, des étagères bon marché coûtent bien plus que des chaises bon marché. Un personnage adulte pèse certes plus que 2 armures de plates, mais des étagères sont bien plus hautes qu'un tabouret... Les étagères (20) coûtent même moins qu'une table (28), alors qu'il leur faut 3 (ou 4) niveaux ! Je trouve que 60 matériaux est une quantité plus raisonnable. MAIS vous pouvez garder la valeur de base de 20 si vous voulez :)</LWMDSVanillaShelvesDesc>
+
+  <!-- EN: New cost of Vanilla Shelves (vanilla is 20, LWM says 60): -->
+  <LWMDSVanillaShelvesCost>Nouveau coût des étagères du jeu de base (20 dans le jeu de base, 60 selon LWM) :</LWMDSVanillaShelvesCost>
+
+  <!-- EN: Make all storage Deep Storage? -->
+  <LWMDSmakeAllStorageDeepStorage>Tout stockage devient du stockage profond ?</LWMDSmakeAllStorageDeepStorage>
+
+  <!-- EN: Treat all storage items (for example, vanilla Shelves) as Deep Storage. Mostly, this doesn't affect much, but it does mean you get DS's fancy inventory tab, so there's that? -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSmakeAllStorageDeepStorageDesc>Traite tous les meubles de stockage (par exemple les étagères du jeu de base) comme du stockage profond. Pour l'essentiel, cela ne change pas grand-chose, mais vous profitez du bel onglet d'inventaire de Deep Storage, c'est toujours ça.</LWMDSmakeAllStorageDeepStorageDesc>
+
+  <!-- EN: Who Can Use Storage:\nBy default, only Humans (or human-like aliens) have the intelligence required to put things INTO storage: stacking carefully, organizing shelves, manipulating latches, etc.\nANYONE may take FROM storage. -->
+  <LWMDShaulToStorageExplanation>Qui peut utiliser le stockage :\nPar défaut, seuls les humains (ou les extraterrestres d'apparence humaine) ont l'intelligence nécessaire pour ranger des choses DANS le stockage : empiler avec soin, organiser les étagères, manipuler les loquets, etc.\nN'IMPORTE QUI peut prendre des choses DANS le stockage.</LWMDShaulToStorageExplanation>
+
+  <!-- EN: Robots can always haul to Deep Storage? (some robots supported) -->
+  <LWMDSrobotsCanUse>Les robots peuvent toujours remplir le stockage profond ? (certains robots pris en charge)</LWMDSrobotsCanUse>
+
+  <!-- EN: Allow Robots to haul to Deep Storage.  Robots from "Misc. Robots" are supported; support for Project RimFactory - Drones is coming. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSrobotsCanUseDesc>Permet aux robots de transporter des objets vers le stockage profond. Les robots de « Misc. Robots » sont pris en charge ; ceux de Project RimFactory - Drones le seront bientôt.</LWMDSrobotsCanUseDesc>
+
+  <!-- EN: Minimum Intelligence Required to Haul to Deep Storage -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~71 car. (EN: 53) max=71 -->
+  <LWM_DS_IntTitle>Intelligence minimale requise pour remplir le stockage profond</LWM_DS_IntTitle>
+
+  <!-- EN: This option can let your animals/robots/whatever haul TO Deep Storage.\nMost alien races have "Humanlike" or better.  Most animals are "animal."  Vanilla Mechanoids are "tool users."  Robots from various mods?  Your guess is as good as mine, but try Tool Users first and then maybe animals.\nNote that ANYONE may take FROM Deep Storage. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_IntDesc>Cette option permet à vos animaux, robots ou autres de transporter des objets VERS le stockage profond.\nLa plupart des races extraterrestres sont au moins « humanoïdes ». La plupart des animaux sont « animaux ». Les mécanoïdes du jeu de base sont « utilisateurs d'outils ». Les robots des divers mods ? Je n'en sais pas plus que vous, mais essayez d'abord « utilisateur d'outils », puis peut-être « animal ».\nN'IMPORTE QUI peut prendre des choses DANS le stockage profond.</LWM_DS_IntDesc>
+
+  <!-- EN: Animal (Animals and some mod-robots) -->
+  <LWM_DS_Int_Animal>Animal (animaux et certains robots de mods)</LWM_DS_Int_Animal>
+
+  <!-- EN: Tool User (Mechanoids and some mod-robots) -->
+  <LWM_DS_Int_ToolUser>Utilisateur d'outils (mécanoïdes et certains robots de mods)</LWM_DS_Int_ToolUser>
+
+  <!-- EN: Humanlike (Humans, most mod-aliens, Default) (LWM * of approval) -->
+  <LWM_DS_Int_Humanlike>Humanoïde (humains, la plupart des extraterrestres de mods, par défaut) (* approuvé par LWM)</LWM_DS_Int_Humanlike>
+
+  <!-- EN: Storing Delay Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <LWMDSstoringDelaySettings>Paramètres du délai de rangement</LWMDSstoringDelaySettings>
+
+  <!-- EN: By default, putting things into Deep Storage takes some time (oraganizing). The time required can be a complicated calculation, sometimes including how many kinds of things are in storage and how many things are being put into storage. Using some mods breaks that calculation. -->
+  <LWMDSstoringDelayExplanation>Par défaut, ranger des choses dans le stockage profond prend un certain temps (il faut organiser). Le temps nécessaire peut résulter d'un calcul compliqué, qui tient parfois compte du nombre de types d'objets stockés et du nombre d'objets que l'on y range. Certains mods faussent ce calcul.</LWMDSstoringDelayExplanation>
+
+  <!-- EN: If you really want to TURN OFF the delay while storing, uncheck this. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~92 car. (EN: 69) max=92 -->
+  <LWMDSstoringTakesTimeLabel>Si vous tenez vraiment à DÉSACTIVER le délai de rangement, décochez cette case.</LWMDSstoringTakesTimeLabel>
+
+  <!-- EN: Turning this off is not how LWM plays.  But hey, it's your game!  You do you! -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSstoringTakesTimeDesc>LWM ne joue pas sans ce délai. Mais bon, c'est votre partie ! Faites comme il vous plaît !</LWMDSstoringTakesTimeDesc>
+
+  <!-- EN: Global Storing Time:  {0}%\nIf you want to adjust how long it takes pawns to store items (maybe you think it takes too long), you can adjust this setting, and it will apply to all storage units. -->
+  <!-- Conserver tels quels : {0} -->
+  <LWMDSstoringGlobalScale>Temps de rangement global : {0} %\nSi vous voulez modifier le temps que mettent les personnages à ranger des objets (peut-être le trouvez-vous trop long), vous pouvez régler ce paramètre. Il s'appliquera à tous les meubles de stockage.</LWMDSstoringGlobalScale>
+
+  <!-- EN: Does storing time consider stack size? (Stack XXL? Ogre Stack?) -->
+  <LWMDSstoringTimeConsidersStackSize>Le temps de rangement tient compte de la taille des piles ? (Stack XXL ? Ogre Stack ?)</LWMDSstoringTimeConsidersStackSize>
+
+  <!-- EN: If selected (default), storing 75 of something may take longer than storing 3.  This mainly affects Skips.  You probably want to turn this OFF if you are using a mod that makes stack sizes really big. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSstoringTimeConsidersStackSizeDesc>Si cette option est activée (par défaut), ranger 75 exemplaires d'un objet peut prendre plus de temps qu'en ranger 3. Cela concerne surtout les bennes. Mieux vaut la DÉSACTIVER si vous utilisez un mod qui rend les piles très grandes.</LWMDSstoringTimeConsidersStackSizeDesc>
+
+  <!-- EN: Disable Mass Limits -->
+  <LWMDSdisableMassLimits>Désactiver les limites de masse</LWMDSdisableMassLimits>
+
+  <!-- EN: This completely disables checking for mass limits for storage units. It DOES NOT disable the limit on some items being too large for some units (so a small shelf still can't hold a 600kg statue). Requires restart to take effect (and you're lucky to get this at all) -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSdisableMassLimitsDesc>Désactive complètement la vérification des limites de masse des meubles de stockage. Cela NE DÉSACTIVE PAS la limite qui rend certains objets trop gros pour certains meubles (une petite étagère ne peut toujours pas porter une statue de 600 kg). Nécessite un redémarrage pour prendre effet (et estimez-vous heureux d'avoir cette option).</LWMDSdisableMassLimitsDesc>
+
+  <!-- EN: Deep Storage defaults to Storage Priority: -->
+  <LWM_DS_defaultStoragePriority>Priorité de stockage par défaut du stockage profond :</LWM_DS_defaultStoragePriority>
+
+  <!-- EN: User Interface -->
+  <LWM_DS_userInterface>Interface utilisateur</LWM_DS_userInterface>
+
+  <!-- EN: Show "Eject" (Drop) button -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <LWM_DS_useEjectButton>Afficher le bouton « Éjecter » (déposer)</LWM_DS_useEjectButton>
+
+  <!-- EN: Show the Eject button in the Contents tab.  Changing this setting takes effect immediately. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~121 car. (EN: 91) max=121 -->
+  <LWM_DS_useEjectButtonDesc>Affiche le bouton Éjecter dans l'onglet Contenu. Ce paramètre prend effet immédiatement.</LWM_DS_useEjectButtonDesc>
+
+  <!-- EN: RimWorld 1.4 introduced bracket buttons to select items in shelves. This is great, but if you have 957457 things in storage, the buttons can fill up the screen. You can change the way it works here. NOTE: All settings require a restart to take effect! -->
+  <LWM_DS_VanillaHasContentsInBrackets>RimWorld 1.4 a ajouté des boutons entre crochets pour sélectionner les objets des étagères. C'est très bien, mais si vous avez 957457 choses en stock, les boutons peuvent remplir l'écran. Vous pouvez changer leur fonctionnement ici. REMARQUE : tous les paramètres nécessitent un redémarrage pour prendre effet !</LWM_DS_VanillaHasContentsInBrackets>
+
+  <!-- EN: Vanilla Behavior -->
+  <LWM_DS_UseVanillaContentsInBrackets>Comportement du jeu de base</LWM_DS_UseVanillaContentsInBrackets>
+
+  <!-- EN: When a storage building is selected, all stored items are available as buttons to select on the bottom of the screen. RESTART NEEDED -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_UseVanillaContentsInBracketsDesc>Quand un meuble de stockage est sélectionné, tous les objets stockés sont proposés sous forme de boutons de sélection en bas de l'écran. REDÉMARRAGE NÉCESSAIRE</LWM_DS_UseVanillaContentsInBracketsDesc>
+
+  <!-- EN: Show [item buttons] at all? -->
+  <!-- Conserver tels quels : [item buttons] -->
+  <LWM_DS_showContentsInBrackets>Afficher les [boutons d'objets] ?</LWM_DS_showContentsInBrackets>
+
+  <!-- EN: If this is turned off, none of these will be shown. Less clutter! Faster! Great if you have a large number of various items. RESTART NEEDED -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_showContentsInBracketsDesc>Si cette option est désactivée, aucun de ces boutons n'est affiché. Moins d'encombrement ! Plus rapide ! Idéal si vous avez un grand nombre d'objets variés. REDÉMARRAGE NÉCESSAIRE</LWM_DS_showContentsInBracketsDesc>
+
+  <!-- EN: How many [buttons] can be shown? -->
+  <!-- Conserver tels quels : [buttons] -->
+  <LWM_DS_howManyContentsInBrackets>Combien de [boutons] afficher ?</LWM_DS_howManyContentsInBrackets>
+
+  <!-- EN: Use Deep Storage custom Right Click -->
+  <LWM_DS_useDSRightClick>Utiliser le clic droit propre à Deep Storage</LWM_DS_useDSRightClick>
+
+  <!-- EN: The custom Deep Storage right-click interface SHOULD work, and should make things easier to use - especially in weapons lockers with mods such as Dual Wielding.  Disable this to use Vanilla's logic in case something breaks, but it may make some tasks more difficult (e.g., loading caravans).  Note: disabling this can break some game mechanics.\n\nRequires restart to take effect. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_useDSRightClickDesc>L'interface de clic droit propre à Deep Storage DEVRAIT fonctionner et faciliter l'utilisation, surtout pour les casiers à armes avec des mods comme Dual Wielding. Désactivez-la pour revenir à la logique du jeu de base en cas de problème, mais certaines tâches peuvent devenir plus difficiles (comme charger des caravanes). Remarque : la désactiver peut casser certaines mécaniques du jeu.\n\nNécessite un redémarrage pour prendre effet.</LWM_DS_useDSRightClickDesc>
+
+  <!-- EN: Location on Architect Menu: -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <LWM_DS_Storage_ArchitectMenuSettings>Emplacement dans le menu Architecte :</LWM_DS_Storage_ArchitectMenuSettings>
+
+  <!-- EN: Always show the Storage category? -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <LWM_DS_Storage_ArchitectMenuAlwaysShowCategory>Toujours afficher la catégorie Stockage ?</LWM_DS_Storage_ArchitectMenuAlwaysShowCategory>
+
+  <!-- EN: The default place for all Deep Storage units is in the "Storage" category in the Architect Menu.  If you change it, by default, the Storage category goes away - and we try to clean up any other "Storage" categories from other mods.  Check this if you want it to always be there, even if there are no Deep Storage units in it. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_Storage_ArchitectMenuAlwaysShowDesc>Par défaut, tous les meubles de stockage profond se trouvent dans la catégorie « Stockage » du menu Architecte. Si vous changez cela, la catégorie Stockage disparaît par défaut, et le mod tente de supprimer les autres catégories « Stockage » ajoutées par d'autres mods. Cochez cette case si vous voulez qu'elle soit toujours là, même si elle ne contient aucun meuble de stockage profond.</LWM_DS_Storage_ArchitectMenuAlwaysShowDesc>
+
+  <!-- EN: Put (almost) ALL storage units here? -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <LWM_DS_Storage_ArchitectMenuMoveALL>Mettre (presque) TOUS les meubles de stockage ici ?</LWM_DS_Storage_ArchitectMenuMoveALL>
+
+  <!-- EN: Check this to move things like vanilla shelves or other mods' storage units to "Storage" too.  "Production" storage buildings (like Hoppers) are not moved.  REQUIRES RESTART TO FULLY TURN OFF!  If you uncheck this, items will end up in "Furniture" until you restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWM_DS_Storage_ArchitectMenuMoveALLDesc>Cochez cette case pour déplacer aussi dans « Stockage » les étagères du jeu de base ou les meubles de stockage d'autres mods. Les bâtiments de stockage de « Production » (comme les réservoirs) ne sont pas déplacés. LA DÉSACTIVATION COMPLÈTE NÉCESSITE UN REDÉMARRAGE ! Si vous décochez cette case, les objets se retrouvent dans « Mobilier » jusqu'au redémarrage.</LWM_DS_Storage_ArchitectMenuMoveALLDesc>
+
+  <!-- EN: Check for storage being Over Capacity -->
+  <LWMDSoverCapacityCheck>Vérifier si le stockage est en surcapacité</LWMDSoverCapacityCheck>
+
+  <!-- EN: If more than one thing ends up in a stockpile, pawns need to know to clean it up.  Turning this off prevents that.\n\nTurn this OFF to allow some other storage mods to function:\n  RimFactory -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSoverCapacityCheckDesc>Si plusieurs choses se retrouvent au même endroit d'une zone de stockage, les personnages doivent savoir qu'il faut ranger. Désactiver cette option l'empêche.\n\nDÉSACTIVEZ-LA pour que certains autres mods de stockage fonctionnent :\n  RimFactory</LWMDSoverCapacityCheckDesc>
+
+  <!-- EN: Use older (boring, but tidy) stacking graphic? -->
+  <LWMDSuseOldBoringStackingGraphic>Utiliser l'ancien affichage des piles (ennuyeux, mais ordonné) ?</LWMDSuseOldBoringStackingGraphic>
+
+  <!-- EN: Starting in RW 1.4, items in storage are stacked so that every item is visible. Many people find this untidy, ugly, overly busy, or irritating. Select this option to use the old graphics, where all items were directly on top of each other. NOTE: REQUIRES RESTART TO TAKE EFFECT -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSuseOldBoringStackingGraphicDesc>Depuis RW 1.4, les objets stockés sont empilés de façon à être tous visibles. Beaucoup trouvent cela désordonné, laid, surchargé ou agaçant. Choisissez cette option pour reprendre l'ancien affichage, où tous les objets étaient exactement les uns sur les autres. REMARQUE : NÉCESSITE UN REDÉMARRAGE POUR PRENDRE EFFET</LWMDSuseOldBoringStackingGraphicDesc>
+
+  <!-- EN: EXPERIMENTAL: Change Storage Settings for each type of Unit: Caution -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <LWMDSperDSUSettings>EXPÉRIMENTAL : modifier les paramètres de stockage de chaque type de meuble. Prudence !</LWMDSperDSUSettings>
+
+  <!-- EN: TURN ON USER-MODIFIED BUILDING SETTINGS: -->
+  <LWMDSperDSUturnOn>ACTIVER LES PARAMÈTRES DE BÂTIMENT PERSONNALISÉS :</LWMDSperDSUturnOn>
+
+  <!-- EN: This lets you edit the properties of each Deep Storage building!  Don't break anything, okay? TURNING THIS OFF WILL RESET ALL SETTINGS TO DEFAULT. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSperDSUturnOnDesc>Permet de modifier les propriétés de chaque bâtiment de Deep Storage ! Ne cassez rien, d'accord ? DÉSACTIVER CETTE OPTION RÉTABLIT TOUS LES PARAMÈTRES PAR DÉFAUT.</LWMDSperDSUturnOnDesc>
+
+  <!-- EN: Note: No settings will be saved unless you turn on this feature above! -->
+  <LWMDSperDSUWarning>Remarque : aucun paramètre n'est enregistré tant que vous n'activez pas cette fonction ci-dessus !</LWMDSperDSUWarning>
+
+  <!-- EN: Label -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LWMDSpDSUlabel>Nom</LWMDSpDSUlabel>
+
+  <!-- EN: Show contents for this type of building -->
+  <LWMDSpDSUshowContents>Afficher le contenu pour ce type de bâtiment</LWMDSpDSUshowContents>
+
+  <!-- EN: What kind of count overlay (little white numbers) to use -->
+  <LWMDSpDSUoverlay>Type d'affichage des quantités (petits chiffres blancs) à utiliser</LWMDSpDSUoverlay>
+
+  <!-- EN: Default Storage Priority for this building -->
+  <LWMDSpDSUstoragePriority>Priorité de stockage par défaut de ce bâtiment</LWMDSpDSUstoragePriority>
+
+  <!-- EN: Change what Items are allowed in this building? -->
+  <LWMDSpDSUchangeFilterQ>Changer les objets autorisés dans ce bâtiment ?</LWMDSpDSUchangeFilterQ>
+
+  <!-- EN: If you are NOT using a custom list of items here, you should uncheck this. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDSpDSUchangeFilterQDesc>Si vous n'utilisez PAS de liste d'objets personnalisée ici, décochez cette case.</LWMDSpDSUchangeFilterQDesc>
+
+  <!-- EN: (default: {0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <LWM_DS_Default>(par défaut : {0})</LWM_DS_Default>
+
+  <!-- EN: Reset ALL to default -->
+  <LWM.ResetAllToDefault>TOUT remettre par défaut</LWM.ResetAllToDefault>
+
+  <!-- EN: Storage Unit Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <LWMDS_BuildingSettings>Paramètres du meuble de stockage</LWMDS_BuildingSettings>
+
+  <!-- EN: Settings for THIS {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <LWMDS_PerBuildingSettings>Paramètres de CE meuble : {0}</LWMDS_PerBuildingSettings>
+
+  <!-- EN: These changes apply to all {0} members of the group -->
+  <!-- Conserver tels quels : {0} -->
+  <LWMDS_ApplyChangesToGroup>Ces changements s'appliquent aux {0} membres du groupe</LWMDS_ApplyChangesToGroup>
+
+  <!-- EN: This storage building is part of a group of {0} members - all of the members' settings will update to match these when you change them! -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <LWMDS_ApplyChangesToGroupDesc>Ce meuble de stockage fait partie d'un groupe de {0} membres : quand vous changez ces paramètres, ceux de tous les membres sont mis à jour !</LWMDS_ApplyChangesToGroupDesc>
+
+  <!-- EN: Changing any of these settings will only affect THIS building (and its storage group, if it has one). All others will not be affected - if you want to change settings for all units of this type, use the Mod Options -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDS_PerBuildingSettingsDesc>Modifier ces paramètres ne concerne que CE bâtiment (et son groupe de stockage, s'il en a un). Les autres ne sont pas touchés : pour changer les paramètres de tous les meubles de ce type, utilisez les options du mod.</LWMDS_PerBuildingSettingsDesc>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <LWMDS_Remove>Retirer</LWMDS_Remove>
+
+  <!-- EN: This storage unit is part of a named group. If there is only one unit in the group, you can REMOVE the name here - it will no longer show up as a destination for bills. Otherwise, you may set the group to a DEFAULT name. -->
+  <!-- Contexte: Description / infobulle -->
+  <LWMDS_DefaultRemoveNameDesc>Ce meuble de stockage fait partie d'un groupe nommé. S'il est le seul du groupe, vous pouvez RETIRER le nom ici : il n'apparaîtra plus comme destination des ordres de fabrication. Sinon, vous pouvez redonner au groupe un nom PAR DÉFAUT.</LWMDS_DefaultRemoveNameDesc>
+
+  <!-- EN: Currently: {0} stacks/cell ({1} total) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LWMDS_CurrentMaxNumStacksTotals>Actuellement : {0} piles/case ({1} au total)</LWMDS_CurrentMaxNumStacksTotals>
+
+  <!-- EN: Default: {0} stacks/cell ({1} total) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LWMDS_DefaultMaxNumStacksTotals>Par défaut : {0} piles/case ({1} au total)</LWMDS_DefaultMaxNumStacksTotals>
+
+</LanguageData>

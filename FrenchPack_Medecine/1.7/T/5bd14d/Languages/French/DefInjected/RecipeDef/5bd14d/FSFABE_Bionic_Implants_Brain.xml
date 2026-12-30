@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install synaptic regulator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <InstallFSFImplantBrainConsciousness.label>installer un régulateur synaptique</InstallFSFImplantBrainConsciousness.label>
+
+  <!-- EN: Install a synaptic regulator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFImplantBrainConsciousness.description>Installe un régulateur synaptique.</InstallFSFImplantBrainConsciousness.description>
+
+  <!-- EN: Installing synaptic regulator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFImplantBrainConsciousness.jobString>Installe un régulateur synaptique.</InstallFSFImplantBrainConsciousness.jobString>
+
+  <!-- EN: remove synaptic regulator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <RemoveFSFImplantBrainConsciousness.label>retirer un régulateur synaptique</RemoveFSFImplantBrainConsciousness.label>
+
+  <!-- EN: Remove synaptic regulator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveFSFImplantBrainConsciousness.description>Retire un régulateur synaptique.</RemoveFSFImplantBrainConsciousness.description>
+
+  <!-- EN: Removing synaptic regulator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveFSFImplantBrainConsciousness.jobString>Retire un régulateur synaptique.</RemoveFSFImplantBrainConsciousness.jobString>
+
+</LanguageData>

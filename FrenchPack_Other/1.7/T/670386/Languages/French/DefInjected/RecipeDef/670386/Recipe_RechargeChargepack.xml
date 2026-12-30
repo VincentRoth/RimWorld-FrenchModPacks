@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: craft chargepacks -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Asimov_CraftChargepacks.label>fabriquer des blocs d'énergie</Asimov_CraftChargepacks.label>
+
+  <!-- EN: Craft chargepacks. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Asimov_CraftChargepacks.description>Fabrique des blocs d'énergie.</Asimov_CraftChargepacks.description>
+
+  <!-- EN: crafting chargepacks. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Asimov_CraftChargepacks.jobString>Fabrique des blocs d'énergie.</Asimov_CraftChargepacks.jobString>
+
+  <!-- EN: recharge chargepacks -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Asimov_RechargeChargepack.label>recharger des blocs d'énergie</Asimov_RechargeChargepack.label>
+
+  <!-- EN: Recharge chargepacks. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Asimov_RechargeChargepack.description>Recharge des blocs d'énergie.</Asimov_RechargeChargepack.description>
+
+  <!-- EN: recharging chargepacks. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Asimov_RechargeChargepack.jobString>Recharge des blocs d'énergie.</Asimov_RechargeChargepack.jobString>
+
+  <!-- EN: recharge chargepacks (bulk) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <Asimov_RechargeChargepackBulk.label>recharger des blocs d'énergie (lot)</Asimov_RechargeChargepackBulk.label>
+
+  <!-- EN: Recharge chargepacks. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Asimov_RechargeChargepackBulk.description>Recharge des blocs d'énergie.</Asimov_RechargeChargepackBulk.description>
+
+  <!-- EN: recharging chargepacks. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Asimov_RechargeChargepackBulk.jobString>Recharge des blocs d'énergie.</Asimov_RechargeChargepackBulk.jobString>
+
+</LanguageData>
