@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Scutum.jobString>Produit un mécanoïde.</LFM_Scutum.jobString>
+
+  <!-- EN: gestate scutum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <LFM_Scutum.label>produire un scutum</LFM_Scutum.label>
+
+  <!-- EN: Gestate a scutum mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LFM_Scutum.description>Produire un mécanoïde scutum.</LFM_Scutum.description>
+
+</LanguageData>

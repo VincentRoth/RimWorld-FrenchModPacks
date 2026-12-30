@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: autopistol -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAutopistolCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.autopistol.label>pistolet automatique</BM_SpacerAutopistolCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.autopistol.label>
+
+  <!-- EN: autopistol -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAutopistolCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>pistolet automatique</BM_SpacerAutopistolCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAutopistolCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAutopistolCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAutopistolCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerAutopistolCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: autopistol module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerAutopistolCombatModule.label>module pistolet automatique</BM_SpacerAutopistolCombatModule.label>
+
+  <!-- EN: An installed autopistol combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerAutopistolCombatModule.description>Un module de combat pistolet automatique installé.</BM_SpacerAutopistolCombatModule.description>
+
+  <!-- EN: autopistol module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerAutopistolCombatModule.labelNoun>module pistolet automatique</BM_SpacerAutopistolCombatModule.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Making dexterity calibrator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_DexterityCalibrator.jobString>Fabrique un calibreur de dextérité.</MR_Make_DexterityCalibrator.jobString>
+
+  <!-- EN: create dexterity calibrator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Make_DexterityCalibrator.label>créer un calibreur de dextérité</MR_Make_DexterityCalibrator.label>
+
+  <!-- EN: Rework a boss chip into a dexterity calibrator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_DexterityCalibrator.description>Transformer une puce de boss en calibreur de dextérité.</MR_Make_DexterityCalibrator.description>
+
+  <!-- EN: Making vitality regulator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_VitalityRegulator.jobString>Fabrique un régulateur de vitalité.</MR_Make_VitalityRegulator.jobString>
+
+  <!-- EN: create vitality regulator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Make_VitalityRegulator.label>créer un régulateur de vitalité</MR_Make_VitalityRegulator.label>
+
+  <!-- EN: Rework a boss chip into a vitality regulator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_VitalityRegulator.description>Transformer une puce de boss en régulateur de vitalité.</MR_Make_VitalityRegulator.description>
+
+  <!-- EN: Making perception tuner. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_PerceptionTuner.jobString>Fabrique un accordeur de perception.</MR_Make_PerceptionTuner.jobString>
+
+  <!-- EN: create perception tuner -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Make_PerceptionTuner.label>créer un accordeur de perception</MR_Make_PerceptionTuner.label>
+
+  <!-- EN: Rework a boss chip into a perception tuner. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_PerceptionTuner.description>Transformer une puce de boss en accordeur de perception.</MR_Make_PerceptionTuner.description>
+
+  <!-- EN: remove overclock -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_RemoveOverclock.label>retirer un surcadençage</MR_RemoveOverclock.label>
+
+  <!-- EN: Removes the overclock from a mechanoid implant. The hacking tool comes out and can be used again. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_RemoveOverclock.description>Retire un surcadençage d'un implant mécanoïde. L'outil de piratage est récupéré et peut resservir.</MR_RemoveOverclock.description>
+
+  <!-- EN: Removing overclock. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_RemoveOverclock.jobString>Retire un surcadençage.</MR_RemoveOverclock.jobString>
+
+  <!-- EN: remove overclock -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_RemoveOverclockNose.label>retirer un surcadençage</MR_RemoveOverclockNose.label>
+
+  <!-- EN: Removes the overclock from a mechanoid implant. The hacking tool comes out and can be used again. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_RemoveOverclockNose.description>Retire un surcadençage d'un implant mécanoïde. L'outil de piratage est récupéré et peut resservir.</MR_RemoveOverclockNose.description>
+
+  <!-- EN: Removing overclock. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_RemoveOverclockNose.jobString>Retire un surcadençage.</MR_RemoveOverclockNose.jobString>
+
+  <!-- EN: remove overclock -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_RemoveOverclockBrain.label>retirer un surcadençage</MR_RemoveOverclockBrain.label>
+
+  <!-- EN: Removes the overclock from a mechanoid implant. The hacking tool comes out and can be used again. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_RemoveOverclockBrain.description>Retire un surcadençage d'un implant mécanoïde. L'outil de piratage est récupéré et peut resservir.</MR_RemoveOverclockBrain.description>
+
+  <!-- EN: Removing overclock. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_RemoveOverclockBrain.jobString>Retire un surcadençage.</MR_RemoveOverclockBrain.jobString>
+
+  <!-- EN: remove attunement -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_RemoveAttunement.label>retirer une syntonie</MR_RemoveAttunement.label>
+
+  <!-- EN: Removes the attunement from a tychfor implant. The atmospheric attuner comes out and can be used again. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_RemoveAttunement.description>Retire une syntonie d'un implant tychfor. Le syntoniseur atmosphérique est récupéré et peut resservir.</MR_RemoveAttunement.description>
+
+  <!-- EN: Removing attunement. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_RemoveAttunement.jobString>Retire une syntonie.</MR_RemoveAttunement.jobString>
+
+  <!-- EN: Making atmospheric attuner. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_AtmosphericAttuner.jobString>Fabrique un syntoniseur atmosphérique.</MR_Make_AtmosphericAttuner.jobString>
+
+  <!-- EN: create atmospheric attuner -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Make_AtmosphericAttuner.label>créer un syntoniseur atmosphérique</MR_Make_AtmosphericAttuner.label>
+
+  <!-- EN: Rework a boss chip into an atmospheric attuner. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_AtmosphericAttuner.description>Transformer une puce de boss en syntoniseur atmosphérique.</MR_Make_AtmosphericAttuner.description>
+
+  <!-- EN: Making firewall. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_FirewallUpgrade.jobString>Fabrique un pare-feu.</MR_Make_FirewallUpgrade.jobString>
+
+  <!-- EN: create firewall -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MR_Make_FirewallUpgrade.label>créer un pare-feu</MR_Make_FirewallUpgrade.label>
+
+  <!-- EN: Rework a boss chip into a firewall. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_FirewallUpgrade.description>Transformer une puce de boss en pare-feu.</MR_Make_FirewallUpgrade.description>
+
+  <!-- EN: Making neural highways. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_NeuralHighwaysUpgrade.jobString>Fabrique des autoroutes neuronales.</MR_Make_NeuralHighwaysUpgrade.jobString>
+
+  <!-- EN: create neural highways -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Make_NeuralHighwaysUpgrade.label>créer des autoroutes neuronales</MR_Make_NeuralHighwaysUpgrade.label>
+
+  <!-- EN: Rework a boss chip into neural highways. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_NeuralHighwaysUpgrade.description>Transformer une puce de boss en autoroutes neuronales.</MR_Make_NeuralHighwaysUpgrade.description>
+
+  <!-- EN: Making lazarus protocol. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_LazarusUpgrade.jobString>Fabrique un protocole Lazare.</MR_Make_LazarusUpgrade.jobString>
+
+  <!-- EN: create lazarus protocol -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Make_LazarusUpgrade.label>créer un protocole Lazare</MR_Make_LazarusUpgrade.label>
+
+  <!-- EN: Rework a boss chip into a lazarus protocol. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_LazarusUpgrade.description>Transformer une puce de boss en protocole Lazare.</MR_Make_LazarusUpgrade.description>
+
+  <!-- EN: Making short-range intercom. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_IntercomUpgrade.jobString>Fabrique un intercom à courte portée.</MR_Make_IntercomUpgrade.jobString>
+
+  <!-- EN: create short-range intercom -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Make_IntercomUpgrade.label>créer un intercom à courte portée</MR_Make_IntercomUpgrade.label>
+
+  <!-- EN: Build a short-range intercom from persona mechanoid components. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_IntercomUpgrade.description>Construire un intercom à courte portée à partir de composants de mécanoïde à persona.</MR_Make_IntercomUpgrade.description>
+
+  <!-- EN: Making ability harmonizer. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_AbilityHarmonizerUpgrade.jobString>Fabrique un harmoniseur de capacités.</MR_Make_AbilityHarmonizerUpgrade.jobString>
+
+  <!-- EN: create ability harmonizer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Make_AbilityHarmonizerUpgrade.label>créer un harmoniseur de capacités</MR_Make_AbilityHarmonizerUpgrade.label>
+
+  <!-- EN: Rework a boss chip into an ability harmonizer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_AbilityHarmonizerUpgrade.description>Transformer une puce de boss en harmoniseur de capacités.</MR_Make_AbilityHarmonizerUpgrade.description>
+
+  <!-- EN: Making psionic coordinator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_PsionicCoordinatorUpgrade.jobString>Fabrique un coordinateur psionique.</MR_Make_PsionicCoordinatorUpgrade.jobString>
+
+  <!-- EN: create psionic coordinator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Make_PsionicCoordinatorUpgrade.label>créer un coordinateur psionique</MR_Make_PsionicCoordinatorUpgrade.label>
+
+  <!-- EN: Rework a boss chip into a psionic coordinator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_PsionicCoordinatorUpgrade.description>Transformer une puce de boss en coordinateur psionique.</MR_Make_PsionicCoordinatorUpgrade.description>
+
+  <!-- EN: Making mood amplifier. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_MoodAmplifierUpgrade.jobString>Fabrique un amplificateur d'humeur.</MR_Make_MoodAmplifierUpgrade.jobString>
+
+  <!-- EN: create mood amplifier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_Make_MoodAmplifierUpgrade.label>créer un amplificateur d'humeur</MR_Make_MoodAmplifierUpgrade.label>
+
+  <!-- EN: Rework a boss chip into a mood amplifier. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_MoodAmplifierUpgrade.description>Transformer une puce de boss en amplificateur d'humeur.</MR_Make_MoodAmplifierUpgrade.description>
+
+  <!-- EN: Making psyflux projector. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_PsyfluxProjectorUpgrade.jobString>Fabrique un projecteur de psyflux.</MR_Make_PsyfluxProjectorUpgrade.jobString>
+
+  <!-- EN: create psyflux projector -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Make_PsyfluxProjectorUpgrade.label>créer un projecteur de psyflux</MR_Make_PsyfluxProjectorUpgrade.label>
+
+  <!-- EN: Rework a boss chip into a psyflux projector. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_PsyfluxProjectorUpgrade.description>Transformer une puce de boss en projecteur de psyflux.</MR_Make_PsyfluxProjectorUpgrade.description>
+
+</LanguageData>

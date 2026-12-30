@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerVacbreathUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerVacbreathUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerVacbreathUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerVacbreathUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: vacbreath module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerVacbreathUtilityModule.label>module de respiration dans le vide</BM_SpacerVacbreathUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a lung or any compatible artificial lung replacement. This particular model improves the user's survivability in the vacuum of space by storing and recycling oxygen. Like vacsuits, it is not perfectly efficient and requires additional equipment in order to provide full vacuum protection. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerVacbreathUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans un poumon ou dans tout poumon artificiel compatible. Ce modèle améliore la survie du porteur dans le vide spatial en stockant et en recyclant l'oxygène. Comme les combinaisons pressurisées, il n'est pas parfaitement efficace et exige un équipement supplémentaire pour une protection complète contre le vide.</BM_SpacerVacbreathUtilityModule.description>
+
+</LanguageData>

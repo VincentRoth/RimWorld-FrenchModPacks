@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: centurion's shield -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <MR_CenturionShield.label>bouclier de centurion</MR_CenturionShield.label>
+
+  <!-- EN: Activate the Centurion's shield for a short time. It puts a strain on the body. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_CenturionShield.description>Active le bouclier du centurion pendant un court instant. Il éprouve l'organisme.</MR_CenturionShield.description>
+
+  <!-- EN: biomechanical shield -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_CenturionShield.modExtensions.0.label>bouclier biomécanique</MR_CenturionShield.modExtensions.0.label>
+
+  <!-- EN: a shield that absorbs damage for a short time, at a strain on the body -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_CenturionShield.modExtensions.1.summary>un bouclier qui absorbe les dégâts pendant un court instant, au prix d'un effort pour l'organisme</MR_CenturionShield.modExtensions.1.summary>
+
+</LanguageData>

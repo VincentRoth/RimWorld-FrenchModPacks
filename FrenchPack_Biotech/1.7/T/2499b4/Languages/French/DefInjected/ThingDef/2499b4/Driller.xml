@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Driller.tools.head.label>tête</Mech_Driller.tools.head.label>
+
+  <!-- EN: drill -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vr.fantasy.biotech) : à relire -->
+  <Mech_Driller.tools.drill.label>foreuse</Mech_Driller.tools.drill.label>
+
+  <!-- EN: drill -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <Mech_Driller.tools.drill.labelNoLocation>foreuse</Mech_Driller.tools.drill.labelNoLocation>
+
+  <!-- EN: driller -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Mech_Driller.label>foreur</Mech_Driller.label>
+
+  <!-- EN: A light mechanoid built for surface mineral extraction. While intended for mining, it's thicker frame and powered drillhead can be used in combat if necessary -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_Driller.description>Un mécanoïde léger conçu pour l'extraction de minerai en surface. Bien qu'il soit destiné au minage, son châssis plus épais et sa tête de forage motorisée peuvent servir au combat si nécessaire.</Mech_Driller.description>
+
+</LanguageData>

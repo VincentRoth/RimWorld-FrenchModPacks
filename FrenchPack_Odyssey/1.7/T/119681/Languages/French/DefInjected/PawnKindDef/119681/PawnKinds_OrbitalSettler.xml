@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: governer -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <OrbitalSettler_Governer.label>gouverneur</OrbitalSettler_Governer.label>
+
+  <!-- EN: governers -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <OrbitalSettler_Governer.labelPlural>gouverneurs</OrbitalSettler_Governer.labelPlural>
+
+  <!-- EN: governer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <OrbitalSettler_Governer.labelMale>gouverneur</OrbitalSettler_Governer.labelMale>
+
+  <!-- EN: governer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <OrbitalSettler_Governer.labelMalePlural>gouverneurs</OrbitalSettler_Governer.labelMalePlural>
+
+  <!-- EN: governer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <OrbitalSettler_Governer.labelFemale>gouverneure</OrbitalSettler_Governer.labelFemale>
+
+  <!-- EN: governer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <OrbitalSettler_Governer.labelFemalePlural>gouverneures</OrbitalSettler_Governer.labelFemalePlural>
+
+  <!-- EN: orbital colonist -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Citizen.label>colon orbital</OrbitalSettler_Citizen.label>
+
+  <!-- EN: orbital colonist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Citizen.labelPlural>colons orbitaux</OrbitalSettler_Citizen.labelPlural>
+
+  <!-- EN: orbital colonist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Citizen.labelMale>colon orbital</OrbitalSettler_Citizen.labelMale>
+
+  <!-- EN: orbital colonist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Citizen.labelMalePlural>colons orbitaux</OrbitalSettler_Citizen.labelMalePlural>
+
+  <!-- EN: orbital colonist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Citizen.labelFemale>colon orbitale</OrbitalSettler_Citizen.labelFemale>
+
+  <!-- EN: orbital colonist -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Citizen.labelFemalePlural>colons orbitales</OrbitalSettler_Citizen.labelFemalePlural>
+
+  <!-- EN: orbital security -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Security.label>agent de sécurité orbital</OrbitalSettler_Security.label>
+
+  <!-- EN: orbital security -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Security.labelPlural>agents de sécurité orbitaux</OrbitalSettler_Security.labelPlural>
+
+  <!-- EN: orbital security -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Security.labelMale>agent de sécurité orbital</OrbitalSettler_Security.labelMale>
+
+  <!-- EN: orbital security -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Security.labelMalePlural>agents de sécurité orbitaux</OrbitalSettler_Security.labelMalePlural>
+
+  <!-- EN: orbital security -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Security.labelFemale>agente de sécurité orbitale</OrbitalSettler_Security.labelFemale>
+
+  <!-- EN: orbital security -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <OrbitalSettler_Security.labelFemalePlural>agentes de sécurité orbitales</OrbitalSettler_Security.labelFemalePlural>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Forces.label>soldat orbital</OrbitalSettler_Forces.label>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Forces.labelPlural>soldats orbitaux</OrbitalSettler_Forces.labelPlural>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Forces.labelMale>soldat orbital</OrbitalSettler_Forces.labelMale>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Forces.labelMalePlural>soldats orbitaux</OrbitalSettler_Forces.labelMalePlural>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Forces.labelFemale>soldate orbitale</OrbitalSettler_Forces.labelFemale>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Forces.labelFemalePlural>soldates orbitales</OrbitalSettler_Forces.labelFemalePlural>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Fusion.label>soldat orbital</OrbitalSettler_Fusion.label>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Fusion.labelPlural>soldats orbitaux</OrbitalSettler_Fusion.labelPlural>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Fusion.labelMale>soldat orbital</OrbitalSettler_Fusion.labelMale>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Fusion.labelMalePlural>soldats orbitaux</OrbitalSettler_Fusion.labelMalePlural>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Fusion.labelFemale>soldate orbitale</OrbitalSettler_Fusion.labelFemale>
+
+  <!-- EN: orbital force -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler_Fusion.labelFemalePlural>soldates orbitales</OrbitalSettler_Fusion.labelFemalePlural>
+
+  <!-- EN: orbital heavy gunner -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <OrbitalSettler_Heavygunner.label>artilleur lourd orbital</OrbitalSettler_Heavygunner.label>
+
+  <!-- EN: orbital heavy gunners -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <OrbitalSettler_Heavygunner.labelPlural>artilleurs lourds orbitaux</OrbitalSettler_Heavygunner.labelPlural>
+
+  <!-- EN: orbital heavy gunner -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <OrbitalSettler_Heavygunner.labelMale>artilleur lourd orbital</OrbitalSettler_Heavygunner.labelMale>
+
+  <!-- EN: orbital heavy gunner -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <OrbitalSettler_Heavygunner.labelMalePlural>artilleurs lourds orbitaux</OrbitalSettler_Heavygunner.labelMalePlural>
+
+  <!-- EN: orbital heavy gunner -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <OrbitalSettler_Heavygunner.labelFemale>artilleuse lourde orbitale</OrbitalSettler_Heavygunner.labelFemale>
+
+  <!-- EN: orbital heavy gunner -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <OrbitalSettler_Heavygunner.labelFemalePlural>artilleuses lourdes orbitales</OrbitalSettler_Heavygunner.labelFemalePlural>
+
+  <!-- EN: orbital battleriod -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <OrbitalSettler_Battleroid.label>battleroïde orbital</OrbitalSettler_Battleroid.label>
+
+  <!-- EN: orbital battleriods -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <OrbitalSettler_Battleroid.labelPlural>battleroïdes orbitaux</OrbitalSettler_Battleroid.labelPlural>
+
+  <!-- EN: orbital battleriod -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <OrbitalSettler_Battleroid.labelMale>battleroïde orbital</OrbitalSettler_Battleroid.labelMale>
+
+  <!-- EN: orbital battleriod -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <OrbitalSettler_Battleroid.labelMalePlural>battleroïdes orbitaux</OrbitalSettler_Battleroid.labelMalePlural>
+
+  <!-- EN: orbital battleriod -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <OrbitalSettler_Battleroid.labelFemale>battleroïde orbitale</OrbitalSettler_Battleroid.labelFemale>
+
+  <!-- EN: orbital battleriod -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <OrbitalSettler_Battleroid.labelFemalePlural>battleroïdes orbitales</OrbitalSettler_Battleroid.labelFemalePlural>
+
+</LanguageData>

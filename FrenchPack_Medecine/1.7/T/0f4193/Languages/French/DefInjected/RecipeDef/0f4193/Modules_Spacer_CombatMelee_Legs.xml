@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install power kick module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPowerKickCombatModule_InstallHuman.label>installer un module coup de pied énergétique</BM_SpacerPowerKickCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a power kick module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerKickCombatModule_InstallHuman.description>Installer un module coup de pied énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerKickCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing power kick module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerKickCombatModule_InstallHuman.jobString>Installe un module coup de pied énergétique.</BM_SpacerPowerKickCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove power kick module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPowerKickCombatModule_RemoveFromReplacement.label>retirer un module coup de pied énergétique</BM_SpacerPowerKickCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove power kick module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerKickCombatModule_RemoveFromReplacement.description>Retirer un module coup de pied énergétique.</BM_SpacerPowerKickCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing power kick module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerKickCombatModule_RemoveFromReplacement.jobString>Retire un module coup de pied énergétique.</BM_SpacerPowerKickCombatModule_RemoveFromReplacement.jobString>
+
+</LanguageData>

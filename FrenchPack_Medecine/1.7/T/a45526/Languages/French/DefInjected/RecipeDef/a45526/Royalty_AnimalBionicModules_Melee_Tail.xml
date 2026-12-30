@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install plasmaslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallAnimal.label>installer un module queue tranchante plasmique</BM_SpacerPlasmaslashTailCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallAnimal.description>Installer un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallAnimal.jobString>Installe un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install plasmaslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallHuman.label>installer un module queue tranchante plasmique</BM_SpacerPlasmaslashTailCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a plasmaslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallHuman.description>Installer un module queue tranchante plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaslashTailCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallHuman.jobString>Installe un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallAnimal_Implant.label>installer un module queue tranchante plasmique</BM_SpacerPlasmaslashTailCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a plasmaslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallAnimal_Implant.description>Installer un module queue tranchante plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaslashTailCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallAnimal_Implant.jobString>Installe un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallHuman_Implant.label>installer un module queue tranchante plasmique</BM_SpacerPlasmaslashTailCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a plasmaslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallHuman_Implant.description>Installer un module queue tranchante plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaslashTailCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaslashTailCombatModule_InstallHuman_Implant.jobString>Installe un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove plasmaslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPlasmaslashTailCombatModule_RemoveFromReplacement.label>retirer un module queue tranchante plasmique</BM_SpacerPlasmaslashTailCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaslashTailCombatModule_RemoveFromReplacement.description>Retirer un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaslashTailCombatModule_RemoveFromReplacement.jobString>Retire un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove plasmaslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPlasmaslashTailCombatModule_RemoveFromNatural.label>retirer un module queue tranchante plasmique</BM_SpacerPlasmaslashTailCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaslashTailCombatModule_RemoveFromNatural.description>Retirer un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaslashTailCombatModule_RemoveFromNatural.jobString>Retire un module queue tranchante plasmique.</BM_SpacerPlasmaslashTailCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: assemble plasmaslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <Assemble_BM_SpacerPlasmaClawCombatModule.label>assembler un module queue tranchante plasmique</Assemble_BM_SpacerPlasmaClawCombatModule.label>
+
+  <!-- EN: Assemble a plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerPlasmaClawCombatModule.description>Assembler un module queue tranchante plasmique.</Assemble_BM_SpacerPlasmaClawCombatModule.description>
+
+  <!-- EN: Making plasmaslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerPlasmaClawCombatModule.jobString>Fabrique un module queue tranchante plasmique.</Assemble_BM_SpacerPlasmaClawCombatModule.jobString>
+
+  <!-- EN: install monoslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerMonoslashTailCombatModule_InstallAnimal.label>installer un module queue tranchante monomoléculaire</BM_SpacerMonoslashTailCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a monoslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoslashTailCombatModule_InstallAnimal.description>Installer un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing monoslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoslashTailCombatModule_InstallAnimal.jobString>Installe un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install monoslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerMonoslashTailCombatModule_InstallHuman.label>installer un module queue tranchante monomoléculaire</BM_SpacerMonoslashTailCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a monoslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoslashTailCombatModule_InstallHuman.description>Installer un module queue tranchante monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoslashTailCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing monoslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoslashTailCombatModule_InstallHuman.jobString>Installe un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install monoslash tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerMonoslashTailCombatModule_InstallAnimal_Implant.label>installer un module queue tranchante monomoléculaire</BM_SpacerMonoslashTailCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a monoslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoslashTailCombatModule_InstallAnimal_Implant.description>Installer un module queue tranchante monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoslashTailCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing monoslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoslashTailCombatModule_InstallAnimal_Implant.jobString>Installe un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install monoslash tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerMonoslashTailCombatModule_InstallHuman_Implant.label>installer un module queue tranchante monomoléculaire</BM_SpacerMonoslashTailCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a monoslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoslashTailCombatModule_InstallHuman_Implant.description>Installer un module queue tranchante monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoslashTailCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing monoslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoslashTailCombatModule_InstallHuman_Implant.jobString>Installe un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove monoslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerMonoslashTailCombatModule_RemoveFromReplacement.label>retirer un module queue tranchante monomoléculaire</BM_SpacerMonoslashTailCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove monoslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoslashTailCombatModule_RemoveFromReplacement.description>Retirer un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing monoslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoslashTailCombatModule_RemoveFromReplacement.jobString>Retire un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove monoslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerMonoslashTailCombatModule_RemoveFromNatural.label>retirer un module queue tranchante monomoléculaire</BM_SpacerMonoslashTailCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove monoslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoslashTailCombatModule_RemoveFromNatural.description>Retirer un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing monoslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoslashTailCombatModule_RemoveFromNatural.jobString>Retire un module queue tranchante monomoléculaire.</BM_SpacerMonoslashTailCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: assemble monoslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <Assemble_BM_SpacerMonoClawCombatModule.label>assembler un module queue tranchante monomoléculaire</Assemble_BM_SpacerMonoClawCombatModule.label>
+
+  <!-- EN: Assemble a monoslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerMonoClawCombatModule.description>Assembler un module queue tranchante monomoléculaire.</Assemble_BM_SpacerMonoClawCombatModule.description>
+
+  <!-- EN: Making monoslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerMonoClawCombatModule.jobString>Fabrique un module queue tranchante monomoléculaire.</Assemble_BM_SpacerMonoClawCombatModule.jobString>
+
+  <!-- EN: install zeustrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallAnimal.label>installer un module queue percutante de Zeus</BM_SpacerZeustrikeTailCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a zeustrike tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallAnimal.description>Installer un module queue percutante de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeustrikeTailCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallAnimal.jobString>Installe un module queue percutante de Zeus.</BM_SpacerZeustrikeTailCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install zeustrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallHuman.label>installer un module queue percutante de Zeus</BM_SpacerZeustrikeTailCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a zeustrike tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallHuman.description>Installer un module queue percutante de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeustrikeTailCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallHuman.jobString>Installe un module queue percutante de Zeus.</BM_SpacerZeustrikeTailCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallAnimal_Implant.label>installer un module queue percutante de Zeus</BM_SpacerZeustrikeTailCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a zeustrike tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallAnimal_Implant.description>Installer un module queue percutante de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeustrikeTailCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallAnimal_Implant.jobString>Installe un module queue percutante de Zeus.</BM_SpacerZeustrikeTailCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallHuman_Implant.label>installer un module queue percutante de Zeus</BM_SpacerZeustrikeTailCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a zeustrike tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallHuman_Implant.description>Installer un module queue percutante de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeustrikeTailCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeustrikeTailCombatModule_InstallHuman_Implant.jobString>Installe un module queue percutante de Zeus.</BM_SpacerZeustrikeTailCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove zeustrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerZeustrikeTailCombatModule_RemoveFromReplacement.label>retirer un module queue percutante de Zeus</BM_SpacerZeustrikeTailCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeustrikeTailCombatModule_RemoveFromReplacement.description>Retirer un module queue percutante de Zeus.</BM_SpacerZeustrikeTailCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeustrikeTailCombatModule_RemoveFromReplacement.jobString>Retire un module queue percutante de Zeus.</BM_SpacerZeustrikeTailCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove zeustrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerZeustrikeTailCombatModule_RemoveFromNatural.label>retirer un module queue percutante de Zeus</BM_SpacerZeustrikeTailCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeustrikeTailCombatModule_RemoveFromNatural.description>Retirer un module queue percutante de Zeus.</BM_SpacerZeustrikeTailCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeustrikeTailCombatModule_RemoveFromNatural.jobString>Retire un module queue percutante de Zeus.</BM_SpacerZeustrikeTailCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: assemble zeustrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <Assemble_BM_SpacerZeuClawCombatModule.label>assembler un module queue percutante de Zeus</Assemble_BM_SpacerZeuClawCombatModule.label>
+
+  <!-- EN: Assemble a zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerZeuClawCombatModule.description>Assembler un module queue percutante de Zeus.</Assemble_BM_SpacerZeuClawCombatModule.description>
+
+  <!-- EN: Making zeustrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerZeuClawCombatModule.jobString>Fabrique un module queue percutante de Zeus.</Assemble_BM_SpacerZeuClawCombatModule.jobString>
+
+</LanguageData>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cut -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_RangedCut.label>taillade</LFM_RangedCut.label>
+
+  <!-- EN: {0} has been shot to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <LFM_RangedCut.deathMessage>{0} a été abattu{PAWN_gender ? : e}.</LFM_RangedCut.deathMessage>
+
+  <!-- EN: toxic bullet -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_ToxicBullet.label>balle toxique</LFM_ToxicBullet.label>
+
+  <!-- EN: {0} has been shot to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <LFM_ToxicBullet.deathMessage>{0} a été abattu{PAWN_gender ? : e}.</LFM_ToxicBullet.deathMessage>
+
+</LanguageData>

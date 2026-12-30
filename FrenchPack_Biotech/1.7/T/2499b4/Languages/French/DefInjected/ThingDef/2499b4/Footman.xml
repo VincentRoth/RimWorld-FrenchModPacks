@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Footman.tools.head.label>tête</Mech_Footman.tools.head.label>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mech_Footman.tools.front_left_leg.label>patte avant gauche</Mech_Footman.tools.front_left_leg.label>
+
+  <!-- EN: leg -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <Mech_Footman.tools.front_left_leg.labelNoLocation>patte</Mech_Footman.tools.front_left_leg.labelNoLocation>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mech_Footman.tools.front_right_leg.label>patte avant droite</Mech_Footman.tools.front_right_leg.label>
+
+  <!-- EN: leg -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <Mech_Footman.tools.front_right_leg.labelNoLocation>patte</Mech_Footman.tools.front_right_leg.labelNoLocation>
+
+  <!-- EN: footman -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Mech_Footman.label>fantassin</Mech_Footman.label>
+
+  <!-- EN: A small combat mechanoid armed with a needle launcher. While not as powerful as larger mechs it's capable of holding it's own against light targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_Footman.description>Un petit mécanoïde de combat armé d'un lance-aiguilles. Bien que moins puissant que les grands mécanoïdes, il sait tenir tête à des cibles légères.</Mech_Footman.description>
+
+</LanguageData>

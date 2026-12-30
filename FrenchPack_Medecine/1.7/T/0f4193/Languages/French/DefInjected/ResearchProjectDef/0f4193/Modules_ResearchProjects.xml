@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>subject->bionic modules</li>
+    <li>subject_story->worked on various body enhancement projects, making improvements to designs thought to have been perfected years ago</li>
+    <li>subject_story->had an odd obsession with bionic modifications and desired the ability to change one's body at a moment's notice, after years of experimentation that goal was finally achieved</li>
+    <li>subject_story->was bored of bionic prosthetics being merely metallic replicas of flesh and decided to develop experimental enhancements for them</li>
+    <li>subject_story->developed a uniquely quick and painless method of modifying bionic prosthetics after their installation</li>
+    <li>subject_story->created several models of modular bionic prosthetics for non-combat purposes</li>
+    <li>subject_story->has gotten fired from several jobs in the field of body enhancements due to numerous attempts at implementing changes and modification to produced models without proper authorization</li>
+    <li>subject_story->volunteered to test experimental models of modular bionic prosthetics and ended up contributing greatly to the project even with little to no technical knowledge on the subject at the time</li>
+    <li>subject_story->worked on several military combat-enhancements projects, developing a plug-and-play-like method of implant installation</li>
+    <li>subject_story->became the leader of a body modification project by being the only one with an intact moral compass</li>
+    <li>subject_gerund->customizing bionics</li>
+    <li>subject_gerund->enhancing bionic prosthetics</li>
+    <li>subject_gerund->constructing bionic modules</li>
+    <li>subject_gerund->assembling modular bionics</li>
+    <li>subject_gerund->achieving body modularity</li>
+   -->
+  <BM_SpacerBionicImplants.generalRules.rulesStrings>
+    <li>subject-&gt;les modules bioniques</li>
+    <li>subject_story-&gt;a travaillé sur divers projets d'amélioration corporelle et perfectionné des modèles que l'on croyait aboutis depuis des années</li>
+    <li>subject_story-&gt;avait une étrange obsession pour les modifications bioniques et rêvait de pouvoir changer de corps à tout moment, un but enfin atteint après des années d'expériences</li>
+    <li>subject_story-&gt;en avait assez que les prothèses bioniques ne soient que des répliques métalliques de la chair et a décidé de leur créer des améliorations expérimentales</li>
+    <li>subject_story-&gt;a mis au point une méthode unique, rapide et indolore, pour modifier les prothèses bioniques après leur installation</li>
+    <li>subject_story-&gt;a créé plusieurs modèles de prothèses bioniques modulaires destinées à des usages autres que le combat</li>
+    <li>subject_story-&gt;a perdu plusieurs emplois dans le domaine de l'amélioration corporelle après de nombreuses tentatives de modifier sans autorisation les modèles produits</li>
+    <li>subject_story-&gt;a accepté de tester des modèles expérimentaux de prothèses bioniques modulaires et a fini par contribuer grandement au projet, sans presque aucune connaissance technique du sujet à l'époque</li>
+    <li>subject_story-&gt;a travaillé sur plusieurs projets militaires d'amélioration au combat et mis au point une méthode d'installation des implants prêts à l'emploi</li>
+    <li>subject_story-&gt;a pris la tête d'un projet de modification corporelle, faute d'autre membre au sens moral intact</li>
+    <li>subject_gerund-&gt;en personnalisant des bioniques</li>
+    <li>subject_gerund-&gt;en améliorant des prothèses bioniques</li>
+    <li>subject_gerund-&gt;en fabriquant des modules bioniques</li>
+    <li>subject_gerund-&gt;en assemblant des bioniques modulaires</li>
+    <li>subject_gerund-&gt;en rendant le corps modulaire</li>
+  </BM_SpacerBionicImplants.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->mechanite hosting</li>
+    <li>subject_story->witnessed a criminal emit a strange aura that set nearby law enforcements ablaze</li>
+    <li>subject_story->was one of the first people to test out experimental models of [bm_mechanite_hosting_devices_attack] modules</li>
+    <li>subject_story->utilized an EMP-emitting module to wipe out a mechanoid squad with just a flimsy pistol</li>
+    <li>subject_story->possessed an unusual ability to support squadmates, which later turned out to be the work of an unusual implant</li>
+    <li>subject_story->controlled a personal swarm of mechanites</li>
+    <li>subject_story->cheated during a duel by activating an undetectable mechanite-powered implant</li>
+    <li>subject_story->was killed but later came back to life thanks to an experimental heart implant</li>
+    <li>bm_mechanite_hosting_devices_attack->strikebooster</li>
+    <li>bm_mechanite_hosting_devices_attack->projector</li>
+    <li>subject_gerund->fabricating mechanite-powered implants</li>
+    <li>subject_gerund->crafting mechanite-hosting modules</li>
+    <li>subject_gerund->assembling mechanite controllers</li>
+   -->
+  <!-- Conserver tels quels : [bm_mechanite_hosting_devices_attack] -->
+  <BM_MechaniteModules.generalRules.rulesStrings>
+    <li>subject-&gt;l'hébergement de mécanites</li>
+    <li>subject_story-&gt;a vu un criminel émettre une étrange aura qui a embrasé les forces de l'ordre à proximité</li>
+    <li>subject_story-&gt;a été l'une des premières personnes à tester des modèles expérimentaux de modules [bm_mechanite_hosting_devices_attack]</li>
+    <li>subject_story-&gt;a utilisé un module émetteur d'IEM pour anéantir une escouade de mécanoïdes avec un simple pistolet de pacotille</li>
+    <li>subject_story-&gt;possédait un don insolite pour soutenir ses camarades d'escouade, qui s'est révélé plus tard être l'œuvre d'un implant peu commun</li>
+    <li>subject_story-&gt;contrôlait un essaim personnel de mécanites</li>
+    <li>subject_story-&gt;a triché lors d'un duel en activant un implant à mécanites indétectable</li>
+    <li>subject_story-&gt;a perdu la vie, puis l'a retrouvée grâce à un implant cardiaque expérimental</li>
+    <li>bm_mechanite_hosting_devices_attack-&gt;boosters de frappe</li>
+    <li>bm_mechanite_hosting_devices_attack-&gt;projecteurs</li>
+    <li>subject_gerund-&gt;en fabriquant des implants à mécanites</li>
+    <li>subject_gerund-&gt;en fabriquant des modules qui hébergent des mécanites</li>
+    <li>subject_gerund-&gt;en assemblant des contrôleurs de mécanites</li>
+  </BM_MechaniteModules.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->compact chemistry</li>
+    <li>subject->chemical synthesis modules</li>
+    <li>subject_story->witnessed a [bm_chemical_devices] module in action when hiding from gunfire</li>
+    <li>subject_story->requested the assistance of several well-known chemists when developing new models of [bm_chemical_devices] modules</li>
+    <li>subject_story->took apart a combat implant and repurposed its parts to make an ultra-advanced sugar cube dispenser</li>
+    <li>subject_story->used a smoke spewer module stolen from a military base when a band's smoke machine stopped working during a concert</li>
+    <li>subject_story->installed a tox spewer module for self-defense purposes, but ended up activating it on accident on a crowded ship</li>
+    <li>subject_story->used a burst module to fry nearby hostile mechanoids attacking the colony base</li>
+    <li>subject_story->was sentenced to participate in a war as a suicide bomber, but came back unscathed several times thanks to a hidden implant</li>
+    <li>bm_chemical_devices->burst</li>
+    <li>bm_chemical_devices->spewer</li>
+    <li>subject_gerund->compacting chemical reactions</li>
+    <li>subject_gerund->assembling chemical synthesis implants</li>
+   -->
+  <!-- Conserver tels quels : [bm_chemical_devices] -->
+  <BM_ChemicalModules.generalRules.rulesStrings>
+    <li>subject-&gt;la chimie compacte</li>
+    <li>subject-&gt;les modules de synthèse chimique</li>
+    <li>subject_story-&gt;a vu un module [bm_chemical_devices] en action en s'abritant des tirs</li>
+    <li>subject_story-&gt;a demandé l'aide de plusieurs chimistes réputés pour mettre au point de nouveaux modèles de module [bm_chemical_devices]</li>
+    <li>subject_story-&gt;a démonté un implant de combat et réutilisé ses pièces pour fabriquer un distributeur de morceaux de sucre ultra-avancé</li>
+    <li>subject_story-&gt;a utilisé un module cracheur de fumée volé dans une base militaire quand la machine à fumée d'un groupe est tombée en panne en plein concert</li>
+    <li>subject_story-&gt;s'est fait installer un module cracheur de tox pour se défendre, mais a fini par l'activer par accident dans un vaisseau bondé</li>
+    <li>subject_story-&gt;a utilisé un module d'éruption pour griller les mécanoïdes hostiles qui attaquaient la base de la colonie</li>
+    <li>subject_story-&gt;a dû, par jugement, participer à une guerre comme kamikaze, mais en est revenu plusieurs fois indemne grâce à un implant dissimulé</li>
+    <li>bm_chemical_devices-&gt;d'éruption</li>
+    <li>bm_chemical_devices-&gt;cracheur</li>
+    <li>subject_gerund-&gt;en miniaturisant des réactions chimiques</li>
+    <li>subject_gerund-&gt;en assemblant des implants de synthèse chimique</li>
+  </BM_ChemicalModules.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->subpersona chips</li>
+    <li>subject->subpersona core implantation</li>
+    <li>subject->subpersona assistants</li>
+    <li>subject->subpersona brain enhancements</li>
+    <li>subject->subpersona biosynchronization</li>
+    <li>subject_story->surgically implanted a subpersona chip into a patient</li>
+    <li>subject_story->designed and produced a variety of subpersona assistant chips</li>
+    <li>subject_story->salvaged a subpersona chip from a fallen mechanoid and repurposed it into a portable assistant</li>
+    <li>subject_gerund->implanting subpersona cores</li>
+    <li>subject_gerund->assembling subpersona chips</li>
+   -->
+  <BM_SubpersonaImplants.generalRules.rulesStrings>
+    <li>subject-&gt;les puces de sous-persona</li>
+    <li>subject-&gt;l'implantation de sous-noyaux</li>
+    <li>subject-&gt;les assistants sous-persona</li>
+    <li>subject-&gt;les améliorations cérébrales à sous-persona</li>
+    <li>subject-&gt;la biosynchronisation des sous-personas</li>
+    <li>subject_story-&gt;a implanté chirurgicalement une puce de sous-persona à un patient</li>
+    <li>subject_story-&gt;a conçu et produit diverses puces d'assistance à sous-persona</li>
+    <li>subject_story-&gt;a récupéré une puce de sous-persona sur un mécanoïde abattu et en a fait un assistant portable</li>
+    <li>subject_gerund-&gt;en implantant des sous-noyaux</li>
+    <li>subject_gerund-&gt;en assemblant des puces de sous-persona</li>
+  </BM_SubpersonaImplants.generalRules.rulesStrings>
+
+</LanguageData>

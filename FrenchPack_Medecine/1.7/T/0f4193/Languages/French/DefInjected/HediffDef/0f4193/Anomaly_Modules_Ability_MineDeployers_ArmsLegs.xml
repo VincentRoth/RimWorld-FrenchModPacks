@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerDeadlifeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: deadlife trap deployer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule.label>module lance-pièges de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule.label>
+
+  <!-- EN: An installed deadlife trap deployer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule.description>Un module de capacité lance-pièges de résurrection installé.</BM_SpacerDeadlifeTrapDeployerAbilityModule.description>
+
+  <!-- EN: deadlife trap deployer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule.labelNoun>module lance-pièges de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule.labelNoun>
+
+</LanguageData>

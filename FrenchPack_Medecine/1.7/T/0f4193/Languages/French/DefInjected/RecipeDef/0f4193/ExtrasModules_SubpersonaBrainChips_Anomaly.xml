@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make voidreader subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerVoidreaderSubpersonaChip_Produce.label>fabriquer une sous-persona de liseur du néant</BM_SpacerVoidreaderSubpersonaChip_Produce.label>
+
+  <!-- EN: Make a voidreader subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVoidreaderSubpersonaChip_Produce.description>Fabriquer une sous-persona de liseur du néant.</BM_SpacerVoidreaderSubpersonaChip_Produce.description>
+
+  <!-- EN: Making voidreader subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVoidreaderSubpersonaChip_Produce.jobString>Fabrique une sous-persona de liseur du néant.</BM_SpacerVoidreaderSubpersonaChip_Produce.jobString>
+
+  <!-- EN: install voidreader subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <Install_BM_SpacerVoidreaderSubpersonaChip.label>installer une sous-persona de liseur du néant</Install_BM_SpacerVoidreaderSubpersonaChip.label>
+
+  <!-- EN: Install voidreader subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerVoidreaderSubpersonaChip.description>Installer une sous-persona de liseur du néant.</Install_BM_SpacerVoidreaderSubpersonaChip.description>
+
+  <!-- EN: Installing voidreader subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerVoidreaderSubpersonaChip.jobString>Installe une sous-persona de liseur du néant.</Install_BM_SpacerVoidreaderSubpersonaChip.jobString>
+
+  <!-- EN: remove voidreader subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <Remove_BM_SpacerVoidreaderSubpersonaChip.label>retirer une sous-persona de liseur du néant</Remove_BM_SpacerVoidreaderSubpersonaChip.label>
+
+  <!-- EN: Remove voidreader subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerVoidreaderSubpersonaChip.description>Retirer une sous-persona de liseur du néant.</Remove_BM_SpacerVoidreaderSubpersonaChip.description>
+
+  <!-- EN: Removing voidreader subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerVoidreaderSubpersonaChip.jobString>Retire une sous-persona de liseur du néant.</Remove_BM_SpacerVoidreaderSubpersonaChip.jobString>
+
+</LanguageData>

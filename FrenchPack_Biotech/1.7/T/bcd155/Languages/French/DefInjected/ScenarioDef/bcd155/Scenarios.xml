@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: When you were preparing for landing, your ship's reactor became unstable that led to destruction of whole ship. You got in shuttle and tried to fly away, but one of ship chunk hit your shuttle and you should land on this planet without any resources.\nNow you should use mechanoids and advanced apparel to survive. -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <LFM_Mechanitor.scenario.parts.GameStartDialog.text>Alors que vous vous prépariez à atterrir, le réacteur de votre vaisseau est devenu instable et l'a entièrement détruit. Vous êtes monté dans une navette et avez tenté de fuir, mais un débris du vaisseau l'a percutée et vous avez dû vous poser sur cette planète sans aucune ressource.\nVous devez maintenant compter sur vos mécanoïdes et votre équipement avancé pour survivre.</LFM_Mechanitor.scenario.parts.GameStartDialog.text>
+
+  <!-- EN: One mechanitor, two labor and one combat mechanoid. -->
+  <LFM_Mechanitor.scenario.summary>Un méchanitor, deux mécanoïdes de travail et un de combat.</LFM_Mechanitor.scenario.summary>
+
+  <!-- EN: Mechanitor crash -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <LFM_Mechanitor.label>L'écrasement du méchanitor</LFM_Mechanitor.label>
+
+  <!-- EN: When you were preparing for landing, your ship's reactor became unstable that led to destruction of whole ship. You got in shuttle and tried to fly away, but one of ship chunk hit your shuttle and you should land on this planet without any resources.\nNow you should use mechanoids and advanced apparel to survive.\n\nNote: Since your starting character will lack some skills and have no basic resources and food, this is a difficult scenario. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <LFM_Mechanitor.description>Alors que vous vous prépariez à atterrir, le réacteur de votre vaisseau est devenu instable et l'a entièrement détruit. Vous êtes monté dans une navette et avez tenté de fuir, mais un débris du vaisseau l'a percutée et vous avez dû vous poser sur cette planète sans aucune ressource.\nVous devez maintenant compter sur vos mécanoïdes et votre équipement avancé pour survivre.\n\nRemarque : comme votre personnage de départ manquera de certaines compétences et n'aura ni ressources de base ni nourriture, ce scénario est difficile.</LFM_Mechanitor.description>
+
+  <!-- EN: Mechanitor crash -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
+  <LFM_Mechanitor.scenario.name>L'écrasement du méchanitor</LFM_Mechanitor.scenario.name>
+
+  <!-- EN: When you were preparing for landing, your ship's reactor became unstable that led to destruction of whole ship. You got in shuttle and tried to fly away, but one of ship chunk hit your shuttle and you should land on this planet without any resources.\nNow you should use mechanoids and advanced apparel to survive.\n\nNote: Since your starting character will lack some skills and have no basic resources and food, this is a difficult scenario. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) | Texte absent du XML : description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection) -->
+  <LFM_Mechanitor.scenario.description>Alors que vous vous prépariez à atterrir, le réacteur de votre vaisseau est devenu instable et l'a entièrement détruit. Vous êtes monté dans une navette et avez tenté de fuir, mais un débris du vaisseau l'a percutée et vous avez dû vous poser sur cette planète sans aucune ressource.\nVous devez maintenant compter sur vos mécanoïdes et votre équipement avancé pour survivre.\n\nRemarque : comme votre personnage de départ manquera de certaines compétences et n'aura ni ressources de base ni nourriture, ce scénario est difficile.</LFM_Mechanitor.scenario.description>
+
+</LanguageData>

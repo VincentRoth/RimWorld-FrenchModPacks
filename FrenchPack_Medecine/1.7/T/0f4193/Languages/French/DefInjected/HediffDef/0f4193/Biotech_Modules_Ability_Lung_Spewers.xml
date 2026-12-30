@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxSpewerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerToxSpewerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxSpewerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerToxSpewerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerToxSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerToxSpewerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: tox spewer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerToxSpewerAbilityModule.label>module cracheur de tox</BM_SpacerToxSpewerAbilityModule.label>
+
+  <!-- EN: An installed tox spewer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerToxSpewerAbilityModule.description>Un module de capacité cracheur de tox installé.</BM_SpacerToxSpewerAbilityModule.description>
+
+  <!-- EN: tox spewer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerToxSpewerAbilityModule.labelNoun>module cracheur de tox</BM_SpacerToxSpewerAbilityModule.labelNoun>
+
+</LanguageData>

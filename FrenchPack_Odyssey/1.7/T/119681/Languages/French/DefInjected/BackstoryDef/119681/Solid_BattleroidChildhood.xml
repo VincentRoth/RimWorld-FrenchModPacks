@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ship child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidShipChild46.title>enfant de vaisseau</BattleroidShipChild46.title>
+
+  <!-- EN: ship child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidShipChild46.titleShort>enfant de vaisseau</BattleroidShipChild46.titleShort>
+
+  <!-- EN: [PAWN_nameDef]'s family were space traders. One day, [PAWN_nameDef]'s cryptosleep pod failed in transit. [PAWN_pronoun] had to spend years awake on the ship as the other slept.\n\n[PAWN_pronoun] filled [PAWN_possessive] days creating beautiful contraptions from the ship's cargo - but [PAWN_pronoun] didn't learn a lot of basic planetary living skills. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <BattleroidShipChild46.description>La famille de [PAWN_nameDef] était des commerçants de l'espace. Un jour, son caisson d'hypersommeil a dysfonctionné lors d'un transit. [PAWN_pronoun] a dû passer des années éveillé{PAWN_gender ? : e} sur le vaisseau alors que les autres dormaient.\n\n[PAWN_pronoun] passait ses journées à créer de magnifiques objets avec des pièces venant de la cargaison du navire, mais [PAWN_pronoun] n'a pas acquis beaucoup d'aptitudes élémentaires pour la vie à la surface d'une planète.</BattleroidShipChild46.description>
+
+  <!-- EN: ship child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidShipChild46.titleFemale>enfant de vaisseau</BattleroidShipChild46.titleFemale>
+
+  <!-- EN: ship child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <BattleroidShipChild46.titleShortFemale>enfant de vaisseau</BattleroidShipChild46.titleShortFemale>
+
+  <!-- EN: voyager child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidVoyagerChild94.title>enfant du voyage</BattleroidVoyagerChild94.title>
+
+  <!-- EN: voyager -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidVoyagerChild94.titleShort>voyageur</BattleroidVoyagerChild94.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was raised on an R&D starship, and spent most of [PAWN_possessive] childhood travelling through the void.\n\nApproaching a mysterious planetoid, the ship was severely damaged. [PAWN_possessive] next memory is of the ship heading out of orbit, fully repaired. [PAWN_pronoun] soon developed an unnatural gift for technological research. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <BattleroidVoyagerChild94.description>[PAWN_nameDef] a grandi sur un vaisseau de recherche et développement, et a passé la majeure partie de son enfance à voyager dans l'espace.\n\nEn s'approchant d'un mystérieux planétoïde, le vaisseau a été gravement endommagé. Son souvenir suivant est celui du vaisseau quittant l'orbite, totalement réparé. [PAWN_pronoun] a vite développé un don surnaturel pour les recherches technologiques.</BattleroidVoyagerChild94.description>
+
+  <!-- EN: voyager child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidVoyagerChild94.titleFemale>enfant du voyage</BattleroidVoyagerChild94.titleFemale>
+
+  <!-- EN: voyager -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <BattleroidVoyagerChild94.titleShortFemale>voyageuse</BattleroidVoyagerChild94.titleShortFemale>
+
+  <!-- EN: station whelp -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidStationWhelp94.title>sauvageon de station</BattleroidStationWhelp94.title>
+
+  <!-- EN: whelp -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidStationWhelp94.titleShort>sauvageon</BattleroidStationWhelp94.titleShort>
+
+  <!-- EN: [PAWN_nameDef] spent [PAWN_possessive] childhood as a penniless orphan living on a space station. [PAWN_pronoun] managed to scrape by doing filthy jobs and stealing. [PAWN_pronoun] became so violent due to poor treatment by [PAWN_possessive] “betters” that [PAWN_pronoun] was banished from the station, just to be picked up by space pirates. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <BattleroidStationWhelp94.description>[PAWN_nameDef] a passé son enfance en tant qu'{PAWN_gender ? orphelin : orpheline} sans le sou, vivant dans une station spatiale. [PAWN_pronoun] a réussi à se débrouiller en faisant le sale boulot et en volant. [PAWN_pronoun] est devenu{PAWN_gender ? : e} si violent{PAWN_gender ? : e}, à force d'être maltraité{PAWN_gender ? : e} par ses « supérieurs », que la station {PAWN_gender ? l'a banni : l'a bannie}, et des pirates de l'espace {PAWN_gender ? l'ont aussitôt récupéré : l'ont aussitôt récupérée}.</BattleroidStationWhelp94.description>
+
+  <!-- EN: station whelp -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidStationWhelp94.titleFemale>sauvageonne de station</BattleroidStationWhelp94.titleFemale>
+
+  <!-- EN: whelp -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <BattleroidStationWhelp94.titleShortFemale>sauvageonne</BattleroidStationWhelp94.titleShortFemale>
+
+  <!-- EN: corp student -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidCorpStudent95.title>étudiant d'entreprise</BattleroidCorpStudent95.title>
+
+  <!-- EN: student -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidCorpStudent95.titleShort>étudiant</BattleroidCorpStudent95.titleShort>
+
+  <!-- EN: De Dion was bred to become an executive officer for the large space trading corporation that owned [PAWN_possessive] home planet. [PAWN_possessive] family had been working for that corporation for seven generations.\n\nAt age six, [PAWN_pronoun] started to study at the corporate academy, where [PAWN_pronoun] became a loyal follower and a ruthless executive. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_possessive] [PAWN_pronoun] -->
+  <BattleroidCorpStudent95.description>De Dion a été élevé{PAWN_gender ? : e} pour devenir cadre supérieur dans la grande société de commerce spatial qui possédait sa planète natale. Sa famille travaillait pour cette entreprise depuis sept générations.\n\nÀ l'âge de six ans, [PAWN_pronoun] a commencé à étudier à l'académie de l'entreprise, où [PAWN_pronoun] est devenu{PAWN_gender ? : e} un adepte loyal et un cadre impitoyable.</BattleroidCorpStudent95.description>
+
+  <!-- EN: corp student -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidCorpStudent95.titleFemale>étudiante d'entreprise</BattleroidCorpStudent95.titleFemale>
+
+  <!-- EN: student -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <BattleroidCorpStudent95.titleShortFemale>étudiante</BattleroidCorpStudent95.titleShortFemale>
+
+  <!-- EN: amateur engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidAmateurEngineer3.title>ingénieur amateur</BattleroidAmateurEngineer3.title>
+
+  <!-- EN: engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.android) : à relire -->
+  <BattleroidAmateurEngineer3.titleShort>ingénieur</BattleroidAmateurEngineer3.titleShort>
+
+  <!-- EN: [PAWN_nameDef] grew up in a family with a military and engineering background. [PAWN_pronoun] wanted to join the army but [PAWN_possessive] father didn't like the idea, so [PAWN_possessive] interest turned to great flying machines and works of engineering. [PAWN_pronoun] secretly hoped that this would one day lead [PAWN_objective] to a life of galactic exploration. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] [PAWN_objective] -->
+  <BattleroidAmateurEngineer3.description>[PAWN_nameDef] a grandi dans une famille de militaires et d'ingénieurs. [PAWN_pronoun] voulait rejoindre l'armée mais son père n'aimait pas cette idée, alors son intérêt s'est tourné vers les grandes machines volantes et les ouvrages d'ingénierie. [PAWN_pronoun] espérait secrètement que cela {PAWN_gender ? le : la} conduirait un jour vers l'exploration galactique.</BattleroidAmateurEngineer3.description>
+
+  <!-- EN: amateur engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidAmateurEngineer3.titleFemale>ingénieure amateure</BattleroidAmateurEngineer3.titleFemale>
+
+  <!-- EN: engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.android) : à relire -->
+  <BattleroidAmateurEngineer3.titleShortFemale>ingénieure</BattleroidAmateurEngineer3.titleShortFemale>
+
+  <!-- EN: disaster survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidDisasterSurvivor65.title>survivant de désastre</BattleroidDisasterSurvivor65.title>
+
+  <!-- EN: survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidDisasterSurvivor65.titleShort>survivant</BattleroidDisasterSurvivor65.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was uprooted when marauders attacked [PAWN_possessive] family farm, destroying machinery and killing farmhands and beasts alike.\n\nAfter the death of all [PAWN_pronoun] knew, [PAWN_pronoun] was left in the ruins to fend for [PAWN_objective]self. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] [PAWN_objective] -->
+  <BattleroidDisasterSurvivor65.description>[PAWN_nameDef] a été déraciné{PAWN_gender ? : e} quand des maraudeurs ont attaqué la ferme familiale, détruisant les machines et tuant aussi bien les ouvriers agricoles que les bêtes.\n\nAprès la mort de tous ceux qu'[PAWN_pronoun] connaissait, [PAWN_pronoun] s'est retrouvé{PAWN_gender ? : e} au milieu des ruines, à se débrouiller {PAWN_gender ? seul : seule}.</BattleroidDisasterSurvivor65.description>
+
+  <!-- EN: disaster survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidDisasterSurvivor65.titleFemale>survivante de désastre</BattleroidDisasterSurvivor65.titleFemale>
+
+  <!-- EN: survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <BattleroidDisasterSurvivor65.titleShortFemale>survivante</BattleroidDisasterSurvivor65.titleShortFemale>
+
+  <!-- EN: boy soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidBoySoldier14.title>enfant soldat</BattleroidBoySoldier14.title>
+
+  <!-- EN: soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidBoySoldier14.titleShort>soldat</BattleroidBoySoldier14.titleShort>
+
+  <!-- EN: War may never change - but the cast of characters does.\n\nBorn on a violent urbworld, [PAWN_nameDef] was trained from a young age to fight the wars of others, and became rather good at it. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <BattleroidBoySoldier14.description>La guerre ne changera peut-être jamais, contrairement aux personnages qui y participent.\n\nNé{PAWN_gender ? : e} dans une œcuménopole violente, [PAWN_nameDef] a été formé{PAWN_gender ? : e} dès son plus jeune âge pour combattre dans les guerres des autres, et y est devenu{PAWN_gender ? : e} plutôt doué{PAWN_gender ? : e}.</BattleroidBoySoldier14.description>
+
+  <!-- EN: boy soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidBoySoldier14.titleFemale>enfant soldat</BattleroidBoySoldier14.titleFemale>
+
+  <!-- EN: soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <BattleroidBoySoldier14.titleShortFemale>soldate</BattleroidBoySoldier14.titleShortFemale>
+
+  <!-- EN: apocalypse child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidApocalypseChild23.title>enfant survivant</BattleroidApocalypseChild23.title>
+
+  <!-- EN: apocalypse -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidApocalypseChild23.titleShort>survivant</BattleroidApocalypseChild23.titleShort>
+
+  <!-- EN: [PAWN_nameDef] spent [PAWN_possessive] childhood on a post-apocalyptic world. [PAWN_pronoun] fought for survival from a young age, on a planet where trust did not exist.\n\n[PAWN_pronoun] told everyone that [PAWN_pronoun] had no luck. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <BattleroidApocalypseChild23.description>[PAWN_nameDef] a passé son enfance dans un monde post-apocalyptique. [PAWN_pronoun] s'est battu{PAWN_gender ? : e} pour survivre dès le plus jeune âge, sur une planète où la confiance n'existait pas.\n\n[PAWN_pronoun] racontait à tout le monde qu'[PAWN_pronoun] n'avait pas eu de chance.</BattleroidApocalypseChild23.description>
+
+  <!-- EN: apocalypse child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidApocalypseChild23.titleFemale>enfant survivante</BattleroidApocalypseChild23.titleFemale>
+
+  <!-- EN: apocalypse -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <BattleroidApocalypseChild23.titleShortFemale>survivante</BattleroidApocalypseChild23.titleShortFemale>
+
+  <!-- EN: orphan of war -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidOrphanOfWar60.title>orphelin de guerre</BattleroidOrphanOfWar60.title>
+
+  <!-- EN: orphan -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <BattleroidOrphanOfWar60.titleShort>orphelin</BattleroidOrphanOfWar60.titleShort>
+
+  <!-- EN: [PAWN_nameDef] lost [PAWN_possessive] family and home early in life. [PAWN_possessive] life became emotionally hollow, but [PAWN_possessive] painful memories drove [PAWN_objective] to survive.\n\n[PAWN_pronoun] took several jobs, but never achieved more than a basic education. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] [PAWN_pronoun] -->
+  <BattleroidOrphanOfWar60.description>[PAWN_nameDef] a perdu sa famille et sa maison très tôt dans sa vie. Sa vie est devenue émotionnellement vide, mais ses souvenirs douloureux l'ont poussé{PAWN_gender ? : e} à survivre.\n\n[PAWN_pronoun] a occupé plusieurs emplois, mais n'a jamais eu plus qu'une éducation de base.</BattleroidOrphanOfWar60.description>
+
+  <!-- EN: orphan of war -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <BattleroidOrphanOfWar60.titleFemale>orpheline de guerre</BattleroidOrphanOfWar60.titleFemale>
+
+  <!-- EN: orphan -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <BattleroidOrphanOfWar60.titleShortFemale>orpheline</BattleroidOrphanOfWar60.titleShortFemale>
+
+</LanguageData>

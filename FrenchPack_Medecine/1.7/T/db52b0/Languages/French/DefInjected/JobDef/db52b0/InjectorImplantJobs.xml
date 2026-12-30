@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Loading injector implant. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <InjectorImplant_Restock.reportString>recharge l'implant injecteur.</InjectorImplant_Restock.reportString>
+
+  <!-- EN: Injecting from injector implant. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <InjectorImplant_Inject.reportString>s'injecte une dose de l'implant injecteur.</InjectorImplant_Inject.reportString>
+
+</LanguageData>

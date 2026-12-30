@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install flashlight module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerFlashlightUtilityModule_InstallHuman.label>installer un module lampe torche</BM_SpacerFlashlightUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a flashlight module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFlashlightUtilityModule_InstallHuman.description>Installer un module lampe torche dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFlashlightUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing flashlight module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFlashlightUtilityModule_InstallHuman.jobString>Installe un module lampe torche.</BM_SpacerFlashlightUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install flashlight module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerFlashlightUtilityModule_InstallHuman_Implant.label>installer un module lampe torche</BM_SpacerFlashlightUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a flashlight module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFlashlightUtilityModule_InstallHuman_Implant.description>Installer un module lampe torche dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFlashlightUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing flashlight module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFlashlightUtilityModule_InstallHuman_Implant.jobString>Installe un module lampe torche.</BM_SpacerFlashlightUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove flashlight module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerFlashlightUtilityModule_RemoveFromReplacement.label>retirer un module lampe torche</BM_SpacerFlashlightUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove flashlight module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFlashlightUtilityModule_RemoveFromReplacement.description>Retirer un module lampe torche.</BM_SpacerFlashlightUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing flashlight module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFlashlightUtilityModule_RemoveFromReplacement.jobString>Retire un module lampe torche.</BM_SpacerFlashlightUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove flashlight module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerFlashlightUtilityModule_RemoveFromNatural.label>retirer un module lampe torche</BM_SpacerFlashlightUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove flashlight module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFlashlightUtilityModule_RemoveFromNatural.description>Retirer un module lampe torche.</BM_SpacerFlashlightUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing flashlight module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFlashlightUtilityModule_RemoveFromNatural.jobString>Retire un module lampe torche.</BM_SpacerFlashlightUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install tunenode module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerTunenodeUtilityModule_InstallHuman.label>installer un module syntonœud</BM_SpacerTunenodeUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a tunenode module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTunenodeUtilityModule_InstallHuman.description>Installer un module syntonœud dans l'emplacement utilitaire de la partie du corps.</BM_SpacerTunenodeUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing tunenode module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTunenodeUtilityModule_InstallHuman.jobString>Installe un module syntonœud.</BM_SpacerTunenodeUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install tunenode module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerTunenodeUtilityModule_InstallHuman_Implant.label>installer un module syntonœud</BM_SpacerTunenodeUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a tunenode module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTunenodeUtilityModule_InstallHuman_Implant.description>Installer un module syntonœud dans l'emplacement utilitaire de la partie du corps.</BM_SpacerTunenodeUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing tunenode module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTunenodeUtilityModule_InstallHuman_Implant.jobString>Installe un module syntonœud.</BM_SpacerTunenodeUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove tunenode module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerTunenodeUtilityModule_RemoveFromReplacement.label>retirer un module syntonœud</BM_SpacerTunenodeUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove tunenode module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTunenodeUtilityModule_RemoveFromReplacement.description>Retirer un module syntonœud.</BM_SpacerTunenodeUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing tunenode module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTunenodeUtilityModule_RemoveFromReplacement.jobString>Retire un module syntonœud.</BM_SpacerTunenodeUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove tunenode module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerTunenodeUtilityModule_RemoveFromNatural.label>retirer un module syntonœud</BM_SpacerTunenodeUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove tunenode module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTunenodeUtilityModule_RemoveFromNatural.description>Retirer un module syntonœud.</BM_SpacerTunenodeUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing tunenode module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTunenodeUtilityModule_RemoveFromNatural.jobString>Retire un module syntonœud.</BM_SpacerTunenodeUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install echolocation module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerEcholocationUtilityModule_InstallHuman.label>installer un module d'écholocation</BM_SpacerEcholocationUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install an echolocation module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEcholocationUtilityModule_InstallHuman.description>Installer un module d'écholocation dans l'emplacement utilitaire de la partie du corps.</BM_SpacerEcholocationUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing echolocation module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEcholocationUtilityModule_InstallHuman.jobString>Installe un module d'écholocation.</BM_SpacerEcholocationUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install echolocation module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerEcholocationUtilityModule_InstallHuman_Implant.label>installer un module d'écholocation</BM_SpacerEcholocationUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install an echolocation module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEcholocationUtilityModule_InstallHuman_Implant.description>Installer un module d'écholocation dans l'emplacement utilitaire de la partie du corps.</BM_SpacerEcholocationUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing echolocation module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEcholocationUtilityModule_InstallHuman_Implant.jobString>Installe un module d'écholocation.</BM_SpacerEcholocationUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove echolocation module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerEcholocationUtilityModule_RemoveFromReplacement.label>retirer un module d'écholocation</BM_SpacerEcholocationUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove echolocation module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEcholocationUtilityModule_RemoveFromReplacement.description>Retirer un module d'écholocation.</BM_SpacerEcholocationUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing echolocation module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEcholocationUtilityModule_RemoveFromReplacement.jobString>Retire un module d'écholocation.</BM_SpacerEcholocationUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove echolocation module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerEcholocationUtilityModule_RemoveFromNatural.label>retirer un module d'écholocation</BM_SpacerEcholocationUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove echolocation module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEcholocationUtilityModule_RemoveFromNatural.description>Retirer un module d'écholocation.</BM_SpacerEcholocationUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing echolocation module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEcholocationUtilityModule_RemoveFromNatural.jobString>Retire un module d'écholocation.</BM_SpacerEcholocationUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install flashlight module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerFlashlightUtilityModule_InstallAnimal.label>installer un module lampe torche</BM_SpacerFlashlightUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a flashlight module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFlashlightUtilityModule_InstallAnimal.description>Installer un module lampe torche dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFlashlightUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing flashlight module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFlashlightUtilityModule_InstallAnimal.jobString>Installe un module lampe torche.</BM_SpacerFlashlightUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install flashlight module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerFlashlightUtilityModule_InstallAnimal_Implant.label>installer un module lampe torche</BM_SpacerFlashlightUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a flashlight module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFlashlightUtilityModule_InstallAnimal_Implant.description>Installer un module lampe torche dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFlashlightUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing flashlight module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFlashlightUtilityModule_InstallAnimal_Implant.jobString>Installe un module lampe torche.</BM_SpacerFlashlightUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install tunenode module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerTunenodeUtilityModule_InstallAnimal.label>installer un module syntonœud</BM_SpacerTunenodeUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a tunenode module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTunenodeUtilityModule_InstallAnimal.description>Installer un module syntonœud dans l'emplacement utilitaire de la partie du corps.</BM_SpacerTunenodeUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing tunenode module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTunenodeUtilityModule_InstallAnimal.jobString>Installe un module syntonœud.</BM_SpacerTunenodeUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install tunenode module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerTunenodeUtilityModule_InstallAnimal_Implant.label>installer un module syntonœud</BM_SpacerTunenodeUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a tunenode module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTunenodeUtilityModule_InstallAnimal_Implant.description>Installer un module syntonœud dans l'emplacement utilitaire de la partie du corps.</BM_SpacerTunenodeUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing tunenode module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTunenodeUtilityModule_InstallAnimal_Implant.jobString>Installe un module syntonœud.</BM_SpacerTunenodeUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install echolocation module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerEcholocationUtilityModule_InstallAnimal.label>installer un module d'écholocation</BM_SpacerEcholocationUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an echolocation module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEcholocationUtilityModule_InstallAnimal.description>Installer un module d'écholocation dans l'emplacement utilitaire de la partie du corps.</BM_SpacerEcholocationUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing echolocation module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEcholocationUtilityModule_InstallAnimal.jobString>Installe un module d'écholocation.</BM_SpacerEcholocationUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install echolocation module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerEcholocationUtilityModule_InstallAnimal_Implant.label>installer un module d'écholocation</BM_SpacerEcholocationUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install an echolocation module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEcholocationUtilityModule_InstallAnimal_Implant.description>Installer un module d'écholocation dans l'emplacement utilitaire de la partie du corps.</BM_SpacerEcholocationUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing echolocation module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEcholocationUtilityModule_InstallAnimal_Implant.jobString>Installe un module d'écholocation.</BM_SpacerEcholocationUtilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

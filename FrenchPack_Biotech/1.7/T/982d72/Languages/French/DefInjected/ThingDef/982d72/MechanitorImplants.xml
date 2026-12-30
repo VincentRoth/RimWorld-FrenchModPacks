@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Implant system interlink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <IM_SystemInterlink.comps.CompUsableImplant.useLabel>Implanter une interconnexion système</IM_SystemInterlink.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <IM_SystemInterlink.label>interconnexion système</IM_SystemInterlink.label>
+
+  <!-- EN: A mechlink upgrade which allows the mechanitor to interface with a mechanoid to boost its performance and reduce incoming damage. The user psychically links with their target, using their own brain as a backup for critical subsystems.\n\nThis implant can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to boost its range, reduce cooldown and increase the number of ability charges. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_SystemInterlink.description>Une amélioration de mécalien qui permet au méchanitor de s'interfacer avec un mécanoïde pour augmenter ses performances et réduire les dégâts qu'il subit. L'utilisateur se lie psychiquement à sa cible et se sert de son propre cerveau comme secours pour les sous-systèmes critiques.\n\nCet implant peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter sa portée, réduire son temps de recharge et accroître le nombre de charges de la capacité.</IM_SystemInterlink.description>
+
+</LanguageData>

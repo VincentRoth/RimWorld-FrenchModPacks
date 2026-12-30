@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHemomakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHemomakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHemomakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerHemomakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: hemomaker module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerHemomakerUtilityModule.label>module producteur d'hémogène</BM_SpacerHemomakerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a stomach or any compatible artificial stomach replacement. This implant model refines excess nutrients and typically indigestible biological material, repurposing it to produce extra blood using the host's cells. Once a sufficient amount has been produced, it can be packed into hemogen packs and ejected from the implant. The amount of hemogen produced depends on the amount of food consumed by its host. Sanguophages and other genetically modified humans that are incapable of naturally producing their own hemogen cannot make use of this implant. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerHemomakerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans l'estomac ou dans tout estomac artificiel compatible. Ce modèle d'implant transforme les nutriments en excès et des matières biologiques normalement indigestes pour produire du sang supplémentaire à partir des cellules du porteur. Une fois la quantité suffisante atteinte, l'hémogène peut être conditionné en packs et éjecté de l'implant. La quantité d'hémogène produite dépend de la quantité de nourriture consommée par le porteur. Les sanguophages et les autres humains génétiquement modifiés incapables de produire naturellement leur propre hémogène ne peuvent pas utiliser cet implant.</BM_SpacerHemomakerUtilityModule.description>
+
+</LanguageData>

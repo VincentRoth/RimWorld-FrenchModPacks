@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Tychfor print studied: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <TychforCasteChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Empreinte tychfor étudiée : {RESEARCH} déverrouillé</TychforCasteChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: By studying the tychfor casteprint, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {RESEARCH} -->
+  <TychforCasteChip.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant l'empreinte de caste tychfor, {PAWN_labelShort} a acquis les connaissances nécessaires pour le projet de recherche : {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser les postes de recherche pour commencer à étudier comment utiliser réellement la technologie.</TychforCasteChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <TychforCasteChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</TychforCasteChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: Analyze the caste print. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <TychforCasteChip.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser l'empreinte de caste.</TychforCasteChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze caste print -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <TychforCasteChip.comps.CompAnalyzableUnlockResearch.jobString>analyser l'empreinte de caste</TychforCasteChip.comps.CompAnalyzableUnlockResearch.jobString>
+
+  <!-- EN: Choose who should analyze this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TychforCasteChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisissez qui doit l'analyser.</TychforCasteChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TychforCasteChip.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</TychforCasteChip.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: tychfor castechip -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <TychforCasteChip.label>puce de caste tychfor</TychforCasteChip.label>
+
+  <!-- EN: An energy-focusing mechanoid memory data template of the lesser caste used by the Tychfor. It is necessary to produce certain types of mechanoids and equipment. \n\nA mechanitor can study this chip to help unlock higher tiers of mechtech research. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TychforCasteChip.description>Un modèle de données mémorielles mécanoïde focalisant l'énergie, propre à la caste inférieure des Tychfor. Il est nécessaire pour produire certains types de mécanoïdes et d'équipements.\n\nUn méchanitor peut étudier cette puce pour aider à débloquer des niveaux supérieurs de recherche mechtech.</TychforCasteChip.description>
+
+  <!-- EN: Tychfor print studied: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <TychforMechPrint.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Empreinte tychfor étudiée : {RESEARCH} déverrouillé</TychforMechPrint.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: By studying the tychfor print, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {RESEARCH} -->
+  <TychforMechPrint.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant l'empreinte tychfor, {PAWN_labelShort} a acquis les connaissances nécessaires pour le projet de recherche : {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser les postes de recherche pour commencer à étudier comment utiliser réellement la technologie.</TychforMechPrint.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <TychforMechPrint.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</TychforMechPrint.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: Analyze the tychfor print. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <TychforMechPrint.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser l'empreinte tychfor.</TychforMechPrint.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze tychfor print -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <TychforMechPrint.comps.CompAnalyzableUnlockResearch.jobString>analyser l'empreinte tychfor</TychforMechPrint.comps.CompAnalyzableUnlockResearch.jobString>
+
+  <!-- EN: Choose who should analyze this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TychforMechPrint.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisissez qui doit l'analyser.</TychforMechPrint.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <TychforMechPrint.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</TychforMechPrint.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: tychfor datachip -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <TychforMechPrint.label>puce de données tychfor</TychforMechPrint.label>
+
+  <!-- EN: An energy-focusing mechanoid memory data template used by the Tychfor. It is necessary to produce certain types of mechanoids and equipment. \n\nA mechanitor can study this chip to help unlock higher tiers of mechtech research. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TychforMechPrint.description>Un modèle de données mémorielles mécanoïde focalisant l'énergie, utilisé par les Tychfor. Il est nécessaire pour produire certains types de mécanoïdes et d'équipements.\n\nUn méchanitor peut étudier cette puce pour aider à débloquer des niveaux supérieurs de recherche mechtech.</TychforMechPrint.description>
+
+</LanguageData>

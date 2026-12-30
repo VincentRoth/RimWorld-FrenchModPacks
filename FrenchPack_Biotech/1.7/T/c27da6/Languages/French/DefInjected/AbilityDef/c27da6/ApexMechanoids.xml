@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: repair -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <MR_TinkerRepair.label>réparer</MR_TinkerRepair.label>
+
+  <!-- EN: Repair a selected mechanoid or a pawn with a mechanoid shell. Damage is repaired and wounds are closed, but missing limbs and scars remain. Each repair consumes 25 steel. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_TinkerRepair.description>Répare un mécanoïde choisi ou un personnage doté d'une carapace mécanoïde. Les dégâts sont réparés et les plaies refermées, mais les membres manquants et les cicatrices demeurent. Chaque réparation consomme 25 unités d'acier.</MR_TinkerRepair.description>
+
+  <!-- EN: repair -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_TinkerRepair.modExtensions.0.label>réparer</MR_TinkerRepair.modExtensions.0.label>
+
+  <!-- EN: repair a mechanoid or a mech-shelled pawn, for steel -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_TinkerRepair.modExtensions.1.summary>répare un mécanoïde ou un personnage à carapace mécanoïde, contre de l'acier</MR_TinkerRepair.modExtensions.1.summary>
+
+  <!-- EN: sun pulse -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <MR_GazerSunPulse.label>impulsion solaire</MR_GazerSunPulse.label>
+
+  <!-- EN: Charge for 5 seconds, then send out five waves of heat around the user. Each wave stuns everyone nearby and brings them closer to heatstroke, the user included. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_GazerSunPulse.description>Se charge pendant 5 secondes, puis émet cinq vagues de chaleur autour de l'utilisateur. Chaque vague étourdit tous ceux qui se trouvent à proximité et les rapproche du coup de chaleur, utilisateur compris.</MR_GazerSunPulse.description>
+
+  <!-- EN: sun pulse -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_GazerSunPulse.modExtensions.0.label>impulsion solaire</MR_GazerSunPulse.modExtensions.0.label>
+
+  <!-- EN: waves of heat that stun everyone nearby, the user included -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_GazerSunPulse.modExtensions.1.summary>vagues de chaleur qui étourdissent tout le monde alentour, utilisateur compris</MR_GazerSunPulse.modExtensions.1.summary>
+
+  <!-- EN: siren call -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <MR_SirenCall.label>appel de la sirène</MR_SirenCall.label>
+
+  <!-- EN: Turn every enemy within 6 tiles to the user's side for a short time. Bosses and the psychically deaf are immune. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_SirenCall.description>Rallie à l'utilisateur tous les ennemis à 6 cases à la ronde pendant un court instant. Les boss et les personnes psychiquement hermétiques sont immunisés.</MR_SirenCall.description>
+
+  <!-- EN: siren call -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_SirenCall.modExtensions.0.label>appel de la sirène</MR_SirenCall.modExtensions.0.label>
+
+  <!-- EN: turn nearby enemies to the user's side for a while -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_SirenCall.modExtensions.2.summary>rallie un moment les ennemis proches à l'utilisateur</MR_SirenCall.modExtensions.2.summary>
+
+  <!-- EN: duel -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <MR_DominusDuel.label>duel</MR_DominusDuel.label>
+
+  <!-- EN: Challenge one enemy to a duel for an hour. The two deal 50% more damage to each other and take only 10% damage from everyone else. Whoever downs or kills the other hits 25% harder for 2 hours. If both are still standing when time runs out, both are left exhausted. Bosses can't be challenged. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_DominusDuel.description>Défie un ennemi en duel pendant une heure. Les deux adversaires s'infligent 50 % de dégâts en plus et ne subissent que 10 % des dégâts de tous les autres. Celui qui met l'autre à terre ou le tue frappe 25 % plus fort pendant 2 heures. Si les deux sont encore debout à la fin du temps imparti, tous deux sont épuisés. Les boss ne peuvent pas être défiés.</MR_DominusDuel.description>
+
+  <!-- EN: duel -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_DominusDuel.modExtensions.0.label>duel</MR_DominusDuel.modExtensions.0.label>
+
+  <!-- EN: challenge an enemy to a duel, both barely hurt by anyone else -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_DominusDuel.modExtensions.2.summary>défie un ennemi en duel, les autres ne blessant presque plus aucun des deux</MR_DominusDuel.modExtensions.2.summary>
+
+  <!-- EN: skip -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_CelerusSkip.label>téléportation</MR_CelerusSkip.label>
+
+  <!-- EN: Skip to a spot up to 12 tiles away in an instant, no line of sight needed. Enemies at the spot left behind are stunned for 3 seconds and wrapped in smoke. For a moment after landing, nothing can hurt the user. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_CelerusSkip.description>Se téléporte instantanément jusqu'à 12 cases de distance, sans ligne de vue. Les ennemis au point de départ sont étourdis pendant 3 secondes et enveloppés de fumée. Pendant un instant après l'arrivée, rien ne peut blesser l'utilisateur.</MR_CelerusSkip.description>
+
+  <!-- EN: skip -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_CelerusSkip.modExtensions.0.label>téléportation</MR_CelerusSkip.modExtensions.0.label>
+
+  <!-- EN: teleport a short way, stunning enemies left behind -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_CelerusSkip.modExtensions.2.summary>se téléporte à courte distance en étourdissant les ennemis laissés derrière</MR_CelerusSkip.modExtensions.2.summary>
+
+  <!-- EN: toxin spew -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <MR_HazeToxinSpew.label>jet de toxines</MR_HazeToxinSpew.label>
+
+  <!-- EN: Spew acid in a cone. Everything in it takes corrosive damage, and living things build up toxins. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_HazeToxinSpew.description>Crache de l'acide dans un cône. Tout ce qui s'y trouve subit des dégâts corrosifs et les êtres vivants accumulent des toxines.</MR_HazeToxinSpew.description>
+
+  <!-- EN: toxin spew -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_HazeToxinSpew.modExtensions.0.label>jet de toxines</MR_HazeToxinSpew.modExtensions.0.label>
+
+  <!-- EN: spew acid in a cone, poisoning the living -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_HazeToxinSpew.modExtensions.1.summary>crache de l'acide dans un cône et empoisonne les vivants</MR_HazeToxinSpew.modExtensions.1.summary>
+
+  <!-- EN: frost breath -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MR_FrostivusFrostBreath.label>souffle de givre</MR_FrostivusFrostBreath.label>
+
+  <!-- EN: Breathe frost in a cone. Everything in it takes frostbite damage and is covered in ice. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_FrostivusFrostBreath.description>Souffle du givre dans un cône. Tout ce qui s'y trouve subit des dégâts de gelure et est couvert de glace.</MR_FrostivusFrostBreath.description>
+
+  <!-- EN: frost breath -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_FrostivusFrostBreath.modExtensions.0.label>souffle de givre</MR_FrostivusFrostBreath.modExtensions.0.label>
+
+  <!-- EN: breathe frost in a cone, covering everything in ice -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_FrostivusFrostBreath.modExtensions.1.summary>souffle du givre dans un cône et couvre tout de glace</MR_FrostivusFrostBreath.modExtensions.1.summary>
+
+  <!-- EN: sweep -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 5) max=22 -->
+  <MR_TerminusSweep.label>balayage</MR_TerminusSweep.label>
+
+  <!-- EN: Release a psychic wave that strikes every enemy within 3 tiles with the user's own melee blow and throws them back 2 tiles, stunned for 3 seconds. Allies are never hit. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_TerminusSweep.description>Libère une onde psychique qui frappe chaque ennemi à 3 cases à la ronde avec le coup de mêlée de l'utilisateur et le projette 2 cases en arrière, étourdi pendant 3 secondes. Les alliés ne sont jamais touchés.</MR_TerminusSweep.description>
+
+  <!-- EN: sweep -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_TerminusSweep.modExtensions.0.label>balayage</MR_TerminusSweep.modExtensions.0.label>
+
+  <!-- EN: strike every enemy around and throw them back -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_TerminusSweep.modExtensions.2.summary>frappe tous les ennemis alentour et les repousse</MR_TerminusSweep.modExtensions.2.summary>
+
+  <!-- EN: bunker shield -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <MR_DynamoBunkerBubble.label>bouclier de bunker</MR_DynamoBunkerBubble.label>
+
+  <!-- EN: Raise an impassable shield that blocks projectiles from the outside.\n\nEnemies are pushed out, and the user can't do anything else while the shield is active. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_DynamoBunkerBubble.description>Dresse un bouclier infranchissable qui bloque les projectiles venus de l'extérieur.\n\nLes ennemis sont repoussés et l'utilisateur ne peut rien faire d'autre tant que le bouclier est actif.</MR_DynamoBunkerBubble.description>
+
+  <!-- EN: bunker shield -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_DynamoBunkerBubble.modExtensions.0.label>bouclier de bunker</MR_DynamoBunkerBubble.modExtensions.0.label>
+
+  <!-- EN: raise a shield that blocks shots from outside and pushes enemies out -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_DynamoBunkerBubble.modExtensions.1.summary>dresse un bouclier qui bloque les tirs extérieurs et repousse les ennemis</MR_DynamoBunkerBubble.modExtensions.1.summary>
+
+</LanguageData>

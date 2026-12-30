@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bonded animal {0} betrayed us -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <AnAl_BondedAnimalEntityBetrayed.stages.bonded_animal_betrayed_us.label>trahis par l'animal lié {0}</AnAl_BondedAnimalEntityBetrayed.stages.bonded_animal_betrayed_us.label>
+
+  <!-- EN: It's like {1_pronoun} doesn't even recognize me anymore. We should have taken better care of {1_objective}. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <!-- Conserver tels quels : {1_pronoun} {1_objective} -->
+  <AnAl_BondedAnimalEntityBetrayed.stages.bonded_animal_betrayed_us.description>C'est comme si {1_pronoun} ne me reconnaissait même plus. Nous aurions dû mieux nous en occuper.</AnAl_BondedAnimalEntityBetrayed.stages.bonded_animal_betrayed_us.description>
+
+  <!-- EN: bonded entity {0} betrayed us -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <AnAl_BondedAnimalEntityBetrayedInhumanized.stages.bonded_entity_betrayed_us.label>trahis par l'entité liée {0}</AnAl_BondedAnimalEntityBetrayedInhumanized.stages.bonded_entity_betrayed_us.label>
+
+  <!-- EN: A shame my entity betrayed us. The void is fickle, and we should do a better job of pleasing it. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AnAl_BondedAnimalEntityBetrayedInhumanized.stages.bonded_entity_betrayed_us.description>Dommage que mon entité nous ait trahis. Le néant est capricieux, et nous devrions mieux le contenter.</AnAl_BondedAnimalEntityBetrayedInhumanized.stages.bonded_entity_betrayed_us.description>
+
+  <!-- EN: bonded entity {0} betrayed us -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <AnAl_BondedAnimalEntityBetrayedVoidFascinated.stages.bonded_entity_betrayed_us.label>trahis par l'entité liée {0}</AnAl_BondedAnimalEntityBetrayedVoidFascinated.stages.bonded_entity_betrayed_us.label>
+
+  <!-- EN: My {1_label}, my poor, poor {1_label}. {1_pronoun} was just scared, but now there's nothing we can do. We could've done better! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <!-- Conserver tels quels : {1_label} {1_pronoun} -->
+  <AnAl_BondedAnimalEntityBetrayedVoidFascinated.stages.bonded_entity_betrayed_us.description>Pauvre {1_label}, pauvre, pauvre {1_label}... {1_gender ? Il : Elle} avait juste peur, mais il n'y a plus rien à faire maintenant. Nous aurions pu faire mieux !</AnAl_BondedAnimalEntityBetrayedVoidFascinated.stages.bonded_entity_betrayed_us.description>
+
+  <!-- EN: bonded entity {0} betrayed us -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <AnAl_BondedAnimalEntityBetrayedVoidFascinatedPsychopath.stages.bonded_entity_betrayed_us.label>trahis par l'entité liée {0}</AnAl_BondedAnimalEntityBetrayedVoidFascinatedPsychopath.stages.bonded_entity_betrayed_us.label>
+
+  <!-- EN: A shame my entity betrayed us. The void is fickle, and we should do a better job of pleasing it. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <AnAl_BondedAnimalEntityBetrayedVoidFascinatedPsychopath.stages.bonded_entity_betrayed_us.description>Dommage que mon entité nous ait trahis. Le néant est capricieux, et nous devrions mieux le contenter.</AnAl_BondedAnimalEntityBetrayedVoidFascinatedPsychopath.stages.bonded_entity_betrayed_us.description>
+
+</LanguageData>

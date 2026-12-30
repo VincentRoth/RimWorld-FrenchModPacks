@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: An installed surrogate animal heart. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticHeartAnimal.description>Un cœur de substitution animal installé.</SimpleProstheticHeartAnimal.description>
+  <!-- EN: a surrogate animal heart -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SimpleProstheticHeartAnimal.labelNoun>un cœur de substitution animal</SimpleProstheticHeartAnimal.labelNoun>
+  <!-- EN: surrogate animal heart -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SimpleProstheticHeartAnimal.label>cœur de substitution animal</SimpleProstheticHeartAnimal.label></LanguageData>

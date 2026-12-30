@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge sling -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <LFM_Gun_ChargeSling.label>fronde à charge</LFM_Gun_ChargeSling.label>
+
+  <!-- EN: A charged-shot weapon used by mechanoids. It shoots with burst of charged bullets but takes a lot of time before shot. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Gun_ChargeSling.description>Une arme à impulsion d'énergie utilisée par les mécanoïdes. Elle tire des rafales de projectiles chargés, mais met longtemps avant de tirer.</LFM_Gun_ChargeSling.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Gun_ChargeSling.tools.barrel.label>canon</LFM_Gun_ChargeSling.tools.barrel.label>
+
+  <!-- EN: charge sling -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <LFM_Gun_ChargeSling.verbs.Verb_Shoot.label>fronde à charge</LFM_Gun_ChargeSling.verbs.Verb_Shoot.label>
+
+  <!-- EN: discharger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <LFM_Gun_Discharger.label>déchargeur</LFM_Gun_Discharger.label>
+
+  <!-- EN: A charged-shot weapon used by mechanoids. It shoots with burst of charged bullets almost without aiming but with good accuracy and long reload. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Gun_Discharger.description>Une arme à impulsion d'énergie utilisée par les mécanoïdes. Elle tire des rafales de projectiles chargés presque sans viser, mais avec une bonne précision et un long temps de recharge.</LFM_Gun_Discharger.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Gun_Discharger.tools.barrel.label>canon</LFM_Gun_Discharger.tools.barrel.label>
+
+  <!-- EN: discharger -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <LFM_Gun_Discharger.verbs.Verb_Shoot.label>déchargeur</LFM_Gun_Discharger.verbs.Verb_Shoot.label>
+
+  <!-- EN: toxic needle repeater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <LFM_Gun_ToxicMachineSlugger.label>répétiteur à aiguilles toxiques</LFM_Gun_ToxicMachineSlugger.label>
+
+  <!-- EN: A mechanoid-built machine gun that fires toxin-infused needle-like metal slugs. It can fire long distances and will poison the target in addition to doing physical damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Gun_ToxicMachineSlugger.description>Une mitrailleuse de fabrication mécanoïde qui tire des projectiles métalliques en forme d'aiguille, imprégnés de toxine. Elle peut tirer sur de longues distances et empoisonne la cible en plus de lui infliger des dégâts physiques.</LFM_Gun_ToxicMachineSlugger.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Gun_ToxicMachineSlugger.tools.barrel.label>canon</LFM_Gun_ToxicMachineSlugger.tools.barrel.label>
+
+  <!-- EN: toxic needle repeater -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <LFM_Gun_ToxicMachineSlugger.verbs.Verb_Shoot.label>répétiteur à aiguilles toxiques</LFM_Gun_ToxicMachineSlugger.verbs.Verb_Shoot.label>
+
+  <!-- EN: needle thrower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <LFM_Gun_NeedleThrower.label>projecteur d'aiguilles</LFM_Gun_NeedleThrower.label>
+
+  <!-- EN: This mechanoid weapon is a compact version of the needle gun, that uses shorter projectiles. The needle thrower is less accurate and has less range than other versions but is lightweight enough to be wielded by light mechs. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Gun_NeedleThrower.description>Cette arme mécanoïde est une version compacte du canon à aiguilles, aux projectiles plus courts. Le projecteur d'aiguilles est moins précis et a une moins grande portée que les autres versions, mais il est assez léger pour être manié par des mécanoïdes légers.</LFM_Gun_NeedleThrower.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Gun_NeedleThrower.tools.barrel.label>canon</LFM_Gun_NeedleThrower.tools.barrel.label>
+
+  <!-- EN: needle thrower -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Gun_NeedleThrower.verbs.Verb_Shoot.label>projecteur d'aiguilles</LFM_Gun_NeedleThrower.verbs.Verb_Shoot.label>
+
+  <!-- EN: short needle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <LFM_Bullet_ShortNeedle.label>aiguille courte</LFM_Bullet_ShortNeedle.label>
+
+  <!-- EN: short toxic needle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <LFM_Bullet_ShortNeedle_Toxic.label>aiguille toxique courte</LFM_Bullet_ShortNeedle_Toxic.label>
+
+  <!-- EN: blade launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <LFM_Gun_BladeLauncher.label>lance-lames</LFM_Gun_BladeLauncher.label>
+
+  <!-- EN: Mechanoid weapon that shoots blades. It can fire only in low distances and cannot penetrate through armor but have great damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Gun_BladeLauncher.description>Une arme mécanoïde qui tire des lames. Elle ne porte qu'à courte distance et ne perce pas les armures, mais inflige de gros dégâts.</LFM_Gun_BladeLauncher.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Gun_BladeLauncher.tools.barrel.label>canon</LFM_Gun_BladeLauncher.tools.barrel.label>
+
+  <!-- EN: blade launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Gun_BladeLauncher.verbs.Verb_Shoot.label>lance-lames</LFM_Gun_BladeLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <LFM_Bullet_BladeLauncher.label>lame</LFM_Bullet_BladeLauncher.label>
+
+</LanguageData>

@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install plasmafang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPlasmaFangCombatModule_InstallHuman.label>installer un module croc plasmique</BM_SpacerPlasmaFangCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a plasmafang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaFangCombatModule_InstallHuman.description>Installer un module croc plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaFangCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing plasmafang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaFangCombatModule_InstallHuman.jobString>Installe un module croc plasmique.</BM_SpacerPlasmaFangCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install plasmafang module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerPlasmaFangCombatModule_InstallHuman_Implant.label>installer un module croc plasmique</BM_SpacerPlasmaFangCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a plasmafang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaFangCombatModule_InstallHuman_Implant.description>Installer un module croc plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaFangCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing plasmafang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaFangCombatModule_InstallHuman_Implant.jobString>Installe un module croc plasmique.</BM_SpacerPlasmaFangCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove plasmafang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPlasmaFangCombatModule_RemoveFromReplacement.label>retirer un module croc plasmique</BM_SpacerPlasmaFangCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove plasmafang module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaFangCombatModule_RemoveFromReplacement.description>Retirer un module croc plasmique.</BM_SpacerPlasmaFangCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing plasmafang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaFangCombatModule_RemoveFromReplacement.jobString>Retire un module croc plasmique.</BM_SpacerPlasmaFangCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove plasmafang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPlasmaFangCombatModule_RemoveFromNatural.label>retirer un module croc plasmique</BM_SpacerPlasmaFangCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove plasmafang module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaFangCombatModule_RemoveFromNatural.description>Retirer un module croc plasmique.</BM_SpacerPlasmaFangCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing plasmafang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaFangCombatModule_RemoveFromNatural.jobString>Retire un module croc plasmique.</BM_SpacerPlasmaFangCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: assemble plasmafang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Assemble_BM_SpacerPlasmaFangCombatModule.label>assembler un module croc plasmique</Assemble_BM_SpacerPlasmaFangCombatModule.label>
+
+  <!-- EN: Assemble a plasmafang combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerPlasmaFangCombatModule.description>Assembler un module de combat croc plasmique.</Assemble_BM_SpacerPlasmaFangCombatModule.description>
+
+  <!-- EN: Making plasmafang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerPlasmaFangCombatModule.jobString>Fabrique un module croc plasmique.</Assemble_BM_SpacerPlasmaFangCombatModule.jobString>
+
+  <!-- EN: install monofang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerMonoFangCombatModule_InstallHuman.label>installer un module croc monomoléculaire</BM_SpacerMonoFangCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a monofang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoFangCombatModule_InstallHuman.description>Installer un module croc monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoFangCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing monofang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoFangCombatModule_InstallHuman.jobString>Installe un module croc monomoléculaire.</BM_SpacerMonoFangCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install monofang module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMonoFangCombatModule_InstallHuman_Implant.label>installer un module croc monomoléculaire</BM_SpacerMonoFangCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a monofang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoFangCombatModule_InstallHuman_Implant.description>Installer un module croc monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoFangCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing monofang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoFangCombatModule_InstallHuman_Implant.jobString>Installe un module croc monomoléculaire.</BM_SpacerMonoFangCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove monofang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerMonoFangCombatModule_RemoveFromReplacement.label>retirer un module croc monomoléculaire</BM_SpacerMonoFangCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove monofang module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoFangCombatModule_RemoveFromReplacement.description>Retirer un module croc monomoléculaire.</BM_SpacerMonoFangCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing monofang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoFangCombatModule_RemoveFromReplacement.jobString>Retire un module croc monomoléculaire.</BM_SpacerMonoFangCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove monofang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerMonoFangCombatModule_RemoveFromNatural.label>retirer un module croc monomoléculaire</BM_SpacerMonoFangCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove monofang module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoFangCombatModule_RemoveFromNatural.description>Retirer un module croc monomoléculaire.</BM_SpacerMonoFangCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing monofang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoFangCombatModule_RemoveFromNatural.jobString>Retire un module croc monomoléculaire.</BM_SpacerMonoFangCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: assemble monofang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <Assemble_BM_SpacerMonoFangCombatModule.label>assembler un module croc monomoléculaire</Assemble_BM_SpacerMonoFangCombatModule.label>
+
+  <!-- EN: Assemble a monofang combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerMonoFangCombatModule.description>Assembler un module de combat croc monomoléculaire.</Assemble_BM_SpacerMonoFangCombatModule.description>
+
+  <!-- EN: Making monofang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerMonoFangCombatModule.jobString>Fabrique un module croc monomoléculaire.</Assemble_BM_SpacerMonoFangCombatModule.jobString>
+
+  <!-- EN: install zeusfang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerZeusFangCombatModule_InstallHuman.label>installer un module croc de Zeus</BM_SpacerZeusFangCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a zeusfang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeusFangCombatModule_InstallHuman.description>Installer un module croc de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeusFangCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing zeusfang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeusFangCombatModule_InstallHuman.jobString>Installe un module croc de Zeus.</BM_SpacerZeusFangCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install zeusfang module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerZeusFangCombatModule_InstallHuman_Implant.label>installer un module croc de Zeus</BM_SpacerZeusFangCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a zeusfang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeusFangCombatModule_InstallHuman_Implant.description>Installer un module croc de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeusFangCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing zeusfang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeusFangCombatModule_InstallHuman_Implant.jobString>Installe un module croc de Zeus.</BM_SpacerZeusFangCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove zeusfang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerZeusFangCombatModule_RemoveFromReplacement.label>retirer un module croc de Zeus</BM_SpacerZeusFangCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove zeusfang module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeusFangCombatModule_RemoveFromReplacement.description>Retirer un module croc de Zeus.</BM_SpacerZeusFangCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing zeusfang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeusFangCombatModule_RemoveFromReplacement.jobString>Retire un module croc de Zeus.</BM_SpacerZeusFangCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove zeusfang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerZeusFangCombatModule_RemoveFromNatural.label>retirer un module croc de Zeus</BM_SpacerZeusFangCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove zeusfang module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeusFangCombatModule_RemoveFromNatural.description>Retirer un module croc de Zeus.</BM_SpacerZeusFangCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing zeusfang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeusFangCombatModule_RemoveFromNatural.jobString>Retire un module croc de Zeus.</BM_SpacerZeusFangCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: assemble zeufang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Assemble_BM_SpacerZeusFangCombatModule.label>assembler un module croc de Zeus</Assemble_BM_SpacerZeusFangCombatModule.label>
+
+  <!-- EN: Assemble a zeufang combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerZeusFangCombatModule.description>Assembler un module de combat croc de Zeus.</Assemble_BM_SpacerZeusFangCombatModule.description>
+
+  <!-- EN: Making zeufang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerZeusFangCombatModule.jobString>Fabrique un module croc de Zeus.</Assemble_BM_SpacerZeusFangCombatModule.jobString>
+
+  <!-- EN: install plasmafang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPlasmaFangCombatModule_InstallAnimal.label>installer un module croc plasmique</BM_SpacerPlasmaFangCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a plasmafang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaFangCombatModule_InstallAnimal.description>Installer un module croc plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaFangCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing plasmafang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaFangCombatModule_InstallAnimal.jobString>Installe un module croc plasmique.</BM_SpacerPlasmaFangCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install plasmafang module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerPlasmaFangCombatModule_InstallAnimal_Implant.label>installer un module croc plasmique</BM_SpacerPlasmaFangCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a plasmafang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaFangCombatModule_InstallAnimal_Implant.description>Installer un module croc plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaFangCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing plasmafang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaFangCombatModule_InstallAnimal_Implant.jobString>Installe un module croc plasmique.</BM_SpacerPlasmaFangCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install monofang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerMonoFangCombatModule_InstallAnimal.label>installer un module croc monomoléculaire</BM_SpacerMonoFangCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a monofang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoFangCombatModule_InstallAnimal.description>Installer un module croc monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoFangCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing monofang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoFangCombatModule_InstallAnimal.jobString>Installe un module croc monomoléculaire.</BM_SpacerMonoFangCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install monofang module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMonoFangCombatModule_InstallAnimal_Implant.label>installer un module croc monomoléculaire</BM_SpacerMonoFangCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a monofang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoFangCombatModule_InstallAnimal_Implant.description>Installer un module croc monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoFangCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing monofang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoFangCombatModule_InstallAnimal_Implant.jobString>Installe un module croc monomoléculaire.</BM_SpacerMonoFangCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install zeusfang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerZeusFangCombatModule_InstallAnimal.label>installer un module croc de Zeus</BM_SpacerZeusFangCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a zeusfang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeusFangCombatModule_InstallAnimal.description>Installer un module croc de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeusFangCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing zeusfang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeusFangCombatModule_InstallAnimal.jobString>Installe un module croc de Zeus.</BM_SpacerZeusFangCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install zeusfang module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerZeusFangCombatModule_InstallAnimal_Implant.label>installer un module croc de Zeus</BM_SpacerZeusFangCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a zeusfang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeusFangCombatModule_InstallAnimal_Implant.description>Installer un module croc de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeusFangCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing zeusfang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeusFangCombatModule_InstallAnimal_Implant.jobString>Installe un module croc de Zeus.</BM_SpacerZeusFangCombatModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

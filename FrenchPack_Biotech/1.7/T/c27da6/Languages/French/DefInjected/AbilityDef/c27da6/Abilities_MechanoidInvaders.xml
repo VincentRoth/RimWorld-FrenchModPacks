@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: grapple -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <MR_ConstrictorGrapple.label>grappin</MR_ConstrictorGrapple.label>
+
+  <!-- EN: Grapple the caster to the selected tile, or move a pawn to the caster. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_ConstrictorGrapple.description>Tire l'utilisateur vers la case choisie, ou ramène un personnage vers l'utilisateur.</MR_ConstrictorGrapple.description>
+
+  <!-- EN: pull the user to a tile, or a pawn to the user -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_ConstrictorGrapple.modExtensions.0.summary>tire l'utilisateur vers une case, ou un personnage vers l'utilisateur</MR_ConstrictorGrapple.modExtensions.0.summary>
+
+  <!-- EN: holy warrior -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MR_HolyWarriorLink.label>guerrier saint</MR_HolyWarriorLink.label>
+
+  <!-- EN: Use psychic power to consume damage on behalf of the selected pawn. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_HolyWarriorLink.description>Utilise le pouvoir psychique pour encaisser les dégâts à la place du personnage choisi.</MR_HolyWarriorLink.description>
+
+  <!-- EN: take the damage meant for an ally -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_HolyWarriorLink.modExtensions.1.summary>encaisse les dégâts destinés à un allié</MR_HolyWarriorLink.modExtensions.1.summary>
+
+  <!-- EN: mimic -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 5) max=22 -->
+  <MR_InfiltratorMimic.label>mimétisme</MR_InfiltratorMimic.label>
+
+  <!-- EN: Disguise the pawn as something unsuspicious. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_InfiltratorMimic.description>Déguise le personnage en quelque chose d'anodin.</MR_InfiltratorMimic.description>
+
+  <!-- EN: disguise the user as something harmless -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_InfiltratorMimic.modExtensions.0.summary>déguise l'utilisateur en quelque chose d'inoffensif</MR_InfiltratorMimic.modExtensions.0.summary>
+
+</LanguageData>

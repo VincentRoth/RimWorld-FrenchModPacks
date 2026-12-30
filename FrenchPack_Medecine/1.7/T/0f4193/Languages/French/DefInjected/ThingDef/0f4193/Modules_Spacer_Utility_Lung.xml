@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAtmofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAtmofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAtmofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerAtmofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: atmofilter module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerAtmofilterUtilityModule.label>module d'atmofiltre</BM_SpacerAtmofilterUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a lung or any compatible artificial lung replacement. This particular model greatly reduces the intake of toxins found in heavily polluted air by utilizing a series of advanced microfilters. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerAtmofilterUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans un poumon ou dans tout poumon artificiel compatible. Ce modèle réduit grandement l'absorption des toxines présentes dans l'air très pollué grâce à une série de microfiltres avancés.</BM_SpacerAtmofilterUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHeaterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHeaterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHeaterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerHeaterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: heater module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <BM_SpacerHeaterUtilityModule.label>module chauffant</BM_SpacerHeaterUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a lung or any compatible artificial lung replacement. This particular model is able to produce heat and safely spread it throughout the body when it's in an uncomfortably or dangerously cold environment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerHeaterUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans un poumon ou dans tout poumon artificiel compatible. Ce modèle est capable de produire de la chaleur et de la répartir sans danger dans le corps lorsqu'il se trouve dans un environnement désagréablement ou dangereusement froid.</BM_SpacerHeaterUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCoolerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCoolerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCoolerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerCoolerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: cooler module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <BM_SpacerCoolerUtilityModule.label>module refroidisseur</BM_SpacerCoolerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a lung or any compatible artificial lung replacement. This particular model is able to remove excess heat from the body when it's in an uncomfortably or dangerously warm environment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerCoolerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans un poumon ou dans tout poumon artificiel compatible. Ce modèle est capable d'évacuer l'excès de chaleur du corps lorsqu'il se trouve dans un environnement désagréablement ou dangereusement chaud.</BM_SpacerCoolerUtilityModule.description>
+
+</LanguageData>

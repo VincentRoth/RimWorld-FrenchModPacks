@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: animal bionic modules -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.label>modules bioniques animaux</BM_SpacerBionicImplants_AnimalModuleInstallation.label>
+
+  <!-- EN: Enhance animal implants and bionics with various modules. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.description>Vous permet d'améliorer les implants et les bioniques des animaux avec divers modules.</BM_SpacerBionicImplants_AnimalModuleInstallation.description>
+
+  <!-- EN: 
+    <li>subject->bionic animal modules</li>
+    <li>subject->modular animal implants</li>
+    <li>subject->modular animal bionics</li>
+    <li>subject_story->utilized various implants, modules and genetic engineering in order to grant near immortality to a family pet</li>
+    <li>subject_story->fought in numerous battles alongside a cyborg warg</li>
+    <li>subject_story->produced numerous animal supersoldiers through genetic engineering and bionic implantation</li>
+    <li>subject_story->worked at a glitterworld veterinary clinic specializing in cybernetic enhancements</li>
+    <li>subject_story->installed a modified rocket launcher implant onto a thrumbo</li>
+    <li>subject_gerund->customizing animal bionics</li>
+    <li>subject_gerund->enhancing animal implants</li>
+    <li>subject_gerund->assembling modular animal bionics</li>
+   -->
+  <BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings>
+    <li>subject-&gt;les modules bioniques animaux</li>
+    <li>subject-&gt;les implants animaux modulaires</li>
+    <li>subject-&gt;les bioniques animales modulaires</li>
+    <li>subject_story-&gt;a utilisé divers implants, des modules et le génie génétique pour rendre presque immortel un animal de compagnie</li>
+    <li>subject_story-&gt;a livré de nombreuses batailles aux côtés d'un warg cyborg</li>
+    <li>subject_story-&gt;a produit de nombreux supersoldats animaux par génie génétique et implantation bionique</li>
+    <li>subject_story-&gt;a travaillé dans une clinique vétérinaire d'un monde étincelant, spécialisée dans les améliorations cybernétiques</li>
+    <li>subject_story-&gt;a installé un implant lance-roquettes modifié sur un thrumbo</li>
+    <li>subject_gerund-&gt;en personnalisant des bioniques animales</li>
+    <li>subject_gerund-&gt;en améliorant des implants animaux</li>
+    <li>subject_gerund-&gt;en assemblant des bioniques animales modulaires</li>
+  </BM_SpacerBionicImplants_AnimalModuleInstallation.generalRules.rulesStrings>
+
+</LanguageData>

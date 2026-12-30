@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Driller.jobString>Produit un mécanoïde.</Driller.jobString>
+
+  <!-- EN: gestate driller -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Driller.label>produire un foreur</Driller.label>
+
+  <!-- EN: Gestate a driller mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Driller.description>Produire un mécanoïde foreur.</Driller.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Footman.jobString>Produit un mécanoïde.</Footman.jobString>
+
+  <!-- EN: gestate footman -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Footman.label>produire un fantassin</Footman.label>
+
+  <!-- EN: Gestate a footman mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Footman.description>Produire un mécanoïde fantassin.</Footman.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Sickle.jobString>Produit un mécanoïde.</Sickle.jobString>
+
+  <!-- EN: gestate sickle -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Sickle.label>produire une faucille</Sickle.label>
+
+  <!-- EN: Gestate a sickle mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Sickle.description>Produire un mécanoïde faucille.</Sickle.description>
+
+</LanguageData>

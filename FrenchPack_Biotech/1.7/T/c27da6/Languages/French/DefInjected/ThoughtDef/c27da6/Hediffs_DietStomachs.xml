@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: tasted fuel -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_DrankFuel.stages.tasted_fuel.label>goût de carburant</MR_DrankFuel.stages.tasted_fuel.label>
+
+  <!-- EN: A disgusting taste in my mouth. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_DrankFuel.stages.tasted_fuel.description>J'ai un goût infect dans la bouche.</MR_DrankFuel.stages.tasted_fuel.description>
+
+  <!-- EN: ate a wastepack -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_AteWastepack.stages.ate_a_wastepack.label>a mangé un déchet toxique</MR_AteWastepack.stages.ate_a_wastepack.label>
+
+  <!-- EN: It tasted like chemicals and rot. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_AteWastepack.stages.ate_a_wastepack.description>Ça avait un goût de produits chimiques et de pourriture.</MR_AteWastepack.stages.ate_a_wastepack.description>
+
+  <!-- EN: low energy -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_NeedEnergy.stages.low_energy.label>énergie faible</MR_NeedEnergy.stages.low_energy.label>
+
+  <!-- EN: My energy is running low. I should charge soon. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedEnergy.stages.low_energy.description>Mon énergie s'épuise. Je devrais bientôt me recharger.</MR_NeedEnergy.stages.low_energy.description>
+
+  <!-- EN: very low energy -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_NeedEnergy.stages.very_low_energy.label>énergie très faible</MR_NeedEnergy.stages.very_low_energy.label>
+
+  <!-- EN: Almost nothing left. Everything feels slow and heavy. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedEnergy.stages.very_low_energy.description>Il ne reste presque rien. Tout semble lent et lourd.</MR_NeedEnergy.stages.very_low_energy.description>
+
+  <!-- EN: no charge -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MR_NeedEnergy.stages.no_charge.label>à court de charge</MR_NeedEnergy.stages.no_charge.label>
+
+  <!-- EN: The power cell is empty. My body is running on itself. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedEnergy.stages.no_charge.description>La cellule d'énergie est vide. Mon corps puise dans ses propres réserves.</MR_NeedEnergy.stages.no_charge.description>
+
+  <!-- EN: long without charge -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_NeedEnergy.stages.long_without_charge.label>longtemps sans charge</MR_NeedEnergy.stages.long_without_charge.label>
+
+  <!-- EN: It has been empty for too long. I can feel myself wearing down. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedEnergy.stages.long_without_charge.description>Elle est vide depuis trop longtemps. Je me sens dépérir.</MR_NeedEnergy.stages.long_without_charge.description>
+
+  <!-- EN: badly without charge -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_NeedEnergy.stages.badly_without_charge.label>en grave manque de charge</MR_NeedEnergy.stages.badly_without_charge.label>
+
+  <!-- EN: I can barely think of anything but a charge. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedEnergy.stages.badly_without_charge.description>Je n'arrive presque plus à penser à autre chose qu'à une recharge.</MR_NeedEnergy.stages.badly_without_charge.description>
+
+  <!-- EN: failing without charge -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_NeedEnergy.stages.failing_without_charge.label>défaillance sans charge</MR_NeedEnergy.stages.failing_without_charge.label>
+
+  <!-- EN: I can barely move. Something is shutting down inside me. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedEnergy.stages.failing_without_charge.description>Je peux à peine bouger. Quelque chose s'éteint en moi.</MR_NeedEnergy.stages.failing_without_charge.description>
+
+  <!-- EN: near shutdown -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_NeedEnergy.stages.near_shutdown.label>proche de l'arrêt</MR_NeedEnergy.stages.near_shutdown.label>
+
+  <!-- EN: Charge... anything... please... -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedEnergy.stages.near_shutdown.description>Une recharge... n'importe quoi... pitié...</MR_NeedEnergy.stages.near_shutdown.description>
+
+  <!-- EN: low fuel -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_NeedFuel.stages.low_fuel.label>carburant faible</MR_NeedFuel.stages.low_fuel.label>
+
+  <!-- EN: My fuel is running low. I should refuel soon. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedFuel.stages.low_fuel.description>Mon carburant s'épuise. Je devrais bientôt faire le plein.</MR_NeedFuel.stages.low_fuel.description>
+
+  <!-- EN: very low fuel -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_NeedFuel.stages.very_low_fuel.label>carburant très faible</MR_NeedFuel.stages.very_low_fuel.label>
+
+  <!-- EN: Almost nothing left. Everything feels slow and heavy. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedFuel.stages.very_low_fuel.description>Il ne reste presque rien. Tout semble lent et lourd.</MR_NeedFuel.stages.very_low_fuel.description>
+
+  <!-- EN: no fuel -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_NeedFuel.stages.no_fuel.label>à court de carburant</MR_NeedFuel.stages.no_fuel.label>
+
+  <!-- EN: The tank is empty. My body is running on itself. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedFuel.stages.no_fuel.description>Le réservoir est vide. Mon corps puise dans ses propres réserves.</MR_NeedFuel.stages.no_fuel.description>
+
+  <!-- EN: long without fuel -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_NeedFuel.stages.long_without_fuel.label>longtemps sans carburant</MR_NeedFuel.stages.long_without_fuel.label>
+
+  <!-- EN: It has been empty for too long. I can feel myself wearing down. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedFuel.stages.long_without_fuel.description>Elle est vide depuis trop longtemps. Je me sens dépérir.</MR_NeedFuel.stages.long_without_fuel.description>
+
+  <!-- EN: badly without fuel -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_NeedFuel.stages.badly_without_fuel.label>en grave manque de carburant</MR_NeedFuel.stages.badly_without_fuel.label>
+
+  <!-- EN: I can barely think of anything but fuel. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedFuel.stages.badly_without_fuel.description>Je n'arrive presque plus à penser à autre chose qu'au carburant.</MR_NeedFuel.stages.badly_without_fuel.description>
+
+  <!-- EN: failing without fuel -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_NeedFuel.stages.failing_without_fuel.label>défaillance sans carburant</MR_NeedFuel.stages.failing_without_fuel.label>
+
+  <!-- EN: I can barely move. Something is shutting down inside me. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedFuel.stages.failing_without_fuel.description>Je peux à peine bouger. Quelque chose s'éteint en moi.</MR_NeedFuel.stages.failing_without_fuel.description>
+
+  <!-- EN: near shutdown -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_NeedFuel.stages.near_shutdown.label>proche de l'arrêt</MR_NeedFuel.stages.near_shutdown.label>
+
+  <!-- EN: Fuel... anything... please... -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_NeedFuel.stages.near_shutdown.description>Du carburant... n'importe quoi... pitié...</MR_NeedFuel.stages.near_shutdown.description>
+
+</LanguageData>

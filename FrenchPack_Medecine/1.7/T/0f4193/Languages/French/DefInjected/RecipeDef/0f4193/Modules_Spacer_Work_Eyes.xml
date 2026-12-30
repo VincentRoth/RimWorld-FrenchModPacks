@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install faunamaster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerTamerWorkModule_InstallHuman.label>installer un module maître des bêtes</BM_SpacerTamerWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a faunamaster module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTamerWorkModule_InstallHuman.description>Installer un module maître des bêtes dans l'emplacement de travail de la partie du corps.</BM_SpacerTamerWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing faunamaster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTamerWorkModule_InstallHuman.jobString>Installe un module maître des bêtes.</BM_SpacerTamerWorkModule_InstallHuman.jobString>
+
+  <!-- EN: install faunamaster module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerTamerWorkModule_InstallHuman_Implant.label>installer un module maître des bêtes</BM_SpacerTamerWorkModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a faunamaster module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTamerWorkModule_InstallHuman_Implant.description>Installer un module maître des bêtes dans l'emplacement de travail de la partie du corps.</BM_SpacerTamerWorkModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing faunamaster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTamerWorkModule_InstallHuman_Implant.jobString>Installe un module maître des bêtes.</BM_SpacerTamerWorkModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove faunamaster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerTamerWorkModule_RemoveFromReplacement.label>retirer un module maître des bêtes</BM_SpacerTamerWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove faunamaster module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTamerWorkModule_RemoveFromReplacement.description>Retirer un module maître des bêtes.</BM_SpacerTamerWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing faunamaster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTamerWorkModule_RemoveFromReplacement.jobString>Retire un module maître des bêtes.</BM_SpacerTamerWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove faunamaster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerTamerWorkModule_RemoveFromNatural.label>retirer un module maître des bêtes</BM_SpacerTamerWorkModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove faunamaster module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTamerWorkModule_RemoveFromNatural.description>Retirer un module maître des bêtes.</BM_SpacerTamerWorkModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing faunamaster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTamerWorkModule_RemoveFromNatural.jobString>Retire un module maître des bêtes.</BM_SpacerTamerWorkModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install mindreader module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerMindreaderWorkModule_InstallHuman.label>installer un module liseur de pensées</BM_SpacerMindreaderWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a mindreader module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMindreaderWorkModule_InstallHuman.description>Installer un module liseur de pensées dans l'emplacement de travail de la partie du corps.</BM_SpacerMindreaderWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing mindreader module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMindreaderWorkModule_InstallHuman.jobString>Installe un module liseur de pensées.</BM_SpacerMindreaderWorkModule_InstallHuman.jobString>
+
+  <!-- EN: install mindreader module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerMindreaderWorkModule_InstallHuman_Implant.label>installer un module liseur de pensées</BM_SpacerMindreaderWorkModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a mindreader module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMindreaderWorkModule_InstallHuman_Implant.description>Installer un module liseur de pensées dans l'emplacement de travail de la partie du corps.</BM_SpacerMindreaderWorkModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing mindreader module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMindreaderWorkModule_InstallHuman_Implant.jobString>Installe un module liseur de pensées.</BM_SpacerMindreaderWorkModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove mindreader module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMindreaderWorkModule_RemoveFromReplacement.label>retirer un module liseur de pensées</BM_SpacerMindreaderWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove mindreader module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMindreaderWorkModule_RemoveFromReplacement.description>Retirer un module liseur de pensées.</BM_SpacerMindreaderWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing mindreader module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMindreaderWorkModule_RemoveFromReplacement.jobString>Retire un module liseur de pensées.</BM_SpacerMindreaderWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove mindreader module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMindreaderWorkModule_RemoveFromNatural.label>retirer un module liseur de pensées</BM_SpacerMindreaderWorkModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove mindreader module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMindreaderWorkModule_RemoveFromNatural.description>Retirer un module liseur de pensées.</BM_SpacerMindreaderWorkModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing mindreader module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMindreaderWorkModule_RemoveFromNatural.jobString>Retire un module liseur de pensées.</BM_SpacerMindreaderWorkModule_RemoveFromNatural.jobString>
+
+</LanguageData>

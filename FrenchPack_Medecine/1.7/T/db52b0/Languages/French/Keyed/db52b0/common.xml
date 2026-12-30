@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Restock injector -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <InjectorImplant.StockLabel>Recharger l'injecteur</InjectorImplant.StockLabel>
+
+  <!-- EN: Order {0} to load up to {1} units of one drug or hemogen pack into the injector implant. The implant can hold only one kind of item at a time, and it is currently empty. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <InjectorImplant.StockDescEmpty>Ordonner à {0} de charger dans l'implant injecteur jusqu'à {1} doses d'une même drogue ou packs d'hémogène. L'implant ne peut contenir qu'un seul type d'objet à la fois ; il est actuellement vide.</InjectorImplant.StockDescEmpty>
+
+  <!-- EN: Order {0} to load more of the stored item into the injector implant, up to {1} units in total.\n\nStored: {2} x{3} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <InjectorImplant.StockDescStored>Ordonner à {0} de charger davantage de l'objet en réserve dans l'implant injecteur, jusqu'à {1} doses au total.\n\nEn réserve : {2} x{3}</InjectorImplant.StockDescStored>
+
+  <!-- EN: {0} (x{1}) -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <InjectorImplant.StockOption>{0} (x{1})</InjectorImplant.StockOption>
+
+  <!-- EN: The injector implant is full. -->
+  <InjectorImplant.Full>L'implant injecteur est plein.</InjectorImplant.Full>
+
+  <!-- EN: No reachable drug or hemogen pack that the injector implant can accept. -->
+  <InjectorImplant.NoSupply>Aucune drogue ni aucun pack d'hémogène accessible que l'implant injecteur puisse accepter.</InjectorImplant.NoSupply>
+
+  <!-- EN: {0} cannot act right now. -->
+  <!-- Conserver tels quels : {0} -->
+  <InjectorImplant.CannotAct>{0} ne peut pas agir pour le moment.</InjectorImplant.CannotAct>
+
+  <!-- EN: {0} cannot manipulate items. -->
+  <!-- Conserver tels quels : {0} -->
+  <InjectorImplant.CannotManipulate>{0} ne peut pas manipuler d'objets.</InjectorImplant.CannotManipulate>
+
+  <!-- EN: {0} is not on a map. -->
+  <!-- Conserver tels quels : {0} -->
+  <InjectorImplant.NotOnMap>{0} n'est pas sur une carte.</InjectorImplant.NotOnMap>
+
+  <!-- EN: {0} cannot take {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <InjectorImplant.CannotUse>{0} ne peut pas prendre {1}.</InjectorImplant.CannotUse>
+
+  <!-- EN: Inject {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <InjectorImplant.InjectLabel>Injecter : {0}</InjectorImplant.InjectLabel>
+
+  <!-- EN: Inject one unit of {0} from the injector implant. Takes a couple of seconds while standing; works instantly while downed. Stored: {1}/{2}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <InjectorImplant.InjectDesc>Injecter une dose de l'implant injecteur : {0}. Prend quelques secondes debout ; effet instantané si le personnage est à terre. En réserve : {1}/{2}.</InjectorImplant.InjectDesc>
+
+  <!-- EN: Stored: {0} x{1}/{2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <InjectorImplant.TipStored>En réserve : {0} x{1}/{2}</InjectorImplant.TipStored>
+
+  <!-- EN: Stored: nothing (0/{0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <InjectorImplant.TipEmpty>En réserve : rien (0/{0})</InjectorImplant.TipEmpty>
+
+  <!-- EN: Loading injector implant with TargetA. -->
+  <InjectorImplant.RestockReport>Recharge l'implant injecteur avec TargetA.</InjectorImplant.RestockReport>
+
+</LanguageData>

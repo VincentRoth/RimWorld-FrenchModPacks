@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install tox trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerToxTrapDeployerAbilityModule_InstallHuman.label>installer un module lance-pièges tox</BM_SpacerToxTrapDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a tox trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxTrapDeployerAbilityModule_InstallHuman.description>Installer un module lance-pièges tox dans l'emplacement de capacité de la partie du corps.</BM_SpacerToxTrapDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing tox trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxTrapDeployerAbilityModule_InstallHuman.jobString>Installe un module lance-pièges tox.</BM_SpacerToxTrapDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove tox trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerToxTrapDeployerAbilityModule_RemoveFromReplacement.label>retirer un module lance-pièges tox</BM_SpacerToxTrapDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove tox trap deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxTrapDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module lance-pièges tox.</BM_SpacerToxTrapDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing tox trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxTrapDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module lance-pièges tox.</BM_SpacerToxTrapDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install tox trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerToxTrapDeployerAbilityModule_InstallAnimal.label>installer un module lance-pièges tox</BM_SpacerToxTrapDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a tox trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxTrapDeployerAbilityModule_InstallAnimal.description>Installer un module lance-pièges tox dans l'emplacement de capacité de la partie du corps.</BM_SpacerToxTrapDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing tox trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxTrapDeployerAbilityModule_InstallAnimal.jobString>Installe un module lance-pièges tox.</BM_SpacerToxTrapDeployerAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

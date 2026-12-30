@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: morphed -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <AnAl_MorphedIntoChimera.label>transformation</AnAl_MorphedIntoChimera.label>
+
+  <!-- EN: {0} morphed into a chimera. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <AnAl_MorphedIntoChimera.deathMessage>{0} s'est transformé{PAWN_gender ? : e} en chimère.</AnAl_MorphedIntoChimera.deathMessage>
+
+  <!-- EN: morphed -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <AnAl_MorphedIntoFleshbeast.label>transformation</AnAl_MorphedIntoFleshbeast.label>
+
+  <!-- EN: {0} morphed into a fleshbeast. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <AnAl_MorphedIntoFleshbeast.deathMessage>{0} s'est transformé{PAWN_gender ? : e} en abomination de chair.</AnAl_MorphedIntoFleshbeast.deathMessage>
+
+  <!-- EN: morphed -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <AnAl_MorphedIntoMeat.label>transformation</AnAl_MorphedIntoMeat.label>
+
+  <!-- EN: {0} turned into a pile of meat. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <AnAl_MorphedIntoMeat.deathMessage>{0} s'est transformé{PAWN_gender ? : e} en tas de viande.</AnAl_MorphedIntoMeat.deathMessage>
+
+</LanguageData>

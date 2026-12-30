@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: persona's power cell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechStomachPersona.label>cellule d'énergie de persona</MR_MechStomachPersona.label>
+
+  <!-- EN: a persona's power cell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechStomachPersona.labelNoun>une cellule d'énergie de persona</MR_MechStomachPersona.labelNoun>
+
+  <!-- EN: A power cell and battery array ripped from a persona mech and shaped into a stomach replacement. It turns a person into a machine that needs only energy to function, and a recharger to refill it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachPersona.description>Une cellule d'énergie et un ensemble de batteries arrachés à un mécanoïde à persona et façonnés en substitut d'estomac. Ils transforment une personne en une machine qui n'a besoin que d'énergie pour fonctionner, et d'un chargeur pour la reconstituer.</MR_MechStomachPersona.description>
+
+  <!-- EN: biomechanical power cell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachPersona.modExtensions.0.label>cellule d'énergie biomécanique</MR_MechStomachPersona.modExtensions.0.label>
+
+  <!-- EN: A power cell and battery array ripped from a mechanoid and shaped into a stomach replacement. It turns a person into a machine that needs only energy to function, and a recharger to refill it. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachPersona.modExtensions.0.description>Une cellule d'énergie et un ensemble de batteries arrachés à un mécanoïde et façonnés en substitut d'estomac. Ils transforment une personne en une machine qui n'a besoin que d'énergie pour fonctionner, et d'un chargeur pour la reconstituer.</MR_MechStomachPersona.modExtensions.0.description>
+
+  <!-- EN: Persona Mechanoid Pawns 2 -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachPersona.modExtensions.1.modName>Persona Mechanoid Pawns 2</MR_MechStomachPersona.modExtensions.1.modName>
+
+  <!-- EN: persona mech -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachPersona.modExtensions.1.mech>mécanoïde à persona</MR_MechStomachPersona.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachPersona.stages.uncontrolled.label>non contrôlé</MR_MechStomachPersona.stages.uncontrolled.label>
+
+</LanguageData>

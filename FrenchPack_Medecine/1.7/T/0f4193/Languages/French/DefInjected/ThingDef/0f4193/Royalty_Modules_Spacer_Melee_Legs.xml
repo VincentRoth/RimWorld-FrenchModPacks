@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeuskickCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerZeuskickCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeuskickCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerZeuskickCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: zeuskick module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BM_SpacerZeuskickCombatModule.label>module coup de pied de Zeus</BM_SpacerZeuskickCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial leg replacement. This particular model is equipped with a set of armor-like plates around the foot and knee area along with miniaturized power-thrusters that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks.\n\nIt has been enhanced using zeushammer components, resulting in combat performance and effectiveness comparable to that of a zeushammer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerZeuskickCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de jambe compatible. Ce modèle est équipé de plaques formant une armure autour du pied et du genou et de propulseurs miniaturisés, entièrement escamotables hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.\n\nIl a été amélioré avec des composants de marteau de Zeus, ce qui lui donne des performances et une efficacité au combat comparables à celles d'un marteau de Zeus.</BM_SpacerZeuskickCombatModule.description>
+
+</LanguageData>

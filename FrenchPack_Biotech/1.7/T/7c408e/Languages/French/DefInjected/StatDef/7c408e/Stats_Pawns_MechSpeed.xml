@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mech movement speed factor -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 26) max=22 -->
+  <MovementSpeedGlobalFactorMech.label>vitesse mécas (facteur)</MovementSpeedGlobalFactorMech.label>
+
+  <!-- EN: A movement speed factor applied to a mechanitor's mechs. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <MovementSpeedGlobalFactorMech.description>Un facteur de vitesse de déplacement appliqué aux mécanoïdes d'un méchanitor.</MovementSpeedGlobalFactorMech.description>
+
+</LanguageData>

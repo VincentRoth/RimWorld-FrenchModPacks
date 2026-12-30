@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <TurretDrones.label>drone tourelle</TurretDrones.label>
+
+  <!-- EN: Build a wearable packs that release turret drones. These turret drones pursue hostiles and fires at them when within range. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <TurretDrones.description>Vous permet de fabriquer un pack portable qui libère des drones tourelles. Ces drones poursuivent les ennemis et leur tirent dessus lorsqu'ils sont à portée.</TurretDrones.description>
+
+</LanguageData>

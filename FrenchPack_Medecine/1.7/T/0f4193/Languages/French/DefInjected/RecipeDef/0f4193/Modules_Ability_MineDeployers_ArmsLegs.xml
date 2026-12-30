@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install explosive trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_InstallHuman.label>installer un module lance-pièges explosifs</BM_SpacerExplosiveTrapDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an explosive trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_InstallHuman.description>Installer un module lance-pièges explosifs dans l'emplacement de capacité de la partie du corps.</BM_SpacerExplosiveTrapDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing explosive trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_InstallHuman.jobString>Installe un module lance-pièges explosifs.</BM_SpacerExplosiveTrapDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove explosive trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_RemoveFromReplacement.label>retirer un module lance-pièges explosifs</BM_SpacerExplosiveTrapDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove explosive trap deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module lance-pièges explosifs.</BM_SpacerExplosiveTrapDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing explosive trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module lance-pièges explosifs.</BM_SpacerExplosiveTrapDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install antigrain trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_InstallHuman.label>installer un module lance-pièges à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an antigrain trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_InstallHuman.description>Installer un module lance-pièges à antimatière dans l'emplacement de capacité de la partie du corps.</BM_SpacerAntigrainTrapDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing antigrain trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_InstallHuman.jobString>Installe un module lance-pièges à antimatière.</BM_SpacerAntigrainTrapDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove antigrain trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_RemoveFromReplacement.label>retirer un module lance-pièges à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove antigrain trap deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module lance-pièges à antimatière.</BM_SpacerAntigrainTrapDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing antigrain trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module lance-pièges à antimatière.</BM_SpacerAntigrainTrapDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install firefoam trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_InstallHuman.label>installer un module lance-pièges anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a firefoam trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_InstallHuman.description>Installer un module lance-pièges anti-incendie dans l'emplacement de capacité de la partie du corps.</BM_SpacerFirefoamTrapDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing firefoam trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_InstallHuman.jobString>Installe un module lance-pièges anti-incendie.</BM_SpacerFirefoamTrapDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove firefoam trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_RemoveFromReplacement.label>retirer un module lance-pièges anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove firefoam trap deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module lance-pièges anti-incendie.</BM_SpacerFirefoamTrapDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing firefoam trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module lance-pièges anti-incendie.</BM_SpacerFirefoamTrapDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install smoke trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_InstallHuman.label>installer un module lance-pièges fumigènes</BM_SpacerSmokeTrapDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a smoke trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_InstallHuman.description>Installer un module lance-pièges fumigènes dans l'emplacement de capacité de la partie du corps.</BM_SpacerSmokeTrapDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing smoke trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_InstallHuman.jobString>Installe un module lance-pièges fumigènes.</BM_SpacerSmokeTrapDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove smoke trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_RemoveFromReplacement.label>retirer un module lance-pièges fumigènes</BM_SpacerSmokeTrapDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove smoke trap deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module lance-pièges fumigènes.</BM_SpacerSmokeTrapDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing smoke trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module lance-pièges fumigènes.</BM_SpacerSmokeTrapDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install EMP trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_InstallHuman.label>installer un module lance-pièges IEM</BM_SpacerEMPTrapDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an EMP trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_InstallHuman.description>Installer un module lance-pièges IEM dans l'emplacement de capacité de la partie du corps.</BM_SpacerEMPTrapDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing EMP trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_InstallHuman.jobString>Installe un module lance-pièges IEM.</BM_SpacerEMPTrapDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove EMP trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_RemoveFromReplacement.label>retirer un module lance-pièges IEM</BM_SpacerEMPTrapDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove EMP trap deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module lance-pièges IEM.</BM_SpacerEMPTrapDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing EMP trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module lance-pièges IEM.</BM_SpacerEMPTrapDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install incendiary trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallHuman.label>installer un module lance-pièges incendiaires</BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an incendiary trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallHuman.description>Installer un module lance-pièges incendiaires dans l'emplacement de capacité de la partie du corps.</BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing incendiary trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallHuman.jobString>Installe un module lance-pièges incendiaires.</BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove incendiary trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_RemoveFromReplacement.label>retirer un module lance-pièges incendiaires</BM_SpacerIncendiaryTrapDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove incendiary trap deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module lance-pièges incendiaires.</BM_SpacerIncendiaryTrapDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing incendiary trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module lance-pièges incendiaires.</BM_SpacerIncendiaryTrapDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install explosive trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_InstallAnimal.label>installer un module lance-pièges explosifs</BM_SpacerExplosiveTrapDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a explosive trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_InstallAnimal.description>Installer un module lance-pièges explosifs dans l'emplacement de capacité de la partie du corps.</BM_SpacerExplosiveTrapDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing explosive trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_InstallAnimal.jobString>Installe un module lance-pièges explosifs.</BM_SpacerExplosiveTrapDeployerAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install antigrain trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_InstallAnimal.label>installer un module lance-pièges à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an antigrain trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_InstallAnimal.description>Installer un module lance-pièges à antimatière dans l'emplacement de capacité de la partie du corps.</BM_SpacerAntigrainTrapDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing antigrain trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_InstallAnimal.jobString>Installe un module lance-pièges à antimatière.</BM_SpacerAntigrainTrapDeployerAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install firefoam trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_InstallAnimal.label>installer un module lance-pièges anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a firefoam trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_InstallAnimal.description>Installer un module lance-pièges anti-incendie dans l'emplacement de capacité de la partie du corps.</BM_SpacerFirefoamTrapDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing firefoam trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_InstallAnimal.jobString>Installe un module lance-pièges anti-incendie.</BM_SpacerFirefoamTrapDeployerAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install smoke trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_InstallAnimal.label>installer un module lance-pièges fumigènes</BM_SpacerSmokeTrapDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a smoke trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_InstallAnimal.description>Installer un module lance-pièges fumigènes dans l'emplacement de capacité de la partie du corps.</BM_SpacerSmokeTrapDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing smoke trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_InstallAnimal.jobString>Installe un module lance-pièges fumigènes.</BM_SpacerSmokeTrapDeployerAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install EMP trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_InstallAnimal.label>installer un module lance-pièges IEM</BM_SpacerEMPTrapDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an EMP trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_InstallAnimal.description>Installer un module lance-pièges IEM dans l'emplacement de capacité de la partie du corps.</BM_SpacerEMPTrapDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing EMP trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_InstallAnimal.jobString>Installe un module lance-pièges IEM.</BM_SpacerEMPTrapDeployerAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install incendiary trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallAnimal.label>installer un module lance-pièges incendiaires</BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an incendiary trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallAnimal.description>Installer un module lance-pièges incendiaires dans l'emplacement de capacité de la partie du corps.</BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing incendiary trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallAnimal.jobString>Installe un module lance-pièges incendiaires.</BM_SpacerIncendiaryTrapDeployerAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

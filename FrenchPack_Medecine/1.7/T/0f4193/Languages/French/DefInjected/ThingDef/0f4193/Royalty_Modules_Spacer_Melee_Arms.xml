@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeusfistCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerZeusfistCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeusfistCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerZeusfistCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: zeusfist module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BM_SpacerZeusfistCombatModule.label>module poing de Zeus</BM_SpacerZeusfistCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model is equipped with a set of uranium glove-like plates and miniaturized power-thrusters that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks.\n\nIt has been enhanced using zeus weapon components, resulting in combat performance and effectiveness comparable to that of a zeushammer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerZeusfistCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle est équipé de plaques d'uranium formant une sorte de gant et de propulseurs miniaturisés, entièrement escamotables hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.\n\nIl a été amélioré avec des composants d'armes de Zeus, ce qui lui donne des performances et une efficacité au combat comparables à celles d'un marteau de Zeus.</BM_SpacerZeusfistCombatModule.description>
+
+</LanguageData>

@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install high-explosive burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_InstallHuman.label>installer un module d'éruption explosive</BM_SpacerHighExplosiveBurstAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a high-explosive burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_InstallHuman.description>Installer un module d'éruption explosive dans l'emplacement de capacité de la partie du corps.</BM_SpacerHighExplosiveBurstAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing high-explosive burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_InstallHuman.jobString>Installe un module d'éruption explosive.</BM_SpacerHighExplosiveBurstAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove high-explosive burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_RemoveFromReplacement.label>retirer un module d'éruption explosive</BM_SpacerHighExplosiveBurstAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove high-explosive burst module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_RemoveFromReplacement.description>Retirer un module d'éruption explosive.</BM_SpacerHighExplosiveBurstAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing high-explosive burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_RemoveFromReplacement.jobString>Retire un module d'éruption explosive.</BM_SpacerHighExplosiveBurstAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install firefoam burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerFirefoamBurstAbilityModule_InstallHuman.label>installer un module d'éruption de mousse ignifuge</BM_SpacerFirefoamBurstAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a firefoam burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFirefoamBurstAbilityModule_InstallHuman.description>Installer un module d'éruption de mousse ignifuge dans l'emplacement de capacité de la partie du corps.</BM_SpacerFirefoamBurstAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing firefoam burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFirefoamBurstAbilityModule_InstallHuman.jobString>Installe un module d'éruption de mousse ignifuge.</BM_SpacerFirefoamBurstAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove firefoam burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerFirefoamBurstAbilityModule_RemoveFromReplacement.label>retirer un module d'éruption de mousse ignifuge</BM_SpacerFirefoamBurstAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove firefoam burst module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFirefoamBurstAbilityModule_RemoveFromReplacement.description>Retirer un module d'éruption de mousse ignifuge.</BM_SpacerFirefoamBurstAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing firefoam burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFirefoamBurstAbilityModule_RemoveFromReplacement.jobString>Retire un module d'éruption de mousse ignifuge.</BM_SpacerFirefoamBurstAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install smoke burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerSmokeBurstAbilityModule_InstallHuman.label>installer un module d'éruption fumigène</BM_SpacerSmokeBurstAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a smoke burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeBurstAbilityModule_InstallHuman.description>Installer un module d'éruption fumigène dans l'emplacement de capacité de la partie du corps.</BM_SpacerSmokeBurstAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing smoke burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeBurstAbilityModule_InstallHuman.jobString>Installe un module d'éruption fumigène.</BM_SpacerSmokeBurstAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove smoke burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerSmokeBurstAbilityModule_RemoveFromReplacement.label>retirer un module d'éruption fumigène</BM_SpacerSmokeBurstAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove smoke burst module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeBurstAbilityModule_RemoveFromReplacement.description>Retirer un module d'éruption fumigène.</BM_SpacerSmokeBurstAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing smoke burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeBurstAbilityModule_RemoveFromReplacement.jobString>Retire un module d'éruption fumigène.</BM_SpacerSmokeBurstAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install EMP burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerEMPBurstAbilityModule_InstallHuman.label>installer un module d'éruption IEM</BM_SpacerEMPBurstAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an EMP burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPBurstAbilityModule_InstallHuman.description>Installer un module d'éruption IEM dans l'emplacement de capacité de la partie du corps.</BM_SpacerEMPBurstAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing EMP burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPBurstAbilityModule_InstallHuman.jobString>Installe un module d'éruption IEM.</BM_SpacerEMPBurstAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove EMP burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerEMPBurstAbilityModule_RemoveFromReplacement.label>retirer un module d'éruption IEM</BM_SpacerEMPBurstAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove EMP burst module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPBurstAbilityModule_RemoveFromReplacement.description>Retirer un module d'éruption IEM.</BM_SpacerEMPBurstAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing EMP burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPBurstAbilityModule_RemoveFromReplacement.jobString>Retire un module d'éruption IEM.</BM_SpacerEMPBurstAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install incendiary burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerIncendiaryBurstAbilityModule_InstallHuman.label>installer un module d'éruption incendiaire</BM_SpacerIncendiaryBurstAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an incendiary burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryBurstAbilityModule_InstallHuman.description>Installer un module d'éruption incendiaire dans l'emplacement de capacité de la partie du corps.</BM_SpacerIncendiaryBurstAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing incendiary burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryBurstAbilityModule_InstallHuman.jobString>Installe un module d'éruption incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove incendiary burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerIncendiaryBurstAbilityModule_RemoveFromReplacement.label>retirer un module d'éruption incendiaire</BM_SpacerIncendiaryBurstAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove incendiary burst module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryBurstAbilityModule_RemoveFromReplacement.description>Retirer un module d'éruption incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing incendiary burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryBurstAbilityModule_RemoveFromReplacement.jobString>Retire un module d'éruption incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install high-explosive burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_InstallAnimal.label>installer un module d'éruption explosive</BM_SpacerHighExplosiveBurstAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a high-explosive burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_InstallAnimal.description>Installer un module d'éruption explosive dans l'emplacement de capacité de la partie du corps.</BM_SpacerHighExplosiveBurstAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing high-explosive burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_InstallAnimal.jobString>Installe un module d'éruption explosive.</BM_SpacerHighExplosiveBurstAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install firefoam burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerFirefoamBurstAbilityModule_InstallAnimal.label>installer un module d'éruption de mousse ignifuge</BM_SpacerFirefoamBurstAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a firefoam burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFirefoamBurstAbilityModule_InstallAnimal.description>Installer un module d'éruption de mousse ignifuge dans l'emplacement de capacité de la partie du corps.</BM_SpacerFirefoamBurstAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing firefoam burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFirefoamBurstAbilityModule_InstallAnimal.jobString>Installe un module d'éruption de mousse ignifuge.</BM_SpacerFirefoamBurstAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install smoke burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerSmokeBurstAbilityModule_InstallAnimal.label>installer un module d'éruption fumigène</BM_SpacerSmokeBurstAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a smoke burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeBurstAbilityModule_InstallAnimal.description>Installer un module d'éruption fumigène dans l'emplacement de capacité de la partie du corps.</BM_SpacerSmokeBurstAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing smoke burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeBurstAbilityModule_InstallAnimal.jobString>Installe un module d'éruption fumigène.</BM_SpacerSmokeBurstAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install EMP burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerEMPBurstAbilityModule_InstallAnimal.label>installer un module d'éruption IEM</BM_SpacerEMPBurstAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an EMP burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPBurstAbilityModule_InstallAnimal.description>Installer un module d'éruption IEM dans l'emplacement de capacité de la partie du corps.</BM_SpacerEMPBurstAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing EMP burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPBurstAbilityModule_InstallAnimal.jobString>Installe un module d'éruption IEM.</BM_SpacerEMPBurstAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install incendiary burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerIncendiaryBurstAbilityModule_InstallAnimal.label>installer un module d'éruption incendiaire</BM_SpacerIncendiaryBurstAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an incendiary burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryBurstAbilityModule_InstallAnimal.description>Installer un module d'éruption incendiaire dans l'emplacement de capacité de la partie du corps.</BM_SpacerIncendiaryBurstAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing incendiary burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryBurstAbilityModule_InstallAnimal.jobString>Installe un module d'éruption incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

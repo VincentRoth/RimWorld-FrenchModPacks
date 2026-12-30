@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: resurrect battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <ResurrectedBattleroid1.title>battleroïde ressuscité</ResurrectedBattleroid1.title>
+
+  <!-- EN: battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <ResurrectedBattleroid1.titleShort>battleroïde</ResurrectedBattleroid1.titleShort>
+
+  <!-- EN: The war between the Independent Asteroid Government of Icarus and its neighbor, the Republic of Thermopylae, was fought on the asteroid of Onicis. This conflict quickly became a testing ground for new weapons. [PAWN_nameDef] was one of the soldiers involved. After [PAWN_pronoun] died, like many of [PAWN_possessive] brethren, [PAWN_pronoun] was recycled in the makeshift battleroid factories. And for that, the war was short-lived. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <ResurrectedBattleroid1.description>La guerre entre le Gouvernement indépendant des astéroïdes d'Icare et sa voisine, la république des Thermopyles, s'est déroulée sur l'astéroïde d'Onicis. Ce conflit est vite devenu un terrain d'essai pour de nouvelles armes. [PAWN_nameDef] faisait partie des soldats engagés. Après sa mort, comme nombre de ses frères d'armes, [PAWN_pronoun] a été recyclé{PAWN_gender ? : e} dans les usines de battleroïdes improvisées. Et pour cette raison, la guerre fut de courte durée.</ResurrectedBattleroid1.description>
+
+  <!-- EN: resurrect battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <ResurrectedBattleroid1.titleFemale>battleroïde ressuscité</ResurrectedBattleroid1.titleFemale>
+
+  <!-- EN: battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <ResurrectedBattleroid1.titleShortFemale>battleroïde</ResurrectedBattleroid1.titleShortFemale>
+
+  <!-- EN: resurrect battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <ResurrectedBattleroid2.title>battleroïde ressuscité</ResurrectedBattleroid2.title>
+
+  <!-- EN: battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <ResurrectedBattleroid2.titleShort>battleroïde</ResurrectedBattleroid2.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was once one of the best marines in [PAWN_possessive] unit during the War of Thermopylae. [PAWN_pronoun] successfully led [PAWN_possessive] squad in breaching one of the rebel stations, but [PAWN_pronoun] and [PAWN_possessive] squad were ultimately wiped out by the station’s defense forces. The rebels then recycled the bodies of [PAWN_nameDef] and [PAWN_possessive] squad into battleroids and sent them back to where they came from. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <ResurrectedBattleroid2.description>[PAWN_nameDef] comptait autrefois parmi les meilleurs commandos de son unité pendant la guerre des Thermopyles. [PAWN_pronoun] a mené son escouade avec succès à l'assaut d'une des stations rebelles, mais les forces de défense de la station ont fini par tous les anéantir. Les rebelles ont ensuite recyclé les corps de [PAWN_nameDef] et de son escouade en battleroïdes, et les ont renvoyés d'où ils venaient.</ResurrectedBattleroid2.description>
+
+  <!-- EN: resurrect battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <ResurrectedBattleroid2.titleFemale>battleroïde ressuscité</ResurrectedBattleroid2.titleFemale>
+
+  <!-- EN: battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <ResurrectedBattleroid2.titleShortFemale>battleroïde</ResurrectedBattleroid2.titleShortFemale>
+
+  <!-- EN: resurrect battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <ResurrectedBattleroid3.title>battleroïde ressuscité</ResurrectedBattleroid3.title>
+
+  <!-- EN: battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <ResurrectedBattleroid3.titleShort>battleroïde</ResurrectedBattleroid3.titleShort>
+
+  <!-- EN: During the Icalus Rebellion, [PAWN_nameDef] fought across numerous asteroids, performing many acts of great valor. During the campaign, [PAWN_pronoun] was killed in combat. Afterwards, [PAWN_nameDef] was recycled in the makeshift battleroid factories. Once the war ended, [PAWN_pronoun] was assigned to the orbital station as a bodyguard for the station president. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <ResurrectedBattleroid3.description>Pendant la rébellion d'Icalus, [PAWN_nameDef] a combattu sur de nombreux astéroïdes et accompli maints actes de bravoure. Au cours de la campagne, [PAWN_pronoun] a été tué{PAWN_gender ? : e} au combat. [PAWN_nameDef] a ensuite été recyclé{PAWN_gender ? : e} dans les usines de battleroïdes improvisées. Une fois la guerre finie, [PAWN_pronoun] a été affecté{PAWN_gender ? : e} à la station orbitale comme garde du corps du président de la station.</ResurrectedBattleroid3.description>
+
+  <!-- EN: resurrect battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <ResurrectedBattleroid3.titleFemale>battleroïde ressuscité</ResurrectedBattleroid3.titleFemale>
+
+  <!-- EN: battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <ResurrectedBattleroid3.titleShortFemale>battleroïde</ResurrectedBattleroid3.titleShortFemale>
+
+  <!-- EN: resurrect battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <ResurrectedBattleroid4.title>battleroïde ressuscité</ResurrectedBattleroid4.title>
+
+  <!-- EN: battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <ResurrectedBattleroid4.titleShort>battleroïde</ResurrectedBattleroid4.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was once a member of an Army Special Forces team sent on a mission to the Yucatán Peninsula. [PAWN_possessive] team was deployed to prevent a catastrophe beneath the pyramid. Although many members of [PAWN_possessive] team were wiped out, [PAWN_nameDef] managed to complete the mission and stop the unknown horror lurking beneath the pyramid. [PAWN_pronoun] lived to tell the tale. After [PAWN_possessive] death, [PAWN_nameDef]'s body was preserved in a cryogenic tube for research, and soon [PAWN_pronoun] was resurrected and rebuilt into a battleroid. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_pronoun] -->
+  <ResurrectedBattleroid4.description>[PAWN_nameDef] faisait autrefois partie d'une équipe des forces spéciales de l'armée envoyée en mission dans la péninsule du Yucatán. Son équipe avait été déployée pour empêcher une catastrophe sous la pyramide. Bien que beaucoup de ses camarades y aient péri, [PAWN_nameDef] a réussi à accomplir la mission et à arrêter l'horreur inconnue tapie sous la pyramide. [PAWN_pronoun] a survécu pour le raconter. Après sa mort, le corps de [PAWN_nameDef] a été conservé dans un tube cryogénique à des fins de recherche, et bientôt [PAWN_pronoun] a été ressuscité{PAWN_gender ? : e} et reconstruit{PAWN_gender ? : e} en battleroïde.</ResurrectedBattleroid4.description>
+
+  <!-- EN: resurrect battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <ResurrectedBattleroid4.titleFemale>battleroïde ressuscité</ResurrectedBattleroid4.titleFemale>
+
+  <!-- EN: battleroid -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <ResurrectedBattleroid4.titleShortFemale>battleroïde</ResurrectedBattleroid4.titleShortFemale>
+
+</LanguageData>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: thorax -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalThoraxME.label>thorax</MechanicalThoraxME.label>
+
+  <!-- EN: neck -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalNeckME.label>cou</MechanicalNeckME.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalHeadME.label>tête</MechanicalHeadME.label>
+
+  <!-- EN: thorax -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalThoraxGoliathME.label>thorax</MechanicalThoraxGoliathME.label>
+
+  <!-- EN: sight sensor -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <SightSensorGoliathME.label>capteur optique</SightSensorGoliathME.label>
+
+  <!-- EN: limb port -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <LimbPortME.label>port de membre</LimbPortME.label>
+
+  <!-- EN: mecha-tentacle -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MechaTentacleME.label>mécha-tentacule</MechaTentacleME.label>
+
+  <!-- EN: tail -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalChimeraTailME.label>queue</MechanicalChimeraTailME.label>
+
+  <!-- EN: extension port -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ExtensionPortME.label>port d'extension</ExtensionPortME.label>
+
+  <!-- EN: weapon holder -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <WeaponHolderME.label>support d'arme</WeaponHolderME.label>
+
+  <!-- EN: leg -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <MechanicalLegME.label>jambe</MechanicalLegME.label>
+
+  <!-- EN: paw -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalPawME.label>patte</MechanicalPawME.label>
+
+  <!-- EN: tail -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalTailME.label>queue</MechanicalTailME.label>
+
+  <!-- EN: tail -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalTailKrakenME.label>queue</MechanicalTailKrakenME.label>
+
+</LanguageData>

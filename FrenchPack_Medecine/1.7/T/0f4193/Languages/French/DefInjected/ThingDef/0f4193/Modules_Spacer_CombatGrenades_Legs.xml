@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFragGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFragGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFragGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerFragGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: frag grenade module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerFragGrenadeCombatModule.label>module grenades à fragmentation</BM_SpacerFragGrenadeCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial leg replacement. This particular model includes a frag grenade dispenser which can be used similarly to a standard grenade belt or its contents can be launched directly from it with a swift leg motion. It is relatively small and well-hidden, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerFragGrenadeCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de jambe compatible. Ce modèle comprend un distributeur de grenades à fragmentation, qui s'utilise comme une ceinture de grenades ordinaire ou projette directement son contenu d'un mouvement vif de la jambe. Il est relativement petit et bien dissimulé : le porteur peut le garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerFragGrenadeCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerEMPGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerEMPGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerEMPGrenadeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: EMP grenade module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerEMPGrenadeCombatModule.label>module grenades IEM</BM_SpacerEMPGrenadeCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial leg replacement. This particular model includes an EMP grenade dispenser which can be used similarly to a standard grenade belt or its contents can be launched directly from it with a swift leg motion. It is relatively small and well-hidden, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerEMPGrenadeCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de jambe compatible. Ce modèle comprend un distributeur de grenades IEM, qui s'utilise comme une ceinture de grenades ordinaire ou projette directement son contenu d'un mouvement vif de la jambe. Il est relativement petit et bien dissimulé : le porteur peut le garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerEMPGrenadeCombatModule.description>
+
+</LanguageData>

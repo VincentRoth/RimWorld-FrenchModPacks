@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mono Scyther -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <pphhyy_ScytherExpandedMono.label>faucheur monomoléculaire</pphhyy_ScytherExpandedMono.label>
+
+  <!-- EN: Having 2 MonoBlades as arms should be illegale on every rimworld, sadly it is not. Everything about the Mono Scyther is geared towards chasing and cutting thier target to pieces. Faster speed, jump capable legs, and mono blades usually reserved for swordmasters. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <pphhyy_ScytherExpandedMono.description>Avoir deux lames monomoléculaires en guise de bras devrait être illégal sur tous les mondes périphériques ; hélas, ce n'est pas le cas. Tout dans le faucheur monomoléculaire est fait pour traquer sa cible et la tailler en pièces : une vitesse accrue, des jambes capables de sauter et des lames monomoléculaires d'ordinaire réservées aux maîtres d'armes.</pphhyy_ScytherExpandedMono.description>
+
+  <!-- EN: left Blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <pphhyy_ScytherExpandedMono.tools.left_Blade.label>lame gauche</pphhyy_ScytherExpandedMono.tools.left_Blade.label>
+
+  <!-- EN: right Blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <pphhyy_ScytherExpandedMono.tools.right_Blade.label>lame droite</pphhyy_ScytherExpandedMono.tools.right_Blade.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <pphhyy_ScytherExpandedMono.tools.head.label>tête</pphhyy_ScytherExpandedMono.tools.head.label>
+
+</LanguageData>

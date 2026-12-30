@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make processor subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerProcessorSubpersonaChip_Produce.label>fabriquer une sous-persona d'analyste</BM_SpacerProcessorSubpersonaChip_Produce.label>
+
+  <!-- EN: Make a processor subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerProcessorSubpersonaChip_Produce.description>Fabriquer une sous-persona d'analyste.</BM_SpacerProcessorSubpersonaChip_Produce.description>
+
+  <!-- EN: Making processor subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerProcessorSubpersonaChip_Produce.jobString>Fabrique une sous-persona d'analyste.</BM_SpacerProcessorSubpersonaChip_Produce.jobString>
+
+  <!-- EN: install processor subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <Install_BM_SpacerProcessorSubpersonaChip.label>installer une sous-persona d'analyste</Install_BM_SpacerProcessorSubpersonaChip.label>
+
+  <!-- EN: Install processor subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerProcessorSubpersonaChip.description>Installer une sous-persona d'analyste.</Install_BM_SpacerProcessorSubpersonaChip.description>
+
+  <!-- EN: Installing processor subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerProcessorSubpersonaChip.jobString>Installe une sous-persona d'analyste.</Install_BM_SpacerProcessorSubpersonaChip.jobString>
+
+  <!-- EN: remove processor subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <Remove_BM_SpacerProcessorSubpersonaChip.label>retirer une sous-persona d'analyste</Remove_BM_SpacerProcessorSubpersonaChip.label>
+
+  <!-- EN: Remove processor subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerProcessorSubpersonaChip.description>Retirer une sous-persona d'analyste.</Remove_BM_SpacerProcessorSubpersonaChip.description>
+
+  <!-- EN: Removing processor subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerProcessorSubpersonaChip.jobString>Retire une sous-persona d'analyste.</Remove_BM_SpacerProcessorSubpersonaChip.jobString>
+
+</LanguageData>

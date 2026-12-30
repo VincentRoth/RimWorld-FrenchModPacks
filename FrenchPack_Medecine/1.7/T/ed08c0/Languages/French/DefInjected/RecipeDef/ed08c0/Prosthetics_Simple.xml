@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing surrogate animal heart. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticHeartAnimal.jobString>Installe un cœur de substitution animal.</InstallSimpleProstheticHeartAnimal.jobString>
+  <!-- EN: Install a surrogate animal heart. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSimpleProstheticHeartAnimal.description>Installe un cœur de substitution animal.</InstallSimpleProstheticHeartAnimal.description>
+  <!-- EN: install surrogate animal heart -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <InstallSimpleProstheticHeartAnimal.label>installer un cœur de substitution animal</InstallSimpleProstheticHeartAnimal.label></LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerDetoxifierUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDetoxifierUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerDetoxifierUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerDetoxifierUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: detoxifier module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerDetoxifierUtilityModule.label>module détoxifiant</BM_SpacerDetoxifierUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a kidney or any compatible artificial kidney replacement. This particular model is equipped with a series of nanofilters that are capable of removing toxins from the blood. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerDetoxifierUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle est équipé d'une série de nanofiltres capables d'éliminer les toxines du sang.</BM_SpacerDetoxifierUtilityModule.description>
+
+</LanguageData>

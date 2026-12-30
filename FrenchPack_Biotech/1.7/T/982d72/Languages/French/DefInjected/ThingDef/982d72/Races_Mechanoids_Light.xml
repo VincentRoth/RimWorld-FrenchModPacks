@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: aide -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <IM_Mech_Aide.label>assistant</IM_Mech_Aide.label>
+
+  <!-- EN: A small combat support mechanoid armed with a mini-blaster sidearm. Fragile and diminutive, aides are unsuited for the frontline, designed to instead support more capable combat units from the back. Their pattern's sophisticated subcore allows them to merge systems with another mechanoid, enhancing their processing power, and increasing their resilience by acting as a backup for critical subsystems. However, should the merge end prematurely by aide's death, any unit it was connected to will suffer from severe system disruption, reducing their capacity to process data for a while. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Aide.description>Un petit mécanoïde de soutien au combat armé d'un mini-blaster. Fragiles et minuscules, les assistants ne sont pas faits pour la première ligne, mais pour soutenir depuis l'arrière des unités de combat plus capables. Leur sous-noyau sophistiqué leur permet de fusionner leurs systèmes avec un autre mécanoïde, d'accroître sa puissance de calcul et sa résilience en servant de secours aux sous-systèmes critiques. Cependant, si la fusion prend fin prématurément à la mort de l'assistant, l'unité à laquelle il était connecté subit une grave perturbation de ses systèmes, qui réduit pour un temps sa capacité à traiter les données.</IM_Mech_Aide.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Aide.tools.left_fist.label>poing gauche</IM_Mech_Aide.tools.left_fist.label>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Aide.tools.right_fist.label>poing droit</IM_Mech_Aide.tools.right_fist.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Aide.tools.head.label>tête</IM_Mech_Aide.tools.head.label>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <IM_Mech_Ripperling.label>éventrelin</IM_Mech_Ripperling.label>
+
+  <!-- EN: A small, insectile combat mechanoid usually gestated within a victim affected by mechanite toxin. The ripperling is an expendable close-quarters unit with limited battery life, designed to overwhelm in swarms. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Ripperling.description>Un petit mécanoïde de combat semblable à un insecte, généralement produit dans le corps d'une victime de la toxine mécanite. L'éventrelin est une unité de combat rapproché sacrifiable, à l'autonomie limitée, conçue pour submerger l'ennemi en essaims.</IM_Mech_Ripperling.description>
+
+  <!-- EN: left leg blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IM_Mech_Ripperling.tools.left_leg_blade.label>lame de patte gauche</IM_Mech_Ripperling.tools.left_leg_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripperling.tools.left_leg_blade.labelNoLocation>lame</IM_Mech_Ripperling.tools.left_leg_blade.labelNoLocation>
+
+  <!-- EN: right leg blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <IM_Mech_Ripperling.tools.right_leg_blade.label>lame de patte droite</IM_Mech_Ripperling.tools.right_leg_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripperling.tools.right_leg_blade.labelNoLocation>lame</IM_Mech_Ripperling.tools.right_leg_blade.labelNoLocation>
+
+  <!-- EN: left mandible blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <IM_Mech_Ripperling.tools.left_mandible_blade.label>lame mandibulaire gauche</IM_Mech_Ripperling.tools.left_mandible_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripperling.tools.left_mandible_blade.labelNoLocation>lame</IM_Mech_Ripperling.tools.left_mandible_blade.labelNoLocation>
+
+  <!-- EN: right mandible blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <IM_Mech_Ripperling.tools.right_mandible_blade.label>lame mandibulaire droite</IM_Mech_Ripperling.tools.right_mandible_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripperling.tools.right_mandible_blade.labelNoLocation>lame</IM_Mech_Ripperling.tools.right_mandible_blade.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripperling.tools.head.label>tête</IM_Mech_Ripperling.tools.head.label>
+
+</LanguageData>

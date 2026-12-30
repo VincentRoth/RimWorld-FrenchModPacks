@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: An upscaled version of the needle gun sporting three barrels. It fires in three-shot bursts of high velocity, needle-like projectiles over great distances. Compared to its lighter counterparts, it's significantly heavier and less accurate, able to be mounted only on ultra-heavy mechanoids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Gun_TripleNeedler.description>Une version agrandie du canon à aiguilles, dotée de trois canons. Elle tire sur de grandes distances des rafales de trois projectiles à grande vitesse en forme d'aiguille. Nettement plus lourde et moins précise que ses homologues plus légers, elle ne peut être montée que sur des mécanoïdes ultra-lourds.</IM_Gun_TripleNeedler.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Gun_TripleNeedler.tools.barrel.label>canon</IM_Gun_TripleNeedler.tools.barrel.label>
+
+  <!-- EN: triple needler -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IM_Gun_TripleNeedler.verbs.Verb_Shoot.label>triple canon à aiguilles</IM_Gun_TripleNeedler.verbs.Verb_Shoot.label>
+
+  <!-- EN: mini-blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <IM_Gun_MiniBlaster.label>mini-blaster</IM_Gun_MiniBlaster.label>
+
+  <!-- EN: A miniature pulse-charged blaster designed to integrate into the forearm of a light support mechanoid. Intended for self-defense rather than frontline combat, it lacks in stopping power and damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Gun_MiniBlaster.description>Un blaster à impulsion miniature conçu pour s'intégrer à l'avant-bras d'un mécanoïde de soutien léger. Destiné à l'autodéfense plutôt qu'au combat en première ligne, il manque de puissance d'arrêt et inflige peu de dégâts.</IM_Gun_MiniBlaster.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Gun_MiniBlaster.tools.barrel.label>canon</IM_Gun_MiniBlaster.tools.barrel.label>
+
+  <!-- EN: mini-blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <IM_Gun_MiniBlaster.verbs.Verb_Shoot.label>mini-blaster</IM_Gun_MiniBlaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: mini-blaster shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <IM_Bullet_MiniBlaster.label>tir de mini-blaster</IM_Bullet_MiniBlaster.label>
+
+  <!-- EN: charge cleaver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <IM_Gun_ChargeCleaver.label>couperet à impulsion</IM_Gun_ChargeCleaver.label>
+
+  <!-- EN: A pulse-charged blaster designed for medium to short-range combat. The bladed ends of the reinforced structure around the barrel can be used in melee as a heavy slashing weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Gun_ChargeCleaver.description>Un blaster à impulsion conçu pour le combat à moyenne et courte portée. Les extrémités tranchantes de la structure renforcée qui entoure le canon peuvent servir d'arme de taille lourde en mêlée.</IM_Gun_ChargeCleaver.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Gun_ChargeCleaver.tools.barrel.label>canon</IM_Gun_ChargeCleaver.tools.barrel.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Gun_ChargeCleaver.tools.edge.label>tranchant</IM_Gun_ChargeCleaver.tools.edge.label>
+
+  <!-- EN: charge cleaver -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IM_Gun_ChargeCleaver.verbs.Verb_Shoot.label>couperet à impulsion</IM_Gun_ChargeCleaver.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge repeater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <IM_Gun_ChargeRepeater.label>répétiteur à impulsion</IM_Gun_ChargeRepeater.label>
+
+  <!-- EN: A light pulse-charged blaster designed to be mounted on an agile combat mechanoid. Its lightweight frame makes it fairly accurate and easy to aim, but leaves little room for cooling, preventing firing in prolonged bursts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Gun_ChargeRepeater.description>Un blaster à impulsion léger conçu pour être monté sur un mécanoïde de combat agile. Sa structure allégée le rend assez précis et facile à pointer, mais laisse peu de place au refroidissement, ce qui empêche les tirs en longues rafales.</IM_Gun_ChargeRepeater.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Gun_ChargeRepeater.tools.barrel.label>canon</IM_Gun_ChargeRepeater.tools.barrel.label>
+
+  <!-- EN: charge repeater -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <IM_Gun_ChargeRepeater.verbs.Verb_Shoot.label>répétiteur à impulsion</IM_Gun_ChargeRepeater.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge repeater shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <IM_Bullet_ChargeRepeater.label>tir de répétiteur à impulsion</IM_Bullet_ChargeRepeater.label>
+
+  <!-- EN: stinger gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <IM_Gun_StingerGun.label>pistolet-dard</IM_Gun_StingerGun.label>
+
+  <!-- EN: A covert mechanoid weapon used primarily for the assassination of organic targets. Delivers a highly toxic payload through either small, needle-like projectiles, or its twin poison blades. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Gun_StingerGun.description>Une arme mécanoïde furtive, utilisée surtout pour assassiner des cibles organiques. Elle administre une charge hautement toxique au moyen de petits projectiles en forme d'aiguille ou de ses deux lames empoisonnées.</IM_Gun_StingerGun.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Gun_StingerGun.tools.barrel.label>canon</IM_Gun_StingerGun.tools.barrel.label>
+
+  <!-- EN: poison blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IM_Gun_StingerGun.tools.poison_blade.label>lame empoisonnée</IM_Gun_StingerGun.tools.poison_blade.label>
+
+  <!-- EN: stinger gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Gun_StingerGun.verbs.Verb_Shoot.label>pistolet-dard</IM_Gun_StingerGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: small stinger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <IM_Bullet_StingerSmall.label>petit dard</IM_Bullet_StingerSmall.label>
+
+  <!-- EN: stinger rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <IM_Gun_StingerRifle.label>fusil à dards</IM_Gun_StingerRifle.label>
+
+  <!-- EN: A mechanoid rifle that burst-fires toxin-infused needle-like projectiles. Its reliability at all ranges and toxic payload make it terrifyingly effective against organic targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Gun_StingerRifle.description>Un fusil mécanoïde qui tire en rafales des projectiles en forme d'aiguille, imprégnés de toxine. Sa fiabilité à toutes les portées et sa charge toxique le rendent d'une efficacité terrifiante contre les cibles organiques.</IM_Gun_StingerRifle.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Gun_StingerRifle.tools.barrel.label>canon</IM_Gun_StingerRifle.tools.barrel.label>
+
+  <!-- EN: stinger rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <IM_Gun_StingerRifle.verbs.Verb_Shoot.label>fusil à dards</IM_Gun_StingerRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: large stinger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <IM_Bullet_StingerLarge.label>grand dard</IM_Bullet_StingerLarge.label>
+
+  <!-- EN: edge -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Gun_StingerGun.tools.edge.label>tranchant</IM_Gun_StingerGun.tools.edge.label>
+
+</LanguageData>

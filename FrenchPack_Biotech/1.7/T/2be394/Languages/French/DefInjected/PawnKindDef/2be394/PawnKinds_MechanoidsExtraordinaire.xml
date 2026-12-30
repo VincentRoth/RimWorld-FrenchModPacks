@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.label>vespa</Mechanoid_Vespa.label>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.labelPlural>vespas</Mechanoid_Vespa.labelPlural>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.labelMale>vespa</Mechanoid_Vespa.labelMale>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.labelMalePlural>vespas</Mechanoid_Vespa.labelMalePlural>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.labelFemale>vespa</Mechanoid_Vespa.labelFemale>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.labelFemalePlural>vespas</Mechanoid_Vespa.labelFemalePlural>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.lifeStages.0.label>vespa</Mechanoid_Vespa.lifeStages.0.label>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.lifeStages.0.labelPlural>vespas</Mechanoid_Vespa.lifeStages.0.labelPlural>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.lifeStages.0.labelMale>vespa</Mechanoid_Vespa.lifeStages.0.labelMale>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.lifeStages.0.labelMalePlural>vespas</Mechanoid_Vespa.lifeStages.0.labelMalePlural>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.lifeStages.0.labelFemale>vespa</Mechanoid_Vespa.lifeStages.0.labelFemale>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Vespa.lifeStages.0.labelFemalePlural>vespas</Mechanoid_Vespa.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.label>limier</Mechanoid_Hound.label>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Mechanoid_Hound.labelPlural>limiers</Mechanoid_Hound.labelPlural>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.labelMale>limier</Mechanoid_Hound.labelMale>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.labelMalePlural>limiers</Mechanoid_Hound.labelMalePlural>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.labelFemale>limier</Mechanoid_Hound.labelFemale>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.labelFemalePlural>limiers</Mechanoid_Hound.labelFemalePlural>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.lifeStages.0.label>limier</Mechanoid_Hound.lifeStages.0.label>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.lifeStages.0.labelPlural>limiers</Mechanoid_Hound.lifeStages.0.labelPlural>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.lifeStages.0.labelMale>limier</Mechanoid_Hound.lifeStages.0.labelMale>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.lifeStages.0.labelMalePlural>limiers</Mechanoid_Hound.lifeStages.0.labelMalePlural>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.lifeStages.0.labelFemale>limier</Mechanoid_Hound.lifeStages.0.labelFemale>
+
+  <!-- EN: hound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.lifeStages.0.labelFemalePlural>limiers</Mechanoid_Hound.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Chimera.label>chimère</Mechanoid_Chimera.label>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.labelPlural>chimères</Mechanoid_Chimera.labelPlural>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.labelMale>chimère</Mechanoid_Chimera.labelMale>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.labelMalePlural>chimères</Mechanoid_Chimera.labelMalePlural>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.labelFemale>chimère</Mechanoid_Chimera.labelFemale>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.labelFemalePlural>chimères</Mechanoid_Chimera.labelFemalePlural>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.lifeStages.0.label>chimère</Mechanoid_Chimera.lifeStages.0.label>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.lifeStages.0.labelPlural>chimères</Mechanoid_Chimera.lifeStages.0.labelPlural>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.lifeStages.0.labelMale>chimère</Mechanoid_Chimera.lifeStages.0.labelMale>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.lifeStages.0.labelMalePlural>chimères</Mechanoid_Chimera.lifeStages.0.labelMalePlural>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.lifeStages.0.labelFemale>chimère</Mechanoid_Chimera.lifeStages.0.labelFemale>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mechanoid_Chimera.lifeStages.0.labelFemalePlural>chimères</Mechanoid_Chimera.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.label>goliath</Mechanoid_Goliath.label>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.labelPlural>goliaths</Mechanoid_Goliath.labelPlural>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.labelMale>goliath</Mechanoid_Goliath.labelMale>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.labelMalePlural>goliaths</Mechanoid_Goliath.labelMalePlural>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.labelFemale>goliath</Mechanoid_Goliath.labelFemale>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.labelFemalePlural>goliaths</Mechanoid_Goliath.labelFemalePlural>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.lifeStages.0.label>goliath</Mechanoid_Goliath.lifeStages.0.label>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.lifeStages.0.labelPlural>goliaths</Mechanoid_Goliath.lifeStages.0.labelPlural>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.lifeStages.0.labelMale>goliath</Mechanoid_Goliath.lifeStages.0.labelMale>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.lifeStages.0.labelMalePlural>goliaths</Mechanoid_Goliath.lifeStages.0.labelMalePlural>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.lifeStages.0.labelFemale>goliath</Mechanoid_Goliath.lifeStages.0.labelFemale>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.lifeStages.0.labelFemalePlural>goliaths</Mechanoid_Goliath.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.label>kraken</Mechanoid_Kraken.label>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.labelPlural>krakens</Mechanoid_Kraken.labelPlural>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.labelMale>kraken</Mechanoid_Kraken.labelMale>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.labelMalePlural>krakens</Mechanoid_Kraken.labelMalePlural>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.labelFemale>kraken</Mechanoid_Kraken.labelFemale>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.labelFemalePlural>krakens</Mechanoid_Kraken.labelFemalePlural>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.lifeStages.0.label>kraken</Mechanoid_Kraken.lifeStages.0.label>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.lifeStages.0.labelPlural>krakens</Mechanoid_Kraken.lifeStages.0.labelPlural>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.lifeStages.0.labelMale>kraken</Mechanoid_Kraken.lifeStages.0.labelMale>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.lifeStages.0.labelMalePlural>krakens</Mechanoid_Kraken.lifeStages.0.labelMalePlural>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.lifeStages.0.labelFemale>kraken</Mechanoid_Kraken.lifeStages.0.labelFemale>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mechanoid_Kraken.lifeStages.0.labelFemalePlural>krakens</Mechanoid_Kraken.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

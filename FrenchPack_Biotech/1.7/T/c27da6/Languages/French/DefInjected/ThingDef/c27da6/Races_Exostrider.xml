@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <MR_Exostrider.label>exoplanétaire</MR_Exostrider.label>
+
+  <!-- EN: An ancient mechanoid exostrider, rumored to have gone extinct on the rim. This is a massive firing platform carrying a heavy main weapon at the back and smaller turrets in the middle.\n\nThe exostrider's parts cannot be repaired in the regular way. It must lie down, and new parts must be built in their specific spots (select the body segment to see them). Once it is reactivated, those parts work again. Parts can be built new or restored from wrecks.\n\nEach time it fires its main weapon, stomps or jumps, heat accumulates. When the limit is reached, it automatically dispenses it around itself. This process creates intense heat in the immediate proximity of the mech, so be careful. This process can also be triggered manually.\n\nVenting needs its heat dispensers: once they are shot off, it can no longer vent. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Exostrider.description>Un ancien mécanoïde exoplanétaire, que l'on disait disparu de la Bordure. C'est une plateforme de tir massive, qui porte une lourde arme principale à l'arrière et des tourelles plus petites au milieu.\n\nLes pièces de l'exoplanétaire ne peuvent pas être réparées de la manière habituelle. Il doit se coucher, et de nouvelles pièces doivent être construites à leurs emplacements précis (sélectionnez le segment du corps pour les voir). Une fois l'exoplanétaire réactivé, ces pièces fonctionnent de nouveau. Les pièces peuvent être construites à neuf ou restaurées à partir d'épaves.\n\nChaque fois qu'il tire avec son arme principale, piétine ou saute, il accumule de la chaleur. Une fois la limite atteinte, il la diffuse automatiquement autour de lui. Cela dégage une chaleur intense à proximité immédiate du mécanoïde : soyez prudent. L'évacuation peut aussi être déclenchée manuellement.\n\nElle nécessite ses diffuseurs thermiques : une fois ceux-ci détruits, il ne peut plus évacuer la chaleur.</MR_Exostrider.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_Exostrider.tools.head.label>tête</MR_Exostrider.tools.head.label>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.0.part>jambe arrière droite</MR_Exostrider.modExtensions.0.legs.0.part>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.0.partWest>jambe arrière gauche</MR_Exostrider.modExtensions.0.legs.0.partWest>
+
+  <!-- EN: middle right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.1.part>jambe centrale droite</MR_Exostrider.modExtensions.0.legs.1.part>
+
+  <!-- EN: middle left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.1.partWest>jambe centrale gauche</MR_Exostrider.modExtensions.0.legs.1.partWest>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.2.part>jambe avant droite</MR_Exostrider.modExtensions.0.legs.2.part>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.2.partWest>jambe avant gauche</MR_Exostrider.modExtensions.0.legs.2.partWest>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.3.part>jambe arrière gauche</MR_Exostrider.modExtensions.0.legs.3.part>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.3.partWest>jambe arrière droite</MR_Exostrider.modExtensions.0.legs.3.partWest>
+
+  <!-- EN: middle left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.4.part>jambe centrale gauche</MR_Exostrider.modExtensions.0.legs.4.part>
+
+  <!-- EN: middle right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.4.partWest>jambe centrale droite</MR_Exostrider.modExtensions.0.legs.4.partWest>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.5.part>jambe avant gauche</MR_Exostrider.modExtensions.0.legs.5.part>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.5.partWest>jambe avant droite</MR_Exostrider.modExtensions.0.legs.5.partWest>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.6.part>jambe arrière droite</MR_Exostrider.modExtensions.0.legs.6.part>
+
+  <!-- EN: middle right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.7.part>jambe centrale droite</MR_Exostrider.modExtensions.0.legs.7.part>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.8.part>jambe avant droite</MR_Exostrider.modExtensions.0.legs.8.part>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.9.part>jambe arrière gauche</MR_Exostrider.modExtensions.0.legs.9.part>
+
+  <!-- EN: middle left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.10.part>jambe centrale gauche</MR_Exostrider.modExtensions.0.legs.10.part>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.11.part>jambe avant gauche</MR_Exostrider.modExtensions.0.legs.11.part>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.12.part>jambe avant gauche</MR_Exostrider.modExtensions.0.legs.12.part>
+
+  <!-- EN: middle left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.13.part>jambe centrale gauche</MR_Exostrider.modExtensions.0.legs.13.part>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.14.part>jambe arrière gauche</MR_Exostrider.modExtensions.0.legs.14.part>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.15.part>jambe avant droite</MR_Exostrider.modExtensions.0.legs.15.part>
+
+  <!-- EN: middle right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.16.part>jambe centrale droite</MR_Exostrider.modExtensions.0.legs.16.part>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_Exostrider.modExtensions.0.legs.17.part>jambe arrière droite</MR_Exostrider.modExtensions.0.legs.17.part>
+
+</LanguageData>

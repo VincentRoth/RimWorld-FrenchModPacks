@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerslashTailCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPowerslashTailCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerslashTailCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPowerslashTailCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: powerslash tail -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerslashTailCombatModule.comps.HediffComp_VerbGiver.tools.powerslash_tail.label>queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule.comps.HediffComp_VerbGiver.tools.powerslash_tail.label>
+
+  <!-- EN: powerslash module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPowerslashTailCombatModule.label>module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule.label>
+
+  <!-- EN: An installed powerslash tail module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPowerslashTailCombatModule.description>Un module queue tranchante énergétique installé.</BM_SpacerPowerslashTailCombatModule.description>
+
+  <!-- EN: powerslash module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPowerslashTailCombatModule.labelNoun>module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerstrikeTailCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPowerstrikeTailCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerstrikeTailCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPowerstrikeTailCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: powerstrike tail -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerstrikeTailCombatModule.comps.HediffComp_VerbGiver.tools.powerstrike_tail.label>queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule.comps.HediffComp_VerbGiver.tools.powerstrike_tail.label>
+
+  <!-- EN: powerstrike module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerPowerstrikeTailCombatModule.label>module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule.label>
+
+  <!-- EN: An installed powerstrike tail module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPowerstrikeTailCombatModule.description>Un module queue percutante énergétique installé.</BM_SpacerPowerstrikeTailCombatModule.description>
+
+  <!-- EN: powerstrike module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerPowerstrikeTailCombatModule.labelNoun>module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule.labelNoun>
+
+</LanguageData>

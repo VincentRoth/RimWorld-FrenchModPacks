@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bionic animal pincer -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BionicPincerAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_pincer.label>pince bionique animale</BionicPincerAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_pincer.label>
+
+  <!-- EN: bionic animal pincer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BionicPincerAnimal.label>pince bionique animale</BionicPincerAnimal.label>
+
+  <!-- EN: a bionic animal pincer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <BionicPincerAnimal.labelNoun>une pince bionique animale</BionicPincerAnimal.labelNoun>
+
+  <!-- EN: An installed bionic animal pincer. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicPincerAnimal.description>Une pince bionique animale installée.</BionicPincerAnimal.description>
+
+  <!-- EN: bionic animal tremor leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BionicTremorLegAnimal.label>patte sismique bionique animale</BionicTremorLegAnimal.label>
+
+  <!-- EN: a bionic animal tremor leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BionicTremorLegAnimal.labelNoun>une patte sismique bionique animale</BionicTremorLegAnimal.labelNoun>
+
+  <!-- EN: An installed bionic animal tremor leg. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicTremorLegAnimal.description>Une patte sismique bionique animale installée.</BionicTremorLegAnimal.description>
+
+</LanguageData>

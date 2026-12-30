@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Hound.jobString>Produit un mécanoïde.</Mechanoid_Hound.jobString>
+
+  <!-- EN: gestate Hound -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Mechanoid_Hound.label>produire un limier</Mechanoid_Hound.label>
+
+  <!-- EN: Gestate a Hound mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mechanoid_Hound.description>Produire un mécanoïde limier.</Mechanoid_Hound.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Chimera.jobString>Produit un mécanoïde.</Mechanoid_Chimera.jobString>
+
+  <!-- EN: gestate Chimera -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Mechanoid_Chimera.label>produire une chimère</Mechanoid_Chimera.label>
+
+  <!-- EN: Gestate a Chimera mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mechanoid_Chimera.description>Produire un mécanoïde chimère.</Mechanoid_Chimera.description>
+
+</LanguageData>

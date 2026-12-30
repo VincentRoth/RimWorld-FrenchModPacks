@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make socialite subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerSocialiteSubpersonaChip_Produce.label>fabriquer une sous-persona mondaine</BM_SpacerSocialiteSubpersonaChip_Produce.label>
+
+  <!-- EN: Make a socialite subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSocialiteSubpersonaChip_Produce.description>Fabriquer une sous-persona mondaine.</BM_SpacerSocialiteSubpersonaChip_Produce.description>
+
+  <!-- EN: Making socialite subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSocialiteSubpersonaChip_Produce.jobString>Fabrique une sous-persona mondaine.</BM_SpacerSocialiteSubpersonaChip_Produce.jobString>
+
+  <!-- EN: install socialite subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <Install_BM_SpacerSocialiteSubpersonaChip.label>installer une sous-persona mondaine</Install_BM_SpacerSocialiteSubpersonaChip.label>
+
+  <!-- EN: Install socialite subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerSocialiteSubpersonaChip.description>Installer une sous-persona mondaine.</Install_BM_SpacerSocialiteSubpersonaChip.description>
+
+  <!-- EN: Installing socialite subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerSocialiteSubpersonaChip.jobString>Installe une sous-persona mondaine.</Install_BM_SpacerSocialiteSubpersonaChip.jobString>
+
+  <!-- EN: remove socialite subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <Remove_BM_SpacerSocialiteSubpersonaChip.label>retirer une sous-persona mondaine</Remove_BM_SpacerSocialiteSubpersonaChip.label>
+
+  <!-- EN: Remove socialite subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerSocialiteSubpersonaChip.description>Retirer une sous-persona mondaine.</Remove_BM_SpacerSocialiteSubpersonaChip.description>
+
+  <!-- EN: Removing socialite subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerSocialiteSubpersonaChip.jobString>Retire une sous-persona mondaine.</Remove_BM_SpacerSocialiteSubpersonaChip.jobString>
+
+</LanguageData>

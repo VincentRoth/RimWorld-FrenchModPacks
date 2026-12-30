@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} of your {1} have gotten sick from {2} - mechanites that settle in the bone marrow and parasitize the human body. They slightly improve the victim's regeneration, but in exchange significantly accelerate aging, accompanied by pain. An abnormally high rate of cell division can lead to cancer.\n\nThe following complain of symptoms -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <Disease_TemporalMechanites.letterText>{0} de vos {1} sont tombés malades à cause des {2}, des mécanites qui s'installent dans la moelle osseuse et parasitent le corps humain. Elles améliorent légèrement la régénération de la victime, mais accélèrent fortement son vieillissement et provoquent des douleurs. La vitesse anormalement élevée de la division cellulaire peut entraîner un cancer.\n\nLes {1} suivants se plaignent de symptômes</Disease_TemporalMechanites.letterText>
+
+  <!-- EN: temporal mechanites -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <Disease_TemporalMechanites.label>mécanites temporelles</Disease_TemporalMechanites.label>
+
+  <!-- EN: Disease: Temporal Mechanites -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <Disease_TemporalMechanites.letterLabel>Maladie : mécanites temporelles</Disease_TemporalMechanites.letterLabel>
+
+</LanguageData>

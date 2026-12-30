@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: empty settlement -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <MR_GiveQuest_EmptySettlement.label>colonie déserte</MR_GiveQuest_EmptySettlement.label>
+
+  <!-- EN: Signal from the camp -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_GiveQuest_EmptySettlement.letterLabel>Signal du camp</MR_GiveQuest_EmptySettlement.letterLabel>
+
+</LanguageData>

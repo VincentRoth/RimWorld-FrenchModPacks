@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: botanist subpersona -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerBotanistSubpersonaChip.label>sous-persona de botaniste</BM_SpacerBotanistSubpersonaChip.label>
+
+  <!-- EN: An advanced brain implant designed to assist the user in plant-related tasks and act as a digital encyclopedia on that particular subject. The subpersona can quickly and accurately analyze plants in order to efficiently care for and get the most out of them.\n\nA brain implant of such complexity requires time to synchronize with and adapt to its host in order to avoid excessive strain on the central nervous system, its effectiveness will slowly increase during this process. It's capable of syncing with other enhancements made to assist in similar tasks, greatly increasing efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerBotanistSubpersonaChip.description>Un implant cérébral avancé conçu pour assister son porteur dans les travaux liés aux plantes et lui servir d'encyclopédie numérique sur le sujet. La sous-persona peut analyser rapidement et précisément les plantes afin de les soigner efficacement et d'en tirer le meilleur parti.\n\nUn implant cérébral d'une telle complexité a besoin de temps pour se synchroniser avec son porteur et s'y adapter, afin d'éviter une contrainte excessive sur le système nerveux central ; son efficacité augmente lentement au cours de ce processus. Il peut se synchroniser avec d'autres améliorations conçues pour des tâches semblables, ce qui accroît grandement l'efficacité.</BM_SpacerBotanistSubpersonaChip.description>
+
+</LanguageData>

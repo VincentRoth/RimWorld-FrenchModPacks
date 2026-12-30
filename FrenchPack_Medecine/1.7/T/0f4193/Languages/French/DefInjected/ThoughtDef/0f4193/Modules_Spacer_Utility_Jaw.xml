@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: voicemod implant -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_VoicemodThought.stages.voicemod_implant.label>implant modulateur de voix</BM_VoicemodThought.stages.voicemod_implant.label>
+
+  <!-- EN: voicemod implant -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_VoicemodThought.stages.voicemod_implant.labelSocial>implant modulateur de voix</BM_VoicemodThought.stages.voicemod_implant.labelSocial>
+
+</LanguageData>

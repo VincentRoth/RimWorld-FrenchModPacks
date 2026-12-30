@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Vespa.jobString>Produit un mécanoïde.</Mechanoid_Vespa.jobString>
+
+  <!-- EN: gestate Vespa -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Mechanoid_Vespa.label>produire une vespa</Mechanoid_Vespa.label>
+
+  <!-- EN: Gestate a Vespa mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mechanoid_Vespa.description>Produire un mécanoïde vespa.</Mechanoid_Vespa.description>
+
+</LanguageData>

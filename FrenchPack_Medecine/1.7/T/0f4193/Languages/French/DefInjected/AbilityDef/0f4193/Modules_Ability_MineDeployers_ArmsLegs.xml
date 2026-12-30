@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deploy explosive trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.label>piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.label>
+
+  <!-- EN: Launch and deploy an explosive IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège explosif improvisé.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy explosive trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.label>piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.label>
+
+  <!-- EN: Launch and deploy an explosive IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège explosif improvisé.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy explosive trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.label>piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.label>
+
+  <!-- EN: Launch and deploy an explosive IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège explosif improvisé.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy explosive trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.label>piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.label>
+
+  <!-- EN: Launch and deploy an explosive IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège explosif improvisé.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerExplosiveTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy antigrain trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.label>piège à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.label>
+
+  <!-- EN: Launch and deploy an antigrain warhead IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège à antimatière improvisé.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy antigrain trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.label>piège à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.label>
+
+  <!-- EN: Launch and deploy an antigrain warhead IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège à antimatière improvisé.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy antigrain trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.label>piège à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.label>
+
+  <!-- EN: Launch and deploy an antigrain warhead IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège à antimatière improvisé.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy antigrain trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.label>piège à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.label>
+
+  <!-- EN: Launch and deploy an antigrain warhead IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège à antimatière improvisé.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerAntigrainTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy firefoam trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.label>piège anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.label>
+
+  <!-- EN: Launch and deploy a firefoam IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège anti-incendie improvisé.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy firefoam trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.label>piège anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.label>
+
+  <!-- EN: Launch and deploy a firefoam IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège anti-incendie improvisé.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy firefoam trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.label>piège anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.label>
+
+  <!-- EN: Launch and deploy a firefoam IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège anti-incendie improvisé.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy firefoam trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.label>piège anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.label>
+
+  <!-- EN: Launch and deploy a firefoam IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège anti-incendie improvisé.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerFirefoamTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy smoke trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.label>piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.label>
+
+  <!-- EN: Launch and deploy a smoke IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège fumigène improvisé.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy smoke trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.label>piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.label>
+
+  <!-- EN: Launch and deploy a smoke IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège fumigène improvisé.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy smoke trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.label>piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.label>
+
+  <!-- EN: Launch and deploy a smoke IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège fumigène improvisé.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy smoke trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.label>piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.label>
+
+  <!-- EN: Launch and deploy a smoke IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège fumigène improvisé.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy EMP trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.label>piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.label>
+
+  <!-- EN: Launch and deploy an EMP IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège IEM improvisé.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy EMP trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.label>piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.label>
+
+  <!-- EN: Launch and deploy an EMP IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège IEM improvisé.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy EMP trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.label>piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.label>
+
+  <!-- EN: Launch and deploy an EMP IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège IEM improvisé.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy EMP trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.label>piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.label>
+
+  <!-- EN: Launch and deploy an EMP IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège IEM improvisé.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerEMPTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy incendiary trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.label>piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.label>
+
+  <!-- EN: Launch and deploy an incendiary IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège incendiaire improvisé.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy incendiary trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.label>piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.label>
+
+  <!-- EN: Launch and deploy an incendiary IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège incendiaire improvisé.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy incendiary trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.label>piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.label>
+
+  <!-- EN: Launch and deploy an incendiary IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège incendiaire improvisé.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy incendiary trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.label>piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.label>
+
+  <!-- EN: Launch and deploy an incendiary IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège incendiaire improvisé.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerIncendiaryTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+
+</LanguageData>

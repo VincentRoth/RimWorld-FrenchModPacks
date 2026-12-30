@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: upgrade sublink -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <UpgradeSublinkImplant.label>sous-lien d'amélioration</UpgradeSublinkImplant.label>
+
+  <!-- EN: An implant which increases the work speed of a mechanitor's mechs.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <UpgradeSublinkImplant.description>Un implant qui augmente la vitesse de travail des mécanoïdes d'un méchanitor.\n\nCet implant peut être installé jusqu'à 6 fois pour augmenter son effet.</UpgradeSublinkImplant.description>
+
+  <!-- EN: upgrade sublink -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <UpgradeSublinkImplant.labelNoun>sous-lien d'amélioration</UpgradeSublinkImplant.labelNoun>
+
+  <!-- EN: speed sublink -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SpeedSublinkImplant.label>sous-lien de vitesse</SpeedSublinkImplant.label>
+
+  <!-- EN: An implant which increases the work speed of a mechanitor's mechs.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SpeedSublinkImplant.description>Un implant qui augmente la vitesse de travail des mécanoïdes d'un méchanitor.\n\nCet implant peut être installé jusqu'à 6 fois pour augmenter son effet.</SpeedSublinkImplant.description>
+
+  <!-- EN: speed sublink -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <SpeedSublinkImplant.labelNoun>sous-lien de vitesse</SpeedSublinkImplant.labelNoun>
+
+</LanguageData>

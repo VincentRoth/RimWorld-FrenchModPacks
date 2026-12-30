@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Resource Produced: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>Ressource produite :</BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>
+
+  <!-- EN: Resource Amount: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>Quantité de ressource :</BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerMeatmakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: meatmaker module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerMeatmakerUtilityModule.label>module producteur de viande</BM_SpacerMeatmakerUtilityModule.label>
+
+  <!-- EN: An installed meatmaker utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMeatmakerUtilityModule.description>Un module utilitaire producteur de viande installé.</BM_SpacerMeatmakerUtilityModule.description>
+
+  <!-- EN: meatmaker module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerMeatmakerUtilityModule.labelNoun>module producteur de viande</BM_SpacerMeatmakerUtilityModule.labelNoun>
+
+  <!-- EN: Resource Produced: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>Ressource produite :</BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>
+
+  <!-- EN: Resource Amount: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>Quantité de ressource :</BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerLeathermakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: leathermaker module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerLeathermakerUtilityModule.label>module producteur de cuir</BM_SpacerLeathermakerUtilityModule.label>
+
+  <!-- EN: An installed leathermaker utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerLeathermakerUtilityModule.description>Un module utilitaire producteur de cuir installé.</BM_SpacerLeathermakerUtilityModule.description>
+
+  <!-- EN: leathermaker module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerLeathermakerUtilityModule.labelNoun>module producteur de cuir</BM_SpacerLeathermakerUtilityModule.labelNoun>
+
+</LanguageData>

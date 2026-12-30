@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerVenomFangsCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerVenomFangsCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerVenomFangsCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerVenomFangsCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: venom fangs module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerVenomFangsCombatModule.label>module crocs à venin</BM_SpacerVenomFangsCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into a jaw or any compatible artificial jaw replacement. This particular module is nearly identical to a standard venom fangs implant in terms of functionality. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerVenomFangsCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans la mâchoire ou dans toute mâchoire artificielle compatible. Ce module fonctionne presque exactement comme un implant crocs à venin ordinaire.</BM_SpacerVenomFangsCombatModule.description>
+
+</LanguageData>

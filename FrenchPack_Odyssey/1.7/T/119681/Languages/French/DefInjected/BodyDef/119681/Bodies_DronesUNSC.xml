@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: drone hover -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DroneHover.label>drone flottant</DroneHover.label>
+
+  <!-- EN: front left thruster -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DroneHover.corePart.parts.front_left_thruster.customLabel>propulseur avant gauche</DroneHover.corePart.parts.front_left_thruster.customLabel>
+
+  <!-- EN: back left thruster -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DroneHover.corePart.parts.back_left_thruster.customLabel>propulseur arrière gauche</DroneHover.corePart.parts.back_left_thruster.customLabel>
+
+  <!-- EN: front right thruster -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DroneHover.corePart.parts.front_right_thruster.customLabel>propulseur avant droit</DroneHover.corePart.parts.front_right_thruster.customLabel>
+
+  <!-- EN: back right thruster -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DroneHover.corePart.parts.back_right_thruster.customLabel>propulseur arrière droit</DroneHover.corePart.parts.back_right_thruster.customLabel>
+
+</LanguageData>

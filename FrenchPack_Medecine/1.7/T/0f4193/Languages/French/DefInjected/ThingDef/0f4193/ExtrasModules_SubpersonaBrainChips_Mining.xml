@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: miner subpersona -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerMinerSubpersonaChip.label>sous-persona de mineur</BM_SpacerMinerSubpersonaChip.label>
+
+  <!-- EN: An advanced brain implant designed to assist the user in mining and act as a digital encyclopedia on that particular subject. The subpersona can quickly and accurately analyze different types of stone, soil and ores to plan out the most efficient way to unearth them.\n\nA brain implant of such complexity requires time to synchronize with and adapt to its host in order to avoid excessive strain on the central nervous system, its effectiveness will slowly increase during this process. It's capable of syncing with other enhancements made to assist in similar tasks, greatly increasing efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMinerSubpersonaChip.description>Un implant cérébral avancé conçu pour assister son porteur dans l'extraction minière et lui servir d'encyclopédie numérique sur le sujet. La sous-persona peut analyser rapidement et précisément divers types de pierre, de sol et de minerai afin de trouver la façon la plus efficace de les extraire.\n\nUn implant cérébral d'une telle complexité a besoin de temps pour se synchroniser avec son porteur et s'y adapter, afin d'éviter une contrainte excessive sur le système nerveux central ; son efficacité augmente lentement au cours de ce processus. Il peut se synchroniser avec d'autres améliorations conçues pour des tâches semblables, ce qui accroît grandement l'efficacité.</BM_SpacerMinerSubpersonaChip.description>
+
+</LanguageData>

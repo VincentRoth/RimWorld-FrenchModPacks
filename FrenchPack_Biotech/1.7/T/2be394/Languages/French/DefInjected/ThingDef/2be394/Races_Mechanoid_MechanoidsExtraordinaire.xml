@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: vespa -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <Mechanoid_Vespa.label>vespa</Mechanoid_Vespa.label>
+
+  <!-- EN: Known for their beautiful forms and incredibly swift movements. More than half of vespa's body is made of pure gold.\nIn contrary to all other types of mechanoids, vespas tend to use cover whenever such is available. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mechanoid_Vespa.description>Réputées pour leurs belles formes et leurs mouvements incroyablement vifs. Plus de la moitié du corps d'une vespa est en or pur.\nContrairement à tous les autres types de mécanoïdes, les vespas ont tendance à se mettre à couvert dès que possible.</Mechanoid_Vespa.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Vespa.tools.left_fist.label>poing gauche</Mechanoid_Vespa.tools.left_fist.label>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Vespa.tools.right_fist.label>poing droit</Mechanoid_Vespa.tools.right_fist.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Vespa.tools.head.label>tête</Mechanoid_Vespa.tools.head.label>
+
+  <!-- EN: hound -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Mechanoid_Hound.label>limier</Mechanoid_Hound.label>
+
+  <!-- EN: Medium-sized combat mechanoids designed to put the enemy bases to ruins. They use the advanced grenade launchers mounted on their sides to try and blow up anything that gets in their sights. Getting close to them is not advisable due to the sharp, powerful claws installed on their front paws. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mechanoid_Hound.description>Des mécanoïdes de combat de taille moyenne conçus pour réduire les bases ennemies en ruines. Ils se servent des lance-grenades avancés montés sur leurs flancs pour tenter de faire sauter tout ce qui entre dans leur viseur. Il est déconseillé de s'en approcher, à cause des puissantes griffes acérées de leurs pattes avant.</Mechanoid_Hound.description>
+
+  <!-- EN: left claws -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <Mechanoid_Hound.tools.left_claws.label>griffes gauches</Mechanoid_Hound.tools.left_claws.label>
+
+  <!-- EN: right claws -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <Mechanoid_Hound.tools.right_claws.label>griffes droites</Mechanoid_Hound.tools.right_claws.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Hound.tools.head.label>tête</Mechanoid_Hound.tools.head.label>
+
+  <!-- EN: chimera -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Chimera.label>chimère</Mechanoid_Chimera.label>
+
+  <!-- EN: This strange type of a mechanoid was said to have been made out of scraps of deceased members of its own race. To defend themselves, chimeras use powerful inferno cannons as well as blades, which used to belong to scythers, installed on the tips of their curled tails. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mechanoid_Chimera.description>On raconte que cet étrange type de mécanoïde a été fabriqué à partir des restes de ses propres congénères. Pour se défendre, les chimères utilisent de puissants canons incendiaires ainsi que des lames ayant appartenu à des faucheurs, installées au bout de leur queue recourbée.</Mechanoid_Chimera.description>
+
+  <!-- EN: tail blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mechanoid_Chimera.tools.tail_blade.label>lame caudale</Mechanoid_Chimera.tools.tail_blade.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Chimera.tools.head.label>tête</Mechanoid_Chimera.tools.head.label>
+
+  <!-- EN: goliath -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <Mechanoid_Goliath.label>goliath</Mechanoid_Goliath.label>
+
+  <!-- EN: Type of a heavy mechanoid, unique in that it tends not to use any weapons, and instead relies on its great physical strength to knock out opponents.\nWhen a goliath gets close to dying, its inner auto-destruction program activates, causing a huge explosion -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mechanoid_Goliath.description>Un type de mécanoïde lourd, unique en ce qu'il n'utilise généralement aucune arme et compte plutôt sur sa grande force physique pour assommer ses adversaires.\nQuand un goliath est près de mourir, son programme interne d'autodestruction s'active et provoque une énorme explosion.</Mechanoid_Goliath.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Goliath.tools.left_fist.label>poing gauche</Mechanoid_Goliath.tools.left_fist.label>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Goliath.tools.right_fist.label>poing droit</Mechanoid_Goliath.tools.right_fist.label>
+
+  <!-- EN: kraken -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <Mechanoid_Kraken.label>kraken</Mechanoid_Kraken.label>
+
+  <!-- EN: Huge, grotesque-looking, combat mechanoids. Their four mechanical tentacles are deadly in melee fights - or so they say, as the heavy weaponry krakens tend to be carrying makes it so very rarely anyone even gets a chance to get close to one of them. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mechanoid_Kraken.description>D'énormes mécanoïdes de combat à l'allure grotesque. Leurs quatre tentacules mécaniques sont mortels en mêlée, du moins à ce qu'on dit, car l'armement lourd que les krakens portent généralement fait que très peu de gens ont l'occasion de s'en approcher.</Mechanoid_Kraken.description>
+
+  <!-- EN: first left tentacle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <Mechanoid_Kraken.tools.first_left_tentacle.label>premier tentacule gauche</Mechanoid_Kraken.tools.first_left_tentacle.label>
+
+  <!-- EN: first right tentacle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Mechanoid_Kraken.tools.first_right_tentacle.label>premier tentacule droit</Mechanoid_Kraken.tools.first_right_tentacle.label>
+
+  <!-- EN: second left tentacle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Mechanoid_Kraken.tools.second_left_tentacle.label>second tentacule gauche</Mechanoid_Kraken.tools.second_left_tentacle.label>
+
+  <!-- EN: second right tentacle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mechanoid_Kraken.tools.second_right_tentacle.label>second tentacule droit</Mechanoid_Kraken.tools.second_right_tentacle.label>
+
+</LanguageData>

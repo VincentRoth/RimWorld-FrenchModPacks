@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Crawler.jobString>Produit un mécanoïde.</Mech_Crawler.jobString>
+
+  <!-- EN: gestate crawler -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Mech_Crawler.label>produire un rampant</Mech_Crawler.label>
+
+  <!-- EN: Gestate a crawler mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mech_Crawler.description>Produire un mécanoïde rampant.</Mech_Crawler.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Flamebot.jobString>Produit un mécanoïde.</Mech_Flamebot.jobString>
+
+  <!-- EN: gestate flamebot -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Mech_Flamebot.label>produire un robot incendiaire</Mech_Flamebot.label>
+
+  <!-- EN: Gestate a flamebot mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mech_Flamebot.description>Produire un mécanoïde robot incendiaire.</Mech_Flamebot.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Skullywag.jobString>Produit un mécanoïde.</Mech_Skullywag.jobString>
+
+  <!-- EN: gestate skullywag -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Mech_Skullywag.label>produire une crânaille</Mech_Skullywag.label>
+
+  <!-- EN: Gestate a skullywag mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mech_Skullywag.description>Produire un mécanoïde crânaille.</Mech_Skullywag.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Assaulter.jobString>Produit un mécanoïde.</Mech_Assaulter.jobString>
+
+  <!-- EN: gestate assaulter -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Mech_Assaulter.label>produire un assaillant</Mech_Assaulter.label>
+
+  <!-- EN: Gestate an assaulter mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mech_Assaulter.description>Produire un mécanoïde assaillant.</Mech_Assaulter.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Mammoth.jobString>Produit un mécanoïde.</Mech_Mammoth.jobString>
+
+  <!-- EN: gestate mammoth -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Mech_Mammoth.label>produire un mammouth</Mech_Mammoth.label>
+
+  <!-- EN: Gestate a mammoth mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mech_Mammoth.description>Produire un mécanoïde mammouth.</Mech_Mammoth.description>
+
+</LanguageData>

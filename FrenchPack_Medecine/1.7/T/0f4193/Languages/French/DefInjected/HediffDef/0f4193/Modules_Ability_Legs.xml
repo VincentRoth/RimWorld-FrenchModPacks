@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLeapAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLeapAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLeapAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerLeapAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: leap module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BM_SpacerLeapAbilityModule.label>module de bond</BM_SpacerLeapAbilityModule.label>
+
+  <!-- EN: An installed leap ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerLeapAbilityModule.description>Un module de capacité de bond installé.</BM_SpacerLeapAbilityModule.description>
+
+  <!-- EN: leap module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BM_SpacerLeapAbilityModule.labelNoun>module de bond</BM_SpacerLeapAbilityModule.labelNoun>
+
+  <!-- EN: ability warmup -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerLeapAbilityModule_WarmupJammer.label>préparation de la capacité</BM_SpacerLeapAbilityModule_WarmupJammer.label>
+
+  <!-- EN: ability warmup -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerLeapAbilityModule_WarmupJammer.labelNoun>préparation de la capacité</BM_SpacerLeapAbilityModule_WarmupJammer.labelNoun>
+
+  <!-- EN: The mechanical leap ability is warming up. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerLeapAbilityModule_WarmupJammer.description>La capacité de bond mécanique est en cours de préparation.</BM_SpacerLeapAbilityModule_WarmupJammer.description>
+
+</LanguageData>

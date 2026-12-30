@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <ExtinguisherHunterDrone.label>drone extincteur</ExtinguisherHunterDrone.label>
+
+  <!-- EN: A security trap that deploys an extinguisher drone when fire is detected nearby. Useful for protecting sensitive areas from flames. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ExtinguisherHunterDrone.description>Un piège de sécurité qui déploie un drone extincteur lorsqu'un incendie est détecté à proximité. Utile pour protéger des flammes les zones sensibles.</ExtinguisherHunterDrone.description>
+
+  <!-- EN: Battery power -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Drone_FirefoamPopper.comps.CompMechPowerCell.labelOverride>Énergie de la batterie</Drone_FirefoamPopper.comps.CompMechPowerCell.labelOverride>
+
+  <!-- EN: Hey, this isn't the time to be reading tooltips! There's a fire breaking out! Put it out quick!!! -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Drone_FirefoamPopper.comps.CompMechPowerCell.tooltipOverride>Hé, ce n'est pas le moment de lire des infobulles ! Il y a le feu ! Éteignez ça, vite !!!</Drone_FirefoamPopper.comps.CompMechPowerCell.tooltipOverride>
+
+  <!-- EN: shell spike -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Drone_FirefoamPopper.tools.shell_spike.label>pointe de coque</Drone_FirefoamPopper.tools.shell_spike.label>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Drone_FirefoamPopper.label>drone extincteur</Drone_FirefoamPopper.label>
+
+  <!-- EN: A small autonomous drone designed to rush into flames and release firefoam. It sacrifices itself to extinguish fires before they can spread. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Drone_FirefoamPopper.description>Un petit drone autonome conçu pour se jeter dans les flammes et libérer de la mousse ignifuge. Il se sacrifie pour éteindre les incendies avant qu'ils ne se propagent.</Drone_FirefoamPopper.description>
+
+</LanguageData>

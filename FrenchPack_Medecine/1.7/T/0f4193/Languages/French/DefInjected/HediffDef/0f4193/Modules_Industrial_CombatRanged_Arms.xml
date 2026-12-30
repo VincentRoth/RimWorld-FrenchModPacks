@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: minigun -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMinigunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.minigun.label>minigun</BM_SpacerMinigunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.minigun.label>
+
+  <!-- EN: minigun -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMinigunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>minigun</BM_SpacerMinigunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMinigunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMinigunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMinigunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMinigunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: minigun module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerMinigunCombatModule.label>module minigun</BM_SpacerMinigunCombatModule.label>
+
+  <!-- EN: An installed minigun combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMinigunCombatModule.description>Un module de combat minigun installé.</BM_SpacerMinigunCombatModule.description>
+
+  <!-- EN: minigun module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerMinigunCombatModule.labelNoun>module minigun</BM_SpacerMinigunCombatModule.labelNoun>
+
+  <!-- EN: chain shotgun -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChainShotgunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.chain_shotgun.label>fusil à pompe automatique</BM_SpacerChainShotgunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.chain_shotgun.label>
+
+  <!-- EN: chain shotgun -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChainShotgunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>fusil à pompe automatique</BM_SpacerChainShotgunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChainShotgunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChainShotgunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChainShotgunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerChainShotgunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: chain shotgun module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerChainShotgunCombatModule.label>module fusil à pompe automatique</BM_SpacerChainShotgunCombatModule.label>
+
+  <!-- EN: An installed chain shotgun combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerChainShotgunCombatModule.description>Un module de combat fusil à pompe automatique installé.</BM_SpacerChainShotgunCombatModule.description>
+
+  <!-- EN: chain shotgun module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerChainShotgunCombatModule.labelNoun>module fusil à pompe automatique</BM_SpacerChainShotgunCombatModule.labelNoun>
+
+  <!-- EN: LMG -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLMGCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.LMG.label>mitrailleuse</BM_SpacerLMGCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.LMG.label>
+
+  <!-- EN: LMG -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLMGCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>mitrailleuse</BM_SpacerLMGCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLMGCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLMGCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLMGCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerLMGCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: LMG module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <BM_SpacerLMGCombatModule.label>module mitrailleuse</BM_SpacerLMGCombatModule.label>
+
+  <!-- EN: An installed LMG combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerLMGCombatModule.description>Un module de combat mitrailleuse installé.</BM_SpacerLMGCombatModule.description>
+
+  <!-- EN: LMG module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <BM_SpacerLMGCombatModule.labelNoun>module mitrailleuse</BM_SpacerLMGCombatModule.labelNoun>
+
+  <!-- EN: sniper rifle -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSniperRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.sniper_rifle.label>fusil de précision</BM_SpacerSniperRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.sniper_rifle.label>
+
+  <!-- EN: sniper rifle -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSniperRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>fusil de précision</BM_SpacerSniperRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSniperRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSniperRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSniperRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerSniperRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: sniper rifle module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerSniperRifleCombatModule.label>module fusil de précision</BM_SpacerSniperRifleCombatModule.label>
+
+  <!-- EN: An installed sniper rifle combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerSniperRifleCombatModule.description>Un module de combat fusil de précision installé.</BM_SpacerSniperRifleCombatModule.description>
+
+  <!-- EN: sniper rifle module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerSniperRifleCombatModule.labelNoun>module fusil de précision</BM_SpacerSniperRifleCombatModule.labelNoun>
+
+  <!-- EN: pump shotgun -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPumpShotgunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.pump_shotgun.label>fusil à pompe</BM_SpacerPumpShotgunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.pump_shotgun.label>
+
+  <!-- EN: pump shotgun -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPumpShotgunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>fusil à pompe</BM_SpacerPumpShotgunCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPumpShotgunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPumpShotgunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPumpShotgunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPumpShotgunCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: pump shotgun module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPumpShotgunCombatModule.label>module fusil à pompe</BM_SpacerPumpShotgunCombatModule.label>
+
+  <!-- EN: An installed pump shotgun combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPumpShotgunCombatModule.description>Un module de combat fusil à pompe installé.</BM_SpacerPumpShotgunCombatModule.description>
+
+  <!-- EN: pump shotgun module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPumpShotgunCombatModule.labelNoun>module fusil à pompe</BM_SpacerPumpShotgunCombatModule.labelNoun>
+
+  <!-- EN: heavy SMG -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerHeavySMGCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.heavy_SMG.label>pistolet-mitrailleur lourd</BM_SpacerHeavySMGCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.heavy_SMG.label>
+
+  <!-- EN: heavy SMG -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerHeavySMGCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>pistolet-mitrailleur lourd</BM_SpacerHeavySMGCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerHeavySMGCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHeavySMGCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerHeavySMGCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerHeavySMGCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: heavy SMG module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerHeavySMGCombatModule.label>module pistolet-mitrailleur lourd</BM_SpacerHeavySMGCombatModule.label>
+
+  <!-- EN: An installed heavy SMG combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerHeavySMGCombatModule.description>Un module de combat pistolet-mitrailleur lourd installé.</BM_SpacerHeavySMGCombatModule.description>
+
+  <!-- EN: heavy SMG module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerHeavySMGCombatModule.labelNoun>module pistolet-mitrailleur lourd</BM_SpacerHeavySMGCombatModule.labelNoun>
+
+  <!-- EN: assault rifle -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAssaultRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.assault_rifle.label>fusil d'assaut</BM_SpacerAssaultRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.assault_rifle.label>
+
+  <!-- EN: assault rifle -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAssaultRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>fusil d'assaut</BM_SpacerAssaultRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAssaultRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAssaultRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAssaultRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerAssaultRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: assault rifle module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerAssaultRifleCombatModule.label>module fusil d'assaut</BM_SpacerAssaultRifleCombatModule.label>
+
+  <!-- EN: An installed assault rifle combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerAssaultRifleCombatModule.description>Un module de combat fusil d'assaut installé.</BM_SpacerAssaultRifleCombatModule.description>
+
+  <!-- EN: assault rifle module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerAssaultRifleCombatModule.labelNoun>module fusil d'assaut</BM_SpacerAssaultRifleCombatModule.labelNoun>
+
+  <!-- EN: EMP launcher -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.EMP_launcher.label>lanceur IEM</BM_SpacerEMPLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.EMP_launcher.label>
+
+  <!-- EN: EMP launcher -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>lanceur IEM</BM_SpacerEMPLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerEMPLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: EMP launcher module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerEMPLauncherCombatModule.label>module lanceur IEM</BM_SpacerEMPLauncherCombatModule.label>
+
+  <!-- EN: An installed EMP launcher combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerEMPLauncherCombatModule.description>Un module de combat lanceur IEM installé.</BM_SpacerEMPLauncherCombatModule.description>
+
+  <!-- EN: EMP launcher module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerEMPLauncherCombatModule.labelNoun>module lanceur IEM</BM_SpacerEMPLauncherCombatModule.labelNoun>
+
+  <!-- EN: incendiary launcher -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerIncendiaryLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.incendiary_launcher.label>lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.incendiary_launcher.label>
+
+  <!-- EN: incendiary launcher -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerIncendiaryLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerIncendiaryLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerIncendiaryLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerIncendiaryLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerIncendiaryLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: incendiary launcher module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerIncendiaryLauncherCombatModule.label>module lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule.label>
+
+  <!-- EN: An installed incendiary launcher combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerIncendiaryLauncherCombatModule.description>Un module de combat lanceur incendiaire installé.</BM_SpacerIncendiaryLauncherCombatModule.description>
+
+  <!-- EN: incendiary launcher module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerIncendiaryLauncherCombatModule.labelNoun>module lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule.labelNoun>
+
+  <!-- EN: smoke launcher -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSmokeLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.smoke_launcher.label>lanceur de fumigène</BM_SpacerSmokeLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.smoke_launcher.label>
+
+  <!-- EN: smoke launcher -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSmokeLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>lanceur de fumigène</BM_SpacerSmokeLauncherCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSmokeLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSmokeLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerSmokeLauncherCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: smoke launcher module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BM_SpacerSmokeLauncherCombatModule.label>module lanceur de fumigène</BM_SpacerSmokeLauncherCombatModule.label>
+
+  <!-- EN: An installed smoke launcher combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerSmokeLauncherCombatModule.description>Un module de combat lanceur de fumigène installé.</BM_SpacerSmokeLauncherCombatModule.description>
+
+  <!-- EN: smoke launcher module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BM_SpacerSmokeLauncherCombatModule.labelNoun>module lanceur de fumigène</BM_SpacerSmokeLauncherCombatModule.labelNoun>
+
+</LanguageData>

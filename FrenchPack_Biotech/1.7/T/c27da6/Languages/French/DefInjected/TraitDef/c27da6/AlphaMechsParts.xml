@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: legate's tactics -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_LegateTactics.degreeDatas.legates_tactics.label>tactique du légat</MR_LegateTactics.degreeDatas.legates_tactics.label>
+
+  <!-- EN: The Legate's combat protocols are now one with {PAWN_nameDef}. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_LegateTactics.degreeDatas.legates_tactics.description>Les protocoles de combat du légat ne font plus qu'un avec {PAWN_nameDef}.</MR_LegateTactics.degreeDatas.legates_tactics.description>
+
+  <!-- EN: battle tactics -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_LegateTactics.modExtensions.0.label>tactique de combat</MR_LegateTactics.modExtensions.0.label>
+
+  <!-- EN: legate's tactics -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_LegateTactics.degreeDatas.legates_tactics.labelFemale>tactique du légat</MR_LegateTactics.degreeDatas.legates_tactics.labelFemale>
+
+  <!-- EN: scholar -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_Scholar.degreeDatas.scholar.label>érudit</MR_Scholar.degreeDatas.scholar.label>
+
+  <!-- EN: The Scriptomaton's chronicle protocol drives {PAWN_nameDef} to seek out books. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_Scholar.degreeDatas.scholar.description>Le protocole de chronique du scriptomaton pousse {PAWN_nameDef} à rechercher des livres.</MR_Scholar.degreeDatas.scholar.description>
+
+  <!-- EN: scholar -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_Scholar.degreeDatas.scholar.labelFemale>érudite</MR_Scholar.degreeDatas.scholar.labelFemale>
+
+</LanguageData>

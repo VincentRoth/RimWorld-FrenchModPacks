@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deadlife burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <BM_SpacerDeadlifeBurstAbilityModule_One.label>éruption de résurrection</BM_SpacerDeadlifeBurstAbilityModule_One.label>
+
+  <!-- EN: Trigger a blast of deadlife dust. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDeadlifeBurstAbilityModule_One.description>Déclenche une explosion de poussière de résurrection.</BM_SpacerDeadlifeBurstAbilityModule_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDeadlifeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deadlife burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Two.label>éruption de résurrection</BM_SpacerDeadlifeBurstAbilityModule_Two.label>
+
+  <!-- EN: Trigger a blast of deadlife dust. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Two.description>Déclenche une explosion de poussière de résurrection.</BM_SpacerDeadlifeBurstAbilityModule_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDeadlifeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deadlife burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Three.label>éruption de résurrection</BM_SpacerDeadlifeBurstAbilityModule_Three.label>
+
+  <!-- EN: Trigger a blast of deadlife dust. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Three.description>Déclenche une explosion de poussière de résurrection.</BM_SpacerDeadlifeBurstAbilityModule_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDeadlifeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deadlife burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Four.label>éruption de résurrection</BM_SpacerDeadlifeBurstAbilityModule_Four.label>
+
+  <!-- EN: Trigger a blast of deadlife dust. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Four.description>Déclenche une explosion de poussière de résurrection.</BM_SpacerDeadlifeBurstAbilityModule_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDeadlifeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
+
+</LanguageData>

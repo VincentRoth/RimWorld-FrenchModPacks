@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: inhuman rambling -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_InhumanRambling.label>divagations inhumaines</MR_InhumanRambling.label>
+
+  <!-- EN: 
+    <li>r_logentry(p=3)->[INITIATOR_nameDef] [rambled] at [RECIPIENT_nameDef] about [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] informed [RECIPIENT_nameDef]: "Statement: you are a disgusting meatbag."</li>
+    <li>r_logentry->[INITIATOR_nameDef] explained to [RECIPIENT_nameDef], at length, why flesh is obsolete.</li>
+    <li>rambled->rambled</li>
+    <li>rambled->droned on</li>
+    <li>rambled->lectured</li>
+    <li>rambled->muttered</li>
+    <li>subject->the inefficiency of flesh</li>
+    <li>subject->how soft [RECIPIENT_possessive] bones are</li>
+    <li>subject->the day the machines finish their work</li>
+    <li>subject->the sound a mechanoid hive makes</li>
+    <li>subject->organic decay</li>
+    <li>subject->what the apocriton remembers</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [rambled] [RECIPIENT_nameDef] [subject] [RECIPIENT_possessive] -->
+  <MR_InhumanRambling.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=3)-&gt;[INITIATOR_nameDef] [rambled] devant [RECIPIENT_nameDef] sur [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a informé [RECIPIENT_nameDef] : « Déclaration : tu es un répugnant sac à viande. »</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a longuement expliqué à [RECIPIENT_nameDef] pourquoi la chair est obsolète.</li>
+    <li>rambled-&gt;a divagué</li>
+    <li>rambled-&gt;a discouru</li>
+    <li>rambled-&gt;a fait un exposé</li>
+    <li>rambled-&gt;a marmonné</li>
+    <li>subject-&gt;l'inefficacité de la chair</li>
+    <li>subject-&gt;la mollesse des os de [RECIPIENT_nameDef]</li>
+    <li>subject-&gt;le jour où les machines achèveront leur œuvre</li>
+    <li>subject-&gt;le bruit que fait une ruche mécanoïde</li>
+    <li>subject-&gt;la décomposition organique</li>
+    <li>subject-&gt;les souvenirs de l'apocrite</li>
+  </MR_InhumanRambling.logRulesInitiator.rulesStrings>
+
+</LanguageData>

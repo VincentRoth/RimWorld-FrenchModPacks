@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmafang module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerPlasmaFangCombatModule.label>module croc plasmique</BM_SpacerPlasmaFangCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into a jaw or any compatible artificial jaw replacement. This particular model comes with a set of razor-sharp plasteel teeth and compact hydraulics that allow the user to bite with incredible force.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPlasmaFangCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans la mâchoire ou dans toute mâchoire artificielle compatible. Ce modèle comporte un jeu de dents en plastacier tranchantes comme des rasoirs et un système hydraulique compact qui permettent au porteur de mordre avec une force incroyable.\n\nIl a été amélioré avec des composants d'armes à plasma, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée plasmique.</BM_SpacerPlasmaFangCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monofang module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BM_SpacerMonoFangCombatModule.label>module croc monomoléculaire</BM_SpacerMonoFangCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into a jaw or any compatible artificial jaw replacement. This particular model comes with a set of razor-sharp plasteel teeth and compact hydraulics that allow the user to bite with incredible force.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMonoFangCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans la mâchoire ou dans toute mâchoire artificielle compatible. Ce modèle comporte un jeu de dents en plastacier tranchantes comme des rasoirs et un système hydraulique compact qui permettent au porteur de mordre avec une force incroyable.\n\nIl a été amélioré avec des composants d'armes monomoléculaires, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée mono-moléculaire.</BM_SpacerMonoFangCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeusFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerZeusFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeusFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerZeusFangCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: zeusfang module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BM_SpacerZeusFangCombatModule.label>module croc de Zeus</BM_SpacerZeusFangCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into a jaw or any compatible artificial jaw replacement. This particular model comes with a set of razor-sharp plasteel teeth and compact hydraulics that allow the user to bite with incredible force.\n\nIt has been enhanced using zeushammer components, resulting in combat performance and effectiveness comparable to that of a standard zeushammer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerZeusFangCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans la mâchoire ou dans toute mâchoire artificielle compatible. Ce modèle comporte un jeu de dents en plastacier tranchantes comme des rasoirs et un système hydraulique compact qui permettent au porteur de mordre avec une force incroyable.\n\nIl a été amélioré avec des composants de marteau de Zeus, ce qui lui donne des performances et une efficacité au combat comparables à celles d'un marteau de Zeus ordinaire.</BM_SpacerZeusFangCombatModule.description>
+
+</LanguageData>

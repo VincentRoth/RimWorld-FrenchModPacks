@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.label>scutum</LFM_Mech_Scutum.label>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.labelPlural>scutums</LFM_Mech_Scutum.labelPlural>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.labelMale>scutum</LFM_Mech_Scutum.labelMale>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.labelMalePlural>scutums</LFM_Mech_Scutum.labelMalePlural>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.labelFemale>scutum</LFM_Mech_Scutum.labelFemale>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.labelFemalePlural>scutums</LFM_Mech_Scutum.labelFemalePlural>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.0.label>scutum</LFM_Mech_Scutum.lifeStages.0.label>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.1.label>scutum</LFM_Mech_Scutum.lifeStages.1.label>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.0.labelPlural>scutums</LFM_Mech_Scutum.lifeStages.0.labelPlural>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.1.labelPlural>scutums</LFM_Mech_Scutum.lifeStages.1.labelPlural>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.0.labelMale>scutum</LFM_Mech_Scutum.lifeStages.0.labelMale>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.1.labelMale>scutum</LFM_Mech_Scutum.lifeStages.1.labelMale>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.0.labelMalePlural>scutums</LFM_Mech_Scutum.lifeStages.0.labelMalePlural>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.1.labelMalePlural>scutums</LFM_Mech_Scutum.lifeStages.1.labelMalePlural>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.0.labelFemale>scutum</LFM_Mech_Scutum.lifeStages.0.labelFemale>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.1.labelFemale>scutum</LFM_Mech_Scutum.lifeStages.1.labelFemale>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.0.labelFemalePlural>scutums</LFM_Mech_Scutum.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: scutum -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <LFM_Mech_Scutum.lifeStages.1.labelFemalePlural>scutums</LFM_Mech_Scutum.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

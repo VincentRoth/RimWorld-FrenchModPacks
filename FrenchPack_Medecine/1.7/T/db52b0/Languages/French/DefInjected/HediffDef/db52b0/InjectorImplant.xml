@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: injector implant -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <InjectorImplant.label>implant injecteur</InjectorImplant.label>
+
+  <!-- EN: an injector implant -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <InjectorImplant.labelNoun>un implant injecteur</InjectorImplant.labelNoun>
+
+  <!-- EN: An installed injector implant. A small reservoir in the chest holds up to five units of a single drug or hemogen pack, and a subdermal injector delivers one unit on command. Its reinforced casing also gives a small amount of armor. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <InjectorImplant.description>Un implant injecteur installé. Un petit réservoir placé dans la poitrine contient jusqu'à cinq doses d'une seule drogue ou cinq packs d'hémogène, et un injecteur sous-cutané en délivre une dose sur commande. Son boîtier renforcé apporte aussi un peu d'armure.</InjectorImplant.description>
+
+</LanguageData>

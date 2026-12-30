@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: quickjet jump -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <IM_QuickjetJump.label>saut à réaction</IM_QuickjetJump.label>
+
+  <!-- EN: Instantly jump to a distant location with a burst from a built-in jet engine.\n\nPress right-click to toggle the ability's autocast on/off. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <IM_QuickjetJump.description>Saute instantanément vers un endroit éloigné grâce à une poussée d'un moteur à réaction intégré.\n\nClic droit pour activer ou désactiver l'utilisation automatique de cette capacité.</IM_QuickjetJump.description>
+
+  <!-- EN: quickjet jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <IM_QuickjetJump.verbProperties.label>saut à réaction</IM_QuickjetJump.verbProperties.label>
+
+  <!-- EN: system merge -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : gogatio.mechanoidupgrades) : à relire -->
+  <IM_SystemMerge.label>fusion de systèmes</IM_SystemMerge.label>
+
+  <!-- EN: Connect and merge systems with another mechanoid, boosting its data processing and mobility, while reducing incoming damage by acting as backup for critical subsystems. Should the connection end prematurely by broadcaster's death, the receiver will suffer from severe system disruption.\n\nPress right-click to toggle the ability's autocast on/off. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <IM_SystemMerge.description>Se connecte à un autre mécanoïde et fusionne leurs systèmes, ce qui augmente son traitement de données et sa mobilité et réduit les dégâts subis en servant de secours aux sous-systèmes critiques. Si la connexion prend fin prématurément à la mort de l'émetteur, le récepteur subit une grave perturbation de ses systèmes.\n\nClic droit pour activer ou désactiver l'utilisation automatique de cette capacité.</IM_SystemMerge.description>
+
+  <!-- EN: system merge -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <IM_SystemMerge.verbProperties.label>fusion de systèmes</IM_SystemMerge.verbProperties.label>
+
+  <!-- EN: conceal -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <IM_Conceal.label>dissimulation</IM_Conceal.label>
+
+  <!-- EN: Activate a built-in optical cloak, turning invisible for a short time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <IM_Conceal.description>Active un camouflage optique intégré qui rend invisible pendant un court instant.</IM_Conceal.description>
+
+  <!-- EN: grapple pull -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <IM_GrapplePull.label>traction au grappin</IM_GrapplePull.label>
+
+  <!-- EN: Launch a grapple line at a target to stun and pull them into melee range. The chances of a successful grapple depend on the caster's shooting accuracy and the target's melee dodge chance. The target cannot exceed 1.5 body size. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <IM_GrapplePull.description>Lance un câble de grappin sur une cible pour l'étourdir et la tirer à portée de mêlée. Les chances de réussite dépendent de la précision de tir du lanceur et des chances d'esquive en mêlée de la cible. La taille corporelle de la cible ne peut pas dépasser 1,5.</IM_GrapplePull.description>
+
+  <!-- EN: crushing bind -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <IM_CrushingBind.label>étreinte broyeuse</IM_CrushingBind.label>
+
+  <!-- EN: Wrap around the target with a powerful synth-muscle tail in an attempt to crush them. The victim remains stunned for the duration of the ability, receiving 5 crushing damage to their torso every second for up to 8 seconds. Receiving any damage during the cast will interrupt it and put it on cooldown. Sufficiently skilled melee combatants will know how to anticipate and avoid the grab, making them impossible to bind. The target cannot exceed 1.5 body size.\n\nPress right-click to toggle the ability's autocast on/off. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <IM_CrushingBind.description>S'enroule autour de la cible avec une puissante queue en muscles synthétiques pour tenter de la broyer. La victime reste étourdie pendant toute la durée de la capacité et subit 5 dégâts d'écrasement au torse par seconde, pendant 8 secondes au maximum. Tout dégât subi pendant l'exécution l'interrompt et déclenche son temps de recharge. Les combattants assez doués au corps à corps savent anticiper et éviter la prise, ce qui les rend impossibles à étreindre. La taille corporelle de la cible ne peut pas dépasser 1,5.\n\nClic droit pour activer ou désactiver l'utilisation automatique de cette capacité.</IM_CrushingBind.description>
+
+</LanguageData>

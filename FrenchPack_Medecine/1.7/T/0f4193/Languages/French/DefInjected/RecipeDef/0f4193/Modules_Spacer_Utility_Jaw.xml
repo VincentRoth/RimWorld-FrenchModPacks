@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install silence module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerSilenceUtilityModule_InstallHuman.label>installer un module de silence</BM_SpacerSilenceUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a silence module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSilenceUtilityModule_InstallHuman.description>Installer un module de silence dans l'emplacement utilitaire de la partie du corps.</BM_SpacerSilenceUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing silence module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSilenceUtilityModule_InstallHuman.jobString>Installe un module de silence.</BM_SpacerSilenceUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install silence module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerSilenceUtilityModule_InstallHuman_Implant.label>installer un module de silence</BM_SpacerSilenceUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a silence module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSilenceUtilityModule_InstallHuman_Implant.description>Installer un module de silence dans l'emplacement utilitaire de la partie du corps.</BM_SpacerSilenceUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing silence module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSilenceUtilityModule_InstallHuman_Implant.jobString>Installe un module de silence.</BM_SpacerSilenceUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove silence module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerSilenceUtilityModule_RemoveFromReplacement.label>retirer un module de silence</BM_SpacerSilenceUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove silence module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSilenceUtilityModule_RemoveFromReplacement.description>Retirer un module de silence.</BM_SpacerSilenceUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing silence module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSilenceUtilityModule_RemoveFromReplacement.jobString>Retire un module de silence.</BM_SpacerSilenceUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove silence module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerSilenceUtilityModule_RemoveFromNatural.label>retirer un module de silence</BM_SpacerSilenceUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove silence module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSilenceUtilityModule_RemoveFromNatural.description>Retirer un module de silence.</BM_SpacerSilenceUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing silence module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSilenceUtilityModule_RemoveFromNatural.jobString>Retire un module de silence.</BM_SpacerSilenceUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install devourer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerDevourerUtilityModule_InstallHuman.label>installer un module dévoreur</BM_SpacerDevourerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a devourer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDevourerUtilityModule_InstallHuman.description>Installer un module dévoreur dans l'emplacement utilitaire de la partie du corps.</BM_SpacerDevourerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing devourer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDevourerUtilityModule_InstallHuman.jobString>Installe un module dévoreur.</BM_SpacerDevourerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install devourer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerDevourerUtilityModule_InstallHuman_Implant.label>installer un module dévoreur</BM_SpacerDevourerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a devourer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDevourerUtilityModule_InstallHuman_Implant.description>Installer un module dévoreur dans l'emplacement utilitaire de la partie du corps.</BM_SpacerDevourerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing devourer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDevourerUtilityModule_InstallHuman_Implant.jobString>Installe un module dévoreur.</BM_SpacerDevourerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove devourer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerDevourerUtilityModule_RemoveFromReplacement.label>retirer un module dévoreur</BM_SpacerDevourerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove devourer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDevourerUtilityModule_RemoveFromReplacement.description>Retirer un module dévoreur.</BM_SpacerDevourerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing devourer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDevourerUtilityModule_RemoveFromReplacement.jobString>Retire un module dévoreur.</BM_SpacerDevourerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove devourer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerDevourerUtilityModule_RemoveFromNatural.label>retirer un module dévoreur</BM_SpacerDevourerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove devourer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDevourerUtilityModule_RemoveFromNatural.description>Retirer un module dévoreur.</BM_SpacerDevourerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing devourer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDevourerUtilityModule_RemoveFromNatural.jobString>Retire un module dévoreur.</BM_SpacerDevourerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install voicemod module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerVoicemodUtilityModule_InstallHuman.label>installer un module modulateur de voix</BM_SpacerVoicemodUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a voicemod module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVoicemodUtilityModule_InstallHuman.description>Installer un module modulateur de voix dans l'emplacement utilitaire de la partie du corps.</BM_SpacerVoicemodUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing voicemod module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVoicemodUtilityModule_InstallHuman.jobString>Installe un module modulateur de voix.</BM_SpacerVoicemodUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install voicemod module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerVoicemodUtilityModule_InstallHuman_Implant.label>installer un module modulateur de voix</BM_SpacerVoicemodUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a voicemod module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVoicemodUtilityModule_InstallHuman_Implant.description>Installer un module modulateur de voix dans l'emplacement utilitaire de la partie du corps.</BM_SpacerVoicemodUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing voicemod module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVoicemodUtilityModule_InstallHuman_Implant.jobString>Installe un module modulateur de voix.</BM_SpacerVoicemodUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove voicemod module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerVoicemodUtilityModule_RemoveFromReplacement.label>retirer un module modulateur de voix</BM_SpacerVoicemodUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove voicemod module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVoicemodUtilityModule_RemoveFromReplacement.description>Retirer un module modulateur de voix.</BM_SpacerVoicemodUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing voicemod module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVoicemodUtilityModule_RemoveFromReplacement.jobString>Retire un module modulateur de voix.</BM_SpacerVoicemodUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove voicemod module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerVoicemodUtilityModule_RemoveFromNatural.label>retirer un module modulateur de voix</BM_SpacerVoicemodUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove voicemod module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVoicemodUtilityModule_RemoveFromNatural.description>Retirer un module modulateur de voix.</BM_SpacerVoicemodUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing voicemod module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVoicemodUtilityModule_RemoveFromNatural.jobString>Retire un module modulateur de voix.</BM_SpacerVoicemodUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install devourer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerDevourerUtilityModule_InstallAnimal.label>installer un module dévoreur</BM_SpacerDevourerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a devourer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDevourerUtilityModule_InstallAnimal.description>Installer un module dévoreur dans l'emplacement utilitaire de la partie du corps.</BM_SpacerDevourerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing devourer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDevourerUtilityModule_InstallAnimal.jobString>Installe un module dévoreur.</BM_SpacerDevourerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install devourer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerDevourerUtilityModule_InstallAnimal_Implant.label>installer un module dévoreur</BM_SpacerDevourerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a devourer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDevourerUtilityModule_InstallAnimal_Implant.description>Installer un module dévoreur dans l'emplacement utilitaire de la partie du corps.</BM_SpacerDevourerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing devourer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDevourerUtilityModule_InstallAnimal_Implant.jobString>Installe un module dévoreur.</BM_SpacerDevourerUtilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

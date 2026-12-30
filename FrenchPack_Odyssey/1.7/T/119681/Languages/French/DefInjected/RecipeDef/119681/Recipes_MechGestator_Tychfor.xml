@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Fighter.jobString>Produit un mécanoïde.</Fighter.jobString>
+
+  <!-- EN: gestate fighter -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Fighter.label>produire un combattant</Fighter.label>
+
+  <!-- EN: Gestate a fighter mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Fighter.description>Produire un mécanoïde combattant.</Fighter.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Trooper.jobString>Produit un mécanoïde.</Trooper.jobString>
+
+  <!-- EN: gestate trooper -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Trooper.label>produire un soldat</Trooper.label>
+
+  <!-- EN: Gestate a trooper mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Trooper.description>Produire un mécanoïde soldat.</Trooper.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Enforcer.jobString>Produit un mécanoïde.</Enforcer.jobString>
+
+  <!-- EN: gestate enforcer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Enforcer.label>produire un exécuteur</Enforcer.label>
+
+  <!-- EN: Gestate a enforcer mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Enforcer.description>Produire un mécanoïde exécuteur.</Enforcer.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Hunter.jobString>Produit un mécanoïde.</Hunter.jobString>
+
+  <!-- EN: gestate hunter -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Hunter.label>produire un chasseur</Hunter.label>
+
+  <!-- EN: Gestate a hunter mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Hunter.description>Produire un mécanoïde chasseur.</Hunter.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Juggernaut.jobString>Produit un mécanoïde.</Juggernaut.jobString>
+
+  <!-- EN: gestate juggernaut -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Juggernaut.label>produire un juggernaut</Juggernaut.label>
+
+  <!-- EN: Gestate a juggernaut mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Juggernaut.description>Produire un mécanoïde juggernaut.</Juggernaut.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <JuggernautMajor.jobString>Produit un mécanoïde.</JuggernautMajor.jobString>
+
+  <!-- EN: gestate juggernaut major -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <JuggernautMajor.label>produire un juggernaut major</JuggernautMajor.label>
+
+  <!-- EN: Gestate a juggernaut major mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <JuggernautMajor.description>Produire un mécanoïde juggernaut major.</JuggernautMajor.description>
+
+</LanguageData>

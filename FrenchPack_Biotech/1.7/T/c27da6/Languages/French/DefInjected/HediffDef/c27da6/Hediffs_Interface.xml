@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanoid neural link -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_NeuralInterface.label>lien neuronal mécanoïde</MR_NeuralInterface.label>
+
+  <!-- EN: a mechanoid neural link -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_NeuralInterface.labelNoun>un lien neuronal mécanoïde</MR_NeuralInterface.labelNoun>
+
+  <!-- EN: A repurposed mechlink, transformed into an artificial nervous system which completely replaces the target's. That mechlink is what controls the dormant machine spirit living inside repurposed mechanoid implants. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_NeuralInterface.description>Un mécalien reconverti en un système nerveux artificiel qui remplace entièrement celui de la cible. C'est lui qui contrôle l'esprit machine en sommeil dans les implants mécanoïdes reconvertis.</MR_NeuralInterface.description>
+
+  <!-- EN: mechanoid sublink -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_Sublink.label>sous-lien mécanoïde</MR_Sublink.label>
+
+  <!-- EN: a mechanoid sublink -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_Sublink.labelNoun>un sous-lien mécanoïde</MR_Sublink.labelNoun>
+
+  <!-- EN: A lattice extension threaded off the mechanoid neural link. It carries no signal of its own. It widens the one already there, so more of the machine inside the body can be held under control at once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_Sublink.description>Une extension de réseau greffée sur le lien neuronal mécanoïde. Elle ne transporte aucun signal propre. Elle élargit celui qui existe déjà, afin de garder sous contrôle une plus grande part de la machine présente dans le corps.</MR_Sublink.description>
+
+  <!-- EN: x1 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x1.label>x1</MR_Sublink.stages.x1.label>
+
+  <!-- EN: x2 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x2.label>x2</MR_Sublink.stages.x2.label>
+
+  <!-- EN: x3 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x3.label>x3</MR_Sublink.stages.x3.label>
+
+  <!-- EN: x4 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x4.label>x4</MR_Sublink.stages.x4.label>
+
+  <!-- EN: x5 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x5.label>x5</MR_Sublink.stages.x5.label>
+
+  <!-- EN: x6 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x6.label>x6</MR_Sublink.stages.x6.label>
+
+  <!-- EN: x7 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x7.label>x7</MR_Sublink.stages.x7.label>
+
+  <!-- EN: x8 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x8.label>x8</MR_Sublink.stages.x8.label>
+
+  <!-- EN: x9 -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <MR_Sublink.stages.x9.label>x9</MR_Sublink.stages.x9.label>
+
+</LanguageData>

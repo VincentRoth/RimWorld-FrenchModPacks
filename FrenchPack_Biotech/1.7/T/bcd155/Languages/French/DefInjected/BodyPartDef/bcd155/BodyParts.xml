@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: power claw -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_PowerClaw.label>griffe énergétique</LFM_PowerClaw.label>
+
+  <!-- EN: body ring -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_MechanicalTaintorBodyFirstRing.labelShort>anneau corporel</LFM_MechanicalTaintorBodyFirstRing.labelShort>
+
+  <!-- EN: first body ring -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_MechanicalTaintorBodyFirstRing.label>premier anneau corporel</LFM_MechanicalTaintorBodyFirstRing.label>
+
+  <!-- EN: body ring -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_MechanicalTaintorBodySecondRing.labelShort>anneau corporel</LFM_MechanicalTaintorBodySecondRing.labelShort>
+
+  <!-- EN: second body ring -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <LFM_MechanicalTaintorBodySecondRing.label>deuxième anneau corporel</LFM_MechanicalTaintorBodySecondRing.label>
+
+  <!-- EN: body ring -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_MechanicalTaintorBodyThirdRing.labelShort>anneau corporel</LFM_MechanicalTaintorBodyThirdRing.labelShort>
+
+  <!-- EN: third body ring -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_MechanicalTaintorBodyThirdRing.label>troisième anneau corporel</LFM_MechanicalTaintorBodyThirdRing.label>
+
+</LanguageData>

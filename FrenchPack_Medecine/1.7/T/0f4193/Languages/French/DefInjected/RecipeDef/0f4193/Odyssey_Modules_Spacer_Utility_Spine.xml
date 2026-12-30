@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install hover module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerHoverUtilityModule_InstallHuman.label>installer un module de lévitation</BM_SpacerHoverUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a hover module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHoverUtilityModule_InstallHuman.description>Installer un module de lévitation dans l'emplacement utilitaire de la partie du corps.</BM_SpacerHoverUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing hover module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHoverUtilityModule_InstallHuman.jobString>Installe un module de lévitation.</BM_SpacerHoverUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove hover module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerHoverUtilityModule_RemoveFromReplacement.label>retirer un module de lévitation</BM_SpacerHoverUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove hover module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHoverUtilityModule_RemoveFromReplacement.description>Retirer un module de lévitation.</BM_SpacerHoverUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing hover module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHoverUtilityModule_RemoveFromReplacement.jobString>Retire un module de lévitation.</BM_SpacerHoverUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install hover module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerHoverUtilityModule_InstallAnimal.label>installer un module de lévitation</BM_SpacerHoverUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a hover module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHoverUtilityModule_InstallAnimal.description>Installer un module de lévitation dans l'emplacement utilitaire de la partie du corps.</BM_SpacerHoverUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing hover module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHoverUtilityModule_InstallAnimal.jobString>Installe un module de lévitation.</BM_SpacerHoverUtilityModule_InstallAnimal.jobString>
+
+</LanguageData>

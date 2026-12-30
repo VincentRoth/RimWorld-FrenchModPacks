@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Activate pyroprojector -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <BM_AuraModule_Attack_Pyro.label>activer le pyroprojecteur</BM_AuraModule_Attack_Pyro.label>
+
+  <!-- EN: Activate this person's pyroprojector module. It will produce great amounts of heat and apply fire damage to anything within range. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_AuraModule_Attack_Pyro.description>Active le module pyroprojecteur de cette personne. Il produit une grande quantité de chaleur et inflige des dégâts de feu à tout ce qui se trouve à sa portée.</BM_AuraModule_Attack_Pyro.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_AuraModule_Attack_Pyro.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_AuraModule_Attack_Pyro.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: Activate magprojector -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_AuraModule_Attack_Mag.label>activer le magprojecteur</BM_AuraModule_Attack_Mag.label>
+
+  <!-- EN: Activate this person's magprojector module. It will produce electromagnetic disturbances that damage and stun any nearby electronic equipment, mechanoids or users of certain implants. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_AuraModule_Attack_Mag.description>Active le module magprojecteur de cette personne. Il produit des perturbations électromagnétiques qui endommagent et étourdissent les équipements électroniques, les mécanoïdes et les porteurs de certains implants à proximité.</BM_AuraModule_Attack_Mag.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_AuraModule_Attack_Mag.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_AuraModule_Attack_Mag.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: Activate medprojector -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_AuraModule_Attack_Med.label>activer le médiprojecteur</BM_AuraModule_Attack_Med.label>
+
+  <!-- EN: Activate this person's medprojector module. It will heal anyone within range. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_AuraModule_Attack_Med.description>Active le module médiprojecteur de cette personne. Il soigne quiconque se trouve à sa portée.</BM_AuraModule_Attack_Med.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_AuraModule_Attack_Med.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_AuraModule_Attack_Med.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: Activate radprojector -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <BM_AuraModule_Attack_Rad.label>activer le radprojecteur</BM_AuraModule_Attack_Rad.label>
+
+  <!-- EN: Activate this person's radprojector module. It will produce great amounts harmful radiation, causing toxic buildup in anything within range. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_AuraModule_Attack_Rad.description>Active le module radprojecteur de cette personne. Il produit une grande quantité de radiations nocives, qui causent une accumulation toxique chez tout ce qui se trouve à sa portée.</BM_AuraModule_Attack_Rad.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_AuraModule_Attack_Rad.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_AuraModule_Attack_Rad.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: Activate cryoprojector -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <BM_AuraModule_Attack_Cryo.label>activer le cryoprojecteur</BM_AuraModule_Attack_Cryo.label>
+
+  <!-- EN: Activate this person's cryoprojector module. It will cool down any enclosed spaces and cause hypothermia in anything within range. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_AuraModule_Attack_Cryo.description>Active le module cryoprojecteur de cette personne. Il refroidit les espaces clos et provoque une hypothermie chez tout ce qui se trouve à sa portée.</BM_AuraModule_Attack_Cryo.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_AuraModule_Attack_Cryo.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_AuraModule_Attack_Cryo.comps.CompRequiresHediffFuel.noFuel>
+
+</LanguageData>

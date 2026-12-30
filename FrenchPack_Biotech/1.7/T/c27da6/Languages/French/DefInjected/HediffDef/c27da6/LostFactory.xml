@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: rocket slinger's rocket depository -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <MR_MechLungRocketSlinger.label>réserve de roquettes de frondeur à réaction</MR_MechLungRocketSlinger.label>
+
+  <!-- EN: a rocket slinger's rocket depository -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <MR_MechLungRocketSlinger.labelNoun>une réserve de roquettes de frondeur à réaction</MR_MechLungRocketSlinger.labelNoun>
+
+  <!-- EN: A Rocket Slinger's reactive launcher, attached to a bionic lung. It holds a small rocket that can be launched at will, flying over obstacles and hitting the target with the power of a mortar shell. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLungRocketSlinger.description>Le lanceur réactif d'un frondeur à réaction, fixé à un poumon bionique. Il contient une petite roquette qui peut être tirée à volonté, passe au-dessus des obstacles et frappe la cible avec la puissance d'un obus de mortier.</MR_MechLungRocketSlinger.description>
+
+  <!-- EN: biomechanical rocket depository -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungRocketSlinger.modExtensions.0.label>réserve de roquettes biomécanique</MR_MechLungRocketSlinger.modExtensions.0.label>
+
+  <!-- EN: An artillery mechanoid's reactive launcher, attached to a bionic lung. It holds a small rocket that can be launched at will, flying over obstacles and hitting the target with the power of a mortar shell. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungRocketSlinger.modExtensions.0.description>Le lanceur réactif d'un mécanoïde d'artillerie, fixé à un poumon bionique. Il contient une petite roquette qui peut être tirée à volonté, passe au-dessus des obstacles et frappe la cible avec la puissance d'un obus de mortier.</MR_MechLungRocketSlinger.modExtensions.0.description>
+
+  <!-- EN: Lost Factory Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungRocketSlinger.modExtensions.1.modName>Lost Factory Mechanoids</MR_MechLungRocketSlinger.modExtensions.1.modName>
+
+  <!-- EN: Rocket Slinger -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungRocketSlinger.modExtensions.1.mech>frondeur à réaction</MR_MechLungRocketSlinger.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLungRocketSlinger.stages.uncontrolled.label>non contrôlé</MR_MechLungRocketSlinger.stages.uncontrolled.label>
+
+  <!-- EN: slinger's leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechLegSlinger.label>jambe de frondeur</MR_MechLegSlinger.label>
+
+  <!-- EN: a slinger's leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechLegSlinger.labelNoun>une jambe de frondeur</MR_MechLegSlinger.labelNoun>
+
+  <!-- EN: A mechanical leg, detached from a Slinger and reshaped to fit the human body as a full leg replacement. In a fight, each attack signals its owner to fall back to a safer position, encouraging hit-and-run tactics. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLegSlinger.description>Une jambe mécanique, prélevée sur un frondeur et remodelée pour servir au corps humain de remplacement de jambe complet. Au combat, chaque attaque signale à son porteur de se replier vers une position plus sûre, ce qui encourage la tactique du harcèlement.</MR_MechLegSlinger.description>
+
+  <!-- EN: biomechanical skirmish leg -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegSlinger.modExtensions.0.label>jambe d'escarmouche biomécanique</MR_MechLegSlinger.modExtensions.0.label>
+
+  <!-- EN: A mechanical leg, detached from a skirmisher mechanoid and reshaped to fit the human body as a full leg replacement. In a fight, each attack signals its owner to fall back to a safer position, encouraging hit-and-run tactics. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegSlinger.modExtensions.0.description>Une jambe mécanique, prélevée sur un mécanoïde d'escarmouche et remodelée pour servir au corps humain de remplacement de jambe complet. Au combat, chaque attaque signale à son porteur de se replier vers une position plus sûre, ce qui encourage la tactique du harcèlement.</MR_MechLegSlinger.modExtensions.0.description>
+
+  <!-- EN: Lost Factory Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegSlinger.modExtensions.1.modName>Lost Factory Mechanoids</MR_MechLegSlinger.modExtensions.1.modName>
+
+  <!-- EN: Slinger -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegSlinger.modExtensions.1.mech>frondeur</MR_MechLegSlinger.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLegSlinger.stages.uncontrolled.label>non contrôlé</MR_MechLegSlinger.stages.uncontrolled.label>
+
+  <!-- EN: arbiter's EMP shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechLiverArbiter.label>bouclier IEM d'arbitre</MR_MechLiverArbiter.label>
+
+  <!-- EN: an arbiter's EMP shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechLiverArbiter.labelNoun>un bouclier IEM d'arbitre</MR_MechLiverArbiter.labelNoun>
+
+  <!-- EN: An Arbiter's energy coil works as perfect EMP shielding, protecting its owner from the negative effects of EMP on their implants. It has the opposite effect on enemy machinery that attacks its owner up close. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLiverArbiter.description>La bobine d'énergie d'un arbitre constitue un parfait blindage IEM, qui protège son porteur des effets négatifs des IEM sur ses implants. Elle a l'effet inverse sur les machines ennemies qui l'attaquent de près.</MR_MechLiverArbiter.description>
+
+  <!-- EN: biomechanical EMP shield -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverArbiter.modExtensions.0.label>bouclier IEM biomécanique</MR_MechLiverArbiter.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's energy coil works as perfect EMP shielding, protecting its owner from the negative effects of EMP on their implants. It has the opposite effect on enemy machinery that attacks its owner up close. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverArbiter.modExtensions.0.description>La bobine d'énergie d'un mécanoïde constitue un parfait blindage IEM, qui protège son porteur des effets négatifs des IEM sur ses implants. Elle a l'effet inverse sur les machines ennemies qui l'attaquent de près.</MR_MechLiverArbiter.modExtensions.0.description>
+
+  <!-- EN: Lost Factory Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverArbiter.modExtensions.1.modName>Lost Factory Mechanoids</MR_MechLiverArbiter.modExtensions.1.modName>
+
+  <!-- EN: Arbiter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverArbiter.modExtensions.1.mech>arbitre</MR_MechLiverArbiter.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLiverArbiter.stages.uncontrolled.label>non contrôlé</MR_MechLiverArbiter.stages.uncontrolled.label>
+
+  <!-- EN: taintor's waste recycler -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechStomachTaintor.label>recycleur de déchets de souilleur</MR_MechStomachTaintor.label>
+
+  <!-- EN: a taintor's waste recycler -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechStomachTaintor.labelNoun>un recycleur de déchets de souilleur</MR_MechStomachTaintor.labelNoun>
+
+  <!-- EN: A Taintor's waste recycler, fitted inside a human body. It is considered illegal and immoral everywhere except the Rim, where other ways of disposing of waste rarely exist. Despite its questionable morality, this machinery is highly efficient at keeping a human body running, at least until the wastepacks run out. It gives no protection from the toxins on its own and leaves an awful taste on a natural tongue. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachTaintor.description>Le recycleur de déchets d'un souilleur, logé dans un corps humain. Il est jugé illégal et immoral partout sauf dans la Bordure, où il existe rarement d'autres moyens de se débarrasser des déchets. Malgré sa moralité douteuse, cette machinerie est très efficace pour faire tourner un corps humain, du moins jusqu'à épuisement des déchets toxiques. Elle ne protège pas d'elle-même contre les toxines et laisse un goût affreux sur une langue naturelle.</MR_MechStomachTaintor.description>
+
+  <!-- EN: biomechanical waste recycler -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachTaintor.modExtensions.0.label>recycleur de déchets biomécanique</MR_MechStomachTaintor.modExtensions.0.label>
+
+  <!-- EN: A polluter mechanoid's waste recycler, fitted inside a human body. It is considered illegal and immoral everywhere except the Rim, where other ways of disposing of waste rarely exist. Despite its questionable morality, this machinery is highly efficient at keeping a human body running, at least until the wastepacks run out. It gives no protection from the toxins on its own and leaves an awful taste on a natural tongue. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachTaintor.modExtensions.0.description>Le recycleur de déchets d'un mécanoïde pollueur, logé dans un corps humain. Il est jugé illégal et immoral partout sauf dans la Bordure, où il existe rarement d'autres moyens de se débarrasser des déchets. Malgré sa moralité douteuse, cette machinerie est très efficace pour faire tourner un corps humain, du moins jusqu'à épuisement des déchets toxiques. Elle ne protège pas d'elle-même contre les toxines et laisse un goût affreux sur une langue naturelle.</MR_MechStomachTaintor.modExtensions.0.description>
+
+  <!-- EN: Lost Factory Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachTaintor.modExtensions.1.modName>Lost Factory Mechanoids</MR_MechStomachTaintor.modExtensions.1.modName>
+
+  <!-- EN: Taintor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachTaintor.modExtensions.1.mech>souilleur</MR_MechStomachTaintor.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachTaintor.stages.uncontrolled.label>non contrôlé</MR_MechStomachTaintor.stages.uncontrolled.label>
+
+  <!-- EN: scutum's receiver -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechEarScutum.label>récepteur de scutum</MR_MechEarScutum.label>
+
+  <!-- EN: a scutum's receiver -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechEarScutum.labelNoun>un récepteur de scutum</MR_MechEarScutum.labelNoun>
+
+  <!-- EN: The signal receiver of a Scutum, now used as a multipurpose media player able to project audio directly inside its owner's head. A pair of them offers full 360-degree sound for the best experience. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEarScutum.description>Le récepteur de signal d'un scutum, désormais utilisé comme lecteur multimédia polyvalent capable de projeter du son directement dans la tête de son porteur. Une paire offre un son complet à 360 degrés pour une expérience optimale.</MR_MechEarScutum.description>
+
+  <!-- EN: biomechanical receiver -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarScutum.modExtensions.0.label>récepteur biomécanique</MR_MechEarScutum.modExtensions.0.label>
+
+  <!-- EN: The signal receiver of a mechanoid, now used as a multipurpose media player able to project audio directly inside its owner's head. A pair of them offers full 360-degree sound for the best experience. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarScutum.modExtensions.0.description>Le récepteur de signal d'un mécanoïde, désormais utilisé comme lecteur multimédia polyvalent capable de projeter du son directement dans la tête de son porteur. Une paire offre un son complet à 360 degrés pour une expérience optimale.</MR_MechEarScutum.modExtensions.0.description>
+
+  <!-- EN: Lost Factory Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarScutum.modExtensions.1.modName>Lost Factory Mechanoids</MR_MechEarScutum.modExtensions.1.modName>
+
+  <!-- EN: Scutum -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarScutum.modExtensions.1.mech>scutum</MR_MechEarScutum.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEarScutum.stages.uncontrolled.label>non contrôlé</MR_MechEarScutum.stages.uncontrolled.label>
+
+  <!-- EN: strike and move -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_StrikeAndMove.label>frapper et bouger</MR_StrikeAndMove.label>
+
+  <!-- EN: Moving faster after an attack. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_StrikeAndMove.description>Se déplace plus vite après une attaque.</MR_StrikeAndMove.description>
+
+  <!-- EN: strike and move -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_StrikeAndMove.labelNoun>frapper et bouger</MR_StrikeAndMove.labelNoun>
+
+</LanguageData>

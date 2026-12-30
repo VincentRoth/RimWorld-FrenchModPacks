@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: neural link adaptation -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_AdaptationNerveRewrite.label>adaptation au lien neuronal</MR_AdaptationNerveRewrite.label>
+
+  <!-- EN: Mechanites from the repurposed mechanoid neural link are in the process of converting organic matter into a machine interface. A very painful process where each nerve in the body is fired and replaced. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AdaptationNerveRewrite.description>Les mécanites du lien neuronal mécanoïde reconverti sont en train de transformer la matière organique en interface machine. Un processus très douloureux, au cours duquel chaque nerf du corps est brûlé et remplacé.</MR_AdaptationNerveRewrite.description>
+
+  <!-- EN: neural link adaptation -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_AdaptationNerveRewrite.labelNoun>adaptation au lien neuronal</MR_AdaptationNerveRewrite.labelNoun>
+
+  <!-- EN: tissue rejection -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_AdaptationTissueRejection.label>rejet des tissus</MR_AdaptationTissueRejection.label>
+
+  <!-- EN: Mechanites are displacing living muscle, and the body has not agreed to it yet. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AdaptationTissueRejection.description>Des mécanites prennent la place des muscles vivants, et le corps ne l'a pas encore accepté.</MR_AdaptationTissueRejection.description>
+
+  <!-- EN: tissue rejection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_AdaptationTissueRejection.labelNoun>rejet des tissus</MR_AdaptationTissueRejection.labelNoun>
+
+  <!-- EN: merging flesh -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AdaptationSkinGraft.label>fusion de la chair</MR_AdaptationSkinGraft.label>
+
+  <!-- EN: The new shell is still merging with the flesh under it. Every wound hurts twice as much until it settles. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AdaptationSkinGraft.description>La nouvelle carapace fusionne encore avec la chair qu'elle recouvre. Chaque blessure fait deux fois plus mal jusqu'à ce qu'elle soit en place.</MR_AdaptationSkinGraft.description>
+
+  <!-- EN: merging flesh -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AdaptationSkinGraft.labelNoun>fusion de la chair</MR_AdaptationSkinGraft.labelNoun>
+
+  <!-- EN: apocriton nightmares -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_AdaptationApocritonNightmares.label>cauchemars de l'apocrite</MR_AdaptationApocritonNightmares.label>
+
+  <!-- EN: Statement: THIS IS NOT OVER, MEATBAG! -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AdaptationApocritonNightmares.description>Déclaration : CE N'EST PAS FINI, SAC À VIANDE !</MR_AdaptationApocritonNightmares.description>
+
+  <!-- EN: mechanoid nightmares -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_AdaptationApocritonNightmares.modExtensions.0.label>cauchemars mécanoïdes</MR_AdaptationApocritonNightmares.modExtensions.0.label>
+
+  <!-- EN: apocriton nightmares -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_AdaptationApocritonNightmares.labelNoun>cauchemars de l'apocrite</MR_AdaptationApocritonNightmares.labelNoun>
+
+  <!-- EN: overheated -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_AdaptationConquerorOverheated.label>surchauffe</MR_AdaptationConquerorOverheated.label>
+
+  <!-- EN: The new processor is overheating as the body adjusts to its foreign parts. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AdaptationConquerorOverheated.description>Le nouveau processeur surchauffe pendant que le corps s'adapte à ses pièces étrangères.</MR_AdaptationConquerorOverheated.description>
+
+  <!-- EN: overheated -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_AdaptationConquerorOverheated.labelNoun>surchauffe</MR_AdaptationConquerorOverheated.labelNoun>
+
+</LanguageData>

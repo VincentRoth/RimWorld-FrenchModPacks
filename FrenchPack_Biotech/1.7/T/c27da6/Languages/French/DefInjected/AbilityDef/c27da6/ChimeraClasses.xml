@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hive puppet -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <MR_HivePuppet.label>marionnette de la ruche</MR_HivePuppet.label>
+
+  <!-- EN: Seize the target's mind through the hive for a few seconds and turn it against its own side. The more psychically sensitive the target, the longer it lasts. The psychically deaf are immune. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_HivePuppet.description>S'empare de l'esprit de la cible par l'intermédiaire de la ruche pendant quelques secondes et la retourne contre son propre camp. Plus la cible est sensible au psychique, plus l'effet dure. Les personnes psychiquement hermétiques sont immunisées.</MR_HivePuppet.description>
+
+  <!-- EN: mech warcall -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MR_MechWarcall.label>appel de guerre mécanoïde</MR_MechWarcall.label>
+
+  <!-- EN: Call on the hive: a few militors drop in beside the caller and guard it. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_MechWarcall.description>Fait appel à la ruche : quelques militoïdes atterrissent à côté de l'utilisateur et le protègent.</MR_MechWarcall.description>
+
+</LanguageData>

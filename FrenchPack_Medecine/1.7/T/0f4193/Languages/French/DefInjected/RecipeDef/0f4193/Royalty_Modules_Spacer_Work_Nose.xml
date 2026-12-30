@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install gastro-analyzer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerGastroanalyzerWorkModule_InstallHuman.label>installer un module gastro-analyseur</BM_SpacerGastroanalyzerWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a gastro-analyzer module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastroanalyzerWorkModule_InstallHuman.description>Installer un module gastro-analyseur dans l'emplacement de travail de la partie du corps.</BM_SpacerGastroanalyzerWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing gastro-analyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastroanalyzerWorkModule_InstallHuman.jobString>Installe un module gastro-analyseur.</BM_SpacerGastroanalyzerWorkModule_InstallHuman.jobString>
+
+  <!-- EN: install gastro-analyzer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerGastroanalyzerWorkModule_InstallHuman_Implant.label>installer un module gastro-analyseur</BM_SpacerGastroanalyzerWorkModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a gastro-analyzer module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastroanalyzerWorkModule_InstallHuman_Implant.description>Installer un module gastro-analyseur dans l'emplacement de travail de la partie du corps.</BM_SpacerGastroanalyzerWorkModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing gastro-analyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastroanalyzerWorkModule_InstallHuman_Implant.jobString>Installe un module gastro-analyseur.</BM_SpacerGastroanalyzerWorkModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove gastro-analyzer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerGastroanalyzerWorkModule_RemoveFromReplacement.label>retirer un module gastro-analyseur</BM_SpacerGastroanalyzerWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove gastro-analyzer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastroanalyzerWorkModule_RemoveFromReplacement.description>Retirer un module gastro-analyseur.</BM_SpacerGastroanalyzerWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing gastro-analyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastroanalyzerWorkModule_RemoveFromReplacement.jobString>Retire un module gastro-analyseur.</BM_SpacerGastroanalyzerWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove gastro-analyzer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerGastroanalyzerWorkModule_RemoveFromNatural.label>retirer un module gastro-analyseur</BM_SpacerGastroanalyzerWorkModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove gastro-analyzer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastroanalyzerWorkModule_RemoveFromNatural.description>Retirer un module gastro-analyseur.</BM_SpacerGastroanalyzerWorkModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing gastro-analyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastroanalyzerWorkModule_RemoveFromNatural.jobString>Retire un module gastro-analyseur.</BM_SpacerGastroanalyzerWorkModule_RemoveFromNatural.jobString>
+
+</LanguageData>

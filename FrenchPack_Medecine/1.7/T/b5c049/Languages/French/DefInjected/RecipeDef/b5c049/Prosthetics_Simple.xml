@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install prosthetic animal tail -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <InstallSimpleProstheticTailAnimal.label>installer une prothèse de queue animale</InstallSimpleProstheticTailAnimal.label>
+
+  <!-- EN: Install a prosthetic animal tail. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSimpleProstheticTailAnimal.description>Installe une prothèse de queue animale.</InstallSimpleProstheticTailAnimal.description>
+
+  <!-- EN: Installing prosthetic animal tail. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticTailAnimal.jobString>Installe une prothèse de queue animale.</InstallSimpleProstheticTailAnimal.jobString>
+
+  <!-- EN: install prosthetic animal leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <InstallSimpleProstheticLegAnimal.label>installer une prothèse de jambe animale</InstallSimpleProstheticLegAnimal.label>
+
+  <!-- EN: Installs prosthetic leg. Requires a min skill in medicine of 4. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSimpleProstheticLegAnimal.description>Installe une prothèse de jambe. Nécessite une compétence Médecine d'au moins 4.</InstallSimpleProstheticLegAnimal.description>
+
+  <!-- EN: Installing prosthetic animal leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticLegAnimal.jobString>Installe une prothèse de jambe animale.</InstallSimpleProstheticLegAnimal.jobString>
+
+  <!-- EN: install prosthetic animal arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <InstallSimpleProstheticArmAnimal.label>installer une prothèse de bras animale</InstallSimpleProstheticArmAnimal.label>
+
+  <!-- EN: Installs a prosthetic animal arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSimpleProstheticArmAnimal.description>Installe une prothèse de bras animale.</InstallSimpleProstheticArmAnimal.description>
+
+  <!-- EN: Installing prosthetic animal arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticArmAnimal.jobString>Installe une prothèse de bras animale.</InstallSimpleProstheticArmAnimal.jobString>
+
+  <!-- EN: install animal cochlear implant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <InstallCochlearImplantAnimal.label>installer une prothèse auditive animale</InstallCochlearImplantAnimal.label>
+
+  <!-- EN: Install an animal cochlear implant. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallCochlearImplantAnimal.description>Installe une prothèse auditive animale.</InstallCochlearImplantAnimal.description>
+
+  <!-- EN: Installing animal cochlear implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallCochlearImplantAnimal.jobString>Installe une prothèse auditive animale.</InstallCochlearImplantAnimal.jobString>
+
+</LanguageData>

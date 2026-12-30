@@ -17,6 +17,8 @@
     <li IfModActive="battiebear.battiepatch.silenceisgolden">1.7/T/686aee</li>
     <!-- nalzurin.betterdistresscall -->
     <li IfModActive="nalzurin.betterdistresscall">1.7/T/10f1cf</li>
+    <!-- zal.chimeracreation -->
+    <li IfModActive="zal.chimeracreation">1.7/T/37d787</li>
     <!-- ilarion.containmentprotocol -->
     <li IfModActive="ilarion.containmentprotocol">1.7/T/753307</li>
     <!-- nuanki.controlledrituals -->
@@ -69,5 +71,11 @@
     <li IfModActive="dprtf.darkpsychicrituals.sentinel" IfModNotActive="ferny.ambiguousanomaly">1.7/T/2791f4</li>
     <!-- dprtf.darkpsychicrituals.sentinel avec ferny.ambiguousanomaly -->
     <li IfModActive="dprtf.darkpsychicrituals.sentinel" IfModActiveAll="ferny.ambiguousanomaly">1.7/T/3277f0</li>
+    <!-- zal.chimeracreation sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="zal.chimeracreation" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/80fa5f</li>
+    <!-- zal.chimeracreation avec cruesoe.progressionlessbionics -->
+    <li IfModActive="zal.chimeracreation" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/a297e1</li>
+    <!-- zal.chimeracreation avec ferny.progressionbionics -->
+    <li IfModActive="zal.chimeracreation" IfModActiveAll="ferny.progressionbionics">1.7/T/eb6637</li>
   </v1.7>
 </loadFolders>

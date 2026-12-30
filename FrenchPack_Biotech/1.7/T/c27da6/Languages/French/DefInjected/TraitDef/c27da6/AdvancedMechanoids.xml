@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: passionate constructor -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_PassionateConstructoid.degreeDatas.passionate_constructor.label>bâtisseur passionné</MR_PassionateConstructoid.degreeDatas.passionate_constructor.label>
+
+  <!-- EN: {PAWN_nameDef}'s personality was twisted by the constructoid's extensive databanks to be extremely passionate about building things that last. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PassionateConstructoid.degreeDatas.passionate_constructor.description>La personnalité de {PAWN_nameDef} a été déformée par les vastes banques de données du constructoïde : {PAWN_pronoun} se passionne à l'extrême pour la construction d'ouvrages durables.</MR_PassionateConstructoid.degreeDatas.passionate_constructor.description>
+
+  <!-- EN: passionate constructor -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PassionateConstructoid.degreeDatas.passionate_constructor.labelFemale>bâtisseuse passionnée</MR_PassionateConstructoid.degreeDatas.passionate_constructor.labelFemale>
+
+  <!-- EN: passionate cleaner -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_PassionateCleansweeper.degreeDatas.passionate_cleaner.label>nettoyeur passionné</MR_PassionateCleansweeper.degreeDatas.passionate_cleaner.label>
+
+  <!-- EN: {PAWN_nameDef}'s personality was twisted by the cleansweeper's extensive databanks to be extremely passionate about the perfect order.\n\nMood +5 with no filth nearby, +3 with only a little. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PassionateCleansweeper.degreeDatas.passionate_cleaner.description>La personnalité de {PAWN_nameDef} a été déformée par les vastes banques de données du nettoïde : {PAWN_pronoun} se passionne à l'extrême pour l'ordre parfait.\n\nHumeur +5 sans saleté à proximité, +3 s'il n'y en a qu'un peu.</MR_PassionateCleansweeper.degreeDatas.passionate_cleaner.description>
+
+  <!-- EN: passionate cleaner -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PassionateCleansweeper.degreeDatas.passionate_cleaner.labelFemale>nettoyeuse passionnée</MR_PassionateCleansweeper.degreeDatas.passionate_cleaner.labelFemale>
+
+  <!-- EN: passionate botanist -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_PassionateAgrihand.degreeDatas.passionate_botanist.label>botaniste passionné</MR_PassionateAgrihand.degreeDatas.passionate_botanist.label>
+
+  <!-- EN: {PAWN_nameDef}'s personality was twisted by the agrihand's extensive databanks to be extremely passionate about all the flora. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PassionateAgrihand.degreeDatas.passionate_botanist.description>La personnalité de {PAWN_nameDef} a été déformée par les vastes banques de données de l'agritoïde : {PAWN_pronoun} se passionne à l'extrême pour toute la flore.</MR_PassionateAgrihand.degreeDatas.passionate_botanist.description>
+
+  <!-- EN: passionate botanist -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PassionateAgrihand.degreeDatas.passionate_botanist.labelFemale>botaniste passionnée</MR_PassionateAgrihand.degreeDatas.passionate_botanist.labelFemale>
+
+  <!-- EN: passionate craftsman -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_PassionateFabricor.degreeDatas.passionate_craftsman.label>artisan passionné</MR_PassionateFabricor.degreeDatas.passionate_craftsman.label>
+
+  <!-- EN: {PAWN_nameDef}'s personality was twisted by the fabricor's extensive databanks to be extremely passionate about making things. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PassionateFabricor.degreeDatas.passionate_craftsman.description>La personnalité de {PAWN_nameDef} a été déformée par les vastes banques de données du fabritoïde : {PAWN_pronoun} se passionne à l'extrême pour la fabrication d'objets.</MR_PassionateFabricor.degreeDatas.passionate_craftsman.description>
+
+  <!-- EN: passionate craftsman -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PassionateFabricor.degreeDatas.passionate_craftsman.labelFemale>artisane passionnée</MR_PassionateFabricor.degreeDatas.passionate_craftsman.labelFemale>
+
+  <!-- EN: passionate healer -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_PassionateParamedic.degreeDatas.passionate_healer.label>soigneur passionné</MR_PassionateParamedic.degreeDatas.passionate_healer.label>
+
+  <!-- EN: {PAWN_nameDef}'s personality was twisted by the paramedic's extensive databanks to be extremely passionate about mending weak flesh. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PassionateParamedic.degreeDatas.passionate_healer.description>La personnalité de {PAWN_nameDef} a été déformée par les vastes banques de données du médiktoïde : {PAWN_pronoun} se passionne à l'extrême pour la réparation de la faible chair.</MR_PassionateParamedic.degreeDatas.passionate_healer.description>
+
+  <!-- EN: passionate healer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PassionateParamedic.degreeDatas.passionate_healer.labelFemale>soigneuse passionnée</MR_PassionateParamedic.degreeDatas.passionate_healer.labelFemale>
+
+  <!-- EN: passionate geologist -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_PassionateTunneler.degreeDatas.passionate_geologist.label>géologue passionné</MR_PassionateTunneler.degreeDatas.passionate_geologist.label>
+
+  <!-- EN: {PAWN_nameDef}'s personality was twisted by the tunneler's extensive databanks to be extremely passionate about shiny ores and minerals. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PassionateTunneler.degreeDatas.passionate_geologist.description>La personnalité de {PAWN_nameDef} a été déformée par les vastes banques de données du tunnelier : {PAWN_pronoun} se passionne à l'extrême pour les minerais et les minéraux brillants.</MR_PassionateTunneler.degreeDatas.passionate_geologist.description>
+
+  <!-- EN: passionate geologist -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PassionateTunneler.degreeDatas.passionate_geologist.labelFemale>géologue passionnée</MR_PassionateTunneler.degreeDatas.passionate_geologist.labelFemale>
+
+  <!-- EN: passionate courier -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_PassionateLifter.degreeDatas.passionate_courier.label>coursier passionné</MR_PassionateLifter.degreeDatas.passionate_courier.label>
+
+  <!-- EN: {PAWN_nameDef}'s personality was twisted by the lifter's extensive databanks to be extremely passionate about being where needed when needed. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PassionateLifter.degreeDatas.passionate_courier.description>La personnalité de {PAWN_nameDef} a été déformée par les vastes banques de données du manutoïde : {PAWN_pronoun} met une passion extrême à être là où il faut, quand il faut.</MR_PassionateLifter.degreeDatas.passionate_courier.description>
+
+  <!-- EN: passionate courier -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PassionateLifter.degreeDatas.passionate_courier.labelFemale>coursière passionnée</MR_PassionateLifter.degreeDatas.passionate_courier.labelFemale>
+
+  <!-- EN: passionate hunter -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_PassionateMilitor.degreeDatas.passionate_hunter.label>chasseur passionné</MR_PassionateMilitor.degreeDatas.passionate_hunter.label>
+
+  <!-- EN: {PAWN_nameDef}'s personality was twisted by the militor's extensive databanks to be extremely passionate about the hunt. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PassionateMilitor.degreeDatas.passionate_hunter.description>La personnalité de {PAWN_nameDef} a été déformée par les vastes banques de données du militoïde : {PAWN_pronoun} se passionne à l'extrême pour la chasse.</MR_PassionateMilitor.degreeDatas.passionate_hunter.description>
+
+  <!-- EN: passionate hunter -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PassionateMilitor.degreeDatas.passionate_hunter.labelFemale>chasseuse passionnée</MR_PassionateMilitor.degreeDatas.passionate_hunter.labelFemale>
+
+</LanguageData>

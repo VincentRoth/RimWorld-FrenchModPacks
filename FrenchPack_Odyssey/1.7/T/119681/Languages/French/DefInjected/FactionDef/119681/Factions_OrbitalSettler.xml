@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <OrbitalSettler.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</OrbitalSettler.messageDefendersAttacking>
+
+  <!-- EN: orbital settler -->
+  <!-- Contexte: FactionDef : nom du type de faction (liste des factions) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <OrbitalSettler.label>colons orbitaux</OrbitalSettler.label>
+
+  <!-- EN: The spacer colonist from Deimos, known as the Orbital Settler, is part of a colonization initiative led by the Unified Space Council, which also governs Deimos. This government is dedicated to protecting human civilization on Earth, Mars, and beyond. It carries out diplomatic and peacekeeping missions on both international and extra-terrestrial levels. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <OrbitalSettler.description>Ces voyageurs de l'espace venus de Deimos, connus sous le nom de colons orbitaux, participent à une initiative de colonisation menée par le Conseil spatial unifié, qui gouverne aussi Deimos. Ce gouvernement se consacre à la protection de la civilisation humaine sur la Terre, sur Mars et au-delà. Il mène des missions diplomatiques et de maintien de la paix à l'échelle internationale comme extraterrestre.</OrbitalSettler.description>
+
+  <!-- EN: born on board -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <OrbitalSettler.pawnSingular>né à bord</OrbitalSettler.pawnSingular>
+
+  <!-- EN: born on boards -->
+  <!-- Contexte: FactionDef : membres (pluriel) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <OrbitalSettler.pawnsPlural>nés à bord</OrbitalSettler.pawnsPlural>
+
+  <!-- EN: orbital president -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <OrbitalSettler.leaderTitle>président orbital</OrbitalSettler.leaderTitle>
+
+  <!-- EN: orbital president -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <OrbitalSettler.leaderTitleFemale>président orbital</OrbitalSettler.leaderTitleFemale>
+
+</LanguageData>

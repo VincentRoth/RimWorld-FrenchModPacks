@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: launchable blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <LFM_Ammo_LaunchableBlade.label>lame propulsable</LFM_Ammo_LaunchableBlade.label>
+
+  <!-- EN: A blade with special rail for launching. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Ammo_LaunchableBlade.description>Une lame munie d'un rail spécial pour le lancement.</LFM_Ammo_LaunchableBlade.description>
+
+  <!-- EN: launchable blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <LFM_Bullet_LaunchableBlade.label>lame propulsable</LFM_Bullet_LaunchableBlade.label>
+
+</LanguageData>

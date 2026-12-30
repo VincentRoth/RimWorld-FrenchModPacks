@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make things at bionics table -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <FSFDoBillsBionicsTable.label>fabriquer à la table de bionique</FSFDoBillsBionicsTable.label>
+  <!-- EN: work -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <FSFDoBillsBionicsTable.verb>travailler à</FSFDoBillsBionicsTable.verb>
+  <!-- EN: working at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <FSFDoBillsBionicsTable.gerund>travaille à</FSFDoBillsBionicsTable.gerund></LanguageData>

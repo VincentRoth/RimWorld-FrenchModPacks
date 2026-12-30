@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Prestige Scyther -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <pphhyy_ScytherExpandedPrestige.label>faucheur de prestige</pphhyy_ScytherExpandedPrestige.label>
+
+  <!-- EN: Prestige Scyther's arnt just a tool of destruction, they are the ultimate display of unchecked power. With 2 Mono blades, a shield belt, jump jets and the best armor in its class the Prestige Scyther is either the most over the top guard or the worst hunter you can send at a foe. The cost of making just one can be too much for most colonys. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <pphhyy_ScytherExpandedPrestige.description>Les faucheurs de prestige ne sont pas de simples outils de destruction : ils sont l'étalage suprême d'une puissance sans limites. Avec deux lames monomoléculaires, un bouclier d'énergie, des propulseurs de saut et le meilleur blindage de sa catégorie, le faucheur de prestige est soit le garde le plus excessif, soit le pire chasseur que vous puissiez lancer sur un ennemi. Le coût d'un seul exemplaire peut dépasser les moyens de la plupart des colonies.</pphhyy_ScytherExpandedPrestige.description>
+
+  <!-- EN: left Blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <pphhyy_ScytherExpandedPrestige.tools.left_Blade.label>lame gauche</pphhyy_ScytherExpandedPrestige.tools.left_Blade.label>
+
+  <!-- EN: right Blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <pphhyy_ScytherExpandedPrestige.tools.right_Blade.label>lame droite</pphhyy_ScytherExpandedPrestige.tools.right_Blade.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <pphhyy_ScytherExpandedPrestige.tools.head.label>tête</pphhyy_ScytherExpandedPrestige.tools.head.label>
+
+</LanguageData>

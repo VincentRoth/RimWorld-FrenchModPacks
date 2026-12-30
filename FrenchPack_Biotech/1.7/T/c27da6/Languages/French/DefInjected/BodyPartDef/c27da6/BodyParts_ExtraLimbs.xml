@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: lower torso -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_LowerTorso.label>torse inférieur</MR_LowerTorso.label>
+
+  <!-- EN: socket -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_LimbSocket.label>emboîture</MR_LimbSocket.label>
+
+</LanguageData>

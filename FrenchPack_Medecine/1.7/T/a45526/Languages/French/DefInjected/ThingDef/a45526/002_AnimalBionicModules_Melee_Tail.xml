@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPowerslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPowerslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPowerslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPowerslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: powerslash tail module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerPowerslashTailCombatModule.label>module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto any tail or compatible tail replacement. This particular model is equipped with a retractable plasteel blade along with various skeletal and muscle enhancements that allows an animal to use it in combat as if it were an additional limb regardless of how unfit for fighting its natural tail may be. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPowerslashTailCombatModule.description>Un dispositif de haute technologie qui peut être installé sur toute queue ou prothèse de queue compatible. Ce modèle est équipé d'une lame rétractable en plastacier et de diverses améliorations osseuses et musculaires qui permettent à un animal de s'en servir au combat comme d'un membre supplémentaire, si peu faite pour se battre que soit sa queue naturelle.</BM_SpacerPowerslashTailCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPowerstrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPowerstrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPowerstrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPowerstrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: powerstrike tail module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerPowerstrikeTailCombatModule.label>module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto any tail or compatible tail replacement. This particular model is equipped with multiple layers of thick metal plates that let it act as a powerful blunt weapon along with various skeletal and muscle enhancements that allows an animal to use it in combat as if it were an additional limb regardless of how unfit for fighting its natural tail may be. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPowerstrikeTailCombatModule.description>Un dispositif de haute technologie qui peut être installé sur toute queue ou prothèse de queue compatible. Ce modèle est équipé de plusieurs couches d'épaisses plaques de métal, qui en font une puissante arme contondante, et de diverses améliorations osseuses et musculaires qui permettent à un animal de s'en servir au combat comme d'un membre supplémentaire, si peu faite pour se battre que soit sa queue naturelle.</BM_SpacerPowerstrikeTailCombatModule.description>
+
+</LanguageData>

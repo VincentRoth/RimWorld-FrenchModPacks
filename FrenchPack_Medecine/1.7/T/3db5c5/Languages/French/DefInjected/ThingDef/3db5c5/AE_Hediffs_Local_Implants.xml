@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: archotech regeneration matrix -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <ArchotechRegenerationMatrix.label>matrice de régénération archotech</ArchotechRegenerationMatrix.label>
+
+  <!-- EN: When installed, the user experiences rapid regeneration unlike anything the human body can naturally do on its own. The lucky few scientists who have studied these devices have found no internal parts or mechanisms, and can only speculate wildly on how such technology works. Some believe it draws power from another reality, others believe it connects to the archotech itself. All agree that its workings are beyond human comprehension. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechRegenerationMatrix.description>Une fois l'implant installé, l'utilisateur bénéficie d'une régénération rapide sans commune mesure avec ce que le corps humain peut faire seul. Les rares scientifiques qui ont eu la chance d'étudier ces dispositifs n'y ont trouvé ni pièces internes ni mécanismes, et ne peuvent qu'échafauder des hypothèses sur le fonctionnement d'une telle technologie. Certains pensent qu'il puise son énergie dans une autre réalité, d'autres qu'il se relie à l'archotech lui-même. Tous s'accordent à dire que son fonctionnement dépasse l'entendement humain.</ArchotechRegenerationMatrix.description>
+
+</LanguageData>

@@ -290,7 +290,7 @@
 
   <!-- EN: Fit modular bionics with grenade throwers and trap deployers. Covers, depending on your mods: frag grenade module, EMP grenade module, tox grenade module, antigrain trap deployer module, deadlife trap deployer module, EMP trap deployer module, explosive trap deployer module, firefoam trap deployer module, incendiary trap deployer module, smoke trap deployer module, tox trap deployer module and EMP burst module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_GrenadeAndTrapModules.description>Vous permet d'équiper les bioniques modulaires de lance-grenades et de poseurs de pièges. Comprend, selon vos mods : modules grenade à fragmentation, grenade IEM et grenade tox ; modules poseurs de pièges à antimatière, de résurrection, IEM, explosifs, à mousse anti-incendie, incendiaires, fumigènes et tox ; et module salve IEM.</Ferny_Bionics_GrenadeAndTrapModules.description>
+  <Ferny_Bionics_GrenadeAndTrapModules.description>Vous permet d'équiper les bioniques modulaires de grenades et de lance-pièges. Comprend, selon vos mods : modules grenades à fragmentation, grenades IEM et grenades tox ; modules lance-pièges à antimatière, de résurrection, IEM, explosifs, anti-incendie, incendiaires, fumigènes et tox ; et module d'éruption IEM.</Ferny_Bionics_GrenadeAndTrapModules.description>
 
   <!-- EN: deployer modules -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -299,7 +299,7 @@
 
   <!-- EN: Fit modular bionics with deployable turrets, drones and shields. Covers, depending on your mods: turret deployer module, hunter drone deployer module, low-shield deployer module, mini-turret gravdrone module and crypto turret gravdrone module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_DeployerModules.description>Vous permet d'équiper les bioniques modulaires de tourelles, de drones et de boucliers déployables. Comprend, selon vos mods : modules déployeur de tourelle, déployeur de drone chasseur, déployeur de bouclier bas, gravidrone mini-tourelle et gravidrone tourelle crypto.</Ferny_Bionics_DeployerModules.description>
+  <Ferny_Bionics_DeployerModules.description>Vous permet d'équiper les bioniques modulaires de tourelles, de drones et de boucliers déployables. Comprend, selon vos mods : modules déployeur de tourelle, déployeur de drone chasseur, déployeur de bouclier bas, gravidrone à mini-tourelle et gravidrone à tourelle crypto.</Ferny_Bionics_DeployerModules.description>
 
   <!-- EN: projector modules -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -308,7 +308,7 @@
 
   <!-- EN: Fit modular bionics with field projectors. Covers, depending on your mods: cryoprojector module, magprojector module, medprojector module, pyroprojector module and radprojector module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_ProjectorModules.description>Vous permet d'équiper les bioniques modulaires de projecteurs de champ. Comprend, selon vos mods : modules cryoprojecteur, magprojecteur, médiprojecteur, pyroprojecteur et radioprojecteur.</Ferny_Bionics_ProjectorModules.description>
+  <Ferny_Bionics_ProjectorModules.description>Vous permet d'équiper les bioniques modulaires de projecteurs de champ. Comprend, selon vos mods : modules cryoprojecteur, magprojecteur, médiprojecteur, pyroprojecteur et radprojecteur.</Ferny_Bionics_ProjectorModules.description>
 
   <!-- EN: mobility modules -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -326,7 +326,7 @@
 
   <!-- EN: Fit modular bionics with tools for everyday work. Covers, depending on your mods: analyzer module, chef module, constructor module, crafter module, drill module, field module, medic module, mindreader module, faunamaster module, gastro-analyzer module, mechanalyzer module and mechsensor module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_WorkModules.description>Vous permet d'équiper les bioniques modulaires d'outils pour le travail quotidien. Comprend, selon vos mods : modules analyseur, cuisinier, constructeur, artisan, foreuse, agricole, médecin, liseur de pensées, maître de la faune, gastro-analyseur, mécanalyseur et mécacapteur.</Ferny_Bionics_WorkModules.description>
+  <Ferny_Bionics_WorkModules.description>Vous permet d'équiper les bioniques modulaires d'outils pour le travail quotidien. Comprend, selon vos mods : modules analyseur, chef, bâtisseur, artisan, foreuse, agricole, médical, liseur de pensées, maître des bêtes, gastro-analyseur, mécanalyseur et mécacapteur.</Ferny_Bionics_WorkModules.description>
 
   <!-- EN: utility modules -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -336,7 +336,7 @@
 
   <!-- EN: Fit modular bionics with utility functions. Covers, depending on your mods: aesthetic module, airwire module, atmofilter module, biowelder module, coagulator module, cooler module, detoxifier module, devourer module, echolocation module, flashlight module, gastrosterilizer module, heater module, hemofilter module, immunoenhancer module, mecharray module, reprocessor module, silence module, tunenode module, vacbreath module and voicemod module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_UtilityModules.description>Vous permet d'équiper les bioniques modulaires de fonctions utilitaires. Comprend, selon vos mods : modules esthétique, filaire, filtre atmosphérique, biosoudeur, coagulant, refroidisseur, détoxifiant, dévoreur, écholocation, lampe torche, gastrostérilisateur, chauffage, hémofiltre, activateur d'immunité, mécaréseau, retraitement, silence, nœud d'accord, respiration dans le vide et modulateur de voix.</Ferny_Bionics_UtilityModules.description>
+  <Ferny_Bionics_UtilityModules.description>Vous permet d'équiper les bioniques modulaires de fonctions utilitaires. Comprend, selon vos mods : modules esthétique, filaire, atmofiltre, biosoudeur, coagulateur, refroidisseur, détoxifiant, dévoreur, écholocation, lampe torche, gastrostérilisant, chauffant, hémofiltre, immunostimulant, mécaréseau, retraitement, silence, syntonœud, respiration dans le vide et modulateur de voix.</Ferny_Bionics_UtilityModules.description>
 
   <!-- EN: synthesizer modules -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -354,7 +354,7 @@
 
   <!-- EN: Fit modular bionics with chemical bursts, spewers and weaves. Covers, depending on your mods: high-explosive burst module, incendiary burst module, smoke burst module, smoke spewer module, tox burst module, tox spewer module, cryoweave module, magweave module, pyroweave module and toxweave module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_ChemicalBurstModules.description>Vous permet d'équiper les bioniques modulaires de salves, de cracheurs et de trames chimiques. Comprend, selon vos mods : modules salve explosive, salve incendiaire, salve fumigène, cracheur de fumée, salve tox, cracheur tox, cryotrame, magtrame, pyrotrame et toxtrame.</Ferny_Bionics_ChemicalBurstModules.description>
+  <Ferny_Bionics_ChemicalBurstModules.description>Vous permet d'équiper les bioniques modulaires d'éruptions, de cracheurs et de trames chimiques. Comprend, selon vos mods : modules éruption explosive, éruption incendiaire, éruption fumigène, cracheur de fumée, éruption tox, cracheur de tox, cryotrame, magtrame, pyrotrame et toxtrame.</Ferny_Bionics_ChemicalBurstModules.description>
 
   <!-- EN: subpersona chips -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -372,7 +372,7 @@
 
   <!-- EN: Fit modular bionics with mono, plasma and zeus weapons. Covers, depending on your mods: monofang module, monosaw module, monoslash horn module, plasmablade module, plasmafang module, plasmasaw module, plasmaslash horn module, zeusfang module, zeusfist module, zeuskick module and zeustrike horn module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_UltratechModules.description>Vous permet d'équiper les bioniques modulaires d'armes mono, plasma et zeus. Comprend, selon vos mods : modules monocroc, monoscie, corne monotranchante, lame plasma, croc plasma, scie plasma, corne plasmatranchante, croc zeus, poing zeus, coup de pied zeus et corne zeus.</Ferny_Bionics_UltratechModules.description>
+  <Ferny_Bionics_UltratechModules.description>Vous permet d'équiper les bioniques modulaires d'armes monomoléculaires, plasmiques et de Zeus. Comprend, selon vos mods : modules croc monomoléculaire, scie monomoléculaire, corne tranchante monomoléculaire, lame plasmique, croc plasmique, scie plasmique, corne tranchante plasmique, croc de Zeus, poing de Zeus, coup de pied de Zeus et corne percutante de Zeus.</Ferny_Bionics_UltratechModules.description>
 
   <!-- EN: anomaly modules -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -381,7 +381,7 @@
 
   <!-- EN: Fit modular bionics with dark archotech abilities. Covers, depending on your mods: deadlife burst module, deadlife spewer module, disruptor flare module and revenant vertebrae module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_AnomalyModules.description>Vous permet d'équiper les bioniques modulaires de capacités d'archotech sombre. Comprend, selon vos mods : modules éruption de résurrection, cracheur de résurrection, fusée disruptive et vertèbres de revenant.</Ferny_Bionics_AnomalyModules.description>
+  <Ferny_Bionics_AnomalyModules.description>Vous permet d'équiper les bioniques modulaires de capacités d'archotech sombre. Comprend, selon vos mods : modules éruption de résurrection, cracheur de résurrection, fusées disruptives et vertèbres de revenant.</Ferny_Bionics_AnomalyModules.description>
 
   <!-- EN: animal strike modules -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -390,7 +390,7 @@
 
   <!-- EN: Fit animal bionics with strike and tail modules. Covers, depending on your mods: cryostrike module, magstrike module, monoslash tail module, plasmaslash tail module, powerslash tail module, powerstrike tail module, pyrostrike module, venomstrike module and zeustrike tail module. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_AnimalStrikeModules.description>Vous permet d'équiper les bioniques animales de modules de frappe et de queue. Comprend, selon vos mods : modules cryofrappe, magfrappe, queue monotranchante, queue plasmatranchante, queue tranchante énergétique, queue percutante énergétique, pyrofrappe, frappe venimeuse et queue zeus.</Ferny_Bionics_AnimalStrikeModules.description>
+  <Ferny_Bionics_AnimalStrikeModules.description>Vous permet d'équiper les bioniques animales de modules de frappe et de queue. Comprend, selon vos mods : modules cryofrappe, magfrappe, queue tranchante monomoléculaire, queue tranchante plasmique, queue tranchante énergétique, queue percutante énergétique, pyrofrappe, venifrappe et queue percutante de Zeus.</Ferny_Bionics_AnimalStrikeModules.description>
 
   <!-- EN: animal producer modules -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->

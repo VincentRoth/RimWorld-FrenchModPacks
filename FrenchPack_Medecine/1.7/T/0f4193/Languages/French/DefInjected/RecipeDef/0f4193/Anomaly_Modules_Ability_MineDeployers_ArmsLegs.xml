@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install deadlife trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallHuman.label>installer un module lance-pièges de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a deadlife trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallHuman.description>Installer un module lance-pièges de résurrection dans l'emplacement de capacité de la partie du corps.</BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing deadlife trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallHuman.jobString>Installe un module lance-pièges de résurrection.</BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove deadlife trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_RemoveFromReplacement.label>retirer un module lance-pièges de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove deadlife trap deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module lance-pièges de résurrection.</BM_SpacerDeadlifeTrapDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing deadlife trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module lance-pièges de résurrection.</BM_SpacerDeadlifeTrapDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install deadlife trap deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallAnimal.label>installer un module lance-pièges de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a deadlife trap deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallAnimal.description>Installer un module lance-pièges de résurrection dans l'emplacement de capacité de la partie du corps.</BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing deadlife trap deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallAnimal.jobString>Installe un module lance-pièges de résurrection.</BM_SpacerDeadlifeTrapDeployerAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

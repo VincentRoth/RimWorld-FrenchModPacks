@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmGoliath.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmGoliath.jobString>
+
+  <!-- EN: install goliath's lazarus arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Install_MR_MechArmGoliath.label>installer un bras Lazare de goliath</MR_Install_MR_MechArmGoliath.label>
+
+  <!-- EN: Installs a goliath's lazarus arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmGoliath.description>Installe un bras Lazare de goliath.</MR_Install_MR_MechArmGoliath.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkinKraken.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinKraken.jobString>
+
+  <!-- EN: repurpose kraken (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechSkinKraken.label>reconvertir : kraken (peau)</MR_Gestate_MR_MechSkinKraken.label>
+
+  <!-- EN: Repurpose a Kraken corpse into a kraken's quadroshell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkinKraken.description>Reconvertir un cadavre de kraken en quadricarapace de kraken avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinKraken.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkinVespa.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinVespa.jobString>
+
+  <!-- EN: repurpose vespa (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Gestate_MR_MechSkinVespa.label>reconvertir : vespa (peau)</MR_Gestate_MR_MechSkinVespa.label>
+
+  <!-- EN: Repurpose a Vespa corpse into a vespa's psyshell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkinVespa.description>Reconvertir un cadavre de vespa en psycarapace de vespa avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinVespa.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkinHound.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinHound.jobString>
+
+  <!-- EN: repurpose hound (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Gestate_MR_MechSkinHound.label>reconvertir : limier (peau)</MR_Gestate_MR_MechSkinHound.label>
+
+  <!-- EN: Repurpose a Hound corpse into a hound's quadroshell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkinHound.description>Reconvertir un cadavre de limier en quadricarapace de limier avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinHound.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechMuscleChimeraBeast.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscleChimeraBeast.jobString>
+
+  <!-- EN: repurpose chimera (muscle) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechMuscleChimeraBeast.label>reconvertir : chimère (muscle)</MR_Gestate_MR_MechMuscleChimeraBeast.label>
+
+  <!-- EN: Repurpose a Chimera corpse into a chimera's mechanical tail on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechMuscleChimeraBeast.description>Reconvertir un cadavre de chimère en queue mécanique de chimère avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscleChimeraBeast.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmGoliath.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmGoliath.jobString>
+
+  <!-- EN: repurpose goliath (arm) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechArmGoliath.label>reconvertir : goliath (bras)</MR_Gestate_MR_MechArmGoliath.label>
+
+  <!-- EN: Repurpose a Goliath corpse into a goliath's lazarus arm on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmGoliath.description>Reconvertir un cadavre de goliath en bras Lazare de goliath avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmGoliath.description>
+
+</LanguageData>

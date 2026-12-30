@@ -49,6 +49,8 @@
     <li IfModActive="fire.hacking" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/91a9b9</li>
     <!-- hlx.ultratechalteredcarbon sans danzinagri.mmmm.rebalances.equipment -->
     <li IfModActive="hlx.ultratechalteredcarbon" IfModNotActive="danzinagri.mmmm.rebalances.equipment">1.7/T/9260cb</li>
+    <!-- commun icc.fov.orbiter + tot.celetech.mkiii -->
+    <li IfModActive="icc.fov.orbiter,tot.celetech.mkiii">1.7/T/b1aa29</li>
     <!-- hlx.ultratechalteredcarbon avec danzinagri.mmmm.rebalances.equipment -->
     <li IfModActive="hlx.ultratechalteredcarbon" IfModActiveAll="danzinagri.mmmm.rebalances.equipment">1.7/T/b6fa79</li>
     <!-- hlx.ultratechalteredcarbon avec vanillaexpanded.vfea -->

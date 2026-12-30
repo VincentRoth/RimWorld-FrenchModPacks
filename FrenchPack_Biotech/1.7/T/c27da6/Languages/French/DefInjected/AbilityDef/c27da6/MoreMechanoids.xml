@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: rush -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <MR_MammothRush.label>ruée</MR_MammothRush.label>
+
+  <!-- EN: Launch up to 10 tiles in a chosen direction, knocking down anyone in the way, damaging obstacles and breaking doors. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_MammothRush.description>Se rue jusqu'à 10 cases dans la direction choisie, renverse quiconque se trouve sur le passage, endommage les obstacles et défonce les portes.</MR_MammothRush.description>
+
+  <!-- EN: charge in a line, knocking down anyone in the way -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_MammothRush.modExtensions.0.summary>charge en ligne droite et renverse quiconque se trouve sur le passage</MR_MammothRush.modExtensions.0.summary>
+
+  <!-- EN: release urchins -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ReleaseCrawlers.label>libérer des rejetons</MR_ReleaseCrawlers.label>
+
+  <!-- EN: Release an urchin to seek out and attack the nearest enemy. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_ReleaseCrawlers.description>Libère un rejeton qui cherche et attaque l'ennemi le plus proche.</MR_ReleaseCrawlers.description>
+
+  <!-- EN: send out an urchin to attack the nearest enemy -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_ReleaseCrawlers.modExtensions.0.summary>envoie un rejeton attaquer l'ennemi le plus proche</MR_ReleaseCrawlers.modExtensions.0.summary>
+
+</LanguageData>

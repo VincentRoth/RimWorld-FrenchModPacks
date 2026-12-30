@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.label>exoplanétaire</MR_Exostrider.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.left_sight_sensor.customLabel>capteur optique gauche</MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.right_sight_sensor.customLabel>capteur optique droit</MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left rear sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.left_rear_sight_sensor.customLabel>capteur optique arrière gauche</MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.left_rear_sight_sensor.customLabel>
+
+  <!-- EN: right rear sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.right_rear_sight_sensor.customLabel>capteur optique arrière droit</MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.right_rear_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</MR_Exostrider.corePart.parts.MR_ExostriderHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: left mini turret -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_Exostrider.corePart.parts.left_mini_turret.customLabel>mini-tourelle gauche</MR_Exostrider.corePart.parts.left_mini_turret.customLabel>
+
+  <!-- EN: right mini turret -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_Exostrider.corePart.parts.right_mini_turret.customLabel>mini-tourelle droite</MR_Exostrider.corePart.parts.right_mini_turret.customLabel>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_Exostrider.corePart.parts.front_left_leg.customLabel>jambe avant gauche</MR_Exostrider.corePart.parts.front_left_leg.customLabel>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_Exostrider.corePart.parts.front_right_leg.customLabel>jambe avant droite</MR_Exostrider.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: middle left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_Exostrider.corePart.parts.middle_left_leg.customLabel>jambe centrale gauche</MR_Exostrider.corePart.parts.middle_left_leg.customLabel>
+
+  <!-- EN: middle right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_Exostrider.corePart.parts.middle_right_leg.customLabel>jambe centrale droite</MR_Exostrider.corePart.parts.middle_right_leg.customLabel>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_Exostrider.corePart.parts.back_left_leg.customLabel>jambe arrière gauche</MR_Exostrider.corePart.parts.back_left_leg.customLabel>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_Exostrider.corePart.parts.back_right_leg.customLabel>jambe arrière droite</MR_Exostrider.corePart.parts.back_right_leg.customLabel>
+
+</LanguageData>

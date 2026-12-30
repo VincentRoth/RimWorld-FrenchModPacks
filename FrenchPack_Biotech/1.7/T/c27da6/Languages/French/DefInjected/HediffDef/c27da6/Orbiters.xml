@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: tychfor hulk's vacuumshell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechSkinHulk.label>carapace à vide de colosse tychfor</MR_MechSkinHulk.label>
+
+  <!-- EN: a tychfor hulk's vacuumshell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechSkinHulk.labelNoun>une carapace à vide de colosse tychfor</MR_MechSkinHulk.labelNoun>
+
+  <!-- EN: The massive, sturdy plating of a Tychfor Hulk, carefully removed and cut into a skin replacement. It offers great protection, especially in space, and some resistance to vacuum. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinHulk.description>Le blindage massif et robuste d'un colosse tychfor, soigneusement prélevé et découpé en substitut de peau. Il offre une grande protection, surtout dans l'espace, et une certaine résistance au vide.</MR_MechSkinHulk.description>
+
+  <!-- EN: biomechanical vacuumshell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinHulk.modExtensions.0.label>carapace à vide biomécanique</MR_MechSkinHulk.modExtensions.0.label>
+
+  <!-- EN: The massive, sturdy plating of a mechanoid, carefully removed and cut into a skin replacement. It offers great protection, especially in space, and some resistance to vacuum. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinHulk.modExtensions.0.description>Le blindage massif et robuste d'un mécanoïde, soigneusement prélevé et découpé en substitut de peau. Il offre une grande protection, surtout dans l'espace, et une certaine résistance au vide.</MR_MechSkinHulk.modExtensions.0.description>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinHulk.modExtensions.1.modName>Faction - Orbiters</MR_MechSkinHulk.modExtensions.1.modName>
+
+  <!-- EN: Tychfor Hulk -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinHulk.modExtensions.1.mech>colosse tychfor</MR_MechSkinHulk.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinHulk.stages.uncontrolled.label>non contrôlé</MR_MechSkinHulk.stages.uncontrolled.label>
+
+  <!-- EN: cyborg's husk -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechSkinCyborg.label>dépouille de cyborg</MR_MechSkinCyborg.label>
+
+  <!-- EN: a cyborg's husk -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechSkinCyborg.labelNoun>une dépouille de cyborg</MR_MechSkinCyborg.labelNoun>
+
+  <!-- EN: Once a living human, turned into a mechanical abomination after death. Now its sturdy, unsightly components are used once again to make something human inhuman. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinCyborg.description>Jadis un être humain, transformé après sa mort en abomination mécanique. Ses composants robustes et disgracieux servent désormais, une fois encore, à rendre inhumain quelque chose d'humain.</MR_MechSkinCyborg.description>
+
+  <!-- EN: biomechanical husk -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinCyborg.modExtensions.0.label>dépouille biomécanique</MR_MechSkinCyborg.modExtensions.0.label>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinCyborg.modExtensions.1.modName>Faction - Orbiters</MR_MechSkinCyborg.modExtensions.1.modName>
+
+  <!-- EN: Cyborg -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinCyborg.modExtensions.1.mech>cyborg</MR_MechSkinCyborg.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinCyborg.stages.uncontrolled.label>non contrôlé</MR_MechSkinCyborg.stages.uncontrolled.label>
+
+  <!-- EN: tychfor drone's mandible -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechJawDrone.label>mandibule de drone tychfor</MR_MechJawDrone.label>
+
+  <!-- EN: a tychfor drone's mandible -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechJawDrone.labelNoun>une mandibule de drone tychfor</MR_MechJawDrone.labelNoun>
+
+  <!-- EN: The sealed jaw of a Tychfor Drone, built to work in hard vacuum. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJawDrone.description>La mâchoire étanche d'un drone tychfor, conçue pour fonctionner dans le vide absolu.</MR_MechJawDrone.description>
+
+  <!-- EN: biomechanical mandible -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawDrone.modExtensions.0.label>mandibule biomécanique</MR_MechJawDrone.modExtensions.0.label>
+
+  <!-- EN: The sealed jaw of a mechanoid, built to work in hard vacuum. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawDrone.modExtensions.0.description>La mâchoire étanche d'un mécanoïde, conçue pour fonctionner dans le vide absolu.</MR_MechJawDrone.modExtensions.0.description>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawDrone.modExtensions.1.modName>Faction - Orbiters</MR_MechJawDrone.modExtensions.1.modName>
+
+  <!-- EN: Tychfor Drone -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawDrone.modExtensions.1.mech>drone tychfor</MR_MechJawDrone.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJawDrone.stages.uncontrolled.label>non contrôlé</MR_MechJawDrone.stages.uncontrolled.label>
+
+  <!-- EN: tychfor fighter's arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechArmFighter.label>bras de combattant tychfor</MR_MechArmFighter.label>
+
+  <!-- EN: a tychfor fighter's arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechArmFighter.labelNoun>un bras de combattant tychfor</MR_MechArmFighter.labelNoun>
+
+  <!-- EN: A Tychfor Fighter's arm, built to wield a plasma spear. It is an unprecedented boost to close combat, but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmFighter.description>Le bras d'un combattant tychfor, conçu pour manier une lance à plasma. C'est un gain sans précédent au corps à corps, mais malheureusement seulement dans l'espace.</MR_MechArmFighter.description>
+
+  <!-- EN: biomechanical gladiator arm -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmFighter.modExtensions.0.label>bras de gladiateur biomécanique</MR_MechArmFighter.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's arm, built to wield a plasma spear. It is an unprecedented boost to close combat, but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmFighter.modExtensions.0.description>Le bras d'un mécanoïde, conçu pour manier une lance à plasma. C'est un gain sans précédent au corps à corps, mais malheureusement seulement dans l'espace.</MR_MechArmFighter.modExtensions.0.description>
+
+  <!-- EN: , but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmFighter.modExtensions.1.spaceOnly>, mais malheureusement seulement dans l'espace.</MR_MechArmFighter.modExtensions.1.spaceOnly>
+
+  <!-- EN: . Unfortunately, it works less efficiently on the planet. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmFighter.modExtensions.1.attuned>. Malheureusement, l'effet est plus faible sur la planète.</MR_MechArmFighter.modExtensions.1.attuned>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmFighter.modExtensions.2.modName>Faction - Orbiters</MR_MechArmFighter.modExtensions.2.modName>
+
+  <!-- EN: Tychfor Fighter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmFighter.modExtensions.2.mech>combattant tychfor</MR_MechArmFighter.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmFighter.stages.uncontrolled.label>non contrôlé</MR_MechArmFighter.stages.uncontrolled.label>
+
+  <!-- EN: tychfor compiler's optica -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechEyeCompiler.label>optique de compilateur tychfor</MR_MechEyeCompiler.label>
+
+  <!-- EN: a tychfor compiler's optica -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechEyeCompiler.labelNoun>une optique de compilateur tychfor</MR_MechEyeCompiler.labelNoun>
+
+  <!-- EN: A Tychfor Compiler's psychic abilities make it possible to see what could once only be sensed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEyeCompiler.description>Les capacités psychiques d'un compilateur tychfor permettent de voir ce qui ne pouvait jadis qu'être ressenti.</MR_MechEyeCompiler.description>
+
+  <!-- EN: biomechanical optica -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeCompiler.modExtensions.0.label>optique biomécanique</MR_MechEyeCompiler.modExtensions.0.label>
+
+  <!-- EN: A psychic mechanoid's sensors make it possible to see what could once only be sensed. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeCompiler.modExtensions.0.description>Les capteurs d'un mécanoïde psychique permettent de voir ce qui ne pouvait jadis qu'être ressenti.</MR_MechEyeCompiler.modExtensions.0.description>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeCompiler.modExtensions.1.modName>Faction - Orbiters</MR_MechEyeCompiler.modExtensions.1.modName>
+
+  <!-- EN: Tychfor Compiler -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeCompiler.modExtensions.1.mech>compilateur tychfor</MR_MechEyeCompiler.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEyeCompiler.stages.uncontrolled.label>non contrôlé</MR_MechEyeCompiler.stages.uncontrolled.label>
+
+  <!-- EN: tychfor trooper's leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechLegTrooper.label>jambe de soldat tychfor</MR_MechLegTrooper.label>
+
+  <!-- EN: a tychfor trooper's leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechLegTrooper.labelNoun>une jambe de soldat tychfor</MR_MechLegTrooper.labelNoun>
+
+  <!-- EN: A Tychfor Trooper is built to hold its ground and suppress any threat with a hail of shots. Its legs are incredibly steady, a perfect platform for rapid fire, but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLegTrooper.description>Un soldat tychfor est conçu pour tenir sa position et neutraliser toute menace sous une grêle de tirs. Ses jambes sont d'une stabilité incroyable et forment une plateforme parfaite pour le tir rapide, mais malheureusement seulement dans l'espace.</MR_MechLegTrooper.description>
+
+  <!-- EN: biomechanical gyroscopic leg -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTrooper.modExtensions.0.label>jambe gyroscopique biomécanique</MR_MechLegTrooper.modExtensions.0.label>
+
+  <!-- EN: A mechanoid trooper is built to hold its ground and suppress any threat with a hail of shots. Its legs are incredibly steady, a perfect platform for rapid fire, but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTrooper.modExtensions.0.description>Un mécanoïde de troupe est conçu pour tenir sa position et neutraliser toute menace sous une grêle de tirs. Ses jambes sont d'une stabilité incroyable et forment une plateforme parfaite pour le tir rapide, mais malheureusement seulement dans l'espace.</MR_MechLegTrooper.modExtensions.0.description>
+
+  <!-- EN: , but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTrooper.modExtensions.1.spaceOnly>, mais malheureusement seulement dans l'espace.</MR_MechLegTrooper.modExtensions.1.spaceOnly>
+
+  <!-- EN: . Unfortunately, it works less efficiently on the planet. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTrooper.modExtensions.1.attuned>. Malheureusement, l'effet est plus faible sur la planète.</MR_MechLegTrooper.modExtensions.1.attuned>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTrooper.modExtensions.2.modName>Faction - Orbiters</MR_MechLegTrooper.modExtensions.2.modName>
+
+  <!-- EN: Tychfor Trooper -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTrooper.modExtensions.2.mech>soldat tychfor</MR_MechLegTrooper.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLegTrooper.stages.uncontrolled.label>non contrôlé</MR_MechLegTrooper.stages.uncontrolled.label>
+
+  <!-- EN: tychfor compiler major's psycore -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <MR_MechHeartCompilerMajor.label>psynoyau de compilateur major tychfor</MR_MechHeartCompilerMajor.label>
+
+  <!-- EN: a tychfor compiler major's psycore -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <MR_MechHeartCompilerMajor.labelNoun>un psynoyau de compilateur major tychfor</MR_MechHeartCompilerMajor.labelNoun>
+
+  <!-- EN: The psy engine that makes a Tychfor Compiler Major a severe threat, attached to a bionic heart and placed in the body. It helps the mind cope with neural heat and strengthens psychic control. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechHeartCompilerMajor.description>Le moteur psychique qui fait d'un compilateur major tychfor une menace sérieuse, fixé à un cœur bionique et placé dans le corps. Il aide l'esprit à supporter l'échauffement neuronal et renforce le contrôle psychique.</MR_MechHeartCompilerMajor.description>
+
+  <!-- EN: biomechanical psycore -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartCompilerMajor.modExtensions.0.label>psynoyau biomécanique</MR_MechHeartCompilerMajor.modExtensions.0.label>
+
+  <!-- EN: The psy engine that makes a mechanoid a severe threat, attached to a bionic heart and placed in the body. It helps the mind cope with neural heat and strengthens psychic control. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartCompilerMajor.modExtensions.0.description>Le moteur psychique qui fait d'un mécanoïde une menace sérieuse, fixé à un cœur bionique et placé dans le corps. Il aide l'esprit à supporter l'échauffement neuronal et renforce le contrôle psychique.</MR_MechHeartCompilerMajor.modExtensions.0.description>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartCompilerMajor.modExtensions.1.modName>Faction - Orbiters</MR_MechHeartCompilerMajor.modExtensions.1.modName>
+
+  <!-- EN: Tychfor Compiler Major -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartCompilerMajor.modExtensions.1.mech>compilateur major tychfor</MR_MechHeartCompilerMajor.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechHeartCompilerMajor.stages.uncontrolled.label>non contrôlé</MR_MechHeartCompilerMajor.stages.uncontrolled.label>
+
+  <!-- EN: tychfor enforcer's aim assist -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_MechEarEnforcer.label>assistance à la visée d'exécuteur tychfor</MR_MechEarEnforcer.label>
+
+  <!-- EN: a tychfor enforcer's aim assist -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <MR_MechEarEnforcer.labelNoun>une assistance à la visée d'exécuteur tychfor</MR_MechEarEnforcer.labelNoun>
+
+  <!-- EN: A small trajectory calculator stripped from a Tychfor Enforcer. It improves aim greatly, but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEarEnforcer.description>Un petit calculateur de trajectoire prélevé sur un exécuteur tychfor. Il améliore grandement la visée, mais malheureusement seulement dans l'espace.</MR_MechEarEnforcer.description>
+
+  <!-- EN: biomechanical aim assist -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarEnforcer.modExtensions.0.label>assistance à la visée biomécanique</MR_MechEarEnforcer.modExtensions.0.label>
+
+  <!-- EN: A small trajectory calculator stripped from a mechanoid. It improves aim greatly, but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarEnforcer.modExtensions.0.description>Un petit calculateur de trajectoire prélevé sur un mécanoïde. Il améliore grandement la visée, mais malheureusement seulement dans l'espace.</MR_MechEarEnforcer.modExtensions.0.description>
+
+  <!-- EN: , but unfortunately only in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarEnforcer.modExtensions.1.spaceOnly>, mais malheureusement seulement dans l'espace.</MR_MechEarEnforcer.modExtensions.1.spaceOnly>
+
+  <!-- EN: . Unfortunately, it works less efficiently on the planet. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarEnforcer.modExtensions.1.attuned>. Malheureusement, l'effet est plus faible sur la planète.</MR_MechEarEnforcer.modExtensions.1.attuned>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarEnforcer.modExtensions.2.modName>Faction - Orbiters</MR_MechEarEnforcer.modExtensions.2.modName>
+
+  <!-- EN: Tychfor Enforcer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarEnforcer.modExtensions.2.mech>exécuteur tychfor</MR_MechEarEnforcer.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEarEnforcer.stages.uncontrolled.label>non contrôlé</MR_MechEarEnforcer.stages.uncontrolled.label>
+
+  <!-- EN: tychfor hunter's stabilizer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechKidneyHunter.label>stabilisateur de chasseur tychfor</MR_MechKidneyHunter.label>
+
+  <!-- EN: a tychfor hunter's stabilizer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_MechKidneyHunter.labelNoun>un stabilisateur de chasseur tychfor</MR_MechKidneyHunter.labelNoun>
+
+  <!-- EN: The balance regulator that lets a Tychfor Hunter shrug off the hits it walks through. Unfortunately, it only works in space. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyHunter.description>Le régulateur d'équilibre qui permet à un chasseur tychfor d'encaisser sans broncher les coups qu'il traverse. Malheureusement, cela ne fonctionne que dans l'espace.</MR_MechKidneyHunter.description>
+
+  <!-- EN: biomechanical stabilizer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyHunter.modExtensions.0.label>stabilisateur biomécanique</MR_MechKidneyHunter.modExtensions.0.label>
+
+  <!-- EN: The balance regulator that lets a mechanoid shrug off the hits it walks through. Unfortunately, it only works in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyHunter.modExtensions.0.description>Le régulateur d'équilibre qui permet à un mécanoïde d'encaisser sans broncher les coups qu'il traverse. Malheureusement, cela ne fonctionne que dans l'espace.</MR_MechKidneyHunter.modExtensions.0.description>
+
+  <!-- EN: Unfortunately, it only works in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyHunter.modExtensions.1.spaceOnly>Malheureusement, cela ne fonctionne que dans l'espace.</MR_MechKidneyHunter.modExtensions.1.spaceOnly>
+
+  <!-- EN: Unfortunately, it works less efficiently on the planet. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyHunter.modExtensions.1.attuned>Malheureusement, l'effet est plus faible sur la planète.</MR_MechKidneyHunter.modExtensions.1.attuned>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyHunter.modExtensions.2.modName>Faction - Orbiters</MR_MechKidneyHunter.modExtensions.2.modName>
+
+  <!-- EN: Tychfor Hunter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyHunter.modExtensions.2.mech>chasseur tychfor</MR_MechKidneyHunter.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneyHunter.stages.uncontrolled.label>non contrôlé</MR_MechKidneyHunter.stages.uncontrolled.label>
+
+  <!-- EN: tychfor juggernaut's gravicore -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <MR_MechStomachJuggernaut.label>gravinoyau de juggernaut tychfor</MR_MechStomachJuggernaut.label>
+
+  <!-- EN: a tychfor juggernaut's gravicore -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <MR_MechStomachJuggernaut.labelNoun>un gravinoyau de juggernaut tychfor</MR_MechStomachJuggernaut.labelNoun>
+
+  <!-- EN: A Tychfor Juggernaut's gravity core, rebuilt into a power node that keeps the body going for longer. Unfortunately, it only works in space. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachJuggernaut.description>Le noyau gravitationnel d'un juggernaut tychfor, reconstruit en nœud d'énergie qui permet au corps de tenir plus longtemps. Malheureusement, cela ne fonctionne que dans l'espace.</MR_MechStomachJuggernaut.description>
+
+  <!-- EN: biomechanical gravicore -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachJuggernaut.modExtensions.0.label>gravinoyau biomécanique</MR_MechStomachJuggernaut.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's gravity core, rebuilt into a power node that keeps the body going for longer. Unfortunately, it only works in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachJuggernaut.modExtensions.0.description>Le noyau gravitationnel d'un mécanoïde, reconstruit en nœud d'énergie qui permet au corps de tenir plus longtemps. Malheureusement, cela ne fonctionne que dans l'espace.</MR_MechStomachJuggernaut.modExtensions.0.description>
+
+  <!-- EN: Unfortunately, it only works in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachJuggernaut.modExtensions.1.spaceOnly>Malheureusement, cela ne fonctionne que dans l'espace.</MR_MechStomachJuggernaut.modExtensions.1.spaceOnly>
+
+  <!-- EN: Unfortunately, it works less efficiently on the planet. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachJuggernaut.modExtensions.1.attuned>Malheureusement, l'effet est plus faible sur la planète.</MR_MechStomachJuggernaut.modExtensions.1.attuned>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachJuggernaut.modExtensions.3.modName>Faction - Orbiters</MR_MechStomachJuggernaut.modExtensions.3.modName>
+
+  <!-- EN: Tychfor Juggernaut -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachJuggernaut.modExtensions.3.mech>juggernaut tychfor</MR_MechStomachJuggernaut.modExtensions.3.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachJuggernaut.stages.uncontrolled.label>non contrôlé</MR_MechStomachJuggernaut.stages.uncontrolled.label>
+
+  <!-- EN: tychfor juggernaut major's grav emitters -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <MR_MechMuscleJuggernautMajor.label>émetteurs de gravité de juggernaut major tychfor</MR_MechMuscleJuggernautMajor.label>
+
+  <!-- EN: tychfor juggernaut major's grav emitters -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <MR_MechMuscleJuggernautMajor.labelNoun>émetteurs de gravité de juggernaut major tychfor</MR_MechMuscleJuggernautMajor.labelNoun>
+
+  <!-- EN: A strong gravity engine stripped from a Tychfor Juggernaut Major. It allows for limited levitation on a planet's surface and full control of movement in space. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleJuggernautMajor.description>Un puissant moteur gravitationnel prélevé sur un juggernaut major tychfor. Il permet une lévitation limitée à la surface d'une planète et un contrôle total des mouvements dans l'espace.</MR_MechMuscleJuggernautMajor.description>
+
+  <!-- EN: biomechanical grav emitters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleJuggernautMajor.modExtensions.0.label>émetteurs de gravité biomécaniques</MR_MechMuscleJuggernautMajor.modExtensions.0.label>
+
+  <!-- EN: A strong gravity engine stripped from a mechanoid. It allows for limited levitation on a planet's surface and full control of movement in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleJuggernautMajor.modExtensions.0.description>Un puissant moteur gravitationnel prélevé sur un mécanoïde. Il permet une lévitation limitée à la surface d'une planète et un contrôle total des mouvements dans l'espace.</MR_MechMuscleJuggernautMajor.modExtensions.0.description>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleJuggernautMajor.modExtensions.1.modName>Faction - Orbiters</MR_MechMuscleJuggernautMajor.modExtensions.1.modName>
+
+  <!-- EN: Tychfor Juggernaut Major -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleJuggernautMajor.modExtensions.1.mech>juggernaut major tychfor</MR_MechMuscleJuggernautMajor.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleJuggernautMajor.stages.uncontrolled.label>non contrôlé</MR_MechMuscleJuggernautMajor.stages.uncontrolled.label>
+
+  <!-- EN: s'pht's psy corona -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechBrainSpht.label>couronne psychique de s'pht</MR_MechBrainSpht.label>
+
+  <!-- EN: a s'pht's psy corona -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechBrainSpht.labelNoun>une couronne psychique de s'pht</MR_MechBrainSpht.labelNoun>
+
+  <!-- EN: The S'pht mind is vast and full of secrets. Now it works for a new master, running the math behind every psycast so each one costs less focus. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainSpht.description>L'esprit d'un s'pht est vaste et plein de secrets. Il travaille désormais pour un nouveau maître et effectue les calculs derrière chaque sort psychique, qui coûte ainsi moins de concentration.</MR_MechBrainSpht.description>
+
+  <!-- EN: biomechanical psy corona -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainSpht.modExtensions.0.label>couronne psychique biomécanique</MR_MechBrainSpht.modExtensions.0.label>
+
+  <!-- EN: A mechanoid mind is vast and full of secrets. Now it works for a new master, running the math behind every psycast so each one costs less focus. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainSpht.modExtensions.0.description>L'esprit d'un mécanoïde est vaste et plein de secrets. Il travaille désormais pour un nouveau maître et effectue les calculs derrière chaque sort psychique, qui coûte ainsi moins de concentration.</MR_MechBrainSpht.modExtensions.0.description>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainSpht.modExtensions.1.modName>Faction - Orbiters</MR_MechBrainSpht.modExtensions.1.modName>
+
+  <!-- EN: S'pht -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainSpht.modExtensions.1.mech>s'pht</MR_MechBrainSpht.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainSpht.stages.uncontrolled.label>non contrôlé</MR_MechBrainSpht.stages.uncontrolled.label>
+
+  <!-- EN: psychic shock -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_AdaptationSphtShock.label>choc psychique</MR_AdaptationSphtShock.label>
+
+  <!-- EN: A state of psychic chaos in the brain and mind. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AdaptationSphtShock.description>Un état de chaos psychique dans le cerveau et l'esprit.</MR_AdaptationSphtShock.description>
+
+  <!-- EN: psychic shock -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AdaptationSphtShock.labelNoun>choc psychique</MR_AdaptationSphtShock.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prosthetic animal heart -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SimpleProstheticHeartAnimal.label>prothèse cardiaque animale</SimpleProstheticHeartAnimal.label>
+  <!-- EN: a prosthetic animal heart -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <SimpleProstheticHeartAnimal.labelNoun>une prothèse cardiaque animale</SimpleProstheticHeartAnimal.labelNoun>
+  <!-- EN: An installed prosthetic animal heart. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticHeartAnimal.description>Une prothèse cardiaque animale installée.</SimpleProstheticHeartAnimal.description></LanguageData>

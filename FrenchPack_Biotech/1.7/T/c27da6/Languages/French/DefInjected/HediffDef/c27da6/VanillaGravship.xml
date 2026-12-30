@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: astronaut's sensor array -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechNoseAstronaut.label>réseau de capteurs d'astronaute</MR_MechNoseAstronaut.label>
+
+  <!-- EN: an astronaut's sensor array -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechNoseAstronaut.labelNoun>un réseau de capteurs d'astronaute</MR_MechNoseAstronaut.labelNoun>
+
+  <!-- EN: The sensor array an Astronaut finds hull breaches with. It smells a loose weld from across the room. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechNoseAstronaut.description>Le réseau de capteurs avec lequel un astronaute repère les brèches de coque. Il flaire une soudure mal faite à l'autre bout de la pièce.</MR_MechNoseAstronaut.description>
+
+  <!-- EN: biomechanical sensor array -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseAstronaut.modExtensions.0.label>réseau de capteurs biomécanique</MR_MechNoseAstronaut.modExtensions.0.label>
+
+  <!-- EN: The sensor array a mechanoid finds hull breaches with. It smells a loose weld from across the room. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseAstronaut.modExtensions.0.description>Le réseau de capteurs avec lequel un mécanoïde repère les brèches de coque. Il flaire une soudure mal faite à l'autre bout de la pièce.</MR_MechNoseAstronaut.modExtensions.0.description>
+
+  <!-- EN: Vanilla Gravship Expanded - Chapter 1 -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseAstronaut.modExtensions.1.modName>Vanilla Gravship Expanded - Chapter 1</MR_MechNoseAstronaut.modExtensions.1.modName>
+
+  <!-- EN: Astronaut -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseAstronaut.modExtensions.1.mech>astronaute</MR_MechNoseAstronaut.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechNoseAstronaut.stages.uncontrolled.label>non contrôlé</MR_MechNoseAstronaut.stages.uncontrolled.label>
+
+  <!-- EN: hunter's reserve tank -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechLungHunter.label>réservoir de secours de chasseur</MR_MechLungHunter.label>
+
+  <!-- EN: a hunter's reserve tank -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechLungHunter.labelNoun>un réservoir de secours de chasseur</MR_MechLungHunter.labelNoun>
+
+  <!-- EN: A Hunter's reserve tank, made to keep it pressurized over a long patrol in orbit. Folded into a lung, it holds the air in, and some of the warmth with it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLungHunter.description>Le réservoir de secours d'un chasseur, conçu pour le garder pressurisé pendant une longue patrouille en orbite. Replié dans un poumon, il retient l'air, et une partie de la chaleur avec lui.</MR_MechLungHunter.description>
+
+  <!-- EN: biomechanical oxygen reserve -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungHunter.modExtensions.0.label>réserve d'oxygène biomécanique</MR_MechLungHunter.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's reserve tank, made to keep it pressurized over a long patrol in orbit. Folded into a lung, it holds the air in, and some of the warmth with it. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungHunter.modExtensions.0.description>Le réservoir de secours d'un mécanoïde, conçu pour le garder pressurisé pendant une longue patrouille en orbite. Replié dans un poumon, il retient l'air, et une partie de la chaleur avec lui.</MR_MechLungHunter.modExtensions.0.description>
+
+  <!-- EN: Vanilla Gravship Expanded - Chapter 1 -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungHunter.modExtensions.1.modName>Vanilla Gravship Expanded - Chapter 1</MR_MechLungHunter.modExtensions.1.modName>
+
+  <!-- EN: Hunter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungHunter.modExtensions.1.mech>chasseur</MR_MechLungHunter.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLungHunter.stages.uncontrolled.label>non contrôlé</MR_MechLungHunter.stages.uncontrolled.label>
+
+  <!-- EN: astropede's sterilizer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechLiverAstropede.label>stérilisateur d'astropède</MR_MechLiverAstropede.label>
+
+  <!-- EN: an astropede's sterilizer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechLiverAstropede.labelNoun>un stérilisateur d'astropède</MR_MechLiverAstropede.labelNoun>
+
+  <!-- EN: An Astropede's lethal weapon, reassembled into a sterilization chamber inside the body that clears the blood of any infection. Due to the inner workings of the mechanism, it only functions in space. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLiverAstropede.description>L'arme mortelle d'un astropède, réassemblée en une chambre de stérilisation interne qui débarrasse le sang de toute infection. En raison du fonctionnement de son mécanisme, elle n'est active que dans l'espace.</MR_MechLiverAstropede.description>
+
+  <!-- EN: biomechanical sterilizer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverAstropede.modExtensions.0.label>stérilisateur biomécanique</MR_MechLiverAstropede.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's lethal weapon, reassembled into a sterilization chamber inside the body that clears the blood of any infection. Due to the inner workings of the mechanism, it only functions in space. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverAstropede.modExtensions.0.description>L'arme mortelle d'un mécanoïde, réassemblée en une chambre de stérilisation interne qui débarrasse le sang de toute infection. En raison du fonctionnement de son mécanisme, elle n'est active que dans l'espace.</MR_MechLiverAstropede.modExtensions.0.description>
+
+  <!-- EN: Vanilla Gravship Expanded - Chapter 1 -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverAstropede.modExtensions.1.modName>Vanilla Gravship Expanded - Chapter 1</MR_MechLiverAstropede.modExtensions.1.modName>
+
+  <!-- EN: Astropede -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverAstropede.modExtensions.1.mech>astropède</MR_MechLiverAstropede.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLiverAstropede.stages.uncontrolled.label>non contrôlé</MR_MechLiverAstropede.stages.uncontrolled.label>
+
+</LanguageData>

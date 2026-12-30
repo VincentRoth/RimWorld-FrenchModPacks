@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMiniTurretGravdroneAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerMiniTurretGravdroneAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: mini-turret gravdrone module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.label>module gravidrone à mini-tourelle</BM_SpacerMiniTurretGravdroneAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible spine replacement. This particular module consists of a drone-like turret platform suspended mid-air, powered entirely by a gravcore and a chip-like implant that keeps the floating construct anchored to its user. While no outside input of fuel or energy is necessary for it to function, it does require time to self-recharge and for that reason the user is tasked with deciding when to activate it. This specific gravdrone is equipped with a standard mini-turret, whose low weight and energy consumption allow for faster recharging and longer operational time compared to most other models. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce module se compose d'une plateforme de tourelle semblable à un drone, suspendue dans les airs et entièrement alimentée par un cœur à graviton, et d'un implant en forme de puce qui maintient l'engin flottant ancré à son porteur. Il ne nécessite aucun apport extérieur de carburant ou d'énergie pour fonctionner, mais il lui faut du temps pour se recharger seul : c'est donc au porteur de décider quand l'activer. Ce gravidrone est équipé d'une mini-tourelle ordinaire, dont le faible poids et la faible consommation d'énergie permettent une recharge plus rapide et une autonomie plus longue que la plupart des autres modèles.</BM_SpacerMiniTurretGravdroneAbilityModule.description>
+
+  <!-- EN: gravdrone mini-turret gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_Gravdrone_Gun_MiniTurret.label>canon de mini-tourelle de gravidrone</BM_Gravdrone_Gun_MiniTurret.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. Currently mounted on a gravdrone. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_Gravdrone_Gun_MiniTurret.description>Un simple canon automatique conçu pour être monté sur une tourelle. Il est actuellement monté sur un gravidrone.</BM_Gravdrone_Gun_MiniTurret.description>
+
+  <!-- EN: gravdrone mini-turret gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_Gravdrone_Gun_MiniTurret.verbs.Verb_Shoot.label>canon de mini-tourelle de gravidrone</BM_Gravdrone_Gun_MiniTurret.verbs.Verb_Shoot.label>
+
+</LanguageData>

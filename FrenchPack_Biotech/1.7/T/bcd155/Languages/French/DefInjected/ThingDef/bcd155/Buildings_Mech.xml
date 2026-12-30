@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: frag shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <LFM_Bullet_ChainCannon.label>obus à fragmentation</LFM_Bullet_ChainCannon.label>
+
+  <!-- EN: chain cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <LFM_Gun_ChainCannonTurret.label>canon à répétition</LFM_Gun_ChainCannonTurret.label>
+
+  <!-- EN: An frag-shot mini-artillery device. It fires chains of frag shells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Gun_ChainCannonTurret.description>Une mini-artillerie à fragmentation. Elle tire des séries d'obus à fragmentation.</LFM_Gun_ChainCannonTurret.description>
+
+  <!-- EN: chain cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <LFM_Gun_ChainCannonTurret.verbs.Verb_Shoot.label>canon à répétition</LFM_Gun_ChainCannonTurret.verbs.Verb_Shoot.label>
+
+  <!-- EN: auto chain cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <LFM_Turret_AutoChainCannon.label>canon à répétition automatique</LFM_Turret_AutoChainCannon.label>
+
+  <!-- EN: A self-powered turret mounted with a chain cannon. It cannot sense targets at very short ranges. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Turret_AutoChainCannon.description>Une tourelle autoalimentée équipée d'un canon à répétition. Elle ne peut pas détecter les cibles à très courte portée.</LFM_Turret_AutoChainCannon.description>
+
+  <!-- EN: graser turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <LFM_Turret_AutoGraser.label>tourelle graser</LFM_Turret_AutoGraser.label>
+
+  <!-- EN: A self-powered defense turret mounted with a stationary graser gun. May explode when damaged. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Turret_AutoGraser.description>Une tourelle de défense autoalimentée équipée d'un graser fixe. Peut exploser lorsqu'elle est endommagée.</LFM_Turret_AutoGraser.description>
+
+  <!-- EN: stationary graser -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <LFM_Gun_GraserTurretMech.label>graser fixe</LFM_Gun_GraserTurretMech.label>
+
+  <!-- EN: A high-energy gamma ray laser which fires a sweeping beam that pierces thick armor and burns targets. This one was made to be mounted on a turret and draw from its power source, that allows to shoot in bigger range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Gun_GraserTurretMech.description>Un laser à rayons gamma à haute énergie, qui tire un faisceau de balayage perçant les armures épaisses et brûlant les cibles. Celui-ci a été conçu pour être monté sur une tourelle et puiser dans sa source d'énergie, ce qui lui donne une plus grande portée.</LFM_Gun_GraserTurretMech.description>
+
+  <!-- EN: stationary graser -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <LFM_Gun_GraserTurretMech.verbs.Verb_ShootBeam.label>graser fixe</LFM_Gun_GraserTurretMech.verbs.Verb_ShootBeam.label>
+
+</LanguageData>

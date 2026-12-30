@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: templar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <IM_Mech_Templar.label>templier</IM_Mech_Templar.label>
+
+  <!-- EN: A heavy infantry mechanoid designed to excel in both close-quarters and ranged combat. The templar's Zeal Drive continuously improves its combat performance the longer it remains on the field of battle. Its heavy armor and armaments guarantee staying power during prolonged engagements. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Templar.description>Un mécanoïde d'infanterie lourde conçu pour exceller au corps à corps comme à distance. Son module de zèle améliore sans cesse ses performances à mesure qu'il reste sur le champ de bataille. Son blindage et son armement lourds lui permettent de tenir dans les combats prolongés.</IM_Mech_Templar.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Templar.tools.left_fist.label>poing gauche</IM_Mech_Templar.tools.left_fist.label>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Templar.tools.right_fist.label>poing droit</IM_Mech_Templar.tools.right_fist.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Templar.tools.head.label>tête</IM_Mech_Templar.tools.head.label>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <IM_Mech_Berserker.label>berserker</IM_Mech_Berserker.label>
+
+  <!-- EN: A heavy combat mechanoid specialised in close-quarters engagements. The berserker's imposing frame is designed to draw enemy fire on approach, with every received hit enhancing its speed and strength of its stunning blows. The Rage Drive's improvements do not come without risk - at high intensity levels, it can overload critical subsystems, causing berserk-inducing malfunctions. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Berserker.description>Un mécanoïde de combat lourd spécialisé dans le combat rapproché. Sa carrure imposante est conçue pour attirer le feu ennemi pendant l'approche, chaque coup reçu augmentant sa vitesse et la force de ses coups étourdissants. Les gains de son module de rage ne sont pas sans risque : à haute intensité, il peut surcharger des sous-systèmes critiques et provoquer des dysfonctionnements qui le rendent fou furieux.</IM_Mech_Berserker.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Berserker.tools.left_fist.label>poing gauche</IM_Mech_Berserker.tools.left_fist.label>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Berserker.tools.right_fist.label>poing droit</IM_Mech_Berserker.tools.right_fist.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Berserker.tools.head.label>tête</IM_Mech_Berserker.tools.head.label>
+
+</LanguageData>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinKraken.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinKraken.description>
+
+  <!-- EN: Install kraken's quadroshell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinKraken.comps.CompUsable.useLabel>Installer une quadricarapace de kraken</MR_MechSkinKraken.comps.CompUsable.useLabel>
+
+  <!-- EN: kraken's quadroshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_MechSkinKraken.label>quadricarapace de kraken</MR_MechSkinKraken.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinHound.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinHound.description>
+
+  <!-- EN: Install hound's quadroshell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinHound.comps.CompUsable.useLabel>Installer une quadricarapace de limier</MR_MechSkinHound.comps.CompUsable.useLabel>
+
+  <!-- EN: hound's quadroshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechSkinHound.label>quadricarapace de limier</MR_MechSkinHound.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinVespa.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinVespa.description>
+
+  <!-- EN: Install vespa's psyshell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinVespa.comps.CompUsable.useLabel>Installer une psycarapace de vespa</MR_MechSkinVespa.comps.CompUsable.useLabel>
+
+  <!-- EN: vespa's psyshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_MechSkinVespa.label>psycarapace de vespa</MR_MechSkinVespa.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmGoliath.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmGoliath.description>
+
+  <!-- EN: goliath's lazarus arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechArmGoliath.label>bras Lazare de goliath</MR_MechArmGoliath.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechMuscleChimeraBeast.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechMuscleChimeraBeast.description>
+
+  <!-- EN: Install chimera's mechanical tail -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechMuscleChimeraBeast.comps.CompUsable.useLabel>Installer une queue mécanique de chimère</MR_MechMuscleChimeraBeast.comps.CompUsable.useLabel>
+
+  <!-- EN: chimera's mechanical tail -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_MechMuscleChimeraBeast.label>queue mécanique de chimère</MR_MechMuscleChimeraBeast.label>
+
+</LanguageData>

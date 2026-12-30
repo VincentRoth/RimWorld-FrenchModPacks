@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainAdvancedConstructoid.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedConstructoid.jobString>
+
+  <!-- EN: repurpose advanced constructoid (coprocessor) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <MR_Gestate_MR_MechBrainAdvancedConstructoid.label>reconvertir : constructoïde avancé (coprocesseur)</MR_Gestate_MR_MechBrainAdvancedConstructoid.label>
+
+  <!-- EN: Repurpose two Advanced constructoid corpses into a constructoid's coprocessor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainAdvancedConstructoid.description>Reconvertir deux cadavres de constructoïde avancé en coprocesseur de constructoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedConstructoid.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainAdvancedCleansweeper.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedCleansweeper.jobString>
+
+  <!-- EN: repurpose advanced cleansweeper (coprocessor) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <MR_Gestate_MR_MechBrainAdvancedCleansweeper.label>reconvertir : nettoïde avancé (coprocesseur)</MR_Gestate_MR_MechBrainAdvancedCleansweeper.label>
+
+  <!-- EN: Repurpose two Advanced cleansweeper corpses into a cleansweeper's coprocessor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainAdvancedCleansweeper.description>Reconvertir deux cadavres de nettoïde avancé en coprocesseur de nettoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedCleansweeper.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainAdvancedAgrihand.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedAgrihand.jobString>
+
+  <!-- EN: repurpose advanced agrihand (coprocessor) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <MR_Gestate_MR_MechBrainAdvancedAgrihand.label>reconvertir : agritoïde avancé (coprocesseur)</MR_Gestate_MR_MechBrainAdvancedAgrihand.label>
+
+  <!-- EN: Repurpose two Advanced agrihand corpses into an agrihand's coprocessor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainAdvancedAgrihand.description>Reconvertir deux cadavres d'agritoïde avancé en coprocesseur d'agritoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedAgrihand.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainAdvancedFabricor.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedFabricor.jobString>
+
+  <!-- EN: repurpose advanced fabricor (coprocessor) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <MR_Gestate_MR_MechBrainAdvancedFabricor.label>reconvertir : fabritoïde avancé (coprocesseur)</MR_Gestate_MR_MechBrainAdvancedFabricor.label>
+
+  <!-- EN: Repurpose two Advanced fabricor corpses into a fabricor's coprocessor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainAdvancedFabricor.description>Reconvertir deux cadavres de fabritoïde avancé en coprocesseur de fabritoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedFabricor.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainAdvancedParamedic.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedParamedic.jobString>
+
+  <!-- EN: repurpose advanced paramedic (coprocessor) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <MR_Gestate_MR_MechBrainAdvancedParamedic.label>reconvertir : médiktoïde avancé (coprocesseur)</MR_Gestate_MR_MechBrainAdvancedParamedic.label>
+
+  <!-- EN: Repurpose two Advanced paramedic corpses into a paramedic's coprocessor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainAdvancedParamedic.description>Reconvertir deux cadavres de médiktoïde avancé en coprocesseur de médiktoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedParamedic.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainAdvancedTunneler.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedTunneler.jobString>
+
+  <!-- EN: repurpose advanced tunneler (coprocessor) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <MR_Gestate_MR_MechBrainAdvancedTunneler.label>reconvertir : tunnelier avancé (coprocesseur)</MR_Gestate_MR_MechBrainAdvancedTunneler.label>
+
+  <!-- EN: Repurpose an Advanced tunneler corpse into a tunneler's coprocessor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainAdvancedTunneler.description>Reconvertir un cadavre de tunnelier avancé en coprocesseur de tunnelier avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedTunneler.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainAdvancedLifter.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedLifter.jobString>
+
+  <!-- EN: repurpose advanced lifter (coprocessor) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <MR_Gestate_MR_MechBrainAdvancedLifter.label>reconvertir : manutoïde avancé (coprocesseur)</MR_Gestate_MR_MechBrainAdvancedLifter.label>
+
+  <!-- EN: Repurpose two Advanced lifter corpses into a lifter's coprocessor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainAdvancedLifter.description>Reconvertir deux cadavres de manutoïde avancé en coprocesseur de manutoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedLifter.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainAdvancedMilitor.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedMilitor.jobString>
+
+  <!-- EN: repurpose advanced militor (coprocessor) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <MR_Gestate_MR_MechBrainAdvancedMilitor.label>reconvertir : militoïde avancé (coprocesseur)</MR_Gestate_MR_MechBrainAdvancedMilitor.label>
+
+  <!-- EN: Repurpose two Advanced militor corpses into a militor's coprocessor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainAdvancedMilitor.description>Reconvertir deux cadavres de militoïde avancé en coprocesseur de militoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainAdvancedMilitor.description>
+
+</LanguageData>

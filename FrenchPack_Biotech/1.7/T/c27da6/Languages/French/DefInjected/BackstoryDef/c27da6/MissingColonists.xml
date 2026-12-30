@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: missing colonist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_MissingColonistChildhood.title>colon disparu</MR_MissingColonistChildhood.title>
+
+  <!-- EN: missing -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_MissingColonistChildhood.titleShort>disparu</MR_MissingColonistChildhood.titleShort>
+
+  <!-- EN: [PAWN_nameDef] walked out of [PAWN_possessive] colony one day, called by the mechanoid parts inside [PAWN_objective]. Nobody who left that way has ever come back as [PAWN_pronoun] was. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] [PAWN_pronoun] -->
+  <MR_MissingColonistChildhood.description>[PAWN_nameDef] a quitté un jour sa colonie, à l'appel des pièces mécanoïdes de son corps. Aucun de ceux qui sont partis ainsi n'est jamais revenu tel qu'il était.</MR_MissingColonistChildhood.description>
+
+  <!-- EN: missing colonist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_MissingColonistChildhood.titleFemale>colon disparu</MR_MissingColonistChildhood.titleFemale>
+
+  <!-- EN: missing -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_MissingColonistChildhood.titleShortFemale>disparue</MR_MissingColonistChildhood.titleShortFemale>
+
+  <!-- EN: missing colonist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_MissingColonistAdulthood.title>colon disparu</MR_MissingColonistAdulthood.title>
+
+  <!-- EN: missing -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_MissingColonistAdulthood.titleShort>disparu</MR_MissingColonistAdulthood.titleShort>
+
+  <!-- EN: [PAWN_nameDef] walked out of [PAWN_possessive] colony one day, called by the mechanoid parts inside [PAWN_objective]. Nobody who left that way has ever come back as [PAWN_pronoun] was. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] [PAWN_pronoun] -->
+  <MR_MissingColonistAdulthood.description>[PAWN_nameDef] a quitté un jour sa colonie, à l'appel des pièces mécanoïdes de son corps. Aucun de ceux qui sont partis ainsi n'est jamais revenu tel qu'il était.</MR_MissingColonistAdulthood.description>
+
+  <!-- EN: missing colonist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_MissingColonistAdulthood.titleFemale>colon disparu</MR_MissingColonistAdulthood.titleFemale>
+
+  <!-- EN: missing -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_MissingColonistAdulthood.titleShortFemale>disparue</MR_MissingColonistAdulthood.titleShortFemale>
+
+</LanguageData>

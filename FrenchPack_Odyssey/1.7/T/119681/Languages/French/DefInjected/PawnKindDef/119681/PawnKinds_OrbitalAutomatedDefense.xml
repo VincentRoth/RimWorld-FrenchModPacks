@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.label>drone de défense automatisé</Drone_DefenseDrone.label>
+
+  <!-- EN: automated defense drones -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <Drone_DefenseDrone.labelPlural>drones de défense automatisés</Drone_DefenseDrone.labelPlural>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.labelMale>drone de défense automatisé</Drone_DefenseDrone.labelMale>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.labelMalePlural>drones de défense automatisés</Drone_DefenseDrone.labelMalePlural>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.labelFemale>drone de défense automatisé</Drone_DefenseDrone.labelFemale>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.labelFemalePlural>drones de défense automatisés</Drone_DefenseDrone.labelFemalePlural>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.lifeStages.0.label>drone de défense automatisé</Drone_DefenseDrone.lifeStages.0.label>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.lifeStages.0.labelPlural>drones de défense automatisés</Drone_DefenseDrone.lifeStages.0.labelPlural>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.lifeStages.0.labelMale>drone de défense automatisé</Drone_DefenseDrone.lifeStages.0.labelMale>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.lifeStages.0.labelMalePlural>drones de défense automatisés</Drone_DefenseDrone.lifeStages.0.labelMalePlural>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.lifeStages.0.labelFemale>drone de défense automatisé</Drone_DefenseDrone.lifeStages.0.labelFemale>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Drone_DefenseDrone.lifeStages.0.labelFemalePlural>drones de défense automatisés</Drone_DefenseDrone.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.label>drone tourelle</Drone_TurretDrone.label>
+
+  <!-- EN: turret drones -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.labelPlural>drones tourelles</Drone_TurretDrone.labelPlural>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.labelMale>drone tourelle</Drone_TurretDrone.labelMale>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.labelMalePlural>drones tourelles</Drone_TurretDrone.labelMalePlural>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.labelFemale>drone tourelle</Drone_TurretDrone.labelFemale>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.labelFemalePlural>drones tourelles</Drone_TurretDrone.labelFemalePlural>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.lifeStages.0.label>drone tourelle</Drone_TurretDrone.lifeStages.0.label>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.lifeStages.0.labelPlural>drones tourelles</Drone_TurretDrone.lifeStages.0.labelPlural>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.lifeStages.0.labelMale>drone tourelle</Drone_TurretDrone.lifeStages.0.labelMale>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.lifeStages.0.labelMalePlural>drones tourelles</Drone_TurretDrone.lifeStages.0.labelMalePlural>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.lifeStages.0.labelFemale>drone tourelle</Drone_TurretDrone.lifeStages.0.labelFemale>
+
+  <!-- EN: turret drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Drone_TurretDrone.lifeStages.0.labelFemalePlural>drones tourelles</Drone_TurretDrone.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

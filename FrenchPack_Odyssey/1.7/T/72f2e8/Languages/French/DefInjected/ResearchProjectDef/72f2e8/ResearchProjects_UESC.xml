@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cortex augmentation -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 19) max=26 -->
+  <FrontalCortexAugment.label>augmentation du cortex</FrontalCortexAugment.label>
+  <!-- EN: Build high-tech frontal augmentation that changes the user mental ability. Requires a skilled doctor to attach. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <FrontalCortexAugment.description>Vous permet de fabriquer une augmentation frontale de haute technologie qui modifie les capacités mentales de l'utilisateur. Nécessite un médecin qualifié pour l'installer.</FrontalCortexAugment.description>
+  <!-- EN: skeletal plating -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <SkeletonEnhancement.label>blindage squelettique</SkeletonEnhancement.label>
+  <!-- EN: Build high-tech skeletal plating that improve user durability. Requires a skilled doctor to attach. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SkeletonEnhancement.description>Vous permet de fabriquer un blindage squelettique de haute technologie qui améliore la résistance de l'utilisateur. Nécessite un médecin qualifié pour l'installer.</SkeletonEnhancement.description></LanguageData>

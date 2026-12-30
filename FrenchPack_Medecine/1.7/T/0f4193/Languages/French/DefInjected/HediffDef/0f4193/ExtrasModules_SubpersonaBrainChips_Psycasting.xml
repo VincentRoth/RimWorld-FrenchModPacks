@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: psywielder subpersona -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BM_SpacerPsywielderSubpersonaChip.label>sous-persona de psylanceur</BM_SpacerPsywielderSubpersonaChip.label>
+
+  <!-- EN: An installed psywielder subpersona. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPsywielderSubpersonaChip.description>Une sous-persona de psylanceur installée.</BM_SpacerPsywielderSubpersonaChip.description>
+
+  <!-- EN: Synchronization: 0% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_0.label>synchronisation : 0 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_0.label>
+
+  <!-- EN: Synchronization: 1% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_1.label>synchronisation : 1 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_1.label>
+
+  <!-- EN: Synchronization: 2% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_2.label>synchronisation : 2 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_2.label>
+
+  <!-- EN: Synchronization: 3% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_3.label>synchronisation : 3 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_3.label>
+
+  <!-- EN: Synchronization: 4% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_4.label>synchronisation : 4 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_4.label>
+
+  <!-- EN: Synchronization: 5% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_5.label>synchronisation : 5 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_5.label>
+
+  <!-- EN: Synchronization: 6% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_6.label>synchronisation : 6 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_6.label>
+
+  <!-- EN: Synchronization: 7% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_7.label>synchronisation : 7 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_7.label>
+
+  <!-- EN: Synchronization: 8% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_8.label>synchronisation : 8 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_8.label>
+
+  <!-- EN: Synchronization: 9% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_9.label>synchronisation : 9 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_9.label>
+
+  <!-- EN: Synchronization: 10% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_10.label>synchronisation : 10 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_10.label>
+
+  <!-- EN: Synchronization: 11% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_11.label>synchronisation : 11 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_11.label>
+
+  <!-- EN: Synchronization: 12% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_12.label>synchronisation : 12 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_12.label>
+
+  <!-- EN: Synchronization: 13% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_13.label>synchronisation : 13 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_13.label>
+
+  <!-- EN: Synchronization: 14% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_14.label>synchronisation : 14 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_14.label>
+
+  <!-- EN: Synchronization: 15% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_15.label>synchronisation : 15 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_15.label>
+
+  <!-- EN: Synchronization: 16% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_16.label>synchronisation : 16 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_16.label>
+
+  <!-- EN: Synchronization: 17% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_17.label>synchronisation : 17 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_17.label>
+
+  <!-- EN: Synchronization: 18% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_18.label>synchronisation : 18 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_18.label>
+
+  <!-- EN: Synchronization: 19% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_19.label>synchronisation : 19 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_19.label>
+
+  <!-- EN: Synchronization: 20% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_20.label>synchronisation : 20 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_20.label>
+
+  <!-- EN: Synchronization: 21% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_21.label>synchronisation : 21 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_21.label>
+
+  <!-- EN: Synchronization: 22% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_22.label>synchronisation : 22 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_22.label>
+
+  <!-- EN: Synchronization: 23% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_23.label>synchronisation : 23 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_23.label>
+
+  <!-- EN: Synchronization: 24% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_24.label>synchronisation : 24 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_24.label>
+
+  <!-- EN: Synchronization: 25% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_25.label>synchronisation : 25 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_25.label>
+
+  <!-- EN: Synchronization: 26% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_26.label>synchronisation : 26 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_26.label>
+
+  <!-- EN: Synchronization: 27% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_27.label>synchronisation : 27 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_27.label>
+
+  <!-- EN: Synchronization: 28% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_28.label>synchronisation : 28 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_28.label>
+
+  <!-- EN: Synchronization: 29% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_29.label>synchronisation : 29 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_29.label>
+
+  <!-- EN: Synchronization: 30% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_30.label>synchronisation : 30 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_30.label>
+
+  <!-- EN: Synchronization: 31% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_31.label>synchronisation : 31 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_31.label>
+
+  <!-- EN: Synchronization: 32% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_32.label>synchronisation : 32 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_32.label>
+
+  <!-- EN: Synchronization: 33% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_33.label>synchronisation : 33 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_33.label>
+
+  <!-- EN: Synchronization: 34% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_34.label>synchronisation : 34 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_34.label>
+
+  <!-- EN: Synchronization: 35% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_35.label>synchronisation : 35 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_35.label>
+
+  <!-- EN: Synchronization: 36% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_36.label>synchronisation : 36 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_36.label>
+
+  <!-- EN: Synchronization: 37% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_37.label>synchronisation : 37 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_37.label>
+
+  <!-- EN: Synchronization: 38% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_38.label>synchronisation : 38 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_38.label>
+
+  <!-- EN: Synchronization: 39% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_39.label>synchronisation : 39 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_39.label>
+
+  <!-- EN: Synchronization: 40% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_40.label>synchronisation : 40 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_40.label>
+
+  <!-- EN: Synchronization: 41% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_41.label>synchronisation : 41 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_41.label>
+
+  <!-- EN: Synchronization: 42% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_42.label>synchronisation : 42 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_42.label>
+
+  <!-- EN: Synchronization: 43% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_43.label>synchronisation : 43 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_43.label>
+
+  <!-- EN: Synchronization: 44% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_44.label>synchronisation : 44 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_44.label>
+
+  <!-- EN: Synchronization: 45% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_45.label>synchronisation : 45 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_45.label>
+
+  <!-- EN: Synchronization: 46% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_46.label>synchronisation : 46 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_46.label>
+
+  <!-- EN: Synchronization: 47% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_47.label>synchronisation : 47 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_47.label>
+
+  <!-- EN: Synchronization: 48% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_48.label>synchronisation : 48 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_48.label>
+
+  <!-- EN: Synchronization: 49% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_49.label>synchronisation : 49 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_49.label>
+
+  <!-- EN: Synchronization: 50% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_50.label>synchronisation : 50 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_50.label>
+
+  <!-- EN: Synchronization: 51% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_51.label>synchronisation : 51 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_51.label>
+
+  <!-- EN: Synchronization: 52% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_52.label>synchronisation : 52 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_52.label>
+
+  <!-- EN: Synchronization: 53% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_53.label>synchronisation : 53 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_53.label>
+
+  <!-- EN: Synchronization: 54% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_54.label>synchronisation : 54 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_54.label>
+
+  <!-- EN: Synchronization: 55% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_55.label>synchronisation : 55 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_55.label>
+
+  <!-- EN: Synchronization: 56% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_56.label>synchronisation : 56 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_56.label>
+
+  <!-- EN: Synchronization: 57% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_57.label>synchronisation : 57 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_57.label>
+
+  <!-- EN: Synchronization: 58% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_58.label>synchronisation : 58 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_58.label>
+
+  <!-- EN: Synchronization: 59% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_59.label>synchronisation : 59 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_59.label>
+
+  <!-- EN: Synchronization: 60% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_60.label>synchronisation : 60 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_60.label>
+
+  <!-- EN: Synchronization: 61% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_61.label>synchronisation : 61 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_61.label>
+
+  <!-- EN: Synchronization: 62% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_62.label>synchronisation : 62 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_62.label>
+
+  <!-- EN: Synchronization: 63% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_63.label>synchronisation : 63 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_63.label>
+
+  <!-- EN: Synchronization: 64% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_64.label>synchronisation : 64 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_64.label>
+
+  <!-- EN: Synchronization: 65% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_65.label>synchronisation : 65 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_65.label>
+
+  <!-- EN: Synchronization: 66% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_66.label>synchronisation : 66 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_66.label>
+
+  <!-- EN: Synchronization: 67% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_67.label>synchronisation : 67 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_67.label>
+
+  <!-- EN: Synchronization: 68% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_68.label>synchronisation : 68 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_68.label>
+
+  <!-- EN: Synchronization: 69% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_69.label>synchronisation : 69 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_69.label>
+
+  <!-- EN: Synchronization: 70% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_70.label>synchronisation : 70 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_70.label>
+
+  <!-- EN: Synchronization: 71% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_71.label>synchronisation : 71 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_71.label>
+
+  <!-- EN: Synchronization: 72% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_72.label>synchronisation : 72 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_72.label>
+
+  <!-- EN: Synchronization: 73% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_73.label>synchronisation : 73 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_73.label>
+
+  <!-- EN: Synchronization: 74% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_74.label>synchronisation : 74 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_74.label>
+
+  <!-- EN: Synchronization: 75% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_75.label>synchronisation : 75 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_75.label>
+
+  <!-- EN: Synchronization: 76% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_76.label>synchronisation : 76 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_76.label>
+
+  <!-- EN: Synchronization: 77% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_77.label>synchronisation : 77 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_77.label>
+
+  <!-- EN: Synchronization: 78% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_78.label>synchronisation : 78 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_78.label>
+
+  <!-- EN: Synchronization: 79% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_79.label>synchronisation : 79 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_79.label>
+
+  <!-- EN: Synchronization: 80% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_80.label>synchronisation : 80 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_80.label>
+
+  <!-- EN: Synchronization: 81% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_81.label>synchronisation : 81 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_81.label>
+
+  <!-- EN: Synchronization: 82% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_82.label>synchronisation : 82 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_82.label>
+
+  <!-- EN: Synchronization: 83% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_83.label>synchronisation : 83 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_83.label>
+
+  <!-- EN: Synchronization: 84% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_84.label>synchronisation : 84 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_84.label>
+
+  <!-- EN: Synchronization: 85% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_85.label>synchronisation : 85 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_85.label>
+
+  <!-- EN: Synchronization: 86% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_86.label>synchronisation : 86 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_86.label>
+
+  <!-- EN: Synchronization: 87% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_87.label>synchronisation : 87 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_87.label>
+
+  <!-- EN: Synchronization: 88% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_88.label>synchronisation : 88 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_88.label>
+
+  <!-- EN: Synchronization: 89% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_89.label>synchronisation : 89 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_89.label>
+
+  <!-- EN: Synchronization: 90% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_90.label>synchronisation : 90 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_90.label>
+
+  <!-- EN: Synchronization: 91% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_91.label>synchronisation : 91 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_91.label>
+
+  <!-- EN: Synchronization: 92% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_92.label>synchronisation : 92 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_92.label>
+
+  <!-- EN: Synchronization: 93% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_93.label>synchronisation : 93 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_93.label>
+
+  <!-- EN: Synchronization: 94% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_94.label>synchronisation : 94 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_94.label>
+
+  <!-- EN: Synchronization: 95% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_95.label>synchronisation : 95 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_95.label>
+
+  <!-- EN: Synchronization: 96% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_96.label>synchronisation : 96 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_96.label>
+
+  <!-- EN: Synchronization: 97% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_97.label>synchronisation : 97 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_97.label>
+
+  <!-- EN: Synchronization: 98% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_98.label>synchronisation : 98 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_98.label>
+
+  <!-- EN: Synchronization: 99% -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_99.label>synchronisation : 99 %</BM_SpacerPsywielderSubpersonaChip.stages.Synchronization_99.label>
+
+  <!-- EN: Synchronized -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BM_SpacerPsywielderSubpersonaChip.stages.Synchronized.label>synchronisée</BM_SpacerPsywielderSubpersonaChip.stages.Synchronized.label>
+
+  <!-- EN: psywielder subpersona -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BM_SpacerPsywielderSubpersonaChip.labelNoun>sous-persona de psylanceur</BM_SpacerPsywielderSubpersonaChip.labelNoun>
+
+</LanguageData>

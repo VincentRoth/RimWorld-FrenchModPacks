@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.label>templier</IM_Mech_Templar.label>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.labelPlural>templiers</IM_Mech_Templar.labelPlural>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.labelMale>templier</IM_Mech_Templar.labelMale>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.labelMalePlural>templiers</IM_Mech_Templar.labelMalePlural>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.labelFemale>templier</IM_Mech_Templar.labelFemale>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.labelFemalePlural>templiers</IM_Mech_Templar.labelFemalePlural>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.0.label>templier</IM_Mech_Templar.lifeStages.0.label>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.1.label>templier</IM_Mech_Templar.lifeStages.1.label>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.0.labelPlural>templiers</IM_Mech_Templar.lifeStages.0.labelPlural>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.1.labelPlural>templiers</IM_Mech_Templar.lifeStages.1.labelPlural>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.0.labelMale>templier</IM_Mech_Templar.lifeStages.0.labelMale>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.1.labelMale>templier</IM_Mech_Templar.lifeStages.1.labelMale>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.0.labelMalePlural>templiers</IM_Mech_Templar.lifeStages.0.labelMalePlural>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.1.labelMalePlural>templiers</IM_Mech_Templar.lifeStages.1.labelMalePlural>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.0.labelFemale>templier</IM_Mech_Templar.lifeStages.0.labelFemale>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.1.labelFemale>templier</IM_Mech_Templar.lifeStages.1.labelFemale>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.0.labelFemalePlural>templiers</IM_Mech_Templar.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: templar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_Mech_Templar.lifeStages.1.labelFemalePlural>templiers</IM_Mech_Templar.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Berserker.label>berserker</IM_Mech_Berserker.label>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Berserker.labelPlural>berserkers</IM_Mech_Berserker.labelPlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Berserker.labelMale>berserker</IM_Mech_Berserker.labelMale>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Berserker.labelMalePlural>berserkers</IM_Mech_Berserker.labelMalePlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Berserker.labelFemale>berserker</IM_Mech_Berserker.labelFemale>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Berserker.labelFemalePlural>berserkers</IM_Mech_Berserker.labelFemalePlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.0.label>berserker</IM_Mech_Berserker.lifeStages.0.label>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.1.label>berserker</IM_Mech_Berserker.lifeStages.1.label>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.0.labelPlural>berserkers</IM_Mech_Berserker.lifeStages.0.labelPlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.1.labelPlural>berserkers</IM_Mech_Berserker.lifeStages.1.labelPlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.0.labelMale>berserker</IM_Mech_Berserker.lifeStages.0.labelMale>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.1.labelMale>berserker</IM_Mech_Berserker.lifeStages.1.labelMale>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.0.labelMalePlural>berserkers</IM_Mech_Berserker.lifeStages.0.labelMalePlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.1.labelMalePlural>berserkers</IM_Mech_Berserker.lifeStages.1.labelMalePlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.0.labelFemale>berserker</IM_Mech_Berserker.lifeStages.0.labelFemale>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.1.labelFemale>berserker</IM_Mech_Berserker.lifeStages.1.labelFemale>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.0.labelFemalePlural>berserkers</IM_Mech_Berserker.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Mech_Berserker.lifeStages.1.labelFemalePlural>berserkers</IM_Mech_Berserker.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

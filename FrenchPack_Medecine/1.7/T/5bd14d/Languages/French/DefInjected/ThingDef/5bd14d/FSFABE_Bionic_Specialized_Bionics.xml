@@ -28,15 +28,6 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <FSFBionicCraftingArm.description>Un bras artificiel avancé doté de plusieurs outils intégrés pour diverses tâches de production. Les mini-servomoteurs silencieux donnent une grande force, tandis que la connexion nerveuse biogel donne un contrôle parfait. Un système d'autoréparation lui permet de récupérer des dommages.</FSFBionicCraftingArm.description>
 
-  <!-- EN: bionic power arm -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <FSFBionicPowerArm.label>bras motorisé bionique</FSFBionicPowerArm.label>
-
-  <!-- EN: An advanced artificial arm fitted with retractable power claw blades. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <FSFBionicPowerArm.description>Un bras artificiel avancé muni de lames de griffe énergétique rétractables. Les mini-servomoteurs silencieux donnent une grande force, tandis que la connexion nerveuse biogel donne un contrôle parfait. Un système d'autoréparation lui permet de récupérer des dommages.</FSFBionicPowerArm.description>
-
   <!-- EN: bionic breaching arm -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->

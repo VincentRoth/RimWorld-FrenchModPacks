@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: overclocked -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_Overclocked.degreeDatas.overclocked.label>surcadencé</MR_Overclocked.degreeDatas.overclocked.label>
+
+  <!-- EN: {PAWN_nameDef}'s brain runs at machine speed, so {PAWN_pronoun} works faster than others and handles heat better. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <MR_Overclocked.degreeDatas.overclocked.description>Le cerveau de {PAWN_nameDef} tourne à la vitesse d'une machine : {PAWN_pronoun} travaille plus vite que les autres et supporte mieux la chaleur.</MR_Overclocked.degreeDatas.overclocked.description>
+
+  <!-- EN: overclocked -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_Overclocked.degreeDatas.overclocked.labelFemale>surcadencée</MR_Overclocked.degreeDatas.overclocked.labelFemale>
+
+</LanguageData>

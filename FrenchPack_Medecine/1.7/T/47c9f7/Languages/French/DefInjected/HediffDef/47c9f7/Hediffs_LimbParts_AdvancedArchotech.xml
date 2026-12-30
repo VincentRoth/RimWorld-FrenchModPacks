@@ -15,20 +15,6 @@
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
   <AdvancedArchotechInternalSupport.description>Un support interne archotech avancé installé.</AdvancedArchotechInternalSupport.description>
 
-  <!-- EN: advanced archotech arm -->
-  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <AdvancedArchotechArm.label>bras archotech avancé</AdvancedArchotechArm.label>
-
-  <!-- EN: an advanced archotech arm -->
-  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
-  <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <AdvancedArchotechArm.labelNoun>un bras archotech avancé</AdvancedArchotechArm.labelNoun>
-
-  <!-- EN: An installed advanced archotech arm. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AdvancedArchotechArm.description>Un bras archotech avancé installé.</AdvancedArchotechArm.description>
-
   <!-- EN: advanced archotech forearm -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
@@ -70,20 +56,6 @@
   <!-- EN: An installed advanced archotech finger. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
   <AdvancedArchotechFinger.description>Un doigt archotech avancé installé.</AdvancedArchotechFinger.description>
-
-  <!-- EN: advanced archotech leg -->
-  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <AdvancedArchotechLeg.label>jambe archotech avancée</AdvancedArchotechLeg.label>
-
-  <!-- EN: an advanced archotech leg -->
-  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
-  <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <AdvancedArchotechLeg.labelNoun>une jambe archotech avancée</AdvancedArchotechLeg.labelNoun>
-
-  <!-- EN: An installed advanced archotech leg. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AdvancedArchotechLeg.description>Une jambe archotech avancée installée.</AdvancedArchotechLeg.description>
 
   <!-- EN: advanced archotech foot -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->

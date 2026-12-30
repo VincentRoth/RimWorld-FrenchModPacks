@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechEye.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechEye.jobString>
+
+  <!-- EN: repurpose pikeman (eye) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechEye.label>reconvertir : piquier (œil)</MR_Gestate_MR_MechEye.label>
+
+  <!-- EN: Repurpose a Pikeman corpse into a pikeman's lens on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechEye.description>Reconvertir un cadavre de piquier en lentille de piquier avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechEye.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechEar.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechEar.jobString>
+
+  <!-- EN: repurpose cyclops (ear) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechEar.label>reconvertir : cyclope (oreille)</MR_Gestate_MR_MechEar.label>
+
+  <!-- EN: Repurpose a Cyclops corpse into a cyclops sensor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechEar.description>Reconvertir un cadavre de cyclope en capteur de cyclope avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechEar.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechNose.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechNose.jobString>
+
+  <!-- EN: repurpose militor (nose) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Gestate_MR_MechNose.label>reconvertir : militoïde (nez)</MR_Gestate_MR_MechNose.label>
+
+  <!-- EN: Repurpose two Militor corpses into a militor's nose on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechNose.description>Reconvertir deux cadavres de militoïde en nez de militoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechNose.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechJaw.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechJaw.jobString>
+
+  <!-- EN: repurpose termite (jaw) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechJaw.label>reconvertir : termite (mâchoire)</MR_Gestate_MR_MechJaw.label>
+
+  <!-- EN: Repurpose a Termite corpse into a termite's jaw on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechJaw.description>Reconvertir un cadavre de termite en mâchoire de termite avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechJaw.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArm.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArm.jobString>
+
+  <!-- EN: repurpose lancer (arm) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Gestate_MR_MechArm.label>reconvertir : lancier (bras)</MR_Gestate_MR_MechArm.label>
+
+  <!-- EN: Repurpose a Lancer corpse into a lancer's arm on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArm.description>Reconvertir un cadavre de lancier en bras de lancier avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArm.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechLegScyther.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechLegScyther.jobString>
+
+  <!-- EN: repurpose scyther (leg) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechLegScyther.label>reconvertir : faucheur (jambe)</MR_Gestate_MR_MechLegScyther.label>
+
+  <!-- EN: Repurpose a Scyther corpse into a scyther's leg on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechLegScyther.description>Reconvertir un cadavre de faucheur en jambe de faucheur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechLegScyther.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechLegLifter.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechLegLifter.jobString>
+
+  <!-- EN: repurpose lifter (leg) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Gestate_MR_MechLegLifter.label>reconvertir : manutoïde (jambe)</MR_Gestate_MR_MechLegLifter.label>
+
+  <!-- EN: Repurpose two Lifter corpses into a lifter's leg on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechLegLifter.description>Reconvertir deux cadavres de manutoïde en jambe de manutoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechLegLifter.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechKidneyCleansweeper.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechKidneyCleansweeper.jobString>
+
+  <!-- EN: repurpose cleansweeper (kidney) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <MR_Gestate_MR_MechKidneyCleansweeper.label>reconvertir : nettoïde (rein)</MR_Gestate_MR_MechKidneyCleansweeper.label>
+
+  <!-- EN: Repurpose two Cleansweeper corpses into a cleansweeper's toxin filter on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechKidneyCleansweeper.description>Reconvertir deux cadavres de nettoïde en filtre à toxines de nettoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechKidneyCleansweeper.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechHeart.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechHeart.jobString>
+
+  <!-- EN: repurpose diabolus (heart) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechHeart.label>reconvertir : diabolus (cœur)</MR_Gestate_MR_MechHeart.label>
+
+  <!-- EN: Repurpose a Diabolus corpse into a diabolus core on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechHeart.description>Reconvertir un cadavre de diabolus en noyau de diabolus avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechHeart.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechLung.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechLung.jobString>
+
+  <!-- EN: repurpose scorcher (lung) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Gestate_MR_MechLung.label>reconvertir : fournaise (poumon)</MR_Gestate_MR_MechLung.label>
+
+  <!-- EN: Repurpose a Scorcher corpse into a scorcher's tank on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechLung.description>Reconvertir un cadavre de fournaise en réservoir de fournaise avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechLung.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechStomach.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechStomach.jobString>
+
+  <!-- EN: repurpose war queen (stomach) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Gestate_MR_MechStomach.label>reconvertir : reine de guerre (estomac)</MR_Gestate_MR_MechStomach.label>
+
+  <!-- EN: Repurpose a War Queen corpse into a war queen's gut on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechStomach.description>Reconvertir un cadavre de reine de guerre en entrailles de reine de guerre avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechStomach.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechLiver.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechLiver.jobString>
+
+  <!-- EN: repurpose tesseron (liver) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechLiver.label>reconvertir : tesseron (foie)</MR_Gestate_MR_MechLiver.label>
+
+  <!-- EN: Repurpose a Tesseron corpse into a tesseron's burner on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechLiver.description>Reconvertir un cadavre de tesseron en brûleur de tesseron avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechLiver.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechKidney.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechKidney.jobString>
+
+  <!-- EN: repurpose legionary (kidney) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Gestate_MR_MechKidney.label>reconvertir : légionnaire (rein)</MR_Gestate_MR_MechKidney.label>
+
+  <!-- EN: Repurpose a Legionary corpse into a legionary's booster on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechKidney.description>Reconvertir un cadavre de légionnaire en amplificateur de légionnaire avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechKidney.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkin.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkin.jobString>
+
+  <!-- EN: repurpose centipede (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechSkin.label>reconvertir : scolopendre (peau)</MR_Gestate_MR_MechSkin.label>
+
+  <!-- EN: Repurpose a Centipede corpse into a centipede's shell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkin.description>Reconvertir un cadavre de scolopendre en carapace de scolopendre avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkin.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechMuscle.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscle.jobString>
+
+  <!-- EN: repurpose centurion (muscle) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Gestate_MR_MechMuscle.label>reconvertir : centurion (muscle)</MR_Gestate_MR_MechMuscle.label>
+
+  <!-- EN: Repurpose a Centurion corpse into a centurion's platform on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechMuscle.description>Reconvertir un cadavre de centurion en plateforme de centurion avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscle.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrain.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrain.jobString>
+
+  <!-- EN: repurpose apocriton (brain) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Gestate_MR_MechBrain.label>reconvertir : apocrite (cerveau)</MR_Gestate_MR_MechBrain.label>
+
+  <!-- EN: Repurpose an Apocriton corpse into apocriton's neural pathways on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrain.description>Reconvertir un cadavre d'apocrite en voies neuronales d'apocrite avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrain.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmTunneler.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmTunneler.jobString>
+
+  <!-- EN: repurpose tunneler (arm) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Gestate_MR_MechArmTunneler.label>reconvertir : tunnelier (bras)</MR_Gestate_MR_MechArmTunneler.label>
+
+  <!-- EN: Repurpose a Tunneler corpse into a tunneler's claw on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmTunneler.description>Reconvertir un cadavre de tunnelier en griffe de tunnelier avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmTunneler.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmFabricor.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmFabricor.jobString>
+
+  <!-- EN: repurpose fabricor (arm) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Gestate_MR_MechArmFabricor.label>reconvertir : fabritoïde (bras)</MR_Gestate_MR_MechArmFabricor.label>
+
+  <!-- EN: Repurpose two Fabricor corpses into a fabricor's manipulator on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmFabricor.description>Reconvertir deux cadavres de fabritoïde en manipulateur de fabritoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmFabricor.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmConstructoid.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmConstructoid.jobString>
+
+  <!-- EN: repurpose constructoid (arm) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Gestate_MR_MechArmConstructoid.label>reconvertir : constructoïde (bras)</MR_Gestate_MR_MechArmConstructoid.label>
+
+  <!-- EN: Repurpose two Constructoid corpses into a constructoid's power arm on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmConstructoid.description>Reconvertir deux cadavres de constructoïde en bras motorisé de constructoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmConstructoid.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmAgrihand.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmAgrihand.jobString>
+
+  <!-- EN: repurpose agrihand (arm) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Gestate_MR_MechArmAgrihand.label>reconvertir : agritoïde (bras)</MR_Gestate_MR_MechArmAgrihand.label>
+
+  <!-- EN: Repurpose two Agrihand corpses into an agrihand's multitool on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmAgrihand.description>Reconvertir deux cadavres d'agritoïde en outil multifonction d'agritoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmAgrihand.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmParamedic.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmParamedic.jobString>
+
+  <!-- EN: repurpose paramedic (arm) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Gestate_MR_MechArmParamedic.label>reconvertir : médiktoïde (bras)</MR_Gestate_MR_MechArmParamedic.label>
+
+  <!-- EN: Repurpose two Paramedic corpses into a paramedic's arm on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmParamedic.description>Reconvertir deux cadavres de médiktoïde en bras de médiktoïde avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmParamedic.description>
+
+</LanguageData>

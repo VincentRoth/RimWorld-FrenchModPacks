@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinHulk.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinHulk.description>
+
+  <!-- EN: Install tychfor hulk's vacuumshell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinHulk.comps.CompUsable.useLabel>Installer une carapace à vide de colosse tychfor</MR_MechSkinHulk.comps.CompUsable.useLabel>
+
+  <!-- EN: tychfor hulk's vacuumshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_MechSkinHulk.label>carapace à vide de colosse tychfor</MR_MechSkinHulk.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinCyborg.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinCyborg.description>
+
+  <!-- EN: Install cyborg's husk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinCyborg.comps.CompUsable.useLabel>Installer une dépouille de cyborg</MR_MechSkinCyborg.comps.CompUsable.useLabel>
+
+  <!-- EN: cyborg's husk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MR_MechSkinCyborg.label>dépouille de cyborg</MR_MechSkinCyborg.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechJawDrone.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechJawDrone.description>
+
+  <!-- EN: tychfor drone's mandible -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_MechJawDrone.label>mandibule de drone tychfor</MR_MechJawDrone.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmFighter.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmFighter.description>
+
+  <!-- EN: tychfor fighter's arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechArmFighter.label>bras de combattant tychfor</MR_MechArmFighter.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechEyeCompiler.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechEyeCompiler.description>
+
+  <!-- EN: tychfor compiler's optica -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_MechEyeCompiler.label>optique de compilateur tychfor</MR_MechEyeCompiler.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechLegTrooper.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechLegTrooper.description>
+
+  <!-- EN: tychfor trooper's leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechLegTrooper.label>jambe de soldat tychfor</MR_MechLegTrooper.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechHeartCompilerMajor.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechHeartCompilerMajor.description>
+
+  <!-- EN: tychfor compiler major's psycore -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_MechHeartCompilerMajor.label>psynoyau de compilateur major tychfor</MR_MechHeartCompilerMajor.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechEarEnforcer.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechEarEnforcer.description>
+
+  <!-- EN: tychfor enforcer's aim assist -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_MechEarEnforcer.label>assistance à la visée d'exécuteur tychfor</MR_MechEarEnforcer.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechKidneyHunter.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechKidneyHunter.description>
+
+  <!-- EN: tychfor hunter's stabilizer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_MechKidneyHunter.label>stabilisateur de chasseur tychfor</MR_MechKidneyHunter.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechStomachJuggernaut.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechStomachJuggernaut.description>
+
+  <!-- EN: tychfor juggernaut's gravicore -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MR_MechStomachJuggernaut.label>gravinoyau de juggernaut tychfor</MR_MechStomachJuggernaut.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechMuscleJuggernautMajor.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechMuscleJuggernautMajor.description>
+
+  <!-- EN: Install tychfor juggernaut major's grav emitters -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechMuscleJuggernautMajor.comps.CompUsable.useLabel>Installer des émetteurs de gravité de juggernaut major tychfor</MR_MechMuscleJuggernautMajor.comps.CompUsable.useLabel>
+
+  <!-- EN: tychfor juggernaut major's grav emitters -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <MR_MechMuscleJuggernautMajor.label>émetteurs de gravité de juggernaut major tychfor</MR_MechMuscleJuggernautMajor.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainSpht.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainSpht.description>
+
+  <!-- EN: Install s'pht's psy corona -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainSpht.comps.CompUsable.useLabel>Installer une couronne psychique de s'pht</MR_MechBrainSpht.comps.CompUsable.useLabel>
+
+  <!-- EN: s'pht's psy corona -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MR_MechBrainSpht.label>couronne psychique de s'pht</MR_MechBrainSpht.label>
+
+</LanguageData>

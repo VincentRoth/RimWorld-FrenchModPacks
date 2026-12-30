@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: tox grenade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.tox_grenade.label>grenade tox</BM_SpacerToxGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.tox_grenade.label>
+
+  <!-- EN: tox grenade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>grenade tox</BM_SpacerToxGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerToxGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerToxGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: tox grenade module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerToxGrenadeCombatModule.label>module grenades tox</BM_SpacerToxGrenadeCombatModule.label>
+
+  <!-- EN: An installed tox grenade combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerToxGrenadeCombatModule.description>Un module de combat grenades tox installé.</BM_SpacerToxGrenadeCombatModule.description>
+
+  <!-- EN: tox grenade module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerToxGrenadeCombatModule.labelNoun>module grenades tox</BM_SpacerToxGrenadeCombatModule.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <LFM_Mech_Slinger.label>frondeur</LFM_Mech_Slinger.label>
+
+  <!-- EN: A medium-range fire-support combat mechanoid. It's weapon shoot bursts of charged bullets, but takes a lot of time before shot. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Mech_Slinger.description>Un mécanoïde de combat à moyenne portée, spécialisé dans l'appui-feu. Son arme tire des rafales de projectiles chargés, mais met longtemps avant de tirer.</LFM_Mech_Slinger.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Slinger.tools.left_fist.label>poing gauche</LFM_Mech_Slinger.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Slinger.tools.left_fist.labelNoLocation>poing</LFM_Mech_Slinger.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Slinger.tools.right_fist.label>poing droit</LFM_Mech_Slinger.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Slinger.tools.right_fist.labelNoLocation>poing</LFM_Mech_Slinger.tools.right_fist.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Slinger.tools.head.label>tête</LFM_Mech_Slinger.tools.head.label>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <LFM_Mech_Arbiter.label>arbitre</LFM_Mech_Arbiter.label>
+
+  <!-- EN: A medium combat mechanoid designed for supporting and reinforcing other mechanoids. Armed with bladelauncher he only can target enemies in low-mid range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Mech_Arbiter.description>Un mécanoïde de combat moyen conçu pour soutenir et renforcer d'autres mécanoïdes. Armé d'un lance-lames, il ne peut viser que des ennemis à courte ou moyenne portée.</LFM_Mech_Arbiter.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Arbiter.tools.left_fist.label>poing gauche</LFM_Mech_Arbiter.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Arbiter.tools.left_fist.labelNoLocation>poing</LFM_Mech_Arbiter.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Arbiter.tools.right_fist.label>poing droit</LFM_Mech_Arbiter.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Arbiter.tools.right_fist.labelNoLocation>poing</LFM_Mech_Arbiter.tools.right_fist.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Arbiter.tools.head.label>tête</LFM_Mech_Arbiter.tools.head.label>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <LFM_Mech_RocketSlinger.label>frondeur à réaction</LFM_Mech_RocketSlinger.label>
+
+  <!-- EN: A medium-range fire-support combat mechanoid. It's weapon shoot bursts of charged bullets, but takes a lot of time before shot.\n\nThis one is equpped with a jump pack, that allows to do jump to escape enemies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Mech_RocketSlinger.description>Un mécanoïde de combat à moyenne portée, spécialisé dans l'appui-feu. Son arme tire des rafales de projectiles chargés, mais met longtemps avant de tirer.\n\nCelui-ci est équipé d'un pack dorsal qui lui permet de sauter pour échapper aux ennemis.</LFM_Mech_RocketSlinger.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_RocketSlinger.tools.left_fist.label>poing gauche</LFM_Mech_RocketSlinger.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_RocketSlinger.tools.left_fist.labelNoLocation>poing</LFM_Mech_RocketSlinger.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_RocketSlinger.tools.right_fist.label>poing droit</LFM_Mech_RocketSlinger.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_RocketSlinger.tools.right_fist.labelNoLocation>poing</LFM_Mech_RocketSlinger.tools.right_fist.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_RocketSlinger.tools.head.label>tête</LFM_Mech_RocketSlinger.tools.head.label>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Arbiter.tools.left_fist-1.label>poing gauche</LFM_Mech_Arbiter.tools.left_fist-1.label>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Arbiter.tools.right_fist-1.label>poing droit</LFM_Mech_Arbiter.tools.right_fist-1.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mech_Arbiter.tools.head-1.label>tête</LFM_Mech_Arbiter.tools.head-1.label>
+
+</LanguageData>

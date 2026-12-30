@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerPyroprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: pyroprojector module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPyroprojectorAbilityModule.label>module pyroprojecteur</BM_SpacerPyroprojectorAbilityModule.label>
+
+  <!-- EN: An installed pyroprojector ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPyroprojectorAbilityModule.description>Un module de capacité pyroprojecteur installé.</BM_SpacerPyroprojectorAbilityModule.description>
+
+  <!-- EN: pyroprojector module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerPyroprojectorAbilityModule.labelNoun>module pyroprojecteur</BM_SpacerPyroprojectorAbilityModule.labelNoun>
+
+  <!-- EN: pyroprojector active -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_PyroprojectorModule_Aura.label>pyroprojecteur actif</BM_PyroprojectorModule_Aura.label>
+
+  <!-- EN: an active pyroprojection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BM_PyroprojectorModule_Aura.labelNoun>une pyroprojection active</BM_PyroprojectorModule_Aura.labelNoun>
+
+  <!-- EN: This person's pyroprojector module is projecting a bubble-like barrier that scorches and ignites everything within its range. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_PyroprojectorModule_Aura.description>Le module pyroprojecteur de cette personne projette une barrière en forme de bulle qui brûle et enflamme tout ce qui se trouve à sa portée.</BM_PyroprojectorModule_Aura.description>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerMagprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerMagprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMagprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerMagprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: magprojector module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerMagprojectorAbilityModule.label>module magprojecteur</BM_SpacerMagprojectorAbilityModule.label>
+
+  <!-- EN: An installed magprojector ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMagprojectorAbilityModule.description>Un module de capacité magprojecteur installé.</BM_SpacerMagprojectorAbilityModule.description>
+
+  <!-- EN: magprojector module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerMagprojectorAbilityModule.labelNoun>module magprojecteur</BM_SpacerMagprojectorAbilityModule.labelNoun>
+
+  <!-- EN: magprojector active -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_MagprojectorModule_Aura.label>magprojecteur actif</BM_MagprojectorModule_Aura.label>
+
+  <!-- EN: an active magprojection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_MagprojectorModule_Aura.labelNoun>une magprojection active</BM_MagprojectorModule_Aura.labelNoun>
+
+  <!-- EN: This person's magprojector module is projecting a bubble-like barrier that damages and stuns any nearby electronic equipment, mechanoids or users of certain implants. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_MagprojectorModule_Aura.description>Le module magprojecteur de cette personne projette une barrière en forme de bulle qui endommage et étourdit les équipements électroniques, les mécanoïdes et les porteurs de certains implants à proximité.</BM_MagprojectorModule_Aura.description>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerMedprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerMedprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMedprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMedprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMedprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerMedprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: medprojector module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerMedprojectorAbilityModule.label>module médiprojecteur</BM_SpacerMedprojectorAbilityModule.label>
+
+  <!-- EN: An installed medprojector ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMedprojectorAbilityModule.description>Un module de capacité médiprojecteur installé.</BM_SpacerMedprojectorAbilityModule.description>
+
+  <!-- EN: medprojector module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerMedprojectorAbilityModule.labelNoun>module médiprojecteur</BM_SpacerMedprojectorAbilityModule.labelNoun>
+
+  <!-- EN: medprojector active -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_MedprojectorModule_Aura.label>médiprojecteur actif</BM_MedprojectorModule_Aura.label>
+
+  <!-- EN: an active medprojection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_MedprojectorModule_Aura.labelNoun>une médiprojection active</BM_MedprojectorModule_Aura.labelNoun>
+
+  <!-- EN: This person's medprojector module is projecting a bubble-like barrier that heals anyone within its range. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_MedprojectorModule_Aura.description>Le module médiprojecteur de cette personne projette une barrière en forme de bulle qui soigne quiconque se trouve à sa portée.</BM_MedprojectorModule_Aura.description>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerRadprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerRadprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerRadprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerRadprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerRadprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerRadprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: radprojector module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerRadprojectorAbilityModule.label>module radprojecteur</BM_SpacerRadprojectorAbilityModule.label>
+
+  <!-- EN: An installed radprojector ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerRadprojectorAbilityModule.description>Un module de capacité radprojecteur installé.</BM_SpacerRadprojectorAbilityModule.description>
+
+  <!-- EN: radprojector module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerRadprojectorAbilityModule.labelNoun>module radprojecteur</BM_SpacerRadprojectorAbilityModule.labelNoun>
+
+  <!-- EN: radprojector active -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_RadprojectorModule_Aura.label>radprojecteur actif</BM_RadprojectorModule_Aura.label>
+
+  <!-- EN: an active radprojection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_RadprojectorModule_Aura.labelNoun>une radprojection active</BM_RadprojectorModule_Aura.labelNoun>
+
+  <!-- EN: This person's radprojector module is projecting a bubble-like barrier that poisons everything within its range. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_RadprojectorModule_Aura.description>Le module radprojecteur de cette personne projette une barrière en forme de bulle qui empoisonne tout ce qui se trouve à sa portée.</BM_RadprojectorModule_Aura.description>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerCryoprojectorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: cryoprojector module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerCryoprojectorAbilityModule.label>module cryoprojecteur</BM_SpacerCryoprojectorAbilityModule.label>
+
+  <!-- EN: An installed cryoprojector ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerCryoprojectorAbilityModule.description>Un module de capacité cryoprojecteur installé.</BM_SpacerCryoprojectorAbilityModule.description>
+
+  <!-- EN: cryoprojector module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerCryoprojectorAbilityModule.labelNoun>module cryoprojecteur</BM_SpacerCryoprojectorAbilityModule.labelNoun>
+
+  <!-- EN: cryoprojector active -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_CryoprojectorModule_Aura.label>cryoprojecteur actif</BM_CryoprojectorModule_Aura.label>
+
+  <!-- EN: an active cryoprojection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BM_CryoprojectorModule_Aura.labelNoun>une cryoprojection active</BM_CryoprojectorModule_Aura.labelNoun>
+
+  <!-- EN: This person's cryoprojector module is projecting a bubble-like barrier that slowly freezes everything within its range. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_CryoprojectorModule_Aura.description>Le module cryoprojecteur de cette personne projette une barrière en forme de bulle qui gèle lentement tout ce qui se trouve à sa portée.</BM_CryoprojectorModule_Aura.description>
+
+</LanguageData>

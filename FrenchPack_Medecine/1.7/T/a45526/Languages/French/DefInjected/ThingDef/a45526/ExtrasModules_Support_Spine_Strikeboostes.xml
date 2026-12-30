@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPyrostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPyrostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPyrostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerPyrostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: pyrostrike module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerPyrostrikeSupportModule.label>module pyrofrappe</BM_SpacerPyrostrikeSupportModule.label>
+
+  <!-- EN: A high-tech animal implant that can be installed onto the spine or any compatible artificial spine replacement. This particular module comes with a set of advanced artificial micro-organs that produce an extremely flammable venom-like substance that has a high likelihood of immediately igniting anything it comes in contact with. The substance gathers around the body parts that its host uses for combat, allowing it to be injected into or launched at its target with each bite, scratch or strike. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPyrostrikeSupportModule.description>Un implant animal de haute technologie qui peut être installé sur la colonne vertébrale ou sur toute colonne vertébrale artificielle compatible. Ce module comporte un ensemble de micro-organes artificiels avancés qui produisent une substance extrêmement inflammable, semblable à un venin, qui a de fortes chances d'enflammer aussitôt tout ce qu'elle touche. La substance s'accumule autour des parties du corps dont le porteur se sert au combat, ce qui permet de l'injecter ou de la projeter sur la cible à chaque morsure, griffure ou coup.</BM_SpacerPyrostrikeSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCryostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCryostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCryostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerCryostrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: cryostrike module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerCryostrikeSupportModule.label>module cryofrappe</BM_SpacerCryostrikeSupportModule.label>
+
+  <!-- EN: A high-tech animal implant that can be installed onto the spine or any compatible artificial spine replacement. This particular module comes with a set of advanced artificial micro-organs that produce a cryogenic venom-like substance that has a high likelihood of causing hypothermia in any being it comes in contact with. The substance gathers around the body parts that its host uses for combat, allowing it to be injected into or launched at its target with each bite, scratch or strike. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerCryostrikeSupportModule.description>Un implant animal de haute technologie qui peut être installé sur la colonne vertébrale ou sur toute colonne vertébrale artificielle compatible. Ce module comporte un ensemble de micro-organes artificiels avancés qui produisent une substance cryogénique, semblable à un venin, qui a de fortes chances de provoquer une hypothermie chez tout être qu'elle touche. La substance s'accumule autour des parties du corps dont le porteur se sert au combat, ce qui permet de l'injecter ou de la projeter sur la cible à chaque morsure, griffure ou coup.</BM_SpacerCryostrikeSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMagstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMagstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMagstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerMagstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: magstrike module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerMagstrikeSupportModule.label>module magfrappe</BM_SpacerMagstrikeSupportModule.label>
+
+  <!-- EN: A high-tech animal implant that can be installed onto the spine or any compatible artificial spine replacement. This particular module comes with a set of advanced artificial micro-organs that are capable of emitting short-ranged directional electromagnetic pulses. The EMP disturbances are emitted upon performing a melee attack, allowing its host to stun mechanoids and halt the functionality of electronic equipment with each bite, scratch or strike. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMagstrikeSupportModule.description>Un implant animal de haute technologie qui peut être installé sur la colonne vertébrale ou sur toute colonne vertébrale artificielle compatible. Ce module comporte un ensemble de micro-organes artificiels avancés capables d'émettre des impulsions électromagnétiques dirigées à courte portée. Les perturbations IEM sont émises lors d'une attaque au corps à corps, ce qui permet au porteur d'étourdir les mécanoïdes et d'interrompre le fonctionnement des équipements électroniques à chaque morsure, griffure ou coup.</BM_SpacerMagstrikeSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerVenomstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerVenomstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerVenomstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerVenomstrikeSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: venomstrike module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerVenomstrikeSupportModule.label>module venifrappe</BM_SpacerVenomstrikeSupportModule.label>
+
+  <!-- EN: A high-tech animal implant that can be installed onto the spine or any compatible artificial spine replacement. This particular module comes with a set of advanced artificial micro-organs that produce an extremely toxic venom-like substance that has a high likelihood of causing severe toxic buildup in any being it comes in contact with. The substance gathers around the body parts that its host uses for combat, allowing it to be injected into or launched at its target with each bite, scratch or strike. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerVenomstrikeSupportModule.description>Un implant animal de haute technologie qui peut être installé sur la colonne vertébrale ou sur toute colonne vertébrale artificielle compatible. Ce module comporte un ensemble de micro-organes artificiels avancés qui produisent une substance extrêmement toxique, semblable à un venin, qui a de fortes chances de provoquer une grave accumulation toxique chez tout être qu'elle touche. La substance s'accumule autour des parties du corps dont le porteur se sert au combat, ce qui permet de l'injecter ou de la projeter sur la cible à chaque morsure, griffure ou coup.</BM_SpacerVenomstrikeSupportModule.description>
+
+</LanguageData>

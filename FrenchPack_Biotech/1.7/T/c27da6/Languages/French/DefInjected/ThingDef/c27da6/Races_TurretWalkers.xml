@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_TurretWalkerSmall.tools.head.label>tête</MR_TurretWalkerSmall.tools.head.label>
+
+  <!-- EN: donatello -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <MR_TurretWalkerSmall.label>donatello</MR_TurretWalkerSmall.label>
+
+  <!-- EN: A small version of the walking turret frame. Due to its size it can only carry a mini turret.\n\nIt can pick up any 1x1 turret. Each time it shoots or jumps, heat accumulates. When the limit is reached, it automatically dispenses it around itself. This process creates intense heat in the immediate proximity of the mech, so be careful. This process can also be triggered manually. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_TurretWalkerSmall.description>Une petite version du châssis de tourelle marcheuse. Vu sa taille, il ne peut porter qu'une mini-tourelle.\n\nIl peut ramasser n'importe quelle tourelle 1x1. Chaque fois qu'il tire ou saute, il accumule de la chaleur. Une fois la limite atteinte, il la diffuse automatiquement autour de lui. Cela dégage une chaleur intense à proximité immédiate du mécanoïde : soyez prudent. L'évacuation peut aussi être déclenchée manuellement.</MR_TurretWalkerSmall.description>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.0.part>jambe arrière gauche</MR_TurretWalkerSmall.modExtensions.1.legs.0.part>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.0.partWest>jambe arrière droite</MR_TurretWalkerSmall.modExtensions.1.legs.0.partWest>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.0.partNorth>jambe avant gauche</MR_TurretWalkerSmall.modExtensions.1.legs.0.partNorth>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.0.partSouth>jambe arrière droite</MR_TurretWalkerSmall.modExtensions.1.legs.0.partSouth>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.1.part>jambe avant gauche</MR_TurretWalkerSmall.modExtensions.1.legs.1.part>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.1.partWest>jambe avant droite</MR_TurretWalkerSmall.modExtensions.1.legs.1.partWest>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.1.partNorth>jambe avant droite</MR_TurretWalkerSmall.modExtensions.1.legs.1.partNorth>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.1.partSouth>jambe arrière gauche</MR_TurretWalkerSmall.modExtensions.1.legs.1.partSouth>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.2.part>jambe arrière droite</MR_TurretWalkerSmall.modExtensions.1.legs.2.part>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.2.partWest>jambe arrière gauche</MR_TurretWalkerSmall.modExtensions.1.legs.2.partWest>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.2.partNorth>jambe arrière gauche</MR_TurretWalkerSmall.modExtensions.1.legs.2.partNorth>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.2.partSouth>jambe avant droite</MR_TurretWalkerSmall.modExtensions.1.legs.2.partSouth>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.3.part>jambe avant droite</MR_TurretWalkerSmall.modExtensions.1.legs.3.part>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.3.partWest>jambe avant gauche</MR_TurretWalkerSmall.modExtensions.1.legs.3.partWest>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.3.partNorth>jambe arrière droite</MR_TurretWalkerSmall.modExtensions.1.legs.3.partNorth>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerSmall.modExtensions.1.legs.3.partSouth>jambe avant gauche</MR_TurretWalkerSmall.modExtensions.1.legs.3.partSouth>
+
+  <!-- EN: crypt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <MR_TurretWalkerBig.label>crypte</MR_TurretWalkerBig.label>
+
+  <!-- EN: A big version of the walking turret frame. Due to its size it can only carry a big turret.\n\nIt can pick up any 2x2 turret. Each time it shoots or jumps, heat accumulates. When the limit is reached, it automatically dispenses it around itself. This process creates intense heat in the immediate proximity of the mech, so be careful. This process can also be triggered manually. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_TurretWalkerBig.description>Une grande version du châssis de tourelle marcheuse. Vu sa taille, elle ne peut porter qu'une grosse tourelle.\n\nElle peut ramasser n'importe quelle tourelle 2x2. Chaque fois qu'elle tire ou saute, elle accumule de la chaleur. Une fois la limite atteinte, elle la diffuse automatiquement autour d'elle. Cela dégage une chaleur intense à proximité immédiate du mécanoïde : soyez prudent. L'évacuation peut aussi être déclenchée manuellement.</MR_TurretWalkerBig.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_TurretWalkerBig.tools.head.label>tête</MR_TurretWalkerBig.tools.head.label>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.0.part>jambe arrière gauche</MR_TurretWalkerBig.modExtensions.1.legs.0.part>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.0.partWest>jambe arrière droite</MR_TurretWalkerBig.modExtensions.1.legs.0.partWest>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.0.partNorth>jambe avant gauche</MR_TurretWalkerBig.modExtensions.1.legs.0.partNorth>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.0.partSouth>jambe arrière droite</MR_TurretWalkerBig.modExtensions.1.legs.0.partSouth>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.1.part>jambe avant gauche</MR_TurretWalkerBig.modExtensions.1.legs.1.part>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.1.partWest>jambe avant droite</MR_TurretWalkerBig.modExtensions.1.legs.1.partWest>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.1.partNorth>jambe avant droite</MR_TurretWalkerBig.modExtensions.1.legs.1.partNorth>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.1.partSouth>jambe arrière gauche</MR_TurretWalkerBig.modExtensions.1.legs.1.partSouth>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.2.part>jambe arrière droite</MR_TurretWalkerBig.modExtensions.1.legs.2.part>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.2.partWest>jambe arrière gauche</MR_TurretWalkerBig.modExtensions.1.legs.2.partWest>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.2.partNorth>jambe arrière gauche</MR_TurretWalkerBig.modExtensions.1.legs.2.partNorth>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.2.partSouth>jambe avant droite</MR_TurretWalkerBig.modExtensions.1.legs.2.partSouth>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.3.part>jambe avant droite</MR_TurretWalkerBig.modExtensions.1.legs.3.part>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.3.partWest>jambe avant gauche</MR_TurretWalkerBig.modExtensions.1.legs.3.partWest>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.3.partNorth>jambe arrière droite</MR_TurretWalkerBig.modExtensions.1.legs.3.partNorth>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_TurretWalkerBig.modExtensions.1.legs.3.partSouth>jambe avant gauche</MR_TurretWalkerBig.modExtensions.1.legs.3.partSouth>
+
+</LanguageData>

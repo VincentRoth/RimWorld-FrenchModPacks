@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make mechlord subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMechlordSubpersonaChip_Produce.label>fabriquer une sous-persona mechlord</BM_SpacerMechlordSubpersonaChip_Produce.label>
+
+  <!-- EN: Make a mechlord subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechlordSubpersonaChip_Produce.description>Fabriquer une sous-persona mechlord.</BM_SpacerMechlordSubpersonaChip_Produce.description>
+
+  <!-- EN: Making mechlord subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechlordSubpersonaChip_Produce.jobString>Fabrique une sous-persona mechlord.</BM_SpacerMechlordSubpersonaChip_Produce.jobString>
+
+  <!-- EN: install mechlord subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <Install_BM_SpacerMechlordSubpersonaChip.label>installer une sous-persona mechlord</Install_BM_SpacerMechlordSubpersonaChip.label>
+
+  <!-- EN: Install mechlord subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerMechlordSubpersonaChip.description>Installer une sous-persona mechlord.</Install_BM_SpacerMechlordSubpersonaChip.description>
+
+  <!-- EN: Installing mechlord subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerMechlordSubpersonaChip.jobString>Installe une sous-persona mechlord.</Install_BM_SpacerMechlordSubpersonaChip.jobString>
+
+  <!-- EN: remove mechlord subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Remove_BM_SpacerMechlordSubpersonaChip.label>retirer une sous-persona mechlord</Remove_BM_SpacerMechlordSubpersonaChip.label>
+
+  <!-- EN: Remove mechlord subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerMechlordSubpersonaChip.description>Retirer une sous-persona mechlord.</Remove_BM_SpacerMechlordSubpersonaChip.description>
+
+  <!-- EN: Removing mechlord subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerMechlordSubpersonaChip.jobString>Retire une sous-persona mechlord.</Remove_BM_SpacerMechlordSubpersonaChip.jobString>
+
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMecharrayUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMecharrayUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMecharrayUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerMecharrayUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: mecharray module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerMecharrayUtilityModule.label>module mécaréseau</BM_SpacerMecharrayUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into an arm, leg or any compatible artificial limb replacement. This particular model is equipped with a compact mechanoid control system and signal array that allows its host to control larger groups of mechanoids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMecharrayUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans un bras, une jambe ou toute prothèse de membre compatible. Ce modèle est équipé d'un système compact de contrôle de mécanoïdes et d'un réseau de signaux qui permettent à son porteur de contrôler de plus grands groupes de mécanoïdes.</BM_SpacerMecharrayUtilityModule.description>
+
+</LanguageData>

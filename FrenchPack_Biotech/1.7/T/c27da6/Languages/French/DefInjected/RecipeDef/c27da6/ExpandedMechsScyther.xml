@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmScytherMono.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmScytherMono.jobString>
+
+  <!-- EN: install scyther's retractable mono blade -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <MR_Install_MR_MechArmScytherMono.label>installer une lame monomoléculaire rétractable de faucheur</MR_Install_MR_MechArmScytherMono.label>
+
+  <!-- EN: Installs a scyther's retractable mono blade. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmScytherMono.description>Installe une lame monomoléculaire rétractable de faucheur.</MR_Install_MR_MechArmScytherMono.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmScytherPlasma.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmScytherPlasma.jobString>
+
+  <!-- EN: install scyther's retractable plasma blade -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <MR_Install_MR_MechArmScytherPlasma.label>installer une lame plasmique rétractable de faucheur</MR_Install_MR_MechArmScytherPlasma.label>
+
+  <!-- EN: Installs a scyther's retractable plasma blade. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmScytherPlasma.description>Installe une lame plasmique rétractable de faucheur.</MR_Install_MR_MechArmScytherPlasma.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmScytherPrestige.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmScytherPrestige.jobString>
+
+  <!-- EN: install scyther's retractable prestige blade -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~60 car. (EN: 44) max=60 soft -->
+  <MR_Install_MR_MechArmScytherPrestige.label>installer une lame de prestige rétractable de faucheur</MR_Install_MR_MechArmScytherPrestige.label>
+
+  <!-- EN: Installs a scyther's retractable prestige blade. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmScytherPrestige.description>Installe une lame de prestige rétractable de faucheur.</MR_Install_MR_MechArmScytherPrestige.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmScytherStunBaton.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmScytherStunBaton.jobString>
+
+  <!-- EN: install scyther's retractable stun baton -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <MR_Install_MR_MechArmScytherStunBaton.label>installer une matraque paralysante rétractable de faucheur</MR_Install_MR_MechArmScytherStunBaton.label>
+
+  <!-- EN: Installs a scyther's retractable stun baton. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmScytherStunBaton.description>Installe une matraque paralysante rétractable de faucheur.</MR_Install_MR_MechArmScytherStunBaton.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmScytherEmpBaton.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmScytherEmpBaton.jobString>
+
+  <!-- EN: install scyther's retractable EMP baton -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <MR_Install_MR_MechArmScytherEmpBaton.label>installer une matraque IEM rétractable de faucheur</MR_Install_MR_MechArmScytherEmpBaton.label>
+
+  <!-- EN: Installs a scyther's retractable EMP baton. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmScytherEmpBaton.description>Installe une matraque IEM rétractable de faucheur.</MR_Install_MR_MechArmScytherEmpBaton.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmScytherMono.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherMono.jobString>
+
+  <!-- EN: repurpose mono scyther (retractable mono blade) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~64 car. (EN: 47) max=64 soft -->
+  <MR_Gestate_MR_MechArmScytherMono.label>reconvertir : faucheur monomoléculaire (lame monomoléculaire rétractable)</MR_Gestate_MR_MechArmScytherMono.label>
+
+  <!-- EN: Repurpose a Mono scyther corpse into a scyther's retractable mono blade on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmScytherMono.description>Reconvertir un cadavre de faucheur monomoléculaire en lame monomoléculaire rétractable de faucheur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherMono.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmScytherPlasma.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherPlasma.jobString>
+
+  <!-- EN: repurpose searing scyther (retractable plasma blade) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~70 car. (EN: 52) max=70 soft -->
+  <MR_Gestate_MR_MechArmScytherPlasma.label>reconvertir : faucheur ardent (lame plasmique rétractable)</MR_Gestate_MR_MechArmScytherPlasma.label>
+
+  <!-- EN: Repurpose a Searing scyther corpse into a scyther's retractable plasma blade on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmScytherPlasma.description>Reconvertir un cadavre de faucheur ardent en lame plasmique rétractable de faucheur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherPlasma.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmScytherPrestige.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherPrestige.jobString>
+
+  <!-- EN: repurpose prestige scyther (retractable prestige blade) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~74 car. (EN: 55) max=74 soft -->
+  <MR_Gestate_MR_MechArmScytherPrestige.label>reconvertir : faucheur de prestige (lame de prestige rétractable)</MR_Gestate_MR_MechArmScytherPrestige.label>
+
+  <!-- EN: Repurpose a Prestige scyther corpse into a scyther's retractable prestige blade on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmScytherPrestige.description>Reconvertir un cadavre de faucheur de prestige en lame de prestige rétractable de faucheur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherPrestige.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmScytherStunBaton.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherStunBaton.jobString>
+
+  <!-- EN: repurpose scyther guard (retractable stun baton) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~65 car. (EN: 48) max=65 soft -->
+  <MR_Gestate_MR_MechArmScytherStunBaton.label>reconvertir : faucheur garde (matraque paralysante rétractable)</MR_Gestate_MR_MechArmScytherStunBaton.label>
+
+  <!-- EN: Repurpose a Scyther guard corpse into a scyther's retractable stun baton on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmScytherStunBaton.description>Reconvertir un cadavre de faucheur garde en matraque paralysante rétractable de faucheur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherStunBaton.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmScytherEmpBaton.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherEmpBaton.jobString>
+
+  <!-- EN: repurpose arch scyther (retractable EMP baton) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~62 car. (EN: 46) max=62 soft -->
+  <MR_Gestate_MR_MechArmScytherEmpBaton.label>reconvertir : faucheur Zeus (matraque IEM rétractable)</MR_Gestate_MR_MechArmScytherEmpBaton.label>
+
+  <!-- EN: Repurpose an Arch scyther corpse into a scyther's retractable EMP baton on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmScytherEmpBaton.description>Reconvertir un cadavre de faucheur Zeus en matraque IEM rétractable de faucheur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmScytherEmpBaton.description>
+
+</LanguageData>

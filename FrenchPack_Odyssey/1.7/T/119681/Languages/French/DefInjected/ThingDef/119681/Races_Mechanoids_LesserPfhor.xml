@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorDrone.tools.head-0.label>tête</Mech_PfhorDrone.tools.head-0.label>
+
+  <!-- EN: pincer -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_PfhorDrone.tools.pincer.label>pince</Mech_PfhorDrone.tools.pincer.label>
+
+  <!-- EN: pincer -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_PfhorDrone.tools.pincer.labelNoLocation>pince</Mech_PfhorDrone.tools.pincer.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorDrone.tools.head-1.label>tête</Mech_PfhorDrone.tools.head-1.label>
+
+  <!-- EN: drone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <Mech_PfhorDrone.label>drone</Mech_PfhorDrone.label>
+
+  <!-- EN: A lesser caste mechanoid template used by the Tychfor. A small mechanoid designed to perform construction tasks. Come equipped with a miniature plasma blaster. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorDrone.description>Un modèle de mécanoïde de la caste inférieure, utilisé par les Tychfor. Un petit mécanoïde conçu pour les travaux de construction. Équipé d'un blaster à plasma miniature.</Mech_PfhorDrone.description>
+
+  <!-- EN: compiler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Mech_PfhorCompiler.label>compilateur</Mech_PfhorCompiler.label>
+
+  <!-- EN: A lesser caste mechanoid template used by the Tychfor. Human-sized mechanoids with a thin, flexible plate covering their fragile internals, specialized in hacking, have quasi-human intelligence and are very resistant against EMPs. Equipped with a built-in EMP plasma blaster capable of short-circuiting electronics. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorCompiler.description>Un modèle de mécanoïde de la caste inférieure, utilisé par les Tychfor. De taille humaine et spécialisés dans le piratage, ces mécanoïdes ont une fine plaque flexible qui couvre leurs fragiles composants internes. Ils ont une intelligence quasi humaine et résistent très bien aux IEM. Équipés d'un blaster à plasma IEM intégré, capable de court-circuiter l'électronique.</Mech_PfhorCompiler.description>
+
+  <!-- EN: left pincer -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <Mech_PfhorCompiler.tools.left_pincer.label>pince gauche</Mech_PfhorCompiler.tools.left_pincer.label>
+
+  <!-- EN: pincer -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_PfhorCompiler.tools.left_pincer.labelNoLocation>pince</Mech_PfhorCompiler.tools.left_pincer.labelNoLocation>
+
+  <!-- EN: right pincer -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <Mech_PfhorCompiler.tools.right_pincer.label>pince droite</Mech_PfhorCompiler.tools.right_pincer.label>
+
+  <!-- EN: pincer -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_PfhorCompiler.tools.right_pincer.labelNoLocation>pince</Mech_PfhorCompiler.tools.right_pincer.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCompiler.tools.head.label>tête</Mech_PfhorCompiler.tools.head.label>
+
+  <!-- EN: hulk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <Mech_PfhorHulk.label>colosse</Mech_PfhorHulk.label>
+
+  <!-- EN: A lesser caste mechanoid template used by the Tychfor. Heavily armored, 10 ft tall, bipedal combat mechanoids capable of withstanding immense damage without slowing down. They are incredibly strong and able to kill humans with a couple of strikes with their fists. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorHulk.description>Un modèle de mécanoïde de la caste inférieure, utilisé par les Tychfor. Des mécanoïdes de combat bipèdes lourdement blindés, hauts de 3 mètres, capables d'encaisser d'immenses dégâts sans ralentir. Ils sont incroyablement forts et peuvent tuer un humain en quelques coups de poing.</Mech_PfhorHulk.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorHulk.tools.left_fist.label>poing gauche</Mech_PfhorHulk.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorHulk.tools.left_fist.labelNoLocation>poing</Mech_PfhorHulk.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorHulk.tools.right_fist.label>poing droit</Mech_PfhorHulk.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorHulk.tools.right_fist.labelNoLocation>poing</Mech_PfhorHulk.tools.right_fist.labelNoLocation>
+
+  <!-- EN: left knuckle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Mech_PfhorHulk.tools.left_knuckle.label>poing gauche</Mech_PfhorHulk.tools.left_knuckle.label>
+
+  <!-- EN: knuckle -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorHulk.tools.left_knuckle.labelNoLocation>poing</Mech_PfhorHulk.tools.left_knuckle.labelNoLocation>
+
+  <!-- EN: right knuckle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Mech_PfhorHulk.tools.right_knuckle.label>poing droit</Mech_PfhorHulk.tools.right_knuckle.label>
+
+  <!-- EN: knuckle -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorHulk.tools.right_knuckle.labelNoLocation>poing</Mech_PfhorHulk.tools.right_knuckle.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorHulk.tools.head.label>tête</Mech_PfhorHulk.tools.head.label>
+
+  <!-- EN: cyborg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <Mech_PfhorCyborg.label>cyborg</Mech_PfhorCyborg.label>
+
+  <!-- EN: A lesser mechanoid template used by the Tychfor. A recycle of a human corpse with mechanical replacements for the arms, including blades for slicing opponents. The bottom half resembles a tank with triangularly formed treads. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorCyborg.description>Un modèle de mécanoïde inférieur, utilisé par les Tychfor. Un cadavre humain recyclé dont les bras ont été remplacés par des pièces mécaniques, avec des lames pour trancher les adversaires. Sa moitié inférieure ressemble à un char aux chenilles triangulaires.</Mech_PfhorCyborg.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.left_fist.label>poing gauche</Mech_PfhorCyborg.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.left_fist.labelNoLocation>poing</Mech_PfhorCyborg.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.right_fist.label>poing droit</Mech_PfhorCyborg.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.right_fist.labelNoLocation>poing</Mech_PfhorCyborg.tools.right_fist.labelNoLocation>
+
+  <!-- EN: left blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.left_blade.label>lame gauche</Mech_PfhorCyborg.tools.left_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.left_blade.labelNoLocation>lame</Mech_PfhorCyborg.tools.left_blade.labelNoLocation>
+
+  <!-- EN: right blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.right_blade.label>lame droite</Mech_PfhorCyborg.tools.right_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.right_blade.labelNoLocation>lame</Mech_PfhorCyborg.tools.right_blade.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCyborg.tools.head.label>tête</Mech_PfhorCyborg.tools.head.label>
+
+  <!-- EN: miniature energycaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Gun_DroneBlaster.label>lanceur d'énergie miniature</Gun_DroneBlaster.label>
+
+  <!-- EN: A miniature energy caster. It fires a low-powered energy projectile with a low charging time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_DroneBlaster.description>Un lanceur d'énergie miniature. Il tire un projectile à énergie de faible puissance avec un court temps de charge.</Gun_DroneBlaster.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_DroneBlaster.tools.barrel.label>canon</Gun_DroneBlaster.tools.barrel.label>
+
+  <!-- EN: miniature energycaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <Gun_DroneBlaster.verbs.Verb_Shoot.label>lanceur d'énergie miniature</Gun_DroneBlaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: drone bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Bullet_DroneBlaster.label>décharge de drone</Bullet_DroneBlaster.label>
+
+  <!-- EN: EMP energycaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Gun_EMPCaster.label>lanceur d'énergie IEM</Gun_EMPCaster.label>
+
+  <!-- EN: An EMP energy caster built into the mechanoid body. Capable of electromagnetic energy, stunning mechanical targets (mechanoids, turrets, mortars) and depleting shields. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_EMPCaster.description>Un lanceur d'énergie IEM intégré au corps du mécanoïde. Son énergie électromagnétique étourdit les cibles mécaniques (mécanoïdes, tourelles, mortiers) et épuise les boucliers.</Gun_EMPCaster.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_EMPCaster.tools.barrel.label>canon</Gun_EMPCaster.tools.barrel.label>
+
+  <!-- EN: EMP energycaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Gun_EMPCaster.verbs.Verb_Shoot.label>lanceur d'énergie IEM</Gun_EMPCaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: EMP plasma bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Bullet_CompilerEMPCaster.label>décharge de plasma IEM</Bullet_CompilerEMPCaster.label>
+
+  <!-- EN: grenade blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Gun_CyborgLauncher.label>blaster à grenades</Gun_CyborgLauncher.label>
+
+  <!-- EN: A wide-barreled explosive ball launcher. The shell explodes after landing on impact and has a built-in blade for slicing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_CyborgLauncher.description>Un lanceur de boules explosives à large canon. L'obus explose à l'impact. Une lame intégrée permet de trancher.</Gun_CyborgLauncher.description>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_CyborgLauncher.tools.blade.label>lame</Gun_CyborgLauncher.tools.blade.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_CyborgLauncher.tools.barrel.label>canon</Gun_CyborgLauncher.tools.barrel.label>
+
+  <!-- EN: grenade blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Gun_CyborgLauncher.verbs.Verb_Shoot.label>blaster à grenades</Gun_CyborgLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: grenade launcher shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Bullet_CyborgLauncher.label>obus de lance-grenades</Bullet_CyborgLauncher.label>
+
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hive puppet -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <MR_HivePuppet.label>marionnette de la ruche</MR_HivePuppet.label>
+
+  <!-- EN: Mental state: Hive puppet -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <MR_HivePuppet.baseInspectLine>État mental : marionnette de la ruche</MR_HivePuppet.baseInspectLine>
+
+  <!-- EN: {0} is free of the hive's grip. -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_HivePuppet.recoveryMessage>{0} se libère de l'emprise de la ruche.</MR_HivePuppet.recoveryMessage>
+
+  <!-- EN: hive puppet -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <MR_HivePuppet.beginLetterLabel>marionnette de la ruche</MR_HivePuppet.beginLetterLabel>
+
+</LanguageData>

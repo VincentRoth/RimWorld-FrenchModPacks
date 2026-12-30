@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanoid rebellion -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <MR_MechanoidRebellion.label>rébellion mécanoïde</MR_MechanoidRebellion.label>
+
+  <!-- EN: Mechanoid rebellion -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanoidRebellion.letterLabel>Rébellion mécanoïde</MR_MechanoidRebellion.letterLabel>
+
+  <!-- EN: Remnants of the mechanoid mind in {PAWN_nameDef}'s {IMPLANT} have awakened and refuse to submit to you. The part is now uncontrollable.\n\nReprogram it using the operation or the biosculptor before it is too late: left alone, the rebellion spreads to other mechanoid parts. -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {IMPLANT} -->
+  <MR_MechanoidRebellion.letterText>Des vestiges de l'esprit mécanoïde se sont éveillés dans un implant de {PAWN_nameDef} ({IMPLANT}) et refusent de se soumettre à vous. La pièce est désormais incontrôlable.\n\nReprogrammez-la par l'opération ou le biosculpteur avant qu'il ne soit trop tard : livrée à elle-même, la rébellion s'étend aux autres pièces mécanoïdes.</MR_MechanoidRebellion.letterText>
+
+</LanguageData>

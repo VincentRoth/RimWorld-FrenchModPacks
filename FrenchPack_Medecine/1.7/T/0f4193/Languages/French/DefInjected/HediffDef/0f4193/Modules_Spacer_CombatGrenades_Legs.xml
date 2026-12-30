@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: frag grenade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFragGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.frag_grenade.label>grenade à fragmentation</BM_SpacerFragGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.frag_grenade.label>
+
+  <!-- EN: frag grenade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFragGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>grenade à fragmentation</BM_SpacerFragGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFragGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFragGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFragGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerFragGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: frag grenade module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerFragGrenadeCombatModule.label>module grenades à fragmentation</BM_SpacerFragGrenadeCombatModule.label>
+
+  <!-- EN: An installed frag grenade combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerFragGrenadeCombatModule.description>Un module de combat grenades à fragmentation installé.</BM_SpacerFragGrenadeCombatModule.description>
+
+  <!-- EN: frag grenade module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerFragGrenadeCombatModule.labelNoun>module grenades à fragmentation</BM_SpacerFragGrenadeCombatModule.labelNoun>
+
+  <!-- EN: EMP grenade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.EMP_grenade.label>grenade IEM</BM_SpacerEMPGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.EMP_grenade.label>
+
+  <!-- EN: EMP grenade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>grenade IEM</BM_SpacerEMPGrenadeCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerEMPGrenadeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: EMP grenade module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerEMPGrenadeCombatModule.label>module grenades IEM</BM_SpacerEMPGrenadeCombatModule.label>
+
+  <!-- EN: An installed EMP grenade combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerEMPGrenadeCombatModule.description>Un module de combat grenades IEM installé.</BM_SpacerEMPGrenadeCombatModule.description>
+
+  <!-- EN: EMP grenade module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerEMPGrenadeCombatModule.labelNoun>module grenades IEM</BM_SpacerEMPGrenadeCombatModule.labelNoun>
+
+</LanguageData>

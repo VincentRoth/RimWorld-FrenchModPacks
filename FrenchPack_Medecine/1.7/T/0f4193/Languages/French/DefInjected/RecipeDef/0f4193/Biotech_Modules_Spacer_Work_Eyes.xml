@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install mechanalyzer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerMechanalyzerWorkModule_InstallHuman.label>installer un module mécanalyseur</BM_SpacerMechanalyzerWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a mechanalyzer module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechanalyzerWorkModule_InstallHuman.description>Installer un module mécanalyseur dans l'emplacement de travail de la partie du corps.</BM_SpacerMechanalyzerWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing mechanalyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechanalyzerWorkModule_InstallHuman.jobString>Installe un module mécanalyseur.</BM_SpacerMechanalyzerWorkModule_InstallHuman.jobString>
+
+  <!-- EN: install mechanalyzer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerMechanalyzerWorkModule_InstallHuman_Implant.label>installer un module mécanalyseur</BM_SpacerMechanalyzerWorkModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a mechanalyzer module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechanalyzerWorkModule_InstallHuman_Implant.description>Installer un module mécanalyseur dans l'emplacement de travail de la partie du corps.</BM_SpacerMechanalyzerWorkModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing mechanalyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechanalyzerWorkModule_InstallHuman_Implant.jobString>Installe un module mécanalyseur.</BM_SpacerMechanalyzerWorkModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove mechanalyzer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerMechanalyzerWorkModule_RemoveFromReplacement.label>retirer un module mécanalyseur</BM_SpacerMechanalyzerWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove mechanalyzer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechanalyzerWorkModule_RemoveFromReplacement.description>Retirer un module mécanalyseur.</BM_SpacerMechanalyzerWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing mechanalyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechanalyzerWorkModule_RemoveFromReplacement.jobString>Retire un module mécanalyseur.</BM_SpacerMechanalyzerWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove mechanalyzer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerMechanalyzerWorkModule_RemoveFromNatural.label>retirer un module mécanalyseur</BM_SpacerMechanalyzerWorkModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove mechanalyzer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechanalyzerWorkModule_RemoveFromNatural.description>Retirer un module mécanalyseur.</BM_SpacerMechanalyzerWorkModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing mechanalyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechanalyzerWorkModule_RemoveFromNatural.jobString>Retire un module mécanalyseur.</BM_SpacerMechanalyzerWorkModule_RemoveFromNatural.jobString>
+
+</LanguageData>

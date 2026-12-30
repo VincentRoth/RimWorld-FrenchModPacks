@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSilenceUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSilenceUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSilenceUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerSilenceUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: silence module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerSilenceUtilityModule.label>module de silence</BM_SpacerSilenceUtilityModule.label>
+
+  <!-- EN: An installed silence utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerSilenceUtilityModule.description>Un module utilitaire de silence installé.</BM_SpacerSilenceUtilityModule.description>
+
+  <!-- EN: silence module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerSilenceUtilityModule.labelNoun>module de silence</BM_SpacerSilenceUtilityModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerDevourerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDevourerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerDevourerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerDevourerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: devourer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerDevourerUtilityModule.label>module dévoreur</BM_SpacerDevourerUtilityModule.label>
+
+  <!-- EN: An installed devourer utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerDevourerUtilityModule.description>Un module utilitaire dévoreur installé.</BM_SpacerDevourerUtilityModule.description>
+
+  <!-- EN: devourer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerDevourerUtilityModule.labelNoun>module dévoreur</BM_SpacerDevourerUtilityModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerVoicemodUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerVoicemodUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerVoicemodUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerVoicemodUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: voicemod module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerVoicemodUtilityModule.label>module modulateur de voix</BM_SpacerVoicemodUtilityModule.label>
+
+  <!-- EN: An installed voicemod utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerVoicemodUtilityModule.description>Un module utilitaire modulateur de voix installé.</BM_SpacerVoicemodUtilityModule.description>
+
+  <!-- EN: voicemod module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerVoicemodUtilityModule.labelNoun>module modulateur de voix</BM_SpacerVoicemodUtilityModule.labelNoun>
+
+</LanguageData>

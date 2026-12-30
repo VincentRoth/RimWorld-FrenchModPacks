@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <PfhorMechanoid.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</PfhorMechanoid.messageDefendersAttacking>
+
+  <!-- EN: tychfor combat group -->
+  <!-- Contexte: FactionDef : nom du type de faction (liste des factions) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <PfhorMechanoid.label>groupe de combat tychfor</PfhorMechanoid.label>
+
+  <!-- EN: Clan of killer machines from the extraterrestrial rim of the galaxy, and like mechanoids, they can self-maintain for thousands of years. This group of mechs seeks to reshape the galaxy according to their own vision or how it was programmed to be. Based on research and data gathered from an AI aboard one of the Orbital Stations, some describe them as servants of Sfiera, the goddess of lightning and passion. Others believe they are nothing more than autonomous weapons left over from an ancient war that have gained a certain amount of sentient identity. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <PfhorMechanoid.description>Un clan de machines tueuses venues des confins extraterrestres de la galaxie. Comme les mécanoïdes, elles peuvent s'entretenir seules pendant des milliers d'années. Ce groupe de mécanoïdes cherche à remodeler la galaxie selon sa propre vision, ou selon sa programmation. D'après les recherches et les données recueillies auprès d'une IA à bord d'une des stations orbitales, certains les décrivent comme des serviteurs de Sfiera, la déesse de la foudre et de la passion. D'autres pensent qu'il ne s'agit que d'armes autonomes, vestiges d'une guerre ancienne, qui ont acquis une certaine conscience d'elles-mêmes.</PfhorMechanoid.description>
+
+  <!-- EN: outer mechanoid -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <PfhorMechanoid.pawnSingular>mécanoïde des confins</PfhorMechanoid.pawnSingular>
+
+  <!-- EN: outer mechanoids -->
+  <!-- Contexte: FactionDef : membres (pluriel) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <PfhorMechanoid.pawnsPlural>mécanoïdes des confins</PfhorMechanoid.pawnsPlural>
+
+  <!-- EN: leader -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <PfhorMechanoid.leaderTitle>chef</PfhorMechanoid.leaderTitle>
+
+  <!-- EN: leader -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <PfhorMechanoid.leaderTitleFemale>chef</PfhorMechanoid.leaderTitleFemale>
+
+</LanguageData>

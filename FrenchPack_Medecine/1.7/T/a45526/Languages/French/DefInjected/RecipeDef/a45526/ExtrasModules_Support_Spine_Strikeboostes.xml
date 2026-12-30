@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install pyrostrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPyrostrikeSupportModule_InstallAnimal.label>installer un module pyrofrappe</BM_SpacerPyrostrikeSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a pyrostrike module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyrostrikeSupportModule_InstallAnimal.description>Installer un module pyrofrappe dans l'emplacement de soutien de la partie du corps.</BM_SpacerPyrostrikeSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing pyrostrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyrostrikeSupportModule_InstallAnimal.jobString>Installe un module pyrofrappe.</BM_SpacerPyrostrikeSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install pyrostrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPyrostrikeSupportModule_InstallAnimal_Implant.label>installer un module pyrofrappe</BM_SpacerPyrostrikeSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a pyrostrike module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyrostrikeSupportModule_InstallAnimal_Implant.description>Installer un module pyrofrappe dans l'emplacement de soutien de la partie du corps.</BM_SpacerPyrostrikeSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing pyrostrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyrostrikeSupportModule_InstallAnimal_Implant.jobString>Installe un module pyrofrappe.</BM_SpacerPyrostrikeSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: remove pyrostrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPyrostrikeSupportModule_RemoveFromReplacement.label>retirer un module pyrofrappe</BM_SpacerPyrostrikeSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove pyrostrike module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyrostrikeSupportModule_RemoveFromReplacement.description>Retirer un module pyrofrappe.</BM_SpacerPyrostrikeSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing pyrostrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyrostrikeSupportModule_RemoveFromReplacement.jobString>Retire un module pyrofrappe.</BM_SpacerPyrostrikeSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove pyrostrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPyrostrikeSupportModule_RemoveFromNatural.label>retirer un module pyrofrappe</BM_SpacerPyrostrikeSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove pyrostrike module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyrostrikeSupportModule_RemoveFromNatural.description>Retirer un module pyrofrappe.</BM_SpacerPyrostrikeSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing pyrostrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyrostrikeSupportModule_RemoveFromNatural.jobString>Retire un module pyrofrappe.</BM_SpacerPyrostrikeSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install cryostrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerCryostrikeSupportModule_InstallAnimal.label>installer un module cryofrappe</BM_SpacerCryostrikeSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a cryostrike module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryostrikeSupportModule_InstallAnimal.description>Installer un module cryofrappe dans l'emplacement de soutien de la partie du corps.</BM_SpacerCryostrikeSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing cryostrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryostrikeSupportModule_InstallAnimal.jobString>Installe un module cryofrappe.</BM_SpacerCryostrikeSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install cryostrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerCryostrikeSupportModule_InstallAnimal_Implant.label>installer un module cryofrappe</BM_SpacerCryostrikeSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a cryostrike module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryostrikeSupportModule_InstallAnimal_Implant.description>Installer un module cryofrappe dans l'emplacement de soutien de la partie du corps.</BM_SpacerCryostrikeSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing cryostrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryostrikeSupportModule_InstallAnimal_Implant.jobString>Installe un module cryofrappe.</BM_SpacerCryostrikeSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: remove cryostrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerCryostrikeSupportModule_RemoveFromReplacement.label>retirer un module cryofrappe</BM_SpacerCryostrikeSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove cryostrike module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryostrikeSupportModule_RemoveFromReplacement.description>Retirer un module cryofrappe.</BM_SpacerCryostrikeSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing cryostrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryostrikeSupportModule_RemoveFromReplacement.jobString>Retire un module cryofrappe.</BM_SpacerCryostrikeSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove cryostrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerCryostrikeSupportModule_RemoveFromNatural.label>retirer un module cryofrappe</BM_SpacerCryostrikeSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove cryostrike module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryostrikeSupportModule_RemoveFromNatural.description>Retirer un module cryofrappe.</BM_SpacerCryostrikeSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing cryostrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryostrikeSupportModule_RemoveFromNatural.jobString>Retire un module cryofrappe.</BM_SpacerCryostrikeSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install magstrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMagstrikeSupportModule_InstallAnimal.label>installer un module magfrappe</BM_SpacerMagstrikeSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a magstrike module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagstrikeSupportModule_InstallAnimal.description>Installer un module magfrappe dans l'emplacement de soutien de la partie du corps.</BM_SpacerMagstrikeSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing magstrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagstrikeSupportModule_InstallAnimal.jobString>Installe un module magfrappe.</BM_SpacerMagstrikeSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install magstrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMagstrikeSupportModule_InstallAnimal_Implant.label>installer un module magfrappe</BM_SpacerMagstrikeSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a magstrike module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagstrikeSupportModule_InstallAnimal_Implant.description>Installer un module magfrappe dans l'emplacement de soutien de la partie du corps.</BM_SpacerMagstrikeSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing magstrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagstrikeSupportModule_InstallAnimal_Implant.jobString>Installe un module magfrappe.</BM_SpacerMagstrikeSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: remove magstrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerMagstrikeSupportModule_RemoveFromReplacement.label>retirer un module magfrappe</BM_SpacerMagstrikeSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove magstrike module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagstrikeSupportModule_RemoveFromReplacement.description>Retirer un module magfrappe.</BM_SpacerMagstrikeSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing magstrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagstrikeSupportModule_RemoveFromReplacement.jobString>Retire un module magfrappe.</BM_SpacerMagstrikeSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove magstrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerMagstrikeSupportModule_RemoveFromNatural.label>retirer un module magfrappe</BM_SpacerMagstrikeSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove magstrike module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagstrikeSupportModule_RemoveFromNatural.description>Retirer un module magfrappe.</BM_SpacerMagstrikeSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing magstrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagstrikeSupportModule_RemoveFromNatural.jobString>Retire un module magfrappe.</BM_SpacerMagstrikeSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install venomstrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerVenomstrikeSupportModule_InstallAnimal.label>installer un module venifrappe</BM_SpacerVenomstrikeSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a venomstrike module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomstrikeSupportModule_InstallAnimal.description>Installer un module venifrappe dans l'emplacement de soutien de la partie du corps.</BM_SpacerVenomstrikeSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing venomstrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomstrikeSupportModule_InstallAnimal.jobString>Installe un module venifrappe.</BM_SpacerVenomstrikeSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install venomstrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerVenomstrikeSupportModule_InstallAnimal_Implant.label>installer un module venifrappe</BM_SpacerVenomstrikeSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a venomstrike module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomstrikeSupportModule_InstallAnimal_Implant.description>Installer un module venifrappe dans l'emplacement de soutien de la partie du corps.</BM_SpacerVenomstrikeSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing venomstrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomstrikeSupportModule_InstallAnimal_Implant.jobString>Installe un module venifrappe.</BM_SpacerVenomstrikeSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: remove venomstrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerVenomstrikeSupportModule_RemoveFromReplacement.label>retirer un module venifrappe</BM_SpacerVenomstrikeSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove venomstrike module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomstrikeSupportModule_RemoveFromReplacement.description>Retirer un module venifrappe.</BM_SpacerVenomstrikeSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing venomstrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomstrikeSupportModule_RemoveFromReplacement.jobString>Retire un module venifrappe.</BM_SpacerVenomstrikeSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove venomstrike module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerVenomstrikeSupportModule_RemoveFromNatural.label>retirer un module venifrappe</BM_SpacerVenomstrikeSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove venomstrike module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomstrikeSupportModule_RemoveFromNatural.description>Retirer un module venifrappe.</BM_SpacerVenomstrikeSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing venomstrike module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomstrikeSupportModule_RemoveFromNatural.jobString>Retire un module venifrappe.</BM_SpacerVenomstrikeSupportModule_RemoveFromNatural.jobString>
+
+</LanguageData>

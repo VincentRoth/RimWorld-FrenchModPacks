@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerBrawlerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerBrawlerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerBrawlerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerBrawlerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: brawler lens combat module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerBrawlerCombatModule.label>module de combat lentille de bagarreur</BM_SpacerBrawlerCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed into an eye or any compatible artificial eye replacement. This particular model is able to quickly analyze the user's surroundings and forward the data in a form of a simple interface. Its weak point detection, threat warning and impact point prediction features make it especially useful for those that specialize in melee combat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerBrawlerCombatModule.description>Un dispositif de haute technologie qui peut être installé dans un œil ou dans tout œil artificiel compatible. Ce modèle est capable d'analyser rapidement l'environnement du porteur et de lui transmettre les données sous la forme d'une interface simple. La détection des points faibles, l'alerte en cas de menace et la prédiction des points d'impact le rendent particulièrement utile aux spécialistes du combat au corps à corps.</BM_SpacerBrawlerCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerRangerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerRangerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerRangerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerRangerCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: ranger lens combat module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerRangerCombatModule.label>module de combat lentille de tireur</BM_SpacerRangerCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed into an eye or any compatible artificial eye replacement. This particular model is able to quickly analyze the user's surroundings and forward the data in a form of a simple interface. Its aim assist, projectile trajectory prediction and advanced zoom features make it especially useful for those that specialize in ranged combat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerRangerCombatModule.description>Un dispositif de haute technologie qui peut être installé dans un œil ou dans tout œil artificiel compatible. Ce modèle est capable d'analyser rapidement l'environnement du porteur et de lui transmettre les données sous la forme d'une interface simple. L'aide à la visée, la prédiction de la trajectoire des projectiles et le zoom avancé le rendent particulièrement utile aux spécialistes du combat à distance.</BM_SpacerRangerCombatModule.description>
+
+</LanguageData>

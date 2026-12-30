@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install brawler lens module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerBrawlerCombatModule_InstallHuman.label>installer un module lentille de bagarreur</BM_SpacerBrawlerCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a brawler lens module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerBrawlerCombatModule_InstallHuman.description>Installer un module lentille de bagarreur dans l'emplacement de combat de la partie du corps.</BM_SpacerBrawlerCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing brawler lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerBrawlerCombatModule_InstallHuman.jobString>Installe un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install brawler lens module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerBrawlerCombatModule_InstallHuman_Implant.label>installer un module lentille de bagarreur</BM_SpacerBrawlerCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a brawler lens module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerBrawlerCombatModule_InstallHuman_Implant.description>Installer un module lentille de bagarreur dans l'emplacement de combat de la partie du corps.</BM_SpacerBrawlerCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing brawler lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerBrawlerCombatModule_InstallHuman_Implant.jobString>Installe un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove brawler lens module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerBrawlerCombatModule_RemoveFromReplacement.label>retirer un module lentille de bagarreur</BM_SpacerBrawlerCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove brawler lens module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerBrawlerCombatModule_RemoveFromReplacement.description>Retirer un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing brawler lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerBrawlerCombatModule_RemoveFromReplacement.jobString>Retire un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove brawler lens module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerBrawlerCombatModule_RemoveFromNatural.label>retirer un module lentille de bagarreur</BM_SpacerBrawlerCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove brawler lens module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerBrawlerCombatModule_RemoveFromNatural.description>Retirer un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing brawler lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerBrawlerCombatModule_RemoveFromNatural.jobString>Retire un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install ranger lens module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerRangerCombatModule_InstallHuman.label>installer un module lentille de tireur</BM_SpacerRangerCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a ranger lens module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRangerCombatModule_InstallHuman.description>Installer un module lentille de tireur dans l'emplacement de combat de la partie du corps.</BM_SpacerRangerCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing ranger lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRangerCombatModule_InstallHuman.jobString>Installe un module lentille de tireur.</BM_SpacerRangerCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install ranger lens module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerRangerCombatModule_InstallHuman_Implant.label>installer un module lentille de tireur</BM_SpacerRangerCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a ranger lens module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRangerCombatModule_InstallHuman_Implant.description>Installer un module lentille de tireur dans l'emplacement de combat de la partie du corps.</BM_SpacerRangerCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing ranger lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRangerCombatModule_InstallHuman_Implant.jobString>Installe un module lentille de tireur.</BM_SpacerRangerCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove ranger lens module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerRangerCombatModule_RemoveFromReplacement.label>retirer un module lentille de tireur</BM_SpacerRangerCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove ranger lens module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRangerCombatModule_RemoveFromReplacement.description>Retirer un module lentille de tireur.</BM_SpacerRangerCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing ranger lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRangerCombatModule_RemoveFromReplacement.jobString>Retire un module lentille de tireur.</BM_SpacerRangerCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove ranger lens module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerRangerCombatModule_RemoveFromNatural.label>retirer un module lentille de tireur</BM_SpacerRangerCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove ranger lens module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRangerCombatModule_RemoveFromNatural.description>Retirer un module lentille de tireur.</BM_SpacerRangerCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing ranger lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRangerCombatModule_RemoveFromNatural.jobString>Retire un module lentille de tireur.</BM_SpacerRangerCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install brawler lens module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerBrawlerCombatModule_InstallAnimal.label>installer un module lentille de bagarreur</BM_SpacerBrawlerCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a brawler lens module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerBrawlerCombatModule_InstallAnimal.description>Installer un module lentille de bagarreur dans l'emplacement de combat de la partie du corps.</BM_SpacerBrawlerCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing brawler lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerBrawlerCombatModule_InstallAnimal.jobString>Installe un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install brawler lens module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~91 car. (EN: 68) max=91 soft -->
+  <BM_SpacerBrawlerCombatModule_InstallAnimal_Implant.label>installer un module lentille de bagarreur dans l'emplacement de combat de la partie du corps</BM_SpacerBrawlerCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a brawler lens module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerBrawlerCombatModule_InstallAnimal_Implant.description>Installer un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing brawler lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerBrawlerCombatModule_InstallAnimal_Implant.jobString>Installe un module lentille de bagarreur.</BM_SpacerBrawlerCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install ranger lens module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerRangerCombatModule_InstallAnimal.label>installer un module lentille de tireur</BM_SpacerRangerCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a ranger lens module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRangerCombatModule_InstallAnimal.description>Installer un module lentille de tireur dans l'emplacement de combat de la partie du corps.</BM_SpacerRangerCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing ranger lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRangerCombatModule_InstallAnimal.jobString>Installe un module lentille de tireur.</BM_SpacerRangerCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install ranger lens module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerRangerCombatModule_InstallAnimal_Implant.label>installer un module lentille de tireur</BM_SpacerRangerCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a ranger lens module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRangerCombatModule_InstallAnimal_Implant.description>Installer un module lentille de tireur dans l'emplacement de combat de la partie du corps.</BM_SpacerRangerCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing ranger lens module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRangerCombatModule_InstallAnimal_Implant.jobString>Installe un module lentille de tireur.</BM_SpacerRangerCombatModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

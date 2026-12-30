@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerTamerWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerTamerWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerTamerWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerTamerWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: faunamaster module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerTamerWorkModule.label>module maître des bêtes</BM_SpacerTamerWorkModule.label>
+
+  <!-- EN: An installed faunamaster work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerTamerWorkModule.description>Un module de travail maître des bêtes installé.</BM_SpacerTamerWorkModule.description>
+
+  <!-- EN: faunamaster module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerTamerWorkModule.labelNoun>module maître des bêtes</BM_SpacerTamerWorkModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMindreaderWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMindreaderWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMindreaderWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerMindreaderWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: mindreader module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerMindreaderWorkModule.label>module liseur de pensées</BM_SpacerMindreaderWorkModule.label>
+
+  <!-- EN: An installed mindreader work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMindreaderWorkModule.description>Un module de travail liseur de pensées installé.</BM_SpacerMindreaderWorkModule.description>
+
+  <!-- EN: mindreader module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerMindreaderWorkModule.labelNoun>module liseur de pensées</BM_SpacerMindreaderWorkModule.labelNoun>
+
+</LanguageData>

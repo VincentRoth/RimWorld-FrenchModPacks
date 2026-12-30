@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: power fang -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerFangCombatModule.comps.HediffComp_VerbGiver.tools.power_fang.label>croc énergétique</BM_SpacerPowerFangCombatModule.comps.HediffComp_VerbGiver.tools.power_fang.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPowerFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPowerFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPowerFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: power fang module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPowerFangCombatModule.label>module croc énergétique</BM_SpacerPowerFangCombatModule.label>
+
+  <!-- EN: An installed power fang combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPowerFangCombatModule.description>Un module de combat croc énergétique installé.</BM_SpacerPowerFangCombatModule.description>
+
+  <!-- EN: power fang module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPowerFangCombatModule.labelNoun>module croc énergétique</BM_SpacerPowerFangCombatModule.labelNoun>
+
+</LanguageData>

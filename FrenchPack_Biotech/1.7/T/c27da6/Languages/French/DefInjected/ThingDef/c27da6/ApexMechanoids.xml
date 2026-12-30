@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinVassal.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinVassal.description>
+
+  <!-- EN: Install vassal's stoicshell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinVassal.comps.CompUsable.useLabel>Installer une carapace stoïque de vassal</MR_MechSkinVassal.comps.CompUsable.useLabel>
+
+  <!-- EN: vassal's stoicshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechSkinVassal.label>carapace stoïque de vassal</MR_MechSkinVassal.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechHeartMantis.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechHeartMantis.description>
+
+  <!-- EN: mantis's reflex core -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_MechHeartMantis.label>noyau réflexe de mante</MR_MechHeartMantis.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechHeartPulse.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechHeartPulse.description>
+
+  <!-- EN: pulse's resonator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechHeartPulse.label>résonateur d'impulsion</MR_MechHeartPulse.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechEarLasher.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechEarLasher.description>
+
+  <!-- EN: lasher's pheromone emitters -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_MechEarLasher.label>émetteurs de phéromones de fouetteur</MR_MechEarLasher.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechKidneyJavelin.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechKidneyJavelin.description>
+
+  <!-- EN: javelin's shock absorbers -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_MechKidneyJavelin.label>amortisseurs de javelot</MR_MechKidneyJavelin.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechLiverRavager.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechLiverRavager.description>
+
+  <!-- EN: ravager's heat sink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechLiverRavager.label>dissipateur thermique de ravageur</MR_MechLiverRavager.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainConqueror.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainConqueror.description>
+
+  <!-- EN: Install conqueror's overcharge processor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainConqueror.comps.CompUsable.useLabel>Installer un processeur de surcharge de conquérant</MR_MechBrainConqueror.comps.CompUsable.useLabel>
+
+  <!-- EN: conqueror's overcharge processor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_MechBrainConqueror.label>processeur de surcharge de conquérant</MR_MechBrainConqueror.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechMuscleTinker.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechMuscleTinker.description>
+
+  <!-- EN: Install tinker's repair arms -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechMuscleTinker.comps.CompUsable.useLabel>Installer des bras de réparation de bricoleur</MR_MechMuscleTinker.comps.CompUsable.useLabel>
+
+  <!-- EN: tinker's repair arms -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_MechMuscleTinker.label>bras de réparation de bricoleur</MR_MechMuscleTinker.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechJawGazer.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechJawGazer.description>
+
+  <!-- EN: gazer's sun emitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechJawGazer.label>émetteur solaire de scrutateur</MR_MechJawGazer.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechJawSiren.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechJawSiren.description>
+
+  <!-- EN: siren's vocal cords -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechJawSiren.label>cordes vocales de sirène</MR_MechJawSiren.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechJawAegis.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechJawAegis.description>
+
+  <!-- EN: aegis's ballistic collar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_MechJawAegis.label>collier balistique d'égide</MR_MechJawAegis.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainDominus.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainDominus.description>
+
+  <!-- EN: Install dominus's duel cortex -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainDominus.comps.CompUsable.useLabel>Installer un cortex de duel de dominus</MR_MechBrainDominus.comps.CompUsable.useLabel>
+
+  <!-- EN: dominus's duel cortex -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechBrainDominus.label>cortex de duel de dominus</MR_MechBrainDominus.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainCelerus.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainCelerus.description>
+
+  <!-- EN: Install celerus's skip cortex -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainCelerus.comps.CompUsable.useLabel>Installer un cortex de téléportation de celerus</MR_MechBrainCelerus.comps.CompUsable.useLabel>
+
+  <!-- EN: celerus's skip cortex -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechBrainCelerus.label>cortex de téléportation de celerus</MR_MechBrainCelerus.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechLungHaze.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechLungHaze.description>
+
+  <!-- EN: haze's tox depository -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechLungHaze.label>réservoir tox de brume</MR_MechLungHaze.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechLungFrostivus.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechLungFrostivus.description>
+
+  <!-- EN: frostivus's cryo depository -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_MechLungFrostivus.label>réservoir cryogénique de frostivus</MR_MechLungFrostivus.label>
+
+  <!-- EN: flying -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_SweepFlyer.label>en vol</MR_SweepFlyer.label>
+
+  <!-- EN: flying -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_KnockbackFlyer.label>en vol</MR_KnockbackFlyer.label>
+
+  <!-- EN: bunker shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MR_BunkerBubble.label>bouclier de bunker</MR_BunkerBubble.label>
+
+  <!-- EN: bunker shield edge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MR_BunkerBubbleWall.label>bord du bouclier de bunker</MR_BunkerBubbleWall.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainTerminus.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainTerminus.description>
+
+  <!-- EN: Install terminus's sweep cortex -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainTerminus.comps.CompUsable.useLabel>Installer un cortex de balayage de terminus</MR_MechBrainTerminus.comps.CompUsable.useLabel>
+
+  <!-- EN: terminus's sweep cortex -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_MechBrainTerminus.label>cortex de balayage de terminus</MR_MechBrainTerminus.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechMuscleDynamo.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechMuscleDynamo.description>
+
+  <!-- EN: Install dynamo's bunker frame -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechMuscleDynamo.comps.CompUsable.useLabel>Installer une ossature de bunker de dynamo</MR_MechMuscleDynamo.comps.CompUsable.useLabel>
+
+  <!-- EN: dynamo's bunker frame -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechMuscleDynamo.label>ossature de bunker de dynamo</MR_MechMuscleDynamo.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechStomachIngestor.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechStomachIngestor.description>
+
+  <!-- EN: ingestor's portable furnace -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_MechStomachIngestor.label>four portatif d'ingesteur</MR_MechStomachIngestor.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechHeartMaul.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechHeartMaul.description>
+
+  <!-- EN: maul's rage heart -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechHeartMaul.label>cœur de rage de broyeur</MR_MechHeartMaul.label>
+
+</LanguageData>

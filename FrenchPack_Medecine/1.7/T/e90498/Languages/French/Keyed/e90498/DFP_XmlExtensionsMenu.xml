@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: FrozenSnowFox Vanilla Bionics Expansion -->
+  <!-- Contexte: menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. label) -->
+  <DFP_XE_ec565a_2fdb52a7c7>FrozenSnowFox Vanilla Bionics Expansion</DFP_XE_ec565a_2fdb52a7c7>
+
+  <!-- EN: For any changed settings to take effect the game must be restarted. -->
+  <!-- Contexte: menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.1.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.frozensnowfoxtweaks) : à relire -->
+  <FSFVBEModWarning>Le jeu doit être redémarré pour que les réglages modifiés prennent effet.</FSFVBEModWarning>
+
+  <!-- EN: Vanilla Bionics Expansion Settings -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.4.text), clé posée par le mod -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <FSFVBESettingsTitle>Réglages de Vanilla Bionics Expansion</FSFVBESettingsTitle>
+
+  <!-- EN: Baby Bionics -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.6.label), clé posée par le mod -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEBabyBionicsTitle>Bioniques pour bébés</FSFVBEBabyBionicsTitle>
+
+  <!-- EN: Enables the ability to install bionic replacements and implants into babies. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.8.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEBabyBionicsDesc>Permet de poser des prothèses et des implants bioniques sur les bébés.</FSFVBEBabyBionicsDesc>
+
+  <!-- EN: Bionics Disassembly -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.11.label), clé posée par le mod -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FSFVBEBionicsDisassemblyTitle>Démontage des bioniques</FSFVBEBionicsDisassemblyTitle>
+
+  <!-- EN: Enables the ability to disassemble unwanted bionics into their base components.  The efficiency of disassembling bionics is based on the Crafting skill, Manipulation and Sight.  The maximum return of resources is capped at 75%. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.13.text), clé posée par le mod -->
+  <FSFVBEBionicsDisassemblyDesc>Permet de démonter les bioniques superflues pour en récupérer les composants de base. L'efficacité du démontage dépend de la compétence Artisanat, de la manipulation et de la vue. Les ressources récupérées sont plafonnées à 75 %.</FSFVBEBionicsDisassemblyDesc>
+
+  <!-- EN: Bionics Table -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.16.label), clé posée par le mod -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEBionicsTableTitle>Table de bionique</FSFVBEBionicsTableTitle>
+
+  <!-- EN: Enables the Bionics Table which contains all bionics recipes.  The recipes are also removed from existing workbenches to remove clutter. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.17.caseFalse.1.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEBionicsTableOnDesc>Active la table de bionique, qui contient toutes les recettes de bioniques. Les recettes sont aussi retirées des établis existants pour éviter l'encombrement.</FSFVBEBionicsTableOnDesc>
+
+  <!-- EN: Bionics Worktype -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.17.caseTrue.3.label), clé posée par le mod -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEBionicsWorktypeTitle>Type de travail Bionique</FSFVBEBionicsWorktypeTitle>
+
+  <!-- EN: Enables the Bionics Worktype and changes the Bionics Table to use the Bionics Worktype.\nWarning: Enabling a new worktype on existing saves can cause game breaking issues for some people. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.17.caseTrue.5.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEBionicsWorktypeDesc>Active le type de travail Bionique et l'associe à la table de bionique.\nAvertissement : Activer un nouveau type de travail sur une sauvegarde existante peut, chez certains, provoquer des problèmes qui cassent la partie.</FSFVBEBionicsWorktypeDesc>
+
+  <!-- EN: Move Mechanitor Implant Recipes (Require Biotech DLC) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.17.caseTrue.7.label), clé posée par le mod -->
+  <!-- Limite: ~71 car. (EN: 53) max=71 -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEMechanitorImplantRecipesTitle>Déplacer les recettes d'implants de méchanitor (DLC Biotech requis)</FSFVBEMechanitorImplantRecipesTitle>
+
+  <!-- EN: Removes the Mechanitor Implant Recipes from existing workbenches and adds them to the Bionics Table. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.17.caseTrue.9.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEMechanitorImplantRecipesDesc>Retire les recettes d'implants de méchanitor des établis existants et les ajoute à la table de bionique.</FSFVBEMechanitorImplantRecipesDesc>
+
+  <!-- EN: Disable Overlaid Textures -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.19.label), clé posée par le mod -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEDisableOverlaidTexturesTitle>Désactiver les textures superposées</FSFVBEDisableOverlaidTexturesTitle>
+
+  <!-- EN: Allows you to individually disable certain overlaid textures for pawns such as those from eye bionics. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.21.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEDisableOverlaidTexturesOnDesc>Permet de désactiver une à une certaines textures superposées aux personnages, comme celles des yeux bioniques.</FSFVBEDisableOverlaidTexturesOnDesc>
+
+  <!-- EN: Disables the textures rendered over a pawns face when they have an Archotech Eye installed. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.22.caseTrue.1.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEDisableTextureArchotechEyeDesc>Désactive les textures affichées sur le visage d'un personnage doté d'un œil archotech.</FSFVBEDisableTextureArchotechEyeDesc>
+
+  <!-- EN: Disable Archotech Eye Textures -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.22.caseTrue.3.label), clé posée par le mod -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEDisableTextureArchotechEyeTitle>Désactiver les textures de l'œil archotech</FSFVBEDisableTextureArchotechEyeTitle>
+
+  <!-- EN: Disables the textures rendered over a pawns face when they have an Bionic Eye installed. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.22.caseTrue.5.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEDisableTextureBionicEyeDesc>Désactive les textures affichées sur le visage d'un personnage doté d'un œil bionique.</FSFVBEDisableTextureBionicEyeDesc>
+
+  <!-- EN: Disable Bionic Eye Textures -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.22.caseTrue.7.label), clé posée par le mod -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEDisableTextureBionicEyeTitle>Désactiver les textures de l'œil bionique</FSFVBEDisableTextureBionicEyeTitle>
+
+  <!-- EN: Disables the textures rendered over a pawns face when they have an Prosthetic Eye installed. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.22.caseTrue.9.text), clé posée par le mod -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEDisableTextureProstheticEyeDesc>Désactive les textures affichées sur le visage d'un personnage doté d'une prothèse oculaire.</FSFVBEDisableTextureProstheticEyeDesc>
+
+  <!-- EN: Disable Prosthetic Eye Textures -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.22.caseTrue.11.label), clé posée par le mod -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.advancedbionicsexpansion) : à relire -->
+  <FSFVBEDisableTextureProstheticEyeTitle>Désactiver les textures de la prothèse oculaire</FSFVBEDisableTextureProstheticEyeTitle>
+
+  <!-- EN: DLC Interaction -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (label, ex. settings.25.label), clé posée par le mod -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FSFVBEDLCInteractionTitle>Interaction entre DLC</FSFVBEDLCInteractionTitle>
+
+  <!-- EN: Patches several DLC bionics and related items so they interact with each other.\n\nThe Ideology DLC Neural Supercharger Buff is given a bonus with Biotech to increase Child Learning Rate.\nThe Royalty DLC Learning Assistant is given a bonus with Biotech to increase Child Learning Rate.\nThe Royalty DLC Psychic Reader is given a bonus with Ideology to increase Conversion and Suppression Power.\nThe Royalty DLC Field Hand is given a bonus with Ideology to increase Pruning Speed.\nThe Vanilla Bionics Expanded the Bionic Field Arm which requires the Royalty DLC is given a bonus with Ideology to increase Pruning Speed. -->
+  <!-- Contexte: Description / infobulle | menu XML Extensions FrozenSnowFoxVanillaBionicsExpansionSettings (text, ex. settings.27.text), clé posée par le mod -->
+  <FSFVBEDLCInteractionDesc>Modifie plusieurs bioniques des DLC et objets associés pour qu'ils interagissent entre eux.\n\nLe bonus du compresseur neuronal (Ideology) augmente aussi la vitesse d'apprentissage des enfants avec Biotech.\nL'assistant d'apprentissage (Royalty) augmente aussi la vitesse d'apprentissage des enfants avec Biotech.\nLe lecteur psychique (Royalty) augmente aussi le pouvoir de conversion et la puissance de répression avec Ideology.\nLa main verte (Royalty) augmente aussi la vitesse de taille avec Ideology.\nLe bras vert bionique de Vanilla Bionics Expansion, qui nécessite Royalty, augmente aussi la vitesse de taille avec Ideology.</FSFVBEDLCInteractionDesc>
+
+</LanguageData>

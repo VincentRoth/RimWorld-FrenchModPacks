@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make constructor subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerConstructorSubpersonaChip_Produce.label>fabriquer une sous-persona de bâtisseur</BM_SpacerConstructorSubpersonaChip_Produce.label>
+
+  <!-- EN: Make a constructor subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerConstructorSubpersonaChip_Produce.description>Fabriquer une sous-persona de bâtisseur.</BM_SpacerConstructorSubpersonaChip_Produce.description>
+
+  <!-- EN: Making constructor subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerConstructorSubpersonaChip_Produce.jobString>Fabrique une sous-persona de bâtisseur.</BM_SpacerConstructorSubpersonaChip_Produce.jobString>
+
+  <!-- EN: install constructor subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <Install_BM_SpacerConstructorSubpersonaChip.label>installer une sous-persona de bâtisseur</Install_BM_SpacerConstructorSubpersonaChip.label>
+
+  <!-- EN: Install constructor subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerConstructorSubpersonaChip.description>Installer une sous-persona de bâtisseur.</Install_BM_SpacerConstructorSubpersonaChip.description>
+
+  <!-- EN: Installing constructor subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerConstructorSubpersonaChip.jobString>Installe une sous-persona de bâtisseur.</Install_BM_SpacerConstructorSubpersonaChip.jobString>
+
+  <!-- EN: remove constructor subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <Remove_BM_SpacerConstructorSubpersonaChip.label>retirer une sous-persona de bâtisseur</Remove_BM_SpacerConstructorSubpersonaChip.label>
+
+  <!-- EN: Remove constructor subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerConstructorSubpersonaChip.description>Retirer une sous-persona de bâtisseur.</Remove_BM_SpacerConstructorSubpersonaChip.description>
+
+  <!-- EN: Removing constructor subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerConstructorSubpersonaChip.jobString>Retire une sous-persona de bâtisseur.</Remove_BM_SpacerConstructorSubpersonaChip.jobString>
+
+</LanguageData>

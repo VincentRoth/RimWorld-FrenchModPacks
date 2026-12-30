@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cellcycle accelerator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <CellcycleAccelerator.label>accélérateur de cycle cellulaire</CellcycleAccelerator.label>
+
+  <!-- EN: a cellcycle accelerator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <CellcycleAccelerator.labelNoun>un accélérateur de cycle cellulaire</CellcycleAccelerator.labelNoun>
+
+  <!-- EN: An installed cellcycle accelerator implant. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <CellcycleAccelerator.description>Un accélérateur de cycle cellulaire installé.</CellcycleAccelerator.description>
+
+  <!-- EN: temporal mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <TemporalMechanites.label>mécanites temporelles</TemporalMechanites.label>
+
+  <!-- EN: Semi-coherent mechanites that settle in bone marrow and parasitize the human body. They slightly improve the victim's regeneration, but in return greatly accelerate aging, accompanied by pain. An abnormally high rate of cell division can lead to cancer. This is likely a strain of mechanites intended for use as biological weapons. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TemporalMechanites.description>Mécanites semi-cohérentes qui s'installent dans la moelle osseuse et parasitent le corps humain. Elles améliorent légèrement la régénération de la victime, mais accélèrent fortement son vieillissement et provoquent des douleurs. La vitesse anormalement élevée de la division cellulaire peut entraîner un cancer. Il s'agit probablement d'une souche de mécanites conçue comme arme biologique.</TemporalMechanites.description>
+
+  <!-- EN: mild pain -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <TemporalMechanites.stages.mild_pain.label>douleur moyenne</TemporalMechanites.stages.mild_pain.label>
+
+  <!-- EN: intense pain -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <TemporalMechanites.stages.intense_pain.label>douleur intense</TemporalMechanites.stages.intense_pain.label>
+
+  <!-- EN: temporal mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <TemporalMechanites.labelNoun>mécanites temporelles</TemporalMechanites.labelNoun>
+
+</LanguageData>

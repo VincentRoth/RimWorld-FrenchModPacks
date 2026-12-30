@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Goliath.jobString>Produit un mécanoïde.</Mechanoid_Goliath.jobString>
+
+  <!-- EN: gestate Goliath -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Mechanoid_Goliath.label>produire un goliath</Mechanoid_Goliath.label>
+
+  <!-- EN: Gestate a Goliath mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mechanoid_Goliath.description>Produire un mécanoïde goliath.</Mechanoid_Goliath.description>
+
+</LanguageData>

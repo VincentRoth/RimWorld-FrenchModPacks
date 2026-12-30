@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bionic animal paw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BionicPawAnimal.label>patte bionique animale</BionicPawAnimal.label>
+  <!-- EN: bionic animal paw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BionicPawAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_paw.label>patte bionique animale</BionicPawAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_paw.label>
+  <!-- EN: bionic animal hoof -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BionicHoofAnimal.label>sabot bionique animal</BionicHoofAnimal.label>
+  <!-- EN: bionic animal hoof -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BionicHoofAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_hoof.label>sabot bionique animal</BionicHoofAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_hoof.label></LanguageData>

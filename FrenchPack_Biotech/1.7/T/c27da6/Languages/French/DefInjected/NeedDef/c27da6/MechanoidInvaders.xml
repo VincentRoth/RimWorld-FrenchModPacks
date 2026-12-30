@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fuel -->
+  <!-- Contexte: NeedDef : nom du besoin (onglet Besoins, barre) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_JumpjetFuel.label>carburant</MR_JumpjetFuel.label>
+
+  <!-- EN: The tank holding the fuel that powers this bionic replacement. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MR_JumpjetFuel.description>Le réservoir du carburant qui alimente ce substitut bionique.</MR_JumpjetFuel.description>
+
+</LanguageData>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: plasma thrower -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <PlasmaThrower.label>lance-plasma</PlasmaThrower.label>
+
+  <!-- EN: Throw plasma projectile at target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <PlasmaThrower.description>Lance un projectile à plasma sur la cible.</PlasmaThrower.description>
+
+  <!-- EN: jump launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <TrooperJumpPack.label>propulseur</TrooperJumpPack.label>
+
+  <!-- EN: Jump to a distant location using a jump pack. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TrooperJumpPack.description>Sauter vers un endroit éloigné à l'aide d'un pack dorsal.</TrooperJumpPack.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <TrooperJumpPack.verbProperties.label>saut</TrooperJumpPack.verbProperties.label>
+
+  <!-- EN: torpedo launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TrooperTorpedo_Launcher.label>lance-torpilles</TrooperTorpedo_Launcher.label>
+
+  <!-- EN: Fires a torpedo that explodes plasma upon impact. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TrooperTorpedo_Launcher.description>Tire une torpille qui explose en plasma à l'impact.</TrooperTorpedo_Launcher.description>
+
+  <!-- EN: plasma caster -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <ShoulderPlasmaCaster.label>lanceur à plasma</ShoulderPlasmaCaster.label>
+
+  <!-- EN: Launch a plasma at a target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <ShoulderPlasmaCaster.description>Lance du plasma sur une cible.</ShoulderPlasmaCaster.description>
+
+  <!-- EN: warpedo launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TorpedoLauncher.label>lance-warpilles</TorpedoLauncher.label>
+
+  <!-- EN: Launch a warpedo at a target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TorpedoLauncher.description>Lance une warpille sur une cible.</TorpedoLauncher.description>
+
+</LanguageData>

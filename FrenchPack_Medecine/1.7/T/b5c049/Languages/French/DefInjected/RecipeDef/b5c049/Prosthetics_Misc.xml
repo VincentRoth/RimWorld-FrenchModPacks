@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install power claw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <InstallPowerClawAnimal.label>installer une griffe énergétique</InstallPowerClawAnimal.label>
+
+  <!-- EN: install venom fangs -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <InstallVenomFangsAnimal.label>installer des crocs à venin</InstallVenomFangsAnimal.label>
+
+  <!-- EN: Install venom fangs. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (officiel) : à relire -->
+  <InstallVenomFangsAnimal.description>Installer des crocs à venin.</InstallVenomFangsAnimal.description>
+
+  <!-- EN: Installing venom fangs. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <InstallVenomFangsAnimal.jobString>Installe des crocs à venin.</InstallVenomFangsAnimal.jobString>
+
+</LanguageData>

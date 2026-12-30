@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install plasmaclaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPlasmaClawCombatModule_InstallHuman.label>installer un module griffe plasmique</BM_SpacerPlasmaClawCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a plasmaclaw module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaClawCombatModule_InstallHuman.description>Installer un module griffe plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaClawCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing plasmaclaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaClawCombatModule_InstallHuman.jobString>Installe un module griffe plasmique.</BM_SpacerPlasmaClawCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove plasmaclaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPlasmaClawCombatModule_RemoveFromReplacement.label>retirer un module griffe plasmique</BM_SpacerPlasmaClawCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove plasmaclaw module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaClawCombatModule_RemoveFromReplacement.description>Retirer un module griffe plasmique.</BM_SpacerPlasmaClawCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing plasmaclaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaClawCombatModule_RemoveFromReplacement.jobString>Retire un module griffe plasmique.</BM_SpacerPlasmaClawCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install plasmablade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerPlasmaBladeCombatModule_InstallHuman.label>installer un module lame plasmique</BM_SpacerPlasmaBladeCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a plasmablade module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaBladeCombatModule_InstallHuman.description>Installer un module lame plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaBladeCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing plasmablade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaBladeCombatModule_InstallHuman.jobString>Installe un module lame plasmique.</BM_SpacerPlasmaBladeCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove plasmablade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPlasmaBladeCombatModule_RemoveFromReplacement.label>retirer un module lame plasmique</BM_SpacerPlasmaBladeCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove plasmablade module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaBladeCombatModule_RemoveFromReplacement.description>Retirer un module lame plasmique.</BM_SpacerPlasmaBladeCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing plasmablade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaBladeCombatModule_RemoveFromReplacement.jobString>Retire un module lame plasmique.</BM_SpacerPlasmaBladeCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: assemble plasmablade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <Assemble_BM_SpacerPlasmaBladeCombatModule.label>assembler un module lame plasmique</Assemble_BM_SpacerPlasmaBladeCombatModule.label>
+
+  <!-- EN: Assemble a plasmablade combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerPlasmaBladeCombatModule.description>Assembler un module de combat lame plasmique.</Assemble_BM_SpacerPlasmaBladeCombatModule.description>
+
+  <!-- EN: Making plasmablade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerPlasmaBladeCombatModule.jobString>Fabrique un module lame plasmique.</Assemble_BM_SpacerPlasmaBladeCombatModule.jobString>
+
+  <!-- EN: install plasmasaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPlasmaSawCombatModule_InstallHuman.label>installer un module scie plasmique</BM_SpacerPlasmaSawCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a plasmasaw module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaSawCombatModule_InstallHuman.description>Installer un module scie plasmique dans l'emplacement de combat de la partie du corps.</BM_SpacerPlasmaSawCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing plasmasaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaSawCombatModule_InstallHuman.jobString>Installe un module scie plasmique.</BM_SpacerPlasmaSawCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove plasmasaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerPlasmaSawCombatModule_RemoveFromReplacement.label>retirer un module scie plasmique</BM_SpacerPlasmaSawCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove plasmasaw module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlasmaSawCombatModule_RemoveFromReplacement.description>Retirer un module scie plasmique.</BM_SpacerPlasmaSawCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing plasmasaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlasmaSawCombatModule_RemoveFromReplacement.jobString>Retire un module scie plasmique.</BM_SpacerPlasmaSawCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: assemble plasmasaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <Assemble_BM_SpacerPlasmaSawCombatModule.label>assembler un module scie plasmique</Assemble_BM_SpacerPlasmaSawCombatModule.label>
+
+  <!-- EN: Assemble a plasmasaw combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerPlasmaSawCombatModule.description>Assembler un module de combat scie plasmique.</Assemble_BM_SpacerPlasmaSawCombatModule.description>
+
+  <!-- EN: Making plasmasaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerPlasmaSawCombatModule.jobString>Fabrique un module scie plasmique.</Assemble_BM_SpacerPlasmaSawCombatModule.jobString>
+
+  <!-- EN: install monoclaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerMonoClawCombatModule_InstallHuman.label>installer un module griffe monomoléculaire</BM_SpacerMonoClawCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a monoclaw module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoClawCombatModule_InstallHuman.description>Installer un module griffe monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoClawCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing monoclaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoClawCombatModule_InstallHuman.jobString>Installe un module griffe monomoléculaire.</BM_SpacerMonoClawCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove monoclaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerMonoClawCombatModule_RemoveFromReplacement.label>retirer un module griffe monomoléculaire</BM_SpacerMonoClawCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove monoclaw module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoClawCombatModule_RemoveFromReplacement.description>Retirer un module griffe monomoléculaire.</BM_SpacerMonoClawCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing monoclaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoClawCombatModule_RemoveFromReplacement.jobString>Retire un module griffe monomoléculaire.</BM_SpacerMonoClawCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install monoblade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMonoBladeCombatModule_InstallHuman.label>installer un module lame monomoléculaire</BM_SpacerMonoBladeCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a monoblade module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoBladeCombatModule_InstallHuman.description>Installer un module lame monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoBladeCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing monoblade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoBladeCombatModule_InstallHuman.jobString>Installe un module lame monomoléculaire.</BM_SpacerMonoBladeCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove monoblade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerMonoBladeCombatModule_RemoveFromReplacement.label>retirer un module lame monomoléculaire</BM_SpacerMonoBladeCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove monoblade module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoBladeCombatModule_RemoveFromReplacement.description>Retirer un module lame monomoléculaire.</BM_SpacerMonoBladeCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing monoblade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoBladeCombatModule_RemoveFromReplacement.jobString>Retire un module lame monomoléculaire.</BM_SpacerMonoBladeCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: assemble monoblade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <Assemble_BM_SpacerMonoBladeCombatModule.label>assembler un module lame monomoléculaire</Assemble_BM_SpacerMonoBladeCombatModule.label>
+
+  <!-- EN: Assemble a monoblade combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerMonoBladeCombatModule.description>Assembler un module de combat lame monomoléculaire.</Assemble_BM_SpacerMonoBladeCombatModule.description>
+
+  <!-- EN: Making monoblade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerMonoBladeCombatModule.jobString>Fabrique un module lame monomoléculaire.</Assemble_BM_SpacerMonoBladeCombatModule.jobString>
+
+  <!-- EN: install monosaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerMonoSawCombatModule_InstallHuman.label>installer un module scie monomoléculaire</BM_SpacerMonoSawCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a monosaw module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoSawCombatModule_InstallHuman.description>Installer un module scie monomoléculaire dans l'emplacement de combat de la partie du corps.</BM_SpacerMonoSawCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing monosaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoSawCombatModule_InstallHuman.jobString>Installe un module scie monomoléculaire.</BM_SpacerMonoSawCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove monosaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerMonoSawCombatModule_RemoveFromReplacement.label>retirer un module scie monomoléculaire</BM_SpacerMonoSawCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove monosaw module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMonoSawCombatModule_RemoveFromReplacement.description>Retirer un module scie monomoléculaire.</BM_SpacerMonoSawCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing monosaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMonoSawCombatModule_RemoveFromReplacement.jobString>Retire un module scie monomoléculaire.</BM_SpacerMonoSawCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: assemble monosaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Assemble_BM_SpacerMonoSawCombatModule.label>assembler un module scie monomoléculaire</Assemble_BM_SpacerMonoSawCombatModule.label>
+
+  <!-- EN: Assemble a monosaw combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerMonoSawCombatModule.description>Assembler un module de combat scie monomoléculaire.</Assemble_BM_SpacerMonoSawCombatModule.description>
+
+  <!-- EN: Making monosaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerMonoSawCombatModule.jobString>Fabrique un module scie monomoléculaire.</Assemble_BM_SpacerMonoSawCombatModule.jobString>
+
+</LanguageData>

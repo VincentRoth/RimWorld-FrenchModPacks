@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: consume explosive -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <MR_TagmatonConsumeExplosive.label>avaler un explosif</MR_TagmatonConsumeExplosive.label>
+
+  <!-- EN: Swallow a throwable explosive, such as a grenade or a molotov. It can then be spat 3 times. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_TagmatonConsumeExplosive.description>Avale un explosif à lancer, comme une grenade ou un cocktail Molotov. Il peut ensuite être recraché 3 fois.</MR_TagmatonConsumeExplosive.description>
+
+  <!-- EN: consume explosive -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_TagmatonConsumeExplosive.modExtensions.0.label>avaler un explosif</MR_TagmatonConsumeExplosive.modExtensions.0.label>
+
+  <!-- EN: throw explosive -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_TagmatonThrowExplosive.label>cracher un explosif</MR_TagmatonThrowExplosive.label>
+
+  <!-- EN: Spit the swallowed explosive at a target. It works as if thrown by hand. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_TagmatonThrowExplosive.description>Crache l'explosif avalé sur une cible. Il agit comme s'il était lancé à la main.</MR_TagmatonThrowExplosive.description>
+
+  <!-- EN: throw explosive -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_TagmatonThrowExplosive.modExtensions.0.label>cracher un explosif</MR_TagmatonThrowExplosive.modExtensions.0.label>
+
+  <!-- EN: intimidate -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <MR_SkutatonIntimidate.label>intimider</MR_SkutatonIntimidate.label>
+
+  <!-- EN: Intimidate a prisoner or an enemy. Prisoners lose resistance or break their loyalty, but retaliate if it fails. Enemies may be forced to surrender. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_SkutatonIntimidate.description>Intimide un prisonnier ou un ennemi. Les prisonniers perdent de la résistance ou leur loyauté est brisée, mais ils ripostent en cas d'échec. Les ennemis peuvent être contraints de se rendre.</MR_SkutatonIntimidate.description>
+
+  <!-- EN: intimidate -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_SkutatonIntimidate.modExtensions.0.label>intimider</MR_SkutatonIntimidate.modExtensions.0.label>
+
+  <!-- EN: break a prisoner's will, or scare an enemy into surrender -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_SkutatonIntimidate.modExtensions.1.summary>brise la volonté d'un prisonnier, ou effraie un ennemi jusqu'à la reddition</MR_SkutatonIntimidate.modExtensions.1.summary>
+
+</LanguageData>

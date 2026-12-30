@@ -192,16 +192,16 @@
   <!-- EN: plasma claw module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <LTS_ModuleArm_PlasmaClaw.label>module griffe plasma</LTS_ModuleArm_PlasmaClaw.label>
+  <LTS_ModuleArm_PlasmaClaw.label>module griffe plasmique</LTS_ModuleArm_PlasmaClaw.label>
 
   <!-- EN: plasma claw -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <LTS_ModuleArm_PlasmaClaw.comps.HediffComp_VerbGiver.tools.plasma_claw.label>griffe plasma</LTS_ModuleArm_PlasmaClaw.comps.HediffComp_VerbGiver.tools.plasma_claw.label>
+  <LTS_ModuleArm_PlasmaClaw.comps.HediffComp_VerbGiver.tools.plasma_claw.label>griffe plasmique</LTS_ModuleArm_PlasmaClaw.comps.HediffComp_VerbGiver.tools.plasma_claw.label>
 
   <!-- EN: plasma claw module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <LTS_ModuleArm_PlasmaClaw.labelNoun>module griffe plasma</LTS_ModuleArm_PlasmaClaw.labelNoun>
+  <LTS_ModuleArm_PlasmaClaw.labelNoun>module griffe plasmique</LTS_ModuleArm_PlasmaClaw.labelNoun>
 
   <!-- EN: An inserted module -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->

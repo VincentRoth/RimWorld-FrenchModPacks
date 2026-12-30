@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install pyroprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerPyroprojectorAbilityModule_InstallHuman.label>installer un module pyroprojecteur</BM_SpacerPyroprojectorAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a pyroprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyroprojectorAbilityModule_InstallHuman.description>Installer un module pyroprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerPyroprojectorAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing pyroprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyroprojectorAbilityModule_InstallHuman.jobString>Installe un module pyroprojecteur.</BM_SpacerPyroprojectorAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove pyroprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerPyroprojectorAbilityModule_RemoveFromReplacement.label>retirer un module pyroprojecteur</BM_SpacerPyroprojectorAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove pyroprojector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyroprojectorAbilityModule_RemoveFromReplacement.description>Retirer un module pyroprojecteur.</BM_SpacerPyroprojectorAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing pyroprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyroprojectorAbilityModule_RemoveFromReplacement.jobString>Retire un module pyroprojecteur.</BM_SpacerPyroprojectorAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install magprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerMagprojectorAbilityModule_InstallHuman.label>installer un module magprojecteur</BM_SpacerMagprojectorAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a magprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagprojectorAbilityModule_InstallHuman.description>Installer un module magprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerMagprojectorAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing magprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagprojectorAbilityModule_InstallHuman.jobString>Installe un module magprojecteur.</BM_SpacerMagprojectorAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove magprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerMagprojectorAbilityModule_RemoveFromReplacement.label>retirer un module magprojecteur</BM_SpacerMagprojectorAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove magprojector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagprojectorAbilityModule_RemoveFromReplacement.description>Retirer un module magprojecteur.</BM_SpacerMagprojectorAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing magprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagprojectorAbilityModule_RemoveFromReplacement.jobString>Retire un module magprojecteur.</BM_SpacerMagprojectorAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install medprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerMedprojectorAbilityModule_InstallHuman.label>installer un module médiprojecteur</BM_SpacerMedprojectorAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a medprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMedprojectorAbilityModule_InstallHuman.description>Installer un module médiprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerMedprojectorAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing medprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMedprojectorAbilityModule_InstallHuman.jobString>Installe un module médiprojecteur.</BM_SpacerMedprojectorAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove medprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerMedprojectorAbilityModule_RemoveFromReplacement.label>retirer un module médiprojecteur</BM_SpacerMedprojectorAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove medprojector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMedprojectorAbilityModule_RemoveFromReplacement.description>Retirer un module médiprojecteur.</BM_SpacerMedprojectorAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing medprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMedprojectorAbilityModule_RemoveFromReplacement.jobString>Retire un module médiprojecteur.</BM_SpacerMedprojectorAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install radprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerRadprojectorAbilityModule_InstallHuman.label>installer un module radprojecteur</BM_SpacerRadprojectorAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a radprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRadprojectorAbilityModule_InstallHuman.description>Installer un module radprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerRadprojectorAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing radprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRadprojectorAbilityModule_InstallHuman.jobString>Installe un module radprojecteur.</BM_SpacerRadprojectorAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove radprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerRadprojectorAbilityModule_RemoveFromReplacement.label>retirer un module radprojecteur</BM_SpacerRadprojectorAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove radprojector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRadprojectorAbilityModule_RemoveFromReplacement.description>Retirer un module radprojecteur.</BM_SpacerRadprojectorAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing radprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRadprojectorAbilityModule_RemoveFromReplacement.jobString>Retire un module radprojecteur.</BM_SpacerRadprojectorAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install cryoprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerCryoprojectorAbilityModule_InstallHuman.label>installer un module cryoprojecteur</BM_SpacerCryoprojectorAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a cryoprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryoprojectorAbilityModule_InstallHuman.description>Installer un module cryoprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerCryoprojectorAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing cryoprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryoprojectorAbilityModule_InstallHuman.jobString>Installe un module cryoprojecteur.</BM_SpacerCryoprojectorAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove cryoprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerCryoprojectorAbilityModule_RemoveFromReplacement.label>retirer un module cryoprojecteur</BM_SpacerCryoprojectorAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove cryoprojector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryoprojectorAbilityModule_RemoveFromReplacement.description>Retirer un module cryoprojecteur.</BM_SpacerCryoprojectorAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing cryoprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryoprojectorAbilityModule_RemoveFromReplacement.jobString>Retire un module cryoprojecteur.</BM_SpacerCryoprojectorAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install pyroprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerPyroprojectorAbilityModule_InstallAnimal.label>installer un module pyroprojecteur</BM_SpacerPyroprojectorAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a pyroprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyroprojectorAbilityModule_InstallAnimal.description>Installer un module pyroprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerPyroprojectorAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing pyroprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyroprojectorAbilityModule_InstallAnimal.jobString>Installe un module pyroprojecteur.</BM_SpacerPyroprojectorAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install magprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerMagprojectorAbilityModule_InstallAnimal.label>installer un module magprojecteur</BM_SpacerMagprojectorAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a magprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagprojectorAbilityModule_InstallAnimal.description>Installer un module magprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerMagprojectorAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing magprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagprojectorAbilityModule_InstallAnimal.jobString>Installe un module magprojecteur.</BM_SpacerMagprojectorAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install medprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerMedprojectorAbilityModule_InstallAnimal.label>installer un module médiprojecteur</BM_SpacerMedprojectorAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a medprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMedprojectorAbilityModule_InstallAnimal.description>Installer un module médiprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerMedprojectorAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing medprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMedprojectorAbilityModule_InstallAnimal.jobString>Installe un module médiprojecteur.</BM_SpacerMedprojectorAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install radprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerRadprojectorAbilityModule_InstallAnimal.label>installer un module radprojecteur</BM_SpacerRadprojectorAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a radprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRadprojectorAbilityModule_InstallAnimal.description>Installer un module radprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerRadprojectorAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing radprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRadprojectorAbilityModule_InstallAnimal.jobString>Installe un module radprojecteur.</BM_SpacerRadprojectorAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install cryoprojector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerCryoprojectorAbilityModule_InstallAnimal.label>installer un module cryoprojecteur</BM_SpacerCryoprojectorAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a cryoprojector module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryoprojectorAbilityModule_InstallAnimal.description>Installer un module cryoprojecteur dans l'emplacement de capacité de la partie du corps.</BM_SpacerCryoprojectorAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing cryoprojector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryoprojectorAbilityModule_InstallAnimal.jobString>Installe un module cryoprojecteur.</BM_SpacerCryoprojectorAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

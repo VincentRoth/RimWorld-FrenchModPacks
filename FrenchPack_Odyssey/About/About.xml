@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Odyssey</packageId>
   <name>Traductions françaises - Odyssey</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods autour du DLC Odyssey (gravships, espace, navettes). Principaux mods : Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1, Vanilla Landmarks Expanded, GravTech, Gravship Voyage…
+  <description>Traductions françaises de mods autour du DLC Odyssey (gravships, espace, navettes). Principaux mods : Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1, Faction - Orbiters, Vanilla Landmarks Expanded, GravTech…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -17,6 +17,7 @@ Mods couverts :
 * Anomaly for Gravship
 * Anomaly Research Asteroid
 * Aquatic Repopulation
+* Arsenal - Orbital Security
 * Asteroid Mineral Scanner
 * Biotech for Gravship
 * Bug Infested Asteroid
@@ -24,7 +25,9 @@ Mods couverts :
 * Complementary Odyssey
 * Craftable and Improved Sentience Catalysts
 * Emergency Force Field
+* Extinguisher Drone
 * Extracted Psilocap
+* Faction - Orbiters
 * Floor-Mounted Fuel Tanks
 * Get Off My Gravship!
 * Gravship Captain Set
@@ -77,6 +80,7 @@ Mods couverts :
     <li>als.anomalygravship</li>
     <li>zoarak.anomalyplat</li>
     <li>bart.wbe</li>
+    <li>icc.aov.osec</li>
     <li>broms.asteroidmineralscanner</li>
     <li>als.biotechgravship</li>
     <li>zoarak.bugasteroid</li>
@@ -84,7 +88,9 @@ Mods couverts :
     <li>mrhydralisk.complementaryodyssey</li>
     <li>redmattis.sentientanimals</li>
     <li>rabiosus.emergencyforcefield</li>
+    <li>rabiosus.extinguisherdrone</li>
     <li>pvbo.extractedpsilocap</li>
+    <li>icc.fov.orbiter</li>
     <li>quartz.floorstoragetanks</li>
     <li>nep.getoffmygravship</li>
     <li>kilo.capvachelm</li>
@@ -128,6 +134,8 @@ Mods couverts :
     <li>baboun666.toshtaru.odyssey.transport.shuttle.translate.fr</li>
     <li>bobi.tradfr</li>
     <li>fip.translation.french</li>
+    <li>joedox.as1aw.morehunterdrones.fr</li>
+    <li>joedox.icc.aov.osec.fr</li>
     <li>joedox.kilomegapack.fr</li>
     <li>joedox.kyzy.shipwallenhanced.fr</li>
     <li>joedox.vanillaexpanded.gravship.fr</li>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install pyroweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPyroweaveSupportModule_InstallHuman.label>installer un module pyrotrame</BM_SpacerPyroweaveSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a pyroweave module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyroweaveSupportModule_InstallHuman.description>Installer un module pyrotrame dans l'emplacement de soutien de la partie du corps.</BM_SpacerPyroweaveSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing pyroweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyroweaveSupportModule_InstallHuman.jobString>Installe un module pyrotrame.</BM_SpacerPyroweaveSupportModule_InstallHuman.jobString>
+
+  <!-- EN: remove pyroweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerPyroweaveSupportModule_RemoveFromReplacement.label>retirer un module pyrotrame</BM_SpacerPyroweaveSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove pyroweave module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyroweaveSupportModule_RemoveFromReplacement.description>Retirer un module pyrotrame.</BM_SpacerPyroweaveSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing pyroweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyroweaveSupportModule_RemoveFromReplacement.jobString>Retire un module pyrotrame.</BM_SpacerPyroweaveSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install magweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerMagweaveSupportModule_InstallHuman.label>installer un module magtrame</BM_SpacerMagweaveSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a magweave module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagweaveSupportModule_InstallHuman.description>Installer un module magtrame dans l'emplacement de soutien de la partie du corps.</BM_SpacerMagweaveSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing magweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagweaveSupportModule_InstallHuman.jobString>Installe un module magtrame.</BM_SpacerMagweaveSupportModule_InstallHuman.jobString>
+
+  <!-- EN: remove magweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerMagweaveSupportModule_RemoveFromReplacement.label>retirer un module magtrame</BM_SpacerMagweaveSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove magweave module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagweaveSupportModule_RemoveFromReplacement.description>Retirer un module magtrame.</BM_SpacerMagweaveSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing magweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagweaveSupportModule_RemoveFromReplacement.jobString>Retire un module magtrame.</BM_SpacerMagweaveSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install cryoweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerCryoweaveSupportModule_InstallHuman.label>installer un module cryotrame</BM_SpacerCryoweaveSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a cryoweave module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryoweaveSupportModule_InstallHuman.description>Installer un module cryotrame dans l'emplacement de soutien de la partie du corps.</BM_SpacerCryoweaveSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing cryoweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryoweaveSupportModule_InstallHuman.jobString>Installe un module cryotrame.</BM_SpacerCryoweaveSupportModule_InstallHuman.jobString>
+
+  <!-- EN: remove cryoweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerCryoweaveSupportModule_RemoveFromReplacement.label>retirer un module cryotrame</BM_SpacerCryoweaveSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove cryoweave module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryoweaveSupportModule_RemoveFromReplacement.description>Retirer un module cryotrame.</BM_SpacerCryoweaveSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing cryoweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryoweaveSupportModule_RemoveFromReplacement.jobString>Retire un module cryotrame.</BM_SpacerCryoweaveSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install toxweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerToxweaveSupportModule_InstallHuman.label>installer un module toxtrame</BM_SpacerToxweaveSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a toxweave module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxweaveSupportModule_InstallHuman.description>Installer un module toxtrame dans l'emplacement de soutien de la partie du corps.</BM_SpacerToxweaveSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing toxweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxweaveSupportModule_InstallHuman.jobString>Installe un module toxtrame.</BM_SpacerToxweaveSupportModule_InstallHuman.jobString>
+
+  <!-- EN: remove toxweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerToxweaveSupportModule_RemoveFromReplacement.label>retirer un module toxtrame</BM_SpacerToxweaveSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove toxweave module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxweaveSupportModule_RemoveFromReplacement.description>Retirer un module toxtrame.</BM_SpacerToxweaveSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing toxweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxweaveSupportModule_RemoveFromReplacement.jobString>Retire un module toxtrame.</BM_SpacerToxweaveSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install pyroweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPyroweaveSupportModule_InstallAnimal.label>installer un module pyrotrame</BM_SpacerPyroweaveSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a pyroweave module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPyroweaveSupportModule_InstallAnimal.description>Installer un module pyrotrame dans l'emplacement de soutien de la partie du corps.</BM_SpacerPyroweaveSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing pyroweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPyroweaveSupportModule_InstallAnimal.jobString>Installe un module pyrotrame.</BM_SpacerPyroweaveSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install magweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerMagweaveSupportModule_InstallAnimal.label>installer un module magtrame</BM_SpacerMagweaveSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a magweave module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMagweaveSupportModule_InstallAnimal.description>Installer un module magtrame dans l'emplacement de soutien de la partie du corps.</BM_SpacerMagweaveSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing magweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMagweaveSupportModule_InstallAnimal.jobString>Installe un module magtrame.</BM_SpacerMagweaveSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install cryoweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerCryoweaveSupportModule_InstallAnimal.label>installer un module cryotrame</BM_SpacerCryoweaveSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a cryoweave module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryoweaveSupportModule_InstallAnimal.description>Installer un module cryotrame dans l'emplacement de soutien de la partie du corps.</BM_SpacerCryoweaveSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing cryoweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryoweaveSupportModule_InstallAnimal.jobString>Installe un module cryotrame.</BM_SpacerCryoweaveSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install toxweave module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerToxweaveSupportModule_InstallAnimal.label>installer un module toxtrame</BM_SpacerToxweaveSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a toxweave module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxweaveSupportModule_InstallAnimal.description>Installer un module toxtrame dans l'emplacement de soutien de la partie du corps.</BM_SpacerToxweaveSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing toxweave module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxweaveSupportModule_InstallAnimal.jobString>Installe un module toxtrame.</BM_SpacerToxweaveSupportModule_InstallAnimal.jobString>
+
+</LanguageData>

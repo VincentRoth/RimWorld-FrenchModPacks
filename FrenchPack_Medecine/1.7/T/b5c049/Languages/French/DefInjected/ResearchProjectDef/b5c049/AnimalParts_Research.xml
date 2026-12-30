@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Animal prosthetics -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <SimpleAnimalProsthetics.label>prothèses mécaniques animales</SimpleAnimalProsthetics.label>
+
+  <!-- EN: Adapt the designs of human prosthetics for universal animal use. Animal prostheses are cheaper to build than their human counterparts, but also perform a tiny bit worse. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SimpleAnimalProsthetics.description>Vous permet d'adapter les prothèses humaines à un usage animal universel. Les prothèses animales sont moins chères à fabriquer que leurs équivalents humains, mais aussi un tout petit peu moins performantes.</SimpleAnimalProsthetics.description>
+
+  <!-- EN: Animal bionics -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AnimalBionics.label>prothèses bioniques animales</AnimalBionics.label>
+
+  <!-- EN: Adapt the designs of human bionics for universal animal use. Animal bionics are cheaper to build than their human counterparts, but also perform a tiny bit worse. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AnimalBionics.description>Vous permet d'adapter les bioniques humaines à un usage animal universel. Les bioniques animales sont moins chères à fabriquer que leurs équivalents humains, mais aussi un tout petit peu moins performantes.</AnimalBionics.description>
+
+  <!-- EN: Animal toxin filtration -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <ToxFiltrationAnimal.label>filtration des toxines animale</ToxFiltrationAnimal.label>
+
+  <!-- EN: Adapt the designs of human bionics organs that can filter out toxins for universal animal use. Animal bionics are cheaper to build than their human counterparts, but also perform a tiny bit worse. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <ToxFiltrationAnimal.description>Vous permet d'adapter à un usage animal universel les organes bioniques humains capables de filtrer les toxines. Les bioniques animales sont moins chères à fabriquer que leurs équivalents humains, mais aussi un tout petit peu moins performantes.</ToxFiltrationAnimal.description>
+
+</LanguageData>

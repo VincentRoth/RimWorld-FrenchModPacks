@@ -56,6 +56,12 @@ Rien en attente (chargement et rapport contrôlés le 28/12/2026, voir `Dette_hi
 - [ ] Epochs - Golems : opérations sur un golem (« insérer un booster d'attaque », « désactiver et démonter ») (lot A, 27/12).
 - [ ] Glittertech, Battle Meds, Biological Warfare : opérations « installer une peau en or », commandes « S'injecter un vaccin (grippe) », « S'administrer une injection d'adrénaline » (lot B2, 29/12).
 - [ ] Advanced Bionics Expansion : libellés longs des opérations (« administrer un sérum de mécanites de renforcement de l'immunité ») (30/12).
+- [ ] Bionic modularity : infobulle d'un module (« Emplacement occupé : », effets en liste), libellés longs des opérations (« installer un module queue tranchante monomoléculaire »), pourcentages de synchronisation des sous-personas, boutons de capacité (« piège anti-incendie », « éruption de mousse ignifuge ») (30/12).
+- [ ] Mechanoid Repurposing : ordres du recycleur (« reconvertir : lancier (bras) »), nombre de cadavres dans la description après un changement du réglage « Cadavres », infobulles des implants, options du mod, noms des chimères (30/12).
+- [ ] Lost Factory Mechanoids, Advanced Mechanoids : options du mod (libellés longs), stats « toucher en mêlée mécas + » et « vitesse mécas (facteur) » dans la fiche d'un mécanoïde, préceptes « Mécanisation » (30/12).
+- [ ] Faction - Orbiters : noms des colons orbitaux au pluriel dans les lettres de raid, histoires des battleroïdes (accord au genre), bouton du faux signal mechbande (30/12).
+- [ ] Mechanoid Invaders : état « toxine d'éventreur » (« Progression de la gestation : X % terminée »), lettre « Infiltrateur démasqué » (accord au genre) (30/12).
+- [ ] A Dog Said... Animal Prosthetics 2 : libellés longs des opérations animales, réglage « Catégories de chirurgie animale » (XML Extensions) ; avec EPOE Forked, cœur et estomac « synthétiques » (30/12).
 
 ## 6. Fiches d'information (objets, créatures, armes, véhicules)
 
@@ -138,6 +144,7 @@ Rien en attente (chargement et rapport contrôlés le 28/12/2026, voir `Dette_hi
 - [ ] Messages de mort « {PAWN_gender ? … } » de Roo (lot A, 27/12).
 - [ ] Control Spine : quête de l'installation occupée (titre « Chasser le Chœur de la Nuit de … », description, site) ; Cinders : appels de détresse radio et nom suivi de « (… jours restants) » (29/12).
 - [ ] Buzzers et Keshig : salutations de faction par la console (lot B1, 28/12).
+- [ ] Chimera Creation : rituel de création de chimère (description, avertissements, lettres de réussite et d'échec), lettres de trahison (majuscule en début de phrase, accords), alerte « Chimère affamée ».
 
 ## 12. Réglages des mods (Options > Réglages des mods)
 

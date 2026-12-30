@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerOverdoseImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerOverdoseImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerOverdoseImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerOverdoseImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: overdose immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerOverdoseImmunizerSupportModule.label>module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model uses specialized mechanites and advanced filters in order to detect, neutralize and swiftly eject excess chemicals from the body. It can immediately prevent the symptoms of a drug overdose, but cannot cure the effects of long-term substance consumption. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerOverdoseImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des filtres avancés pour détecter, neutraliser et évacuer rapidement les excès de substances chimiques de l'organisme. Il peut prévenir immédiatement les symptômes d'une overdose, mais ne guérit pas les effets d'une consommation prolongée.</BM_SpacerOverdoseImmunizerSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerScariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerScariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerScariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerScariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: scaria immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerScariaImmunizerSupportModule.label>module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model utilizes specialized mechanites and advanced filtration systems specifically engineered to detect and combat scaria infections, granting complete immunity to them. It is largely ineffective against other diseases and infections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerScariaImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des systèmes de filtration avancés, spécialement conçus pour détecter et combattre les infections de scaria, contre lesquelles il confère une immunité totale. Il est en grande partie inefficace contre les autres maladies et infections.</BM_SpacerScariaImmunizerSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlagueImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlagueImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlagueImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerPlagueImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plague immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerPlagueImmunizerSupportModule.label>module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model utilizes specialized mechanites and advanced filtration systems specifically engineered to detect and combat the plague, granting complete immunity to it. It is largely ineffective against other diseases and infections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPlagueImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des systèmes de filtration avancés, spécialement conçus pour détecter et combattre la peste, contre laquelle il confère une immunité totale. Il est en grande partie inefficace contre les autres maladies et infections.</BM_SpacerPlagueImmunizerSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMalariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMalariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMalariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerMalariaImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: malaria immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMalariaImmunizerSupportModule.label>module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model utilizes specialized mechanites and advanced filtration systems specifically engineered to detect and combat malaria along with neutralizing the parasite causing the condition, granting complete immunity to it. It is largely ineffective against other diseases and infections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMalariaImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des systèmes de filtration avancés, spécialement conçus pour détecter et combattre la malaria et pour neutraliser le parasite qui la provoque ; il confère une immunité totale contre cette maladie. Il est en grande partie inefficace contre les autres maladies et infections.</BM_SpacerMalariaImmunizerSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSleepingSicknessImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerSleepingSicknessImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: sleeping sickness immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.label>module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model utilizes specialized mechanites and advanced filtration systems specifically engineered to detect and combat sleeping sickness along with neutralizing the parasite causing the condition, granting complete immunity to it. It is largely ineffective against other diseases and infections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des systèmes de filtration avancés, spécialement conçus pour détecter et combattre la maladie du sommeil et pour neutraliser le parasite qui la provoque ; il confère une immunité totale contre cette maladie. Il est en grande partie inefficace contre les autres maladies et infections.</BM_SpacerSleepingSicknessImmunizerSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerGutWormsImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerGutWormsImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerGutWormsImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerGutWormsImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: gut worms immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerGutWormsImmunizerSupportModule.label>module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model utilizes specialized mechanites and advanced filtration systems specifically engineered to detect and combat gut worms, granting complete immunity to their infections. It is largely ineffective against other diseases and infections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerGutWormsImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des systèmes de filtration avancés, spécialement conçus pour détecter et combattre les vers intestinaux, contre lesquels il confère une immunité totale. Il est en grande partie inefficace contre les autres maladies et infections.</BM_SpacerGutWormsImmunizerSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMuscleParasitesImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerMuscleParasitesImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: muscle parasites immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.label>module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model utilizes specialized mechanites and advanced filtration systems specifically engineered to detect and combat muscle parasites, granting complete immunity to their infections. It is largely ineffective against other diseases and infections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des systèmes de filtration avancés, spécialement conçus pour détecter et combattre les parasites musculaires, contre lesquels il confère une immunité totale. Il est en grande partie inefficace contre les autres maladies et infections.</BM_SpacerMuscleParasitesImmunizerSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFluImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFluImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFluImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerFluImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: flu immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerFluImmunizerSupportModule.label>module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model utilizes specialized mechanites and advanced filtration systems specifically engineered to detect and combat the influenza virus, granting complete immunity to it. It is largely ineffective against other diseases and infections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerFluImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des systèmes de filtration avancés, spécialement conçus pour détecter et combattre le virus de la grippe, contre lequel il confère une immunité totale. Il est en grande partie inefficace contre les autres maladies et infections.</BM_SpacerFluImmunizerSupportModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerLungRotImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLungRotImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerLungRotImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerLungRotImmunizerSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: lung rot immunizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerLungRotImmunizerSupportModule.label>module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a kidney or any compatible artificial kidney replacement. This particular model utilizes specialized mechanites and advanced filtration systems specifically engineered to detect and combat lung rot, granting complete immunity to it. It is largely ineffective against other diseases and infections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerLungRotImmunizerSupportModule.description>Un dispositif de haute technologie qui peut être installé dans un rein ou dans tout rein artificiel compatible. Ce modèle utilise des mécanites spécialisées et des systèmes de filtration avancés, spécialement conçus pour détecter et combattre la pourriture pulmonaire, contre laquelle il confère une immunité totale. Il est en grande partie inefficace contre les autres maladies et infections.</BM_SpacerLungRotImmunizerSupportModule.description>
+
+</LanguageData>

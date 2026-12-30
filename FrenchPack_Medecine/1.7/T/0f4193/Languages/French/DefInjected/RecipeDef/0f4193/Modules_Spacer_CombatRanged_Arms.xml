@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install charge rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerChargeRifleCombatModule_InstallHuman.label>installer un module fusil à impulsion</BM_SpacerChargeRifleCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a charge rifle module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChargeRifleCombatModule_InstallHuman.description>Installer un module fusil à impulsion dans l'emplacement de combat de la partie du corps.</BM_SpacerChargeRifleCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing charge rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChargeRifleCombatModule_InstallHuman.jobString>Installe un module fusil à impulsion.</BM_SpacerChargeRifleCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove charge rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerChargeRifleCombatModule_RemoveFromReplacement.label>retirer un module fusil à impulsion</BM_SpacerChargeRifleCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove charge rifle module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChargeRifleCombatModule_RemoveFromReplacement.description>Retirer un module fusil à impulsion.</BM_SpacerChargeRifleCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing charge rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChargeRifleCombatModule_RemoveFromReplacement.jobString>Retire un module fusil à impulsion.</BM_SpacerChargeRifleCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install charge lance module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerChargeLanceCombatModule_InstallHuman.label>installer un module lance-charges</BM_SpacerChargeLanceCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a charge lance module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChargeLanceCombatModule_InstallHuman.description>Installer un module lance-charges dans l'emplacement de combat de la partie du corps.</BM_SpacerChargeLanceCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing charge lance module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChargeLanceCombatModule_InstallHuman.jobString>Installe un module lance-charges.</BM_SpacerChargeLanceCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove charge lance module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerChargeLanceCombatModule_RemoveFromReplacement.label>retirer un module lance-charges</BM_SpacerChargeLanceCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove charge lance module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChargeLanceCombatModule_RemoveFromReplacement.description>Retirer un module lance-charges.</BM_SpacerChargeLanceCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing charge lance module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChargeLanceCombatModule_RemoveFromReplacement.jobString>Retire un module lance-charges.</BM_SpacerChargeLanceCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install charge rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerChargeRifleCombatModule_InstallAnimal.label>installer un module fusil à impulsion</BM_SpacerChargeRifleCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a charge rifle module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChargeRifleCombatModule_InstallAnimal.description>Installer un module fusil à impulsion dans l'emplacement de combat de la partie du corps.</BM_SpacerChargeRifleCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing charge rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChargeRifleCombatModule_InstallAnimal.jobString>Installe un module fusil à impulsion.</BM_SpacerChargeRifleCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install charge lance module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerChargeLanceCombatModule_InstallAnimal.label>installer un module lance-charges</BM_SpacerChargeLanceCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a charge lance module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChargeLanceCombatModule_InstallAnimal.description>Installer un module lance-charges dans l'emplacement de combat de la partie du corps.</BM_SpacerChargeLanceCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing charge lance module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChargeLanceCombatModule_InstallAnimal.jobString>Installe un module lance-charges.</BM_SpacerChargeLanceCombatModule_InstallAnimal.jobString>
+
+</LanguageData>

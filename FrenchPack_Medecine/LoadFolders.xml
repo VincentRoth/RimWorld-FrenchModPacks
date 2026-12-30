@@ -3,18 +3,30 @@
   <v1.7>
     <!-- frozensnowfox.advancedbionicsexpansion -->
     <li IfModActive="frozensnowfox.advancedbionicsexpansion">1.7/T/5bd14d</li>
+    <!-- frozensnowfox.vanillabionicsexpansion -->
+    <li IfModActive="frozensnowfox.vanillabionicsexpansion">1.7/T/e90498</li>
     <!-- rh2.bcds.first.aid -->
     <li IfModActive="rh2.bcds.first.aid">1.7/T/699a17</li>
+    <!-- sambucher.adogsaidanimalprosthetics2 -->
+    <li IfModActive="sambucher.adogsaidanimalprosthetics2">1.7/T/b5c049</li>
     <!-- seti.victor.animabodies -->
     <li IfModActive="seti.victor.animabodies">1.7/T/85d091</li>
     <!-- nikolaijakobslock.animagenitals -->
     <li IfModActive="nikolaijakobslock.animagenitals">1.7/T/9dd6f6</li>
+    <!-- teok25.archotechexpanded -->
+    <li IfModActive="teok25.archotechexpanded">1.7/T/3db5c5</li>
     <!-- bart.bioformmatrix -->
     <li IfModActive="bart.bioformmatrix">1.7/T/2a5c71</li>
+    <!-- mrkociak.yabembionicmodularity -->
+    <li IfModActive="mrkociak.yabembionicmodularity">1.7/T/0f4193</li>
+    <!-- mrkociak.yabembionicmodularityanimals -->
+    <li IfModActive="mrkociak.yabembionicmodularityanimals">1.7/T/a45526</li>
     <!-- syrus.bpansvariations -->
     <li IfModActive="syrus.bpansvariations">1.7/T/d35a8a</li>
     <!-- mlie.biosculptingplus -->
     <li IfModActive="mlie.biosculptingplus">1.7/T/4abc36</li>
+    <!-- thcon.cellcycleacceleration -->
+    <li IfModActive="thcon.cellcycleacceleration">1.7/T/e3cacb</li>
     <!-- kopp.chooseyourmedicine -->
     <li IfModActive="kopp.chooseyourmedicine">1.7/T/3b2a7e</li>
     <!-- echotidefish.cryptobionicsforked -->
@@ -37,6 +49,8 @@
     <li IfModActive="smuffle.harvestorganspostmortem">1.7/T/0cfd3f</li>
     <!-- syrus.hmschoice -->
     <li IfModActive="syrus.hmschoice">1.7/T/f83086</li>
+    <!-- sk.injectorimplant -->
+    <li IfModActive="sk.injectorimplant">1.7/T/db52b0</li>
     <!-- haecriver.injuredcarry -->
     <li IfModActive="haecriver.injuredcarry">1.7/T/c0b727</li>
     <!-- lts.i -->
@@ -67,6 +81,8 @@
     <li IfModActive="cn.moreusefulinjection">1.7/T/f36a7d</li>
     <!-- valzietine.doctortriage -->
     <li IfModActive="valzietine.doctortriage">1.7/T/4034f0</li>
+    <!-- sov.detvisorroyalty -->
+    <li IfModActive="sov.detvisorroyalty">1.7/T/2eab7c</li>
     <!-- sambucher.selectivebioregeneration -->
     <li IfModActive="sambucher.selectivebioregeneration">1.7/T/a4aadd</li>
     <!-- alt4s.selfsurgery -->
@@ -87,6 +103,12 @@
     <li IfModActive="mse2.core,vat.epoeforked">1.7/T/14631c</li>
     <!-- onofre150.me.vaccines sans cruesoe.progressionlessdrugs + ferny.progressiondrugs -->
     <li IfModActive="onofre150.me.vaccines" IfModNotActive="cruesoe.progressionlessdrugs,ferny.progressiondrugs">1.7/T/146f76</li>
+    <!-- mse2.core sans sambucher.adogsaidanimalprosthetics2 -->
+    <li IfModActive="mse2.core" IfModNotActive="sambucher.adogsaidanimalprosthetics2">1.7/T/1b23ad</li>
+    <!-- mrkociak.yabembionicmodularity avec cruesoe.progressionlessbionics -->
+    <li IfModActive="mrkociak.yabembionicmodularity" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/263740</li>
+    <!-- mrkociak.yabembionicmodularity avec detvisor.glitterweaponry -->
+    <li IfModActive="detvisor.glitterweaponry" IfModActiveAll="mrkociak.yabembionicmodularity">1.7/T/27fc34</li>
     <!-- vat.epoeforkedroyalty sans mse2.core -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="mse2.core">1.7/T/29d1f7</li>
     <!-- vat.epoeforked avec cruesoe.progressionlessbionics -->
@@ -97,6 +119,8 @@
     <li IfModActive="lts.i" IfModNotActive="danzinagri.mmmm.rebalances.equipment">1.7/T/335429</li>
     <!-- vat.epoeforked sans mse2.core + frozensnowfox.advancedbionicsexpansion -->
     <li IfModActive="vat.epoeforked" IfModNotActive="mse2.core,frozensnowfox.advancedbionicsexpansion">1.7/T/377af2</li>
+    <!-- mrkociak.yabembionicmodularity avec oskarpotocki.vfe.empire sans detvisor.glitterweaponry -->
+    <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="mrkociak.yabembionicmodularity" IfModNotActive="detvisor.glitterweaponry">1.7/T/37938f</li>
     <!-- lts.i avec ferny.progressionbionics -->
     <li IfModActive="lts.i" IfModActiveAll="ferny.progressionbionics">1.7/T/483492</li>
     <!-- vat.epoeforked avec frozensnowfox.advancedbionicsexpansion sans mse2.core -->
@@ -105,18 +129,26 @@
     <li IfModActive="onofre150.me.vaccines" IfModNotActive="ushanka.biologicalwarfare">1.7/T/5f910f</li>
     <!-- vat.epoeforkedroyalty sans cruesoe.progressionlessbionics + ferny.progressionbionics sans mse2.core -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,mse2.core">1.7/T/62355e</li>
+    <!-- frozensnowfox.vanillabionicsexpansion avec imranfish.xmlextensions -->
+    <li IfModActive="imranfish.xmlextensions" IfModActiveAll="frozensnowfox.vanillabionicsexpansion">1.7/T/628c86</li>
     <!-- lts.i sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="lts.i" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/62c7e6</li>
     <!-- onofre150.me.vaccines sans thcon.cellcycleacceleration -->
     <li IfModActive="onofre150.me.vaccines" IfModNotActive="thcon.cellcycleacceleration">1.7/T/63eb1f</li>
     <!-- commun echocrosscat.repairhubsforked + lts.i -->
     <li IfModActive="echocrosscat.repairhubsforked,lts.i" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/677f32</li>
+    <!-- mrkociak.yabembionicmodularity avec ferny.progressionbionics -->
+    <li IfModActive="mrkociak.yabembionicmodularity" IfModActiveAll="ferny.progressionbionics">1.7/T/692801</li>
+    <!-- mrkociak.yabembionicmodularity sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="mrkociak.yabembionicmodularity" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/6d3ecb</li>
     <!-- vat.epoeforkedroyalty sans ferny.progressionbionics sans mse2.core -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="ferny.progressionbionics,mse2.core">1.7/T/6d7411</li>
     <!-- vat.epoeforked avec frozensnowfox.advancedbionicsexpansion -->
     <li IfModActive="vat.epoeforked" IfModActiveAll="frozensnowfox.advancedbionicsexpansion">1.7/T/789e70</li>
     <!-- vat.epoeforked avec ferny.progressionbionics -->
     <li IfModActive="vat.epoeforked" IfModActiveAll="ferny.progressionbionics">1.7/T/799c13</li>
+    <!-- commun mse2.core + teok25.archotechexpanded -->
+    <li IfModActive="mse2.core,teok25.archotechexpanded">1.7/T/834b1f</li>
     <!-- vat.epoeforkedroyalty avec ferny.progressionbionics -->
     <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="ferny.progressionbionics">1.7/T/883acc</li>
     <!-- onofre150.me.vaccines avec cruesoe.progressionlessdrugs -->
@@ -133,17 +165,33 @@
     <li IfModActive="lts.i" IfModActiveAll="danzinagri.mmmm.rebalances.equipment">1.7/T/aaf75b</li>
     <!-- mse2.core sans vat.epoeforked -->
     <li IfModActive="mse2.core" IfModNotActive="vat.epoeforked">1.7/T/b0ee82</li>
+    <!-- sambucher.adogsaidanimalprosthetics2 sans vat.epoeforked -->
+    <li IfModActive="sambucher.adogsaidanimalprosthetics2" IfModNotActive="vat.epoeforked">1.7/T/b5cd04</li>
     <!-- onofre150.me.vaccines avec thcon.cellcycleacceleration -->
     <li IfModActive="thcon.cellcycleacceleration" IfModActiveAll="onofre150.me.vaccines">1.7/T/ccbc6e</li>
+    <!-- mrkociak.yabembionicmodularity avec vanillaexpanded.vwel sans detvisor.glitterweaponry + oskarpotocki.vfe.empire + smxrez.cryptorestored + vanillaquestsexpanded.cryptoforge -->
+    <li IfModActive="vanillaexpanded.vwel" IfModActiveAll="mrkociak.yabembionicmodularity" IfModNotActive="detvisor.glitterweaponry,oskarpotocki.vfe.empire,smxrez.cryptorestored,vanillaquestsexpanded.cryptoforge">1.7/T/cda3b1</li>
     <!-- vat.epoeforked sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="vat.epoeforked" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/db7706</li>
+    <!-- commun frozensnowfox.advancedbionicsexpansion + frozensnowfox.vanillabionicsexpansion -->
+    <li IfModActive="frozensnowfox.advancedbionicsexpansion,frozensnowfox.vanillabionicsexpansion">1.7/T/dc8ce9</li>
+    <!-- mrkociak.yabembionicmodularity avec smxrez.cryptorestored + vanillaquestsexpanded.cryptoforge sans detvisor.glitterweaponry + oskarpotocki.vfe.empire -->
+    <li IfModActive="smxrez.cryptorestored,vanillaquestsexpanded.cryptoforge" IfModActiveAll="mrkociak.yabembionicmodularity" IfModNotActive="detvisor.glitterweaponry,oskarpotocki.vfe.empire">1.7/T/de0dd9</li>
     <!-- onofre150.me.vaccines avec ushanka.biologicalwarfare -->
     <li IfModActive="ushanka.biologicalwarfare" IfModActiveAll="onofre150.me.vaccines">1.7/T/e75b85</li>
     <!-- vat.epoeforkedroyalty avec cruesoe.progressionlessbionics -->
     <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/e76c2f</li>
+    <!-- commun mse2.core + sambucher.adogsaidanimalprosthetics2 -->
+    <li IfModActive="mse2.core,sambucher.adogsaidanimalprosthetics2">1.7/T/ea1527</li>
+    <!-- sambucher.adogsaidanimalprosthetics2 avec vat.epoeforked -->
+    <li IfModActive="vat.epoeforked" IfModActiveAll="sambucher.adogsaidanimalprosthetics2">1.7/T/ed08c0</li>
     <!-- lts.i sans cruesoe.progressionlessbionics -->
     <li IfModActive="lts.i" IfModNotActive="cruesoe.progressionlessbionics">1.7/T/ed95e0</li>
     <!-- vat.epoeforkedroyalty sans ferny.progressionbionics -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="ferny.progressionbionics">1.7/T/f95af4</li>
+    <!-- mrkociak.yabembionicmodularity sans detvisor.glitterweaponry + oskarpotocki.vfe.empire + smxrez.cryptorestored + vanillaexpanded.vwel + vanillaquestsexpanded.cryptoforge -->
+    <li IfModActive="mrkociak.yabembionicmodularity" IfModNotActive="detvisor.glitterweaponry,oskarpotocki.vfe.empire,smxrez.cryptorestored,vanillaexpanded.vwel,vanillaquestsexpanded.cryptoforge">1.7/T/fa1736</li>
+    <!-- mrkociak.yabembionicmodularity sans mrkociak.yabembionicmodularityanimals -->
+    <li IfModActive="mrkociak.yabembionicmodularity" IfModNotActive="mrkociak.yabembionicmodularityanimals">1.7/T/fde27d</li>
   </v1.7>
 </loadFolders>

@@ -1558,6 +1558,10 @@
                          "name":  "VPE - PhaseShift"
                      },
                      {
+                         "packageId":  "vpe.psylinklevelmatters.sentinel",
+                         "name":  "VPE - Psylink Level Matters"
+                     },
+                     {
                          "packageId":  "vpe.pyromancer.sentinel",
                          "name":  "VPE - Pyromancer"
                      },
@@ -1634,6 +1638,10 @@
                          "name":  "Aquatic Repopulation"
                      },
                      {
+                         "packageId":  "icc.aov.osec",
+                         "name":  "Arsenal - Orbital Security"
+                     },
+                     {
                          "packageId":  "broms.asteroidmineralscanner",
                          "name":  "Asteroid Mineral Scanner"
                      },
@@ -1662,8 +1670,16 @@
                          "name":  "Emergency Force Field"
                      },
                      {
+                         "packageId":  "rabiosus.extinguisherdrone",
+                         "name":  "Extinguisher Drone"
+                     },
+                     {
                          "packageId":  "pvbo.extractedpsilocap",
                          "name":  "Extracted Psilocap"
+                     },
+                     {
+                         "packageId":  "icc.fov.orbiter",
+                         "name":  "Faction - Orbiters"
                      },
                      {
                          "packageId":  "quartz.floorstoragetanks",
@@ -1862,6 +1878,10 @@
                          "name":  "Better Distress Call"
                      },
                      {
+                         "packageId":  "zal.chimeracreation",
+                         "name":  "Chimera Creation (Continued)"
+                     },
+                     {
                          "packageId":  "ilarion.containmentprotocol",
                          "name":  "Containment Protocol"
                      },
@@ -1976,6 +1996,10 @@
                      {
                          "packageId":  "biotechpatch.1trickpwnyta",
                          "name":  "1trickPwnyta\u0027s Biotech Patch"
+                     },
+                     {
+                         "packageId":  "sobb.advancedmechanoids",
+                         "name":  "Advanced Mechanoids"
                      },
                      {
                          "packageId":  "mortis.apexmechanoids",
@@ -2146,6 +2170,10 @@
                          "name":  "Less Deadly Dependency"
                      },
                      {
+                         "packageId":  "gogatio.lostfactorymechanoids",
+                         "name":  "Lost Factory Mechanoids"
+                     },
+                     {
                          "packageId":  "azzyh.mechchargerbooster",
                          "name":  "Mech Charger Booster"
                      },
@@ -2166,6 +2194,14 @@
                          "name":  "Mechanoid Caravans: Rewritten"
                      },
                      {
+                         "packageId":  "el.invmech",
+                         "name":  "Mechanoid Invaders"
+                     },
+                     {
+                         "packageId":  "am.mechanoidrepurposing",
+                         "name":  "Mechanoid Repurposing"
+                     },
+                     {
                          "packageId":  "gogatio.mechanoidupgrades",
                          "name":  "Mechanoid Upgrades"
                      },
@@ -2180,6 +2216,10 @@
                      {
                          "packageId":  "gondragon.mechanoidwaiter",
                          "name":  "Mechanoid Waiter"
+                     },
+                     {
+                         "packageId":  "spino.mechanoidsextraordinaire",
+                         "name":  "Mechanoids Extraordinaire (Continued)"
                      },
                      {
                          "packageId":  "hyaukyuu.mechlinkreinforcement",
@@ -2198,6 +2238,14 @@
                          "name":  "More Immersive Children"
                      },
                      {
+                         "packageId":  "cupofcoffee.mlm",
+                         "name":  "More Light Mechs"
+                     },
+                     {
+                         "packageId":  "zal.moremechanoids",
+                         "name":  "More Mechanoids (Continued)"
+                     },
+                     {
                          "packageId":  "bardez.biotech.necrogeneextractor",
                          "name":  "Necro Gene Extractor Tiers"
                      },
@@ -2212,6 +2260,10 @@
                      {
                          "packageId":  "zal.orphanageanddaycare",
                          "name":  "Orphanage and Daycare (Continued)"
+                     },
+                     {
+                         "packageId":  "pphhyy.expandedmechsscyther",
+                         "name":  "phynilla Expanded Mechs Scyther (continued)"
                      },
                      {
                          "packageId":  "carriedactyl.pregnancyattitude",
@@ -2252,6 +2304,10 @@
                      {
                          "packageId":  "sinner.xenotype.bun",
                          "name":  "Spite the Sky: Fer\u0027Liebor Xenotype"
+                     },
+                     {
+                         "packageId":  "sov.det.surrogatemech",
+                         "name":  "Surrogate Mechanoid"
                      },
                      {
                          "packageId":  "addie.brimstoneangels",
@@ -2422,8 +2478,16 @@
                          "name":  "[FSF] Advanced Bionics Expansion"
                      },
                      {
+                         "packageId":  "frozensnowfox.vanillabionicsexpansion",
+                         "name":  "[FSF] Vanilla Bionics Expansion"
+                     },
+                     {
                          "packageId":  "rh2.bcds.first.aid",
                          "name":  "[RH2] BCD: First Aid"
+                     },
+                     {
+                         "packageId":  "sambucher.adogsaidanimalprosthetics2",
+                         "name":  "A Dog Said... Animal Prosthetics 2"
                      },
                      {
                          "packageId":  "seti.victor.animabodies",
@@ -2434,8 +2498,20 @@
                          "name":  "Anima Reproductives"
                      },
                      {
+                         "packageId":  "teok25.archotechexpanded",
+                         "name":  "Archotech Expanded"
+                     },
+                     {
                          "packageId":  "bart.bioformmatrix",
                          "name":  "Bioform Matrix"
+                     },
+                     {
+                         "packageId":  "mrkociak.yabembionicmodularity",
+                         "name":  "Bionic modularity"
+                     },
+                     {
+                         "packageId":  "mrkociak.yabembionicmodularityanimals",
+                         "name":  "Bionic modularity - animals"
                      },
                      {
                          "packageId":  "syrus.bpansvariations",
@@ -2444,6 +2520,10 @@
                      {
                          "packageId":  "mlie.biosculptingplus",
                          "name":  "BioSculptingPlus (Continued)"
+                     },
+                     {
+                         "packageId":  "thcon.cellcycleacceleration",
+                         "name":  "Cellcycle Acceleration"
                      },
                      {
                          "packageId":  "kopp.chooseyourmedicine",
@@ -2488,6 +2568,10 @@
                      {
                          "packageId":  "syrus.hmschoice",
                          "name":  "Healer Mech Serum Choice"
+                     },
+                     {
+                         "packageId":  "sk.injectorimplant",
+                         "name":  "Injector Implant"
                      },
                      {
                          "packageId":  "haecriver.injuredcarry",
@@ -2552,6 +2636,10 @@
                      {
                          "packageId":  "valzietine.doctortriage",
                          "name":  "No One Left Bleeding"
+                     },
+                     {
+                         "packageId":  "sov.detvisorroyalty",
+                         "name":  "Royalty eye bionic"
                      },
                      {
                          "packageId":  "sambucher.selectivebioregeneration",

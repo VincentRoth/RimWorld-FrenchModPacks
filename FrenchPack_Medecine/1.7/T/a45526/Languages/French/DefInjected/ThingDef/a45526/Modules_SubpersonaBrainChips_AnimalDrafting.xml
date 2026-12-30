@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: faunacontroller subpersona -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerFaunacontrollerSubpersonaChip.label>sous-persona de contrôle animal</BM_SpacerFaunacontrollerSubpersonaChip.label>
+
+  <!-- EN: An advanced brain implant designed to make an animal easier to manage and more useful in combat scenarios. The subpersona is capable of handling all the decision-making during fights, allowing the animal to be drafted and directly controlled even without the presence of its master.\n\nA brain implant of such complexity requires time to synchronize with and adapt to its user in order to avoid excessive strain on the central nervous system. While synchronization is unnecessary for accessing its combat assistance functions, its animal host will become more tame and susceptible to training as the syncing progresses. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerFaunacontrollerSubpersonaChip.description>Un implant cérébral avancé conçu pour rendre un animal plus facile à gérer et plus utile au combat. La sous-persona est capable de prendre toutes les décisions pendant les combats, ce qui permet de mobiliser l'animal et de le diriger directement, même en l'absence de son maître.\n\nUn implant cérébral d'une telle complexité a besoin de temps pour se synchroniser avec son porteur et s'y adapter, afin d'éviter une contrainte excessive sur le système nerveux central. La synchronisation n'est pas nécessaire pour accéder à ses fonctions d'assistance au combat, mais l'animal porteur devient plus docile et plus réceptif au dressage à mesure qu'elle progresse.</BM_SpacerFaunacontrollerSubpersonaChip.description>
+
+</LanguageData>

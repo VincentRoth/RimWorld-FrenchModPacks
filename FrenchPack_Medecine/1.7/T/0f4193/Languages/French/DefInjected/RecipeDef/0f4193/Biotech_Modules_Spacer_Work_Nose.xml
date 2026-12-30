@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install mechsensor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerMechsensorWorkModule_InstallHuman.label>installer un module mécacapteur</BM_SpacerMechsensorWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a mechsensor module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechsensorWorkModule_InstallHuman.description>Installer un module mécacapteur dans l'emplacement de travail de la partie du corps.</BM_SpacerMechsensorWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing mechsensor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechsensorWorkModule_InstallHuman.jobString>Installe un module mécacapteur.</BM_SpacerMechsensorWorkModule_InstallHuman.jobString>
+
+  <!-- EN: install mechsensor module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerMechsensorWorkModule_InstallHuman_Implant.label>installer un module mécacapteur</BM_SpacerMechsensorWorkModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a mechsensor module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechsensorWorkModule_InstallHuman_Implant.description>Installer un module mécacapteur dans l'emplacement de travail de la partie du corps.</BM_SpacerMechsensorWorkModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing mechsensor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechsensorWorkModule_InstallHuman_Implant.jobString>Installe un module mécacapteur.</BM_SpacerMechsensorWorkModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove mechsensor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMechsensorWorkModule_RemoveFromReplacement.label>retirer un module mécacapteur</BM_SpacerMechsensorWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove mechsensor module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechsensorWorkModule_RemoveFromReplacement.description>Retirer un module mécacapteur.</BM_SpacerMechsensorWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing mechsensor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechsensorWorkModule_RemoveFromReplacement.jobString>Retire un module mécacapteur.</BM_SpacerMechsensorWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove mechsensor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerMechsensorWorkModule_RemoveFromNatural.label>retirer un module mécacapteur</BM_SpacerMechsensorWorkModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove mechsensor module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMechsensorWorkModule_RemoveFromNatural.description>Retirer un module mécacapteur.</BM_SpacerMechsensorWorkModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing mechsensor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMechsensorWorkModule_RemoveFromNatural.jobString>Retire un module mécacapteur.</BM_SpacerMechsensorWorkModule_RemoveFromNatural.jobString>
+
+</LanguageData>

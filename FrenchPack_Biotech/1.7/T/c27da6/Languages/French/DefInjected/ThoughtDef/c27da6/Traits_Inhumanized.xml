@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: disgusting meatbag -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_DisgustingMeatbag.stages.disgusting_meatbag.label>répugnant sac à viande</MR_DisgustingMeatbag.stages.disgusting_meatbag.label>
+
+  <!-- EN: disgusting meatbag -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_DisgustingMeatbag.stages.disgusting_meatbag.labelSocial>répugnant sac à viande</MR_DisgustingMeatbag.stages.disgusting_meatbag.labelSocial>
+
+  <!-- EN: {0} rambling -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_HeardInhumanRambling.stages.rambling.label>{0} en plein délire</MR_HeardInhumanRambling.stages.rambling.label>
+
+  <!-- EN: {OTHERPAWN_nameDef} keeps talking about machines. Something is wrong with {OTHERPAWN_objective}. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <!-- Conserver tels quels : {OTHERPAWN_nameDef} {OTHERPAWN_objective} -->
+  <MR_HeardInhumanRambling.stages.rambling.description>{OTHERPAWN_nameDef} n'arrête pas de parler de machines. Quelque chose ne va pas chez {OTHERPAWN_gender ? lui : elle}.</MR_HeardInhumanRambling.stages.rambling.description>
+
+</LanguageData>

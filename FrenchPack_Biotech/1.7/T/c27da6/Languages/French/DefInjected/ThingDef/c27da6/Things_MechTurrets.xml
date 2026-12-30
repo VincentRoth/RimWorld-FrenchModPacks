@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_Turret_MechMini.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</MR_Turret_MechMini.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_Turret_MechMini.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</MR_Turret_MechMini.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_Turret_MechMini.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</MR_Turret_MechMini.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mechanoid mini-slugger turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Turret_MechMini.label>tourelle mécanoïde à mini-projectiles</MR_Turret_MechMini.label>
+
+  <!-- EN: A mechanoid mini-turret rebuilt around a diabolus's signal chip. It fires a weak but long-ranged slug-thrower and needs no power, but its barrel is rearmed with steel. May explode when damaged.\n\nThe chip is lost if the turret is destroyed; deconstructing it gives the chip back. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Turret_MechMini.description>Une mini-tourelle mécanoïde reconstruite autour de la puce de signal d'un diabolus. Elle tire de petits projectiles, peu puissants mais de longue portée, et n'a pas besoin d'électricité, mais son canon se remplace avec de l'acier. Peut exploser si elle est endommagée.\n\nLa puce est perdue si la tourelle est détruite ; la déconstruire permet de la récupérer.</MR_Turret_MechMini.description>
+
+  <!-- EN: Bursts until recharge -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_Turret_MechChargeBlaster.comps.CompRefuelable.fuelLabel>Rafales avant recharge</MR_Turret_MechChargeBlaster.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Charge cells -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_Turret_MechChargeBlaster.comps.CompRefuelable.fuelGizmoLabel>Cellules de charge</MR_Turret_MechChargeBlaster.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs components -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_Turret_MechChargeBlaster.comps.CompRefuelable.outOfFuelMessage>Composants nécessaires</MR_Turret_MechChargeBlaster.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mechanoid charge turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Turret_MechChargeBlaster.label>tourelle mécanoïde à impulsion</MR_Turret_MechChargeBlaster.label>
+
+  <!-- EN: A mechanoid turret rebuilt around a war queen's powerfocus chip. It fires bursts from a charge blaster and needs no power, but is rearmed with components. It cannot sense targets at very short ranges. May explode when damaged.\n\nThe chip is lost if the turret is destroyed; deconstructing it gives the chip back. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Turret_MechChargeBlaster.description>Une tourelle mécanoïde reconstruite autour de la puce de focalisation d'une reine de guerre. Elle tire des rafales de blaster à impulsion et n'a pas besoin d'électricité, mais se recharge avec des composants. Elle ne détecte pas les cibles à très courte portée. Peut exploser si elle est endommagée.\n\nLa puce est perdue si la tourelle est détruite ; la déconstruire permet de la récupérer.</MR_Turret_MechChargeBlaster.description>
+
+  <!-- EN: Shots until refill -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_Turret_MechInferno.comps.CompRefuelable.fuelLabel>Tirs avant remplissage</MR_Turret_MechInferno.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel tank -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_Turret_MechInferno.comps.CompRefuelable.fuelGizmoLabel>Réservoir de chemfuel</MR_Turret_MechInferno.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs chemfuel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_Turret_MechInferno.comps.CompRefuelable.outOfFuelMessage>Chemfuel nécessaire</MR_Turret_MechInferno.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mechanoid inferno turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Turret_MechInferno.label>tourelle mécanoïde incendiaire</MR_Turret_MechInferno.label>
+
+  <!-- EN: A mechanoid turret rebuilt around a war queen's powerfocus chip. It fires an inferno cannon and needs no power, but its tank is refilled with chemfuel. It cannot sense targets at very short ranges. May explode when damaged.\n\nThe chip is lost if the turret is destroyed; deconstructing it gives the chip back. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Turret_MechInferno.description>Une tourelle mécanoïde reconstruite autour de la puce de focalisation d'une reine de guerre. Elle tire avec un canon incendiaire et n'a pas besoin d'électricité, mais son réservoir se remplit de chemfuel. Elle ne détecte pas les cibles à très courte portée. Peut exploser si elle est endommagée.\n\nLa puce est perdue si la tourelle est détruite ; la déconstruire permet de la récupérer.</MR_Turret_MechInferno.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_Turret_MechMortar.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</MR_Turret_MechMortar.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_Turret_MechMortar.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</MR_Turret_MechMortar.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_Turret_MechMortar.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon renforcé</MR_Turret_MechMortar.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mechanoid mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_Turret_MechMortar.label>mortier mécanoïde</MR_Turret_MechMortar.label>
+
+  <!-- EN: A self-firing mechanoid mortar rebuilt around an apocriton's nanostructuring chip. It needs no power and no one to man it: haulers load it with up to 10 shells of the allowed type, and it fires on its own at enemies in range, or where it is aimed. It can hit targets at any distance, over walls, but is quite inaccurate, and it cannot fire from under a roof. Its barrel wears out and is replaced with a reinforced barrel.\n\nThe chip is lost if the mortar is destroyed; deconstructing it gives the chip back. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Turret_MechMortar.description>Un mortier mécanoïde à tir automatique reconstruit autour de la nanopuce structurante d'un apocrite. Il n'a besoin ni d'électricité ni de servant : les transporteurs y chargent jusqu'à 10 obus du type autorisé, et il tire de lui-même sur les ennemis à portée, ou là où on le pointe. Il peut toucher des cibles à toute distance, par-dessus les murs, mais il est assez imprécis et ne peut pas tirer sous un toit. Son canon s'use et se remplace par un canon renforcé.\n\nLa puce est perdue si le mortier est détruit ; le déconstruire permet de la récupérer.</MR_Turret_MechMortar.description>
+
+  <!-- EN: mechanoid mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_Artillery_MechMortar.label>mortier mécanoïde</MR_Artillery_MechMortar.label>
+
+  <!-- EN: mechanoid mortar -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_Artillery_MechMortar.verbs.Verb_Shoot.label>mortier mécanoïde</MR_Artillery_MechMortar.verbs.Verb_Shoot.label>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Doing something. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MR_CastAbilityOnThingMeleeWithBar.reportString>fait quelque chose.</MR_CastAbilityOnThingMeleeWithBar.reportString>
+
+  <!-- EN: refilling the steel bar with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MR_RefillSteelBar.reportString>remplit la barre d'acier avec TargetA.</MR_RefillSteelBar.reportString>
+
+  <!-- EN: refilling TargetA's steel bar. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MR_RefillSteelBarPatient.reportString>remplit la barre d'acier de TargetA.</MR_RefillSteelBarPatient.reportString>
+
+</LanguageData>

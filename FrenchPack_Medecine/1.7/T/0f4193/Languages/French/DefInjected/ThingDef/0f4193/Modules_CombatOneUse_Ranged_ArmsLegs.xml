@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerOrbitalBombardmentAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerOrbitalBombardmentAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: orbital bombardment module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.label>module de barrage orbital</BM_SpacerOrbitalBombardmentAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model includes a compact storage and deployment apparatus for orbital bombardment targeters. The core functions of the targeter remain the same and it has to be replaced after each use as a result. Due to its small size and low weight, the wielder can carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce modèle comprend un dispositif compact qui permet de stocker et de déployer des systèmes de barrage orbital. Le fonctionnement de base du système de ciblage reste le même : il doit donc être remplacé après chaque utilisation. Grâce à sa petite taille et à son faible poids, le porteur peut le garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerOrbitalBombardmentAbilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerOrbitalPowerBeamAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerOrbitalPowerBeamAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: orbital power beam module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.label>module de focalisateur d'énergie orbital</BM_SpacerOrbitalPowerBeamAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model includes a compact storage and deployment apparatus for orbital power beam targeters. The core functions of the targeter remain the same and it has to be replaced after each use as a result. Due to its small size and low weight, the wielder can carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce modèle comprend un dispositif compact qui permet de stocker et de déployer des focalisateurs d'énergie orbitaux. Le fonctionnement de base du système de ciblage reste le même : il doit donc être remplacé après chaque utilisation. Grâce à sa petite taille et à son faible poids, le porteur peut le garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerOrbitalPowerBeamAbilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerTornadoGeneratorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerTornadoGeneratorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerTornadoGeneratorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerTornadoGeneratorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: tornado generator module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerTornadoGeneratorAbilityModule.label>module générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model includes a compact storage and deployment apparatus for tornado generators. The core functions of the targeter remain the same and it has to be replaced after each use as a result. Due to its small size and low weight, the wielder can carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerTornadoGeneratorAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce modèle comprend un dispositif compact qui permet de stocker et de déployer des générateurs de tornade. Le fonctionnement de base du système de ciblage reste le même : il doit donc être remplacé après chaque utilisation. Grâce à sa petite taille et à son faible poids, le porteur peut le garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerTornadoGeneratorAbilityModule.description>
+
+</LanguageData>

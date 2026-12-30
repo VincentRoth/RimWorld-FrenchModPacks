@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cannon missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MR_Bullet_ExostriderShell.label>missile de canon</MR_Bullet_ExostriderShell.label>
+
+  <!-- EN: cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <MR_Gun_ExostriderCannon.label>canon</MR_Gun_ExostriderCannon.label>
+
+  <!-- EN: A mechanoid cannon firing explosive missiles. It takes time to aim, is not precise and cannot hit anything close to it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Gun_ExostriderCannon.description>Un canon mécanoïde qui tire des missiles explosifs. Il est lent à viser, manque de précision et ne peut rien toucher à courte distance.</MR_Gun_ExostriderCannon.description>
+
+  <!-- EN: cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Gun_ExostriderCannon.verbs.Verb_Shoot.label>canon</MR_Gun_ExostriderCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: flying -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ExostriderFlyer.label>en vol</MR_ExostriderFlyer.label>
+
+  <!-- EN: wrecked exostrider leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_ExostriderLegWreck.label>épave de jambe d'exoplanétaire</MR_ExostriderLegWreck.label>
+
+  <!-- EN: A leg shot off an exostrider. It can be reclaimed and repaired. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderLegWreck.description>Une jambe arrachée à un exoplanétaire par les tirs. Elle peut être récupérée et réparée.</MR_ExostriderLegWreck.description>
+
+  <!-- EN: wrecked cannon turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_ExostriderCannonWreck.label>épave de tourelle à canon</MR_ExostriderCannonWreck.label>
+
+  <!-- EN: The cannon turret shot off an exostrider. It can be reclaimed and repaired. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderCannonWreck.description>La tourelle à canon arrachée à un exoplanétaire par les tirs. Elle peut être récupérée et réparée.</MR_ExostriderCannonWreck.description>
+
+  <!-- EN: wrecked exostrider head -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_ExostriderHeadWreck.label>épave de tête d'exoplanétaire</MR_ExostriderHeadWreck.label>
+
+  <!-- EN: The destroyed head of an exostrider. It can be reclaimed and repaired. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderHeadWreck.description>La tête détruite d'un exoplanétaire. Elle peut être récupérée et réparée.</MR_ExostriderHeadWreck.description>
+
+  <!-- EN: wrecked exostrider midsection -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_ExostriderBodyWreck.label>épave de corps d'exoplanétaire</MR_ExostriderBodyWreck.label>
+
+  <!-- EN: The destroyed midsection of an exostrider. It can be reclaimed and repaired. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderBodyWreck.description>Le corps central détruit d'un exoplanétaire. Il peut être récupéré et réparé.</MR_ExostriderBodyWreck.description>
+
+  <!-- EN: shattered exostrider midsection -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <MR_ExostriderBodyHostileWreck.label>corps d'exoplanétaire fracassé</MR_ExostriderBodyHostileWreck.label>
+
+  <!-- EN: The midsection of an enemy exostrider, too damaged to restore. Destroying it frees the mechanoid transponder inside. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderBodyHostileWreck.description>Le corps central d'un exoplanétaire ennemi, trop endommagé pour être restauré. Le détruire libère le transpondeur mécanoïde qu'il contient.</MR_ExostriderBodyHostileWreck.description>
+
+  <!-- EN: exostrider leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MR_ExostriderLegPart.label>jambe d'exoplanétaire</MR_ExostriderLegPart.label>
+
+  <!-- EN: A leg of an exostrider, ready to be fitted. An exostrider needs at least three and takes six. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderLegPart.description>Une jambe d'exoplanétaire, prête à être montée. Il en faut au moins trois à un exoplanétaire, qui peut en recevoir six.</MR_ExostriderLegPart.description>
+
+  <!-- EN: ancient exostrider leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ExostriderLegAncient.label>jambe d'un ancien exoplanétaire</MR_ExostriderLegAncient.label>
+
+  <!-- EN: A leg of an exostrider, ready to be fitted. An exostrider needs at least three and takes six. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderLegAncient.description>Une jambe d'exoplanétaire, prête à être montée. Il en faut au moins trois à un exoplanétaire, qui peut en recevoir six.</MR_ExostriderLegAncient.description>
+
+  <!-- EN: ancient exostrider head -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ExostriderHeadAncient.label>tête d'un ancien exoplanétaire</MR_ExostriderHeadAncient.label>
+
+  <!-- EN: The head of an exostrider, ready to be fitted. An exostrider needs one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderHeadAncient.description>La tête d'un exoplanétaire, prête à être montée. Il en faut une à un exoplanétaire.</MR_ExostriderHeadAncient.description>
+
+  <!-- EN: Missiles left -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ExostriderCannonPart.comps.CompRefuelable.fuelLabel>Missiles restants</MR_ExostriderCannonPart.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Missiles -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_ExostriderCannonPart.comps.CompRefuelable.fuelGizmoLabel>Missiles</MR_ExostriderCannonPart.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: No missiles -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_ExostriderCannonPart.comps.CompRefuelable.outOfFuelMessage>Aucun missile</MR_ExostriderCannonPart.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: cannon turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MR_ExostriderCannonPart.label>tourelle à canon</MR_ExostriderCannonPart.label>
+
+  <!-- EN: A mechanoid turret firing explosive missiles. It is not precise and cannot fire at targets closer than 5 tiles. It needs no power, but holds 10 missiles and is reloaded with components.\n\nIt is built around an apocriton's nanostructuring chip, which is lost if the turret is destroyed; deconstructing it gives the chip back.\n\nStanding in the main weapon's place behind an exostrider midsection, it becomes the exostrider's main weapon when the midsection is woken. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderCannonPart.description>Une tourelle mécanoïde qui tire des missiles explosifs. Elle manque de précision et ne peut pas viser les cibles à moins de 5 cases. Elle n'a pas besoin d'électricité, mais contient 10 missiles et se recharge avec des composants.\n\nElle est construite autour de la nanopuce structurante d'un apocrite, perdue si la tourelle est détruite ; la déconstruire permet de récupérer la puce.\n\nPlacée à l'emplacement de l'arme principale, derrière un corps d'exoplanétaire, elle devient l'arme principale de l'exoplanétaire au réveil du corps.</MR_ExostriderCannonPart.description>
+
+  <!-- EN: exostrider charge blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_ExostriderBlasterPart.label>blaster à impulsion d'exoplanétaire</MR_ExostriderBlasterPart.label>
+
+  <!-- EN: A mechanoid charge blaster taken off an exostrider, ready to be fitted as an exostrider's main weapon. It cannot be built. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderBlasterPart.description>Un blaster à impulsion mécanoïde prélevé sur un exoplanétaire, prêt à être monté comme arme principale d'un exoplanétaire. Il ne peut pas être construit.</MR_ExostriderBlasterPart.description>
+
+  <!-- EN: exostrider inferno cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_ExostriderInfernoPart.label>canon incendiaire d'exoplanétaire</MR_ExostriderInfernoPart.label>
+
+  <!-- EN: A mechanoid inferno cannon taken off an exostrider, ready to be fitted as an exostrider's main weapon. It cannot be built. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderInfernoPart.description>Un canon incendiaire mécanoïde prélevé sur un exoplanétaire, prêt à être monté comme arme principale d'un exoplanétaire. Il ne peut pas être construit.</MR_ExostriderInfernoPart.description>
+
+  <!-- EN: exostrider head -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MR_ExostriderHeadPart.label>tête d'exoplanétaire</MR_ExostriderHeadPart.label>
+
+  <!-- EN: The head of an exostrider, ready to be fitted. An exostrider needs one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderHeadPart.description>La tête d'un exoplanétaire, prête à être montée. Il en faut une à un exoplanétaire.</MR_ExostriderHeadPart.description>
+
+  <!-- EN: exostrider heat dispensers -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_ExostriderHeatPart.label>diffuseurs thermiques d'exoplanétaire</MR_ExostriderHeatPart.label>
+
+  <!-- EN: The heat dispensers of an exostrider, ready to be fitted. Without them an exostrider cannot vent its heat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderHeatPart.description>Les diffuseurs thermiques d'un exoplanétaire, prêts à être montés. Sans eux, un exoplanétaire ne peut pas évacuer sa chaleur.</MR_ExostriderHeatPart.description>
+
+  <!-- EN: exostrider midsection -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_ExostriderBodyPart.label>corps d'exoplanétaire</MR_ExostriderBodyPart.label>
+
+  <!-- EN: The midsection of an exostrider. Place an exostrider head and at least three exostrider legs in their places around it (select the midsection to see them), then wake it: a mechanitor with enough free bandwidth takes control of the exostrider.\n\nMore legs (up to six), a main weapon and exostrider heat dispensers are optional. The main weapon is any of your 2x2 turrets (cannon turret, autocannon, uranium slug turret, rocketswarm launcher) or a mech gun taken off an exostrider. Your 1x1 turrets in the two places beside the head become its mini turrets. A turret keeps its own gun and looks on the exostrider and needs no ammo or power there. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderBodyPart.description>Le corps central d'un exoplanétaire. Placez une tête et au moins trois jambes d'exoplanétaire à leurs emplacements autour de lui (sélectionnez le corps pour les voir), puis réveillez-le : un méchanitor disposant d'assez de bande passante libre prend le contrôle de l'exoplanétaire.\n\nDes jambes supplémentaires (jusqu'à six), une arme principale et des diffuseurs thermiques d'exoplanétaire sont facultatifs. L'arme principale peut être n'importe laquelle de vos tourelles 2x2 (tourelle à canon, tourelle autocanon, tourelle de précision, lance-roquettes multiples) ou une arme de mécanoïde prélevée sur un exoplanétaire. Vos tourelles 1x1 placées aux deux emplacements à côté de la tête deviennent ses mini-tourelles. Une tourelle garde son arme et son apparence sur l'exoplanétaire et n'y a besoin ni de munitions ni d'électricité.</MR_ExostriderBodyPart.description>
+
+  <!-- EN: ancient exostrider midsection -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ExostriderBodyRestored.label>corps d'un ancien exoplanétaire</MR_ExostriderBodyRestored.label>
+
+  <!-- EN: The midsection of an exostrider. Place an exostrider head and at least three exostrider legs in their places around it (select the midsection to see them), then wake it: a mechanitor with enough free bandwidth takes control of the exostrider.\n\nMore legs (up to six), a main weapon and exostrider heat dispensers are optional. The main weapon is any of your 2x2 turrets (cannon turret, autocannon, uranium slug turret, rocketswarm launcher) or a mech gun taken off an exostrider. Your 1x1 turrets in the two places beside the head become its mini turrets. A turret keeps its own gun and looks on the exostrider and needs no ammo or power there. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ExostriderBodyRestored.description>Le corps central d'un exoplanétaire. Placez une tête et au moins trois jambes d'exoplanétaire à leurs emplacements autour de lui (sélectionnez le corps pour les voir), puis réveillez-le : un méchanitor disposant d'assez de bande passante libre prend le contrôle de l'exoplanétaire.\n\nDes jambes supplémentaires (jusqu'à six), une arme principale et des diffuseurs thermiques d'exoplanétaire sont facultatifs. L'arme principale peut être n'importe laquelle de vos tourelles 2x2 (tourelle à canon, tourelle autocanon, tourelle de précision, lance-roquettes multiples) ou une arme de mécanoïde prélevée sur un exoplanétaire. Vos tourelles 1x1 placées aux deux emplacements à côté de la tête deviennent ses mini-tourelles. Une tourelle garde son arme et son apparence sur l'exoplanétaire et n'y a besoin ni de munitions ni d'électricité.</MR_ExostriderBodyRestored.description>
+
+  <!-- EN: proto relay -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <MR_ProtoRelay.label>protorelais</MR_ProtoRelay.label>
+
+  <!-- EN: A prototype mech-band relay. When activated, it puts out a powerful mech signal pulse, which will attract a feral exostrider and its mechanoid escort. If you can defeat it, it falls apart into wrecked parts, which can be restored into an exostrider of your own.\n\nThis device burns out after one use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ProtoRelay.description>Un prototype de relais de bande mécanoïde. Une fois activé, il émet une puissante impulsion de signal mécanoïde qui attire un exoplanétaire sauvage et son escorte. Si vous parvenez à le vaincre, il se disloque en épaves de pièces, qui peuvent être restaurées pour vous donner votre propre exoplanétaire.\n\nCet appareil grille après une seule utilisation.</MR_ProtoRelay.description>
+
+  <!-- EN: Summon exostrider threat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_ProtoRelay.comps.CompUsable.useLabel>Appeler la menace de l'exoplanétaire</MR_ProtoRelay.comps.CompUsable.useLabel>
+
+</LanguageData>

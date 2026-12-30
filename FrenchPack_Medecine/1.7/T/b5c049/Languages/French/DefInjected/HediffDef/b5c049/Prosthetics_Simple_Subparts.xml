@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prosthetic animal hand -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SimpleProstheticHandAnimal.label>prothèse de main animale</SimpleProstheticHandAnimal.label>
+
+  <!-- EN: a prosthetic animal hand -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SimpleProstheticHandAnimal.labelNoun>une prothèse de main animale</SimpleProstheticHandAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal hand. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's hand. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticHandAnimal.description>Une prothèse de main animale installée. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie main animale.</SimpleProstheticHandAnimal.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <SimpleProstheticHandAnimal.comps.HediffComp_VerbGiver.tools.fist.label>poing</SimpleProstheticHandAnimal.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: prosthetic animal finger -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SimpleProstheticFingerAnimal.label>prothèse de doigt animale</SimpleProstheticFingerAnimal.label>
+
+  <!-- EN: a prosthetic animal finger -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <SimpleProstheticFingerAnimal.labelNoun>une prothèse de doigt animale</SimpleProstheticFingerAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal finger. Not terribly efficient and certainly not comfortable, but gets the job done. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticFingerAnimal.description>Une prothèse de doigt animale installée. Pas très efficace et certainement pas confortable, mais elle fait le travail.</SimpleProstheticFingerAnimal.description>
+
+  <!-- EN: prosthetic animal foot -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SimpleProstheticFootAnimal.label>prothèse de pied animale</SimpleProstheticFootAnimal.label>
+
+  <!-- EN: a prosthetic animal foot -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SimpleProstheticFootAnimal.labelNoun>une prothèse de pied animale</SimpleProstheticFootAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal foot. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's foot. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticFootAnimal.description>Une prothèse de pied animale installée. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à un vrai pied animal.</SimpleProstheticFootAnimal.description>
+
+  <!-- EN: prosthetic animal toe -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <SimpleProstheticToeAnimal.label>prothèse d'orteil animale</SimpleProstheticToeAnimal.label>
+
+  <!-- EN: a prosthetic animal toe -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SimpleProstheticToeAnimal.labelNoun>une prothèse d'orteil animale</SimpleProstheticToeAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal toe. Inefficient and uncomfortable, they generate a lot of noise while walking, but they get the job done. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticToeAnimal.description>Une prothèse d'orteil animale installée. Inefficace et inconfortable, elle fait beaucoup de bruit à la marche, mais elle fait le travail.</SimpleProstheticToeAnimal.description>
+
+  <!-- EN: prosthetic animal paw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <SimpleProstheticPawAnimal.label>prothèse de patte animale</SimpleProstheticPawAnimal.label>
+
+  <!-- EN: a prosthetic animal paw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SimpleProstheticPawAnimal.labelNoun>une prothèse de patte animale</SimpleProstheticPawAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal paw. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's paw. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticPawAnimal.description>Une prothèse de patte animale installée. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie patte animale.</SimpleProstheticPawAnimal.description>
+
+  <!-- EN: prosthetic animal hoof -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SimpleProstheticHoofAnimal.label>prothèse de sabot animale</SimpleProstheticHoofAnimal.label>
+
+  <!-- EN: a prosthetic animal hoof -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SimpleProstheticHoofAnimal.labelNoun>une prothèse de sabot animale</SimpleProstheticHoofAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal hoof. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's hoof. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticHoofAnimal.description>Une prothèse de sabot animale installée. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à un vrai sabot animal.</SimpleProstheticHoofAnimal.description>
+
+  <!-- EN: prosthetic animal claw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SimpleProstheticClawAnimal.label>prothèse de griffe animale</SimpleProstheticClawAnimal.label>
+
+  <!-- EN: a prosthetic animal claw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SimpleProstheticClawAnimal.labelNoun>une prothèse de griffe animale</SimpleProstheticClawAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal claw. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's claw. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticClawAnimal.description>Une prothèse de griffe animale installée. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie griffe animale.</SimpleProstheticClawAnimal.description>
+
+</LanguageData>

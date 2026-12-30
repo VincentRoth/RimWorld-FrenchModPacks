@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <IM_Mech_Bombardier.label>bombardier</IM_Mech_Bombardier.label>
+
+  <!-- EN: A clunky, ultra-heavy combat mechanoid designed as an artillery platform. Carrying a charge howitzer turret on its back, the bombardier acts as a siegebreaker, raining fire upon enemy emplacements on approach. Its cumbersome frame and unusually thin armor make it vulnerable in close-quarters combat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Bombardier.description>Un mécanoïde de combat ultra-lourd et pataud, conçu comme plateforme d'artillerie. Portant sur son dos une tourelle obusier à impulsion, le bombardier sert de brise-siège et fait pleuvoir le feu sur les positions ennemies pendant l'approche. Sa carcasse encombrante et son blindage étonnamment mince le rendent vulnérable au corps à corps.</IM_Mech_Bombardier.description>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <IM_Mech_Bombardier.tools.front_left_leg.label>patte avant gauche</IM_Mech_Bombardier.tools.front_left_leg.label>
+
+  <!-- EN: leg -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <IM_Mech_Bombardier.tools.front_left_leg.labelNoLocation>patte</IM_Mech_Bombardier.tools.front_left_leg.labelNoLocation>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <IM_Mech_Bombardier.tools.front_right_leg.label>patte avant droite</IM_Mech_Bombardier.tools.front_right_leg.label>
+
+  <!-- EN: leg -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <IM_Mech_Bombardier.tools.front_right_leg.labelNoLocation>patte</IM_Mech_Bombardier.tools.front_right_leg.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Bombardier.tools.head.label>tête</IM_Mech_Bombardier.tools.head.label>
+
+  <!-- EN: charge howitzer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <IM_Gun_ChargeHowitzer.label>obusier à impulsion</IM_Gun_ChargeHowitzer.label>
+
+  <!-- EN: A relatively short-range rail-assisted artillery gun designed as part of a mechanoid-mounted turret. Due to limited ordnance space, the fired warhead is smaller and less damaging compared to those of a stationary mortar. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Gun_ChargeHowitzer.description>Une pièce d'artillerie à rail de portée relativement courte, conçue pour faire partie d'une tourelle montée sur un mécanoïde. Faute de place pour les munitions, son ogive est plus petite et moins destructrice que celles d'un mortier fixe.</IM_Gun_ChargeHowitzer.description>
+
+  <!-- EN: charge howitzer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <IM_Gun_ChargeHowitzer.verbs.Verb_Shoot.label>obusier à impulsion</IM_Gun_ChargeHowitzer.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <IM_Bullet_ChargeShell.label>obus à impulsion</IM_Bullet_ChargeShell.label>
+
+</LanguageData>

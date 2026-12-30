@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: wooden paw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <WoodenPawAnimal.label>patte en bois</WoodenPawAnimal.label>
+
+  <!-- EN: a wooden animal paw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <WoodenPawAnimal.labelNoun>une patte animale en bois</WoodenPawAnimal.labelNoun>
+
+  <!-- EN: An installed wooden animal paw. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <WoodenPawAnimal.description>Une patte animale en bois installée.</WoodenPawAnimal.description>
+
+  <!-- EN: wooden hoof -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <WoodenHoofAnimal.label>sabot en bois</WoodenHoofAnimal.label>
+
+  <!-- EN: a wooden animal hoof -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <WoodenHoofAnimal.labelNoun>un sabot animal en bois</WoodenHoofAnimal.labelNoun>
+
+  <!-- EN: An installed wooden animal hoof. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <WoodenHoofAnimal.description>Un sabot animal en bois installé.</WoodenHoofAnimal.description>
+
+</LanguageData>

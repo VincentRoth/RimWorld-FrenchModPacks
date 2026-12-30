@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: grab -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <MR_ChimeraGrab.label>saisir</MR_ChimeraGrab.label>
+
+  <!-- EN: Use your tail to grab and hold a pawn under your control. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_ChimeraGrab.description>Utilise la queue pour saisir un personnage et le garder sous contrôle.</MR_ChimeraGrab.description>
+
+  <!-- EN: grab a pawn with the tail and hold it -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_ChimeraGrab.modExtensions.0.summary>saisit un personnage avec la queue et le retient</MR_ChimeraGrab.modExtensions.0.summary>
+
+</LanguageData>

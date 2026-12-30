@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: smoke spew -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <BM_SpacerSmokeSpewerAbilityModule_One.label>jet de fumée</BM_SpacerSmokeSpewerAbilityModule_One.label>
+
+  <!-- EN: Produce a cloud of smoke. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeSpewerAbilityModule_One.description>Produit un nuage de fumée.</BM_SpacerSmokeSpewerAbilityModule_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeSpewerAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: smoke spew -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <BM_SpacerSmokeSpewerAbilityModule_Two.label>jet de fumée</BM_SpacerSmokeSpewerAbilityModule_Two.label>
+
+  <!-- EN: Produce a cloud of smoke. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeSpewerAbilityModule_Two.description>Produit un nuage de fumée.</BM_SpacerSmokeSpewerAbilityModule_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeSpewerAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
+
+</LanguageData>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: unfinished animal bionic -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <UnfinishedHealthItemBionicAnimal.label>bionique animale inachevée</UnfinishedHealthItemBionicAnimal.label>
+
+  <!-- EN: An unfinished animal bionic. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UnfinishedHealthItemBionicAnimal.description>Une bionique animale inachevée.</UnfinishedHealthItemBionicAnimal.description>
+
+  <!-- EN: bionic animal tail -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BionicTailAnimal.label>queue bionique animale</BionicTailAnimal.label>
+
+  <!-- EN: An advanced artificial animal tail. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological tail in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicTailAnimal.description>Une queue artificielle animale avancée. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la connexion nerveuse biogel offre un contrôle exquis. Un système d'autoréparation lui permet de se remettre de ses dégâts. Elle est meilleure qu'une queue biologique dans presque tous les domaines. Convient à tous les animaux.</BionicTailAnimal.description>
+
+  <!-- EN: bionic animal eye -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BionicEyeAnimal.label>œil bionique animal</BionicEyeAnimal.label>
+
+  <!-- EN: An advanced artificial animal eye. With its biogel nerve-link, internal signal pre-processor, and wide-spectrum sensors, it is better than a biological eye in almost every way. A lattice-dust healing system allows it to recover from damage. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicEyeAnimal.description>Un œil artificiel animal avancé. Avec sa connexion nerveuse biogel, son pré-processeur de signal interne et ses capteurs à large spectre, il est meilleur qu'un œil biologique dans presque tous les domaines. Un système d'autoréparation lui permet de récupérer des dommages. Convient à tous les animaux.</BionicEyeAnimal.description>
+
+  <!-- EN: bionic animal arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BionicArmAnimal.label>bras bionique animal</BionicArmAnimal.label>
+
+  <!-- EN: An advanced artificial animal arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicArmAnimal.description>Un bras artificiel animal avancé. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la connexion nerveuse biogel offre un contrôle exquis. Un système d'autoréparation lui permet de se remettre de ses dégâts. Il est meilleur qu'un bras biologique dans presque tous les domaines. Convient à tous les animaux.</BionicArmAnimal.description>
+
+  <!-- EN: An advanced artificial animal leg. With its biogel nerve-link, powerful mini-servos, and lattice-dust healing system, it is better than a biological leg in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicLegAnimal.description>Une jambe artificielle animale avancée. Avec sa connexion nerveuse biogel, ses puissants mini-servomoteurs et son système d'autoréparation, elle est meilleure qu'une jambe biologique dans presque tous les domaines. Convient à tous les animaux.</BionicLegAnimal.description>
+
+  <!-- EN: bionic animal spine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BionicSpineAnimal.label>colonne vertébrale bionique animale</BionicSpineAnimal.label>
+
+  <!-- EN: A biogel nerve bundle runs down an articulated plasteel core, surrounded by a lattice-dust healing system. It matches the performance of a biological spine. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicSpineAnimal.description>Une colonne vertébrale artificielle animale avancée. Un faisceau nerveux biogel descend le long d'un noyau en plastacier articulé, entouré d'un système d'autoréparation. Elle égale les performances d'une colonne vertébrale biologique. Convient à tous les animaux.</BionicSpineAnimal.description>
+
+  <!-- EN: bionic animal heart -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BionicHeartAnimal.label>cœur bionique animal</BionicHeartAnimal.label>
+
+  <!-- EN: An advanced artificial animal heart. It has synthetic muscle fibers for a realistic heartbeat, plus a high-flow pump for rapid circulation during high stress. It is better than a biological heart in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicHeartAnimal.description>Un cœur artificiel animal avancé. Il est doté de fibres musculaires synthétiques pour un rythme cardiaque réaliste, ainsi que d'une pompe à débit élevé pour une circulation rapide lors de fortes contraintes. Il est meilleur qu'un cœur biologique dans presque tous les domaines. Convient à tous les animaux.</BionicHeartAnimal.description>
+
+  <!-- EN: bionic animal stomach -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BionicStomachAnimal.label>estomac bionique animal</BionicStomachAnimal.label>
+
+  <!-- EN: An advanced artificial animal stomach. A set of sensors and chemical synthesizers efficiently digest nearly any energy-bearing foodstuff. An integrated lattice-dust healing system automatically repairs any damage caused by the powerful acids. It is better than a biological stomach in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicStomachAnimal.description>Un estomac artificiel animal avancé. Un ensemble de capteurs et de synthétiseurs chimiques digère efficacement presque tous les aliments énergétiques. Un système d'autoréparation intégré se charge de tous les dommages causés par les puissants acides. Il est meilleur qu'un estomac biologique dans presque tous les domaines. Convient à tous les animaux.</BionicStomachAnimal.description>
+
+  <!-- EN: bionic animal ear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BionicEarAnimal.label>oreille bionique animale</BionicEarAnimal.label>
+
+  <!-- EN: An advanced artificial animal ear. A collection of invisible subdermal microphones capture sound and transmit it to a biogel nerve interface that links directly with the auditory nerve. It's sensitive enough to hear a cat before you see it, can't be damaged by loud noise, and automatically tunes itself to pick out meaningful sounds in noisy environments. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicEarAnimal.description>Une oreille artificielle animale avancée. Une collection de microphones sous-dermiques invisibles capture le son et le transmet à une interface nerveuse biogel reliée directement au nerf auditif. Elle est assez sensible pour entendre un chat avant de le voir, ne peut pas être endommagée par un bruit fort et se règle automatiquement pour isoler les sons significatifs dans les environnements bruyants. Convient à tous les animaux.</BionicEarAnimal.description>
+
+  <!-- EN: bionic animal tongue -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BionicTongueAnimal.label>langue bionique animale</BionicTongueAnimal.label>
+
+  <!-- EN: An advanced artificial animal tongue replacement. Made of synthetic smooth-fibers and connected through a neurogel interface, it can match the performance of a natural tongue in eating and tasting. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicTongueAnimal.description>Une langue artificielle animale avancée. Faite de fibres synthétiques lisses et connectée par une interface neurogel, elle peut égaler les performances d'une langue naturelle pour manger et goûter. Convient à tous les animaux.</BionicTongueAnimal.description>
+
+  <!-- EN: bionic animal jaw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BionicJawAnimal.label>mâchoire bionique animale</BionicJawAnimal.label>
+
+  <!-- EN: An advanced artificial animal jaw. Silenced mini-servos give great jaw strength A lattice-dust healing system allows it to recover from damage. It is better than a biological jaw in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicJawAnimal.description>Une mâchoire artificielle animale avancée. Des mini-servomoteurs silencieux lui donnent une grande force. Un système d'autoréparation lui permet de se remettre de ses dégâts. Elle est meilleure qu'une mâchoire biologique dans presque tous les domaines. Convient à tous les animaux.</BionicJawAnimal.description>
+
+  <!-- EN: animal detoxifier kidney -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <DetoxifierKidneyAnimal.label>rein détoxifiant animal</DetoxifierKidneyAnimal.label>
+
+  <!-- EN: An advanced artificial animal kidney. Using a series of nanofilters, it can rapidly remove a vast range of toxins from the blood, making it effective against environmental toxins, venoms, and injected poisons. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DetoxifierKidneyAnimal.description>Un rein artificiel animal avancé. À l'aide d'une série de nanofiltres, il peut éliminer rapidement une vaste gamme de toxines du sang, ce qui le rend efficace contre les toxines environnementales, les venins et les poisons injectés. Convient à tous les animaux.</DetoxifierKidneyAnimal.description>
+
+  <!-- EN: animal detoxifier lung -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <DetoxifierLungAnimal.label>poumon détoxifiant animal</DetoxifierLungAnimal.label>
+
+  <!-- EN: An advanced artificial animal lung. It has synthetic muscle fibers for a realistic breathing, plus a high-flow pump for rapid deep breathes during intensive activities. It is better than a biological lung in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DetoxifierLungAnimal.description>Un poumon artificiel animal avancé. Il possède des fibres musculaires synthétiques pour une respiration réaliste, ainsi qu'une pompe à haut débit pour des respirations profondes et rapides lors d'efforts intenses. Il est meilleur qu'un poumon biologique dans presque tous les domaines. Convient à tous les animaux.</DetoxifierLungAnimal.description>
+
+</LanguageData>

@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Skirmisher.label>tirailleur</IM_Mech_Skirmisher.label>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Skirmisher.labelPlural>tirailleurs</IM_Mech_Skirmisher.labelPlural>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Skirmisher.labelMale>tirailleur</IM_Mech_Skirmisher.labelMale>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Skirmisher.labelMalePlural>tirailleurs</IM_Mech_Skirmisher.labelMalePlural>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Skirmisher.labelFemale>tirailleur</IM_Mech_Skirmisher.labelFemale>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <IM_Mech_Skirmisher.labelFemalePlural>tirailleurs</IM_Mech_Skirmisher.labelFemalePlural>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.0.label>tirailleur</IM_Mech_Skirmisher.lifeStages.0.label>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.1.label>tirailleur</IM_Mech_Skirmisher.lifeStages.1.label>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.0.labelPlural>tirailleurs</IM_Mech_Skirmisher.lifeStages.0.labelPlural>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.1.labelPlural>tirailleurs</IM_Mech_Skirmisher.lifeStages.1.labelPlural>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.0.labelMale>tirailleur</IM_Mech_Skirmisher.lifeStages.0.labelMale>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.1.labelMale>tirailleur</IM_Mech_Skirmisher.lifeStages.1.labelMale>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.0.labelMalePlural>tirailleurs</IM_Mech_Skirmisher.lifeStages.0.labelMalePlural>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.1.labelMalePlural>tirailleurs</IM_Mech_Skirmisher.lifeStages.1.labelMalePlural>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.0.labelFemale>tirailleur</IM_Mech_Skirmisher.lifeStages.0.labelFemale>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.1.labelFemale>tirailleur</IM_Mech_Skirmisher.lifeStages.1.labelFemale>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.0.labelFemalePlural>tirailleurs</IM_Mech_Skirmisher.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Skirmisher.lifeStages.1.labelFemalePlural>tirailleurs</IM_Mech_Skirmisher.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.label>éventreur</IM_Mech_Ripper.label>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.labelPlural>éventreurs</IM_Mech_Ripper.labelPlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.labelMale>éventreur</IM_Mech_Ripper.labelMale>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.labelMalePlural>éventreurs</IM_Mech_Ripper.labelMalePlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.labelFemale>éventreur</IM_Mech_Ripper.labelFemale>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.labelFemalePlural>éventreurs</IM_Mech_Ripper.labelFemalePlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.0.label>éventreur</IM_Mech_Ripper.lifeStages.0.label>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.1.label>éventreur</IM_Mech_Ripper.lifeStages.1.label>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.0.labelPlural>éventreurs</IM_Mech_Ripper.lifeStages.0.labelPlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.1.labelPlural>éventreurs</IM_Mech_Ripper.lifeStages.1.labelPlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.0.labelMale>éventreur</IM_Mech_Ripper.lifeStages.0.labelMale>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.1.labelMale>éventreur</IM_Mech_Ripper.lifeStages.1.labelMale>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.0.labelMalePlural>éventreurs</IM_Mech_Ripper.lifeStages.0.labelMalePlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.1.labelMalePlural>éventreurs</IM_Mech_Ripper.lifeStages.1.labelMalePlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.0.labelFemale>éventreur</IM_Mech_Ripper.lifeStages.0.labelFemale>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.1.labelFemale>éventreur</IM_Mech_Ripper.lifeStages.1.labelFemale>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.0.labelFemalePlural>éventreurs</IM_Mech_Ripper.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <IM_Mech_Ripper.lifeStages.1.labelFemalePlural>éventreurs</IM_Mech_Ripper.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.label>infiltrateur</IM_Mech_Infiltrator.label>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.labelPlural>infiltrateurs</IM_Mech_Infiltrator.labelPlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.labelMale>infiltrateur</IM_Mech_Infiltrator.labelMale>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.labelMalePlural>infiltrateurs</IM_Mech_Infiltrator.labelMalePlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.labelFemale>infiltrateur</IM_Mech_Infiltrator.labelFemale>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.labelFemalePlural>infiltrateurs</IM_Mech_Infiltrator.labelFemalePlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.0.label>infiltrateur</IM_Mech_Infiltrator.lifeStages.0.label>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.1.label>infiltrateur</IM_Mech_Infiltrator.lifeStages.1.label>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.0.labelPlural>infiltrateurs</IM_Mech_Infiltrator.lifeStages.0.labelPlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.1.labelPlural>infiltrateurs</IM_Mech_Infiltrator.lifeStages.1.labelPlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.0.labelMale>infiltrateur</IM_Mech_Infiltrator.lifeStages.0.labelMale>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.1.labelMale>infiltrateur</IM_Mech_Infiltrator.lifeStages.1.labelMale>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.0.labelMalePlural>infiltrateurs</IM_Mech_Infiltrator.lifeStages.0.labelMalePlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.1.labelMalePlural>infiltrateurs</IM_Mech_Infiltrator.lifeStages.1.labelMalePlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.0.labelFemale>infiltrateur</IM_Mech_Infiltrator.lifeStages.0.labelFemale>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.1.labelFemale>infiltrateur</IM_Mech_Infiltrator.lifeStages.1.labelFemale>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.0.labelFemalePlural>infiltrateurs</IM_Mech_Infiltrator.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Infiltrator.lifeStages.1.labelFemalePlural>infiltrateurs</IM_Mech_Infiltrator.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.label>constricteur</IM_Mech_Constrictor.label>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.labelPlural>constricteurs</IM_Mech_Constrictor.labelPlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.labelMale>constricteur</IM_Mech_Constrictor.labelMale>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.labelMalePlural>constricteurs</IM_Mech_Constrictor.labelMalePlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.labelFemale>constricteur</IM_Mech_Constrictor.labelFemale>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.labelFemalePlural>constricteurs</IM_Mech_Constrictor.labelFemalePlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.0.label>constricteur</IM_Mech_Constrictor.lifeStages.0.label>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.1.label>constricteur</IM_Mech_Constrictor.lifeStages.1.label>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.0.labelPlural>constricteurs</IM_Mech_Constrictor.lifeStages.0.labelPlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.1.labelPlural>constricteurs</IM_Mech_Constrictor.lifeStages.1.labelPlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.0.labelMale>constricteur</IM_Mech_Constrictor.lifeStages.0.labelMale>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.1.labelMale>constricteur</IM_Mech_Constrictor.lifeStages.1.labelMale>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.0.labelMalePlural>constricteurs</IM_Mech_Constrictor.lifeStages.0.labelMalePlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.1.labelMalePlural>constricteurs</IM_Mech_Constrictor.lifeStages.1.labelMalePlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.0.labelFemale>constricteur</IM_Mech_Constrictor.lifeStages.0.labelFemale>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.1.labelFemale>constricteur</IM_Mech_Constrictor.lifeStages.1.labelFemale>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.0.labelFemalePlural>constricteurs</IM_Mech_Constrictor.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <IM_Mech_Constrictor.lifeStages.1.labelFemalePlural>constricteurs</IM_Mech_Constrictor.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

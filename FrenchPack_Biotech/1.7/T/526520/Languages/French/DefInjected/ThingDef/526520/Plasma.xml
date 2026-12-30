@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Searing Scyther -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <pphhyy_ScytherExpandedSearing.label>faucheur ardent</pphhyy_ScytherExpandedSearing.label>
+
+  <!-- EN: Searing Scyther's have 2 plasma blades as arms, slightly better made thanks to being worth more and can spew flames in every direction. Truly a terrifying Scyther variant and or a walking war crime. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <pphhyy_ScytherExpandedSearing.description>Les faucheurs ardents ont deux lames à plasma en guise de bras, un peu mieux faites en raison de leur valeur, et peuvent cracher des flammes dans toutes les directions. Une variante de faucheur vraiment terrifiante, ou un crime de guerre ambulant.</pphhyy_ScytherExpandedSearing.description>
+
+  <!-- EN: left blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <pphhyy_ScytherExpandedSearing.tools.left_blade.label>lame gauche</pphhyy_ScytherExpandedSearing.tools.left_blade.label>
+
+  <!-- EN: right blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <pphhyy_ScytherExpandedSearing.tools.right_blade.label>lame droite</pphhyy_ScytherExpandedSearing.tools.right_blade.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <pphhyy_ScytherExpandedSearing.tools.head.label>tête</pphhyy_ScytherExpandedSearing.tools.head.label>
+
+</LanguageData>

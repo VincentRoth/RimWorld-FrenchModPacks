@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAestheticUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAestheticUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAestheticUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerAestheticUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: aesthetic module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerAestheticUtilityModule.label>module esthétique</BM_SpacerAestheticUtilityModule.label>
+
+  <!-- EN: An installed aesthetic utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerAestheticUtilityModule.description>Un module utilitaire esthétique installé.</BM_SpacerAestheticUtilityModule.description>
+
+  <!-- EN: aesthetic module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerAestheticUtilityModule.labelNoun>module esthétique</BM_SpacerAestheticUtilityModule.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: overcharging -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <LFM_Overcharging.label>surcharge</LFM_Overcharging.label>
+
+  <!-- EN: Overcharge mechanoid to increase his combat power. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <LFM_Overcharging.description>Surcharge un mécanoïde pour augmenter sa puissance de combat.</LFM_Overcharging.description>
+
+  <!-- EN: toxbomb launch -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <LFM_ToxbombLaunch.label>tir de bombe tox</LFM_ToxbombLaunch.label>
+
+  <!-- EN: Use a built-in fire system to launch a toxbomb at the target. The bomb contains explosive and liquified tox gas, that will release after explosion. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <LFM_ToxbombLaunch.description>Utilise un système de tir intégré pour lancer une bombe tox sur la cible. La bombe contient un explosif et du gaz tox liquéfié, qui se libère après l'explosion.</LFM_ToxbombLaunch.description>
+
+</LanguageData>

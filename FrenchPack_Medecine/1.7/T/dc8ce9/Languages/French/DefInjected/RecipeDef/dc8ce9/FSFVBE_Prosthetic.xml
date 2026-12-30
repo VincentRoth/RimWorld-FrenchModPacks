@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install prosthetic eye -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <InstallFSFProstheticEye.label>installer une prothèse oculaire</InstallFSFProstheticEye.label>
+  <!-- EN: Install a prosthetic eye. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFProstheticEye.description>Installe une prothèse oculaire.</InstallFSFProstheticEye.description>
+  <!-- EN: Installing prosthetic eye. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFProstheticEye.jobString>Installe une prothèse oculaire.</InstallFSFProstheticEye.jobString>
+  <!-- EN: install prosthetic hand -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <InstallFSFProstheticHand.label>installer une prothèse de main</InstallFSFProstheticHand.label>
+  <!-- EN: Install a prosthetic hand. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <InstallFSFProstheticHand.description>Installe une prothèse de main.</InstallFSFProstheticHand.description>
+  <!-- EN: Installing prosthetic hand. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <InstallFSFProstheticHand.jobString>Installe une prothèse de main.</InstallFSFProstheticHand.jobString>
+  <!-- EN: install prosthetic foot -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <InstallFSFProstheticFoot.label>installer une prothèse de pied</InstallFSFProstheticFoot.label>
+  <!-- EN: Install a prosthetic foot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <InstallFSFProstheticFoot.description>Installe une prothèse de pied.</InstallFSFProstheticFoot.description>
+  <!-- EN: Installing prosthetic foot. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <InstallFSFProstheticFoot.jobString>Installe une prothèse de pied.</InstallFSFProstheticFoot.jobString>
+  <!-- EN: install prosthetic spine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallFSFProstheticSpine.label>installer une prothèse vertébrale</InstallFSFProstheticSpine.label>
+  <!-- EN: Install a prosthetic spine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFProstheticSpine.description>Installe une prothèse vertébrale.</InstallFSFProstheticSpine.description>
+  <!-- EN: Installing prosthetic spine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFProstheticSpine.jobString>Installe une prothèse vertébrale.</InstallFSFProstheticSpine.jobString>
+  <!-- EN: install prosthetic lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <InstallFSFSimpleProstheticLung.label>installer une prothèse pulmonaire</InstallFSFSimpleProstheticLung.label>
+  <!-- EN: Install a prosthetic lung. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFSimpleProstheticLung.description>Installe une prothèse pulmonaire.</InstallFSFSimpleProstheticLung.description>
+  <!-- EN: Installing prosthetic lung. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFSimpleProstheticLung.jobString>Installe une prothèse pulmonaire.</InstallFSFSimpleProstheticLung.jobString>
+  <!-- EN: install prosthetic kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallFSFSimpleProstheticKidney.label>installer une prothèse rénale</InstallFSFSimpleProstheticKidney.label>
+  <!-- EN: Install a prosthetic kidney. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFSimpleProstheticKidney.description>Installe une prothèse rénale.</InstallFSFSimpleProstheticKidney.description>
+  <!-- EN: Installing prosthetic kidney. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFSimpleProstheticKidney.jobString>Installe une prothèse rénale.</InstallFSFSimpleProstheticKidney.jobString>
+  <!-- EN: install prosthetic liver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallFSFSimpleProstheticLiver.label>installer une prothèse hépatique</InstallFSFSimpleProstheticLiver.label>
+  <!-- EN: Install a prosthetic liver. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFSimpleProstheticLiver.description>Installe une prothèse hépatique.</InstallFSFSimpleProstheticLiver.description>
+  <!-- EN: Installing prosthetic liver. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFSimpleProstheticLiver.jobString>Installe une prothèse hépatique.</InstallFSFSimpleProstheticLiver.jobString>
+  <!-- EN: install prosthetic stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <InstallFSFSimpleProstheticStomach.label>installer une prothèse gastrique</InstallFSFSimpleProstheticStomach.label>
+  <!-- EN: Install a prosthetic stomach. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFSimpleProstheticStomach.description>Installe une prothèse gastrique.</InstallFSFSimpleProstheticStomach.description>
+  <!-- EN: Installing prosthetic stomach. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFSimpleProstheticStomach.jobString>Installe une prothèse gastrique.</InstallFSFSimpleProstheticStomach.jobString></LanguageData>

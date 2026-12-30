@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: animal light receptor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <LightReceptorAnimal.label>récepteur de lumière animal</LightReceptorAnimal.label>
+
+  <!-- EN: An eye prosthesis make with animals in mind. The optic nerves recieve stimulation from the light sensors and signal processors, creating a sensation of vision. It's not as good as a natural eye, but it's a lot better than being blind. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LightReceptorAnimal.description>Une prothèse oculaire conçue pour les animaux. Les nerfs optiques reçoivent la stimulation des capteurs de lumière et des processeurs de signal, créant une sensation de vision. Ce n'est pas aussi bon qu'un œil naturel, mais c'est bien mieux que d'être aveugle. Convient à tous les animaux.</LightReceptorAnimal.description>
+
+  <!-- EN: replacement animal spine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SimpleSpineAnimal.label>colonne de remplacement animale</SimpleSpineAnimal.label>
+
+  <!-- EN: An animal spine prosthesis. Highly advanced for its time, can be considered as an early bionic prototype with the first sophisticated application of neural interface in a prosthesis. Still, it is inferior to a real spine. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleSpineAnimal.description>Une prothèse vertébrale animale. Très avancée pour son époque, elle peut être considérée comme un prototype bionique précoce, avec la première application sophistiquée d'une interface neuronale dans une prothèse. Elle reste toutefois inférieure à une vraie colonne vertébrale. Convient à tous les animaux.</SimpleSpineAnimal.description>
+
+  <!-- EN: hydraulic animal jaw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <HydraulicJawAnimal.label>mâchoire hydraulique animale</HydraulicJawAnimal.label>
+
+  <!-- EN: An animal jaw prosthesis. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Food is crushed and chewed more efficiently. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <HydraulicJawAnimal.description>Une prothèse de mâchoire animale. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. La nourriture est écrasée et mâchée plus efficacement. Convient à tous les animaux.</HydraulicJawAnimal.description>
+
+  <!-- EN: artificial animal nose -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <ArtificialNoseAnimal.label>nez artificiel animal</ArtificialNoseAnimal.label>
+
+  <!-- EN: An animal nose prosthesis. Used to cover where the missing nose was on the face. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArtificialNoseAnimal.description>Une prothèse de nez animale. Sert à masquer l'endroit de la face où se trouvait le nez manquant. Convient à tous les animaux.</ArtificialNoseAnimal.description>
+
+  <!-- EN: surrogate animal lung -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SurrogateLungAnimal.label>poumon de substitution animal</SurrogateLungAnimal.label>
+
+  <!-- EN: An animal lung prosthesis. It contains an electric motor that expands and contracts the prosthesis for gas exchanges, simulating breathing. The user's owners often report them looking tired, but it's better than the alternative. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SurrogateLungAnimal.description>Une prothèse pulmonaire animale. Elle contient un moteur électrique qui dilate et contracte la prothèse pour les échanges gazeux, simulant la respiration. Les maîtres rapportent souvent que leur animal semble fatigué, mais c'est mieux que l'alternative. Convient à tous les animaux.</SurrogateLungAnimal.description>
+
+  <!-- EN: surrogate animal stomach -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SurrogateStomachAnimal.label>estomac de substitution animal</SurrogateStomachAnimal.label>
+
+  <!-- EN: An animal stomach prosthesis. It contains chemical synthesizers that can digest most foodstuff, the strength of them is limited as to not dissolve the prosthesis itself. It is rather inefficient at the job, but it is better than the alternative. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SurrogateStomachAnimal.description>Une prothèse gastrique animale. Elle contient des synthétiseurs chimiques capables de digérer la plupart des aliments, dont la puissance est limitée pour ne pas dissoudre la prothèse elle-même. Elle est plutôt inefficace, mais c'est mieux que l'alternative. Convient à tous les animaux.</SurrogateStomachAnimal.description>
+
+  <!-- EN: surrogate animal liver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SurrogateLiverAnimal.label>foie de substitution animal</SurrogateLiverAnimal.label>
+
+  <!-- EN: An animal liver prosthesis. It contains chemical synthesizers to imitate the liver's role in metabolism. The user's owners often report them looking slightly unwell, but it's better than the alternative. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SurrogateLiverAnimal.description>Une prothèse hépatique animale. Elle contient des synthétiseurs chimiques imitant le rôle du foie dans le métabolisme. Les maîtres rapportent souvent que leur animal semble légèrement mal en point, mais c'est mieux que l'alternative. Convient à tous les animaux.</SurrogateLiverAnimal.description>
+
+  <!-- EN: surrogate animal kidney -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SurrogateKidneyAnimal.label>rein de substitution animal</SurrogateKidneyAnimal.label>
+
+  <!-- EN: An animal kidney prosthesis. It contains artificial filters and removes waste products from the blood. The user's owners often report them looking slightly unwell, but it's better than the alternative. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SurrogateKidneyAnimal.description>Une prothèse rénale animale. Elle contient des filtres artificiels et élimine les déchets du sang. Les maîtres rapportent souvent que leur animal semble légèrement mal en point, mais c'est mieux que l'alternative. Convient à tous les animaux.</SurrogateKidneyAnimal.description>
+
+  <!-- EN: animal brain stimulator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BrainStimulatorAnimal.label>stimulateur cérébral animal</BrainStimulatorAnimal.label>
+
+  <!-- EN: A small device that does its best to stimulate the remaining areas of an animal's brain. Recommended for severe brain damage only. Requires brain surgery research before installing. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BrainStimulatorAnimal.description>Un petit dispositif qui fait de son mieux pour stimuler les zones restantes du cerveau d'un animal. Recommandé uniquement en cas de lésion cérébrale grave. Nécessite la recherche en chirurgie cérébrale avant l'installation. Convient à tous les animaux.</BrainStimulatorAnimal.description>
+
+</LanguageData>

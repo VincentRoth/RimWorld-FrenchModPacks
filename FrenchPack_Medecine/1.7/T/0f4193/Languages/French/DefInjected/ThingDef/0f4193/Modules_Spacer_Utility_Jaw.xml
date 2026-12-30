@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSilenceUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSilenceUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSilenceUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerSilenceUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: silence module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BM_SpacerSilenceUtilityModule.label>module de silence</BM_SpacerSilenceUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a jaw or any compatible jaw replacement. This particular model prevents the user from speaking. Made with the intention of being a part of an experimental form of therapy, it has later found more use on various prison planets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerSilenceUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans la mâchoire ou dans toute mâchoire artificielle compatible. Ce modèle empêche le porteur de parler. Conçu à l'origine pour une forme expérimentale de thérapie, il a ensuite surtout servi sur diverses planètes pénitentiaires.</BM_SpacerSilenceUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerDevourerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDevourerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerDevourerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerDevourerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: devourer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BM_SpacerDevourerUtilityModule.label>module dévoreur</BM_SpacerDevourerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a jaw or any compatible jaw replacement. This particular model allows the mouth to be opened to a degree that would normally require the unhinging of one's jaw, allowing the user to consume food significantly faster. Highly flexible and stretchy synthetic skin prevents injuries or disfiguration that would result from such a maneuver. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerDevourerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans la mâchoire ou dans toute mâchoire artificielle compatible. Ce modèle permet d'ouvrir la bouche à un point qui exigerait normalement de se déboîter la mâchoire, si bien que le porteur mange nettement plus vite. Une peau synthétique très souple et extensible évite les blessures ou la défiguration qu'une telle manœuvre entraînerait.</BM_SpacerDevourerUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerVoicemodUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerVoicemodUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerVoicemodUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerVoicemodUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: voicemod module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BM_SpacerVoicemodUtilityModule.label>module modulateur de voix</BM_SpacerVoicemodUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a jaw or any compatible jaw replacement. This particular module allows its user to adjust their voice on the fly, making it more pleasant to listen to. The implant can also partially drown out a person's irritating speech patterns. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerVoicemodUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans la mâchoire ou dans toute mâchoire artificielle compatible. Ce module permet à son porteur d'ajuster sa voix à la volée, pour la rendre plus agréable à écouter. L'implant peut aussi atténuer en partie les tics de langage agaçants d'une personne.</BM_SpacerVoicemodUtilityModule.description>
+
+</LanguageData>

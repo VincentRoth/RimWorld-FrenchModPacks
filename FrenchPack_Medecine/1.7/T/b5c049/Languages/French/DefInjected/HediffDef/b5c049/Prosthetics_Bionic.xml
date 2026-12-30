@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bionic animal tail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BionicTailAnimal.label>queue bionique animale</BionicTailAnimal.label>
+
+  <!-- EN: a bionic animal tail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BionicTailAnimal.labelNoun>une queue bionique animale</BionicTailAnimal.labelNoun>
+
+  <!-- EN: An installed advanced artificial animal tail. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological tail in almost every way. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicTailAnimal.description>Une queue artificielle animale avancée installée. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la connexion nerveuse biogel offre un contrôle exquis. Un système d'autoréparation lui permet de se remettre de ses dégâts. Elle est meilleure qu'une queue biologique dans presque tous les domaines.</BionicTailAnimal.description>
+
+  <!-- EN: bionic animal eye -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BionicEyeAnimal.label>œil bionique animal</BionicEyeAnimal.label>
+
+  <!-- EN: a bionic animal eye -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BionicEyeAnimal.labelNoun>un œil bionique animal</BionicEyeAnimal.labelNoun>
+
+  <!-- EN: An installed bionic animal eye. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicEyeAnimal.description>Un œil bionique animal installé.</BionicEyeAnimal.description>
+
+  <!-- EN: bionic animal fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BionicArmAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_fist.label>poing bionique animal</BionicArmAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_fist.label>
+
+  <!-- EN: bionic animal arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BionicArmAnimal.label>bras bionique animal</BionicArmAnimal.label>
+
+  <!-- EN: a bionic animal arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BionicArmAnimal.labelNoun>un bras bionique animal</BionicArmAnimal.labelNoun>
+
+  <!-- EN: An installed advanced artificial animal arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicArmAnimal.description>Un bras artificiel animal avancé installé. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la connexion nerveuse biogel offre un contrôle exquis. Un système d'autoréparation lui permet de se remettre de ses dégâts. Il est meilleur qu'un bras biologique dans presque tous les domaines.</BionicArmAnimal.description>
+
+  <!-- EN: bionic animal leg -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BionicLegAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_leg.label>jambe bionique animale</BionicLegAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_leg.label>
+
+  <!-- EN: bionic animal leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BionicLegAnimal.label>jambe bionique animale</BionicLegAnimal.label>
+
+  <!-- EN: a bionic animal leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BionicLegAnimal.labelNoun>une jambe bionique animale</BionicLegAnimal.labelNoun>
+
+  <!-- EN: An installed bionic animal leg. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicLegAnimal.description>Une jambe bionique animale installée.</BionicLegAnimal.description>
+
+  <!-- EN: bionic animal spine -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BionicSpineAnimal.label>colonne vertébrale bionique animale</BionicSpineAnimal.label>
+
+  <!-- EN: a bionic animal spine -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BionicSpineAnimal.labelNoun>une colonne vertébrale bionique animale</BionicSpineAnimal.labelNoun>
+
+  <!-- EN: An installed bionic animal spine. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicSpineAnimal.description>Une colonne vertébrale bionique animale installée.</BionicSpineAnimal.description>
+
+  <!-- EN: bionic animal ear -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BionicEarAnimal.label>oreille bionique animale</BionicEarAnimal.label>
+
+  <!-- EN: a bionic animal ear -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BionicEarAnimal.labelNoun>une oreille bionique animale</BionicEarAnimal.labelNoun>
+
+  <!-- EN: An installed bionic animal ear. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicEarAnimal.description>Une oreille bionique animale installée.</BionicEarAnimal.description>
+
+  <!-- EN: bionic animal tongue -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BionicTongueAnimal.label>langue bionique animale</BionicTongueAnimal.label>
+
+  <!-- EN: a bionic animal tongue -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <BionicTongueAnimal.labelNoun>une langue bionique animale</BionicTongueAnimal.labelNoun>
+
+  <!-- EN: An installed bionic animal tongue. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicTongueAnimal.description>Une langue bionique animale installée.</BionicTongueAnimal.description>
+
+  <!-- EN: bionic animal jaw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BionicJawAnimal.label>mâchoire bionique animale</BionicJawAnimal.label>
+
+  <!-- EN: a bionic animal jaw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BionicJawAnimal.labelNoun>une mâchoire bionique animale</BionicJawAnimal.labelNoun>
+
+  <!-- EN: An installed bionic animal jaw. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicJawAnimal.description>Une mâchoire bionique animale installée.</BionicJawAnimal.description>
+
+  <!-- EN: animal detoxifier kidney -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <DetoxifierKidneyAnimal.label>rein détoxifiant animal</DetoxifierKidneyAnimal.label>
+
+  <!-- EN: an animal detoxifier kidney -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <DetoxifierKidneyAnimal.labelNoun>un rein détoxifiant animal</DetoxifierKidneyAnimal.labelNoun>
+
+  <!-- EN: An installed animal detoxifier kidney. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DetoxifierKidneyAnimal.description>Un rein détoxifiant animal installé.</DetoxifierKidneyAnimal.description>
+
+  <!-- EN: animal detoxifier lung -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <DetoxifierLungAnimal.label>poumon détoxifiant animal</DetoxifierLungAnimal.label>
+
+  <!-- EN: an animal detoxifier lung -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <DetoxifierLungAnimal.labelNoun>un poumon détoxifiant animal</DetoxifierLungAnimal.labelNoun>
+
+  <!-- EN: An installed animal detoxifier lung. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DetoxifierLungAnimal.description>Un poumon détoxifiant animal installé.</DetoxifierLungAnimal.description>
+
+  <!-- EN: bionic animal tail -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BionicTailAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_tail.label>queue bionique animale</BionicTailAnimal.comps.HediffComp_VerbGiver.tools.bionic_animal_tail.label>
+
+</LanguageData>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install power fang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPowerFangCombatModule_InstallHuman.label>installer un module croc énergétique</BM_SpacerPowerFangCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a power fang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerFangCombatModule_InstallHuman.description>Installer un module croc énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerFangCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing power fang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerFangCombatModule_InstallHuman.jobString>Installe un module croc énergétique.</BM_SpacerPowerFangCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install power fang module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerPowerFangCombatModule_InstallHuman_Implant.label>installer un module croc énergétique</BM_SpacerPowerFangCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a power fang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerFangCombatModule_InstallHuman_Implant.description>Installer un module croc énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerFangCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing power fang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerFangCombatModule_InstallHuman_Implant.jobString>Installe un module croc énergétique.</BM_SpacerPowerFangCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove power fang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPowerFangCombatModule_RemoveFromReplacement.label>retirer un module croc énergétique</BM_SpacerPowerFangCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove power fang module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerFangCombatModule_RemoveFromReplacement.description>Retirer un module croc énergétique.</BM_SpacerPowerFangCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing power fang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerFangCombatModule_RemoveFromReplacement.jobString>Retire un module croc énergétique.</BM_SpacerPowerFangCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove power fang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPowerFangCombatModule_RemoveFromNatural.label>retirer un module croc énergétique</BM_SpacerPowerFangCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove power fang module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerFangCombatModule_RemoveFromNatural.description>Retirer un module croc énergétique.</BM_SpacerPowerFangCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing power fang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerFangCombatModule_RemoveFromNatural.jobString>Retire un module croc énergétique.</BM_SpacerPowerFangCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install power fang module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPowerFangCombatModule_InstallAnimal.label>installer un module croc énergétique</BM_SpacerPowerFangCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a power fang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerFangCombatModule_InstallAnimal.description>Installer un module croc énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerFangCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing power fang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerFangCombatModule_InstallAnimal.jobString>Installe un module croc énergétique.</BM_SpacerPowerFangCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install power fang module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerPowerFangCombatModule_InstallAnimal_Implant.label>installer un module croc énergétique</BM_SpacerPowerFangCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a power fang module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerFangCombatModule_InstallAnimal_Implant.description>Installer un module croc énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerFangCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing power fang module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerFangCombatModule_InstallAnimal_Implant.jobString>Installe un module croc énergétique.</BM_SpacerPowerFangCombatModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

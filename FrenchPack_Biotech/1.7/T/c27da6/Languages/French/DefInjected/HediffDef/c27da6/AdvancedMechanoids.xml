@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: constructoid's coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechBrainAdvancedConstructoid.label>coprocesseur de constructoïde</MR_MechBrainAdvancedConstructoid.label>
+
+  <!-- EN: a constructoid's coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechBrainAdvancedConstructoid.labelNoun>un coprocesseur de constructoïde</MR_MechBrainAdvancedConstructoid.labelNoun>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced constructoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainAdvancedConstructoid.description>Un noyau contenant toutes les compétences et la passion extraites d'un constructoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedConstructoid.description>
+
+  <!-- EN: biomechanical construction coprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedConstructoid.modExtensions.0.label>coprocesseur de construction biomécanique</MR_MechBrainAdvancedConstructoid.modExtensions.0.label>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced mechanoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedConstructoid.modExtensions.0.description>Un noyau contenant toutes les compétences et la passion extraites d'un mécanoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedConstructoid.modExtensions.0.description>
+
+  <!-- EN: Advanced Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedConstructoid.modExtensions.1.modName>Advanced Mechanoids</MR_MechBrainAdvancedConstructoid.modExtensions.1.modName>
+
+  <!-- EN: Advanced constructoid -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedConstructoid.modExtensions.1.mech>constructoïde avancé</MR_MechBrainAdvancedConstructoid.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainAdvancedConstructoid.stages.uncontrolled.label>non contrôlé</MR_MechBrainAdvancedConstructoid.stages.uncontrolled.label>
+
+  <!-- EN: cleansweeper's coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechBrainAdvancedCleansweeper.label>coprocesseur de nettoïde</MR_MechBrainAdvancedCleansweeper.label>
+
+  <!-- EN: a cleansweeper's coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechBrainAdvancedCleansweeper.labelNoun>un coprocesseur de nettoïde</MR_MechBrainAdvancedCleansweeper.labelNoun>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced cleansweeper, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainAdvancedCleansweeper.description>Un noyau contenant toutes les compétences et la passion extraites d'un nettoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedCleansweeper.description>
+
+  <!-- EN: biomechanical cleaning coprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedCleansweeper.modExtensions.0.label>coprocesseur de nettoyage biomécanique</MR_MechBrainAdvancedCleansweeper.modExtensions.0.label>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced mechanoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedCleansweeper.modExtensions.0.description>Un noyau contenant toutes les compétences et la passion extraites d'un mécanoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedCleansweeper.modExtensions.0.description>
+
+  <!-- EN: Advanced Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedCleansweeper.modExtensions.1.modName>Advanced Mechanoids</MR_MechBrainAdvancedCleansweeper.modExtensions.1.modName>
+
+  <!-- EN: Advanced cleansweeper -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedCleansweeper.modExtensions.1.mech>nettoïde avancé</MR_MechBrainAdvancedCleansweeper.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainAdvancedCleansweeper.stages.uncontrolled.label>non contrôlé</MR_MechBrainAdvancedCleansweeper.stages.uncontrolled.label>
+
+  <!-- EN: agrihand's coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechBrainAdvancedAgrihand.label>coprocesseur d'agritoïde</MR_MechBrainAdvancedAgrihand.label>
+
+  <!-- EN: an agrihand's coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechBrainAdvancedAgrihand.labelNoun>un coprocesseur d'agritoïde</MR_MechBrainAdvancedAgrihand.labelNoun>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced agrihand, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainAdvancedAgrihand.description>Un noyau contenant toutes les compétences et la passion extraites d'un agritoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedAgrihand.description>
+
+  <!-- EN: biomechanical growing coprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedAgrihand.modExtensions.0.label>coprocesseur d'agriculture biomécanique</MR_MechBrainAdvancedAgrihand.modExtensions.0.label>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced mechanoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedAgrihand.modExtensions.0.description>Un noyau contenant toutes les compétences et la passion extraites d'un mécanoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedAgrihand.modExtensions.0.description>
+
+  <!-- EN: Advanced Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedAgrihand.modExtensions.1.modName>Advanced Mechanoids</MR_MechBrainAdvancedAgrihand.modExtensions.1.modName>
+
+  <!-- EN: Advanced agrihand -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedAgrihand.modExtensions.1.mech>agritoïde avancé</MR_MechBrainAdvancedAgrihand.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainAdvancedAgrihand.stages.uncontrolled.label>non contrôlé</MR_MechBrainAdvancedAgrihand.stages.uncontrolled.label>
+
+  <!-- EN: fabricor's coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechBrainAdvancedFabricor.label>coprocesseur de fabritoïde</MR_MechBrainAdvancedFabricor.label>
+
+  <!-- EN: a fabricor's coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechBrainAdvancedFabricor.labelNoun>un coprocesseur de fabritoïde</MR_MechBrainAdvancedFabricor.labelNoun>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced fabricor, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainAdvancedFabricor.description>Un noyau contenant toutes les compétences et la passion extraites d'un fabritoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedFabricor.description>
+
+  <!-- EN: biomechanical crafting coprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedFabricor.modExtensions.0.label>coprocesseur d'artisanat biomécanique</MR_MechBrainAdvancedFabricor.modExtensions.0.label>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced mechanoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedFabricor.modExtensions.0.description>Un noyau contenant toutes les compétences et la passion extraites d'un mécanoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedFabricor.modExtensions.0.description>
+
+  <!-- EN: Advanced Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedFabricor.modExtensions.1.modName>Advanced Mechanoids</MR_MechBrainAdvancedFabricor.modExtensions.1.modName>
+
+  <!-- EN: Advanced fabricor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedFabricor.modExtensions.1.mech>fabritoïde avancé</MR_MechBrainAdvancedFabricor.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainAdvancedFabricor.stages.uncontrolled.label>non contrôlé</MR_MechBrainAdvancedFabricor.stages.uncontrolled.label>
+
+  <!-- EN: paramedic's coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechBrainAdvancedParamedic.label>coprocesseur de médiktoïde</MR_MechBrainAdvancedParamedic.label>
+
+  <!-- EN: a paramedic's coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechBrainAdvancedParamedic.labelNoun>un coprocesseur de médiktoïde</MR_MechBrainAdvancedParamedic.labelNoun>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced paramedic, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainAdvancedParamedic.description>Un noyau contenant toutes les compétences et la passion extraites d'un médiktoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedParamedic.description>
+
+  <!-- EN: biomechanical medical coprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedParamedic.modExtensions.0.label>coprocesseur médical biomécanique</MR_MechBrainAdvancedParamedic.modExtensions.0.label>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced mechanoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedParamedic.modExtensions.0.description>Un noyau contenant toutes les compétences et la passion extraites d'un mécanoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedParamedic.modExtensions.0.description>
+
+  <!-- EN: Advanced Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedParamedic.modExtensions.1.modName>Advanced Mechanoids</MR_MechBrainAdvancedParamedic.modExtensions.1.modName>
+
+  <!-- EN: Advanced paramedic -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedParamedic.modExtensions.1.mech>médiktoïde avancé</MR_MechBrainAdvancedParamedic.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainAdvancedParamedic.stages.uncontrolled.label>non contrôlé</MR_MechBrainAdvancedParamedic.stages.uncontrolled.label>
+
+  <!-- EN: tunneler's coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechBrainAdvancedTunneler.label>coprocesseur de tunnelier</MR_MechBrainAdvancedTunneler.label>
+
+  <!-- EN: a tunneler's coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechBrainAdvancedTunneler.labelNoun>un coprocesseur de tunnelier</MR_MechBrainAdvancedTunneler.labelNoun>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced tunneler, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainAdvancedTunneler.description>Un noyau contenant toutes les compétences et la passion extraites d'un tunnelier avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedTunneler.description>
+
+  <!-- EN: biomechanical mining coprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedTunneler.modExtensions.0.label>coprocesseur de minage biomécanique</MR_MechBrainAdvancedTunneler.modExtensions.0.label>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced mechanoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedTunneler.modExtensions.0.description>Un noyau contenant toutes les compétences et la passion extraites d'un mécanoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedTunneler.modExtensions.0.description>
+
+  <!-- EN: Advanced Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedTunneler.modExtensions.1.modName>Advanced Mechanoids</MR_MechBrainAdvancedTunneler.modExtensions.1.modName>
+
+  <!-- EN: Advanced tunneler -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedTunneler.modExtensions.1.mech>tunnelier avancé</MR_MechBrainAdvancedTunneler.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainAdvancedTunneler.stages.uncontrolled.label>non contrôlé</MR_MechBrainAdvancedTunneler.stages.uncontrolled.label>
+
+  <!-- EN: lifter's coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechBrainAdvancedLifter.label>coprocesseur de manutoïde</MR_MechBrainAdvancedLifter.label>
+
+  <!-- EN: a lifter's coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechBrainAdvancedLifter.labelNoun>un coprocesseur de manutoïde</MR_MechBrainAdvancedLifter.labelNoun>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced lifter, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainAdvancedLifter.description>Un noyau contenant toutes les compétences et la passion extraites d'un manutoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedLifter.description>
+
+  <!-- EN: biomechanical hauling coprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedLifter.modExtensions.0.label>coprocesseur de transport biomécanique</MR_MechBrainAdvancedLifter.modExtensions.0.label>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced mechanoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedLifter.modExtensions.0.description>Un noyau contenant toutes les compétences et la passion extraites d'un mécanoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedLifter.modExtensions.0.description>
+
+  <!-- EN: Advanced Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedLifter.modExtensions.1.modName>Advanced Mechanoids</MR_MechBrainAdvancedLifter.modExtensions.1.modName>
+
+  <!-- EN: Advanced lifter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedLifter.modExtensions.1.mech>manutoïde avancé</MR_MechBrainAdvancedLifter.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainAdvancedLifter.stages.uncontrolled.label>non contrôlé</MR_MechBrainAdvancedLifter.stages.uncontrolled.label>
+
+  <!-- EN: militor's coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechBrainAdvancedMilitor.label>coprocesseur de militoïde</MR_MechBrainAdvancedMilitor.label>
+
+  <!-- EN: a militor's coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechBrainAdvancedMilitor.labelNoun>un coprocesseur de militoïde</MR_MechBrainAdvancedMilitor.labelNoun>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced militor, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainAdvancedMilitor.description>Un noyau contenant toutes les compétences et la passion extraites d'un militoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedMilitor.description>
+
+  <!-- EN: biomechanical hunting coprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedMilitor.modExtensions.0.label>coprocesseur de chasse biomécanique</MR_MechBrainAdvancedMilitor.modExtensions.0.label>
+
+  <!-- EN: A core holding all the skills and passion extracted from an advanced mechanoid, made into a coprocessor implant that fills its host with the mech's expertise. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedMilitor.modExtensions.0.description>Un noyau contenant toutes les compétences et la passion extraites d'un mécanoïde avancé, transformé en implant coprocesseur qui transmet à son porteur l'expertise du mécanoïde.</MR_MechBrainAdvancedMilitor.modExtensions.0.description>
+
+  <!-- EN: Advanced Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedMilitor.modExtensions.1.modName>Advanced Mechanoids</MR_MechBrainAdvancedMilitor.modExtensions.1.modName>
+
+  <!-- EN: Advanced militor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainAdvancedMilitor.modExtensions.1.mech>militoïde avancé</MR_MechBrainAdvancedMilitor.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainAdvancedMilitor.stages.uncontrolled.label>non contrôlé</MR_MechBrainAdvancedMilitor.stages.uncontrolled.label>
+
+</LanguageData>

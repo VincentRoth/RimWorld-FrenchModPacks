@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerGastrosterilizerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerGastrosterilizerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerGastrosterilizerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerGastrosterilizerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: gastrosterilizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_SpacerGastrosterilizerUtilityModule.label>module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule.label>
+
+  <!-- EN: An installed gastrosterilizer utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerGastrosterilizerUtilityModule.description>Un module utilitaire gastrostérilisant installé.</BM_SpacerGastrosterilizerUtilityModule.description>
+
+  <!-- EN: gastrosterilizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_SpacerGastrosterilizerUtilityModule.labelNoun>module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerReprocessorUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerReprocessorUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerReprocessorUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerReprocessorUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: reprocessor module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerReprocessorUtilityModule.label>module de retraitement</BM_SpacerReprocessorUtilityModule.label>
+
+  <!-- EN: An installed reprocessor utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerReprocessorUtilityModule.description>Un module utilitaire de retraitement installé.</BM_SpacerReprocessorUtilityModule.description>
+
+  <!-- EN: reprocessor module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerReprocessorUtilityModule.labelNoun>module de retraitement</BM_SpacerReprocessorUtilityModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerNuclearUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerNuclearUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerNuclearUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerNuclearUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: nuclear module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerNuclearUtilityModule.label>module nucléaire</BM_SpacerNuclearUtilityModule.label>
+
+  <!-- EN: An installed nuclear utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerNuclearUtilityModule.description>Un module utilitaire nucléaire installé.</BM_SpacerNuclearUtilityModule.description>
+
+  <!-- EN: nuclear module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerNuclearUtilityModule.labelNoun>module nucléaire</BM_SpacerNuclearUtilityModule.labelNoun>
+
+  <!-- EN: Resource Produced: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>Ressource produite :</BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>
+
+  <!-- EN: Resource Amount: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>Quantité de ressource :</BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerFuelmakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: fuelmaker module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerFuelmakerUtilityModule.label>module producteur de carburant</BM_SpacerFuelmakerUtilityModule.label>
+
+  <!-- EN: An installed fuelmaker utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerFuelmakerUtilityModule.description>Un module utilitaire producteur de carburant installé.</BM_SpacerFuelmakerUtilityModule.description>
+
+  <!-- EN: fuelmaker module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerFuelmakerUtilityModule.labelNoun>module producteur de carburant</BM_SpacerFuelmakerUtilityModule.labelNoun>
+
+</LanguageData>

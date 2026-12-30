@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: zeuskick -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeuskickCombatModule.comps.HediffComp_VerbGiver.tools.zeuskick.label>coup de pied de Zeus</BM_SpacerZeuskickCombatModule.comps.HediffComp_VerbGiver.tools.zeuskick.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeuskickCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerZeuskickCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeuskickCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerZeuskickCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: zeuskick module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerZeuskickCombatModule.label>module coup de pied de Zeus</BM_SpacerZeuskickCombatModule.label>
+
+  <!-- EN: An installed zeuskick combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerZeuskickCombatModule.description>Un module de combat coup de pied de Zeus installé.</BM_SpacerZeuskickCombatModule.description>
+
+  <!-- EN: zeuskick module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerZeuskickCombatModule.labelNoun>module coup de pied de Zeus</BM_SpacerZeuskickCombatModule.labelNoun>
+
+</LanguageData>

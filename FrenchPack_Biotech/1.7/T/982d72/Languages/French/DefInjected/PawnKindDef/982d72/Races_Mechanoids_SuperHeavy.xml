@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.label>bombardier</IM_Mech_Bombardier.label>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.labelPlural>bombardiers</IM_Mech_Bombardier.labelPlural>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.labelMale>bombardier</IM_Mech_Bombardier.labelMale>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.labelMalePlural>bombardiers</IM_Mech_Bombardier.labelMalePlural>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.labelFemale>bombardier</IM_Mech_Bombardier.labelFemale>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.labelFemalePlural>bombardiers</IM_Mech_Bombardier.labelFemalePlural>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.0.label>bombardier</IM_Mech_Bombardier.lifeStages.0.label>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.1.label>bombardier</IM_Mech_Bombardier.lifeStages.1.label>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.0.labelPlural>bombardiers</IM_Mech_Bombardier.lifeStages.0.labelPlural>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.1.labelPlural>bombardiers</IM_Mech_Bombardier.lifeStages.1.labelPlural>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.0.labelMale>bombardier</IM_Mech_Bombardier.lifeStages.0.labelMale>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.1.labelMale>bombardier</IM_Mech_Bombardier.lifeStages.1.labelMale>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.0.labelMalePlural>bombardiers</IM_Mech_Bombardier.lifeStages.0.labelMalePlural>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.1.labelMalePlural>bombardiers</IM_Mech_Bombardier.lifeStages.1.labelMalePlural>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.0.labelFemale>bombardier</IM_Mech_Bombardier.lifeStages.0.labelFemale>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.1.labelFemale>bombardier</IM_Mech_Bombardier.lifeStages.1.labelFemale>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.0.labelFemalePlural>bombardiers</IM_Mech_Bombardier.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: bombardier -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Bombardier.lifeStages.1.labelFemalePlural>bombardiers</IM_Mech_Bombardier.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

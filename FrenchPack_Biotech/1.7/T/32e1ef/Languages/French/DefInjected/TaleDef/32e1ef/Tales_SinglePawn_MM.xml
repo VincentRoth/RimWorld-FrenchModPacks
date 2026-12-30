@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>image->[pawn_nameFull], [circumstance_group] on a workbench. [desc_sentence_group]</li>
+    <li>image->The mechanoid [pawn_nameFull], [circumstance_group]. [desc_sentence_group]</li>
+    <li>image->A silhouette next to [pawn_nameFull], [circumstance_group]. [desc_sentence_group]</li>
+    <li>image->[pawn_nameFull], [circumstance_group], with [pawn_possessive] maker. [desc_sentence_group]</li>
+    <li>circumstance_phrase->fully assembled</li>
+    <li>circumstance_phrase->still under construction</li>
+    <li>circumstance_phrase->getting the final piece attached to [pawn_possessive] body</li>
+    <li>circumstance_phrase->with sparks flying out of [pawn_possessive] back</li>
+    <li>circumstance_phrase->lying around in single pieces</li>
+    <li>circumstance_phrase->opening [pawn_possessive] mechanical eyes</li>
+    <li>circumstance_phrase->being reassembled</li>
+    <li>circumstance_phrase->being switched on</li>
+    <li>circumstance_phrase->being opened up</li>
+    <li>circumstance_phrase->finally looking peaceful</li>
+    <li>desc_sentence->[pawn_pronoun] looks rather damaged.</li>
+    <li>desc_sentence->[pawn_pronoun] is a work of art.</li>
+    <li>desc_sentence->[pawn_pronoun] is not moving, but you can still feel a sense of threat.</li>
+    <li>desc_sentence->There is an eerie glow inside of [pawn_possessive] body.</li>
+    <li>desc_sentence->A nearby [animal] is looking up, startled.</li>
+    <li>desc_sentence->A small [animal] got trapped inside [pawn_possessive] chassis.</li>
+    <li>desc_sentence->Tools are lying around left and right.</li>
+    <li>desc_sentence->It is obvious that [pawn_possessive] insides are totally destroyed.</li>
+   -->
+  <!-- Conserver tels quels : [pawn_nameFull] [circumstance_group] [desc_sentence_group] [pawn_possessive] [pawn_pronoun] [animal] -->
+  <CreatedMechanoid.rulePack.rulesStrings>
+    <li>image-&gt;[pawn_nameFull], [circumstance_group], sur un établi. [desc_sentence_group]</li>
+    <li>image-&gt;le mécanoïde [pawn_nameFull], [circumstance_group]. [desc_sentence_group]</li>
+    <li>image-&gt;une silhouette à côté de [pawn_nameFull], [circumstance_group]. [desc_sentence_group]</li>
+    <li>image-&gt;[pawn_nameFull], [circumstance_group], avec son créateur. [desc_sentence_group]</li>
+    <li>circumstance_phrase-&gt;fin prêt à servir</li>
+    <li>circumstance_phrase-&gt;encore en construction</li>
+    <li>circumstance_phrase-&gt;recevant la dernière pièce de son corps</li>
+    <li>circumstance_phrase-&gt;des étincelles jaillissant de son dos</li>
+    <li>circumstance_phrase-&gt;en pièces détachées éparpillées</li>
+    <li>circumstance_phrase-&gt;ouvrant ses yeux mécaniques</li>
+    <li>circumstance_phrase-&gt;en plein réassemblage</li>
+    <li>circumstance_phrase-&gt;en pleine mise en marche</li>
+    <li>circumstance_phrase-&gt;en cours d'ouverture</li>
+    <li>circumstance_phrase-&gt;l'air enfin paisible</li>
+    <li>desc_sentence-&gt;[pawn_pronoun] semble plutôt endommagé.</li>
+    <li>desc_sentence-&gt;[pawn_pronoun] est une œuvre d'art.</li>
+    <li>desc_sentence-&gt;[pawn_pronoun] ne bouge pas, mais on ressent encore une menace.</li>
+    <li>desc_sentence-&gt;Une lueur inquiétante émane de l'intérieur de son corps.</li>
+    <li>desc_sentence-&gt;Non loin, un animal ([animal]) lève les yeux, surpris.</li>
+    <li>desc_sentence-&gt;Un petit animal ([animal]) est coincé dans son châssis.</li>
+    <li>desc_sentence-&gt;Des outils traînent un peu partout.</li>
+    <li>desc_sentence-&gt;Ses entrailles sont manifestement détruites.</li>
+  </CreatedMechanoid.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>image->[pawn_nameFull] lying on the ground [circumstance_group]. [desc_sentence_group]</li>
+    <li>image->[pawn_nameFull] twisting [pawn_possessive] his limbs [circumstance_group]. [desc_sentence_group]</li>
+    <li>image->[pawn_nameFull] falling over [circumstance_group]. [desc_sentence_group]</li>
+    <li>image->[pawn_nameFull] collapsing [circumstance_group]. [desc_sentence_group]</li>
+    <li>circumstance_phrase->with [pawn_possessive] eyes spinning</li>
+    <li>circumstance_phrase->in agony</li>
+    <li>circumstance_phrase->while watching [pawn_possessive] life go by</li>
+    <li>circumstance_phrase->with [pawn_possessive] arms shaking</li>
+    <li>circumstance_phrase->while drooling</li>
+    <li>circumstance_phrase->while breathing heavily</li>
+    <li>circumstance_phrase->while looking pathetic</li>
+    <li>circumstance_phrase->while looking around [pawn_objective] for help</li>
+    <li>circumstance_phrase->while waiting for rescue</li>
+    <li>circumstance_phrase->while attempting to flee</li>
+    <li>circumstance_phrase->with a dead stare in [pawn_possessive] eyes</li>
+    <li>circumstance_phrase->while holding back vomit</li>
+    <li>circumstance_phrase->without a care in the world</li>
+    <li>circumstance_phrase->with a scared look in [pawn_possessive] face</li>
+    <li>circumstance_phrase->while trying to call for help</li>
+    <li>desc_sentence->[pawn_pronoun] seems totally unaware of what is around [pawn_objective].</li>
+    <li>desc_sentence->[pawn_possessive] expression is helpless.</li>
+    <li>desc_sentence->[pawn_pronoun] is nearly unconscious, [pawn_possessive] tongue lolling out, drool dripping.</li>
+    <li>desc_sentence->[pawn_pronoun] looks scared.</li>
+    <li>desc_sentence->[pawn_pronoun] is covered in dirt.</li>
+    <li>desc_sentence->[pawn_pronoun] seems to have lost a shoe.</li>
+    <li>desc_sentence->[pawn_possessive] hair is totally messed up.</li>
+   -->
+  <!-- Conserver tels quels : [pawn_nameFull] [circumstance_group] [desc_sentence_group] [pawn_possessive] [pawn_objective] [pawn_pronoun] -->
+  <Paralyzed.rulePack.rulesStrings>
+    <li>image-&gt;[pawn_nameFull] gisant au sol, [circumstance_group]. [desc_sentence_group]</li>
+    <li>image-&gt;[pawn_nameFull] se tordant les membres, [circumstance_group]. [desc_sentence_group]</li>
+    <li>image-&gt;[pawn_nameFull] tombant à la renverse, [circumstance_group]. [desc_sentence_group]</li>
+    <li>image-&gt;[pawn_nameFull] s'effondrant, [circumstance_group]. [desc_sentence_group]</li>
+    <li>circumstance_phrase-&gt;les yeux révulsés</li>
+    <li>circumstance_phrase-&gt;à l'agonie</li>
+    <li>circumstance_phrase-&gt;voyant défiler sa vie</li>
+    <li>circumstance_phrase-&gt;les bras tremblants</li>
+    <li>circumstance_phrase-&gt;la bave aux lèvres</li>
+    <li>circumstance_phrase-&gt;respirant bruyamment</li>
+    <li>circumstance_phrase-&gt;l'air pathétique</li>
+    <li>circumstance_phrase-&gt;cherchant de l'aide autour de soi</li>
+    <li>circumstance_phrase-&gt;attendant les secours</li>
+    <li>circumstance_phrase-&gt;tentant de fuir</li>
+    <li>circumstance_phrase-&gt;le regard vide</li>
+    <li>circumstance_phrase-&gt;se retenant de vomir</li>
+    <li>circumstance_phrase-&gt;sans se soucier du monde</li>
+    <li>circumstance_phrase-&gt;le visage apeuré</li>
+    <li>circumstance_phrase-&gt;tentant d'appeler à l'aide</li>
+    <li>desc_sentence-&gt;[pawn_pronoun] semble n'avoir aucune conscience de ce qui se passe autour.</li>
+    <li>desc_sentence-&gt;Son visage exprime l'impuissance.</li>
+    <li>desc_sentence-&gt;[pawn_pronoun] est au bord de l'inconscience, la langue pendante, dégoulinant de bave.</li>
+    <li>desc_sentence-&gt;[pawn_pronoun] a l'air de prendre peur.</li>
+    <li>desc_sentence-&gt;[pawn_pronoun] a le corps couvert de terre.</li>
+    <li>desc_sentence-&gt;[pawn_pronoun] semble avoir perdu une chaussure.</li>
+    <li>desc_sentence-&gt;Ses cheveux sont complètement en bataille.</li>
+  </Paralyzed.rulePack.rulesStrings>
+
+</LanguageData>

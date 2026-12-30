@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install power claw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPowerClawCombatModule_InstallHuman.label>installer un module de griffe énergétique</BM_SpacerPowerClawCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a power claw module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerClawCombatModule_InstallHuman.description>Installer un module de griffe énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerClawCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing power claw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerClawCombatModule_InstallHuman.jobString>Installe un module de griffe énergétique.</BM_SpacerPowerClawCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove power claw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPowerClawCombatModule_RemoveFromReplacement.label>retirer un module de griffe énergétique</BM_SpacerPowerClawCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove power claw module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerClawCombatModule_RemoveFromReplacement.description>Retirer un module de griffe énergétique.</BM_SpacerPowerClawCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing power claw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerClawCombatModule_RemoveFromReplacement.jobString>Retire un module de griffe énergétique.</BM_SpacerPowerClawCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install power blade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerPowerBladeCombatModule_InstallHuman.label>installer un module lame énergétique</BM_SpacerPowerBladeCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a power blade module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerBladeCombatModule_InstallHuman.description>Installer un module lame énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerBladeCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing power blade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerBladeCombatModule_InstallHuman.jobString>Installe un module lame énergétique.</BM_SpacerPowerBladeCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove power blade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerPowerBladeCombatModule_RemoveFromReplacement.label>retirer un module lame énergétique</BM_SpacerPowerBladeCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove power blade module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerBladeCombatModule_RemoveFromReplacement.description>Retirer un module lame énergétique.</BM_SpacerPowerBladeCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing power blade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerBladeCombatModule_RemoveFromReplacement.jobString>Retire un module lame énergétique.</BM_SpacerPowerBladeCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install power saw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerPowerSawCombatModule_InstallHuman.label>installer un module scie énergétique</BM_SpacerPowerSawCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a power saw module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerSawCombatModule_InstallHuman.description>Installer un module scie énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerSawCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing power saw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerSawCombatModule_InstallHuman.jobString>Installe un module scie énergétique.</BM_SpacerPowerSawCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove power saw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerPowerSawCombatModule_RemoveFromReplacement.label>retirer un module scie énergétique</BM_SpacerPowerSawCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove power saw module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerSawCombatModule_RemoveFromReplacement.description>Retirer un module scie énergétique.</BM_SpacerPowerSawCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing power saw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerSawCombatModule_RemoveFromReplacement.jobString>Retire un module scie énergétique.</BM_SpacerPowerSawCombatModule_RemoveFromReplacement.jobString>
+
+</LanguageData>

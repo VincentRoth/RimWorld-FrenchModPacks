@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: synthetic animal lung -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <SyntheticLungAnimal.label>poumon synthétique animal</SyntheticLungAnimal.label>
+
+  <!-- EN: a synthetic animal lung -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SyntheticLungAnimal.labelNoun>un poumon synthétique animal</SyntheticLungAnimal.labelNoun>
+
+  <!-- EN: An installed synthetic animal lung. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SyntheticLungAnimal.description>Un poumon synthétique animal installé.</SyntheticLungAnimal.description>
+
+  <!-- EN: synthetic animal liver -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SyntheticLiverAnimal.label>foie synthétique animal</SyntheticLiverAnimal.label>
+
+  <!-- EN: a synthetic animal liver -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SyntheticLiverAnimal.labelNoun>un foie synthétique animal</SyntheticLiverAnimal.labelNoun>
+
+  <!-- EN: An installed synthetic animal liver. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SyntheticLiverAnimal.description>Un foie synthétique animal installé.</SyntheticLiverAnimal.description>
+
+  <!-- EN: synthetic animal kidney -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SyntheticKidneyAnimal.label>rein synthétique animal</SyntheticKidneyAnimal.label>
+
+  <!-- EN: a synthetic animal kidney -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <SyntheticKidneyAnimal.labelNoun>un rein synthétique animal</SyntheticKidneyAnimal.labelNoun>
+
+  <!-- EN: An installed synthetic animal kidney. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SyntheticKidneyAnimal.description>Un rein synthétique animal installé.</SyntheticKidneyAnimal.description>
+
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make brawler subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerBrawlerSubpersonaChip_Produce.label>fabriquer une sous-persona de bagarreur</BM_SpacerBrawlerSubpersonaChip_Produce.label>
+
+  <!-- EN: Make a brawler subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerBrawlerSubpersonaChip_Produce.description>Fabriquer une sous-persona de bagarreur.</BM_SpacerBrawlerSubpersonaChip_Produce.description>
+
+  <!-- EN: Making brawler subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerBrawlerSubpersonaChip_Produce.jobString>Fabrique une sous-persona de bagarreur.</BM_SpacerBrawlerSubpersonaChip_Produce.jobString>
+
+  <!-- EN: install brawler subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Install_BM_SpacerBrawlerSubpersonaChip.label>installer une sous-persona de bagarreur</Install_BM_SpacerBrawlerSubpersonaChip.label>
+
+  <!-- EN: Install brawler subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerBrawlerSubpersonaChip.description>Installer une sous-persona de bagarreur.</Install_BM_SpacerBrawlerSubpersonaChip.description>
+
+  <!-- EN: Installing brawler subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerBrawlerSubpersonaChip.jobString>Installe une sous-persona de bagarreur.</Install_BM_SpacerBrawlerSubpersonaChip.jobString>
+
+  <!-- EN: remove brawler subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <Remove_BM_SpacerBrawlerSubpersonaChip.label>retirer une sous-persona de bagarreur</Remove_BM_SpacerBrawlerSubpersonaChip.label>
+
+  <!-- EN: Remove brawler subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerBrawlerSubpersonaChip.description>Retirer une sous-persona de bagarreur.</Remove_BM_SpacerBrawlerSubpersonaChip.description>
+
+  <!-- EN: Removing brawler subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerBrawlerSubpersonaChip.jobString>Retire une sous-persona de bagarreur.</Remove_BM_SpacerBrawlerSubpersonaChip.jobString>
+
+</LanguageData>

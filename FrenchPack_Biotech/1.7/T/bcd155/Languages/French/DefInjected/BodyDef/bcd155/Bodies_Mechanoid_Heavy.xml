@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: taintor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Body_Taintor.label>souilleur</LFM_Body_Taintor.label>
+
+  <!-- EN: left power claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Body_Taintor.corePart.parts.left_power_claw.customLabel>griffe énergétique gauche</LFM_Body_Taintor.corePart.parts.left_power_claw.customLabel>
+
+  <!-- EN: right power claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Body_Taintor.corePart.parts.right_power_claw.customLabel>griffe énergétique droite</LFM_Body_Taintor.corePart.parts.right_power_claw.customLabel>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: main sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.main_sight_sensor.customLabel>capteur optique principal</LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.main_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</LFM_Body_Taintor.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+</LanguageData>

@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install alcohol synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman.label>installer un module synthétiseur d'alcool</BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install an alcohol synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman.description>Installer un module synthétiseur d'alcool dans l'emplacement utilitaire de la partie du corps.</BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman.jobString>Installe un module synthétiseur d'alcool.</BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman_Implant.label>installer un module synthétiseur d'alcool</BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install an alcohol synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman_Implant.description>Installer un module synthétiseur d'alcool dans l'emplacement utilitaire de la partie du corps.</BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman_Implant.jobString>Installe un module synthétiseur d'alcool.</BM_SpacerAlcoholSynthesizerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove alcohol synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromReplacement.label>retirer un module synthétiseur d'alcool</BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromReplacement.description>Retirer un module synthétiseur d'alcool.</BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromReplacement.jobString>Retire un module synthétiseur d'alcool.</BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove alcohol synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromNatural.label>retirer un module synthétiseur d'alcool</BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromNatural.description>Retirer un module synthétiseur d'alcool.</BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromNatural.jobString>Retire un module synthétiseur d'alcool.</BM_SpacerAlcoholSynthesizerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install psychite synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman.label>installer un module synthétiseur de psychoïde</BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a psychite synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman.description>Installer un module synthétiseur de psychoïde dans l'emplacement utilitaire de la partie du corps.</BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman.jobString>Installe un module synthétiseur de psychoïde.</BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman_Implant.label>installer un module synthétiseur de psychoïde</BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a psychite synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman_Implant.description>Installer un module synthétiseur de psychoïde dans l'emplacement utilitaire de la partie du corps.</BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman_Implant.jobString>Installe un module synthétiseur de psychoïde.</BM_SpacerPsychiteSynthesizerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove psychite synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromReplacement.label>retirer un module synthétiseur de psychoïde</BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromReplacement.description>Retirer un module synthétiseur de psychoïde.</BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromReplacement.jobString>Retire un module synthétiseur de psychoïde.</BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove psychite synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromNatural.label>retirer un module synthétiseur de psychoïde</BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromNatural.description>Retirer un module synthétiseur de psychoïde.</BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromNatural.jobString>Retire un module synthétiseur de psychoïde.</BM_SpacerPsychiteSynthesizerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install smokeleaf synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman.label>installer un module synthétiseur de smokeleaf</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a smokeleaf synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman.description>Installer un module synthétiseur de smokeleaf dans l'emplacement utilitaire de la partie du corps.</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman.jobString>Installe un module synthétiseur de smokeleaf.</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman_Implant.label>installer un module synthétiseur de smokeleaf</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a smokeleaf synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman_Implant.description>Installer un module synthétiseur de smokeleaf dans l'emplacement utilitaire de la partie du corps.</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman_Implant.jobString>Installe un module synthétiseur de smokeleaf.</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove smokeleaf synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromReplacement.label>retirer un module synthétiseur de smokeleaf</BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromReplacement.description>Retirer un module synthétiseur de smokeleaf.</BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromReplacement.jobString>Retire un module synthétiseur de smokeleaf.</BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove smokeleaf synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromNatural.label>retirer un module synthétiseur de smokeleaf</BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromNatural.description>Retirer un module synthétiseur de smokeleaf.</BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromNatural.jobString>Retire un module synthétiseur de smokeleaf.</BM_SpacerSmokeleafSynthesizerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install go-juice synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman.label>installer un module synthétiseur de Go-Juice</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a go-juice synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman.description>Installer un module synthétiseur de Go-Juice dans l'emplacement utilitaire de la partie du corps.</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman.jobString>Installe un module synthétiseur de Go-Juice.</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman_Implant.label>installer un module synthétiseur de Go-Juice</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a go-juice synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman_Implant.description>Installer un module synthétiseur de Go-Juice dans l'emplacement utilitaire de la partie du corps.</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman_Implant.jobString>Installe un module synthétiseur de Go-Juice.</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove go-juice synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromReplacement.label>retirer un module synthétiseur de Go-Juice</BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromReplacement.description>Retirer un module synthétiseur de Go-Juice.</BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromReplacement.jobString>Retire un module synthétiseur de Go-Juice.</BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove go-juice synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromNatural.label>retirer un module synthétiseur de Go-Juice</BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromNatural.description>Retirer un module synthétiseur de Go-Juice.</BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromNatural.jobString>Retire un module synthétiseur de Go-Juice.</BM_SpacerGoJuiceSynthesizerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install wake-up synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman.label>installer un module synthétiseur de Wake-up</BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a wake-up synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman.description>Installer un module synthétiseur de Wake-up dans l'emplacement utilitaire de la partie du corps.</BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman.jobString>Installe un module synthétiseur de Wake-up.</BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman_Implant.label>installer un module synthétiseur de Wake-up</BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a wake-up synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman_Implant.description>Installer un module synthétiseur de Wake-up dans l'emplacement utilitaire de la partie du corps.</BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman_Implant.jobString>Installe un module synthétiseur de Wake-up.</BM_SpacerWakeUpSynthesizerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove wake-up synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromReplacement.label>retirer un module synthétiseur de Wake-up</BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromReplacement.description>Retirer un module synthétiseur de Wake-up.</BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromReplacement.jobString>Retire un module synthétiseur de Wake-up.</BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove wake-up synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromNatural.label>retirer un module synthétiseur de Wake-up</BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromNatural.description>Retirer un module synthétiseur de Wake-up.</BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromNatural.jobString>Retire un module synthétiseur de Wake-up.</BM_SpacerWakeUpSynthesizerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install alcohol synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal.label>installer un module synthétiseur d'alcool</BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an alcohol synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal.description>Installer un module synthétiseur d'alcool dans l'emplacement utilitaire de la partie du corps.</BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal.jobString>Installe un module synthétiseur d'alcool.</BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal_Implant.label>installer un module synthétiseur d'alcool</BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install an alcohol synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal_Implant.description>Installer un module synthétiseur d'alcool dans l'emplacement utilitaire de la partie du corps.</BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing alcohol synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal_Implant.jobString>Installe un module synthétiseur d'alcool.</BM_SpacerAlcoholSynthesizerUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install psychite synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal.label>installer un module synthétiseur de psychoïde</BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a psychite synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal.description>Installer un module synthétiseur de psychoïde dans l'emplacement utilitaire de la partie du corps.</BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal.jobString>Installe un module synthétiseur de psychoïde.</BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal_Implant.label>installer un module synthétiseur de psychoïde</BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a psychite synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal_Implant.description>Installer un module synthétiseur de psychoïde dans l'emplacement utilitaire de la partie du corps.</BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing psychite synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal_Implant.jobString>Installe un module synthétiseur de psychoïde.</BM_SpacerPsychiteSynthesizerUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install smokeleaf synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal.label>installer un module synthétiseur de smokeleaf</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a smokeleaf synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal.description>Installer un module synthétiseur de smokeleaf dans l'emplacement utilitaire de la partie du corps.</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal.jobString>Installe un module synthétiseur de smokeleaf.</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal_Implant.label>installer un module synthétiseur de smokeleaf</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a smokeleaf synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal_Implant.description>Installer un module synthétiseur de smokeleaf dans l'emplacement utilitaire de la partie du corps.</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing smokeleaf synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal_Implant.jobString>Installe un module synthétiseur de smokeleaf.</BM_SpacerSmokeleafSynthesizerUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install go-juice synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal.label>installer un module synthétiseur de Go-Juice</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a go-juice synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal.description>Installer un module synthétiseur de Go-Juice dans l'emplacement utilitaire de la partie du corps.</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal.jobString>Installe un module synthétiseur de Go-Juice.</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal_Implant.label>installer un module synthétiseur de Go-Juice</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a go-juice synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal_Implant.description>Installer un module synthétiseur de Go-Juice dans l'emplacement utilitaire de la partie du corps.</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing go-juice synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal_Implant.jobString>Installe un module synthétiseur de Go-Juice.</BM_SpacerGoJuiceSynthesizerUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install wake-up synthesizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal.label>installer un module synthétiseur de Wake-up</BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a wake-up synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal.description>Installer un module synthétiseur de Wake-up dans l'emplacement utilitaire de la partie du corps.</BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal.jobString>Installe un module synthétiseur de Wake-up.</BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal_Implant.label>installer un module synthétiseur de Wake-up</BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a wake-up synthesizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal_Implant.description>Installer un module synthétiseur de Wake-up dans l'emplacement utilitaire de la partie du corps.</BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing wake-up synthesizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal_Implant.jobString>Installe un module synthétiseur de Wake-up.</BM_SpacerWakeUpSynthesizerUtilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

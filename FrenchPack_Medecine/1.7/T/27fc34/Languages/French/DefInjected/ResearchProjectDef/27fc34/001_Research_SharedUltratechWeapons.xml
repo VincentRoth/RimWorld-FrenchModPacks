@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>subject->module enhancement</li>
+    <li>subject_story->analyzed [bm_ultratech_weapons]s and replicated the technology to craft various combat-oriented body enhancements</li>
+    <li>subject_story->learned to repurpose ultra-advanced weaponry dropped by fallen enemies due to a resource shortage</li>
+    <li>subject_story->attempted to reverse-engineer [bm_ultratech_weapons]s and repurposed their components for implant production</li>
+    <li>subject_story->developed unique combat implants using [bm_ultratech_weapons] blueprints as a base</li>
+    <li>bm_ultratech_weapons->ultratech weapon</li>
+    <li>bm_ultratech_weapons->glitterworld firearm</li>
+    <li>bm_ultratech_weapons->plasmasword</li>
+    <li>bm_ultratech_weapons->monosword</li>
+    <li>bm_ultratech_weapons->zeushammer</li>
+    <li>bm_ultratech_weapons->laser saber</li>
+    <li>subject_gerund->repurposing ultratech weapon components</li>
+    <li>subject_gerund->assembling ultratech-level bionic modules</li>
+   -->
+  <!-- Conserver tels quels : [bm_ultratech_weapons] -->
+  <BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings>
+    <li>subject-&gt;l'amélioration de modules</li>
+    <li>subject_story-&gt;a analysé en détail [bm_ultratech_weapons] et en a reproduit la technologie pour fabriquer diverses améliorations corporelles de combat</li>
+    <li>subject_story-&gt;a appris, faute de ressources, à réutiliser les armes ultra-avancées laissées par les ennemis tombés au combat</li>
+    <li>subject_story-&gt;a tenté de percer par rétro-ingénierie les secrets que cachait [bm_ultratech_weapons] et en a réutilisé les composants pour produire des implants</li>
+    <li>subject_story-&gt;a mis au point des implants de combat uniques à partir de plans prévus pour [bm_ultratech_weapons]</li>
+    <li>bm_ultratech_weapons-&gt;une arme ultratech</li>
+    <li>bm_ultratech_weapons-&gt;une arme à feu de monde étincelant</li>
+    <li>bm_ultratech_weapons-&gt;une épée plasmique</li>
+    <li>bm_ultratech_weapons-&gt;une épée mono-moléculaire</li>
+    <li>bm_ultratech_weapons-&gt;un marteau de Zeus</li>
+    <li>bm_ultratech_weapons-&gt;un sabre laser</li>
+    <li>subject_gerund-&gt;en réutilisant des composants d'armes ultratech</li>
+    <li>subject_gerund-&gt;en assemblant des modules bioniques de niveau ultratech</li>
+  </BM_SpacerBionicImplants_UltratechRepurposing.generalRules.rulesStrings></LanguageData>

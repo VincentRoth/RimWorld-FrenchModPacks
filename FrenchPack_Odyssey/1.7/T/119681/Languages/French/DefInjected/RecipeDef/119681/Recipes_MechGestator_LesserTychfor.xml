@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Drone.jobString>Produit un mécanoïde.</Drone.jobString>
+
+  <!-- EN: gestate drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Drone.label>produire un drone</Drone.label>
+
+  <!-- EN: Gestate a drone mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Drone.description>Produire un mécanoïde drone.</Drone.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Compiler.jobString>Produit un mécanoïde.</Compiler.jobString>
+
+  <!-- EN: gestate compiler -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Compiler.label>produire un compilateur</Compiler.label>
+
+  <!-- EN: Gestate a compiler mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Compiler.description>Produire un mécanoïde compilateur.</Compiler.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Cyborg.jobString>Produit un mécanoïde.</Cyborg.jobString>
+
+  <!-- EN: gestate cyborg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Cyborg.label>produire un cyborg</Cyborg.label>
+
+  <!-- EN: Gestate a cyborg mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Cyborg.description>Produire un mécanoïde cyborg.</Cyborg.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Hulk.jobString>Produit un mécanoïde.</Hulk.jobString>
+
+  <!-- EN: gestate hulk -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Hulk.label>produire un colosse</Hulk.label>
+
+  <!-- EN: Gestate a hulk mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Hulk.description>Produire un mécanoïde colosse.</Hulk.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <CompilerMajor.jobString>Produit un mécanoïde.</CompilerMajor.jobString>
+
+  <!-- EN: gestate compiler major -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <CompilerMajor.label>produire un compilateur major</CompilerMajor.label>
+
+  <!-- EN: Gestate a compiler major mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <CompilerMajor.description>Produire un mécanoïde compilateur major.</CompilerMajor.description>
+
+</LanguageData>

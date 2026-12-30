@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pfhor mechanoid -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <PfhorMechanoid.label>mécanoïde pfhor</PfhorMechanoid.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: center sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.reinforcedmechanoid2) : à relire -->
+  <PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.center_sight_sensor.customLabel>capteur optique central</PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.center_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</PfhorMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: left mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>épaule gauche mécanique</PfhorMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>
+
+  <!-- EN: left arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>bras gauche</PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>main gauche</PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>
+
+  <!-- EN: left middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>majeur gauche</PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+
+  <!-- EN: left index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>index gauche</PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+
+  <!-- EN: left thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>pouce gauche</PfhorMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+
+  <!-- EN: right mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>épaule droite mécanique</PfhorMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>
+
+  <!-- EN: right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>bras droit</PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>main droite</PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>
+
+  <!-- EN: right middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>majeur droit</PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+
+  <!-- EN: right index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>index droit</PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+
+  <!-- EN: right thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>pouce droit</PfhorMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+
+  <!-- EN: left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <PfhorMechanoid.corePart.parts.left_leg.customLabel>jambe gauche</PfhorMechanoid.corePart.parts.left_leg.customLabel>
+
+  <!-- EN: left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</PfhorMechanoid.corePart.parts.left_leg.parts.left_foot.customLabel>
+
+  <!-- EN: right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <PfhorMechanoid.corePart.parts.right_leg.customLabel>jambe droite</PfhorMechanoid.corePart.parts.right_leg.customLabel>
+
+  <!-- EN: right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorMechanoid.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</PfhorMechanoid.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: pfhor hunter -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <PfhorHunterMechanoid.label>chasseur pfhor</PfhorHunterMechanoid.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: center sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.reinforcedmechanoid2) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.center_sight_sensor.customLabel>capteur optique central</PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.center_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</PfhorHunterMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: left mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>épaule gauche mécanique</PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>
+
+  <!-- EN: left arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>bras gauche</PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>main gauche</PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>
+
+  <!-- EN: left shield -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_shield.customLabel>Bouclier gauche</PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_shield.customLabel>
+
+  <!-- EN: left middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>majeur gauche</PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+
+  <!-- EN: left index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>index gauche</PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+
+  <!-- EN: left thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>pouce gauche</PfhorHunterMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+
+  <!-- EN: right mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>épaule droite mécanique</PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>
+
+  <!-- EN: right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>bras droit</PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>main droite</PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>
+
+  <!-- EN: right shield -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_shield.customLabel>Bouclier droit</PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_shield.customLabel>
+
+  <!-- EN: right middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>majeur droit</PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+
+  <!-- EN: right index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>index droit</PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+
+  <!-- EN: right thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>pouce droit</PfhorHunterMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+
+  <!-- EN: left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_leg.customLabel>jambe gauche</PfhorHunterMechanoid.corePart.parts.left_leg.customLabel>
+
+  <!-- EN: left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</PfhorHunterMechanoid.corePart.parts.left_leg.parts.left_foot.customLabel>
+
+  <!-- EN: right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_leg.customLabel>jambe droite</PfhorHunterMechanoid.corePart.parts.right_leg.customLabel>
+
+  <!-- EN: right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorHunterMechanoid.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</PfhorHunterMechanoid.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: pfhor enforcer -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PfhorEnforcerMechanoid.label>exécuteur pfhor</PfhorEnforcerMechanoid.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: top left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.top_left_sight_sensor.customLabel>capteur optique supérieur gauche</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.top_left_sight_sensor.customLabel>
+
+  <!-- EN: bottom left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.bottom_left_sight_sensor.customLabel>capteur optique inférieur gauche</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.bottom_left_sight_sensor.customLabel>
+
+  <!-- EN: center sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.reinforcedmechanoid2) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.center_sight_sensor.customLabel>capteur optique central</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.center_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: top right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.top_right_sight_sensor.customLabel>capteur optique supérieur droit</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.top_right_sight_sensor.customLabel>
+
+  <!-- EN: bottom right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.bottom_right_sight_sensor.customLabel>capteur optique inférieur droit</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.bottom_right_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</PfhorEnforcerMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: left mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>épaule gauche mécanique</PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>
+
+  <!-- EN: left arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>bras gauche</PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>main gauche</PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>
+
+  <!-- EN: left middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>majeur gauche</PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+
+  <!-- EN: left index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>index gauche</PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+
+  <!-- EN: left thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>pouce gauche</PfhorEnforcerMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+
+  <!-- EN: right mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>épaule droite mécanique</PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>
+
+  <!-- EN: right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>bras droit</PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>main droite</PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>
+
+  <!-- EN: right middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>majeur droit</PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+
+  <!-- EN: right index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>index droit</PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+
+  <!-- EN: right thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>pouce droit</PfhorEnforcerMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+
+  <!-- EN: left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.left_leg.customLabel>jambe gauche</PfhorEnforcerMechanoid.corePart.parts.left_leg.customLabel>
+
+  <!-- EN: left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</PfhorEnforcerMechanoid.corePart.parts.left_leg.parts.left_foot.customLabel>
+
+  <!-- EN: right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.right_leg.customLabel>jambe droite</PfhorEnforcerMechanoid.corePart.parts.right_leg.customLabel>
+
+  <!-- EN: right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorEnforcerMechanoid.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</PfhorEnforcerMechanoid.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: pfhor juggernaut -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <PfhorJuggernautMechanoid.label>juggernaut pfhor</PfhorJuggernautMechanoid.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: center sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.reinforcedmechanoid2) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.center_sight_sensor.customLabel>capteur optique central</PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.center_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</PfhorJuggernautMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: left mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>épaule gauche mécanique</PfhorJuggernautMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>
+
+  <!-- EN: left arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>bras gauche</PfhorJuggernautMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>main gauche</PfhorJuggernautMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>
+
+  <!-- EN: right mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>épaule droite mécanique</PfhorJuggernautMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>
+
+  <!-- EN: right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>bras droit</PfhorJuggernautMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <PfhorJuggernautMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>main droite</PfhorJuggernautMechanoid.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>
+
+  <!-- EN: left leg joint -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PfhorJuggernautMechanoid.corePart.parts.left_leg_joint.customLabel>articulation de jambe gauche</PfhorJuggernautMechanoid.corePart.parts.left_leg_joint.customLabel>
+
+  <!-- EN: left hoverjet -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PfhorJuggernautMechanoid.corePart.parts.left_leg_joint.parts.left_hoverjet.customLabel>réacteur porteur gauche</PfhorJuggernautMechanoid.corePart.parts.left_leg_joint.parts.left_hoverjet.customLabel>
+
+  <!-- EN: right leg joint -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <PfhorJuggernautMechanoid.corePart.parts.right_leg_joint.customLabel>articulation de jambe droite</PfhorJuggernautMechanoid.corePart.parts.right_leg_joint.customLabel>
+
+  <!-- EN: right hoverjet -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PfhorJuggernautMechanoid.corePart.parts.right_leg_joint.parts.right_hoverjet.customLabel>réacteur porteur droit</PfhorJuggernautMechanoid.corePart.parts.right_leg_joint.parts.right_hoverjet.customLabel>
+
+</LanguageData>

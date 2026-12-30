@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerChempowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChempowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Power -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerChempowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Énergie</BM_SpacerChempowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: chempower module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerChempowerPowerModule.label>module d'énergie chimique</BM_SpacerChempowerPowerModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial spine replacement. This particular model is capable of greatly enhancing its host's body by supplying it with additional energy produced by a miniature chemfuel generator. It has to be regularly fueled with chemfuel in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerChempowerPowerModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce modèle est capable d'améliorer grandement le corps de son porteur en lui fournissant un surplus d'énergie, produit par un générateur miniature à chemfuel. Il doit être régulièrement ravitaillé en chemfuel pour fonctionner.</BM_SpacerChempowerPowerModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAtomipowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAtomipowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Power -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAtomipowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Énergie</BM_SpacerAtomipowerPowerModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: atompower module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerAtomipowerPowerModule.label>module d'énergie atomique</BM_SpacerAtomipowerPowerModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial spine replacement. This particular model is capable of greatly enhancing its host's body by supplying it with additional energy produced by a miniature nuclear generator. It has to be regularly fueled with uranium in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerAtomipowerPowerModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce modèle est capable d'améliorer grandement le corps de son porteur en lui fournissant un surplus d'énergie, produit par un générateur nucléaire miniature. Il doit être régulièrement ravitaillé en uranium pour fonctionner.</BM_SpacerAtomipowerPowerModule.description>
+
+</LanguageData>

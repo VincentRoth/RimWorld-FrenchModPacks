@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.label>drone extincteur</Drone_FirefoamPopper.label>
+
+  <!-- EN: extinguisher drones -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <Drone_FirefoamPopper.labelPlural>drones extincteurs</Drone_FirefoamPopper.labelPlural>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.labelMale>drone extincteur</Drone_FirefoamPopper.labelMale>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.labelMalePlural>drones extincteurs</Drone_FirefoamPopper.labelMalePlural>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.labelFemale>drone extincteur</Drone_FirefoamPopper.labelFemale>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.labelFemalePlural>drones extincteurs</Drone_FirefoamPopper.labelFemalePlural>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.lifeStages.0.label>drone extincteur</Drone_FirefoamPopper.lifeStages.0.label>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.lifeStages.0.labelPlural>drones extincteurs</Drone_FirefoamPopper.lifeStages.0.labelPlural>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.lifeStages.0.labelMale>drone extincteur</Drone_FirefoamPopper.lifeStages.0.labelMale>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.lifeStages.0.labelMalePlural>drones extincteurs</Drone_FirefoamPopper.lifeStages.0.labelMalePlural>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.lifeStages.0.labelFemale>drone extincteur</Drone_FirefoamPopper.lifeStages.0.labelFemale>
+
+  <!-- EN: extinguisher drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Drone_FirefoamPopper.lifeStages.0.labelFemalePlural>drones extincteurs</Drone_FirefoamPopper.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

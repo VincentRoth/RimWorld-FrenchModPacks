@@ -1,0 +1,724 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.label>militoïde avancé</Mech_AdvancedMilitor.label>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.labelPlural>militoïdes avancés</Mech_AdvancedMilitor.labelPlural>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.labelMale>militoïde avancé</Mech_AdvancedMilitor.labelMale>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.labelMalePlural>militoïdes avancés</Mech_AdvancedMilitor.labelMalePlural>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.labelFemale>militoïde avancé</Mech_AdvancedMilitor.labelFemale>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.labelFemalePlural>militoïdes avancés</Mech_AdvancedMilitor.labelFemalePlural>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.0.label>militoïde avancé</Mech_AdvancedMilitor.lifeStages.0.label>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.1.label>militoïde avancé</Mech_AdvancedMilitor.lifeStages.1.label>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.0.labelPlural>militoïdes avancés</Mech_AdvancedMilitor.lifeStages.0.labelPlural>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.1.labelPlural>militoïdes avancés</Mech_AdvancedMilitor.lifeStages.1.labelPlural>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.0.labelMale>militoïde avancé</Mech_AdvancedMilitor.lifeStages.0.labelMale>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.1.labelMale>militoïde avancé</Mech_AdvancedMilitor.lifeStages.1.labelMale>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.0.labelMalePlural>militoïdes avancés</Mech_AdvancedMilitor.lifeStages.0.labelMalePlural>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.1.labelMalePlural>militoïdes avancés</Mech_AdvancedMilitor.lifeStages.1.labelMalePlural>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.0.labelFemale>militoïde avancé</Mech_AdvancedMilitor.lifeStages.0.labelFemale>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.1.labelFemale>militoïde avancé</Mech_AdvancedMilitor.lifeStages.1.labelFemale>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.0.labelFemalePlural>militoïdes avancés</Mech_AdvancedMilitor.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedMilitor.lifeStages.1.labelFemalePlural>militoïdes avancés</Mech_AdvancedMilitor.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.label>manutoïde avancé</Mech_AdvancedLifter.label>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.labelPlural>manutoïdes avancés</Mech_AdvancedLifter.labelPlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.labelMale>manutoïde avancé</Mech_AdvancedLifter.labelMale>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.labelMalePlural>manutoïdes avancés</Mech_AdvancedLifter.labelMalePlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.labelFemale>manutoïde avancé</Mech_AdvancedLifter.labelFemale>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.labelFemalePlural>manutoïdes avancés</Mech_AdvancedLifter.labelFemalePlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.0.label>manutoïde avancé</Mech_AdvancedLifter.lifeStages.0.label>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.1.label>manutoïde avancé</Mech_AdvancedLifter.lifeStages.1.label>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.0.labelPlural>manutoïdes avancés</Mech_AdvancedLifter.lifeStages.0.labelPlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.1.labelPlural>manutoïdes avancés</Mech_AdvancedLifter.lifeStages.1.labelPlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.0.labelMale>manutoïde avancé</Mech_AdvancedLifter.lifeStages.0.labelMale>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.1.labelMale>manutoïde avancé</Mech_AdvancedLifter.lifeStages.1.labelMale>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.0.labelMalePlural>manutoïdes avancés</Mech_AdvancedLifter.lifeStages.0.labelMalePlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.1.labelMalePlural>manutoïdes avancés</Mech_AdvancedLifter.lifeStages.1.labelMalePlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.0.labelFemale>manutoïde avancé</Mech_AdvancedLifter.lifeStages.0.labelFemale>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.1.labelFemale>manutoïde avancé</Mech_AdvancedLifter.lifeStages.1.labelFemale>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.0.labelFemalePlural>manutoïdes avancés</Mech_AdvancedLifter.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedLifter.lifeStages.1.labelFemalePlural>manutoïdes avancés</Mech_AdvancedLifter.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.label>médiktoïde avancé</Mech_AdvancedParamedic.label>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.labelPlural>médiktoïdes avancés</Mech_AdvancedParamedic.labelPlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.labelMale>médiktoïde avancé</Mech_AdvancedParamedic.labelMale>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.labelMalePlural>médiktoïdes avancés</Mech_AdvancedParamedic.labelMalePlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.labelFemale>médiktoïde avancé</Mech_AdvancedParamedic.labelFemale>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.labelFemalePlural>médiktoïdes avancés</Mech_AdvancedParamedic.labelFemalePlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.0.label>médiktoïde avancé</Mech_AdvancedParamedic.lifeStages.0.label>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.1.label>médiktoïde avancé</Mech_AdvancedParamedic.lifeStages.1.label>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.0.labelPlural>médiktoïdes avancés</Mech_AdvancedParamedic.lifeStages.0.labelPlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.1.labelPlural>médiktoïdes avancés</Mech_AdvancedParamedic.lifeStages.1.labelPlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.0.labelMale>médiktoïde avancé</Mech_AdvancedParamedic.lifeStages.0.labelMale>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.1.labelMale>médiktoïde avancé</Mech_AdvancedParamedic.lifeStages.1.labelMale>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.0.labelMalePlural>médiktoïdes avancés</Mech_AdvancedParamedic.lifeStages.0.labelMalePlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.1.labelMalePlural>médiktoïdes avancés</Mech_AdvancedParamedic.lifeStages.1.labelMalePlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.0.labelFemale>médiktoïde avancé</Mech_AdvancedParamedic.lifeStages.0.labelFemale>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.1.labelFemale>médiktoïde avancé</Mech_AdvancedParamedic.lifeStages.1.labelFemale>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.0.labelFemalePlural>médiktoïdes avancés</Mech_AdvancedParamedic.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Mech_AdvancedParamedic.lifeStages.1.labelFemalePlural>médiktoïdes avancés</Mech_AdvancedParamedic.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.label>tunnelier avancé</Mech_AdvancedTunneler.label>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.labelPlural>tunneliers avancés</Mech_AdvancedTunneler.labelPlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.labelMale>tunnelier avancé</Mech_AdvancedTunneler.labelMale>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.labelMalePlural>tunneliers avancés</Mech_AdvancedTunneler.labelMalePlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.labelFemale>tunnelier avancé</Mech_AdvancedTunneler.labelFemale>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.labelFemalePlural>tunneliers avancés</Mech_AdvancedTunneler.labelFemalePlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.0.label>tunnelier avancé</Mech_AdvancedTunneler.lifeStages.0.label>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.1.label>tunnelier avancé</Mech_AdvancedTunneler.lifeStages.1.label>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.0.labelPlural>tunneliers avancés</Mech_AdvancedTunneler.lifeStages.0.labelPlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.1.labelPlural>tunneliers avancés</Mech_AdvancedTunneler.lifeStages.1.labelPlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.0.labelMale>tunnelier avancé</Mech_AdvancedTunneler.lifeStages.0.labelMale>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.1.labelMale>tunnelier avancé</Mech_AdvancedTunneler.lifeStages.1.labelMale>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.0.labelMalePlural>tunneliers avancés</Mech_AdvancedTunneler.lifeStages.0.labelMalePlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.1.labelMalePlural>tunneliers avancés</Mech_AdvancedTunneler.lifeStages.1.labelMalePlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.0.labelFemale>tunnelier avancé</Mech_AdvancedTunneler.lifeStages.0.labelFemale>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.1.labelFemale>tunnelier avancé</Mech_AdvancedTunneler.lifeStages.1.labelFemale>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.0.labelFemalePlural>tunneliers avancés</Mech_AdvancedTunneler.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedTunneler.lifeStages.1.labelFemalePlural>tunneliers avancés</Mech_AdvancedTunneler.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.label>fabritoïde avancé</Mech_AdvancedFabricor.label>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.labelPlural>fabritoïdes avancés</Mech_AdvancedFabricor.labelPlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.labelMale>fabritoïde avancé</Mech_AdvancedFabricor.labelMale>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.labelMalePlural>fabritoïdes avancés</Mech_AdvancedFabricor.labelMalePlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.labelFemale>fabritoïde avancé</Mech_AdvancedFabricor.labelFemale>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.labelFemalePlural>fabritoïdes avancés</Mech_AdvancedFabricor.labelFemalePlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.0.label>fabritoïde avancé</Mech_AdvancedFabricor.lifeStages.0.label>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.1.label>fabritoïde avancé</Mech_AdvancedFabricor.lifeStages.1.label>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.0.labelPlural>fabritoïdes avancés</Mech_AdvancedFabricor.lifeStages.0.labelPlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.1.labelPlural>fabritoïdes avancés</Mech_AdvancedFabricor.lifeStages.1.labelPlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.0.labelMale>fabritoïde avancé</Mech_AdvancedFabricor.lifeStages.0.labelMale>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.1.labelMale>fabritoïde avancé</Mech_AdvancedFabricor.lifeStages.1.labelMale>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.0.labelMalePlural>fabritoïdes avancés</Mech_AdvancedFabricor.lifeStages.0.labelMalePlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.1.labelMalePlural>fabritoïdes avancés</Mech_AdvancedFabricor.lifeStages.1.labelMalePlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.0.labelFemale>fabritoïde avancé</Mech_AdvancedFabricor.lifeStages.0.labelFemale>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.1.labelFemale>fabritoïde avancé</Mech_AdvancedFabricor.lifeStages.1.labelFemale>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.0.labelFemalePlural>fabritoïdes avancés</Mech_AdvancedFabricor.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedFabricor.lifeStages.1.labelFemalePlural>fabritoïdes avancés</Mech_AdvancedFabricor.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.label>nettoïde avancé</Mech_AdvancedCleansweeper.label>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.labelPlural>nettoïdes avancés</Mech_AdvancedCleansweeper.labelPlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.labelMale>nettoïde avancé</Mech_AdvancedCleansweeper.labelMale>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.labelMalePlural>nettoïdes avancés</Mech_AdvancedCleansweeper.labelMalePlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.labelFemale>nettoïde avancé</Mech_AdvancedCleansweeper.labelFemale>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.labelFemalePlural>nettoïdes avancés</Mech_AdvancedCleansweeper.labelFemalePlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.0.label>nettoïde avancé</Mech_AdvancedCleansweeper.lifeStages.0.label>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.1.label>nettoïde avancé</Mech_AdvancedCleansweeper.lifeStages.1.label>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.0.labelPlural>nettoïdes avancés</Mech_AdvancedCleansweeper.lifeStages.0.labelPlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.1.labelPlural>nettoïdes avancés</Mech_AdvancedCleansweeper.lifeStages.1.labelPlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.0.labelMale>nettoïde avancé</Mech_AdvancedCleansweeper.lifeStages.0.labelMale>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.1.labelMale>nettoïde avancé</Mech_AdvancedCleansweeper.lifeStages.1.labelMale>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.0.labelMalePlural>nettoïdes avancés</Mech_AdvancedCleansweeper.lifeStages.0.labelMalePlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.1.labelMalePlural>nettoïdes avancés</Mech_AdvancedCleansweeper.lifeStages.1.labelMalePlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.0.labelFemale>nettoïde avancé</Mech_AdvancedCleansweeper.lifeStages.0.labelFemale>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.1.labelFemale>nettoïde avancé</Mech_AdvancedCleansweeper.lifeStages.1.labelFemale>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.0.labelFemalePlural>nettoïdes avancés</Mech_AdvancedCleansweeper.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedCleansweeper.lifeStages.1.labelFemalePlural>nettoïdes avancés</Mech_AdvancedCleansweeper.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.label>agritoïde avancé</Mech_AdvancedAgrihand.label>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.labelPlural>agritoïdes avancés</Mech_AdvancedAgrihand.labelPlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.labelMale>agritoïde avancé</Mech_AdvancedAgrihand.labelMale>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.labelMalePlural>agritoïdes avancés</Mech_AdvancedAgrihand.labelMalePlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.labelFemale>agritoïde avancé</Mech_AdvancedAgrihand.labelFemale>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.labelFemalePlural>agritoïdes avancés</Mech_AdvancedAgrihand.labelFemalePlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.0.label>agritoïde avancé</Mech_AdvancedAgrihand.lifeStages.0.label>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.1.label>agritoïde avancé</Mech_AdvancedAgrihand.lifeStages.1.label>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.0.labelPlural>agritoïdes avancés</Mech_AdvancedAgrihand.lifeStages.0.labelPlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.1.labelPlural>agritoïdes avancés</Mech_AdvancedAgrihand.lifeStages.1.labelPlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.0.labelMale>agritoïde avancé</Mech_AdvancedAgrihand.lifeStages.0.labelMale>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.1.labelMale>agritoïde avancé</Mech_AdvancedAgrihand.lifeStages.1.labelMale>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.0.labelMalePlural>agritoïdes avancés</Mech_AdvancedAgrihand.lifeStages.0.labelMalePlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.1.labelMalePlural>agritoïdes avancés</Mech_AdvancedAgrihand.lifeStages.1.labelMalePlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.0.labelFemale>agritoïde avancé</Mech_AdvancedAgrihand.lifeStages.0.labelFemale>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.1.labelFemale>agritoïde avancé</Mech_AdvancedAgrihand.lifeStages.1.labelFemale>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.0.labelFemalePlural>agritoïdes avancés</Mech_AdvancedAgrihand.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Mech_AdvancedAgrihand.lifeStages.1.labelFemalePlural>agritoïdes avancés</Mech_AdvancedAgrihand.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.label>constructoïde avancé</Mech_AdvancedConstructoid.label>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.labelPlural>constructoïdes avancés</Mech_AdvancedConstructoid.labelPlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.labelMale>constructoïde avancé</Mech_AdvancedConstructoid.labelMale>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.labelMalePlural>constructoïdes avancés</Mech_AdvancedConstructoid.labelMalePlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.labelFemale>constructoïde avancé</Mech_AdvancedConstructoid.labelFemale>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.labelFemalePlural>constructoïdes avancés</Mech_AdvancedConstructoid.labelFemalePlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.0.label>constructoïde avancé</Mech_AdvancedConstructoid.lifeStages.0.label>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.1.label>constructoïde avancé</Mech_AdvancedConstructoid.lifeStages.1.label>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.0.labelPlural>constructoïdes avancés</Mech_AdvancedConstructoid.lifeStages.0.labelPlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.1.labelPlural>constructoïdes avancés</Mech_AdvancedConstructoid.lifeStages.1.labelPlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.0.labelMale>constructoïde avancé</Mech_AdvancedConstructoid.lifeStages.0.labelMale>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.1.labelMale>constructoïde avancé</Mech_AdvancedConstructoid.lifeStages.1.labelMale>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.0.labelMalePlural>constructoïdes avancés</Mech_AdvancedConstructoid.lifeStages.0.labelMalePlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.1.labelMalePlural>constructoïdes avancés</Mech_AdvancedConstructoid.lifeStages.1.labelMalePlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.0.labelFemale>constructoïde avancé</Mech_AdvancedConstructoid.lifeStages.0.labelFemale>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.1.labelFemale>constructoïde avancé</Mech_AdvancedConstructoid.lifeStages.1.labelFemale>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.0.labelFemalePlural>constructoïdes avancés</Mech_AdvancedConstructoid.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Mech_AdvancedConstructoid.lifeStages.1.labelFemalePlural>constructoïdes avancés</Mech_AdvancedConstructoid.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

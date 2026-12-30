@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerDetoxifierUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDetoxifierUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerDetoxifierUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerDetoxifierUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: detoxifier module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerDetoxifierUtilityModule.label>module détoxifiant</BM_SpacerDetoxifierUtilityModule.label>
+
+  <!-- EN: An installed detoxifier utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerDetoxifierUtilityModule.description>Un module utilitaire détoxifiant installé.</BM_SpacerDetoxifierUtilityModule.description>
+
+  <!-- EN: detoxifier module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerDetoxifierUtilityModule.labelNoun>module détoxifiant</BM_SpacerDetoxifierUtilityModule.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install zeuskick module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerZeuskickCombatModule_InstallHuman.label>installer un module coup de pied de Zeus</BM_SpacerZeuskickCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a zeuskick module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeuskickCombatModule_InstallHuman.description>Installer un module coup de pied de Zeus dans l'emplacement de combat de la partie du corps.</BM_SpacerZeuskickCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing zeuskick module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeuskickCombatModule_InstallHuman.jobString>Installe un module coup de pied de Zeus.</BM_SpacerZeuskickCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove zeuskick module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerZeuskickCombatModule_RemoveFromReplacement.label>retirer un module coup de pied de Zeus</BM_SpacerZeuskickCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove zeuskick module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerZeuskickCombatModule_RemoveFromReplacement.description>Retirer un module coup de pied de Zeus.</BM_SpacerZeuskickCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing zeuskick module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerZeuskickCombatModule_RemoveFromReplacement.jobString>Retire un module coup de pied de Zeus.</BM_SpacerZeuskickCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: assemble zeukick combat module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <Assemble_BM_SpacerZeuskickCombatModule.label>assembler un module de combat coup de pied de Zeus</Assemble_BM_SpacerZeuskickCombatModule.label>
+
+  <!-- EN: Assemble a zeukick combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerZeuskickCombatModule.description>Assembler un module de combat coup de pied de Zeus.</Assemble_BM_SpacerZeuskickCombatModule.description>
+
+  <!-- EN: Making zeukick module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerZeuskickCombatModule.jobString>Fabrique un module coup de pied de Zeus.</Assemble_BM_SpacerZeuskickCombatModule.jobString>
+
+</LanguageData>

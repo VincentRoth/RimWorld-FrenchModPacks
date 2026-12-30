@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hoverjet -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <IW_Hoverjet.label>réacteur de sustentation</IW_Hoverjet.label>
+
+  <!-- EN: Built-in hoverjet, allowing to effortlessly glide above traps and even the harshest terrain. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IW_Hoverjet.description>Un réacteur de sustentation intégré, qui permet de glisser sans effort au-dessus des pièges et des terrains les plus difficiles.</IW_Hoverjet.description>
+
+  <!-- EN: hoverjet -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <IW_Hoverjet.labelNoun>réacteur de sustentation</IW_Hoverjet.labelNoun>
+
+  <!-- EN: ripper toxin -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IW_RipperToxin.label>toxine d'éventreur</IW_RipperToxin.label>
+
+  <!-- EN: Mechanite toxin coursing through the body. Using the victim as an impromptu mech gestator, it dissolves the host for materials, continously damaging them. Should the gestation finish or the victim die near its completion, a freshly formed ripperling will cut its way out of the host to join the fray.\n\nBeing a toxin, its buildup can be resisted with certain genes and implants. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IW_RipperToxin.description>Une toxine mécanite qui circule dans le corps. Se servant de la victime comme d'un gestateur de mécanoïdes improvisé, elle dissout son hôte pour en tirer des matériaux et le blesse sans cesse. Si la gestation s'achève, ou si la victime meurt peu avant son terme, un éventrelin tout juste formé se fraie un chemin hors de l'hôte pour rejoindre la mêlée.\n\nComme il s'agit d'une toxine, certains gènes et implants permettent de résister à son accumulation.</IW_RipperToxin.description>
+
+  <!-- EN: Gestation progress : -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <IW_RipperToxin.comps.HediffComp_DisplaySeverity.prependString>Progression de la gestation : </IW_RipperToxin.comps.HediffComp_DisplaySeverity.prependString>
+
+  <!-- EN: % complete -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <IW_RipperToxin.comps.HediffComp_DisplaySeverity.appendString> % terminée</IW_RipperToxin.comps.HediffComp_DisplaySeverity.appendString>
+
+  <!-- EN: ripper toxin -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IW_RipperToxin.labelNoun>toxine d'éventreur</IW_RipperToxin.labelNoun>
+
+  <!-- EN: zeal drive -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_ZealDrive.label>module de zèle</IM_ZealDrive.label>
+
+  <!-- EN: Specialized programming adjusting aim by extrapolating target movement based on recent combat data. Growing in intensity with every shot and melee attack, it gradually increases melee and ranged accuracy. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_ZealDrive.description>Une programmation spécialisée qui ajuste la visée en extrapolant les mouvements de la cible à partir des données de combat récentes. Elle gagne en intensité à chaque tir et à chaque attaque de mêlée, et augmente peu à peu la précision en mêlée et à distance.</IM_ZealDrive.description>
+
+  <!-- EN: dormant -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_ZealDrive.stages.dormant.label>inactif</IM_ZealDrive.stages.dormant.label>
+
+  <!-- EN: zeal drive -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_ZealDrive.labelNoun>module de zèle</IM_ZealDrive.labelNoun>
+
+  <!-- EN: rage drive -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_RageDrive.label>module de rage</IM_RageDrive.label>
+
+  <!-- EN: Specialized programming overdriving mechanoid subsystems in response to danger. Growing in intensity proportionally to suffered damage, it gradually increases movement speed, melee damage and melee attack speed.\n\nProne to overstressing the system during high actity levels, potentially causing berserk-inducing malfunctions. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_RageDrive.description>Une programmation spécialisée qui pousse les sous-systèmes du mécanoïde au-delà de leurs limites face au danger. Elle gagne en intensité en proportion des dégâts subis, et augmente peu à peu la vitesse de déplacement, les dégâts en mêlée et la vitesse d'attaque en mêlée.\n\nElle tend à surmener le système quand son activité est élevée, ce qui peut provoquer des dysfonctionnements qui le rendent fou furieux.</IM_RageDrive.description>
+
+  <!-- EN: dormant -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <IM_RageDrive.stages.dormant.label>inactif</IM_RageDrive.stages.dormant.label>
+
+  <!-- EN: rage drive -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_RageDrive.labelNoun>module de rage</IM_RageDrive.labelNoun>
+
+  <!-- EN: undercover infiltrator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <IW_Infiltrator.label>infiltrateur sous couverture</IW_Infiltrator.label>
+
+  <!-- EN: This "person" is in truth a mechanoid hiding behind a facade. It will bide its time until either its disguise gets too damaged, or it judges the moment right to reveal itself.\n\nEven when disguised like this, it should remain vulnurable to EMP shocks - perhaps you can use this against it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IW_Infiltrator.description>Cette « personne » est en réalité un mécanoïde caché derrière une façade. Il attend son heure, jusqu'à ce que son déguisement soit trop abîmé ou qu'il juge le moment venu de se révéler.\n\nMême ainsi déguisé, il devrait rester vulnérable aux chocs IEM : vous pouvez peut-être en tirer parti.</IW_Infiltrator.description>
+
+  <!-- EN: {PAWN_nameDef} is not human - {PAWN_pronoun} is a mechanoid infiltrator hiding behind a bio-mimetic disguise. Deal with {PAWN_objective} however you can before {PAWN_pronoun} discovers {PAWN_pronoun} has been found out and sheds {PAWN_possessive} disguise to attack your colony! -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_objective} {PAWN_possessive} -->
+  <IW_Infiltrator.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>{PAWN_nameDef} n'est pas un être humain : {PAWN_pronoun} est un infiltrateur mécanoïde caché derrière un déguisement biomimétique. Débarrassez-vous de cette menace par tous les moyens avant qu'{PAWN_pronoun} ne se sache démasqué{PAWN_gender ? : e} et ne tombe le masque pour attaquer votre colonie !</IW_Infiltrator.comps.HediffComp_SurgeryInspectable.surgicalDetectionDesc>
+
+  <!-- EN: undercover infiltrator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <IW_Infiltrator.labelNoun>infiltrateur sous couverture</IW_Infiltrator.labelNoun>
+
+  <!-- EN: shed disguise -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <IM_ShedDisguise.label>tomber le masque</IM_ShedDisguise.label>
+
+  <!-- EN: You shouldn't be able to read this. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_ShedDisguise.description>Vous ne devriez pas pouvoir lire ceci.</IM_ShedDisguise.description>
+
+  <!-- EN: Infiltrator Revealed -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <IM_ShedDisguise.comps.HediffComp_Discoverable.discoverLetterLabel>Infiltrateur démasqué</IM_ShedDisguise.comps.HediffComp_Discoverable.discoverLetterLabel>
+
+  <!-- EN: {PAWN_nameDef} has revealed {PAWN_objective}self to be a mechanoid infiltrator - intent on destroying your colony from within! It will try to destroy your base and hunt down any colonist it can find. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_objective} -->
+  <IM_ShedDisguise.comps.HediffComp_Discoverable.discoverLetterText>{PAWN_nameDef} s'est révélé{PAWN_gender ? : e} être un infiltrateur mécanoïde, bien décidé à détruire votre colonie de l'intérieur ! Il tentera de détruire votre base et de traquer tous les colons qu'il trouvera.</IM_ShedDisguise.comps.HediffComp_Discoverable.discoverLetterText>
+
+  <!-- EN: shed disguise -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <IM_ShedDisguise.labelNoun>tomber le masque</IM_ShedDisguise.labelNoun>
+
+  <!-- EN: unmasked -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <IM_Unmasked.label>démasqué</IM_Unmasked.label>
+
+  <!-- EN: You shouldn't be able to read this outside devmode. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_Unmasked.description>Vous ne devriez pas pouvoir lire ceci hors du mode développeur.</IM_Unmasked.description>
+
+  <!-- EN: unmasked -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <IM_Unmasked.labelNoun>démasqué</IM_Unmasked.labelNoun>
+
+  <!-- EN: reactive cloak -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IM_ReactiveCloak.label>camouflage réactif</IM_ReactiveCloak.label>
+
+  <!-- EN: A short-lived optical cloak activated in response to an infiltrator shedding its biomimetic disguise. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_ReactiveCloak.description>Un camouflage optique de courte durée, activé quand un infiltrateur se défait de son déguisement biomimétique.</IM_ReactiveCloak.description>
+
+  <!-- EN: reactive cloak -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IM_ReactiveCloak.labelNoun>camouflage réactif</IM_ReactiveCloak.labelNoun>
+
+  <!-- EN: brain shock? -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IM_InfiltratorBrainShock.label>choc cérébral ?</IM_InfiltratorBrainShock.label>
+
+  <!-- EN: a brain shock? -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IM_InfiltratorBrainShock.labelNoun>un choc cérébral ?</IM_InfiltratorBrainShock.labelNoun>
+
+  <!-- EN: After-effects of an electrical shock to the brain. This is generally caused by feedback from brain implants hit by EMP pulses. With full-body spasms and limbs bending at unnatural angles, this one's symptoms seem unusually severe. Perhaps a medical examination is in order. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_InfiltratorBrainShock.description>Les séquelles d'un choc électrique au cerveau, généralement causées par la rétroaction d'implants cérébraux touchés par des impulsions IEM. Avec des spasmes dans tout le corps et des membres pliés à des angles contre nature, les symptômes semblent ici d'une gravité inhabituelle. Un examen médical s'impose peut-être.</IM_InfiltratorBrainShock.description>
+
+  <!-- EN: deactivated infiltrator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <IM_DeactivatedInfiltrator.label>infiltrateur désactivé</IM_DeactivatedInfiltrator.label>
+
+  <!-- EN: You shouldn't be able to read this outside devmode. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_DeactivatedInfiltrator.description>Vous ne devriez pas pouvoir lire ceci hors du mode développeur.</IM_DeactivatedInfiltrator.description>
+
+  <!-- EN: deactivated infiltrator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <IM_DeactivatedInfiltrator.labelNoun>infiltrateur désactivé</IM_DeactivatedInfiltrator.labelNoun>
+
+  <!-- EN: kill infiltrator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <IM_KillInfiltrator.label>tuer l'infiltrateur</IM_KillInfiltrator.label>
+
+  <!-- EN: You shouldn't be able to read this outside devmode. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_KillInfiltrator.description>Vous ne devriez pas pouvoir lire ceci hors du mode développeur.</IM_KillInfiltrator.description>
+
+  <!-- EN: kill infiltrator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <IM_KillInfiltrator.labelNoun>tuer l'infiltrateur</IM_KillInfiltrator.labelNoun>
+
+</LanguageData>

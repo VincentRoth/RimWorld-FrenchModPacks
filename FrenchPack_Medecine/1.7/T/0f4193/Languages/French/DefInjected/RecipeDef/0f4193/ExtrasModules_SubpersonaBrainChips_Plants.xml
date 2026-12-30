@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make botanist subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerBotanistSubpersonaChip_Produce.label>fabriquer une sous-persona de botaniste</BM_SpacerBotanistSubpersonaChip_Produce.label>
+
+  <!-- EN: Make a botanist subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerBotanistSubpersonaChip_Produce.description>Fabriquer une sous-persona de botaniste.</BM_SpacerBotanistSubpersonaChip_Produce.description>
+
+  <!-- EN: Making botanist subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerBotanistSubpersonaChip_Produce.jobString>Fabrique une sous-persona de botaniste.</BM_SpacerBotanistSubpersonaChip_Produce.jobString>
+
+  <!-- EN: install botanist subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <Install_BM_SpacerBotanistSubpersonaChip.label>installer une sous-persona de botaniste</Install_BM_SpacerBotanistSubpersonaChip.label>
+
+  <!-- EN: Install botanist subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerBotanistSubpersonaChip.description>Installer une sous-persona de botaniste.</Install_BM_SpacerBotanistSubpersonaChip.description>
+
+  <!-- EN: Installing botanist subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerBotanistSubpersonaChip.jobString>Installe une sous-persona de botaniste.</Install_BM_SpacerBotanistSubpersonaChip.jobString>
+
+  <!-- EN: remove botanist subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Remove_BM_SpacerBotanistSubpersonaChip.label>retirer une sous-persona de botaniste</Remove_BM_SpacerBotanistSubpersonaChip.label>
+
+  <!-- EN: Remove botanist subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerBotanistSubpersonaChip.description>Retirer une sous-persona de botaniste.</Remove_BM_SpacerBotanistSubpersonaChip.description>
+
+  <!-- EN: Removing botanist subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerBotanistSubpersonaChip.jobString>Retire une sous-persona de botaniste.</Remove_BM_SpacerBotanistSubpersonaChip.jobString>
+
+</LanguageData>

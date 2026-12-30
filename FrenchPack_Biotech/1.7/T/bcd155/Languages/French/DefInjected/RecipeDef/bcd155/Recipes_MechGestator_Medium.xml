@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Slinger.jobString>Produit un mécanoïde.</LFM_Slinger.jobString>
+
+  <!-- EN: gestate slinger -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <LFM_Slinger.label>produire un frondeur</LFM_Slinger.label>
+
+  <!-- EN: Gestate a slinger mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LFM_Slinger.description>Produire un mécanoïde frondeur.</LFM_Slinger.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_RocketSlinger.jobString>Produit un mécanoïde.</LFM_RocketSlinger.jobString>
+
+  <!-- EN: gestate rocket slinger -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <LFM_RocketSlinger.label>produire un frondeur à réaction</LFM_RocketSlinger.label>
+
+  <!-- EN: Gestate a rocket slinger mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LFM_RocketSlinger.description>Produire un mécanoïde frondeur à réaction.</LFM_RocketSlinger.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Arbiter.jobString>Produit un mécanoïde.</LFM_Arbiter.jobString>
+
+  <!-- EN: gestate arbiter -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <LFM_Arbiter.label>produire un arbitre</LFM_Arbiter.label>
+
+  <!-- EN: Gestate an arbiter mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LFM_Arbiter.description>Produire un mécanoïde arbitre.</LFM_Arbiter.description>
+
+</LanguageData>

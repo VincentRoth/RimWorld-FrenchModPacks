@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAlcoholSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerAlcoholSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Alcohol synthesizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule.label>module synthétiseur d'alcool</BM_SpacerAlcoholSynthesizerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a liver or any compatible artificial liver replacement. This particular model is capable of synthesizing alcohol and releasing it into the body. It's able to suppress alcohol cravings, but properly curing an addiction is not possible with an implant such as this one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le foie ou dans tout foie artificiel compatible. Ce modèle est capable de synthétiser de l'alcool et de le libérer dans l'organisme. Il peut calmer l'envie d'alcool, mais un tel implant ne permet pas de guérir vraiment une addiction.</BM_SpacerAlcoholSynthesizerUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPsychiteSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerPsychiteSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Psychite synthesizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule.label>module synthétiseur de psychoïde</BM_SpacerPsychiteSynthesizerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a liver or any compatible artificial liver replacement. This particular model is capable of synthesizing small doses of substances similar in composition to well-known psychite products and releasing them into the body. It’s able to suppress psychite cravings, but properly curing an addiction is not possible with an implant such as this one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le foie ou dans tout foie artificiel compatible. Ce modèle est capable de synthétiser de petites doses de substances dont la composition se rapproche des produits bien connus à base de psychoïde et de les libérer dans l'organisme. Il peut calmer l'envie de psychoïde, mais un tel implant ne permet pas de guérir vraiment une addiction.</BM_SpacerPsychiteSynthesizerUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeleafSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerSmokeleafSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Smokeleaf synthesizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule.label>module synthétiseur de smokeleaf</BM_SpacerSmokeleafSynthesizerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a liver or any compatible artificial liver replacement. This particular model is capable of synthesizing small doses of substances similar in composition to well-known smokeleaf products and releasing them into the body. It's able to suppress smokeleaf cravings, but properly curing an addiction is not possible with an implant such as this one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le foie ou dans tout foie artificiel compatible. Ce modèle est capable de synthétiser de petites doses de substances dont la composition se rapproche des produits bien connus à base de smokeleaf et de les libérer dans l'organisme. Il peut calmer l'envie de smokeleaf, mais un tel implant ne permet pas de guérir vraiment une addiction.</BM_SpacerSmokeleafSynthesizerUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerGoJuiceSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerGoJuiceSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: go-juice synthesizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule.label>module synthétiseur de Go-Juice</BM_SpacerGoJuiceSynthesizerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a liver or any compatible artificial liver replacement. This particular model is capable of synthesizing small doses of go-juice and releasing them into the body. It's able to suppress go-juice cravings, but properly curing an addiction is not possible with an implant such as this one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le foie ou dans tout foie artificiel compatible. Ce modèle est capable de synthétiser de petites doses de Go-Juice et de les libérer dans l'organisme. Il peut calmer l'envie de Go-Juice, mais un tel implant ne permet pas de guérir vraiment une addiction.</BM_SpacerGoJuiceSynthesizerUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerWakeUpSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerWakeUpSynthesizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: wake-up synthesizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule.label>module synthétiseur de Wake-up</BM_SpacerWakeUpSynthesizerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a liver or any compatible artificial liver replacement. This particular model is capable of synthesizing small doses of wake-up and releasing them into the body. It’s able to suppress wake-up cravings, but properly curing an addiction is not possible with an implant such as this one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerWakeUpSynthesizerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le foie ou dans tout foie artificiel compatible. Ce modèle est capable de synthétiser de petites doses de Wake-up et de les libérer dans l'organisme. Il peut calmer l'envie de Wake-up, mais un tel implant ne permet pas de guérir vraiment une addiction.</BM_SpacerWakeUpSynthesizerUtilityModule.description>
+
+</LanguageData>

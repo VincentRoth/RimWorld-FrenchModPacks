@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install carrier module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerCarrierUtilityModule_InstallHuman.label>installer un module de transport</BM_SpacerCarrierUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a carrier module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCarrierUtilityModule_InstallHuman.description>Installer un module de transport dans l'emplacement utilitaire de la partie du corps.</BM_SpacerCarrierUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing carrier module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCarrierUtilityModule_InstallHuman.jobString>Installe un module de transport.</BM_SpacerCarrierUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install carrier module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerCarrierUtilityModule_InstallAnimal.label>installer un module de transport</BM_SpacerCarrierUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a carrier module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCarrierUtilityModule_InstallAnimal.description>Installer un module de transport dans l'emplacement utilitaire de la partie du corps.</BM_SpacerCarrierUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing carrier module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCarrierUtilityModule_InstallAnimal.jobString>Installe un module de transport.</BM_SpacerCarrierUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: remove carrier module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerCarrierUtilityModule_RemoveFromReplacement.label>retirer un module de transport</BM_SpacerCarrierUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove carrier module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCarrierUtilityModule_RemoveFromReplacement.description>Retirer un module de transport.</BM_SpacerCarrierUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing carrier module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCarrierUtilityModule_RemoveFromReplacement.jobString>Retire un module de transport.</BM_SpacerCarrierUtilityModule_RemoveFromReplacement.jobString>
+
+</LanguageData>

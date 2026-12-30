@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Damage applied on attackers: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyroweaveSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Dégâts infligés aux assaillants :</BM_SpacerPyroweaveSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Flame -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyroweaveSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Flamme</BM_SpacerPyroweaveSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyroweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPyroweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyroweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerPyroweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: pyroweave module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerPyroweaveSupportModule.label>module pyrotrame</BM_SpacerPyroweaveSupportModule.label>
+
+  <!-- EN: An installed pyroweave support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPyroweaveSupportModule.description>Un module de soutien pyrotrame installé.</BM_SpacerPyroweaveSupportModule.description>
+
+  <!-- EN: pyroweave module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerPyroweaveSupportModule.labelNoun>module pyrotrame</BM_SpacerPyroweaveSupportModule.labelNoun>
+
+  <!-- EN: Damage applied on attackers: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagweaveSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Dégâts infligés aux assaillants :</BM_SpacerMagweaveSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -EMP -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagweaveSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -IEM</BM_SpacerMagweaveSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMagweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerMagweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: magweave module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerMagweaveSupportModule.label>module magtrame</BM_SpacerMagweaveSupportModule.label>
+
+  <!-- EN: An installed magweave support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMagweaveSupportModule.description>Un module de soutien magtrame installé.</BM_SpacerMagweaveSupportModule.description>
+
+  <!-- EN: magweave module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerMagweaveSupportModule.labelNoun>module magtrame</BM_SpacerMagweaveSupportModule.labelNoun>
+
+  <!-- EN: Conditions applied on attackers: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryoweaveSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Affections infligées aux assaillants :</BM_SpacerCryoweaveSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Hypothermia -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryoweaveSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Hypothermie</BM_SpacerCryoweaveSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryoweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCryoweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryoweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerCryoweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: cryoweave module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerCryoweaveSupportModule.label>module cryotrame</BM_SpacerCryoweaveSupportModule.label>
+
+  <!-- EN: An installed cryoweave support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerCryoweaveSupportModule.description>Un module de soutien cryotrame installé.</BM_SpacerCryoweaveSupportModule.description>
+
+  <!-- EN: cryoweave module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerCryoweaveSupportModule.labelNoun>module cryotrame</BM_SpacerCryoweaveSupportModule.labelNoun>
+
+  <!-- EN: Conditions applied on attackers: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxweaveSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Affections infligées aux assaillants :</BM_SpacerToxweaveSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Toxic buildup -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxweaveSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Accumulation toxique</BM_SpacerToxweaveSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerToxweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerToxweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerToxweaveSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: toxweave module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerToxweaveSupportModule.label>module toxtrame</BM_SpacerToxweaveSupportModule.label>
+
+  <!-- EN: An installed toxweave support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerToxweaveSupportModule.description>Un module de soutien toxtrame installé.</BM_SpacerToxweaveSupportModule.description>
+
+  <!-- EN: toxweave module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerToxweaveSupportModule.labelNoun>module toxtrame</BM_SpacerToxweaveSupportModule.labelNoun>
+
+</LanguageData>

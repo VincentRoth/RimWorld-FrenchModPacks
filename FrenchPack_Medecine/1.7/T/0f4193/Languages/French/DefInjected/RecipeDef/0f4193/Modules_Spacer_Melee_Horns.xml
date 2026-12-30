@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install powerslash horn module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallHuman.label>installer un module corne tranchante énergétique</BM_SpacerPowerSlashHornCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a powerslash horn module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallHuman.description>Installer un module corne tranchante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerSlashHornCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing powerslash horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallHuman.jobString>Installe un module corne tranchante énergétique.</BM_SpacerPowerSlashHornCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install powerslash horn module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallHuman_Implant.label>installer un module corne tranchante énergétique</BM_SpacerPowerSlashHornCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a powerslash horn module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallHuman_Implant.description>Installer un module corne tranchante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerSlashHornCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing powerslash horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallHuman_Implant.jobString>Installe un module corne tranchante énergétique.</BM_SpacerPowerSlashHornCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove powerslash horn module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerPowerSlashHornCombatModule_RemoveFromReplacement.label>retirer un module corne tranchante énergétique</BM_SpacerPowerSlashHornCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove powerslash horn module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerSlashHornCombatModule_RemoveFromReplacement.description>Retirer un module corne tranchante énergétique.</BM_SpacerPowerSlashHornCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing powerslash horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerSlashHornCombatModule_RemoveFromReplacement.jobString>Retire un module corne tranchante énergétique.</BM_SpacerPowerSlashHornCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove powerslash horn module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerPowerSlashHornCombatModule_RemoveFromNatural.label>retirer un module corne tranchante énergétique</BM_SpacerPowerSlashHornCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove powerslash horn module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerSlashHornCombatModule_RemoveFromNatural.description>Retirer un module corne tranchante énergétique.</BM_SpacerPowerSlashHornCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing powerslash horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerSlashHornCombatModule_RemoveFromNatural.jobString>Retire un module corne tranchante énergétique.</BM_SpacerPowerSlashHornCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install powerstrike horn module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallHuman.label>installer un module corne percutante énergétique</BM_SpacerPowerStrikeHornCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a powerstrike horn module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallHuman.description>Installer un module corne percutante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerStrikeHornCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallHuman.jobString>Installe un module corne percutante énergétique.</BM_SpacerPowerStrikeHornCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallHuman_Implant.label>installer un module corne percutante énergétique</BM_SpacerPowerStrikeHornCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a powerstrike horn module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallHuman_Implant.description>Installer un module corne percutante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerStrikeHornCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallHuman_Implant.jobString>Installe un module corne percutante énergétique.</BM_SpacerPowerStrikeHornCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove powerstrike horn module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPowerStrikeHornCombatModule_RemoveFromReplacement.label>retirer un module corne percutante énergétique</BM_SpacerPowerStrikeHornCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerStrikeHornCombatModule_RemoveFromReplacement.description>Retirer un module corne percutante énergétique.</BM_SpacerPowerStrikeHornCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerStrikeHornCombatModule_RemoveFromReplacement.jobString>Retire un module corne percutante énergétique.</BM_SpacerPowerStrikeHornCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove powerstrike horn module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPowerStrikeHornCombatModule_RemoveFromNatural.label>retirer un module corne percutante énergétique</BM_SpacerPowerStrikeHornCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerStrikeHornCombatModule_RemoveFromNatural.description>Retirer un module corne percutante énergétique.</BM_SpacerPowerStrikeHornCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerStrikeHornCombatModule_RemoveFromNatural.jobString>Retire un module corne percutante énergétique.</BM_SpacerPowerStrikeHornCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install powerslash horn module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallAnimal.label>installer un module corne tranchante énergétique</BM_SpacerPowerSlashHornCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a powerslash horn module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallAnimal.description>Installer un module corne tranchante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerSlashHornCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing powerslash horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallAnimal.jobString>Installe un module corne tranchante énergétique.</BM_SpacerPowerSlashHornCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install powerslash horn module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallAnimal_Implant.label>installer un module corne tranchante énergétique</BM_SpacerPowerSlashHornCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a powerslash horn module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallAnimal_Implant.description>Installer un module corne tranchante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerSlashHornCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing powerslash horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerSlashHornCombatModule_InstallAnimal_Implant.jobString>Installe un module corne tranchante énergétique.</BM_SpacerPowerSlashHornCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install powerstrike horn module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallAnimal.label>installer un module corne percutante énergétique</BM_SpacerPowerStrikeHornCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a powerstrike horn module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallAnimal.description>Installer un module corne percutante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerStrikeHornCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallAnimal.jobString>Installe un module corne percutante énergétique.</BM_SpacerPowerStrikeHornCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallAnimal_Implant.label>installer un module corne percutante énergétique</BM_SpacerPowerStrikeHornCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a powerstrike horn module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallAnimal_Implant.description>Installer un module corne percutante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerStrikeHornCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing powerstrike horn module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerStrikeHornCombatModule_InstallAnimal_Implant.jobString>Installe un module corne percutante énergétique.</BM_SpacerPowerStrikeHornCombatModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerTamerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerTamerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerTamerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerTamerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: faunamaster module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerTamerWorkModule.label>module maître des bêtes</BM_SpacerTamerWorkModule.label>
+
+  <!-- EN: A high-tech device that can be installed into an eye or any compatible artificial eye replacement. This particular model is able to quickly analyze an animal's health and behavior. The collected data is then forwarded to the user via a simple, non-intrusive interface. Additionally, it is able to emit complex light signals and display special patterns on the eye's surface that most animal species can be trained to respond to. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerTamerWorkModule.description>Un dispositif de haute technologie qui peut être installé dans un œil ou dans tout œil artificiel compatible. Ce modèle est capable d'analyser rapidement la santé et le comportement d'un animal. Les données recueillies sont ensuite transmises au porteur par une interface simple et discrète. Il peut aussi émettre des signaux lumineux complexes et afficher à la surface de l'œil des motifs spéciaux auxquels la plupart des espèces animales peuvent apprendre à réagir.</BM_SpacerTamerWorkModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMindreaderWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMindreaderWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMindreaderWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerMindreaderWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: mindreader module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerMindreaderWorkModule.label>module liseur de pensées</BM_SpacerMindreaderWorkModule.label>
+
+  <!-- EN: A high-tech device that can be installed into an eye or any compatible artificial eye replacement. This particular model is able to quickly analyze a person's facial expression, speech and body language. The collected data is then forwarded to the user via a simple, non-intrusive interface. It's currently the closest thing to contactless mind reading a non-psycaster can hope for. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMindreaderWorkModule.description>Un dispositif de haute technologie qui peut être installé dans un œil ou dans tout œil artificiel compatible. Ce modèle est capable d'analyser rapidement les expressions du visage, la parole et le langage corporel d'une personne. Les données recueillies sont ensuite transmises au porteur par une interface simple et discrète. C'est à ce jour ce qui se rapproche le plus d'une lecture des pensées sans contact pour qui n'est pas psylanceur.</BM_SpacerMindreaderWorkModule.description>
+
+</LanguageData>

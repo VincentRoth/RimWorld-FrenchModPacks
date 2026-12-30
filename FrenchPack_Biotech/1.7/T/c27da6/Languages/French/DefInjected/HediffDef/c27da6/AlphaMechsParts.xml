@@ -1,0 +1,1045 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: lux's retina -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEyeLux.label>rétine de lux</MR_MechEyeLux.label>
+
+  <!-- EN: a lux's retina -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_MechEyeLux.labelNoun>une rétine de lux</MR_MechEyeLux.labelNoun>
+
+  <!-- EN: The Lux's analyzers assist it in combat by marking the weakest spot on the target. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEyeLux.description>Les analyseurs du lux l'assistent au combat en marquant le point le plus faible de la cible.</MR_MechEyeLux.description>
+
+  <!-- EN: biomechanical retina -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeLux.modExtensions.0.label>rétine biomécanique</MR_MechEyeLux.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's analyzers, built to assist it in combat by marking the weakest spot on the target. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeLux.modExtensions.0.description>Les analyseurs d'un mécanoïde l'assistent au combat en marquant le point le plus faible de la cible.</MR_MechEyeLux.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeLux.modExtensions.1.modName>Alpha Mechs</MR_MechEyeLux.modExtensions.1.modName>
+
+  <!-- EN: Lux -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeLux.modExtensions.1.mech>lux</MR_MechEyeLux.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEyeLux.stages.uncontrolled.label>non contrôlé</MR_MechEyeLux.stages.uncontrolled.label>
+
+  <!-- EN: optio's gaze -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEyeOptio.label>regard d'optio</MR_MechEyeOptio.label>
+
+  <!-- EN: an optio's gaze -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechEyeOptio.labelNoun>un regard d'optio</MR_MechEyeOptio.labelNoun>
+
+  <!-- EN: An automatic targeting computer stripped from an Optio, turned into an irreplaceable battle assistant. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEyeOptio.description>Un ordinateur de visée automatique prélevé sur un optio, devenu un assistant de combat irremplaçable.</MR_MechEyeOptio.description>
+
+  <!-- EN: biomechanical gaze -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeOptio.modExtensions.0.label>regard biomécanique</MR_MechEyeOptio.modExtensions.0.label>
+
+  <!-- EN: An automatic targeting computer stripped from a mechanoid, turned into an irreplaceable battle assistant. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeOptio.modExtensions.0.description>Un ordinateur de visée automatique prélevé sur un mécanoïde, devenu un assistant de combat irremplaçable.</MR_MechEyeOptio.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeOptio.modExtensions.1.modName>Alpha Mechs</MR_MechEyeOptio.modExtensions.1.modName>
+
+  <!-- EN: Optio -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeOptio.modExtensions.1.mech>optio</MR_MechEyeOptio.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEyeOptio.stages.uncontrolled.label>non contrôlé</MR_MechEyeOptio.stages.uncontrolled.label>
+
+  <!-- EN: polychoron's laser -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechEyePolychoron.label>laser de polychoron</MR_MechEyePolychoron.label>
+
+  <!-- EN: a polychoron's laser -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechEyePolychoron.labelNoun>un laser de polychoron</MR_MechEyePolychoron.labelNoun>
+
+  <!-- EN: It is hard to say which is more terrifying: the unchanging stare of the Polychoron's visual sensors, which makes any emotion impossible to read, or the graser gun looking straight at you. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEyePolychoron.description>Difficile de dire ce qui est le plus terrifiant : le regard figé des capteurs optiques du polychoron, qui rend toute émotion indéchiffrable, ou le canon graser braqué droit sur vous.</MR_MechEyePolychoron.description>
+
+  <!-- EN: biomechanical laser -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyePolychoron.modExtensions.0.label>laser biomécanique</MR_MechEyePolychoron.modExtensions.0.label>
+
+  <!-- EN: It is hard to say which is more terrifying: the unchanging stare of a mechanoid's visual sensors, which makes any emotion impossible to read, or the graser gun looking straight at you. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyePolychoron.modExtensions.0.description>Difficile de dire ce qui est le plus terrifiant : le regard figé des capteurs optiques d'un mécanoïde, qui rend toute émotion indéchiffrable, ou le canon graser braqué droit sur vous.</MR_MechEyePolychoron.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyePolychoron.modExtensions.1.modName>Alpha Mechs</MR_MechEyePolychoron.modExtensions.1.modName>
+
+  <!-- EN: Polychoron -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyePolychoron.modExtensions.1.mech>polychoron</MR_MechEyePolychoron.modExtensions.1.mech>
+
+  <!-- EN: Graser beam from the eye: one charge per lens, 2 hours to recharge each, +10% heatstroke per beam -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyePolychoron.modExtensions.3.text>Rayon graser de l'œil : une charge par lentille, 2 heures de recharge chacune, +10 % de coup de chaleur par rayon</MR_MechEyePolychoron.modExtensions.3.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEyePolychoron.stages.uncontrolled.label>non contrôlé</MR_MechEyePolychoron.stages.uncontrolled.label>
+
+  <!-- EN: munifex's trajectory analyzer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_MechEarMunifex.label>analyseur de trajectoire de munifex</MR_MechEarMunifex.label>
+
+  <!-- EN: a munifex's trajectory analyzer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <MR_MechEarMunifex.labelNoun>un analyseur de trajectoire de munifex</MR_MechEarMunifex.labelNoun>
+
+  <!-- EN: The Munifex's danger sense whispers constantly of any incoming projectiles. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEarMunifex.description>Le sens du danger du munifex signale sans cesse, dans un murmure, les projectiles entrants.</MR_MechEarMunifex.description>
+
+  <!-- EN: biomechanical trajectory analyzer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarMunifex.modExtensions.0.label>analyseur de trajectoire biomécanique</MR_MechEarMunifex.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's danger sense, whispering constantly of any incoming projectiles. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarMunifex.modExtensions.0.description>Le sens du danger d'un mécanoïde signale sans cesse, dans un murmure, les projectiles entrants.</MR_MechEarMunifex.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarMunifex.modExtensions.1.modName>Alpha Mechs</MR_MechEarMunifex.modExtensions.1.modName>
+
+  <!-- EN: Munifex -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarMunifex.modExtensions.1.mech>munifex</MR_MechEarMunifex.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEarMunifex.stages.uncontrolled.label>non contrôlé</MR_MechEarMunifex.stages.uncontrolled.label>
+
+  <!-- EN: blitzkrieg's radar -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechNoseBlitzkrieg.label>radar de blitzkrieg</MR_MechNoseBlitzkrieg.label>
+
+  <!-- EN: a blitzkrieg's radar -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechNoseBlitzkrieg.labelNoun>un radar de blitzkrieg</MR_MechNoseBlitzkrieg.labelNoun>
+
+  <!-- EN: Blitzkrieg's sense to avoid mines now helps avoid dangerous traps. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechNoseBlitzkrieg.description>La faculté du blitzkrieg à éviter les mines aide désormais à éviter les pièges dangereux.</MR_MechNoseBlitzkrieg.description>
+
+  <!-- EN: biomechanical radar -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseBlitzkrieg.modExtensions.0.label>radar biomécanique</MR_MechNoseBlitzkrieg.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's sense for avoiding mines, now helping to avoid dangerous traps. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseBlitzkrieg.modExtensions.0.description>La faculté d'un mécanoïde à éviter les mines aide désormais à éviter les pièges dangereux.</MR_MechNoseBlitzkrieg.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseBlitzkrieg.modExtensions.1.modName>Alpha Mechs</MR_MechNoseBlitzkrieg.modExtensions.1.modName>
+
+  <!-- EN: Blitzkrieg -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseBlitzkrieg.modExtensions.1.mech>blitzkrieg</MR_MechNoseBlitzkrieg.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechNoseBlitzkrieg.stages.uncontrolled.label>non contrôlé</MR_MechNoseBlitzkrieg.stages.uncontrolled.label>
+
+  <!-- EN: culinarius's hypertaster -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechNoseCulinarius.label>hypergoûteur de culinarius</MR_MechNoseCulinarius.label>
+
+  <!-- EN: a culinarius's hypertaster -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechNoseCulinarius.labelNoun>un hypergoûteur de culinarius</MR_MechNoseCulinarius.labelNoun>
+
+  <!-- EN: The Culinarius's perfect sense of smell helps with cooking and with picking ingredients for a meal. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechNoseCulinarius.description>L'odorat parfait du culinarius aide à cuisiner et à choisir les ingrédients d'un repas.</MR_MechNoseCulinarius.description>
+
+  <!-- EN: biomechanical hypertaster -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseCulinarius.modExtensions.0.label>hypergoûteur biomécanique</MR_MechNoseCulinarius.modExtensions.0.label>
+
+  <!-- EN: A cooking mechanoid's perfect sense of smell helps with cooking and with picking ingredients for a meal. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseCulinarius.modExtensions.0.description>L'odorat parfait d'un mécanoïde cuisinier aide à cuisiner et à choisir les ingrédients d'un repas.</MR_MechNoseCulinarius.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseCulinarius.modExtensions.1.modName>Alpha Mechs</MR_MechNoseCulinarius.modExtensions.1.modName>
+
+  <!-- EN: Culinarius -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseCulinarius.modExtensions.1.mech>culinarius</MR_MechNoseCulinarius.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechNoseCulinarius.stages.uncontrolled.label>non contrôlé</MR_MechNoseCulinarius.stages.uncontrolled.label>
+
+  <!-- EN: molten jaw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechJawSiegemelter.comps.HediffComp_VerbGiver.tools.molten_jaw.label>mâchoire en fusion</MR_MechJawSiegemelter.comps.HediffComp_VerbGiver.tools.molten_jaw.label>
+
+  <!-- EN: siegemelter's fangs -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechJawSiegemelter.label>crocs de fond-siège</MR_MechJawSiegemelter.label>
+
+  <!-- EN: siegemelter's fangs -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechJawSiegemelter.labelNoun>crocs de fond-siège</MR_MechJawSiegemelter.labelNoun>
+
+  <!-- EN: The Siegemelter's ignition triggers, shaped into teeth. They look very hot. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJawSiegemelter.description>Les détonateurs d'allumage du fond-siège, façonnés en dents. Ils ont l'air brûlants.</MR_MechJawSiegemelter.description>
+
+  <!-- EN: biomechanical fangs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSiegemelter.modExtensions.0.label>crocs biomécaniques</MR_MechJawSiegemelter.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's ignition triggers, shaped into teeth. They look very hot. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSiegemelter.modExtensions.0.description>Les détonateurs d'allumage d'un mécanoïde, façonnés en dents. Ils ont l'air brûlants.</MR_MechJawSiegemelter.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSiegemelter.modExtensions.2.modName>Alpha Mechs</MR_MechJawSiegemelter.modExtensions.2.modName>
+
+  <!-- EN: Siegemelter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSiegemelter.modExtensions.2.mech>fond-siège</MR_MechJawSiegemelter.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJawSiegemelter.stages.uncontrolled.label>non contrôlé</MR_MechJawSiegemelter.stages.uncontrolled.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmDaggersnout.comps.HediffComp_VerbGiver.tools.blade.label>lame</MR_MechArmDaggersnout.comps.HediffComp_VerbGiver.tools.blade.label>
+
+  <!-- EN: point -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmDaggersnout.comps.HediffComp_VerbGiver.tools.point.label>pointe</MR_MechArmDaggersnout.comps.HediffComp_VerbGiver.tools.point.label>
+
+  <!-- EN: daggersnout's retractable blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <MR_MechArmDaggersnout.label>lame rétractable de museau-dague</MR_MechArmDaggersnout.label>
+
+  <!-- EN: a daggersnout's retractable blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <MR_MechArmDaggersnout.labelNoun>une lame rétractable de museau-dague</MR_MechArmDaggersnout.labelNoun>
+
+  <!-- EN: The Daggersnout's blade, built into the arm. When retracted, it looks like a mantis claw. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmDaggersnout.description>La lame du museau-dague, intégrée au bras. Rétractée, elle ressemble à une griffe de mante.</MR_MechArmDaggersnout.description>
+
+  <!-- EN: biomechanical retractable mantis blade -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmDaggersnout.modExtensions.0.label>lame de mante rétractable biomécanique</MR_MechArmDaggersnout.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's blade, built into the arm. When retracted, it looks like a mantis claw. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmDaggersnout.modExtensions.0.description>La lame d'un mécanoïde, intégrée au bras. Rétractée, elle ressemble à une griffe de mante.</MR_MechArmDaggersnout.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmDaggersnout.modExtensions.1.modName>Alpha Mechs</MR_MechArmDaggersnout.modExtensions.1.modName>
+
+  <!-- EN: Daggersnout -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmDaggersnout.modExtensions.1.mech>museau-dague</MR_MechArmDaggersnout.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmDaggersnout.stages.uncontrolled.label>non contrôlé</MR_MechArmDaggersnout.stages.uncontrolled.label>
+
+  <!-- EN: apoptosis's combat regulator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechLiverApoptosis.label>régulateur de combat d'apoptose</MR_MechLiverApoptosis.label>
+
+  <!-- EN: an apoptosis's combat regulator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <MR_MechLiverApoptosis.labelNoun>un régulateur de combat d'apoptose</MR_MechLiverApoptosis.labelNoun>
+
+  <!-- EN: Feeling the danger, the Apoptosis's old protocols wake up and push the body to the peak of its natural efficiency. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLiverApoptosis.description>Dès qu'ils sentent le danger, les vieux protocoles de l'apoptose se réveillent et poussent le corps au sommet de son efficacité naturelle.</MR_MechLiverApoptosis.description>
+
+  <!-- EN: biomechanical combat regulator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverApoptosis.modExtensions.0.label>régulateur de combat biomécanique</MR_MechLiverApoptosis.modExtensions.0.label>
+
+  <!-- EN: Feeling the danger, a mechanoid's old protocols wake up and push the body to the peak of its natural efficiency. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverApoptosis.modExtensions.0.description>Dès qu'ils sentent le danger, les vieux protocoles d'un mécanoïde se réveillent et poussent le corps au sommet de son efficacité naturelle.</MR_MechLiverApoptosis.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverApoptosis.modExtensions.1.modName>Alpha Mechs</MR_MechLiverApoptosis.modExtensions.1.modName>
+
+  <!-- EN: Apoptosis -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverApoptosis.modExtensions.1.mech>apoptose</MR_MechLiverApoptosis.modExtensions.1.mech>
+
+  <!-- EN: Adrenaline when attacking or hurt: consciousness +10% and moving +10% for 1 hour, renewed by every attack -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverApoptosis.modExtensions.3.text>Adrénaline en cas d'attaque ou de blessure : conscience +10 % et mouvement +10 % pendant 1 heure, renouvelée à chaque attaque</MR_MechLiverApoptosis.modExtensions.3.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLiverApoptosis.stages.uncontrolled.label>non contrôlé</MR_MechLiverApoptosis.stages.uncontrolled.label>
+
+  <!-- EN: sagittarius's ion filter -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechLiverSagittarius.label>filtre à ions de sagittarius</MR_MechLiverSagittarius.label>
+
+  <!-- EN: a sagittarius's ion filter -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechLiverSagittarius.labelNoun>un filtre à ions de sagittarius</MR_MechLiverSagittarius.labelNoun>
+
+  <!-- EN: The Sagittarius's tesla coil, miniaturized and fitted into the body. It helps fight addiction by burning waste chemicals out of the blood. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLiverSagittarius.description>La bobine Tesla du sagittarius, miniaturisée et intégrée au corps. Elle aide à combattre la dépendance en brûlant les résidus chimiques présents dans le sang.</MR_MechLiverSagittarius.description>
+
+  <!-- EN: biomechanical ion filter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverSagittarius.modExtensions.0.label>filtre à ions biomécanique</MR_MechLiverSagittarius.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's tesla coil, miniaturized and fitted into the body. It helps fight addiction by burning waste chemicals out of the blood. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverSagittarius.modExtensions.0.description>La bobine Tesla d'un mécanoïde, miniaturisée et intégrée au corps. Elle aide à combattre la dépendance en brûlant les résidus chimiques présents dans le sang.</MR_MechLiverSagittarius.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverSagittarius.modExtensions.1.modName>Alpha Mechs</MR_MechLiverSagittarius.modExtensions.1.modName>
+
+  <!-- EN: Sagittarius -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverSagittarius.modExtensions.1.mech>sagittarius</MR_MechLiverSagittarius.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLiverSagittarius.stages.uncontrolled.label>non contrôlé</MR_MechLiverSagittarius.stages.uncontrolled.label>
+
+  <!-- EN: war empress's revitalizer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechKidneyWarEmpress.label>revitaliseur d'impératrice de guerre</MR_MechKidneyWarEmpress.label>
+
+  <!-- EN: a war empress's revitalizer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechKidneyWarEmpress.labelNoun>un revitaliseur d'impératrice de guerre</MR_MechKidneyWarEmpress.labelNoun>
+
+  <!-- EN: The War Empress's mechanites fill the body with a single goal: to keep it alive for as long as physically possible. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyWarEmpress.description>Les mécanites de l'impératrice de guerre emplissent le corps avec un seul but : le garder en vie aussi longtemps que physiquement possible.</MR_MechKidneyWarEmpress.description>
+
+  <!-- EN: biomechanical revitalizer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyWarEmpress.modExtensions.0.label>revitaliseur biomécanique</MR_MechKidneyWarEmpress.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's mechanites fill the body with a single goal: to keep it alive for as long as physically possible. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyWarEmpress.modExtensions.0.description>Les mécanites d'un mécanoïde emplissent le corps avec un seul but : le garder en vie aussi longtemps que physiquement possible.</MR_MechKidneyWarEmpress.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyWarEmpress.modExtensions.1.modName>Alpha Mechs</MR_MechKidneyWarEmpress.modExtensions.1.modName>
+
+  <!-- EN: War Empress -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyWarEmpress.modExtensions.1.mech>impératrice de guerre</MR_MechKidneyWarEmpress.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneyWarEmpress.stages.uncontrolled.label>non contrôlé</MR_MechKidneyWarEmpress.stages.uncontrolled.label>
+
+  <!-- EN: infernus's supercharger -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechKidneyInfernus.label>surcompresseur d'infernus</MR_MechKidneyInfernus.label>
+
+  <!-- EN: an infernus's supercharger -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechKidneyInfernus.labelNoun>un surcompresseur d'infernus</MR_MechKidneyInfernus.labelNoun>
+
+  <!-- EN: The power regulators that once supplied the Infernus's orbital strike now keep the body awake. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyInfernus.description>Les régulateurs de puissance qui alimentaient jadis la frappe orbitale de l'infernus gardent désormais le corps éveillé.</MR_MechKidneyInfernus.description>
+
+  <!-- EN: biomechanical supercharger -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyInfernus.modExtensions.0.label>surcompresseur biomécanique</MR_MechKidneyInfernus.modExtensions.0.label>
+
+  <!-- EN: The power regulators that once supplied a mechanoid's orbital strike now keep the body awake. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyInfernus.modExtensions.0.description>Les régulateurs de puissance qui alimentaient jadis la frappe orbitale d'un mécanoïde gardent désormais le corps éveillé.</MR_MechKidneyInfernus.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyInfernus.modExtensions.1.modName>Alpha Mechs</MR_MechKidneyInfernus.modExtensions.1.modName>
+
+  <!-- EN: Infernus -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyInfernus.modExtensions.1.mech>infernus</MR_MechKidneyInfernus.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneyInfernus.stages.uncontrolled.label>non contrôlé</MR_MechKidneyInfernus.stages.uncontrolled.label>
+
+  <!-- EN: assembler's microfabricator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechHeartAssembler.label>microfabricateur d'assembleur</MR_MechHeartAssembler.label>
+
+  <!-- EN: an assembler's microfabricator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <MR_MechHeartAssembler.labelNoun>un microfabricateur d'assembleur</MR_MechHeartAssembler.labelNoun>
+
+  <!-- EN: An intact microfabricator stripped from an Assembler, programmed to release a stable version of luciferium mechanites into the bloodstream. The mechanites focus on improving one body characteristic at a time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechHeartAssembler.description>Un microfabricateur intact prélevé sur un assembleur, programmé pour libérer dans le sang une version stable des mécanites de luciferium. Les mécanites s'emploient à améliorer une caractéristique du corps à la fois.</MR_MechHeartAssembler.description>
+
+  <!-- EN: biomechanical microfabricator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartAssembler.modExtensions.0.label>microfabricateur biomécanique</MR_MechHeartAssembler.modExtensions.0.label>
+
+  <!-- EN: An intact microfabricator stripped from a mechanoid, programmed to release a stable version of luciferium mechanites into the bloodstream. The mechanites focus on improving one body characteristic at a time. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartAssembler.modExtensions.0.description>Un microfabricateur intact prélevé sur un mécanoïde, programmé pour libérer dans le sang une version stable des mécanites de luciferium. Les mécanites s'emploient à améliorer une caractéristique du corps à la fois.</MR_MechHeartAssembler.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartAssembler.modExtensions.1.modName>Alpha Mechs</MR_MechHeartAssembler.modExtensions.1.modName>
+
+  <!-- EN: Assembler -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartAssembler.modExtensions.1.mech>assembleur</MR_MechHeartAssembler.modExtensions.1.mech>
+
+  <!-- EN: Gives a small boost which rotates every day -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartAssembler.modExtensions.3.text>Donne un petit bonus qui change chaque jour</MR_MechHeartAssembler.modExtensions.3.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechHeartAssembler.stages.uncontrolled.label>non contrôlé</MR_MechHeartAssembler.stages.uncontrolled.label>
+
+  <!-- EN: alpha demolisher's switch -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechHeartDemolisher.label>détonateur de démolisseur alpha</MR_MechHeartDemolisher.label>
+
+  <!-- EN: an alpha demolisher's switch -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechHeartDemolisher.labelNoun>un détonateur de démolisseur alpha</MR_MechHeartDemolisher.labelNoun>
+
+  <!-- EN: Inhumane and deeply unethical, yet highly efficient for suicide missions and for forcing slaves into obedience. A dead man's switch wired to an Alpha Demolisher's charge, ready to destroy everything around it once its carrier dies. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechHeartDemolisher.description>Inhumain et profondément immoral, mais d'une grande efficacité pour les missions suicides et pour contraindre les esclaves à l'obéissance. Un détonateur d'homme mort relié à la charge d'un démolisseur alpha, prêt à tout détruire autour de lui à la mort de son porteur.</MR_MechHeartDemolisher.description>
+
+  <!-- EN: biomechanical dead man's switch -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartDemolisher.modExtensions.0.label>détonateur d'homme mort biomécanique</MR_MechHeartDemolisher.modExtensions.0.label>
+
+  <!-- EN: Inhumane and deeply unethical, yet highly efficient for suicide missions and for forcing slaves into obedience. A dead man's switch wired to a mechanoid's charge, ready to destroy everything around it once its carrier dies. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartDemolisher.modExtensions.0.description>Inhumain et profondément immoral, mais d'une grande efficacité pour les missions suicides et pour contraindre les esclaves à l'obéissance. Un détonateur d'homme mort relié à la charge d'un mécanoïde, prêt à tout détruire autour de lui à la mort de son porteur.</MR_MechHeartDemolisher.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartDemolisher.modExtensions.1.modName>Alpha Mechs</MR_MechHeartDemolisher.modExtensions.1.modName>
+
+  <!-- EN: Alpha Demolisher -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartDemolisher.modExtensions.1.mech>démolisseur alpha</MR_MechHeartDemolisher.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechHeartDemolisher.stages.uncontrolled.label>non contrôlé</MR_MechHeartDemolisher.stages.uncontrolled.label>
+
+  <!-- EN: siegebreaker's exhaust -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechLungSiegebreaker.label>échappement de briseur de siège</MR_MechLungSiegebreaker.label>
+
+  <!-- EN: a siegebreaker's exhaust -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechLungSiegebreaker.labelNoun>un échappement de briseur de siège</MR_MechLungSiegebreaker.labelNoun>
+
+  <!-- EN: The Siegebreaker's trigger, now installed inside the lung. In a single second it ignites all the air within, releasing a thick cloud of smoke and leaving the host unharmed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLungSiegebreaker.description>Le détonateur du briseur de siège, désormais installé dans le poumon. En une seconde, il enflamme tout l'air qui s'y trouve et libère un épais nuage de fumée, sans blesser son porteur.</MR_MechLungSiegebreaker.description>
+
+  <!-- EN: biomechanical exhaust -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungSiegebreaker.modExtensions.0.label>échappement biomécanique</MR_MechLungSiegebreaker.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's trigger, now installed inside the lung. In a single second it ignites all the air within, releasing a thick cloud of smoke and leaving the host unharmed. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungSiegebreaker.modExtensions.0.description>Le détonateur d'un mécanoïde, désormais installé dans le poumon. En une seconde, il enflamme tout l'air qui s'y trouve et libère un épais nuage de fumée, sans blesser son porteur.</MR_MechLungSiegebreaker.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungSiegebreaker.modExtensions.1.modName>Alpha Mechs</MR_MechLungSiegebreaker.modExtensions.1.modName>
+
+  <!-- EN: Siegebreaker -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungSiegebreaker.modExtensions.1.mech>briseur de siège</MR_MechLungSiegebreaker.modExtensions.1.mech>
+
+  <!-- EN: Smoke cloud from the lungs: one charge per lung, 1 day to recharge each -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungSiegebreaker.modExtensions.3.text>Nuage de fumée craché par les poumons : une charge par poumon, 1 jour de recharge chacune</MR_MechLungSiegebreaker.modExtensions.3.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLungSiegebreaker.stages.uncontrolled.label>non contrôlé</MR_MechLungSiegebreaker.stages.uncontrolled.label>
+
+  <!-- EN: starfire's depository -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechLungStarfire.label>réservoir de feu stellaire</MR_MechLungStarfire.label>
+
+  <!-- EN: a starfire's depository -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechLungStarfire.labelNoun>un réservoir de feu stellaire</MR_MechLungStarfire.labelNoun>
+
+  <!-- EN: A small store of highly explosive liquid, siphoned from a Starfire and installed deep inside the lung, ready to be spat out and ignited. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLungStarfire.description>Une petite réserve de liquide hautement explosif, siphonnée sur un feu stellaire et installée au fond du poumon, prête à être crachée et enflammée.</MR_MechLungStarfire.description>
+
+  <!-- EN: biomechanical depository -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungStarfire.modExtensions.0.label>réservoir biomécanique</MR_MechLungStarfire.modExtensions.0.label>
+
+  <!-- EN: A small store of highly explosive liquid, siphoned from a mechanoid and installed deep inside the lung, ready to be spat out and ignited. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungStarfire.modExtensions.0.description>Une petite réserve de liquide hautement explosif, siphonnée sur un mécanoïde et installée au fond du poumon, prête à être crachée et enflammée.</MR_MechLungStarfire.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungStarfire.modExtensions.2.modName>Alpha Mechs</MR_MechLungStarfire.modExtensions.2.modName>
+
+  <!-- EN: Starfire -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungStarfire.modExtensions.2.mech>feu stellaire</MR_MechLungStarfire.modExtensions.2.mech>
+
+  <!-- EN: Gives one charge of starfire breath (recharges in 6 days), but each breath causes heatstroke (+45%) -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungStarfire.modExtensions.4.text>Donne une charge de souffle de feu stellaire (recharge en 6 jours), mais chaque souffle provoque un coup de chaleur (+45 %)</MR_MechLungStarfire.modExtensions.4.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLungStarfire.stages.uncontrolled.label>non contrôlé</MR_MechLungStarfire.stages.uncontrolled.label>
+
+  <!-- EN: turbocleaner's suction pump -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechLungTurbocleaner.label>pompe aspirante de turbonettoyeur</MR_MechLungTurbocleaner.label>
+
+  <!-- EN: a turbocleaner's suction pump -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_MechLungTurbocleaner.labelNoun>une pompe aspirante de turbonettoyeur</MR_MechLungTurbocleaner.labelNoun>
+
+  <!-- EN: A powerful turbine that kept the Turbocleaner hovering, now used to put out small fires. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLungTurbocleaner.description>Une puissante turbine qui maintenait le turbonettoyeur en suspension, désormais utilisée pour éteindre les petits incendies.</MR_MechLungTurbocleaner.description>
+
+  <!-- EN: biomechanical suction pump -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungTurbocleaner.modExtensions.0.label>pompe aspirante biomécanique</MR_MechLungTurbocleaner.modExtensions.0.label>
+
+  <!-- EN: A powerful turbine that kept a cleaning mechanoid hovering, now used to put out small fires. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungTurbocleaner.modExtensions.0.description>Une puissante turbine qui maintenait un mécanoïde nettoyeur en suspension, désormais utilisée pour éteindre les petits incendies.</MR_MechLungTurbocleaner.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungTurbocleaner.modExtensions.1.modName>Alpha Mechs</MR_MechLungTurbocleaner.modExtensions.1.modName>
+
+  <!-- EN: Turbocleaner -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungTurbocleaner.modExtensions.1.mech>turbonettoyeur</MR_MechLungTurbocleaner.modExtensions.1.mech>
+
+  <!-- EN: Fire suction from the lungs: puts out every fire within 5 tiles, one charge per lung, 1 hour to recharge each, but each use causes hypothermia (+10%) -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungTurbocleaner.modExtensions.3.text>Aspiration du feu par les poumons : éteint tous les feux à 5 cases à la ronde, une charge par poumon, 1 heure de recharge chacune, mais chaque utilisation provoque une hypothermie (+10 %)</MR_MechLungTurbocleaner.modExtensions.3.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLungTurbocleaner.stages.uncontrolled.label>non contrôlé</MR_MechLungTurbocleaner.stages.uncontrolled.label>
+
+  <!-- EN: slurrypede's nutritank -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechStomachSlurrypede.label>nutriréservoir de bouillipède</MR_MechStomachSlurrypede.label>
+
+  <!-- EN: a slurrypede's nutritank -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechStomachSlurrypede.labelNoun>un nutriréservoir de bouillipède</MR_MechStomachSlurrypede.labelNoun>
+
+  <!-- EN: As ugly and distasteful as the Slurrypede's nutrient paste is, there is nothing more efficient on the whole Rim. Unless you are ready to fight cancer once a year. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachSlurrypede.description>Aussi laide et répugnante que soit la pâte nutritive de la bouillipède, rien n'est plus efficace dans toute la Bordure. À moins d'être prêt à combattre un cancer une fois par an.</MR_MechStomachSlurrypede.description>
+
+  <!-- EN: biomechanical nutritank -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachSlurrypede.modExtensions.0.label>nutriréservoir biomécanique</MR_MechStomachSlurrypede.modExtensions.0.label>
+
+  <!-- EN: As ugly and distasteful as mechanoid nutrient paste is, there is nothing more efficient on the whole Rim. Unless you are ready to fight cancer once a year. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachSlurrypede.modExtensions.0.description>Aussi laide et répugnante que soit la pâte nutritive mécanoïde, rien n'est plus efficace dans toute la Bordure. À moins d'être prêt à combattre un cancer une fois par an.</MR_MechStomachSlurrypede.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachSlurrypede.modExtensions.1.modName>Alpha Mechs</MR_MechStomachSlurrypede.modExtensions.1.modName>
+
+  <!-- EN: Slurrypede -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachSlurrypede.modExtensions.1.mech>bouillipède</MR_MechStomachSlurrypede.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachSlurrypede.stages.uncontrolled.label>non contrôlé</MR_MechStomachSlurrypede.stages.uncontrolled.label>
+
+  <!-- EN: torso -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechStomachGoliath.comps.HediffComp_BareArmor.zones.0.label>torse</MR_MechStomachGoliath.comps.HediffComp_BareArmor.zones.0.label>
+
+  <!-- EN: alpha goliath's toughplate -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechStomachGoliath.label>plaque renforcée de goliath alpha</MR_MechStomachGoliath.label>
+
+  <!-- EN: an alpha goliath's toughplate -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_MechStomachGoliath.labelNoun>une plaque renforcée de goliath alpha</MR_MechStomachGoliath.labelNoun>
+
+  <!-- EN: A bionic stomach covered with a thick plate cut from an Alpha goliath. Barely anything can scratch it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachGoliath.description>Un estomac bionique couvert d'une plaque épaisse découpée sur un goliath alpha. Presque rien ne peut l'érafler.</MR_MechStomachGoliath.description>
+
+  <!-- EN: biomechanical toughplate -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachGoliath.modExtensions.0.label>plaque renforcée biomécanique</MR_MechStomachGoliath.modExtensions.0.label>
+
+  <!-- EN: A bionic stomach covered with a thick plate cut from a heavy mechanoid. Barely anything can scratch it. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachGoliath.modExtensions.0.description>Un estomac bionique couvert d'une plaque épaisse découpée sur un mécanoïde lourd. Presque rien ne peut l'érafler.</MR_MechStomachGoliath.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachGoliath.modExtensions.1.modName>Alpha Mechs</MR_MechStomachGoliath.modExtensions.1.modName>
+
+  <!-- EN: Alpha goliath -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachGoliath.modExtensions.1.mech>goliath alpha</MR_MechStomachGoliath.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachGoliath.stages.uncontrolled.label>non contrôlé</MR_MechStomachGoliath.stages.uncontrolled.label>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_ToughplateHpTorso.description>Points de vie supplémentaires pour cette partie du corps.</MR_ToughplateHpTorso.description>
+
+  <!-- EN: toughplate -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_ToughplateHpTorso.label>plaque renforcée</MR_ToughplateHpTorso.label>
+
+  <!-- EN: toughplate -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_ToughplateHpTorso.labelNoun>plaque renforcée</MR_ToughplateHpTorso.labelNoun>
+
+  <!-- EN: sanguinarius's hemoprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechStomachSagittarius.label>hémoprocesseur de sanguinarius</MR_MechStomachSagittarius.label>
+
+  <!-- EN: a sanguinarius's hemoprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <MR_MechStomachSagittarius.labelNoun>un hémoprocesseur de sanguinarius</MR_MechStomachSagittarius.labelNoun>
+
+  <!-- EN: Rumor has it that a distant mech hive runs entirely on hemogen. True or not, the Sanguinarius makes it possible. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachSagittarius.description>On raconte qu'une lointaine ruche mécanoïde fonctionne entièrement à l'hémogène. Vrai ou non, le sanguinarius rend la chose possible.</MR_MechStomachSagittarius.description>
+
+  <!-- EN: biomechanical hemoprocessor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachSagittarius.modExtensions.0.label>hémoprocesseur biomécanique</MR_MechStomachSagittarius.modExtensions.0.label>
+
+  <!-- EN: Rumor has it that a distant mech hive runs entirely on hemogen. True or not, this mechanoid organ makes it possible. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachSagittarius.modExtensions.0.description>On raconte qu'une lointaine ruche mécanoïde fonctionne entièrement à l'hémogène. Vrai ou non, cet organe mécanoïde rend la chose possible.</MR_MechStomachSagittarius.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachSagittarius.modExtensions.1.modName>Alpha Mechs</MR_MechStomachSagittarius.modExtensions.1.modName>
+
+  <!-- EN: Sanguinarius -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachSagittarius.modExtensions.1.mech>sanguinarius</MR_MechStomachSagittarius.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachSagittarius.stages.uncontrolled.label>non contrôlé</MR_MechStomachSagittarius.stages.uncontrolled.label>
+
+  <!-- EN: strider's frame -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechMuscleStrider.label>ossature d'arpenteur</MR_MechMuscleStrider.label>
+
+  <!-- EN: a strider's frame -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechMuscleStrider.labelNoun>une ossature d'arpenteur</MR_MechMuscleStrider.labelNoun>
+
+  <!-- EN: Strider's posture makes it easy to mistake one for yet another muffalo in the caravan. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleStrider.description>Avec sa posture, on prend facilement l'arpenteur pour un muffalo de plus dans la caravane.</MR_MechMuscleStrider.description>
+
+  <!-- EN: biomechanical pack frame -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleStrider.modExtensions.0.label>ossature de portage biomécanique</MR_MechMuscleStrider.modExtensions.0.label>
+
+  <!-- EN: Its posture makes it easy to mistake its host for yet another muffalo in the caravan. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleStrider.modExtensions.0.description>Avec sa posture, on prend facilement son porteur pour un muffalo de plus dans la caravane.</MR_MechMuscleStrider.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleStrider.modExtensions.1.modName>Alpha Mechs</MR_MechMuscleStrider.modExtensions.1.modName>
+
+  <!-- EN: Strider -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleStrider.modExtensions.1.mech>arpenteur</MR_MechMuscleStrider.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleStrider.stages.uncontrolled.label>non contrôlé</MR_MechMuscleStrider.stages.uncontrolled.label>
+
+  <!-- EN: legate's strategium -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechBrainLegate.label>strategium de légat</MR_MechBrainLegate.label>
+
+  <!-- EN: a legate's strategium -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechBrainLegate.labelNoun>un strategium de légat</MR_MechBrainLegate.labelNoun>
+
+  <!-- EN: A massive database of combat data, once belonging to the Legate, can be installed directly into the brain. Not without consequences, though. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainLegate.description>Une immense base de données de combat, ayant appartenu au légat, peut être installée directement dans le cerveau. Non sans conséquences, toutefois.</MR_MechBrainLegate.description>
+
+  <!-- EN: biomechanical strategium -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainLegate.modExtensions.0.label>strategium biomécanique</MR_MechBrainLegate.modExtensions.0.label>
+
+  <!-- EN: A massive database of combat data, once belonging to a mechanoid commander, can be installed directly into the brain. Not without consequences, though. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainLegate.modExtensions.0.description>Une immense base de données de combat, ayant appartenu à un commandant mécanoïde, peut être installée directement dans le cerveau. Non sans conséquences, toutefois.</MR_MechBrainLegate.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainLegate.modExtensions.1.modName>Alpha Mechs</MR_MechBrainLegate.modExtensions.1.modName>
+
+  <!-- EN: Legate -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainLegate.modExtensions.1.mech>légat</MR_MechBrainLegate.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainLegate.stages.uncontrolled.label>non contrôlé</MR_MechBrainLegate.stages.uncontrolled.label>
+
+  <!-- EN: scriptomaton's librarium -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechBrainScriptomaton.label>librarium de scriptomaton</MR_MechBrainScriptomaton.label>
+
+  <!-- EN: a scriptomaton's librarium -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechBrainScriptomaton.labelNoun>un librarium de scriptomaton</MR_MechBrainScriptomaton.labelNoun>
+
+  <!-- EN: The ever-growing library started by the Scriptomaton now grows on in a fresh mind, feeding its everlasting thirst for knowledge. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainScriptomaton.description>La bibliothèque sans cesse croissante commencée par le scriptomaton continue de grandir dans un esprit neuf et nourrit sa soif éternelle de savoir.</MR_MechBrainScriptomaton.description>
+
+  <!-- EN: biomechanical librarium -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainScriptomaton.modExtensions.0.label>librarium biomécanique</MR_MechBrainScriptomaton.modExtensions.0.label>
+
+  <!-- EN: The ever-growing library started by a mechanoid now grows on in a fresh mind, feeding its everlasting thirst for knowledge. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainScriptomaton.modExtensions.0.description>La bibliothèque sans cesse croissante commencée par un mécanoïde continue de grandir dans un esprit neuf et nourrit sa soif éternelle de savoir.</MR_MechBrainScriptomaton.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainScriptomaton.modExtensions.1.modName>Alpha Mechs</MR_MechBrainScriptomaton.modExtensions.1.modName>
+
+  <!-- EN: Scriptomaton -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainScriptomaton.modExtensions.1.mech>scriptomaton</MR_MechBrainScriptomaton.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainScriptomaton.stages.uncontrolled.label>non contrôlé</MR_MechBrainScriptomaton.stages.uncontrolled.label>
+
+  <!-- EN: adrenaline -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_ApoptosisAdrenaline.label>adrénaline</MR_ApoptosisAdrenaline.label>
+
+  <!-- EN: The apoptosis's combat regulator has flooded the blood for a fight. Sharper and faster for a while. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_ApoptosisAdrenaline.description>Le régulateur de combat de l'apoptose a inondé le sang en vue d'un combat. Plus vif et plus rapide pour un moment.</MR_ApoptosisAdrenaline.description>
+
+  <!-- EN: adrenaline -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_ApoptosisAdrenaline.labelNoun>adrénaline</MR_ApoptosisAdrenaline.labelNoun>
+
+  <!-- EN: blood-sated -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_BloodSated.label>repu de sang</MR_BloodSated.label>
+
+  <!-- EN: The hemoprocessor is still breaking down a blood meal. Hunger comes slowly until the next ordinary meal. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_BloodSated.description>L'hémoprocesseur décompose encore un repas de sang. La faim vient lentement jusqu'au prochain repas ordinaire.</MR_BloodSated.description>
+
+  <!-- EN: blood-sated -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_BloodSated.labelNoun>repu de sang</MR_BloodSated.labelNoun>
+
+  <!-- EN: learning mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechaniteBatchLearning.label>mécanites d'apprentissage</MR_MechaniteBatchLearning.label>
+
+  <!-- EN: +10% global learning. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechaniteBatchLearning.description>+10 % d'apprentissage global.</MR_MechaniteBatchLearning.description>
+
+  <!-- EN: learning mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechaniteBatchLearning.labelNoun>mécanites d'apprentissage</MR_MechaniteBatchLearning.labelNoun>
+
+  <!-- EN: manipulation mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechaniteBatchManipulation.label>mécanites de manipulation</MR_MechaniteBatchManipulation.label>
+
+  <!-- EN: +10% manipulation. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechaniteBatchManipulation.description>+10 % de manipulation.</MR_MechaniteBatchManipulation.description>
+
+  <!-- EN: manipulation mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechaniteBatchManipulation.labelNoun>mécanites de manipulation</MR_MechaniteBatchManipulation.labelNoun>
+
+  <!-- EN: move speed mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechaniteBatchMoving.label>mécanites de vitesse</MR_MechaniteBatchMoving.label>
+
+  <!-- EN: +10% move speed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechaniteBatchMoving.description>+10 % de vitesse de déplacement.</MR_MechaniteBatchMoving.description>
+
+  <!-- EN: move speed mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechaniteBatchMoving.labelNoun>mécanites de vitesse</MR_MechaniteBatchMoving.labelNoun>
+
+  <!-- EN: consciousness mechanites -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechaniteBatchConsciousness.label>mécanites de conscience</MR_MechaniteBatchConsciousness.label>
+
+  <!-- EN: +10% consciousness. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechaniteBatchConsciousness.description>+10 % de conscience.</MR_MechaniteBatchConsciousness.description>
+
+  <!-- EN: consciousness mechanites -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechaniteBatchConsciousness.labelNoun>mécanites de conscience</MR_MechaniteBatchConsciousness.labelNoun>
+
+  <!-- EN: violent visions -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_AdaptationLegateViolence.label>visions violentes</MR_AdaptationLegateViolence.label>
+
+  <!-- EN: A sudden flow of war strategies and combat knowledge blurs the border between imagination and reality and causes violent incidents. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AdaptationLegateViolence.description>Un afflux soudain de stratégies de guerre et de savoir militaire brouille la frontière entre l'imagination et la réalité et provoque des incidents violents.</MR_AdaptationLegateViolence.description>
+
+  <!-- EN: violent visions -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_AdaptationLegateViolence.labelNoun>visions violentes</MR_AdaptationLegateViolence.labelNoun>
+
+  <!-- EN: information overload -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_AdaptationScriptomatonOverload.label>surcharge d'informations</MR_AdaptationScriptomatonOverload.label>
+
+  <!-- EN: This person's mind is so overloaded with information that it cannot take in any new knowledge. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AdaptationScriptomatonOverload.description>L'esprit de cette personne est si saturé d'informations qu'il ne peut plus assimiler de nouvelles connaissances.</MR_AdaptationScriptomatonOverload.description>
+
+  <!-- EN: information overload -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_AdaptationScriptomatonOverload.labelNoun>surcharge d'informations</MR_AdaptationScriptomatonOverload.labelNoun>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneyBellicor.stages.uncontrolled.label>non contrôlé</MR_MechKidneyBellicor.stages.uncontrolled.label>
+
+  <!-- EN: bellicor's shotgun -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechKidneyBellicor.label>fusil à pompe de bellicor</MR_MechKidneyBellicor.label>
+
+  <!-- EN: a bellicor's shotgun -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechKidneyBellicor.labelNoun>un fusil à pompe de bellicor</MR_MechKidneyBellicor.labelNoun>
+
+  <!-- EN: A Bellicor's shotgun, carefully removed, repaired and miniaturized to retract inside a mechanical kidney. Its host can aim it, and in combat it protects them on its own, even while they are down. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyBellicor.description>Le fusil à pompe d'un bellicor, soigneusement prélevé, réparé et miniaturisé pour se rétracter dans un rein mécanique. Son porteur peut le pointer et, au combat, il le protège de lui-même, même lorsqu'il est à terre.</MR_MechKidneyBellicor.description>
+
+  <!-- EN: biomechanical shotgun -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyBellicor.modExtensions.0.label>fusil à pompe biomécanique</MR_MechKidneyBellicor.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's shotgun, carefully removed, repaired and miniaturized to retract inside a mechanical kidney. Its host can aim it, and in combat it protects them on its own, even while they are down. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyBellicor.modExtensions.0.description>Le fusil à pompe d'un mécanoïde, soigneusement prélevé, réparé et miniaturisé pour se rétracter dans un rein mécanique. Son porteur peut le pointer et, au combat, il le protège de lui-même, même lorsqu'il est à terre.</MR_MechKidneyBellicor.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyBellicor.modExtensions.1.modName>Alpha Mechs</MR_MechKidneyBellicor.modExtensions.1.modName>
+
+  <!-- EN: Bellicor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyBellicor.modExtensions.1.mech>bellicor</MR_MechKidneyBellicor.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneyArtilleron.stages.uncontrolled.label>non contrôlé</MR_MechKidneyArtilleron.stages.uncontrolled.label>
+
+  <!-- EN: artilleron's launcher -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechKidneyArtilleron.label>lanceur d'artilleron</MR_MechKidneyArtilleron.label>
+
+  <!-- EN: an artilleron's launcher -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechKidneyArtilleron.labelNoun>un lanceur d'artilleron</MR_MechKidneyArtilleron.labelNoun>
+
+  <!-- EN: An Artilleron's launcher, carefully removed, repaired and miniaturized to retract inside a mechanical kidney. Its host can aim it, and in combat it protects them on its own, even while they are down. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyArtilleron.description>Le lanceur d'un artilleron, soigneusement prélevé, réparé et miniaturisé pour se rétracter dans un rein mécanique. Son porteur peut le pointer et, au combat, il le protège de lui-même, même lorsqu'il est à terre.</MR_MechKidneyArtilleron.description>
+
+  <!-- EN: biomechanical launcher -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyArtilleron.modExtensions.0.label>lanceur biomécanique</MR_MechKidneyArtilleron.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's launcher, carefully removed, repaired and miniaturized to retract inside a mechanical kidney. Its host can aim it, and in combat it protects them on its own, even while they are down. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyArtilleron.modExtensions.0.description>Le lanceur d'un mécanoïde, soigneusement prélevé, réparé et miniaturisé pour se rétracter dans un rein mécanique. Son porteur peut le pointer et, au combat, il le protège de lui-même, même lorsqu'il est à terre.</MR_MechKidneyArtilleron.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyArtilleron.modExtensions.1.modName>Alpha Mechs</MR_MechKidneyArtilleron.modExtensions.1.modName>
+
+  <!-- EN: Artilleron -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyArtilleron.modExtensions.1.mech>artilleron</MR_MechKidneyArtilleron.modExtensions.1.mech>
+
+</LanguageData>

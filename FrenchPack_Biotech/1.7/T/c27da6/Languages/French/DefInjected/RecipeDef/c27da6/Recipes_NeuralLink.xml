@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Making mechanoid neural link. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_NeuralInterface.jobString>Fabrique un lien neuronal mécanoïde.</MR_Make_NeuralInterface.jobString>
+
+  <!-- EN: create mechanoid neural link -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Make_NeuralInterface.label>créer un lien neuronal mécanoïde</MR_Make_NeuralInterface.label>
+
+  <!-- EN: Rewind a mechlink into a mechanoid neural link. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_NeuralInterface.description>Rebobiner un mécalien en lien neuronal mécanoïde.</MR_Make_NeuralInterface.description>
+
+  <!-- EN: Making basic mechanoid sublink. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_InterfaceUpgradePrimary.jobString>Fabrique un sous-lien mécanoïde basique.</MR_Make_InterfaceUpgradePrimary.jobString>
+
+  <!-- EN: create basic mechanoid sublink -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MR_Make_InterfaceUpgradePrimary.label>créer un sous-lien mécanoïde basique</MR_Make_InterfaceUpgradePrimary.label>
+
+  <!-- EN: Repurpose a basic subcore into a basic mechanoid sublink. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_InterfaceUpgradePrimary.description>Reconvertir un sous-noyau de base en sous-lien mécanoïde basique.</MR_Make_InterfaceUpgradePrimary.description>
+
+  <!-- EN: Making standard mechanoid sublink. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_InterfaceUpgradeSecondary.jobString>Fabrique un sous-lien mécanoïde standard.</MR_Make_InterfaceUpgradeSecondary.jobString>
+
+  <!-- EN: create standard mechanoid sublink -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <MR_Make_InterfaceUpgradeSecondary.label>créer un sous-lien mécanoïde standard</MR_Make_InterfaceUpgradeSecondary.label>
+
+  <!-- EN: Repurpose a standard subcore into a standard mechanoid sublink. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_InterfaceUpgradeSecondary.description>Reconvertir un sous-noyau standard en sous-lien mécanoïde standard.</MR_Make_InterfaceUpgradeSecondary.description>
+
+  <!-- EN: Making high mechanoid sublink. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Make_InterfaceUpgradeTertiary.jobString>Fabrique un sous-lien mécanoïde supérieur.</MR_Make_InterfaceUpgradeTertiary.jobString>
+
+  <!-- EN: create high mechanoid sublink -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Make_InterfaceUpgradeTertiary.label>créer un sous-lien mécanoïde supérieur</MR_Make_InterfaceUpgradeTertiary.label>
+
+  <!-- EN: Repurpose a high subcore into a high mechanoid sublink. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Make_InterfaceUpgradeTertiary.description>Reconvertir un sous-noyau supérieur en sous-lien mécanoïde supérieur.</MR_Make_InterfaceUpgradeTertiary.description>
+
+</LanguageData>

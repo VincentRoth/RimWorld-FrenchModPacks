@@ -3,18 +3,24 @@
   <packageId>dibolic.FrenchModsPack.Medecine</packageId>
   <name>Traductions françaises - Médecine et implants</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de médecine, d'implants, de prothèses et du biosculpteur. Principaux mods : Integrated Implants, Medical Expansion - Vaccines, [FSF] Advanced Bionics Expansion, Expanded Prosthetics and Organ Engineering - Forked, More Archotech Garbage (Continued)…
+  <description>Traductions françaises de mods de médecine, d'implants, de prothèses et du biosculpteur. Principaux mods : Bionic modularity, Integrated Implants, Medical Expansion - Vaccines, [FSF] Advanced Bionics Expansion, Expanded Prosthetics and Organ Engineering - Forked…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * [FSF] Advanced Bionics Expansion
+* [FSF] Vanilla Bionics Expansion
 * [RH2] BCD: First Aid
+* A Dog Said... Animal Prosthetics 2
 * Anima Bionics - Forked
 * Anima Reproductives
+* Archotech Expanded
 * Bioform Matrix
+* Bionic modularity
+* Bionic modularity - animals
 * Biosculpter Pod and Neural Supercharger Variations
 * BioSculptingPlus (Continued)
+* Cellcycle Acceleration
 * Choose Your Medicine
 * Crypto Bionics [Forked]
 * Death Rattle Continued [1.2+]
@@ -26,6 +32,7 @@ Mods couverts :
 * Flush Biosculpter Tuning
 * Harvest Organs Post Mortem Continued
 * Healer Mech Serum Choice
+* Injector Implant
 * Injured Carry
 * Integrated Implants
 * Integrated Implants - Crypto Bionics Modular Compatibility
@@ -42,6 +49,7 @@ Mods couverts :
 * More Archotech Implants
 * More Useful Injection
 * No One Left Bleeding
+* Royalty eye bionic
 * Selective Bioregeneration
 * Self Surgery
 * Therapy (Continued)
@@ -51,12 +59,18 @@ Mods couverts :
   </supportedVersions>
   <loadAfter>
     <li>frozensnowfox.advancedbionicsexpansion</li>
+    <li>frozensnowfox.vanillabionicsexpansion</li>
     <li>rh2.bcds.first.aid</li>
+    <li>sambucher.adogsaidanimalprosthetics2</li>
     <li>seti.victor.animabodies</li>
     <li>nikolaijakobslock.animagenitals</li>
+    <li>teok25.archotechexpanded</li>
     <li>bart.bioformmatrix</li>
+    <li>mrkociak.yabembionicmodularity</li>
+    <li>mrkociak.yabembionicmodularityanimals</li>
     <li>syrus.bpansvariations</li>
     <li>mlie.biosculptingplus</li>
+    <li>thcon.cellcycleacceleration</li>
     <li>kopp.chooseyourmedicine</li>
     <li>echotidefish.cryptobionicsforked</li>
     <li>troopersmith1.deathrattle</li>
@@ -68,6 +82,7 @@ Mods couverts :
     <li>cyanobot.flushbiotuning</li>
     <li>smuffle.harvestorganspostmortem</li>
     <li>syrus.hmschoice</li>
+    <li>sk.injectorimplant</li>
     <li>haecriver.injuredcarry</li>
     <li>lts.i</li>
     <li>asunib.cbiicompat</li>
@@ -84,6 +99,7 @@ Mods couverts :
     <li>legendaryminuteman.mai</li>
     <li>cn.moreusefulinjection</li>
     <li>valzietine.doctortriage</li>
+    <li>sov.detvisorroyalty</li>
     <li>sambucher.selectivebioregeneration</li>
     <li>alt4s.selfsurgery</li>
     <li>orion.therapy</li>
@@ -97,6 +113,7 @@ Mods couverts :
     <li>joedox.fluffy.worktab.fr</li>
     <li>joedox.imranfish.xmlextensions.fr</li>
     <li>joedox.orion.therapy.fr</li>
+    <li>joedox.teok25.archotechexpanded.fr</li>
     <li>joedox.vanillaexpanded.gravship.fr</li>
     <li>joedox.vanillamegapack.fr</li>
     <li>joedox.waether.biosculptingplus.fr</li>

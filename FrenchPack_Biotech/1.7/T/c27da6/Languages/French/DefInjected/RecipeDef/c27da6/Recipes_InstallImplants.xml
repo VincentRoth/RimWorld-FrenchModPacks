@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechEye.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechEye.jobString>
+
+  <!-- EN: install pikeman's lens -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Install_MR_MechEye.label>installer une lentille de piquier</MR_Install_MR_MechEye.label>
+
+  <!-- EN: Installs a pikeman's lens. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechEye.description>Installe une lentille de piquier.</MR_Install_MR_MechEye.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechEar.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechEar.jobString>
+
+  <!-- EN: install cyclops sensor -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Install_MR_MechEar.label>installer un capteur de cyclope</MR_Install_MR_MechEar.label>
+
+  <!-- EN: Installs a cyclops sensor. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechEar.description>Installe un capteur de cyclope.</MR_Install_MR_MechEar.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechNose.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechNose.jobString>
+
+  <!-- EN: install militor's nose -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Install_MR_MechNose.label>installer un nez de militoïde</MR_Install_MR_MechNose.label>
+
+  <!-- EN: Installs a militor's nose. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechNose.description>Installe un nez de militoïde.</MR_Install_MR_MechNose.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechJaw.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechJaw.jobString>
+
+  <!-- EN: install termite's jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_Install_MR_MechJaw.label>installer une mâchoire de termite</MR_Install_MR_MechJaw.label>
+
+  <!-- EN: Installs a termite's jaw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechJaw.description>Installe une mâchoire de termite.</MR_Install_MR_MechJaw.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArm.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArm.jobString>
+
+  <!-- EN: install lancer's arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_Install_MR_MechArm.label>installer un bras de lancier</MR_Install_MR_MechArm.label>
+
+  <!-- EN: Installs a lancer's arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArm.description>Installe un bras de lancier.</MR_Install_MR_MechArm.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechLegScyther.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechLegScyther.jobString>
+
+  <!-- EN: install scyther's leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_Install_MR_MechLegScyther.label>installer une jambe de faucheur</MR_Install_MR_MechLegScyther.label>
+
+  <!-- EN: Installs a scyther's leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechLegScyther.description>Installe une jambe de faucheur.</MR_Install_MR_MechLegScyther.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechLegLifter.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechLegLifter.jobString>
+
+  <!-- EN: install lifter's leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_Install_MR_MechLegLifter.label>installer une jambe de manutoïde</MR_Install_MR_MechLegLifter.label>
+
+  <!-- EN: Installs a lifter's leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechLegLifter.description>Installe une jambe de manutoïde.</MR_Install_MR_MechLegLifter.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechKidneyCleansweeper.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechKidneyCleansweeper.jobString>
+
+  <!-- EN: install cleansweeper's toxin filter -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <MR_Install_MR_MechKidneyCleansweeper.label>installer un filtre à toxines de nettoïde</MR_Install_MR_MechKidneyCleansweeper.label>
+
+  <!-- EN: Installs a cleansweeper's toxin filter. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechKidneyCleansweeper.description>Installe un filtre à toxines de nettoïde.</MR_Install_MR_MechKidneyCleansweeper.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechHeart.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechHeart.jobString>
+
+  <!-- EN: install diabolus core -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_Install_MR_MechHeart.label>installer un noyau de diabolus</MR_Install_MR_MechHeart.label>
+
+  <!-- EN: Installs a diabolus core. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechHeart.description>Installe un noyau de diabolus.</MR_Install_MR_MechHeart.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechLung.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechLung.jobString>
+
+  <!-- EN: install scorcher's tank -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Install_MR_MechLung.label>installer un réservoir de fournaise</MR_Install_MR_MechLung.label>
+
+  <!-- EN: Installs a scorcher's tank. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechLung.description>Installe un réservoir de fournaise.</MR_Install_MR_MechLung.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechStomach.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechStomach.jobString>
+
+  <!-- EN: install war queen's gut -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Install_MR_MechStomach.label>installer des entrailles de reine de guerre</MR_Install_MR_MechStomach.label>
+
+  <!-- EN: Installs a war queen's gut. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechStomach.description>Installe des entrailles de reine de guerre.</MR_Install_MR_MechStomach.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechLiver.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechLiver.jobString>
+
+  <!-- EN: install tesseron's burner -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Install_MR_MechLiver.label>installer un brûleur de tesseron</MR_Install_MR_MechLiver.label>
+
+  <!-- EN: Installs a tesseron's burner. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechLiver.description>Installe un brûleur de tesseron.</MR_Install_MR_MechLiver.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechKidney.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechKidney.jobString>
+
+  <!-- EN: install legionary's booster -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Install_MR_MechKidney.label>installer un amplificateur de légionnaire</MR_Install_MR_MechKidney.label>
+
+  <!-- EN: Installs a legionary's booster. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechKidney.description>Installe un amplificateur de légionnaire.</MR_Install_MR_MechKidney.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmTunneler.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmTunneler.jobString>
+
+  <!-- EN: install tunneler's claw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Install_MR_MechArmTunneler.label>installer une griffe de tunnelier</MR_Install_MR_MechArmTunneler.label>
+
+  <!-- EN: Installs a tunneler's claw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmTunneler.description>Installe une griffe de tunnelier.</MR_Install_MR_MechArmTunneler.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmFabricor.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmFabricor.jobString>
+
+  <!-- EN: install fabricor's manipulator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MR_Install_MR_MechArmFabricor.label>installer un manipulateur de fabritoïde</MR_Install_MR_MechArmFabricor.label>
+
+  <!-- EN: Installs a fabricor's manipulator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmFabricor.description>Installe un manipulateur de fabritoïde.</MR_Install_MR_MechArmFabricor.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmConstructoid.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmConstructoid.jobString>
+
+  <!-- EN: install constructoid's power arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_Install_MR_MechArmConstructoid.label>installer un bras motorisé de constructoïde</MR_Install_MR_MechArmConstructoid.label>
+
+  <!-- EN: Installs a constructoid's power arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmConstructoid.description>Installe un bras motorisé de constructoïde.</MR_Install_MR_MechArmConstructoid.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmAgrihand.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmAgrihand.jobString>
+
+  <!-- EN: install agrihand's multitool -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Install_MR_MechArmAgrihand.label>installer un outil multifonction d'agritoïde</MR_Install_MR_MechArmAgrihand.label>
+
+  <!-- EN: Installs an agrihand's multitool. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmAgrihand.description>Installe un outil multifonction d'agritoïde.</MR_Install_MR_MechArmAgrihand.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmParamedic.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmParamedic.jobString>
+
+  <!-- EN: install paramedic's arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Install_MR_MechArmParamedic.label>installer un bras de médiktoïde</MR_Install_MR_MechArmParamedic.label>
+
+  <!-- EN: Installs a paramedic's arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmParamedic.description>Installe un bras de médiktoïde.</MR_Install_MR_MechArmParamedic.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_NeuralInterface.jobString>Installe un implant mécanoïde.</MR_Install_MR_NeuralInterface.jobString>
+
+  <!-- EN: install mechanoid neural link -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Install_MR_NeuralInterface.label>installer un lien neuronal mécanoïde</MR_Install_MR_NeuralInterface.label>
+
+  <!-- EN: Installs a mechanoid neural link, replacing the spine. Repairs a destroyed spine in the process. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_NeuralInterface.description>Installe un lien neuronal mécanoïde à la place de la colonne vertébrale. Répare au passage une colonne vertébrale détruite.</MR_Install_MR_NeuralInterface.description>
+
+</LanguageData>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: machine intrusion -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MachineIntrusion.stages.machine_intrusion-0.label>intrusion de la machine</MR_MachineIntrusion.stages.machine_intrusion-0.label>
+
+  <!-- EN: There is something in me that isn't me. I can feel it not belonging. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_MachineIntrusion.stages.machine_intrusion-0.description>Il y a en moi quelque chose qui n'est pas moi. Je sens que ça n'a rien à y faire.</MR_MachineIntrusion.stages.machine_intrusion-0.description>
+
+  <!-- EN: machine intrusion -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MachineIntrusion.stages.machine_intrusion-1.label>intrusion de la machine</MR_MachineIntrusion.stages.machine_intrusion-1.label>
+
+  <!-- EN: Parts of me are arguing with the rest of me. It doesn't stop when I sleep. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_MachineIntrusion.stages.machine_intrusion-1.description>Des parties de moi se disputent avec le reste. Ça ne s'arrête pas quand je dors.</MR_MachineIntrusion.stages.machine_intrusion-1.description>
+
+  <!-- EN: machine intrusion -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MachineIntrusion.stages.machine_intrusion-2.label>intrusion de la machine</MR_MachineIntrusion.stages.machine_intrusion-2.label>
+
+  <!-- EN: I am mostly cargo for a set of machines that have not agreed on anything yet. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_MachineIntrusion.stages.machine_intrusion-2.description>Je ne suis plus guère que la cargaison d'un ensemble de machines qui ne se sont encore mises d'accord sur rien.</MR_MachineIntrusion.stages.machine_intrusion-2.description>
+
+  <!-- EN: machine intrusion -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MachineIntrusion.stages.machine_intrusion-3.label>intrusion de la machine</MR_MachineIntrusion.stages.machine_intrusion-3.label>
+
+  <!-- EN: I can hear all of them. None of them are me. I do not know how much longer I get to be the one deciding things. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_MachineIntrusion.stages.machine_intrusion-3.description>Je les entends toutes. Aucune n'est moi. Je ne sais pas combien de temps encore c'est moi qui déciderai.</MR_MachineIntrusion.stages.machine_intrusion-3.description>
+
+  <!-- EN: apocriton nightmares -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_ApocritonNightmaresThought.stages.apocriton_nightmares.label>cauchemars de l'apocrite</MR_ApocritonNightmaresThought.stages.apocriton_nightmares.label>
+
+  <!-- EN: My head hurts. It is full of thoughts that do not belong to me. Atrocities and horrors beyond human comprehension. Not sure how long I can fight it. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_ApocritonNightmaresThought.stages.apocriton_nightmares.description>J'ai mal à la tête. Elle est pleine de pensées qui ne m'appartiennent pas. Des atrocités et des horreurs qui dépassent l'entendement humain. Je ne sais pas combien de temps je pourrai lutter.</MR_ApocritonNightmaresThought.stages.apocriton_nightmares.description>
+
+  <!-- EN: short-range intercom -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_IntercomLinked.stages.shortrange_intercom.label>intercom à courte portée</MR_IntercomLinked.stages.shortrange_intercom.label>
+
+  <!-- EN: short-range intercom -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_IntercomLinked.stages.shortrange_intercom.labelSocial>intercom à courte portée</MR_IntercomLinked.stages.shortrange_intercom.labelSocial>
+
+  <!-- EN: ascended -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_MechanoidChimeraKin.stages.ascended.label>transcendance</MR_MechanoidChimeraKin.stages.ascended.label>
+
+  <!-- EN: meatbag -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_MechanoidChimeraKin.stages.meatbag.label>sac à viande</MR_MechanoidChimeraKin.stages.meatbag.label>
+
+  <!-- EN: ascended -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_MechanoidChimeraKin.stages.ascended.labelSocial>transcendance</MR_MechanoidChimeraKin.stages.ascended.labelSocial>
+
+  <!-- EN: meatbag -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_MechanoidChimeraKin.stages.meatbag.labelSocial>sac à viande</MR_MechanoidChimeraKin.stages.meatbag.labelSocial>
+
+</LanguageData>

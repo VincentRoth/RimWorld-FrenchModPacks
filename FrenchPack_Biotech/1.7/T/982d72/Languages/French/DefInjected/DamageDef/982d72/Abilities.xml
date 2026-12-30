@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: crush -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_ConstrictCrush.label>écrasement</IM_ConstrictCrush.label>
+
+  <!-- EN: {0} has been beaten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <IM_ConstrictCrush.deathMessage>{0} a été tabass{PAWN_gender ? é : ée : é(e)} à mort.</IM_ConstrictCrush.deathMessage>
+
+</LanguageData>

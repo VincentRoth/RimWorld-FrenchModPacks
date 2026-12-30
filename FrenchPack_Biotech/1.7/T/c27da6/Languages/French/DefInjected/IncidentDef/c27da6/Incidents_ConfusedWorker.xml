@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: confused mechanoid worker -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <MR_ConfusedMechanoidWorker.label>mécanoïde ouvrier désorienté</MR_ConfusedMechanoidWorker.label>
+
+  <!-- EN: Confused mechanoid worker -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_ConfusedMechanoidWorker.letterLabel>Mécanoïde ouvrier désorienté</MR_ConfusedMechanoidWorker.letterLabel>
+
+  <!-- EN: A worker mechanoid temporarily lost its connection to the mech hive and got attracted to your colony. Take it under your control before the connection is restored and it leaves the colony. -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <MR_ConfusedMechanoidWorker.letterText>Un mécanoïde ouvrier a temporairement perdu sa connexion à la ruche mécanoïde et a été attiré par votre colonie. Prenez-en le contrôle avant que la connexion ne soit rétablie et qu'il ne quitte la colonie.</MR_ConfusedMechanoidWorker.letterText>
+
+</LanguageData>

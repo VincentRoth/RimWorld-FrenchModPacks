@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_MiniRifle.tools.barrel.label>canon</Gun_MiniRifle.tools.barrel.label>
+
+  <!-- EN: mini-rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Gun_MiniRifle.label>mini-fusil</Gun_MiniRifle.label>
+
+  <!-- EN: A compact, long-range rifle designed to be mounted on an advanced militor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_MiniRifle.description>Un fusil compact à longue portée conçu pour être monté sur un militoïde avancé.</Gun_MiniRifle.description>
+
+  <!-- EN: mini-rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Gun_MiniRifle.verbs.Verb_Shoot.label>mini-fusil</Gun_MiniRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Bullet_MiniRifle.label>balle de fusil</Bullet_MiniRifle.label>
+
+</LanguageData>

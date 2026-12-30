@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install adrenal heart (chimera) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <AnAl_InstallAdrenalHeartChimera.label>installer un cœur surrénal (chimère)</AnAl_InstallAdrenalHeartChimera.label>
+
+  <!-- EN: Install adrenal heart. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (officiel) : à relire -->
+  <AnAl_InstallAdrenalHeartChimera.description>Installez un cœur surrénal.</AnAl_InstallAdrenalHeartChimera.description>
+
+  <!-- EN: Installing adrenal heart (chimera). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AnAl_InstallAdrenalHeartChimera.jobString>Installe un cœur surrénal (chimère).</AnAl_InstallAdrenalHeartChimera.jobString>
+
+</LanguageData>

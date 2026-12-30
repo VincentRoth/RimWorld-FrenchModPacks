@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechJawDrone.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechJawDrone.jobString>
+
+  <!-- EN: install tychfor drone's mandible -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_Install_MR_MechJawDrone.label>installer une mandibule de drone tychfor</MR_Install_MR_MechJawDrone.label>
+
+  <!-- EN: Installs a tychfor drone's mandible. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechJawDrone.description>Installe une mandibule de drone tychfor.</MR_Install_MR_MechJawDrone.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechArmFighter.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechArmFighter.jobString>
+
+  <!-- EN: install tychfor fighter's arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Install_MR_MechArmFighter.label>installer un bras de combattant tychfor</MR_Install_MR_MechArmFighter.label>
+
+  <!-- EN: Installs a tychfor fighter's arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechArmFighter.description>Installe un bras de combattant tychfor.</MR_Install_MR_MechArmFighter.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechEyeCompiler.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechEyeCompiler.jobString>
+
+  <!-- EN: install tychfor compiler's optica -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <MR_Install_MR_MechEyeCompiler.label>installer une optique de compilateur tychfor</MR_Install_MR_MechEyeCompiler.label>
+
+  <!-- EN: Installs a tychfor compiler's optica. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechEyeCompiler.description>Installe une optique de compilateur tychfor.</MR_Install_MR_MechEyeCompiler.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechLegTrooper.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechLegTrooper.jobString>
+
+  <!-- EN: install tychfor trooper's leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Install_MR_MechLegTrooper.label>installer une jambe de soldat tychfor</MR_Install_MR_MechLegTrooper.label>
+
+  <!-- EN: Installs a tychfor trooper's leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechLegTrooper.description>Installe une jambe de soldat tychfor.</MR_Install_MR_MechLegTrooper.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechHeartCompilerMajor.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechHeartCompilerMajor.jobString>
+
+  <!-- EN: install tychfor compiler major's psycore -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <MR_Install_MR_MechHeartCompilerMajor.label>installer un psynoyau de compilateur major tychfor</MR_Install_MR_MechHeartCompilerMajor.label>
+
+  <!-- EN: Installs a tychfor compiler major's psycore. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechHeartCompilerMajor.description>Installe un psynoyau de compilateur major tychfor.</MR_Install_MR_MechHeartCompilerMajor.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechEarEnforcer.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechEarEnforcer.jobString>
+
+  <!-- EN: install tychfor enforcer's aim assist -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <MR_Install_MR_MechEarEnforcer.label>installer une assistance à la visée d'exécuteur tychfor</MR_Install_MR_MechEarEnforcer.label>
+
+  <!-- EN: Installs a tychfor enforcer's aim assist. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechEarEnforcer.description>Installe une assistance à la visée d'exécuteur tychfor.</MR_Install_MR_MechEarEnforcer.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechKidneyHunter.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechKidneyHunter.jobString>
+
+  <!-- EN: install tychfor hunter's stabilizer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <MR_Install_MR_MechKidneyHunter.label>installer un stabilisateur de chasseur tychfor</MR_Install_MR_MechKidneyHunter.label>
+
+  <!-- EN: Installs a tychfor hunter's stabilizer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechKidneyHunter.description>Installe un stabilisateur de chasseur tychfor.</MR_Install_MR_MechKidneyHunter.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechStomachJuggernaut.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechStomachJuggernaut.jobString>
+
+  <!-- EN: install tychfor juggernaut's gravicore -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <MR_Install_MR_MechStomachJuggernaut.label>installer un gravinoyau de juggernaut tychfor</MR_Install_MR_MechStomachJuggernaut.label>
+
+  <!-- EN: Installs a tychfor juggernaut's gravicore. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechStomachJuggernaut.description>Installe un gravinoyau de juggernaut tychfor.</MR_Install_MR_MechStomachJuggernaut.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkinHulk.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinHulk.jobString>
+
+  <!-- EN: repurpose tychfor hulk (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Gestate_MR_MechSkinHulk.label>reconvertir : colosse tychfor (peau)</MR_Gestate_MR_MechSkinHulk.label>
+
+  <!-- EN: Repurpose a Tychfor Hulk corpse into a tychfor hulk's vacuumshell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkinHulk.description>Reconvertir un cadavre de colosse tychfor en carapace à vide de colosse tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinHulk.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkinCyborg.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinCyborg.jobString>
+
+  <!-- EN: repurpose cyborg (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechSkinCyborg.label>reconvertir : cyborg (peau)</MR_Gestate_MR_MechSkinCyborg.label>
+
+  <!-- EN: Repurpose a Cyborg corpse into a cyborg's husk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkinCyborg.description>Reconvertir un cadavre de cyborg en dépouille de cyborg avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinCyborg.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechJawDrone.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechJawDrone.jobString>
+
+  <!-- EN: repurpose tychfor drone (jaw) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Gestate_MR_MechJawDrone.label>reconvertir : drone tychfor (mâchoire)</MR_Gestate_MR_MechJawDrone.label>
+
+  <!-- EN: Repurpose two Tychfor Drone corpses into a tychfor drone's mandible on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechJawDrone.description>Reconvertir deux cadavres de drone tychfor en mandibule de drone tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechJawDrone.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechArmFighter.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmFighter.jobString>
+
+  <!-- EN: repurpose tychfor fighter (arm) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <MR_Gestate_MR_MechArmFighter.label>reconvertir : combattant tychfor (bras)</MR_Gestate_MR_MechArmFighter.label>
+
+  <!-- EN: Repurpose a Tychfor Fighter corpse into a tychfor fighter's arm on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechArmFighter.description>Reconvertir un cadavre de combattant tychfor en bras de combattant tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechArmFighter.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechEyeCompiler.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechEyeCompiler.jobString>
+
+  <!-- EN: repurpose tychfor compiler (eye) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_Gestate_MR_MechEyeCompiler.label>reconvertir : compilateur tychfor (œil)</MR_Gestate_MR_MechEyeCompiler.label>
+
+  <!-- EN: Repurpose a Tychfor Compiler corpse into a tychfor compiler's optica on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechEyeCompiler.description>Reconvertir un cadavre de compilateur tychfor en optique de compilateur tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechEyeCompiler.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechLegTrooper.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechLegTrooper.jobString>
+
+  <!-- EN: repurpose tychfor trooper (leg) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <MR_Gestate_MR_MechLegTrooper.label>reconvertir : soldat tychfor (jambe)</MR_Gestate_MR_MechLegTrooper.label>
+
+  <!-- EN: Repurpose a Tychfor Trooper corpse into a tychfor trooper's leg on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechLegTrooper.description>Reconvertir un cadavre de soldat tychfor en jambe de soldat tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechLegTrooper.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechHeartCompilerMajor.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechHeartCompilerMajor.jobString>
+
+  <!-- EN: repurpose tychfor compiler major (heart) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <MR_Gestate_MR_MechHeartCompilerMajor.label>reconvertir : compilateur major tychfor (cœur)</MR_Gestate_MR_MechHeartCompilerMajor.label>
+
+  <!-- EN: Repurpose a Tychfor Compiler Major corpse into a tychfor compiler major's psycore on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechHeartCompilerMajor.description>Reconvertir un cadavre de compilateur major tychfor en psynoyau de compilateur major tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechHeartCompilerMajor.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechEarEnforcer.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechEarEnforcer.jobString>
+
+  <!-- EN: repurpose tychfor enforcer (ear) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_Gestate_MR_MechEarEnforcer.label>reconvertir : exécuteur tychfor (oreille)</MR_Gestate_MR_MechEarEnforcer.label>
+
+  <!-- EN: Repurpose a Tychfor Enforcer corpse into a tychfor enforcer's aim assist on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechEarEnforcer.description>Reconvertir un cadavre d'exécuteur tychfor en assistance à la visée d'exécuteur tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechEarEnforcer.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechKidneyHunter.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechKidneyHunter.jobString>
+
+  <!-- EN: repurpose tychfor hunter (kidney) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <MR_Gestate_MR_MechKidneyHunter.label>reconvertir : chasseur tychfor (rein)</MR_Gestate_MR_MechKidneyHunter.label>
+
+  <!-- EN: Repurpose a Tychfor Hunter corpse into a tychfor hunter's stabilizer on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechKidneyHunter.description>Reconvertir un cadavre de chasseur tychfor en stabilisateur de chasseur tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechKidneyHunter.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechStomachJuggernaut.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechStomachJuggernaut.jobString>
+
+  <!-- EN: repurpose tychfor juggernaut (stomach) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <MR_Gestate_MR_MechStomachJuggernaut.label>reconvertir : juggernaut tychfor (estomac)</MR_Gestate_MR_MechStomachJuggernaut.label>
+
+  <!-- EN: Repurpose a Tychfor Juggernaut corpse into a tychfor juggernaut's gravicore on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechStomachJuggernaut.description>Reconvertir un cadavre de juggernaut tychfor en gravinoyau de juggernaut tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechStomachJuggernaut.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechMuscleJuggernautMajor.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscleJuggernautMajor.jobString>
+
+  <!-- EN: repurpose tychfor juggernaut major (muscle) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~58 car. (EN: 43) max=58 soft -->
+  <MR_Gestate_MR_MechMuscleJuggernautMajor.label>reconvertir : juggernaut major tychfor (muscle)</MR_Gestate_MR_MechMuscleJuggernautMajor.label>
+
+  <!-- EN: Repurpose a Tychfor Juggernaut Major corpse into tychfor juggernaut major's grav emitters on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechMuscleJuggernautMajor.description>Reconvertir un cadavre de juggernaut major tychfor en émetteurs de gravité de juggernaut major tychfor avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscleJuggernautMajor.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechBrainSpht.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainSpht.jobString>
+
+  <!-- EN: repurpose s'pht (brain) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechBrainSpht.label>reconvertir : s'pht (cerveau)</MR_Gestate_MR_MechBrainSpht.label>
+
+  <!-- EN: Repurpose a S'pht corpse into a s'pht's psy corona on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechBrainSpht.description>Reconvertir un cadavre de s'pht en couronne psychique de s'pht avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechBrainSpht.description>
+
+</LanguageData>

@@ -58,25 +58,6 @@
   <!-- Auto (officiel) : à relire -->
   <FSFBionicCraftingArm.comps.HediffComp_VerbGiver.tools.fist.label>poing</FSFBionicCraftingArm.comps.HediffComp_VerbGiver.tools.fist.label>
 
-  <!-- EN: bionic power arm -->
-  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
-  <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <FSFBionicPowerArm.label>bras motorisé bionique</FSFBionicPowerArm.label>
-
-  <!-- EN: a bionic power arm -->
-  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
-  <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <FSFBionicPowerArm.labelNoun>un bras motorisé bionique</FSFBionicPowerArm.labelNoun>
-
-  <!-- EN: An installed bionic power arm. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <FSFBionicPowerArm.description>Un bras motorisé bionique installé.</FSFBionicPowerArm.description>
-
-  <!-- EN: claw -->
-  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (officiel) : à relire -->
-  <FSFBionicPowerArm.comps.HediffComp_VerbGiver.tools.claw.label>griffe</FSFBionicPowerArm.comps.HediffComp_VerbGiver.tools.claw.label>
-
   <!-- EN: bionic breaching arm -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->

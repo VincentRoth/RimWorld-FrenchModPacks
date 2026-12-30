@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: reprogram mechanoid part -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_ReprogramImplant.label>reprogrammer une pièce mécanoïde</MR_ReprogramImplant.label>
+
+  <!-- EN: Reprograms a rebelling mechanoid part back to the factory settings, bringing it back under control. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_ReprogramImplant.description>Rétablit les paramètres d'usine d'une pièce mécanoïde rebelle, qui repasse sous contrôle.</MR_ReprogramImplant.description>
+
+  <!-- EN: Reprogramming mechanoid part. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_ReprogramImplant.jobString>Reprogramme une pièce mécanoïde.</MR_ReprogramImplant.jobString>
+
+  <!-- EN: {0} has successfully reprogrammed {1}'s rebelling mechanoid part. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_ReprogramImplant.successfullyRemovedHediffMessage>{0} a reprogrammé avec succès la pièce mécanoïde rebelle de {1}.</MR_ReprogramImplant.successfullyRemovedHediffMessage>
+
+</LanguageData>

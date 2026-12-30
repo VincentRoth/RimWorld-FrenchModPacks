@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: archotech regeneration matrix -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <ArchotechRegenerationMatrix.label>matrice de régénération archotech</ArchotechRegenerationMatrix.label>
+
+  <!-- EN: an archotech regeneration matrix -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <ArchotechRegenerationMatrix.labelNoun>une matrice de régénération archotech</ArchotechRegenerationMatrix.labelNoun>
+
+  <!-- EN: An installed Archotech Regeneration Matrix. The user experiences rapid regeneration unlike anything the human body can naturally do on its own, closing wounds, healing scars, and even rapidly regenerating body parts. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ArchotechRegenerationMatrix.description>Une matrice de régénération archotech installée. L'utilisateur bénéficie d'une régénération rapide sans commune mesure avec ce que le corps humain peut faire seul : elle referme les plaies, guérit les cicatrices et régénère même rapidement des parties du corps.</ArchotechRegenerationMatrix.description>
+
+</LanguageData>

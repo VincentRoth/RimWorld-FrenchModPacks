@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaClawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaClawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaClawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaClawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmaclaw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaClawCombatModule.comps.HediffComp_VerbGiver.tools.plasmaclaw.label>griffe plasmique</BM_SpacerPlasmaClawCombatModule.comps.HediffComp_VerbGiver.tools.plasmaclaw.label>
+
+  <!-- EN: plasmaclaw module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPlasmaClawCombatModule.label>module griffe plasmique</BM_SpacerPlasmaClawCombatModule.label>
+
+  <!-- EN: An installed plasmaclaw combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPlasmaClawCombatModule.description>Un module de combat griffe plasmique installé.</BM_SpacerPlasmaClawCombatModule.description>
+
+  <!-- EN: plasmaclaw module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPlasmaClawCombatModule.labelNoun>module griffe plasmique</BM_SpacerPlasmaClawCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmablade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaBladeCombatModule.comps.HediffComp_VerbGiver.tools.plasmablade.label>lame plasmique</BM_SpacerPlasmaBladeCombatModule.comps.HediffComp_VerbGiver.tools.plasmablade.label>
+
+  <!-- EN: plasmablade module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerPlasmaBladeCombatModule.label>module lame plasmique</BM_SpacerPlasmaBladeCombatModule.label>
+
+  <!-- EN: An installed plasmablade combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPlasmaBladeCombatModule.description>Un module de combat lame plasmique installé.</BM_SpacerPlasmaBladeCombatModule.description>
+
+  <!-- EN: plasmablade module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerPlasmaBladeCombatModule.labelNoun>module lame plasmique</BM_SpacerPlasmaBladeCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaSawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaSawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaSawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaSawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmasaw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaSawCombatModule.comps.HediffComp_VerbGiver.tools.plasmasaw.label>scie plasmique</BM_SpacerPlasmaSawCombatModule.comps.HediffComp_VerbGiver.tools.plasmasaw.label>
+
+  <!-- EN: plasmasaw module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerPlasmaSawCombatModule.label>module scie plasmique</BM_SpacerPlasmaSawCombatModule.label>
+
+  <!-- EN: An installed plasmasaw combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPlasmaSawCombatModule.description>Un module de combat scie plasmique installé.</BM_SpacerPlasmaSawCombatModule.description>
+
+  <!-- EN: plasmasaw module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerPlasmaSawCombatModule.labelNoun>module scie plasmique</BM_SpacerPlasmaSawCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoClawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoClawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoClawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoClawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monoclaw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoClawCombatModule.comps.HediffComp_VerbGiver.tools.monoclaw.label>griffe monomoléculaire</BM_SpacerMonoClawCombatModule.comps.HediffComp_VerbGiver.tools.monoclaw.label>
+
+  <!-- EN: monoclaw module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerMonoClawCombatModule.label>module griffe monomoléculaire</BM_SpacerMonoClawCombatModule.label>
+
+  <!-- EN: An installed monoclaw combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMonoClawCombatModule.description>Un module de combat griffe monomoléculaire installé.</BM_SpacerMonoClawCombatModule.description>
+
+  <!-- EN: monoclaw module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerMonoClawCombatModule.labelNoun>module griffe monomoléculaire</BM_SpacerMonoClawCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monoblade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoBladeCombatModule.comps.HediffComp_VerbGiver.tools.monoblade.label>lame monomoléculaire</BM_SpacerMonoBladeCombatModule.comps.HediffComp_VerbGiver.tools.monoblade.label>
+
+  <!-- EN: monoblade module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerMonoBladeCombatModule.label>module lame monomoléculaire</BM_SpacerMonoBladeCombatModule.label>
+
+  <!-- EN: An installed monoblade combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMonoBladeCombatModule.description>Un module de combat lame monomoléculaire installé.</BM_SpacerMonoBladeCombatModule.description>
+
+  <!-- EN: monoblade module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerMonoBladeCombatModule.labelNoun>module lame monomoléculaire</BM_SpacerMonoBladeCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoSawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoSawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoSawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoSawCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monosaw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoSawCombatModule.comps.HediffComp_VerbGiver.tools.monosaw.label>scie monomoléculaire</BM_SpacerMonoSawCombatModule.comps.HediffComp_VerbGiver.tools.monosaw.label>
+
+  <!-- EN: monosaw module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerMonoSawCombatModule.label>module scie monomoléculaire</BM_SpacerMonoSawCombatModule.label>
+
+  <!-- EN: An installed monosaw combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMonoSawCombatModule.description>Un module de combat scie monomoléculaire installé.</BM_SpacerMonoSawCombatModule.description>
+
+  <!-- EN: monosaw module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerMonoSawCombatModule.labelNoun>module scie monomoléculaire</BM_SpacerMonoSawCombatModule.labelNoun>
+
+</LanguageData>

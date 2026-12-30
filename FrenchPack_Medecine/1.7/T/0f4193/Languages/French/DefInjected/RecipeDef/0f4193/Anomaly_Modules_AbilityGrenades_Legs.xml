@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install disruptor flare module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerDisruptorFlareAbilityModule_InstallHuman.label>installer un module de fusées disruptives</BM_SpacerDisruptorFlareAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a disruptor flare module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDisruptorFlareAbilityModule_InstallHuman.description>Installer un module de fusées disruptives dans l'emplacement de capacité de la partie du corps.</BM_SpacerDisruptorFlareAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing disruptor flare module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDisruptorFlareAbilityModule_InstallHuman.jobString>Installe un module de fusées disruptives.</BM_SpacerDisruptorFlareAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove disruptor flare module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerDisruptorFlareAbilityModule_RemoveFromReplacement.label>retirer un module de fusées disruptives</BM_SpacerDisruptorFlareAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove disruptor flare module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDisruptorFlareAbilityModule_RemoveFromReplacement.description>Retirer un module de fusées disruptives.</BM_SpacerDisruptorFlareAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing disruptor flare module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDisruptorFlareAbilityModule_RemoveFromReplacement.jobString>Retire un module de fusées disruptives.</BM_SpacerDisruptorFlareAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install disruptor flare module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerDisruptorFlareAbilityModule_InstallAnimal.label>installer un module de fusées disruptives</BM_SpacerDisruptorFlareAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a disruptor flare module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDisruptorFlareAbilityModule_InstallAnimal.description>Installer un module de fusées disruptives dans l'emplacement de capacité de la partie du corps.</BM_SpacerDisruptorFlareAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing disruptor flare module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDisruptorFlareAbilityModule_InstallAnimal.jobString>Installe un module de fusées disruptives.</BM_SpacerDisruptorFlareAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

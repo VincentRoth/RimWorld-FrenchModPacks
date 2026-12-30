@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainAdvancedConstructoid.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainAdvancedConstructoid.description>
+
+  <!-- EN: Install constructoid's coprocessor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainAdvancedConstructoid.comps.CompUsable.useLabel>Installer un coprocesseur de constructoïde</MR_MechBrainAdvancedConstructoid.comps.CompUsable.useLabel>
+
+  <!-- EN: constructoid's coprocessor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_MechBrainAdvancedConstructoid.label>coprocesseur de constructoïde</MR_MechBrainAdvancedConstructoid.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainAdvancedCleansweeper.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainAdvancedCleansweeper.description>
+
+  <!-- EN: Install cleansweeper's coprocessor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainAdvancedCleansweeper.comps.CompUsable.useLabel>Installer un coprocesseur de nettoïde</MR_MechBrainAdvancedCleansweeper.comps.CompUsable.useLabel>
+
+  <!-- EN: cleansweeper's coprocessor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_MechBrainAdvancedCleansweeper.label>coprocesseur de nettoïde</MR_MechBrainAdvancedCleansweeper.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainAdvancedAgrihand.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainAdvancedAgrihand.description>
+
+  <!-- EN: Install agrihand's coprocessor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainAdvancedAgrihand.comps.CompUsable.useLabel>Installer un coprocesseur d'agritoïde</MR_MechBrainAdvancedAgrihand.comps.CompUsable.useLabel>
+
+  <!-- EN: agrihand's coprocessor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_MechBrainAdvancedAgrihand.label>coprocesseur d'agritoïde</MR_MechBrainAdvancedAgrihand.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainAdvancedFabricor.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainAdvancedFabricor.description>
+
+  <!-- EN: Install fabricor's coprocessor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainAdvancedFabricor.comps.CompUsable.useLabel>Installer un coprocesseur de fabritoïde</MR_MechBrainAdvancedFabricor.comps.CompUsable.useLabel>
+
+  <!-- EN: fabricor's coprocessor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_MechBrainAdvancedFabricor.label>coprocesseur de fabritoïde</MR_MechBrainAdvancedFabricor.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainAdvancedParamedic.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainAdvancedParamedic.description>
+
+  <!-- EN: Install paramedic's coprocessor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainAdvancedParamedic.comps.CompUsable.useLabel>Installer un coprocesseur de médiktoïde</MR_MechBrainAdvancedParamedic.comps.CompUsable.useLabel>
+
+  <!-- EN: paramedic's coprocessor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_MechBrainAdvancedParamedic.label>coprocesseur de médiktoïde</MR_MechBrainAdvancedParamedic.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainAdvancedTunneler.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainAdvancedTunneler.description>
+
+  <!-- EN: Install tunneler's coprocessor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainAdvancedTunneler.comps.CompUsable.useLabel>Installer un coprocesseur de tunnelier</MR_MechBrainAdvancedTunneler.comps.CompUsable.useLabel>
+
+  <!-- EN: tunneler's coprocessor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_MechBrainAdvancedTunneler.label>coprocesseur de tunnelier</MR_MechBrainAdvancedTunneler.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainAdvancedLifter.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainAdvancedLifter.description>
+
+  <!-- EN: Install lifter's coprocessor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainAdvancedLifter.comps.CompUsable.useLabel>Installer un coprocesseur de manutoïde</MR_MechBrainAdvancedLifter.comps.CompUsable.useLabel>
+
+  <!-- EN: lifter's coprocessor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_MechBrainAdvancedLifter.label>coprocesseur de manutoïde</MR_MechBrainAdvancedLifter.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrainAdvancedMilitor.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrainAdvancedMilitor.description>
+
+  <!-- EN: Install militor's coprocessor -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrainAdvancedMilitor.comps.CompUsable.useLabel>Installer un coprocesseur de militoïde</MR_MechBrainAdvancedMilitor.comps.CompUsable.useLabel>
+
+  <!-- EN: militor's coprocessor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechBrainAdvancedMilitor.label>coprocesseur de militoïde</MR_MechBrainAdvancedMilitor.label>
+
+</LanguageData>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install prosthetic animal forearm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <InstallSimpleProstheticForearmAnimal.label>installer une prothèse d'avant-bras animale</InstallSimpleProstheticForearmAnimal.label>
+
+  <!-- EN: Installs a prosthetic animal forearm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSimpleProstheticForearmAnimal.description>Installe une prothèse d'avant-bras animale.</InstallSimpleProstheticForearmAnimal.description>
+
+  <!-- EN: Installing prosthetic animal forearm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticForearmAnimal.jobString>Installe une prothèse d'avant-bras animale.</InstallSimpleProstheticForearmAnimal.jobString>
+
+  <!-- EN: install prosthetic animal foot claw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <InstallSimpleProsthetic_RG_FootClaw.label>installer une prothèse de griffe de pied animale</InstallSimpleProsthetic_RG_FootClaw.label>
+
+  <!-- EN: Installs prosthetic foot claw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSimpleProsthetic_RG_FootClaw.description>Installe une prothèse de griffe de pied.</InstallSimpleProsthetic_RG_FootClaw.description>
+
+  <!-- EN: Installing prosthetic animal foot claw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProsthetic_RG_FootClaw.jobString>Installe une prothèse de griffe de pied animale.</InstallSimpleProsthetic_RG_FootClaw.jobString>
+
+</LanguageData>

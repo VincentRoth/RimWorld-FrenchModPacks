@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMinigunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMinigunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMinigunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMinigunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: minigun module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BM_SpacerMinigunCombatModule.label>module minigun</BM_SpacerMinigunCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified minigun that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMinigunCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un minigun modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerMinigunCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerChainShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChainShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerChainShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerChainShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: chain shotgun module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerChainShotgunCombatModule.label>module fusil à pompe automatique</BM_SpacerChainShotgunCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified chain shotgun that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerChainShotgunCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un fusil à pompe automatique modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerChainShotgunCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerLMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerLMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerLMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: LMG module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <BM_SpacerLMGCombatModule.label>module mitrailleuse</BM_SpacerLMGCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified LMG that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerLMGCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend une mitrailleuse modifiée, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerLMGCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSniperRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSniperRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSniperRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerSniperRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: sniper rifle module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerSniperRifleCombatModule.label>module fusil de précision</BM_SpacerSniperRifleCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified sniper rifle that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerSniperRifleCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un fusil de précision modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerSniperRifleCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPumpShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPumpShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPumpShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPumpShotgunCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: pump shotgun module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerPumpShotgunCombatModule.label>module fusil à pompe</BM_SpacerPumpShotgunCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified pump shotgun that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPumpShotgunCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un fusil à pompe modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerPumpShotgunCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHeavySMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHeavySMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHeavySMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerHeavySMGCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: heavy SMG module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerHeavySMGCombatModule.label>module pistolet-mitrailleur lourd</BM_SpacerHeavySMGCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified heavy SMG that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerHeavySMGCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un pistolet-mitrailleur lourd modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerHeavySMGCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAssaultRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAssaultRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAssaultRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerAssaultRifleCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: assault rifle module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerAssaultRifleCombatModule.label>module fusil d'assaut</BM_SpacerAssaultRifleCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified assault rifle that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerAssaultRifleCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un fusil d'assaut modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerAssaultRifleCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerEMPLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerEMPLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerEMPLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: EMP launcher module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerEMPLauncherCombatModule.label>module lanceur IEM</BM_SpacerEMPLauncherCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified EMP launcher that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerEMPLauncherCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un lanceur IEM modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerEMPLauncherCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerIncendiaryLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerIncendiaryLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerIncendiaryLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerIncendiaryLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: incendiary launcher module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerIncendiaryLauncherCombatModule.label>module lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified incendiary launcher that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerIncendiaryLauncherCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un lanceur incendiaire modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerIncendiaryLauncherCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerSmokeLauncherCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: smoke launcher module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerSmokeLauncherCombatModule.label>module lanceur de fumigène</BM_SpacerSmokeLauncherCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm replacement. This particular model includes a modified smoke launcher that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerSmokeLauncherCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle comprend un lanceur de fumigène modifié, entièrement escamotable hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.</BM_SpacerSmokeLauncherCombatModule.description>
+
+</LanguageData>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.label>exoplanétaire</MR_Exostrider.label>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.labelPlural>exoplanétaires</MR_Exostrider.labelPlural>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.labelMale>exoplanétaire</MR_Exostrider.labelMale>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.labelMalePlural>exoplanétaires</MR_Exostrider.labelMalePlural>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.labelFemale>exoplanétaire</MR_Exostrider.labelFemale>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.labelFemalePlural>exoplanétaires</MR_Exostrider.labelFemalePlural>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.0.label>exoplanétaire</MR_Exostrider.lifeStages.0.label>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.1.label>exoplanétaire</MR_Exostrider.lifeStages.1.label>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.0.labelPlural>exoplanétaires</MR_Exostrider.lifeStages.0.labelPlural>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.1.labelPlural>exoplanétaires</MR_Exostrider.lifeStages.1.labelPlural>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.0.labelMale>exoplanétaire</MR_Exostrider.lifeStages.0.labelMale>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.1.labelMale>exoplanétaire</MR_Exostrider.lifeStages.1.labelMale>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.0.labelMalePlural>exoplanétaires</MR_Exostrider.lifeStages.0.labelMalePlural>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.1.labelMalePlural>exoplanétaires</MR_Exostrider.lifeStages.1.labelMalePlural>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.0.labelFemale>exoplanétaire</MR_Exostrider.lifeStages.0.labelFemale>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.1.labelFemale>exoplanétaire</MR_Exostrider.lifeStages.1.labelFemale>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.0.labelFemalePlural>exoplanétaires</MR_Exostrider.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: exostrider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Exostrider.lifeStages.1.labelFemalePlural>exoplanétaires</MR_Exostrider.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

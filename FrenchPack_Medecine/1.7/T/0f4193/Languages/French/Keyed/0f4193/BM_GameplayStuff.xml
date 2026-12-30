@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Fuel: -->
+  <BM_RefueledWith>Carburant :</BM_RefueledWith>
+
+  <!-- EN: Fuel level: -->
+  <BM_FuelLevel>Niveau de carburant :</BM_FuelLevel>
+
+  <!-- EN: Subcore synchronization rate -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BM_SubcoreSyncRateMultiplier_Label>Vitesse de synchronisation des sous-personas</BM_SubcoreSyncRateMultiplier_Label>
+
+  <!-- EN: Affects how fast "subpersona" brain implants gain higher stats. The default value is 1, making the process take 500 in-game days. Higher number means faster progress. -->
+  <!-- Contexte: Infobulle -->
+  <BM_SubcoreSyncRateMultiplier_Tooltip>Détermine la vitesse à laquelle les implants cérébraux « sous-persona » gagnent en efficacité. La valeur par défaut est 1 : le processus prend alors 500 jours de jeu. Une valeur plus élevée accélère la progression.</BM_SubcoreSyncRateMultiplier_Tooltip>
+
+  <!-- EN: Un-buyable modules -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_UnBuyableModules_Label>Modules non achetables</BM_UnBuyableModules_Label>
+
+  <!-- EN: This setting completely prevents traders from bringing and selling bionic modules. Enable this if you feel like modules are diluting the item pool too much.\n\nThis setting requires a game restart to take effect. -->
+  <!-- Contexte: Infobulle -->
+  <BM_UnBuyableModules_ToolTip>Cette option empêche complètement les marchands d'apporter et de vendre des modules bioniques. Activez-la si vous trouvez que les modules diluent trop l'offre d'objets.\n\nCette option exige un redémarrage du jeu pour prendre effet.</BM_UnBuyableModules_ToolTip>
+
+  <!-- EN: Jump pack module fix -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_AltJumpPack_Label>Correctif du module réacteur dorsal</BM_AltJumpPack_Label>
+
+  <!-- EN: Some people are experiencing an issue with jump pack modules that cause pawns to automatically leap towards enemies without being directed to do so. This setting, when enabled, fixes that by replacing the jump VERB with a jump ABILITY. \n\nIMPORTANT: In order to avoid errors when enabling this setting you should:\n\n1. Load your save and uninstall the jump pack modules from all pawns that have it\n\n2. Make a new save and reload the game [the game, not the save].\n\n3. Load the save and re-install the jump pack modules.\n\n\nBecause the process of making such a change results in errors if someone already has pawns with those modules on their save, I've decided to make this setting for the time being. It will be "properly" implemented once 1.7 comes out. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [the game, not the save] -->
+  <BM_AltJumpPack_ToolTip>Certains joueurs rencontrent un problème avec les modules réacteur dorsal : les personnages bondissent d'eux-mêmes vers les ennemis sans en avoir reçu l'ordre. Une fois activée, cette option corrige le problème en remplaçant le VERBE de saut par une CAPACITÉ de saut. \n\nIMPORTANT : pour éviter des erreurs en activant cette option :\n\n1. Chargez votre sauvegarde et retirez les modules réacteur dorsal de tous les personnages qui en portent\n\n2. Créez une nouvelle sauvegarde et relancez le jeu [le jeu, pas la sauvegarde].\n\n3. Chargez la sauvegarde et réinstallez les modules réacteur dorsal.\n\n\nComme un tel changement provoque des erreurs si des personnages de la sauvegarde portent déjà ces modules, j'ai décidé d'en faire une option pour le moment. Il sera « correctement » intégré à la sortie de la 1.7.</BM_AltJumpPack_ToolTip>
+
+  <!-- EN: ALL replacements are modular -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BM_Omnimodularity_Label>TOUTES les prothèses sont modulaires</BM_Omnimodularity_Label>
+
+  <!-- EN: This setting, while enabled, causes all body part replacements in your game to become modular. Unlikely to cause any errors, but might result in unbalanced combinations. Perfect for those that want modular peg legs for their colonists.\n\nThis setting requires a game restart to take effect. -->
+  <!-- Contexte: Infobulle -->
+  <BM_Omnimodularity_ToolTip>Une fois activée, cette option rend modulaires toutes les prothèses du jeu. Elle a peu de chances de causer des erreurs, mais peut donner des combinaisons déséquilibrées. Parfaite pour ceux qui veulent des jambes de bois modulaires pour leurs colons.\n\nCette option exige un redémarrage du jeu pour prendre effet.</BM_Omnimodularity_ToolTip>
+
+  <!-- EN: Reset Mod Settings -->
+  <BM_ResetToDefault>Réinitialiser les options du mod</BM_ResetToDefault>
+
+  <!-- EN: Change this mod's settings back to their default values. -->
+  <!-- Contexte: Infobulle -->
+  <BM_ResetToDefault_Tooltip>Rétablit les options de ce mod à leurs valeurs par défaut.</BM_ResetToDefault_Tooltip>
+
+</LanguageData>

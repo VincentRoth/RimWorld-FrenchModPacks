@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPowerSlashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPowerSlashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPowerSlashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPowerSlashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: powerslash horn module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerPowerSlashHornCombatModule.label>module corne tranchante énergétique</BM_SpacerPowerSlashHornCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto the forehead. Its modular design allows it to enhance the host's horn or horns if they already possess any. This particular model comes with a pair of sharp plasteel horn-shaped protrusions which can act both as an odd fashion statement and an unusual weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPowerSlashHornCombatModule.description>Un dispositif de haute technologie qui peut être installé sur le front. Sa conception modulaire lui permet de renforcer la ou les cornes du porteur s'il en possède déjà. Ce modèle comporte une paire d'excroissances acérées en plastacier, en forme de cornes, à la fois accessoire de mode étrange et arme insolite.</BM_SpacerPowerSlashHornCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPowerStrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPowerStrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPowerStrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPowerStrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: powerstrike horn module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerPowerStrikeHornCombatModule.label>module corne percutante énergétique</BM_SpacerPowerStrikeHornCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto the forehead. Its modular design allows it to enhance the host's horn or horns if they already possess any. This particular model comes with a pair of sturdy uranium horn-shaped protrusions which can act both as an odd fashion statement and an unusual weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPowerStrikeHornCombatModule.description>Un dispositif de haute technologie qui peut être installé sur le front. Sa conception modulaire lui permet de renforcer la ou les cornes du porteur s'il en possède déjà. Ce modèle comporte une paire de robustes excroissances en uranium, en forme de cornes, à la fois accessoire de mode étrange et arme insolite.</BM_SpacerPowerStrikeHornCombatModule.description>
+
+</LanguageData>

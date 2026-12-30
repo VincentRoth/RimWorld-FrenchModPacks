@@ -14,19 +14,6 @@
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <InstallAdvancedArchotechInternalSupport.jobString>Installe un support interne archotech avancé.</InstallAdvancedArchotechInternalSupport.jobString>
 
-  <!-- EN: install advanced archotech arm -->
-  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
-  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <InstallAdvancedArchotechArm.label>installer un bras archotech avancé</InstallAdvancedArchotechArm.label>
-
-  <!-- EN: Install an advanced archotech arm. -->
-  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <InstallAdvancedArchotechArm.description>Installe un bras archotech avancé.</InstallAdvancedArchotechArm.description>
-
-  <!-- EN: Installing advanced archotech arm. -->
-  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallAdvancedArchotechArm.jobString>Installe un bras archotech avancé.</InstallAdvancedArchotechArm.jobString>
-
   <!-- EN: install advanced archotech forearm -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
@@ -65,19 +52,6 @@
   <!-- EN: Installing advanced archotech finger. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <InstallAdvancedArchotechFinger.jobString>Installe un doigt archotech avancé.</InstallAdvancedArchotechFinger.jobString>
-
-  <!-- EN: install advanced archotech leg -->
-  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
-  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <InstallAdvancedArchotechLeg.label>installer une jambe archotech avancée</InstallAdvancedArchotechLeg.label>
-
-  <!-- EN: Install an advanced archotech leg. -->
-  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <InstallAdvancedArchotechLeg.description>Installe une jambe archotech avancée.</InstallAdvancedArchotechLeg.description>
-
-  <!-- EN: Installing advanced archotech leg. -->
-  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallAdvancedArchotechLeg.jobString>Installe une jambe archotech avancée.</InstallAdvancedArchotechLeg.jobString>
 
   <!-- EN: install advanced archotech foot -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

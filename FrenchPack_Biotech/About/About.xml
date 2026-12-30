@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Biotech</packageId>
   <name>Traductions françaises - Biotech (gènes, mécanoïdes, enfants)</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Apex Mechanoids, Mechanoid Upgrades, Childhood Backstories, EBSG Framework, Genetics! Mushkin…
+  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Mechanoid Repurposing, Apex Mechanoids, Mechanoid Upgrades, Childhood Backstories, EBSG Framework…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -11,6 +11,7 @@ Mods couverts :
 * [DR] Mechanitor: Resonance
 * [WYD] Worthless Mechanoids
 * 1trickPwnyta's Biotech Patch
+* Advanced Mechanoids
 * Apex Mechanoids
 * Archotech Genetics
 * Better Gene Inheritance
@@ -53,23 +54,30 @@ Mods couverts :
 * juc - Gene Assembler Visualizer
 * Lazarus Mechanisation
 * Less Deadly Dependency
+* Lost Factory Mechanoids
 * Mech Charger Booster
 * Mech Work Tab
 * Mechanitor Encounters
 * Mechanitor Resonance: Universal Mech Analysis
 * Mechanoid Caravans: Rewritten
+* Mechanoid Invaders
+* Mechanoid Repurposing
 * Mechanoid Upgrades
 * Mechanoid Upgrades - Anomaly
 * Mechanoid Upgrades - Archotech
 * Mechanoid Waiter
+* Mechanoids Extraordinaire (Continued)
 * Mechlink Reinforcement
 * Mechs Command Range by Psychic Sensitivity
 * Mechtech Trader
 * More Immersive Children
+* More Light Mechs
+* More Mechanoids (Continued)
 * Necro Gene Extractor Tiers
 * Nonlethal Ripscanner
 * Oops All Gene Banks
 * Orphanage and Daycare (Continued)
+* phynilla Expanded Mechs Scyther (continued)
 * Pregnancy Attitude
 * Psilocap Genes
 * Psychic Bond Tweaks
@@ -80,6 +88,7 @@ Mods couverts :
 * Sanguophage Feed Relationship
 * Show Fertility on Health Tab
 * Spite the Sky: Fer'Liebor Xenotype
+* Surrogate Mechanoid
 * The Gilded Spiral - Brimstone Angels
 * The Gilded Spiral - Spiralborn Xenotype
 * Tribal Crib
@@ -97,6 +106,7 @@ Mods couverts :
     <li>mjcg.mechresonance</li>
     <li>wyr3d.worthlessmechanoids</li>
     <li>biotechpatch.1trickpwnyta</li>
+    <li>sobb.advancedmechanoids</li>
     <li>mortis.apexmechanoids</li>
     <li>neronix17.archotech.genetics</li>
     <li>redmattis.bettergeneinheritance</li>
@@ -139,23 +149,30 @@ Mods couverts :
     <li>juc.geneassemblervisualizer</li>
     <li>asunib.lazarusmechanisation</li>
     <li>danzinagri.lessdeadlydependency</li>
+    <li>gogatio.lostfactorymechanoids</li>
     <li>azzyh.mechchargerbooster</li>
     <li>spacemoth.mechtab</li>
     <li>makinglovetomy.warqueenmechwife.allnightlong</li>
     <li>lzzd.mechresonance.universalanalysis</li>
     <li>asunib.mechanoidcaravans</li>
+    <li>el.invmech</li>
+    <li>am.mechanoidrepurposing</li>
     <li>gogatio.mechanoidupgrades</li>
     <li>gogatio.mechanoidupgrades.anomaly</li>
     <li>gogatio.mechanoidupgrades.archotech</li>
     <li>gondragon.mechanoidwaiter</li>
+    <li>spino.mechanoidsextraordinaire</li>
     <li>hyaukyuu.mechlinkreinforcement</li>
     <li>leo.mechscommandrange.psychicsensitivity</li>
     <li>jazzberry.mechtechtrader</li>
     <li>public.learning</li>
+    <li>cupofcoffee.mlm</li>
+    <li>zal.moremechanoids</li>
     <li>bardez.biotech.necrogeneextractor</li>
     <li>huurin.nonlethalripscanner</li>
     <li>redundant.oopsallgenepacks</li>
     <li>zal.orphanageanddaycare</li>
+    <li>pphhyy.expandedmechsscyther</li>
     <li>carriedactyl.pregnancyattitude</li>
     <li>halicade.psilocapgenes</li>
     <li>yowave.psychicbondtweaks</li>
@@ -166,6 +183,7 @@ Mods couverts :
     <li>opponent019.sanguophagefeedrelationship</li>
     <li>zilla.fertilityinfo</li>
     <li>sinner.xenotype.bun</li>
+    <li>sov.det.surrogatemech</li>
     <li>addie.brimstoneangels</li>
     <li>addie.spiralbornxenotype</li>
     <li>tribalcrib.mod</li>
@@ -191,11 +209,13 @@ Mods couverts :
     <li>joedox.erin.azaphraebiotech.fr</li>
     <li>joedox.erin.fenrisulfr.fr</li>
     <li>joedox.makinglovetomy.warqueenmechwife.allnightlong.fr</li>
+    <li>joedox.pphhyy.expandedmechsscyther.fr</li>
     <li>joedox.redmattis.geneextractor.fr</li>
     <li>joedox.redundant.oopsallgenepacks.fr</li>
     <li>joedox.resplice.xotr.charmweavers.fr</li>
     <li>joedox.resplice.xotr.core.fr</li>
     <li>joedox.smartkar.enhancedvatlearning.fr</li>
+    <li>joedox.sov.det.surrogatemech.fr</li>
     <li>joedox.statistno1.expertiseaugmentation.fr</li>
     <li>joedox.wvc.sergkart.biotech.moremechanoidsworkmodes.fr</li>
     <li>joedox.zilla.fertilityinfo.fr</li>

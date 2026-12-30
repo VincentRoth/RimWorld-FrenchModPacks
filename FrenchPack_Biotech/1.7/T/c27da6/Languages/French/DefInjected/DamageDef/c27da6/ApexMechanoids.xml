@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: corrosive spew -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <MR_CorrosiveSpew.label>crachat corrosif</MR_CorrosiveSpew.label>
+
+  <!-- EN: {0} has been dissolved by acid. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_CorrosiveSpew.deathMessage>{0} a été dissous{PAWN_gender ? : e} par l'acide.</MR_CorrosiveSpew.deathMessage>
+
+  <!-- EN: frost breath -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <MR_FrostBreath.label>souffle de givre</MR_FrostBreath.label>
+
+  <!-- EN: {0} has frozen to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_FrostBreath.deathMessage>{0} est mort{PAWN_gender ? : e} de froid.</MR_FrostBreath.deathMessage>
+
+</LanguageData>

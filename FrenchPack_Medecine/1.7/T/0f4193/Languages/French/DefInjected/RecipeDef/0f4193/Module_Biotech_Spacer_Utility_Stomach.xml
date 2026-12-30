@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install hemomaker module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerHemomakerUtilityModule_InstallHuman.label>installer un module producteur d'hémogène</BM_SpacerHemomakerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a hemomaker module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHemomakerUtilityModule_InstallHuman.description>Installer un module producteur d'hémogène dans l'emplacement utilitaire de la partie du corps.</BM_SpacerHemomakerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing hemomaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHemomakerUtilityModule_InstallHuman.jobString>Installe un module producteur d'hémogène.</BM_SpacerHemomakerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install hemomaker module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerHemomakerUtilityModule_InstallHuman_Implant.label>installer un module producteur d'hémogène</BM_SpacerHemomakerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a hemomaker module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHemomakerUtilityModule_InstallHuman_Implant.description>Installer un module producteur d'hémogène dans l'emplacement utilitaire de la partie du corps.</BM_SpacerHemomakerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing hemomaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHemomakerUtilityModule_InstallHuman_Implant.jobString>Installe un module producteur d'hémogène.</BM_SpacerHemomakerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove hemomaker module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerHemomakerUtilityModule_RemoveFromReplacement.label>retirer un module producteur d'hémogène</BM_SpacerHemomakerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove hemomaker module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHemomakerUtilityModule_RemoveFromReplacement.description>Retirer un module producteur d'hémogène.</BM_SpacerHemomakerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing hemomaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHemomakerUtilityModule_RemoveFromReplacement.jobString>Retire un module producteur d'hémogène.</BM_SpacerHemomakerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove hemomaker module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerHemomakerUtilityModule_RemoveFromNatural.label>retirer un module producteur d'hémogène</BM_SpacerHemomakerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove hemomaker module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHemomakerUtilityModule_RemoveFromNatural.description>Retirer un module producteur d'hémogène.</BM_SpacerHemomakerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing hemomaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHemomakerUtilityModule_RemoveFromNatural.jobString>Retire un module producteur d'hémogène.</BM_SpacerHemomakerUtilityModule_RemoveFromNatural.jobString>
+
+</LanguageData>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install deadlife spewer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman.label>installer un module cracheur de résurrection</BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a deadlife spewer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman.description>Installer un module cracheur de résurrection dans l'emplacement de capacité de la partie du corps.</BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman.jobString>Installe un module cracheur de résurrection.</BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: install deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman_Implant.label>installer un module cracheur de résurrection</BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a deadlife spewer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman_Implant.description>Installer un module cracheur de résurrection dans l'emplacement de capacité de la partie du corps.</BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman_Implant.jobString>Installe un module cracheur de résurrection.</BM_SpacerDeadlifeSpewerAbilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove deadlife spewer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromReplacement.label>retirer un module cracheur de résurrection</BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromReplacement.description>Retirer un module cracheur de résurrection.</BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromReplacement.jobString>Retire un module cracheur de résurrection.</BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove deadlife spewer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromNatural.label>retirer un module cracheur de résurrection</BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromNatural.description>Retirer un module cracheur de résurrection.</BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromNatural.jobString>Retire un module cracheur de résurrection.</BM_SpacerDeadlifeSpewerAbilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install deadlife spewer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal.label>installer un module cracheur de résurrection</BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a deadlife spewer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal.description>Installer un module cracheur de résurrection dans l'emplacement de capacité de la partie du corps.</BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal.jobString>Installe un module cracheur de résurrection.</BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal_Implant.label>installer un module cracheur de résurrection</BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a deadlife spewer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal_Implant.description>Installer un module cracheur de résurrection dans l'emplacement de capacité de la partie du corps.</BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing deadlife spewer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal_Implant.jobString>Installe un module cracheur de résurrection.</BM_SpacerDeadlifeSpewerAbilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Implant {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_ProcessBooster.comps.CompUsableImplant.useLabel>Implanter {0_label}</LFM_ProcessBooster.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: process booster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <LFM_ProcessBooster.label>amplificateur de processus</LFM_ProcessBooster.label>
+
+  <!-- EN: A mechlink upgrade which increases a mechanitor's bandwidth and mech's move speed.\n\nThis implant can be self-installed without surgery.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_ProcessBooster.description>Une amélioration de mécalien qui augmente la bande passante d'un méchanitor et la vitesse de déplacement de ses mécanoïdes.\n\nCet implant peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 6 fois pour augmenter son effet.</LFM_ProcessBooster.description>
+
+  <!-- EN: Implant sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_CombatSublink.comps.CompUsableImplant.useLabel>Implanter un sous-lien</LFM_CombatSublink.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: combat sublink (standard) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <LFM_CombatSublink.label>sous-lien de combat (standard)</LFM_CombatSublink.label>
+
+  <!-- EN: A neural implant which increases the shooting accuracy and melee hit chance of any mechanoids controlled by the mechanitor.\n\nThis standard-tier sublink can only increase it up to 3 level. To go higher, a higher-tier sublink implant must be used.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_CombatSublink.description>Un implant neural qui augmente la précision de tir et les chances de toucher en mêlée de tous les mécanoïdes contrôlés par le méchanitor.\n\nCe sous-lien de niveau standard ne peut aller que jusqu'au niveau 3. Pour aller plus haut, un implant de sous-lien de niveau supérieur doit être utilisé.\n\nIl peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter son effet.</LFM_CombatSublink.description>
+
+  <!-- EN: Implant high sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_CombatSublinkHigh.comps.CompUsableImplant.useLabel>Implanter un sous-lien supérieur</LFM_CombatSublinkHigh.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: combat sublink (high) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <LFM_CombatSublinkHigh.label>sous-lien de combat (supérieur)</LFM_CombatSublinkHigh.label>
+
+  <!-- EN: A neural implant which increases the shooting accuracy and melee hit chance of any mechanoids controlled by the mechanitor.\n\nThis high-tier implant can increase it from 3 to 6 level.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its effect. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_CombatSublinkHigh.description>Un implant neural qui augmente la précision de tir et les chances de toucher en mêlée de tous les mécanoïdes contrôlés par le méchanitor.\n\nCet implant de haut niveau permet de passer du niveau 3 au niveau 6.\n\nIl peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter son effet.</LFM_CombatSublinkHigh.description>
+
+</LanguageData>

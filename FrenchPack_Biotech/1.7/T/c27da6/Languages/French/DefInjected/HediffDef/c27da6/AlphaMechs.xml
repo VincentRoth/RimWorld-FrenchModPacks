@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: phalanx's cryptoshell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechSkinPhalanx.label>cryptocarapace de phalanx</MR_MechSkinPhalanx.label>
+
+  <!-- EN: a phalanx's cryptoshell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechSkinPhalanx.labelNoun>une cryptocarapace de phalanx</MR_MechSkinPhalanx.labelNoun>
+
+  <!-- EN: Phalanx, once created to bring violence using extreme cold, now does quite the opposite and protects the wearer from it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinPhalanx.description>Le phalanx, jadis créé pour semer la violence par un froid extrême, fait désormais tout le contraire et en protège son porteur.</MR_MechSkinPhalanx.description>
+
+  <!-- EN: biomechanical cryptoshell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinPhalanx.modExtensions.0.label>cryptocarapace biomécanique</MR_MechSkinPhalanx.modExtensions.0.label>
+
+  <!-- EN: A mechanoid once created to bring violence using extreme cold now does quite the opposite and protects the wearer from it. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinPhalanx.modExtensions.0.description>Un mécanoïde, jadis créé pour semer la violence par un froid extrême, fait désormais tout le contraire et en protège son porteur.</MR_MechSkinPhalanx.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinPhalanx.modExtensions.1.modName>Alpha Mechs</MR_MechSkinPhalanx.modExtensions.1.modName>
+
+  <!-- EN: Phalanx -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinPhalanx.modExtensions.1.mech>phalanx</MR_MechSkinPhalanx.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinPhalanx.stages.uncontrolled.label>non contrôlé</MR_MechSkinPhalanx.stages.uncontrolled.label>
+
+  <!-- EN: fireworm's thermoshell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechSkinFireworm.label>thermocarapace de ver de feu</MR_MechSkinFireworm.label>
+
+  <!-- EN: a fireworm's thermoshell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechSkinFireworm.labelNoun>une thermocarapace de ver de feu</MR_MechSkinFireworm.labelNoun>
+
+  <!-- EN: Fireworm, once created to burn living matter to a crisp, now protects against fire and extreme heat. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinFireworm.description>Le ver de feu, jadis créé pour réduire en cendres la matière vivante, protège désormais du feu et de la chaleur extrême.</MR_MechSkinFireworm.description>
+
+  <!-- EN: biomechanical thermoshell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinFireworm.modExtensions.0.label>thermocarapace biomécanique</MR_MechSkinFireworm.modExtensions.0.label>
+
+  <!-- EN: A mechanoid once created to burn living matter to a crisp now protects against fire and extreme heat. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinFireworm.modExtensions.0.description>Un mécanoïde, jadis créé pour réduire en cendres la matière vivante, protège désormais du feu et de la chaleur extrême.</MR_MechSkinFireworm.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinFireworm.modExtensions.1.modName>Alpha Mechs</MR_MechSkinFireworm.modExtensions.1.modName>
+
+  <!-- EN: Fireworm -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinFireworm.modExtensions.1.mech>ver de feu</MR_MechSkinFireworm.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinFireworm.stages.uncontrolled.label>non contrôlé</MR_MechSkinFireworm.stages.uncontrolled.label>
+
+  <!-- EN: aura's apparatus -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MechMuscleAura.label>appareil d'aura</MR_MechMuscleAura.label>
+
+  <!-- EN: an aura's apparatus -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechMuscleAura.labelNoun>un appareil d'aura</MR_MechMuscleAura.labelNoun>
+
+  <!-- EN: Deadly blades once wielded by the mighty Aura were reused to shape wing-like appendages. Though they do not support long-term flight, they give the ability to leap forward a great distance. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleAura.description>Des lames mortelles jadis maniées par la puissante aura ont servi à façonner des appendices en forme d'ailes. Elles ne permettent pas de voler longtemps, mais donnent la capacité de bondir très loin en avant.</MR_MechMuscleAura.description>
+
+  <!-- EN: biomechanical wings -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleAura.modExtensions.0.label>ailes biomécaniques</MR_MechMuscleAura.modExtensions.0.label>
+
+  <!-- EN: Deadly blades once wielded by a mighty mechanoid were reused to shape wing-like appendages. Though they do not support long-term flight, they give the ability to leap forward a great distance. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleAura.modExtensions.0.description>Des lames mortelles jadis maniées par un puissant mécanoïde ont servi à façonner des appendices en forme d'ailes. Elles ne permettent pas de voler longtemps, mais donnent la capacité de bondir très loin en avant.</MR_MechMuscleAura.modExtensions.0.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleAura.modExtensions.1.modName>Alpha Mechs</MR_MechMuscleAura.modExtensions.1.modName>
+
+  <!-- EN: Aura -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleAura.modExtensions.1.mech>aura</MR_MechMuscleAura.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleAura.stages.uncontrolled.label>non contrôlé</MR_MechMuscleAura.stages.uncontrolled.label>
+
+</LanguageData>

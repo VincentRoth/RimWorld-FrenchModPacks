@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedMilitor.tools.head.label>tête</Mech_AdvancedMilitor.tools.head.label>
+
+  <!-- EN: advanced militor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Mech_AdvancedMilitor.label>militoïde avancé</Mech_AdvancedMilitor.label>
+
+  <!-- EN: An upgraded version of the militor with a long range mini-rifle and hunting capabilities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_AdvancedMilitor.description>Une version améliorée du militoïde, dotée d'un mini-fusil à longue portée et capable de chasser.</Mech_AdvancedMilitor.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedLifter.tools.head.label>tête</Mech_AdvancedLifter.tools.head.label>
+
+  <!-- EN: advanced lifter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Mech_AdvancedLifter.label>manutoïde avancé</Mech_AdvancedLifter.label>
+
+  <!-- EN: An upgraded version of the lifter with increased speed and carry capacity. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_AdvancedLifter.description>Une version améliorée du manutoïde, plus rapide et dotée d'une plus grande capacité de charge.</Mech_AdvancedLifter.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedParamedic.tools.head.label>tête</Mech_AdvancedParamedic.tools.head.label>
+
+  <!-- EN: advanced paramedic -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Mech_AdvancedParamedic.label>médiktoïde avancé</Mech_AdvancedParamedic.label>
+
+  <!-- EN: An upgraded version of the paramedic with increased healing speed and lower cooldown firefoam pop and long jump abilities. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_AdvancedParamedic.description>Une version améliorée du médiktoïde, qui soigne plus vite et dont les capacités d'écume ignifuge et de long saut se rechargent plus rapidement.</Mech_AdvancedParamedic.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedTunneler.tools.head.label>tête</Mech_AdvancedTunneler.tools.head.label>
+
+  <!-- EN: left power claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedTunneler.tools.left_power_claw.label>griffe énergétique gauche</Mech_AdvancedTunneler.tools.left_power_claw.label>
+
+  <!-- EN: right power claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedTunneler.tools.right_power_claw.label>griffe énergétique droite</Mech_AdvancedTunneler.tools.right_power_claw.label>
+
+  <!-- EN: advanced tunneler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Mech_AdvancedTunneler.label>tunnelier avancé</Mech_AdvancedTunneler.label>
+
+  <!-- EN: An upgraded version of the tunneler with increased mining speed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_AdvancedTunneler.description>Une version améliorée du tunnelier, qui mine plus vite.</Mech_AdvancedTunneler.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedFabricor.tools.head.label>tête</Mech_AdvancedFabricor.tools.head.label>
+
+  <!-- EN: left power fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Mech_AdvancedFabricor.tools.left_power_fist.label>poing énergétique gauche</Mech_AdvancedFabricor.tools.left_power_fist.label>
+
+  <!-- EN: right power fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedFabricor.tools.right_power_fist.label>poing énergétique droit</Mech_AdvancedFabricor.tools.right_power_fist.label>
+
+  <!-- EN: advanced fabricor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Mech_AdvancedFabricor.label>fabritoïde avancé</Mech_AdvancedFabricor.label>
+
+  <!-- EN: An upgraded version of the fabricor with faster crafting speed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_AdvancedFabricor.description>Une version améliorée du fabritoïde, qui fabrique plus vite.</Mech_AdvancedFabricor.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedCleansweeper.tools.head.label>tête</Mech_AdvancedCleansweeper.tools.head.label>
+
+  <!-- EN: advanced cleansweeper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <Mech_AdvancedCleansweeper.label>nettoïde avancé</Mech_AdvancedCleansweeper.label>
+
+  <!-- EN: An upgraded version of the cleansweeper with faster cleaning speed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_AdvancedCleansweeper.description>Une version améliorée du nettoïde, qui nettoie plus vite.</Mech_AdvancedCleansweeper.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedAgrihand.tools.head.label>tête</Mech_AdvancedAgrihand.tools.head.label>
+
+  <!-- EN: power blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Mech_AdvancedAgrihand.tools.power_blade.label>lame énergétique</Mech_AdvancedAgrihand.tools.power_blade.label>
+
+  <!-- EN: advanced agrihand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Mech_AdvancedAgrihand.label>agritoïde avancé</Mech_AdvancedAgrihand.label>
+
+  <!-- EN: An upgraded version of the agrihand with faster plant working speed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_AdvancedAgrihand.description>Une version améliorée de l'agritoïde, qui travaille les plantes plus vite.</Mech_AdvancedAgrihand.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_AdvancedConstructoid.tools.head.label>tête</Mech_AdvancedConstructoid.tools.head.label>
+
+  <!-- EN: left power saw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_AdvancedConstructoid.tools.left_power_saw.label>scie énergétique gauche</Mech_AdvancedConstructoid.tools.left_power_saw.label>
+
+  <!-- EN: right hammerhead -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_AdvancedConstructoid.tools.right_hammerhead.label>tête de marteau droite</Mech_AdvancedConstructoid.tools.right_hammerhead.label>
+
+  <!-- EN: advanced constructoid -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <Mech_AdvancedConstructoid.label>constructoïde avancé</Mech_AdvancedConstructoid.label>
+
+  <!-- EN: An upgraded version of the constructoid faster construction speed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_AdvancedConstructoid.description>Une version améliorée du constructoïde, qui construit plus vite.</Mech_AdvancedConstructoid.description>
+
+</LanguageData>

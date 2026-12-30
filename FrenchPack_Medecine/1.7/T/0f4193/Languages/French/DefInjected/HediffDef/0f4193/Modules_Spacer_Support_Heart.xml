@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Resurrector mechanites source: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerResurrectorSupportModule.comps.HediffComp_RefuleableHediffBase.fuelLabelString>Source de mécanites de résurrection :</BM_SpacerResurrectorSupportModule.comps.HediffComp_RefuleableHediffBase.fuelLabelString>
+
+  <!-- EN: Resurrection charges: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerResurrectorSupportModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Charges de résurrection :</BM_SpacerResurrectorSupportModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Effects upon death: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerResurrectorSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Effets à la mort :</BM_SpacerResurrectorSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Slow resurrection\n  -Resurrection charge consumption (1) -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerResurrectorSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Résurrection lente\n  -Consommation d'une charge de résurrection (1)</BM_SpacerResurrectorSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerResurrectorSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerResurrectorSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerResurrectorSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerResurrectorSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: resurrector module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerResurrectorSupportModule.label>module ressusciteur</BM_SpacerResurrectorSupportModule.label>
+
+  <!-- EN: An installed resurrector module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerResurrectorSupportModule.description>Un module ressusciteur installé.</BM_SpacerResurrectorSupportModule.description>
+
+  <!-- EN: resurrector module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerResurrectorSupportModule.labelNoun>module ressusciteur</BM_SpacerResurrectorSupportModule.labelNoun>
+
+</LanguageData>

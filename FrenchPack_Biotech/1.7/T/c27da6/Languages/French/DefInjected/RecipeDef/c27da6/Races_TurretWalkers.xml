@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_GestateTurretWalkerSmall.jobString>Produit un mécanoïde.</MR_GestateTurretWalkerSmall.jobString>
+
+  <!-- EN: gestate donatello -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_GestateTurretWalkerSmall.label>faire la gestation d'un donatello</MR_GestateTurretWalkerSmall.label>
+
+  <!-- EN: Gestate a donatello mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_GestateTurretWalkerSmall.description>Faire la gestation d'un mécanoïde donatello.</MR_GestateTurretWalkerSmall.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_GestateTurretWalkerBig.jobString>Produit un mécanoïde.</MR_GestateTurretWalkerBig.jobString>
+
+  <!-- EN: gestate crypt -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MR_GestateTurretWalkerBig.label>faire la gestation d'une crypte</MR_GestateTurretWalkerBig.label>
+
+  <!-- EN: Gestate a crypt mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_GestateTurretWalkerBig.description>Faire la gestation d'un mécanoïde crypte.</MR_GestateTurretWalkerBig.description>
+
+</LanguageData>

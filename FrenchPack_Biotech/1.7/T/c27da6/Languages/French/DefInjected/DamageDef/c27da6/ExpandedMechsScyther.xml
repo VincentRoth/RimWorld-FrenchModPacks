@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stun pain -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <MR_StunBatonPain.label>douleur paralysante</MR_StunBatonPain.label>
+
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_StunBatonPain.deathMessage>{0} a été tué{PAWN_gender ? : e}.</MR_StunBatonPain.deathMessage>
+
+</LanguageData>

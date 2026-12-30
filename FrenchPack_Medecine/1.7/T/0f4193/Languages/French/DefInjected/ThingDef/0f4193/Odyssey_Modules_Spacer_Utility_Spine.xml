@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHoverUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHoverUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHoverUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerHoverUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: hover module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <BM_SpacerHoverUtilityModule.label>module de lévitation</BM_SpacerHoverUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial spine replacement. This particular module utilizes gravcore technology in order to allow its user to gently hover above the ground, letting them traverse rough terrain with ease. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerHoverUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce module utilise la technologie des cœurs à graviton pour permettre à son porteur de léviter doucement au-dessus du sol et de traverser sans peine les terrains accidentés.</BM_SpacerHoverUtilityModule.description>
+
+</LanguageData>

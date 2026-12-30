@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install injector implant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallInjectorImplant.label>installer un implant injecteur</InstallInjectorImplant.label>
+
+  <!-- EN: Install an injector implant. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallInjectorImplant.description>Installer un implant injecteur.</InstallInjectorImplant.description>
+
+  <!-- EN: Installing injector implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallInjectorImplant.jobString>Installe un implant injecteur.</InstallInjectorImplant.jobString>
+
+  <!-- EN: remove injector implant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <RemoveInjectorImplant.label>retirer un implant injecteur</RemoveInjectorImplant.label>
+
+  <!-- EN: Remove the injector implant. Any stored items are returned to the patient. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveInjectorImplant.description>Retirer un implant injecteur. Les objets en réserve sont rendus au patient.</RemoveInjectorImplant.description>
+
+  <!-- EN: Removing injector implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveInjectorImplant.jobString>Retire un implant injecteur.</RemoveInjectorImplant.jobString>
+
+</LanguageData>

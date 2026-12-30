@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FrozenSnowFoxVanillaBionicsExpansionSettings&quot;]/descendant-or-self::*[normalize-space(label)=&quot;FrozenSnowFox Vanilla Bionics Expansion&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_ec565a_2fdb52a7c7</tKey></value>
+  </Operation>
+</Patch>

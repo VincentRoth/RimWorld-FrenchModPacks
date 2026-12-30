@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install drill module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerDrillWorkModule_InstallHuman.label>installer un module foreuse</BM_SpacerDrillWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a drill module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDrillWorkModule_InstallHuman.description>Installer un module foreuse dans l'emplacement de travail de la partie du corps.</BM_SpacerDrillWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing drill module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDrillWorkModule_InstallHuman.jobString>Installe un module foreuse.</BM_SpacerDrillWorkModule_InstallHuman.jobString>
+
+  <!-- EN: remove drill module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerDrillWorkModule_RemoveFromReplacement.label>retirer un module foreuse</BM_SpacerDrillWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove drill module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDrillWorkModule_RemoveFromReplacement.description>Retirer un module foreuse.</BM_SpacerDrillWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing drill module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDrillWorkModule_RemoveFromReplacement.jobString>Retire un module foreuse.</BM_SpacerDrillWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install field module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerFieldWorkModule_InstallHuman.label>installer un module agricole</BM_SpacerFieldWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a field module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFieldWorkModule_InstallHuman.description>Installer un module agricole dans l'emplacement de travail de la partie du corps.</BM_SpacerFieldWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing field module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFieldWorkModule_InstallHuman.jobString>Installe un module agricole.</BM_SpacerFieldWorkModule_InstallHuman.jobString>
+
+  <!-- EN: remove field module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerFieldWorkModule_RemoveFromReplacement.label>retirer un module agricole</BM_SpacerFieldWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove field module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFieldWorkModule_RemoveFromReplacement.description>Retirer un module agricole.</BM_SpacerFieldWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing field module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFieldWorkModule_RemoveFromReplacement.jobString>Retire un module agricole.</BM_SpacerFieldWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install analyzer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerAnalyzerWorkModule_InstallHuman.label>installer un module analyseur</BM_SpacerAnalyzerWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a analyzer module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAnalyzerWorkModule_InstallHuman.description>Installer un module analyseur dans l'emplacement de travail de la partie du corps.</BM_SpacerAnalyzerWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing analyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAnalyzerWorkModule_InstallHuman.jobString>Installe un module analyseur.</BM_SpacerAnalyzerWorkModule_InstallHuman.jobString>
+
+  <!-- EN: remove analyzer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerAnalyzerWorkModule_RemoveFromReplacement.label>retirer un module analyseur</BM_SpacerAnalyzerWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove analyzer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAnalyzerWorkModule_RemoveFromReplacement.description>Retirer un module analyseur.</BM_SpacerAnalyzerWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing analyzer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAnalyzerWorkModule_RemoveFromReplacement.jobString>Retire un module analyseur.</BM_SpacerAnalyzerWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install crafter module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerCrafterWorkModule_InstallHuman.label>installer un module d'artisan</BM_SpacerCrafterWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a crafter module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCrafterWorkModule_InstallHuman.description>Installer un module d'artisan dans l'emplacement de travail de la partie du corps.</BM_SpacerCrafterWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing crafter module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCrafterWorkModule_InstallHuman.jobString>Installe un module d'artisan.</BM_SpacerCrafterWorkModule_InstallHuman.jobString>
+
+  <!-- EN: remove crafter module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerCrafterWorkModule_RemoveFromReplacement.label>retirer un module d'artisan</BM_SpacerCrafterWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove crafter module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCrafterWorkModule_RemoveFromReplacement.description>Retirer un module d'artisan.</BM_SpacerCrafterWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing crafter module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCrafterWorkModule_RemoveFromReplacement.jobString>Retire un module d'artisan.</BM_SpacerCrafterWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install constructor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerConstructorWorkModule_InstallHuman.label>installer un module de bâtisseur</BM_SpacerConstructorWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a constructor module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerConstructorWorkModule_InstallHuman.description>Installer un module de bâtisseur dans l'emplacement de travail de la partie du corps.</BM_SpacerConstructorWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing constructor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerConstructorWorkModule_InstallHuman.jobString>Installe un module de bâtisseur.</BM_SpacerConstructorWorkModule_InstallHuman.jobString>
+
+  <!-- EN: remove constructor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerConstructorWorkModule_RemoveFromReplacement.label>retirer un module de bâtisseur</BM_SpacerConstructorWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove constructor module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerConstructorWorkModule_RemoveFromReplacement.description>Retirer un module de bâtisseur.</BM_SpacerConstructorWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing constructor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerConstructorWorkModule_RemoveFromReplacement.jobString>Retire un module de bâtisseur.</BM_SpacerConstructorWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install chef module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerChefWorkModule_InstallHuman.label>installer un module de chef</BM_SpacerChefWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a chef module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChefWorkModule_InstallHuman.description>Installer un module de chef dans l'emplacement de travail de la partie du corps.</BM_SpacerChefWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing chef module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChefWorkModule_InstallHuman.jobString>Installe un module de chef.</BM_SpacerChefWorkModule_InstallHuman.jobString>
+
+  <!-- EN: remove chef module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerChefWorkModule_RemoveFromReplacement.label>retirer un module de chef</BM_SpacerChefWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove chef module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChefWorkModule_RemoveFromReplacement.description>Retirer un module de chef.</BM_SpacerChefWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing chef module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChefWorkModule_RemoveFromReplacement.jobString>Retire un module de chef.</BM_SpacerChefWorkModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install medic module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerMedicWorkModule_InstallHuman.label>installer un module médical</BM_SpacerMedicWorkModule_InstallHuman.label>
+
+  <!-- EN: Install a medic module into the body part's work module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMedicWorkModule_InstallHuman.description>Installer un module médical dans l'emplacement de travail de la partie du corps.</BM_SpacerMedicWorkModule_InstallHuman.description>
+
+  <!-- EN: Installing medic module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMedicWorkModule_InstallHuman.jobString>Installe un module médical.</BM_SpacerMedicWorkModule_InstallHuman.jobString>
+
+  <!-- EN: remove medic module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerMedicWorkModule_RemoveFromReplacement.label>retirer un module médical</BM_SpacerMedicWorkModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove medic module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMedicWorkModule_RemoveFromReplacement.description>Retirer un module médical.</BM_SpacerMedicWorkModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing medic module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMedicWorkModule_RemoveFromReplacement.jobString>Retire un module médical.</BM_SpacerMedicWorkModule_RemoveFromReplacement.jobString>
+
+</LanguageData>

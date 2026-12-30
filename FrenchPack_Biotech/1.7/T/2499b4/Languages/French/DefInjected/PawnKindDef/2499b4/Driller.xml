@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.label>foreur</Mech_Driller.label>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.labelPlural>foreurs</Mech_Driller.labelPlural>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.labelMale>foreur</Mech_Driller.labelMale>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.labelMalePlural>foreurs</Mech_Driller.labelMalePlural>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.labelFemale>foreur</Mech_Driller.labelFemale>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.labelFemalePlural>foreurs</Mech_Driller.labelFemalePlural>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.0.label>foreur</Mech_Driller.lifeStages.0.label>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.1.label>foreur</Mech_Driller.lifeStages.1.label>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.0.labelPlural>foreurs</Mech_Driller.lifeStages.0.labelPlural>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.1.labelPlural>foreurs</Mech_Driller.lifeStages.1.labelPlural>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.0.labelMale>foreur</Mech_Driller.lifeStages.0.labelMale>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.1.labelMale>foreur</Mech_Driller.lifeStages.1.labelMale>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.0.labelMalePlural>foreurs</Mech_Driller.lifeStages.0.labelMalePlural>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.1.labelMalePlural>foreurs</Mech_Driller.lifeStages.1.labelMalePlural>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.0.labelFemale>foreur</Mech_Driller.lifeStages.0.labelFemale>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.1.labelFemale>foreur</Mech_Driller.lifeStages.1.labelFemale>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.0.labelFemalePlural>foreurs</Mech_Driller.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: driller -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Driller.lifeStages.1.labelFemalePlural>foreurs</Mech_Driller.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

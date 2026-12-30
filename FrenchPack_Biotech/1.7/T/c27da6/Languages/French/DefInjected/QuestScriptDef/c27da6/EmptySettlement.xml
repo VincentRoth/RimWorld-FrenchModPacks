@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Empty settlement</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <MR_EmptySettlement.questNameRules.rulesStrings>
+    <li>questName-&gt;Colonie déserte</li>
+  </MR_EmptySettlement.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A call for help went out from a camp of [faction_name] on an open frequency, then cut off mid-sentence. The camp hasn't sent anything since, and nobody there answers. Someone will have to go and check in person.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [faction_name] -->
+  <MR_EmptySettlement.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Un appel à l'aide a été émis sur une fréquence ouverte depuis un camp ([faction_name]), puis s'est coupé au milieu d'une phrase. Le camp n'a plus rien envoyé depuis, et personne n'y répond. Quelqu'un devra aller voir sur place.</li>
+  </MR_EmptySettlement.questDescriptionRules.rulesStrings>
+
+</LanguageData>

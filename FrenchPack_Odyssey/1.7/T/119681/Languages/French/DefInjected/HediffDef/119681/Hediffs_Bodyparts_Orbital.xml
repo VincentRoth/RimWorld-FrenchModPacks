@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: archotech cortex -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <ArchotechBrainEnhancer.label>cortex archotech</ArchotechBrainEnhancer.label>
+
+  <!-- EN: an archotech cortex -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ArchotechBrainEnhancer.labelNoun>un cortex archotech</ArchotechBrainEnhancer.labelNoun>
+
+  <!-- EN: An installed archotech cortex. It significantly enhances brain capabilities in every aspect—consciousness, memory, emotion, motor skills, vision, and all bodily regulatory processes. It can think in ways beyond human comprehension, solving the most complex puzzles or mathematical problems that would take an average person days or months, in just a fraction of a second. It also contains an internal subpersona AI that enables the brain to function even when damaged. Its internal workings are a mystery to human minds. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ArchotechBrainEnhancer.description>Un cortex archotech installé. Il améliore nettement les capacités du cerveau à tous égards : conscience, mémoire, émotions, motricité, vision et toutes les fonctions de régulation du corps. Il peut penser d'une manière qui dépasse l'entendement humain, et résoudre en une fraction de seconde les énigmes ou les problèmes mathématiques les plus complexes, qui demanderaient des jours ou des mois à une personne ordinaire. Il contient aussi une IA subpersona interne qui permet au cerveau de fonctionner même endommagé. Son fonctionnement interne est un mystère pour l'esprit humain.</ArchotechBrainEnhancer.description>
+
+  <!-- EN: titanium skeleton -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <TitaniumSkeleton.label>squelette en titane</TitaniumSkeleton.label>
+
+  <!-- EN: a titanium skeleton -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <TitaniumSkeleton.labelNoun>un squelette en titane</TitaniumSkeleton.labelNoun>
+
+  <!-- EN: An installed titanium skeleton reinforces the outer compact bone and the endosteum with titanium and plasteel, reducing incoming damage at the cost of mobility. It is surrounded by a lattice-dust healing system that allows it to recover from damage. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <TitaniumSkeleton.description>Un squelette en titane installé, qui renforce l'os compact externe et l'endoste avec du titane et du plastacier, réduisant les dégâts subis au prix de la mobilité. Il est entouré d'un système d'autoréparation qui lui permet de se remettre des dégâts.</TitaniumSkeleton.description>
+
+  <!-- EN: countermeasure -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CounterMeasure.label>contre-mesure</CounterMeasure.label>
+
+  <!-- EN: a countermeasure implant -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <CounterMeasure.labelNoun>un implant de contre-mesure</CounterMeasure.labelNoun>
+
+  <!-- EN: An installed countermeasure implant. A permanent brain implant attached to the medial prefrontal cortex, artificially inducing trauma savant-like symptoms. It greatly enhances the user's manipulation abilities at the cost of reduced sociability. This implant cannot be removed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <CounterMeasure.description>Un implant de contre-mesure installé. Un implant cérébral permanent fixé au cortex préfrontal médian, qui provoque artificiellement des symptômes proches du syndrome du savant post-traumatique. Il améliore grandement les capacités de manipulation de l'utilisateur au prix de sa sociabilité. Cet implant ne peut pas être retiré.</CounterMeasure.description>
+
+</LanguageData>

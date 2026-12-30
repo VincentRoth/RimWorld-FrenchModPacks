@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyrostrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPyrostrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyrostrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerPyrostrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Additional damage caused by melee attacks: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyrostrikeSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Dégâts supplémentaires causés par les attaques au corps à corps :</BM_SpacerPyrostrikeSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Flame -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPyrostrikeSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Flamme</BM_SpacerPyrostrikeSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: pyrostrike module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPyrostrikeSupportModule.label>module pyrofrappe</BM_SpacerPyrostrikeSupportModule.label>
+
+  <!-- EN: An installed pyrostrike support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPyrostrikeSupportModule.description>Un module de soutien pyrofrappe installé.</BM_SpacerPyrostrikeSupportModule.description>
+
+  <!-- EN: pyrostrike module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPyrostrikeSupportModule.labelNoun>module pyrofrappe</BM_SpacerPyrostrikeSupportModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryostrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCryostrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryostrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerCryostrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Additional conditions caused by melee attacks: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryostrikeSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Affections supplémentaires causées par les attaques au corps à corps :</BM_SpacerCryostrikeSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Toxic Buildup -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCryostrikeSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Accumulation toxique</BM_SpacerCryostrikeSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: cryostrike module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerCryostrikeSupportModule.label>module cryofrappe</BM_SpacerCryostrikeSupportModule.label>
+
+  <!-- EN: An installed cryostrike support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerCryostrikeSupportModule.description>Un module de soutien cryofrappe installé.</BM_SpacerCryostrikeSupportModule.description>
+
+  <!-- EN: cryostrike module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerCryostrikeSupportModule.labelNoun>module cryofrappe</BM_SpacerCryostrikeSupportModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagstrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMagstrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagstrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerMagstrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Additional damage caused by melee attacks: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagstrikeSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Dégâts supplémentaires causés par les attaques au corps à corps :</BM_SpacerMagstrikeSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -EMP -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMagstrikeSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -IEM</BM_SpacerMagstrikeSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: magstrike module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerMagstrikeSupportModule.label>module magfrappe</BM_SpacerMagstrikeSupportModule.label>
+
+  <!-- EN: An installed magstrike support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMagstrikeSupportModule.description>Un module de soutien magfrappe installé.</BM_SpacerMagstrikeSupportModule.description>
+
+  <!-- EN: magstrike module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerMagstrikeSupportModule.labelNoun>module magfrappe</BM_SpacerMagstrikeSupportModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerVenomstrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerVenomstrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerVenomstrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerVenomstrikeSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Additional conditions caused by melee attacks: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerVenomstrikeSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Affections supplémentaires causées par les attaques au corps à corps :</BM_SpacerVenomstrikeSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Toxic Buildup -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerVenomstrikeSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Accumulation toxique</BM_SpacerVenomstrikeSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: venomstrike module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerVenomstrikeSupportModule.label>module venifrappe</BM_SpacerVenomstrikeSupportModule.label>
+
+  <!-- EN: An installed venomstrike support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerVenomstrikeSupportModule.description>Un module de soutien venifrappe installé.</BM_SpacerVenomstrikeSupportModule.description>
+
+  <!-- EN: venomstrike module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerVenomstrikeSupportModule.labelNoun>module venifrappe</BM_SpacerVenomstrikeSupportModule.labelNoun>
+
+</LanguageData>

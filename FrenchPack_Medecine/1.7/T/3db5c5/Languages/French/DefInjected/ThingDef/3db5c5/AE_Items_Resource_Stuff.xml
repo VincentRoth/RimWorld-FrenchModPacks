@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Attomachinery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Attomachinery.label>attomachinerie</Attomachinery.label>
+
+  <!-- EN: A dark cluster of attomachinery. Even with the highest grade glitterworld microscopes, it is impossible to see the entire structure of one of these cells, which is unlike anything ever seen before in reality, as these machines seem to be smaller than a hydrogen atom. The casing itself seems to be made out of the archotech substance. It seems to form a psychic bond with whoever touches it, allowing the user to use it for any type of fabrication. It's strength is unheard of anywhere else in the universe. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Attomachinery.description>Un amas sombre d'attomachinerie. Même avec les meilleurs microscopes des mondes avancés, il est impossible de voir la structure entière d'une de ces cellules, qui ne ressemble à rien de connu : ces machines semblent plus petites qu'un atome d'hydrogène. L'enveloppe elle-même paraît faite de substance archotech. Elle semble former un lien psychique avec quiconque la touche, ce qui permet de l'utiliser pour tout type de fabrication. Sa solidité est sans égale dans l'univers.</Attomachinery.description>
+
+  <!-- EN: Attomachinery -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Attomachinery.stuffProps.stuffAdjective>attomachinerie</Attomachinery.stuffProps.stuffAdjective>
+
+  <!-- EN: Picomachinery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Picomachinery.label>picomachinerie</Picomachinery.label>
+
+  <!-- EN: A thick cluster of picomachinery. Each individual machine is measured at around 1/5th the size of a hydrogen atom. It is used as a major building unit in many transcendent archotech structures, from buildings to fabrics, although it is not as small as their attomachinery counterpart and can not create such advanced weapons. It's workings are foreign to the human mind, and are extremely difficult to observe, due to their size. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Picomachinery.description>Un amas épais de picomachinerie. Chaque machine mesure environ un cinquième de la taille d'un atome d'hydrogène. Elle constitue un élément de base majeur de nombreuses structures archotech transcendantes, des bâtiments aux tissus, bien qu'elle ne soit pas aussi petite que l'attomachinerie et ne puisse pas créer d'armes aussi avancées. Son fonctionnement est étranger à l'esprit humain et extrêmement difficile à observer en raison de sa taille.</Picomachinery.description>
+
+  <!-- EN: Picomachinery -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Picomachinery.stuffProps.stuffAdjective>picomachinerie</Picomachinery.stuffProps.stuffAdjective>
+
+  <!-- EN: Nanomachinery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Nanomachinery.label>nanomachinerie</Nanomachinery.label>
+
+  <!-- EN: A dense cluster of Nanomachinery. This almost resembles glitterworld mechanites, which is some of the most advanced tech available. To a transcendent, however, it is merely a stepping stone to much smaller and more capable machines. It's still useful as a building material and fabric, but to much less of an extent then it's two successors. The strangest thing about this machine is it's ability to power itself. From what glitterworld scientists can see, it seemingly rips endless power from the quantum foam of the universe and converts it into mechanical energy. It is unknown how the machine is capable of doing such feats. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Nanomachinery.description>Un amas dense de nanomachinerie. Il ressemble presque aux mécanites des mondes avancés, l'une des technologies les plus poussées qui soient. Pour un être transcendant, ce n'est pourtant qu'une étape vers des machines bien plus petites et plus performantes. Elle reste utile comme matériau de construction et comme tissu, mais bien moins que ses deux successeurs. Le plus étrange dans cette machine est sa capacité à s'alimenter elle-même. D'après ce que les scientifiques des mondes avancés peuvent observer, elle arrache une énergie sans fin à la mousse quantique de l'univers et la convertit en énergie mécanique. Nul ne sait comment elle réussit un tel exploit.</Nanomachinery.description>
+
+  <!-- EN: Nanomachinery -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Nanomachinery.stuffProps.stuffAdjective>nanomachinerie</Nanomachinery.stuffProps.stuffAdjective>
+
+</LanguageData>

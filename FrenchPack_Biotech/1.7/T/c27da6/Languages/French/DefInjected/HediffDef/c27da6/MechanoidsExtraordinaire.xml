@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: kraken's quadroshell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechSkinKraken.label>quadricarapace de kraken</MR_MechSkinKraken.label>
+
+  <!-- EN: a kraken's quadroshell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechSkinKraken.labelNoun>une quadricarapace de kraken</MR_MechSkinKraken.labelNoun>
+
+  <!-- EN: An extra hand is a great asset, but two are even better. The Kraken's servo motors and artificial nerves formed a smaller set of shoulders attached under the natural arms, making a human shaped like a spider. The extra shoulders don't grow new arms, but allow them to be controlled naturally. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinKraken.description>Une main de plus est un atout précieux, mais deux valent encore mieux. Les servomoteurs et les nerfs artificiels du kraken forment une paire d'épaules plus petite, fixée sous les bras naturels, qui donne à un humain l'allure d'une araignée. Ces épaules supplémentaires ne font pas pousser de nouveaux bras, mais permettent de les contrôler naturellement.</MR_MechSkinKraken.description>
+
+  <!-- EN: biomechanical spider shell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinKraken.modExtensions.0.label>carapace d'araignée biomécanique</MR_MechSkinKraken.modExtensions.0.label>
+
+  <!-- EN: An extra hand is a great asset, but two are even better. A mechanoid's servo motors and artificial nerves formed a smaller set of shoulders attached under the natural arms, making a human shaped like a spider. The extra shoulders don't grow new arms, but allow them to be controlled naturally. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinKraken.modExtensions.0.description>Une main de plus est un atout précieux, mais deux valent encore mieux. Les servomoteurs et les nerfs artificiels d'un mécanoïde forment une paire d'épaules plus petite, fixée sous les bras naturels, qui donne à un humain l'allure d'une araignée. Ces épaules supplémentaires ne font pas pousser de nouveaux bras, mais permettent de les contrôler naturellement.</MR_MechSkinKraken.modExtensions.0.description>
+
+  <!-- EN: Mechanoids Extraordinaire -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinKraken.modExtensions.1.modName>Mechanoids Extraordinaire</MR_MechSkinKraken.modExtensions.1.modName>
+
+  <!-- EN: Kraken -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinKraken.modExtensions.1.mech>kraken</MR_MechSkinKraken.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinKraken.stages.uncontrolled.label>non contrôlé</MR_MechSkinKraken.stages.uncontrolled.label>
+
+  <!-- EN: hound's quadroshell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechSkinHound.label>quadricarapace de limier</MR_MechSkinHound.label>
+
+  <!-- EN: a hound's quadroshell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechSkinHound.labelNoun>une quadricarapace de limier</MR_MechSkinHound.labelNoun>
+
+  <!-- EN: No one knows who decided two legs were too few for a human, but the wolf-shaped Hound was reshaped into an extra pelvis with an extended nervous system. It doesn't grow extra limbs on the new bone structure, but allows them to be controlled naturally. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinHound.description>Nul ne sait qui a décidé que deux jambes ne suffisaient pas à un humain, mais le limier, à la silhouette de loup, a été remodelé en un bassin supplémentaire doté d'un système nerveux étendu. Il ne fait pas pousser de membres sur la nouvelle ossature, mais permet de les contrôler naturellement.</MR_MechSkinHound.description>
+
+  <!-- EN: biomechanical quadrupedal shell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinHound.modExtensions.0.label>carapace de quadrupède biomécanique</MR_MechSkinHound.modExtensions.0.label>
+
+  <!-- EN: No one knows who decided two legs were too few for a human, but a wolf-shaped mechanoid was reshaped into an extra pelvis with an extended nervous system. It doesn't grow extra limbs on the new bone structure, but allows them to be controlled naturally. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinHound.modExtensions.0.description>Nul ne sait qui a décidé que deux jambes ne suffisaient pas à un humain, mais un mécanoïde à la silhouette de loup a été remodelé en un bassin supplémentaire doté d'un système nerveux étendu. Il ne fait pas pousser de membres sur la nouvelle ossature, mais permet de les contrôler naturellement.</MR_MechSkinHound.modExtensions.0.description>
+
+  <!-- EN: Mechanoids Extraordinaire -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinHound.modExtensions.1.modName>Mechanoids Extraordinaire</MR_MechSkinHound.modExtensions.1.modName>
+
+  <!-- EN: Hound -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinHound.modExtensions.1.mech>limier</MR_MechSkinHound.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinHound.stages.uncontrolled.label>non contrôlé</MR_MechSkinHound.stages.uncontrolled.label>
+
+  <!-- EN: tail blade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechMuscleChimeraBeast.comps.HediffComp_VerbGiver.tools.tail_blade.label>lame de queue</MR_MechMuscleChimeraBeast.comps.HediffComp_VerbGiver.tools.tail_blade.label>
+
+  <!-- EN: tail point -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechMuscleChimeraBeast.comps.HediffComp_VerbGiver.tools.tail_point.label>pointe de queue</MR_MechMuscleChimeraBeast.comps.HediffComp_VerbGiver.tools.tail_point.label>
+
+  <!-- EN: chimera's mechanical tail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechMuscleChimeraBeast.label>queue mécanique de chimère</MR_MechMuscleChimeraBeast.label>
+
+  <!-- EN: a chimera's mechanical tail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechMuscleChimeraBeast.labelNoun>une queue mécanique de chimère</MR_MechMuscleChimeraBeast.labelNoun>
+
+  <!-- EN: A long, thin and impressively durable tail cut from a mechanoid called Chimera, attached to the spine where early humans used to grow tails naturally. A grabbed enemy will receive damage until downed or dead. A friendly pawn can be carried without sustaining any damage. Can be used to calm down the mental break of a friendly colonist. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleChimeraBeast.description>Une queue longue, fine et d'une solidité impressionnante, prélevée sur un mécanoïde appelé chimère, fixée à la colonne vertébrale là où les premiers humains avaient naturellement une queue. Un ennemi saisi subit des dégâts jusqu'à ce qu'il soit à terre ou mort. Un allié peut être transporté sans subir de dégâts. Peut servir à calmer la crise de nerfs d'un colon allié.</MR_MechMuscleChimeraBeast.description>
+
+  <!-- EN: biomechanical tail -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleChimeraBeast.modExtensions.0.label>queue biomécanique</MR_MechMuscleChimeraBeast.modExtensions.0.label>
+
+  <!-- EN: A long, thin and impressively durable tail cut from a mechanoid, attached to the spine where early humans used to grow tails naturally. A grabbed enemy will receive damage until downed or dead. A friendly pawn can be carried without sustaining any damage. Can be used to calm down the mental break of a friendly colonist. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleChimeraBeast.modExtensions.0.description>Une queue longue, fine et d'une solidité impressionnante, prélevée sur un mécanoïde, fixée à la colonne vertébrale là où les premiers humains avaient naturellement une queue. Un ennemi saisi subit des dégâts jusqu'à ce qu'il soit à terre ou mort. Un allié peut être transporté sans subir de dégâts. Peut servir à calmer la crise de nerfs d'un colon allié.</MR_MechMuscleChimeraBeast.modExtensions.0.description>
+
+  <!-- EN: Mechanoids Extraordinaire -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleChimeraBeast.modExtensions.1.modName>Mechanoids Extraordinaire</MR_MechMuscleChimeraBeast.modExtensions.1.modName>
+
+  <!-- EN: Chimera -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleChimeraBeast.modExtensions.1.mech>chimère</MR_MechMuscleChimeraBeast.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleChimeraBeast.stages.uncontrolled.label>non contrôlé</MR_MechMuscleChimeraBeast.stages.uncontrolled.label>
+
+  <!-- EN: vespa's psyshell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MechSkinVespa.label>psycarapace de vespa</MR_MechSkinVespa.label>
+
+  <!-- EN: a vespa's psyshell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechSkinVespa.labelNoun>une psycarapace de vespa</MR_MechSkinVespa.labelNoun>
+
+  <!-- EN: The delicate gilded shell of a Vespa, cut into a skin replacement. It heightens psychic sensitivity, and radiators hidden in the head and around the waist help shed neural heat. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinVespa.description>La délicate carapace dorée d'une vespa, découpée en substitut de peau. Elle accroît la sensibilité psychique, et des radiateurs cachés dans la tête et autour de la taille aident à dissiper l'échauffement neuronal.</MR_MechSkinVespa.description>
+
+  <!-- EN: biomechanical psyshell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinVespa.modExtensions.0.label>psycarapace biomécanique</MR_MechSkinVespa.modExtensions.0.label>
+
+  <!-- EN: The delicate gilded shell of a mechanoid, cut into a skin replacement. It heightens psychic sensitivity, and radiators hidden in the head and around the waist help shed neural heat. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinVespa.modExtensions.0.description>La délicate carapace dorée d'un mécanoïde, découpée en substitut de peau. Elle accroît la sensibilité psychique, et des radiateurs cachés dans la tête et autour de la taille aident à dissiper l'échauffement neuronal.</MR_MechSkinVespa.modExtensions.0.description>
+
+  <!-- EN: Mechanoids Extraordinaire -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinVespa.modExtensions.1.modName>Mechanoids Extraordinaire</MR_MechSkinVespa.modExtensions.1.modName>
+
+  <!-- EN: Vespa -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinVespa.modExtensions.1.mech>vespa</MR_MechSkinVespa.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinVespa.stages.uncontrolled.label>non contrôlé</MR_MechSkinVespa.stages.uncontrolled.label>
+
+  <!-- EN: goliath's lazarus arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechArmGoliath.label>bras Lazare de goliath</MR_MechArmGoliath.label>
+
+  <!-- EN: a goliath's lazarus arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechArmGoliath.labelNoun>un bras Lazare de goliath</MR_MechArmGoliath.labelNoun>
+
+  <!-- EN: A strong, muscular and tough arm that used to belong to the mighty Goliath. It is superior to a human's in every way, but its biggest strength is the ability to regrow from nothing in a matter of days, like a reptile's tail. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmGoliath.description>Un bras fort, musclé et résistant ayant appartenu au puissant goliath. Il est supérieur à celui d'un humain à tous égards, mais sa plus grande force est de repousser à partir de rien en quelques jours, comme la queue d'un reptile.</MR_MechArmGoliath.description>
+
+  <!-- EN: biomechanical lazarus arm -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmGoliath.modExtensions.0.label>bras Lazare biomécanique</MR_MechArmGoliath.modExtensions.0.label>
+
+  <!-- EN: A strong, muscular and tough arm that used to belong to a mighty mechanoid. It is superior to a human's in every way, but its biggest strength is the ability to regrow from nothing in a matter of days, like a reptile's tail. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmGoliath.modExtensions.0.description>Un bras fort, musclé et résistant ayant appartenu à un puissant mécanoïde. Il est supérieur à celui d'un humain à tous égards, mais sa plus grande force est de repousser à partir de rien en quelques jours, comme la queue d'un reptile.</MR_MechArmGoliath.modExtensions.0.description>
+
+  <!-- EN: Mechanoids Extraordinaire -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmGoliath.modExtensions.1.modName>Mechanoids Extraordinaire</MR_MechArmGoliath.modExtensions.1.modName>
+
+  <!-- EN: Goliath -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmGoliath.modExtensions.1.mech>goliath</MR_MechArmGoliath.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmGoliath.stages.uncontrolled.label>non contrôlé</MR_MechArmGoliath.stages.uncontrolled.label>
+
+  <!-- EN: holding -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_HoldingCaptive.label>retient un prisonnier</MR_HoldingCaptive.label>
+
+  <!-- EN: Pawn is slowed down by the weight of the prisoner. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_HoldingCaptive.description>Ce personnage est ralenti par le poids du prisonnier.</MR_HoldingCaptive.description>
+
+  <!-- EN: holding -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_HoldingCaptive.labelNoun>retient un prisonnier</MR_HoldingCaptive.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bionic animal pincer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BionicPincerAnimal.label>pince bionique animale</BionicPincerAnimal.label>
+
+  <!-- EN: An advanced artificial animal pincer. With its biogel nerve-link, powerful mini-servos, and lattice-dust healing system, it is better than a biological pincer in almost every way. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicPincerAnimal.description>Une pince artificielle animale avancée. Avec sa connexion nerveuse biogel, ses puissants mini-servomoteurs et son système d'autoréparation, elle est meilleure qu'une pince biologique dans presque tous les domaines.</BionicPincerAnimal.description>
+
+  <!-- EN: bionic animal tremor leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BionicTremorLegAnimal.label>patte sismique bionique animale</BionicTremorLegAnimal.label>
+
+  <!-- EN: An advanced artificial animal tremor leg. With its biogel nerve-link, powerful mini-servos, and lattice-dust healing system, it is better than a biological tremor leg in almost every way. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicTremorLegAnimal.description>Une patte sismique artificielle animale avancée. Avec sa connexion nerveuse biogel, ses puissants mini-servomoteurs et son système d'autoréparation, elle est meilleure qu'une patte sismique biologique dans presque tous les domaines.</BionicTremorLegAnimal.description>
+
+</LanguageData>

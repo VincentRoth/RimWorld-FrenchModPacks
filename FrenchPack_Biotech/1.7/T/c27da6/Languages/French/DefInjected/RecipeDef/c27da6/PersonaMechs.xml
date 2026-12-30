@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechStomachPersona.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechStomachPersona.jobString>
+
+  <!-- EN: install persona's power cell -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Install_MR_MechStomachPersona.label>installer une cellule d'énergie de persona</MR_Install_MR_MechStomachPersona.label>
+
+  <!-- EN: Installs a persona's power cell. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechStomachPersona.description>Installe une cellule d'énergie de persona.</MR_Install_MR_MechStomachPersona.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechStomachPersona.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechStomachPersona.jobString>
+
+  <!-- EN: repurpose persona mech (stomach) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_Gestate_MR_MechStomachPersona.label>reconvertir : mécanoïde à persona (estomac)</MR_Gestate_MR_MechStomachPersona.label>
+
+  <!-- EN: Repurpose a persona mech corpse into a persona's power cell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechStomachPersona.description>Reconvertir un cadavre de mécanoïde à persona en cellule d'énergie de persona avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechStomachPersona.description>
+
+</LanguageData>

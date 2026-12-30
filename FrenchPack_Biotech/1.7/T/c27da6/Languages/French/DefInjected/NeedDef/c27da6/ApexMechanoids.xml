@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: steel bar -->
+  <!-- Contexte: NeedDef : nom du besoin (onglet Besoins, barre) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MR_SteelBar.label>barre d'acier</MR_SteelBar.label>
+
+  <!-- EN: The steel left in the tinker's repair arms. Each repair uses part of it. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MR_SteelBar.description>L'acier restant dans les bras de réparation du bricoleur. Chaque réparation en consomme une partie.</MR_SteelBar.description>
+
+</LanguageData>

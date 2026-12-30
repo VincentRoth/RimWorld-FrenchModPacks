@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make miner subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerMinerSubpersonaChip_Produce.label>fabriquer une sous-persona de mineur</BM_SpacerMinerSubpersonaChip_Produce.label>
+
+  <!-- EN: Make a miner subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMinerSubpersonaChip_Produce.description>Fabriquer une sous-persona de mineur.</BM_SpacerMinerSubpersonaChip_Produce.description>
+
+  <!-- EN: Making miner subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMinerSubpersonaChip_Produce.jobString>Fabrique une sous-persona de mineur.</BM_SpacerMinerSubpersonaChip_Produce.jobString>
+
+  <!-- EN: install miner subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <Install_BM_SpacerMinerSubpersonaChip.label>installer une sous-persona de mineur</Install_BM_SpacerMinerSubpersonaChip.label>
+
+  <!-- EN: Install miner subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerMinerSubpersonaChip.description>Installer une sous-persona de mineur.</Install_BM_SpacerMinerSubpersonaChip.description>
+
+  <!-- EN: Installing miner subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerMinerSubpersonaChip.jobString>Installe une sous-persona de mineur.</Install_BM_SpacerMinerSubpersonaChip.jobString>
+
+  <!-- EN: remove miner subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Remove_BM_SpacerMinerSubpersonaChip.label>retirer une sous-persona de mineur</Remove_BM_SpacerMinerSubpersonaChip.label>
+
+  <!-- EN: Remove miner subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerMinerSubpersonaChip.description>Retirer une sous-persona de mineur.</Remove_BM_SpacerMinerSubpersonaChip.description>
+
+  <!-- EN: Removing miner subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerMinerSubpersonaChip.jobString>Retire une sous-persona de mineur.</Remove_BM_SpacerMinerSubpersonaChip.jobString>
+
+</LanguageData>

@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install overdose immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install an overdose immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre les overdoses dans l'emplacement de soutien de la partie du corps.</BM_SpacerOverdoseImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre les overdoses.</BM_SpacerOverdoseImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install overdose immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install an overdose immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre les overdoses dans l'emplacement de soutien de la partie du corps.</BM_SpacerOverdoseImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre les overdoses.</BM_SpacerOverdoseImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove overdose immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerOverdoseImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOverdoseImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre les overdoses.</BM_SpacerOverdoseImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOverdoseImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre les overdoses.</BM_SpacerOverdoseImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove overdose immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerOverdoseImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOverdoseImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre les overdoses.</BM_SpacerOverdoseImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOverdoseImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre les overdoses.</BM_SpacerOverdoseImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install scaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a scaria immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre la scaria dans l'emplacement de soutien de la partie du corps.</BM_SpacerScariaImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre la scaria.</BM_SpacerScariaImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install scaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a scaria immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre la scaria dans l'emplacement de soutien de la partie du corps.</BM_SpacerScariaImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre la scaria.</BM_SpacerScariaImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove scaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerScariaImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerScariaImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre la scaria.</BM_SpacerScariaImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerScariaImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre la scaria.</BM_SpacerScariaImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove scaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerScariaImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerScariaImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre la scaria.</BM_SpacerScariaImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerScariaImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre la scaria.</BM_SpacerScariaImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install plague immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a plague immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre la peste dans l'emplacement de soutien de la partie du corps.</BM_SpacerPlagueImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing plague immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre la peste.</BM_SpacerPlagueImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install plague immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a plague immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre la peste dans l'emplacement de soutien de la partie du corps.</BM_SpacerPlagueImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing plague immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre la peste.</BM_SpacerPlagueImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove plague immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPlagueImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove plague immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlagueImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre la peste.</BM_SpacerPlagueImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing plague immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlagueImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre la peste.</BM_SpacerPlagueImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove plague immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPlagueImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove plague immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlagueImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre la peste.</BM_SpacerPlagueImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing plague immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlagueImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre la peste.</BM_SpacerPlagueImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install malaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a malaria immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre la malaria dans l'emplacement de soutien de la partie du corps.</BM_SpacerMalariaImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre la malaria.</BM_SpacerMalariaImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install malaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a malaria immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre la malaria dans l'emplacement de soutien de la partie du corps.</BM_SpacerMalariaImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre la malaria.</BM_SpacerMalariaImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove malaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerMalariaImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMalariaImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre la malaria.</BM_SpacerMalariaImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMalariaImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre la malaria.</BM_SpacerMalariaImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove malaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerMalariaImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMalariaImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre la malaria.</BM_SpacerMalariaImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMalariaImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre la malaria.</BM_SpacerMalariaImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install sleeping sickness immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a sleeping sickness immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre la maladie du sommeil dans l'emplacement de soutien de la partie du corps.</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre la maladie du sommeil.</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install sleeping sickness immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a sleeping sickness immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre la maladie du sommeil dans l'emplacement de soutien de la partie du corps.</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre la maladie du sommeil.</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove sleeping sickness immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre la maladie du sommeil.</BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre la maladie du sommeil.</BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove sleeping sickness immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre la maladie du sommeil.</BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre la maladie du sommeil.</BM_SpacerSleepingSicknessImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install gut worms immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a gut worms immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre les vers intestinaux dans l'emplacement de soutien de la partie du corps.</BM_SpacerGutWormsImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre les vers intestinaux.</BM_SpacerGutWormsImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install gut worms immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a gut worms immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre les vers intestinaux dans l'emplacement de soutien de la partie du corps.</BM_SpacerGutWormsImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre les vers intestinaux.</BM_SpacerGutWormsImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove gut worms immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerGutWormsImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGutWormsImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre les vers intestinaux.</BM_SpacerGutWormsImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGutWormsImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre les vers intestinaux.</BM_SpacerGutWormsImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove gut worms immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerGutWormsImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGutWormsImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre les vers intestinaux.</BM_SpacerGutWormsImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGutWormsImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre les vers intestinaux.</BM_SpacerGutWormsImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install muscle parasites immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a muscle parasites immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre les parasites musculaires dans l'emplacement de soutien de la partie du corps.</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre les parasites musculaires.</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install muscle parasites immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a muscle parasites immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre les parasites musculaires dans l'emplacement de soutien de la partie du corps.</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre les parasites musculaires.</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove muscle parasites immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre les parasites musculaires.</BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre les parasites musculaires.</BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove muscle parasites immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre les parasites musculaires.</BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre les parasites musculaires.</BM_SpacerMuscleParasitesImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install flu immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerFluImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a flu immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFluImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre la grippe dans l'emplacement de soutien de la partie du corps.</BM_SpacerFluImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing flu immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFluImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre la grippe.</BM_SpacerFluImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install flu immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerFluImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a flu immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFluImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre la grippe dans l'emplacement de soutien de la partie du corps.</BM_SpacerFluImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing flu immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFluImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre la grippe.</BM_SpacerFluImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove flu immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerFluImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove flu immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFluImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre la grippe.</BM_SpacerFluImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing flu immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFluImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre la grippe.</BM_SpacerFluImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove flu immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerFluImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove flu immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFluImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre la grippe.</BM_SpacerFluImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing flu immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFluImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre la grippe.</BM_SpacerFluImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install lung rot immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallHuman.label>installer un module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a lung rot immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallHuman.description>Installer un module immunisant contre la pourriture pulmonaire dans l'emplacement de soutien de la partie du corps.</BM_SpacerLungRotImmunizerSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallHuman.jobString>Installe un module immunisant contre la pourriture pulmonaire.</BM_SpacerLungRotImmunizerSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install lung rot immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallHuman_Implant.label>installer un module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a lung rot immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallHuman_Implant.description>Installer un module immunisant contre la pourriture pulmonaire dans l'emplacement de soutien de la partie du corps.</BM_SpacerLungRotImmunizerSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallHuman_Implant.jobString>Installe un module immunisant contre la pourriture pulmonaire.</BM_SpacerLungRotImmunizerSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove lung rot immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerLungRotImmunizerSupportModule_RemoveFromReplacement.label>retirer un module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLungRotImmunizerSupportModule_RemoveFromReplacement.description>Retirer un module immunisant contre la pourriture pulmonaire.</BM_SpacerLungRotImmunizerSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLungRotImmunizerSupportModule_RemoveFromReplacement.jobString>Retire un module immunisant contre la pourriture pulmonaire.</BM_SpacerLungRotImmunizerSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove lung rot immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerLungRotImmunizerSupportModule_RemoveFromNatural.label>retirer un module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLungRotImmunizerSupportModule_RemoveFromNatural.description>Retirer un module immunisant contre la pourriture pulmonaire.</BM_SpacerLungRotImmunizerSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLungRotImmunizerSupportModule_RemoveFromNatural.jobString>Retire un module immunisant contre la pourriture pulmonaire.</BM_SpacerLungRotImmunizerSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install overdose immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install an overdose immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre les overdoses dans l'emplacement de soutien de la partie du corps.</BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre les overdoses.</BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install an overdose immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre les overdoses dans l'emplacement de soutien de la partie du corps.</BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing overdose immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre les overdoses.</BM_SpacerOverdoseImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install scaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a scaria immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre la scaria dans l'emplacement de soutien de la partie du corps.</BM_SpacerScariaImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre la scaria.</BM_SpacerScariaImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a scaria immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre la scaria dans l'emplacement de soutien de la partie du corps.</BM_SpacerScariaImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing scaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerScariaImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre la scaria.</BM_SpacerScariaImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install plague immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a plague immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre la peste dans l'emplacement de soutien de la partie du corps.</BM_SpacerPlagueImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing plague immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre la peste.</BM_SpacerPlagueImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install plague immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a plague immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre la peste dans l'emplacement de soutien de la partie du corps.</BM_SpacerPlagueImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing plague immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPlagueImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre la peste.</BM_SpacerPlagueImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install malaria immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a malaria immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre la malaria dans l'emplacement de soutien de la partie du corps.</BM_SpacerMalariaImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre la malaria.</BM_SpacerMalariaImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a malaria immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre la malaria dans l'emplacement de soutien de la partie du corps.</BM_SpacerMalariaImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing malaria immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMalariaImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre la malaria.</BM_SpacerMalariaImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install sleeping sickness immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a sleeping sickness immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre la maladie du sommeil dans l'emplacement de soutien de la partie du corps.</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre la maladie du sommeil.</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~58 car. (EN: 43) max=58 soft -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a sleeping sickness immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre la maladie du sommeil dans l'emplacement de soutien de la partie du corps.</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing sleeping sickness immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre la maladie du sommeil.</BM_SpacerSleepingSicknessImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install gut worms immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a gut worms immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre les vers intestinaux dans l'emplacement de soutien de la partie du corps.</BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre les vers intestinaux.</BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a gut worms immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre les vers intestinaux dans l'emplacement de soutien de la partie du corps.</BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing gut worms immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre les vers intestinaux.</BM_SpacerGutWormsImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install muscle parasites immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a muscle parasites immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre les parasites musculaires dans l'emplacement de soutien de la partie du corps.</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre les parasites musculaires.</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~57 car. (EN: 42) max=57 soft -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a muscle parasites immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre les parasites musculaires dans l'emplacement de soutien de la partie du corps.</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing muscle parasites immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre les parasites musculaires.</BM_SpacerMuscleParasitesImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install flu immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerFluImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a flu immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFluImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre la grippe dans l'emplacement de soutien de la partie du corps.</BM_SpacerFluImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing flu immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFluImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre la grippe.</BM_SpacerFluImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install flu immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerFluImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a flu immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFluImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre la grippe dans l'emplacement de soutien de la partie du corps.</BM_SpacerFluImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing flu immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFluImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre la grippe.</BM_SpacerFluImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install lung rot immunizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallAnimal.label>installer un module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a lung rot immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallAnimal.description>Installer un module immunisant contre la pourriture pulmonaire dans l'emplacement de soutien de la partie du corps.</BM_SpacerLungRotImmunizerSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallAnimal.jobString>Installe un module immunisant contre la pourriture pulmonaire.</BM_SpacerLungRotImmunizerSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallAnimal_Implant.label>installer un module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a lung rot immunizer module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallAnimal_Implant.description>Installer un module immunisant contre la pourriture pulmonaire dans l'emplacement de soutien de la partie du corps.</BM_SpacerLungRotImmunizerSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing lung rot immunizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLungRotImmunizerSupportModule_InstallAnimal_Implant.jobString>Installe un module immunisant contre la pourriture pulmonaire.</BM_SpacerLungRotImmunizerSupportModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

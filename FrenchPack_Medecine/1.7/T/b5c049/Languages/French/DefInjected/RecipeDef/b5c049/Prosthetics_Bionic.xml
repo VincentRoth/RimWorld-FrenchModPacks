@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install bionic animal tail -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <InstallBionicTailAnimal.label>installer une queue bionique animale</InstallBionicTailAnimal.label>
+
+  <!-- EN: Installs a bionic animal tail. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicTailAnimal.description>Installe une queue bionique animale.</InstallBionicTailAnimal.description>
+
+  <!-- EN: Installing bionic animal tail. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicTailAnimal.jobString>Installe une queue bionique animale.</InstallBionicTailAnimal.jobString>
+
+  <!-- EN: install bionic animal eye -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallBionicEyeAnimal.label>installer un œil bionique animal</InstallBionicEyeAnimal.label>
+
+  <!-- EN: Installs a bionic animal eye. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicEyeAnimal.description>Installe un œil bionique animal.</InstallBionicEyeAnimal.description>
+
+  <!-- EN: Installing bionic animal eye. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicEyeAnimal.jobString>Installe un œil bionique animal.</InstallBionicEyeAnimal.jobString>
+
+  <!-- EN: install bionic animal arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallBionicArmAnimal.label>installer un bras bionique animal</InstallBionicArmAnimal.label>
+
+  <!-- EN: Installs a bionic animal arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicArmAnimal.description>Installe un bras bionique animal.</InstallBionicArmAnimal.description>
+
+  <!-- EN: Installing bionic animal arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicArmAnimal.jobString>Installe un bras bionique animal.</InstallBionicArmAnimal.jobString>
+
+  <!-- EN: install bionic animal leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallBionicLegAnimal.label>installer une jambe bionique animale</InstallBionicLegAnimal.label>
+
+  <!-- EN: Installs bionic leg. Requires a min skill in medicine of 4. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicLegAnimal.description>Installe une jambe bionique. Nécessite une compétence Médecine d'au moins 4.</InstallBionicLegAnimal.description>
+
+  <!-- EN: Installing bionic animal leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicLegAnimal.jobString>Installe une jambe bionique animale.</InstallBionicLegAnimal.jobString>
+
+  <!-- EN: install bionic animal spine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <InstallBionicSpineAnimal.label>installer une colonne vertébrale bionique animale</InstallBionicSpineAnimal.label>
+
+  <!-- EN: Installs a bionic animal spine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicSpineAnimal.description>Installe une colonne vertébrale bionique animale.</InstallBionicSpineAnimal.description>
+
+  <!-- EN: Installing bionic animal spine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicSpineAnimal.jobString>Installe une colonne vertébrale bionique animale.</InstallBionicSpineAnimal.jobString>
+
+  <!-- EN: install bionic animal ear -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallBionicEarAnimal.label>installer une oreille bionique animale</InstallBionicEarAnimal.label>
+
+  <!-- EN: Installs a bionic animal ear. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicEarAnimal.description>Installe une oreille bionique animale.</InstallBionicEarAnimal.description>
+
+  <!-- EN: Installing bionic animal ear. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicEarAnimal.jobString>Installe une oreille bionique animale.</InstallBionicEarAnimal.jobString>
+
+  <!-- EN: install bionic animal tongue -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <InstallBionicTongueAnimal.label>installer une langue bionique animale</InstallBionicTongueAnimal.label>
+
+  <!-- EN: Installs a bionic animal tongue. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicTongueAnimal.description>Installe une langue bionique animale.</InstallBionicTongueAnimal.description>
+
+  <!-- EN: Installing bionic animal tongue. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicTongueAnimal.jobString>Installe une langue bionique animale.</InstallBionicTongueAnimal.jobString>
+
+  <!-- EN: install bionic animal jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallBionicJawAnimal.label>installer une mâchoire bionique animale</InstallBionicJawAnimal.label>
+
+  <!-- EN: Installs bionic jaw. Requires a min skill in medicine of 4. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicJawAnimal.description>Installe une mâchoire bionique. Nécessite une compétence Médecine d'au moins 4.</InstallBionicJawAnimal.description>
+
+  <!-- EN: Installing bionic animal jaw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicJawAnimal.jobString>Installe une mâchoire bionique animale.</InstallBionicJawAnimal.jobString>
+
+  <!-- EN: install animal detoxifier kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <InstallDetoxifierKidneyAnimal.label>installer un rein détoxifiant animal</InstallDetoxifierKidneyAnimal.label>
+
+  <!-- EN: Installs an animal detoxifier kidney. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallDetoxifierKidneyAnimal.description>Installe un rein détoxifiant animal.</InstallDetoxifierKidneyAnimal.description>
+
+  <!-- EN: Installing animal detoxifier kidney. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <InstallDetoxifierKidneyAnimal.jobString>Installe un rein détoxifiant animal.</InstallDetoxifierKidneyAnimal.jobString>
+
+  <!-- EN: install animal detoxifier lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <InstallDetoxifierLungAnimal.label>installer un poumon détoxifiant animal</InstallDetoxifierLungAnimal.label>
+
+  <!-- EN: Installs an animal detoxifier lung. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallDetoxifierLungAnimal.description>Installe un poumon détoxifiant animal.</InstallDetoxifierLungAnimal.description>
+
+  <!-- EN: Installing animal detoxifier lung. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <InstallDetoxifierLungAnimal.jobString>Installe un poumon détoxifiant animal.</InstallDetoxifierLungAnimal.jobString>
+
+</LanguageData>

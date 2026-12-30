@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: refill patients' fuel, turrets and hatcheries -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~61 car. (EN: 45) max=61 -->
+  <MR_DoctorRefuelJumpjet.label>ravitailler le carburant, les tourelles et les couveuses des patients</MR_DoctorRefuelJumpjet.label>
+
+  <!-- EN: refill -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <MR_DoctorRefuelJumpjet.verb>ravitailler</MR_DoctorRefuelJumpjet.verb>
+
+  <!-- EN: refilling -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <MR_DoctorRefuelJumpjet.gerund>ravitaille</MR_DoctorRefuelJumpjet.gerund>
+
+</LanguageData>

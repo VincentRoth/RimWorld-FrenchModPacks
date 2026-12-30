@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmaslash horn module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerPlasmaslashHornCombatModule.label>module corne tranchante plasmique</BM_SpacerPlasmaslashHornCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto the forehead. Its modular design allows it to instead enhance the host's horn or horns if they already possess any. This particular model comes with a pair of sharp plasteel horn-shaped protrusions which can act both as an odd fashion statement and an unusual weapon.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPlasmaslashHornCombatModule.description>Un dispositif de haute technologie qui peut être installé sur le front. Sa conception modulaire lui permet de renforcer plutôt la ou les cornes du porteur s'il en possède déjà. Ce modèle comporte une paire d'excroissances acérées en plastacier, en forme de cornes, à la fois accessoire de mode étrange et arme insolite.\n\nIl a été amélioré avec des composants d'armes à plasma, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée plasmique.</BM_SpacerPlasmaslashHornCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoslashHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monoslash horn module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerMonoslashHornCombatModule.label>module corne tranchante monomoléculaire</BM_SpacerMonoslashHornCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto the forehead. Its modular design allows it to instead enhance the host's horn or horns if they already possess any. This particular model comes with a pair of sharp plasteel horn-shaped protrusions which can act both as an odd fashion statement and an unusual weapon.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMonoslashHornCombatModule.description>Un dispositif de haute technologie qui peut être installé sur le front. Sa conception modulaire lui permet de renforcer plutôt la ou les cornes du porteur s'il en possède déjà. Ce modèle comporte une paire d'excroissances acérées en plastacier, en forme de cornes, à la fois accessoire de mode étrange et arme insolite.\n\nIl a été amélioré avec des composants d'armes monomoléculaires, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée mono-moléculaire.</BM_SpacerMonoslashHornCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeustrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerZeustrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeustrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerZeustrikeHornCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: zeustrike horn module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerZeustrikeHornCombatModule.label>module corne percutante de Zeus</BM_SpacerZeustrikeHornCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto the forehead. Its modular design allows it to instead enhance the host's horn or horns if they already possess any. This particular model comes with a pair of sturdy uranium horn-shaped protrusions which can act both as an odd fashion statement and an unusual weapon.\n\nIt has been enhanced using zeushammer components, resulting in a increased combat performance and effectiveness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerZeustrikeHornCombatModule.description>Un dispositif de haute technologie qui peut être installé sur le front. Sa conception modulaire lui permet de renforcer plutôt la ou les cornes du porteur s'il en possède déjà. Ce modèle comporte une paire de robustes excroissances en uranium, en forme de cornes, à la fois accessoire de mode étrange et arme insolite.\n\nIl a été amélioré avec des composants de marteau de Zeus, ce qui accroît ses performances et son efficacité au combat.</BM_SpacerZeustrikeHornCombatModule.description>
+
+</LanguageData>

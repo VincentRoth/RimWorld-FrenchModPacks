@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chimera creation -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AnAl_CreateChimera.label>création de chimère</AnAl_CreateChimera.label>
+
+  <!-- EN: Induce a dark archotech to morph target animal(s) into a friendly chimera. The chimera can be trained to guard, attack, rescue, and haul. The total meat yield of the animal(s) must be at least equal to the meat yield of a chimera; any excess will be refunded as twisted meat. If the ritual isn't done properly, the animal(s) will morph into a hostile fleshbeast. The chance of this happening can be reduced by using more animals, along with the other ways of increasing ritual quality. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <AnAl_CreateChimera.description>Amener un archotech sombre à transformer un ou plusieurs animaux cibles en une chimère amicale. La chimère peut être dressée à garder, attaquer, secourir et transporter. Le rendement en viande total des animaux doit être au moins égal à celui d'une chimère ; tout excédent est rendu sous forme de viande difforme. Si le rituel est mal exécuté, les animaux se transforment en une abomination de chair hostile. Utiliser davantage d'animaux réduit ce risque, tout comme les autres moyens d'augmenter la qualité du rituel.</AnAl_CreateChimera.description>
+
+  <!-- EN: With the current ritual quality, there is a {0} chance that the target will morph into a fleshbeast. {1} meat will be refunded. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AnAl_CreateChimera.outcomeDescription>Avec la qualité actuelle du rituel, la cible a {0} de chances de se transformer en abomination de chair. Viande rendue : {1}.</AnAl_CreateChimera.outcomeDescription>
+
+  <!-- EN: With the current ritual quality, there is a {0} chance that the targets will morph into a fleshbeast. {1} meat will be refunded. -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AnAl_CreateChimera.outcomeDescriptionPlural>Avec la qualité actuelle du rituel, les cibles ont {0} de chances de se transformer en abomination de chair. Viande rendue : {1}.</AnAl_CreateChimera.outcomeDescriptionPlural>
+
+</LanguageData>

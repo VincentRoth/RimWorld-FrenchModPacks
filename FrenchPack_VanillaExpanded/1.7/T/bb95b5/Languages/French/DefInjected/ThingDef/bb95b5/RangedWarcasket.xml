@@ -68,7 +68,7 @@
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
-  <VFEP_WarcasketGun_Slugthrower.label>lance-balles de sarcophage de guerre</VFEP_WarcasketGun_Slugthrower.label>
+  <VFEP_WarcasketGun_Slugthrower.label>lanceur de balles de sarcophage de guerre</VFEP_WarcasketGun_Slugthrower.label>
 
   <!-- EN: An upscaled version of the pump shotgun designed for use by a warcasket. Each cartridge fired contains 4 pellets larger than slugs from a regular-sized shotgun, giving it better range, armor penetration and much better damage. The recoil is insane though, even for a warcasket’s recoil damping system. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -88,7 +88,7 @@
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
-  <VFEP_WarcasketGun_Slugthrower.verbs.Verb_Shoot.label>lance-balles de sarcophage de guerre</VFEP_WarcasketGun_Slugthrower.verbs.Verb_Shoot.label>
+  <VFEP_WarcasketGun_Slugthrower.verbs.Verb_Shoot.label>lanceur de balles de sarcophage de guerre</VFEP_WarcasketGun_Slugthrower.verbs.Verb_Shoot.label>
 
   <!-- EN: warcasket slugthrower blast -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

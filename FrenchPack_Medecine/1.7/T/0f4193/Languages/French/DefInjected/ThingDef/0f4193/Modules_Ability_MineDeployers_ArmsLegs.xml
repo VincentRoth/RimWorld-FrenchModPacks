@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerExplosiveTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerExplosiveTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: explosive trap deployer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.label>module lance-pièges explosifs</BM_SpacerExplosiveTrapDeployerAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular module comes with a compact storage and launch system for deploying explosive IED traps from a distance. The implant needs to be loaded with high-explosive shells in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est doté d'un système compact de stockage et de lancement qui déploie à distance des pièges explosifs improvisés. L'implant doit être chargé d'obus hautement explosifs pour fonctionner.</BM_SpacerExplosiveTrapDeployerAbilityModule.description>
+
+  <!-- EN: explosive trap capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule_Projectile.label>capsule de piège explosif</BM_SpacerExplosiveTrapDeployerAbilityModule_Projectile.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAntigrainTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerAntigrainTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: antigrain trap deployer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.label>module lance-pièges à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular module comes with a compact storage and launch system for deploying antigrain warhead IED traps from a distance. The implant needs to be loaded with an antigrain warhead in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est doté d'un système compact de stockage et de lancement qui déploie à distance des pièges à antimatière improvisés. L'implant doit être chargé d'une ogive à antimatière pour fonctionner.</BM_SpacerAntigrainTrapDeployerAbilityModule.description>
+
+  <!-- EN: antigrain warhead trap capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule_Projectile.label>capsule de piège à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule_Projectile.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFirefoamTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerFirefoamTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: firefoam trap deployer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.label>module lance-pièges anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular module comes with a compact storage and launch system for deploying firefoam IED traps from a distance. The implant needs to be loaded with firefoam shells in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est doté d'un système compact de stockage et de lancement qui déploie à distance des pièges anti-incendie improvisés. L'implant doit être chargé d'obus anti-incendie pour fonctionner.</BM_SpacerFirefoamTrapDeployerAbilityModule.description>
+
+  <!-- EN: firefoam trap capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule_Projectile.label>capsule de piège anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule_Projectile.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerSmokeTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: smoke trap deployer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.label>module lance-pièges fumigènes</BM_SpacerSmokeTrapDeployerAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular module comes with a compact storage and launch system for deploying smoke IED traps from a distance. The implant needs to be loaded with smoke shells in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est doté d'un système compact de stockage et de lancement qui déploie à distance des pièges fumigènes improvisés. L'implant doit être chargé d'obus fumigènes pour fonctionner.</BM_SpacerSmokeTrapDeployerAbilityModule.description>
+
+  <!-- EN: smoke trap capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule_Projectile.label>capsule de piège fumigène</BM_SpacerSmokeTrapDeployerAbilityModule_Projectile.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerEMPTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: EMP trap deployer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.label>module lance-pièges IEM</BM_SpacerEMPTrapDeployerAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular module comes with a compact storage and launch system for deploying EMP IED traps from a distance. The implant needs to be loaded with EMP shells in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est doté d'un système compact de stockage et de lancement qui déploie à distance des pièges IEM improvisés. L'implant doit être chargé d'obus à impulsion électromagnétique pour fonctionner.</BM_SpacerEMPTrapDeployerAbilityModule.description>
+
+  <!-- EN: EMP trap capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerEMPTrapDeployerAbilityModule_Projectile.label>capsule de piège IEM</BM_SpacerEMPTrapDeployerAbilityModule_Projectile.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: incendiary trap deployer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.label>module lance-pièges incendiaires</BM_SpacerIncendiaryTrapDeployerAbilityModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular module comes with a compact storage and launch system for deploying incendiary IED traps from a distance. The implant needs to be loaded with incendiary shells in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est doté d'un système compact de stockage et de lancement qui déploie à distance des pièges incendiaires improvisés. L'implant doit être chargé d'obus incendiaires pour fonctionner.</BM_SpacerIncendiaryTrapDeployerAbilityModule.description>
+
+  <!-- EN: incendiary trap capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule_Projectile.label>capsule de piège incendiaire</BM_SpacerIncendiaryTrapDeployerAbilityModule_Projectile.label>
+
+</LanguageData>

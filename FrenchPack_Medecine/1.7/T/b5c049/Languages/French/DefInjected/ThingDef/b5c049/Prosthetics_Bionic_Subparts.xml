@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: An advanced artificial animal paw. With its biogel nerve-link, powerful mini-servos, and lattice-dust healing system, it is better than a biological paw in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicPawAnimal.description>Une patte artificielle animale avancée. Avec sa connexion nerveuse biogel, ses puissants mini-servomoteurs et son système d'autoréparation, elle est meilleure qu'une patte biologique dans presque tous les domaines. Convient à tous les animaux.</BionicPawAnimal.description>
+
+  <!-- EN: An advanced artificial animal hoof. With its biogel nerve-link, powerful mini-servos, and lattice-dust healing system, it is better than a biological hoof in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicHoofAnimal.description>Un sabot artificiel animal avancé. Avec sa connexion nerveuse biogel, ses puissants mini-servomoteurs et son système d'autoréparation, il est meilleur qu'un sabot biologique dans presque tous les domaines. Convient à tous les animaux.</BionicHoofAnimal.description>
+
+  <!-- EN: bionic animal foot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BionicFootAnimal.label>pied bionique animal</BionicFootAnimal.label>
+
+  <!-- EN: An advanced artificial animal foot. With its biogel nerve-link, powerful mini-servos, and lattice-dust healing system, it is better than a biological foot in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicFootAnimal.description>Un pied artificiel animal avancé. Avec sa connexion nerveuse biogel, ses puissants mini-servomoteurs et son système d'autoréparation, il est meilleur qu'un pied biologique dans presque tous les domaines. Convient à tous les animaux.</BionicFootAnimal.description>
+
+  <!-- EN: bionic animal toe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BionicToeAnimal.label>orteil bionique animal</BionicToeAnimal.label>
+
+  <!-- EN: An advanced artificial animal toe. Delicate sensors and high-speed wireless transmitters running through the thick, yet lightweight plasteel casing ensure the best precision and grip, far surpassing that of a biological toe. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicToeAnimal.description>Un orteil artificiel animal avancé. De délicats capteurs et des émetteurs sans fil à haute vitesse, logés dans un épais mais léger boîtier en plastacier, assurent une précision et une prise optimales, bien supérieures à celles d'un orteil biologique. Convient à tous les animaux.</BionicToeAnimal.description>
+
+  <!-- EN: bionic animal hand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BionicHandAnimal.label>main bionique animale</BionicHandAnimal.label>
+
+  <!-- EN: An advanced artificial animal hand. With its biogel nerve-link, powerful mini-servos, and lattice-dust healing system, it is better than a biological hand in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicHandAnimal.description>Une main artificielle animale avancée. Avec sa connexion nerveuse biogel, ses puissants mini-servomoteurs et son système d'autoréparation, elle est meilleure qu'une main biologique dans presque tous les domaines. Convient à tous les animaux.</BionicHandAnimal.description>
+
+  <!-- EN: bionic animal finger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BionicFingerAnimal.label>doigt bionique animal</BionicFingerAnimal.label>
+
+  <!-- EN: An advanced artificial animal finger. Delicate sensors and high-speed wireless transmitters running through the thick, yet lightweight plasteel casing ensure the best precision and grip, far surpassing that of a biological finger. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicFingerAnimal.description>Un doigt artificiel animal avancé. De délicats capteurs et des émetteurs sans fil à haute vitesse, logés dans un épais mais léger boîtier en plastacier, assurent une précision et une prise optimales, bien supérieures à celles d'un doigt biologique. Convient à tous les animaux.</BionicFingerAnimal.description>
+
+  <!-- EN: bionic animal claw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BionicClawAnimal.label>griffe bionique animale</BionicClawAnimal.label>
+
+  <!-- EN: An advanced artificial animal claw. Delicate sensors and high-speed wireless transmitters running through the thick, yet lightweight plasteel casing ensure the best precision and grip, far surpassing that of a biological claw. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicClawAnimal.description>Une griffe artificielle animale avancée. De délicats capteurs et des émetteurs sans fil à haute vitesse, logés dans un épais mais léger boîtier en plastacier, assurent une précision et une prise optimales, bien supérieures à celles d'une griffe biologique. Convient à tous les animaux.</BionicClawAnimal.description>
+
+</LanguageData>

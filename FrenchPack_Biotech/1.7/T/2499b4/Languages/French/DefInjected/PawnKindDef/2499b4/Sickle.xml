@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.label>faucille</Mech_Sickle.label>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.labelPlural>faucilles</Mech_Sickle.labelPlural>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.labelMale>faucille</Mech_Sickle.labelMale>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.labelMalePlural>faucilles</Mech_Sickle.labelMalePlural>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.labelFemale>faucille</Mech_Sickle.labelFemale>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.labelFemalePlural>faucilles</Mech_Sickle.labelFemalePlural>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.0.label>faucille</Mech_Sickle.lifeStages.0.label>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.1.label>faucille</Mech_Sickle.lifeStages.1.label>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.0.labelPlural>faucilles</Mech_Sickle.lifeStages.0.labelPlural>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.1.labelPlural>faucilles</Mech_Sickle.lifeStages.1.labelPlural>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.0.labelMale>faucille</Mech_Sickle.lifeStages.0.labelMale>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.1.labelMale>faucille</Mech_Sickle.lifeStages.1.labelMale>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.0.labelMalePlural>faucilles</Mech_Sickle.lifeStages.0.labelMalePlural>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.1.labelMalePlural>faucilles</Mech_Sickle.lifeStages.1.labelMalePlural>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.0.labelFemale>faucille</Mech_Sickle.lifeStages.0.labelFemale>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.1.labelFemale>faucille</Mech_Sickle.lifeStages.1.labelFemale>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.0.labelFemalePlural>faucilles</Mech_Sickle.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: sickle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Sickle.lifeStages.1.labelFemalePlural>faucilles</Mech_Sickle.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

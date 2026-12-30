@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sickle's longear -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MechEarSickle.label>longue-oreille de faucille</MR_MechEarSickle.label>
+
+  <!-- EN: a sickle's longear -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechEarSickle.labelNoun>une longue-oreille de faucille</MR_MechEarSickle.labelNoun>
+
+  <!-- EN: A smaller sibling of the Scyther family, the Sickle is as deadly and unforgiving up close as the other variants. Its trajectory predictors, fitted inside the ear, send danger signals directly to the brain, sharpening its owner's reactions so their blows find the gaps in any defense. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEarSickle.description>Petit membre de la famille du faucheur, la faucille est aussi mortelle et impitoyable au corps à corps que les autres variantes. Ses prédicteurs de trajectoire, logés dans l'oreille, envoient des signaux de danger directement au cerveau et aiguisent les réactions de son porteur, dont les coups trouvent les failles de n'importe quelle défense.</MR_MechEarSickle.description>
+
+  <!-- EN: biomechanical longear -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarSickle.modExtensions.0.label>longue-oreille biomécanique</MR_MechEarSickle.modExtensions.0.label>
+
+  <!-- EN: A smaller sibling of the Scyther family, this light mechanoid is as deadly and unforgiving up close as the other variants. Its trajectory predictors, fitted inside the ear, send danger signals directly to the brain, sharpening its owner's reactions so their blows find the gaps in any defense. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarSickle.modExtensions.0.description>Petit membre de la famille du faucheur, ce mécanoïde léger est aussi mortel et impitoyable au corps à corps que les autres variantes. Ses prédicteurs de trajectoire, logés dans l'oreille, envoient des signaux de danger directement au cerveau et aiguisent les réactions de son porteur, dont les coups trouvent les failles de n'importe quelle défense.</MR_MechEarSickle.modExtensions.0.description>
+
+  <!-- EN: More Light Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarSickle.modExtensions.1.modName>More Light Mechs</MR_MechEarSickle.modExtensions.1.modName>
+
+  <!-- EN: Sickle -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarSickle.modExtensions.1.mech>faucille</MR_MechEarSickle.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEarSickle.stages.uncontrolled.label>non contrôlé</MR_MechEarSickle.stages.uncontrolled.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechNoseFootman.comps.HediffComp_BareArmor.zones.0.label>tête</MR_MechNoseFootman.comps.HediffComp_BareArmor.zones.0.label>
+
+  <!-- EN: footman's face plating -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechNoseFootman.label>blindage facial de fantassin</MR_MechNoseFootman.label>
+
+  <!-- EN: a footman's face plating -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechNoseFootman.labelNoun>un blindage facial de fantassin</MR_MechNoseFootman.labelNoun>
+
+  <!-- EN: The thickest part of a Footman's armor, cut and shaped to fit under the skin. Given how small the donor mechanoid is, it is barely enough to cover the head. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechNoseFootman.description>La partie la plus épaisse de l'armure d'un fantassin, découpée et façonnée pour tenir sous la peau. Vu la petite taille du mécanoïde donneur, il y en a à peine assez pour couvrir la tête.</MR_MechNoseFootman.description>
+
+  <!-- EN: biomechanical face plating -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseFootman.modExtensions.0.label>blindage facial biomécanique</MR_MechNoseFootman.modExtensions.0.label>
+
+  <!-- EN: The thickest part of a light mechanoid's armor, cut and shaped to fit under the skin. Given how small the donor mechanoid is, it is barely enough to cover the head. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseFootman.modExtensions.0.description>La partie la plus épaisse de l'armure d'un mécanoïde léger, découpée et façonnée pour tenir sous la peau. Vu la petite taille du mécanoïde donneur, il y en a à peine assez pour couvrir la tête.</MR_MechNoseFootman.modExtensions.0.description>
+
+  <!-- EN: More Light Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseFootman.modExtensions.1.modName>More Light Mechs</MR_MechNoseFootman.modExtensions.1.modName>
+
+  <!-- EN: Footman -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseFootman.modExtensions.1.mech>fantassin</MR_MechNoseFootman.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechNoseFootman.stages.uncontrolled.label>non contrôlé</MR_MechNoseFootman.stages.uncontrolled.label>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_FootmanPlatingHpHead.description>Points de vie supplémentaires pour cette partie du corps.</MR_FootmanPlatingHpHead.description>
+
+  <!-- EN: face plating -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_FootmanPlatingHpHead.label>blindage facial</MR_FootmanPlatingHpHead.label>
+
+  <!-- EN: face plating -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_FootmanPlatingHpHead.labelNoun>blindage facial</MR_FootmanPlatingHpHead.labelNoun>
+
+  <!-- EN: driller's dig compulsor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechLiverDriller.label>compulseur de forage de foreur</MR_MechLiverDriller.label>
+
+  <!-- EN: a driller's dig compulsor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechLiverDriller.labelNoun>un compulseur de forage de foreur</MR_MechLiverDriller.labelNoun>
+
+  <!-- EN: A Driller's ore analyzer, shaped into a liver. It was originally designed as an artificial addiction for slaves, driving them into a mining frenzy in the quarries. Morality aside, it can be a great benefit for exhausted miners, as long as they never stop digging. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLiverDriller.description>L'analyseur de minerai d'un foreur, façonné en foie. Il a été conçu à l'origine comme une dépendance artificielle pour les esclaves, afin de les pousser à une frénésie de minage dans les carrières. Morale mise à part, il peut être très utile à des mineurs épuisés, tant qu'ils ne cessent jamais de creuser.</MR_MechLiverDriller.description>
+
+  <!-- EN: biomechanical dig compulsor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverDriller.modExtensions.0.label>compulseur de forage biomécanique</MR_MechLiverDriller.modExtensions.0.label>
+
+  <!-- EN: A digger mechanoid's ore analyzer, shaped into a liver. It was originally designed as an artificial addiction for slaves, driving them into a mining frenzy in the quarries. Morality aside, it can be a great benefit for exhausted miners, as long as they never stop digging. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverDriller.modExtensions.0.description>L'analyseur de minerai d'un mécanoïde fouisseur, façonné en foie. Il a été conçu à l'origine comme une dépendance artificielle pour les esclaves, afin de les pousser à une frénésie de minage dans les carrières. Morale mise à part, il peut être très utile à des mineurs épuisés, tant qu'ils ne cessent jamais de creuser.</MR_MechLiverDriller.modExtensions.0.description>
+
+  <!-- EN: More Light Mechs -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverDriller.modExtensions.1.modName>More Light Mechs</MR_MechLiverDriller.modExtensions.1.modName>
+
+  <!-- EN: Driller -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverDriller.modExtensions.1.mech>foreur</MR_MechLiverDriller.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLiverDriller.stages.uncontrolled.label>non contrôlé</MR_MechLiverDriller.stages.uncontrolled.label>
+
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install orbital mech cluster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_InstallHuman.label>installer un module de groupe de mécanoïdes orbital</BM_SpacerOrbitalMechClusterAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an orbital mech cluster module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_InstallHuman.description>Installer un module de groupe de mécanoïdes orbital dans l'emplacement de capacité de la partie du corps.</BM_SpacerOrbitalMechClusterAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing orbital mech cluster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_InstallHuman.jobString>Installe un module de groupe de mécanoïdes orbital.</BM_SpacerOrbitalMechClusterAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove orbital mech cluster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_RemoveFromReplacement.label>retirer un module de groupe de mécanoïdes orbital</BM_SpacerOrbitalMechClusterAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove orbital mech cluster module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_RemoveFromReplacement.description>Retirer un module de groupe de mécanoïdes orbital.</BM_SpacerOrbitalMechClusterAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing orbital mech cluster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_RemoveFromReplacement.jobString>Retire un module de groupe de mécanoïdes orbital.</BM_SpacerOrbitalMechClusterAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install orbital mech cluster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_InstallAnimal.label>installer un module de groupe de mécanoïdes orbital</BM_SpacerOrbitalMechClusterAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an orbital mech cluster module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_InstallAnimal.description>Installer un module de groupe de mécanoïdes orbital dans l'emplacement de capacité de la partie du corps.</BM_SpacerOrbitalMechClusterAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing orbital mech cluster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalMechClusterAbilityModule_InstallAnimal.jobString>Installe un module de groupe de mécanoïdes orbital.</BM_SpacerOrbitalMechClusterAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

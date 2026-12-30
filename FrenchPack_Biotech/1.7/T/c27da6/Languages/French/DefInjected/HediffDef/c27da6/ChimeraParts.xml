@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalEye.stages.uncontrolled.label>non contrôlé</MR_MechanicalEye.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical eye -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechanicalEye.label>œil biomécanique</MR_MechanicalEye.label>
+
+  <!-- EN: a biomechanical eye -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalEye.labelNoun>un œil biomécanique</MR_MechanicalEye.labelNoun>
+
+  <!-- EN: A biomechanical eye, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalEye.description>Un œil biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalEye.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalEar.stages.uncontrolled.label>non contrôlé</MR_MechanicalEar.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical ear -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechanicalEar.label>oreille biomécanique</MR_MechanicalEar.label>
+
+  <!-- EN: a biomechanical ear -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalEar.labelNoun>une oreille biomécanique</MR_MechanicalEar.labelNoun>
+
+  <!-- EN: A biomechanical ear, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalEar.description>Une oreille biomécanique, fabriquée à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalEar.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalNose.stages.uncontrolled.label>non contrôlé</MR_MechanicalNose.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical nose -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechanicalNose.label>nez biomécanique</MR_MechanicalNose.label>
+
+  <!-- EN: a biomechanical nose -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechanicalNose.labelNoun>un nez biomécanique</MR_MechanicalNose.labelNoun>
+
+  <!-- EN: A biomechanical nose, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalNose.description>Un nez biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalNose.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalJaw.stages.uncontrolled.label>non contrôlé</MR_MechanicalJaw.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical jaw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechanicalJaw.label>mâchoire biomécanique</MR_MechanicalJaw.label>
+
+  <!-- EN: a biomechanical jaw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalJaw.labelNoun>une mâchoire biomécanique</MR_MechanicalJaw.labelNoun>
+
+  <!-- EN: A biomechanical jaw, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalJaw.description>Une mâchoire biomécanique, fabriquée à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalJaw.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalArm.stages.uncontrolled.label>non contrôlé</MR_MechanicalArm.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechanicalArm.label>bras biomécanique</MR_MechanicalArm.label>
+
+  <!-- EN: a biomechanical arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalArm.labelNoun>un bras biomécanique</MR_MechanicalArm.labelNoun>
+
+  <!-- EN: A biomechanical arm, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalArm.description>Un bras biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalArm.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalLeg.stages.uncontrolled.label>non contrôlé</MR_MechanicalLeg.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechanicalLeg.label>jambe biomécanique</MR_MechanicalLeg.label>
+
+  <!-- EN: a biomechanical leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalLeg.labelNoun>une jambe biomécanique</MR_MechanicalLeg.labelNoun>
+
+  <!-- EN: A biomechanical leg, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalLeg.description>Une jambe biomécanique, fabriquée à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalLeg.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalHeart.stages.uncontrolled.label>non contrôlé</MR_MechanicalHeart.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical heart -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalHeart.label>cœur biomécanique</MR_MechanicalHeart.label>
+
+  <!-- EN: a biomechanical heart -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechanicalHeart.labelNoun>un cœur biomécanique</MR_MechanicalHeart.labelNoun>
+
+  <!-- EN: A biomechanical heart, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalHeart.description>Un cœur biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalHeart.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalLung.stages.uncontrolled.label>non contrôlé</MR_MechanicalLung.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical lung -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechanicalLung.label>poumon biomécanique</MR_MechanicalLung.label>
+
+  <!-- EN: a biomechanical lung -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechanicalLung.labelNoun>un poumon biomécanique</MR_MechanicalLung.labelNoun>
+
+  <!-- EN: A biomechanical lung, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalLung.description>Un poumon biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalLung.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalStomach.stages.uncontrolled.label>non contrôlé</MR_MechanicalStomach.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical stomach -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechanicalStomach.label>estomac biomécanique</MR_MechanicalStomach.label>
+
+  <!-- EN: a biomechanical stomach -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechanicalStomach.labelNoun>un estomac biomécanique</MR_MechanicalStomach.labelNoun>
+
+  <!-- EN: A biomechanical stomach, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalStomach.description>Un estomac biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalStomach.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MilitorGestator.stages.uncontrolled.label>non contrôlé</MR_MilitorGestator.stages.uncontrolled.label>
+
+  <!-- EN: militor gestator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MilitorGestator.label>gestator de militoïdes</MR_MilitorGestator.label>
+
+  <!-- EN: a militor gestator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MilitorGestator.labelNoun>un gestator de militoïdes</MR_MilitorGestator.labelNoun>
+
+  <!-- EN: A mechanoid gestator shrunk to fit inside a body. Too small for anything bigger than a militor, but it never stays in one place. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MilitorGestator.description>Un gestator de mécanoïdes réduit pour tenir dans un corps. Trop petit pour quoi que ce soit de plus gros qu'un militoïde, mais il ne reste jamais en place.</MR_MilitorGestator.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalLiver.stages.uncontrolled.label>non contrôlé</MR_MechanicalLiver.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical liver -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalLiver.label>foie biomécanique</MR_MechanicalLiver.label>
+
+  <!-- EN: a biomechanical liver -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechanicalLiver.labelNoun>un foie biomécanique</MR_MechanicalLiver.labelNoun>
+
+  <!-- EN: A biomechanical liver, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalLiver.description>Un foie biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalLiver.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalKidney.stages.uncontrolled.label>non contrôlé</MR_MechanicalKidney.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical kidney -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechanicalKidney.label>rein biomécanique</MR_MechanicalKidney.label>
+
+  <!-- EN: a biomechanical kidney -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechanicalKidney.labelNoun>un rein biomécanique</MR_MechanicalKidney.labelNoun>
+
+  <!-- EN: A biomechanical kidney, made from the remains of fallen mechanoids to replace a less efficient fleshy one. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalKidney.description>Un rein biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer son équivalent de chair, moins efficace.</MR_MechanicalKidney.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalSwitchToxic.stages.uncontrolled.label>non contrôlé</MR_MechanicalSwitchToxic.stages.uncontrolled.label>
+
+  <!-- EN: toxic switch -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalSwitchToxic.label>détonateur toxique</MR_MechanicalSwitchToxic.label>
+
+  <!-- EN: a toxic switch -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_MechanicalSwitchToxic.labelNoun>un détonateur toxique</MR_MechanicalSwitchToxic.labelNoun>
+
+  <!-- EN: A toxic dead man's switch, put in by the mechhive in place of the heart. When its host dies, it bursts into a cloud of tox gas and leaves the ground around it polluted. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalSwitchToxic.description>Un détonateur d'homme mort toxique, installé par la ruche mécanoïde à la place du cœur. À la mort de son porteur, il éclate en un nuage de gaz tox et pollue le sol alentour.</MR_MechanicalSwitchToxic.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalSwitchVolatile.stages.uncontrolled.label>non contrôlé</MR_MechanicalSwitchVolatile.stages.uncontrolled.label>
+
+  <!-- EN: volatile switch -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechanicalSwitchVolatile.label>détonateur volatil</MR_MechanicalSwitchVolatile.label>
+
+  <!-- EN: a volatile switch -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechanicalSwitchVolatile.labelNoun>un détonateur volatil</MR_MechanicalSwitchVolatile.labelNoun>
+
+  <!-- EN: A volatile dead man's switch, put in by the mechhive in place of the heart, with intent to burn down your colony. When its host dies, it sprays burning fuel all around. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalSwitchVolatile.description>Un détonateur d'homme mort volatil, installé par la ruche mécanoïde à la place du cœur dans l'intention d'incendier votre colonie. À la mort de son porteur, il projette du carburant enflammé tout autour.</MR_MechanicalSwitchVolatile.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalSwitchEMP.stages.uncontrolled.label>non contrôlé</MR_MechanicalSwitchEMP.stages.uncontrolled.label>
+
+  <!-- EN: EMP switch -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_MechanicalSwitchEMP.label>détonateur IEM</MR_MechanicalSwitchEMP.label>
+
+  <!-- EN: an EMP switch -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechanicalSwitchEMP.labelNoun>un détonateur IEM</MR_MechanicalSwitchEMP.labelNoun>
+
+  <!-- EN: An EMP dead man's switch, put in by the mechhive in place of the heart. When its host dies, it releases a wide electromagnetic pulse that knocks out electronics and lightly burns everyone nearby. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalSwitchEMP.description>Un détonateur d'homme mort IEM, installé par la ruche mécanoïde à la place du cœur. À la mort de son porteur, il libère une large impulsion électromagnétique qui met hors service l'électronique et brûle légèrement tous ceux qui se trouvent à proximité.</MR_MechanicalSwitchEMP.description>
+
+  <!-- EN: biomechanical shell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalShell.label>carapace biomécanique</MR_MechanicalShell.label>
+
+  <!-- EN: a biomechanical shell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechanicalShell.labelNoun>une carapace biomécanique</MR_MechanicalShell.labelNoun>
+
+  <!-- EN: Biomechanical plating, made from the remains of fallen mechanoids to replace less durable flesh. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalShell.description>Un blindage biomécanique, fabriqué à partir de restes de mécanoïdes abattus pour remplacer une chair moins résistante.</MR_MechanicalShell.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalShell.stages.uncontrolled.label>non contrôlé</MR_MechanicalShell.stages.uncontrolled.label>
+
+  <!-- EN: genie shell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_MechanicalShellGenie.label>carapace de savant</MR_MechanicalShellGenie.label>
+
+  <!-- EN: a genie shell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechanicalShellGenie.labelNoun>une carapace de savant</MR_MechanicalShellGenie.labelNoun>
+
+  <!-- EN: Mechanical plating, laid over the skin by the mechhive in place of less durable flesh, the skull drawn long and smooth around a mind kept for its craft. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalShellGenie.description>Un blindage mécanique, posé sur la peau par la ruche mécanoïde à la place d'une chair moins résistante ; le crâne est étiré, long et lisse, autour d'un esprit conservé pour son savoir-faire.</MR_MechanicalShellGenie.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalShellGenie.stages.uncontrolled.label>non contrôlé</MR_MechanicalShellGenie.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical frame -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalFrame.label>ossature biomécanique</MR_MechanicalFrame.label>
+
+  <!-- EN: a biomechanical frame -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechanicalFrame.labelNoun>une ossature biomécanique</MR_MechanicalFrame.labelNoun>
+
+  <!-- EN: A biomechanical frame, made from the remains of fallen mechanoids to replace weaker fleshy muscle. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalFrame.description>Une ossature biomécanique, fabriquée à partir de restes de mécanoïdes abattus pour remplacer des muscles de chair plus faibles.</MR_MechanicalFrame.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalFrame.stages.uncontrolled.label>non contrôlé</MR_MechanicalFrame.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical brain -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechanicalBrain.label>cerveau biomécanique</MR_MechanicalBrain.label>
+
+  <!-- EN: a biomechanical brain -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechanicalBrain.labelNoun>un cerveau biomécanique</MR_MechanicalBrain.labelNoun>
+
+  <!-- EN: Biomechanical circuitry, made from the remains of fallen mechanoids and threaded through the brain to keep the mind sharp. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalBrain.description>Des circuits biomécaniques, fabriqués à partir de restes de mécanoïdes abattus et tissés à travers le cerveau pour garder l'esprit vif.</MR_MechanicalBrain.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalBrain.stages.uncontrolled.label>non contrôlé</MR_MechanicalBrain.stages.uncontrolled.label>
+
+  <!-- EN: biomechanical hive receiver -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechanicalHiveReceiver.label>récepteur de ruche biomécanique</MR_MechanicalHiveReceiver.label>
+
+  <!-- EN: a biomechanical hive receiver -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_MechanicalHiveReceiver.labelNoun>un récepteur de ruche biomécanique</MR_MechanicalHiveReceiver.labelNoun>
+
+  <!-- EN: Biomechanical circuitry, threaded through the brain by the mechhive. Independent thoughts still linger among the wires, but the mind's only ambition now is to serve the hive. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechanicalHiveReceiver.description>Des circuits biomécaniques tissés à travers le cerveau par la ruche mécanoïde. Des pensées indépendantes subsistent encore parmi les fils, mais l'unique ambition de cet esprit est désormais de servir la ruche.</MR_MechanicalHiveReceiver.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechanicalHiveReceiver.stages.uncontrolled.label>non contrôlé</MR_MechanicalHiveReceiver.stages.uncontrolled.label>
+
+</LanguageData>

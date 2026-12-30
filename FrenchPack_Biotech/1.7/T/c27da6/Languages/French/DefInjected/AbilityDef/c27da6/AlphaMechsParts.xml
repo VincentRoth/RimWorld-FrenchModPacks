@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bloodfeed -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_HemoprocessorBloodfeed.label>alimentation sanguine</MR_HemoprocessorBloodfeed.label>
+
+  <!-- EN: Bite the target and feed the hemoprocessor directly from their blood. The target will lose blood and will be horrified by the interaction, but will be otherwise unharmed. A fast-acting coagulant will seal the wound to prevent bleeding.\n\nCan only target non-hemogenic humans. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_HemoprocessorBloodfeed.description>Mord la cible et alimente directement l'hémoprocesseur avec son sang. La cible perd du sang et est horrifiée par l'interaction, mais reste indemne pour le reste. Un coagulant à action rapide referme la plaie pour éviter les saignements.\n\nNe peut cibler que des humains non hémogéniques.</MR_HemoprocessorBloodfeed.description>
+
+  <!-- EN: drink a human's blood to feed the hemoprocessor -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_HemoprocessorBloodfeed.modExtensions.0.summary>boit le sang d'un humain pour alimenter l'hémoprocesseur</MR_HemoprocessorBloodfeed.modExtensions.0.summary>
+
+  <!-- EN: smoke exhaust -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <MR_SiegebreakerSmoke.label>échappement de fumée</MR_SiegebreakerSmoke.label>
+
+  <!-- EN: Blow a thick cloud of smoke out of the siegebreaker's exhaust. Smoke reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_SiegebreakerSmoke.description>Souffle un épais nuage de fumée par l'échappement du briseur de siège. La fumée réduit la précision de tous les tirs qui la traversent et empêche totalement les tourelles de verrouiller leur cible.</MR_SiegebreakerSmoke.description>
+
+  <!-- EN: blow out a cloud of smoke that spoils aim -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_SiegebreakerSmoke.modExtensions.0.summary>souffle un nuage de fumée qui nuit à la visée</MR_SiegebreakerSmoke.modExtensions.0.summary>
+
+  <!-- EN: fire suction -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MR_TurbocleanerSuction.label>aspiration du feu</MR_TurbocleanerSuction.label>
+
+  <!-- EN: Suck all the fire within 5 tiles into the pump. The cold air chills the body. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_TurbocleanerSuction.description>Aspire tout le feu à 5 cases à la ronde dans la pompe. L'air froid refroidit l'organisme.</MR_TurbocleanerSuction.description>
+
+  <!-- EN: suck up all the fire nearby -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_TurbocleanerSuction.modExtensions.0.summary>aspire tout le feu alentour</MR_TurbocleanerSuction.modExtensions.0.summary>
+
+  <!-- EN: graser beam -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <MR_PolychoronGraser.label>rayon graser</MR_PolychoronGraser.label>
+
+  <!-- EN: Activate the Polychoron's graser gun built into the eye to shoot a gamma ray. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_PolychoronGraser.description>Active le canon graser du polychoron intégré à l'œil pour tirer un rayon gamma.</MR_PolychoronGraser.description>
+
+  <!-- EN: graser beam -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_PolychoronGraser.verbProperties.label>rayon graser</MR_PolychoronGraser.verbProperties.label>
+
+  <!-- EN: fire a gamma ray from the eye -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_PolychoronGraser.modExtensions.0.summary>tire un rayon gamma avec l'œil</MR_PolychoronGraser.modExtensions.0.summary>
+
+  <!-- EN: starfire breath -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_StarfireBreath.label>souffle de feu stellaire</MR_StarfireBreath.label>
+
+  <!-- EN: Breathe out a stream of the Starfire's unstable singularity. Everything in the cone is vaporized, friend, foe and wall alike. It heats the body badly. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_StarfireBreath.description>Souffle un flux de la singularité instable du feu stellaire. Tout ce qui se trouve dans le cône est vaporisé : amis, ennemis et murs sans distinction. Échauffe fortement l'organisme.</MR_StarfireBreath.description>
+
+  <!-- EN: fire breath -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_StarfireBreath.modExtensions.0.label>souffle de feu</MR_StarfireBreath.modExtensions.0.label>
+
+  <!-- EN: vaporize everything in a cone, walls too -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_StarfireBreath.modExtensions.1.summary>vaporise tout dans un cône, même les murs</MR_StarfireBreath.modExtensions.1.summary>
+
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <SphtMechanoid.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</SphtMechanoid.messageDefendersAttacking>
+
+  <!-- EN: s'pht clan -->
+  <!-- Contexte: FactionDef : nom du type de faction (liste des factions) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <SphtMechanoid.label>clan s'pht</SphtMechanoid.label>
+
+  <!-- EN: Clan of sentient machines from the outer rim of the galaxy, these mechanoids possess the ability to self-maintain for thousands of years. Unlike other mechanoid clans, this group yearns only for isolation. Created by the Jjaro and Pthia as servants, they terraformed their planet from a barren desert into a landscape of marshes, seas, rivers, and forests. After the Jjaro departed Lh'owon following the death of Pthia, the S'pht were freed from servitude, divided into eleven clans, and their leadership was entrusted to the S'pht royals. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <SphtMechanoid.description>Un clan de machines conscientes venues des confins de la galaxie, capables de s'entretenir seules pendant des milliers d'années. Contrairement aux autres clans mécanoïdes, celui-ci n'aspire qu'à l'isolement. Créés par les Jjaro et Pthia pour les servir, ils ont terraformé leur planète, transformant un désert aride en un paysage de marais, de mers, de rivières et de forêts. Après la mort de Pthia et le départ des Jjaro de Lh'owon, les S'pht furent affranchis de leur servitude et divisés en onze clans, dont la direction fut confiée à la royauté s'pht.</SphtMechanoid.description>
+
+  <!-- EN: s'pht mechclan -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SphtMechanoid.pawnSingular>mécanoïde du clan s'pht</SphtMechanoid.pawnSingular>
+
+  <!-- EN: s'pht mechclans -->
+  <!-- Contexte: FactionDef : membres (pluriel) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <SphtMechanoid.pawnsPlural>mécanoïdes du clan s'pht</SphtMechanoid.pawnsPlural>
+
+  <!-- EN: leader -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <SphtMechanoid.leaderTitle>chef</SphtMechanoid.leaderTitle>
+
+  <!-- EN: leader -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <SphtMechanoid.leaderTitleFemale>chef</SphtMechanoid.leaderTitleFemale>
+
+</LanguageData>

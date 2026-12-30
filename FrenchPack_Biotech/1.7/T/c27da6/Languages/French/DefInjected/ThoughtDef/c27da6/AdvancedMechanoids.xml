@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: spotless surroundings -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_CleanSurroundings.stages.spotless_surroundings.label>environnement impeccable</MR_CleanSurroundings.stages.spotless_surroundings.label>
+
+  <!-- EN: Not a speck of filth anywhere near. Perfect order. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_CleanSurroundings.stages.spotless_surroundings.description>Pas la moindre saleté à proximité. L'ordre parfait.</MR_CleanSurroundings.stages.spotless_surroundings.description>
+
+  <!-- EN: tidy surroundings -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_CleanSurroundings.stages.tidy_surroundings.label>environnement bien rangé</MR_CleanSurroundings.stages.tidy_surroundings.label>
+
+  <!-- EN: Almost perfect. Only a little filth left to deal with. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <MR_CleanSurroundings.stages.tidy_surroundings.description>Presque parfait. Il ne reste qu'un peu de saleté à éliminer.</MR_CleanSurroundings.stages.tidy_surroundings.description>
+
+</LanguageData>

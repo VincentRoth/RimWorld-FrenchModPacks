@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install gastrosterilizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallHuman.label>installer un module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a gastrosterilizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallHuman.description>Installer un module gastrostérilisant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerGastrosterilizerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallHuman.jobString>Installe un module gastrostérilisant.</BM_SpacerGastrosterilizerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallHuman_Implant.label>installer un module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a gastrosterilizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallHuman_Implant.description>Installer un module gastrostérilisant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerGastrosterilizerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallHuman_Implant.jobString>Installe un module gastrostérilisant.</BM_SpacerGastrosterilizerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove gastrosterilizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerGastrosterilizerUtilityModule_RemoveFromReplacement.label>retirer un module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastrosterilizerUtilityModule_RemoveFromReplacement.description>Retirer un module gastrostérilisant.</BM_SpacerGastrosterilizerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastrosterilizerUtilityModule_RemoveFromReplacement.jobString>Retire un module gastrostérilisant.</BM_SpacerGastrosterilizerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove gastrosterilizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerGastrosterilizerUtilityModule_RemoveFromNatural.label>retirer un module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastrosterilizerUtilityModule_RemoveFromNatural.description>Retirer un module gastrostérilisant.</BM_SpacerGastrosterilizerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastrosterilizerUtilityModule_RemoveFromNatural.jobString>Retire un module gastrostérilisant.</BM_SpacerGastrosterilizerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install reprocessor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerReprocessorUtilityModule_InstallHuman.label>installer un module de retraitement</BM_SpacerReprocessorUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a reprocessor module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerReprocessorUtilityModule_InstallHuman.description>Installer un module de retraitement dans l'emplacement utilitaire de la partie du corps.</BM_SpacerReprocessorUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing reprocessor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerReprocessorUtilityModule_InstallHuman.jobString>Installe un module de retraitement.</BM_SpacerReprocessorUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install reprocessor module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerReprocessorUtilityModule_InstallHuman_Implant.label>installer un module de retraitement</BM_SpacerReprocessorUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a reprocessor module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerReprocessorUtilityModule_InstallHuman_Implant.description>Installer un module de retraitement dans l'emplacement utilitaire de la partie du corps.</BM_SpacerReprocessorUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing reprocessor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerReprocessorUtilityModule_InstallHuman_Implant.jobString>Installe un module de retraitement.</BM_SpacerReprocessorUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove reprocessor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerReprocessorUtilityModule_RemoveFromReplacement.label>retirer un module de retraitement</BM_SpacerReprocessorUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove reprocessor module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerReprocessorUtilityModule_RemoveFromReplacement.description>Retirer un module de retraitement.</BM_SpacerReprocessorUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing reprocessor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerReprocessorUtilityModule_RemoveFromReplacement.jobString>Retire un module de retraitement.</BM_SpacerReprocessorUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove reprocessor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerReprocessorUtilityModule_RemoveFromNatural.label>retirer un module de retraitement</BM_SpacerReprocessorUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove reprocessor module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerReprocessorUtilityModule_RemoveFromNatural.description>Retirer un module de retraitement.</BM_SpacerReprocessorUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing reprocessor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerReprocessorUtilityModule_RemoveFromNatural.jobString>Retire un module de retraitement.</BM_SpacerReprocessorUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install nuclear module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerNuclearUtilityModule_InstallHuman.label>installer un module nucléaire</BM_SpacerNuclearUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a nuclear module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerNuclearUtilityModule_InstallHuman.description>Installer un module nucléaire dans l'emplacement utilitaire de la partie du corps.</BM_SpacerNuclearUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing nuclear module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerNuclearUtilityModule_InstallHuman.jobString>Installe un module nucléaire.</BM_SpacerNuclearUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install nuclear module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerNuclearUtilityModule_InstallHuman_Implant.label>installer un module nucléaire</BM_SpacerNuclearUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a nuclear module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerNuclearUtilityModule_InstallHuman_Implant.description>Installer un module nucléaire dans l'emplacement utilitaire de la partie du corps.</BM_SpacerNuclearUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing nuclear module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerNuclearUtilityModule_InstallHuman_Implant.jobString>Installe un module nucléaire.</BM_SpacerNuclearUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove nuclear module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerNuclearUtilityModule_RemoveFromReplacement.label>retirer un module nucléaire</BM_SpacerNuclearUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove nuclear module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerNuclearUtilityModule_RemoveFromReplacement.description>Retirer un module nucléaire.</BM_SpacerNuclearUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing nuclear module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerNuclearUtilityModule_RemoveFromReplacement.jobString>Retire un module nucléaire.</BM_SpacerNuclearUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove nuclear module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerNuclearUtilityModule_RemoveFromNatural.label>retirer un module nucléaire</BM_SpacerNuclearUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove nuclear module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerNuclearUtilityModule_RemoveFromNatural.description>Retirer un module nucléaire.</BM_SpacerNuclearUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing nuclear module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerNuclearUtilityModule_RemoveFromNatural.jobString>Retire un module nucléaire.</BM_SpacerNuclearUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install fuelmaker module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerFuelmakerUtilityModule_InstallHuman.label>installer un module producteur de carburant</BM_SpacerFuelmakerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a fuelmaker module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFuelmakerUtilityModule_InstallHuman.description>Installer un module producteur de carburant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFuelmakerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing fuelmaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFuelmakerUtilityModule_InstallHuman.jobString>Installe un module producteur de carburant.</BM_SpacerFuelmakerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install fuelmaker module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerFuelmakerUtilityModule_InstallHuman_Implant.label>installer un module producteur de carburant</BM_SpacerFuelmakerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a fuelmaker module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFuelmakerUtilityModule_InstallHuman_Implant.description>Installer un module producteur de carburant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFuelmakerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing fuelmaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFuelmakerUtilityModule_InstallHuman_Implant.jobString>Installe un module producteur de carburant.</BM_SpacerFuelmakerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove fuelmaker module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerFuelmakerUtilityModule_RemoveFromReplacement.label>retirer un module producteur de carburant</BM_SpacerFuelmakerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove fuelmaker module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFuelmakerUtilityModule_RemoveFromReplacement.description>Retirer un module producteur de carburant.</BM_SpacerFuelmakerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing fuelmaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFuelmakerUtilityModule_RemoveFromReplacement.jobString>Retire un module producteur de carburant.</BM_SpacerFuelmakerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove fuelmaker module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerFuelmakerUtilityModule_RemoveFromNatural.label>retirer un module producteur de carburant</BM_SpacerFuelmakerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove fuelmaker module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFuelmakerUtilityModule_RemoveFromNatural.description>Retirer un module producteur de carburant.</BM_SpacerFuelmakerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing fuelmaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFuelmakerUtilityModule_RemoveFromNatural.jobString>Retire un module producteur de carburant.</BM_SpacerFuelmakerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install gastrosterilizer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallAnimal.label>installer un module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a gastrosterilizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallAnimal.description>Installer un module gastrostérilisant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerGastrosterilizerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallAnimal.jobString>Installe un module gastrostérilisant.</BM_SpacerGastrosterilizerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallAnimal_Implant.label>installer un module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a gastrosterilizer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallAnimal_Implant.description>Installer un module gastrostérilisant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerGastrosterilizerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing gastrosterilizer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerGastrosterilizerUtilityModule_InstallAnimal_Implant.jobString>Installe un module gastrostérilisant.</BM_SpacerGastrosterilizerUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install reprocessor module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerReprocessorUtilityModule_InstallAnimal.label>installer un module de retraitement</BM_SpacerReprocessorUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a reprocessor module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerReprocessorUtilityModule_InstallAnimal.description>Installer un module de retraitement dans l'emplacement utilitaire de la partie du corps.</BM_SpacerReprocessorUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing reprocessor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerReprocessorUtilityModule_InstallAnimal.jobString>Installe un module de retraitement.</BM_SpacerReprocessorUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install reprocessor module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerReprocessorUtilityModule_InstallAnimal_Implant.label>installer un module de retraitement</BM_SpacerReprocessorUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a reprocessor module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerReprocessorUtilityModule_InstallAnimal_Implant.description>Installer un module de retraitement dans l'emplacement utilitaire de la partie du corps.</BM_SpacerReprocessorUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing reprocessor module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerReprocessorUtilityModule_InstallAnimal_Implant.jobString>Installe un module de retraitement.</BM_SpacerReprocessorUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install nuclear module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerNuclearUtilityModule_InstallAnimal.label>installer un module nucléaire</BM_SpacerNuclearUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a nuclear module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerNuclearUtilityModule_InstallAnimal.description>Installer un module nucléaire dans l'emplacement utilitaire de la partie du corps.</BM_SpacerNuclearUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing nuclear module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerNuclearUtilityModule_InstallAnimal.jobString>Installe un module nucléaire.</BM_SpacerNuclearUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install nuclear module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerNuclearUtilityModule_InstallAnimal_Implant.label>installer un module nucléaire</BM_SpacerNuclearUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a nuclear module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerNuclearUtilityModule_InstallAnimal_Implant.description>Installer un module nucléaire dans l'emplacement utilitaire de la partie du corps.</BM_SpacerNuclearUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing nuclear module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerNuclearUtilityModule_InstallAnimal_Implant.jobString>Installe un module nucléaire.</BM_SpacerNuclearUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install fuelmaker module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerFuelmakerUtilityModule_InstallAnimal.label>installer un module producteur de carburant</BM_SpacerFuelmakerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a fuelmaker module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFuelmakerUtilityModule_InstallAnimal.description>Installer un module producteur de carburant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFuelmakerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing fuelmaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFuelmakerUtilityModule_InstallAnimal.jobString>Installe un module producteur de carburant.</BM_SpacerFuelmakerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install fuelmaker module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerFuelmakerUtilityModule_InstallAnimal_Implant.label>installer un module producteur de carburant</BM_SpacerFuelmakerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a fuelmaker module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFuelmakerUtilityModule_InstallAnimal_Implant.description>Installer un module producteur de carburant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFuelmakerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing fuelmaker module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFuelmakerUtilityModule_InstallAnimal_Implant.jobString>Installe un module producteur de carburant.</BM_SpacerFuelmakerUtilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make nanomachinery -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Make_NanoMachinery.label>fabriquer de la nanomachinerie</Make_NanoMachinery.label>
+
+  <!-- EN: Make some nanomachinery. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_NanoMachinery.description>Fabriquer de la nanomachinerie.</Make_NanoMachinery.description>
+
+  <!-- EN: Making nanomachinery. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_NanoMachinery.jobString>Fabrique de la nanomachinerie.</Make_NanoMachinery.jobString>
+
+  <!-- EN: make picomachinery -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Make_PicoMachinery.label>fabriquer de la picomachinerie</Make_PicoMachinery.label>
+
+  <!-- EN: Make some picomachinery. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_PicoMachinery.description>Fabriquer de la picomachinerie.</Make_PicoMachinery.description>
+
+  <!-- EN: Making picomachinery. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_PicoMachinery.jobString>Fabrique de la picomachinerie.</Make_PicoMachinery.jobString>
+
+  <!-- EN: make attomachinery -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Make_AttoMachinery.label>fabriquer de l'attomachinerie</Make_AttoMachinery.label>
+
+  <!-- EN: Make some attomachinery. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_AttoMachinery.description>Fabriquer de l'attomachinerie.</Make_AttoMachinery.description>
+
+  <!-- EN: Making attomachinery. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_AttoMachinery.jobString>Fabrique de l'attomachinerie.</Make_AttoMachinery.jobString>
+
+  <!-- EN: make bulk nanomachinery -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Make_Bulk_NanoMachinery.label>fabriquer de la nanomachinerie en gros</Make_Bulk_NanoMachinery.label>
+
+  <!-- EN: Make some bulk nanomachinery. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_Bulk_NanoMachinery.description>Fabriquer de la nanomachinerie en grande quantité.</Make_Bulk_NanoMachinery.description>
+
+  <!-- EN: Making bulk nanomachinery. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_Bulk_NanoMachinery.jobString>Fabrique de la nanomachinerie en grande quantité.</Make_Bulk_NanoMachinery.jobString>
+
+  <!-- EN: make bulk picomachinery -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Make_Bulk_PicoMachinery.label>fabriquer de la picomachinerie en gros</Make_Bulk_PicoMachinery.label>
+
+  <!-- EN: Make some bulk picomachinery. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_Bulk_PicoMachinery.description>Fabriquer de la picomachinerie en grande quantité.</Make_Bulk_PicoMachinery.description>
+
+  <!-- EN: Making bulk picomachinery. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_Bulk_PicoMachinery.jobString>Fabrique de la picomachinerie en grande quantité.</Make_Bulk_PicoMachinery.jobString>
+
+  <!-- EN: make bulk attomachinery -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Make_Bulk_AttoMachinery.label>fabriquer de l'attomachinerie en gros</Make_Bulk_AttoMachinery.label>
+
+  <!-- EN: Make some bulk attomachinery. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_Bulk_AttoMachinery.description>Fabriquer de l'attomachinerie en grande quantité.</Make_Bulk_AttoMachinery.description>
+
+  <!-- EN: Making bulk attomachinery. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_Bulk_AttoMachinery.jobString>Fabrique de l'attomachinerie en grande quantité.</Make_Bulk_AttoMachinery.jobString>
+
+  <!-- EN: make advanced components -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <Make_Spacer_Components.label>fabriquer des composants avancés</Make_Spacer_Components.label>
+
+  <!-- EN: Make some advanced components. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_Spacer_Components.description>Fabriquer des composants avancés.</Make_Spacer_Components.description>
+
+  <!-- EN: Making advanced components. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_Spacer_Components.jobString>Fabrique des composants avancés.</Make_Spacer_Components.jobString>
+
+  <!-- EN: distill silver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Distill_Silver.label>distiller de l'argent</Distill_Silver.label>
+
+  <!-- EN: Distilling silver from attomachinery. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Distill_Silver.description>Distiller de l'argent à partir d'attomachinerie.</Distill_Silver.description>
+
+  <!-- EN: Distilling silver. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Distill_Silver.jobString>Distille de l'argent.</Distill_Silver.jobString>
+
+</LanguageData>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaslashHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaslashHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaslashHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaslashHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmaslash horn -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaslashHornCombatModule.comps.HediffComp_VerbGiver.tools.plasmaslash_horn.label>corne tranchante plasmique</BM_SpacerPlasmaslashHornCombatModule.comps.HediffComp_VerbGiver.tools.plasmaslash_horn.label>
+
+  <!-- EN: plasmaslash horn module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_SpacerPlasmaslashHornCombatModule.label>module corne tranchante plasmique</BM_SpacerPlasmaslashHornCombatModule.label>
+
+  <!-- EN: An installed plasmaslash horn combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPlasmaslashHornCombatModule.description>Un module de combat corne tranchante plasmique installé.</BM_SpacerPlasmaslashHornCombatModule.description>
+
+  <!-- EN: plasmaslash horn module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_SpacerPlasmaslashHornCombatModule.labelNoun>module corne tranchante plasmique</BM_SpacerPlasmaslashHornCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoslashHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoslashHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoslashHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoslashHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monoslash horn -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoslashHornCombatModule.comps.HediffComp_VerbGiver.tools.monoslash_horn.label>corne tranchante monomoléculaire</BM_SpacerMonoslashHornCombatModule.comps.HediffComp_VerbGiver.tools.monoslash_horn.label>
+
+  <!-- EN: monoslash horn module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BM_SpacerMonoslashHornCombatModule.label>module corne tranchante monomoléculaire</BM_SpacerMonoslashHornCombatModule.label>
+
+  <!-- EN: An installed monoslash horn combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMonoslashHornCombatModule.description>Un module de combat corne tranchante monomoléculaire installé.</BM_SpacerMonoslashHornCombatModule.description>
+
+  <!-- EN: monoslash horn module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BM_SpacerMonoslashHornCombatModule.labelNoun>module corne tranchante monomoléculaire</BM_SpacerMonoslashHornCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeustrikeHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerZeustrikeHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeustrikeHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerZeustrikeHornCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: zeustrike horn -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeustrikeHornCombatModule.comps.HediffComp_VerbGiver.tools.zeustrike_horn.label>corne percutante de Zeus</BM_SpacerZeustrikeHornCombatModule.comps.HediffComp_VerbGiver.tools.zeustrike_horn.label>
+
+  <!-- EN: zeustrike horn module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BM_SpacerZeustrikeHornCombatModule.label>module corne percutante de Zeus</BM_SpacerZeustrikeHornCombatModule.label>
+
+  <!-- EN: An installed zeustrike horn combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerZeustrikeHornCombatModule.description>Un module de combat corne percutante de Zeus installé.</BM_SpacerZeustrikeHornCombatModule.description>
+
+  <!-- EN: zeustrike horn module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BM_SpacerZeustrikeHornCombatModule.labelNoun>module corne percutante de Zeus</BM_SpacerZeustrikeHornCombatModule.labelNoun>
+
+</LanguageData>

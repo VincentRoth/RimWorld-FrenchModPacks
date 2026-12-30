@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make 5x62mm Caseless (Sabot) cartridge x500 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~58 car. (EN: 43) max=58 soft -->
+  <MakeLFM_Ammo_5x62mmCaseless_Sabot.label>fabriquer des cartouches 5x62mm sans douille (Sabot) x500</MakeLFM_Ammo_5x62mmCaseless_Sabot.label>
+
+  <!-- EN: Craft 500 5x62mm Caseless (Sabot) cartridges. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MakeLFM_Ammo_5x62mmCaseless_Sabot.description>Fabriquer 500 cartouches 5x62mm sans douille (Sabot).</MakeLFM_Ammo_5x62mmCaseless_Sabot.description>
+
+  <!-- EN: Making 5x62mm Caseless (Sabot) cartridges. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MakeLFM_Ammo_5x62mmCaseless_Sabot.jobString>Fabrique des cartouches 5x62mm sans douille (Sabot).</MakeLFM_Ammo_5x62mmCaseless_Sabot.jobString>
+
+  <!-- EN: make 5x62mm Caseless (Toxic) cartridge x500 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~58 car. (EN: 43) max=58 soft -->
+  <MakeLFM_Ammo_5x62mmCaseless_Toxic.label>fabriquer des cartouches 5x62mm sans douille (Toxique) x500</MakeLFM_Ammo_5x62mmCaseless_Toxic.label>
+
+  <!-- EN: Craft 500 5x62mm Caseless (Toxic) cartridges. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MakeLFM_Ammo_5x62mmCaseless_Toxic.description>Fabriquer 500 cartouches 5x62mm sans douille (Toxique).</MakeLFM_Ammo_5x62mmCaseless_Toxic.description>
+
+  <!-- EN: Making 5x62mm Caseless (Toxic) cartridges. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MakeLFM_Ammo_5x62mmCaseless_Toxic.jobString>Fabrique des cartouches 5x62mm sans douille (Toxique).</MakeLFM_Ammo_5x62mmCaseless_Toxic.jobString>
+
+</LanguageData>

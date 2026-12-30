@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Meat yield required -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <AnAl_StatsReport_MeatRequired>Rendement en viande requis</AnAl_StatsReport_MeatRequired>
+
+  <!-- EN: The total meat yield required from the target animal(s) for the ritual to be able to create a chimera. -->
+  <!-- Contexte: Description / infobulle -->
+  <AnAl_StatsReport_MeatRequired_Desc>Le rendement en viande total que doivent fournir le ou les animaux cibles pour que le rituel puisse créer une chimère.</AnAl_StatsReport_MeatRequired_Desc>
+
+  <!-- EN: The target selected doesn't have enough meat to create a chimera. You need {MEATSTILLREQUIRED} more meat. If you perform the ritual anyways, the target will only become twisted meat on a success. A failure can still create a fleshbeast. -->
+  <!-- Conserver tels quels : {MEATSTILLREQUIRED} -->
+  <AnAl_PsychicRitualCreateChimera_NotEnoughMeatWarning_Single>La cible choisie n'a pas assez de viande pour créer une chimère. Viande manquante : {MEATSTILLREQUIRED}. Si vous accomplissez tout de même le rituel, une réussite ne fera que transformer la cible en viande difforme. Un échec peut toujours créer une abomination de chair.</AnAl_PsychicRitualCreateChimera_NotEnoughMeatWarning_Single>
+
+  <!-- EN: The targets selected don't have enough meat to create a chimera. You need {MEATSTILLREQUIRED} more meat. If you perform the ritual anyways, the targets will only become twisted meat on a success. A failure can still create a fleshbeast. -->
+  <!-- Conserver tels quels : {MEATSTILLREQUIRED} -->
+  <AnAl_PsychicRitualCreateChimera_NotEnoughMeatWarning_Multiple>Les cibles choisies n'ont pas assez de viande pour créer une chimère. Viande manquante : {MEATSTILLREQUIRED}. Si vous accomplissez tout de même le rituel, une réussite ne fera que transformer les cibles en viande difforme. Un échec peut toujours créer une abomination de chair.</AnAl_PsychicRitualCreateChimera_NotEnoughMeatWarning_Multiple>
+
+  <!-- EN: The target {TARGET_nameDef} is bonded to {BONDEDPAWN_definite}. {BONDEDPAWN_pronoun} will be unhappy if {TARGET_nameDef} is used in the ritual. -->
+  <!-- Conserver tels quels : {TARGET_nameDef} {BONDEDPAWN_definite} {BONDEDPAWN_pronoun} -->
+  <AnAl_PsychicRitualCreateChimera_BondedTargetWarning_Single>La cible {TARGET_nameDef} est liée à {BONDEDPAWN_definite}. {BONDEDPAWN_gender ? Il : Elle} sera malheureu{BONDEDPAWN_gender ? x : se} si {TARGET_nameDef} est utilisé{TARGET_gender ? : e} dans le rituel.</AnAl_PsychicRitualCreateChimera_BondedTargetWarning_Single>
+
+  <!-- EN: The target {TARGET_nameDef} is bonded to colonists {BONDEDPAWNS}. They will be unhappy if {TARGET_nameDef} is used in the ritual. -->
+  <!-- Conserver tels quels : {TARGET_nameDef} {BONDEDPAWNS} -->
+  <AnAl_PsychicRitualCreateChimera_BondedTargetWarning_Multiple>La cible {TARGET_nameDef} est liée à plusieurs colons : {BONDEDPAWNS}. Ils seront malheureux si {TARGET_nameDef} est utilisé{TARGET_gender ? : e} dans le rituel.</AnAl_PsychicRitualCreateChimera_BondedTargetWarning_Multiple>
+
+</LanguageData>

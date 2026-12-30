@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeSpewerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeSpewerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeSpewerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerSmokeSpewerAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: smoke spewer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerSmokeSpewerAbilityModule.label>module cracheur de fumée</BM_SpacerSmokeSpewerAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial lung replacement. This particular module produces and mixes specialized chemicals that can be sent through the airways and launched out of the mouth or nose. The resulting chemical reaction creates a wave of smoke. While the substances by themselves pose no risk for the host, the module provides no protection against the gas produced by combining them. Syncing with other modules of the same kind allows it to work with greater efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerSmokeSpewerAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans tout poumon artificiel compatible. Ce module produit et mélange des substances chimiques spécialisées qui passent par les voies respiratoires et sont projetées par la bouche ou le nez. La réaction chimique qui en résulte crée une vague de fumée. Ces substances sont en elles-mêmes sans danger pour le porteur, mais le module n'offre aucune protection contre le gaz issu de leur mélange. La synchronisation avec d'autres modules du même type accroît son efficacité.</BM_SpacerSmokeSpewerAbilityModule.description>
+
+</LanguageData>

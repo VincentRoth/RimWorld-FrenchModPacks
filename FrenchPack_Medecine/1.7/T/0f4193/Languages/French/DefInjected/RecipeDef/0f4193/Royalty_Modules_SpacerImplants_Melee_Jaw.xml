@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install venom fangs module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerVenomFangsCombatModule_InstallHuman.label>installer un module crocs à venin</BM_SpacerVenomFangsCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a venom fangs module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomFangsCombatModule_InstallHuman.description>Installer un module crocs à venin dans l'emplacement de combat de la partie du corps.</BM_SpacerVenomFangsCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing venom fangs module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomFangsCombatModule_InstallHuman.jobString>Installe un module crocs à venin.</BM_SpacerVenomFangsCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install venom fangs module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerVenomFangsCombatModule_InstallHuman_Implant.label>installer un module crocs à venin</BM_SpacerVenomFangsCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a venom fangs module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomFangsCombatModule_InstallHuman_Implant.description>Installer un module crocs à venin dans l'emplacement de combat de la partie du corps.</BM_SpacerVenomFangsCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing venom fangs module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomFangsCombatModule_InstallHuman_Implant.jobString>Installe un module crocs à venin.</BM_SpacerVenomFangsCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove venom fangs module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerVenomFangsCombatModule_RemoveFromReplacement.label>retirer un module crocs à venin</BM_SpacerVenomFangsCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove venom fangs module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomFangsCombatModule_RemoveFromReplacement.description>Retirer un module crocs à venin.</BM_SpacerVenomFangsCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing venom fangs module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomFangsCombatModule_RemoveFromReplacement.jobString>Retire un module crocs à venin.</BM_SpacerVenomFangsCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove venom fangs module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerVenomFangsCombatModule_RemoveFromNatural.label>retirer un module crocs à venin</BM_SpacerVenomFangsCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove venom fangs module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomFangsCombatModule_RemoveFromNatural.description>Retirer un module crocs à venin.</BM_SpacerVenomFangsCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing venom fangs module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomFangsCombatModule_RemoveFromNatural.jobString>Retire un module crocs à venin.</BM_SpacerVenomFangsCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install venom fangs module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerVenomFangsCombatModule_InstallAnimal.label>installer un module crocs à venin</BM_SpacerVenomFangsCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a venom fangs module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomFangsCombatModule_InstallAnimal.description>Installer un module crocs à venin dans l'emplacement de combat de la partie du corps.</BM_SpacerVenomFangsCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing venom fangs module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomFangsCombatModule_InstallAnimal.jobString>Installe un module crocs à venin.</BM_SpacerVenomFangsCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install venom fangs module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerVenomFangsCombatModule_InstallAnimal_Implant.label>installer un module crocs à venin</BM_SpacerVenomFangsCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a venom fangs module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomFangsCombatModule_InstallAnimal_Implant.description>Installer un module crocs à venin dans l'emplacement de combat de la partie du corps.</BM_SpacerVenomFangsCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing venom fangs module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomFangsCombatModule_InstallAnimal_Implant.jobString>Installe un module crocs à venin.</BM_SpacerVenomFangsCombatModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

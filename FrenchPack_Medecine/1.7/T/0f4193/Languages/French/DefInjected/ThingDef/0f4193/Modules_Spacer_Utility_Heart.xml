@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHemofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHemofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHemofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerHemofilterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: hemofilter module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerHemofilterUtilityModule.label>module hémofiltre</BM_SpacerHemofilterUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a heart or any compatible artificial heart replacement. This particular model is equipped with a variety of advanced filters that help break down and eliminate harmful elements from the host’s blood. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerHemofilterUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le cœur ou dans tout cœur artificiel compatible. Ce modèle est équipé de divers filtres avancés qui aident à décomposer et à éliminer les éléments nocifs du sang du porteur.</BM_SpacerHemofilterUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerBiowelderUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerBiowelderUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerBiowelderUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerBiowelderUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: biowelder module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerBiowelderUtilityModule.label>module biosoudeur</BM_SpacerBiowelderUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a heart or any any compatible artificial heart replacement. This particular model frequently releases a small swarm of biowelder mechanites throughout the host's body, greatly increasing the rate at which their wounds heal. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerBiowelderUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le cœur ou dans tout cœur artificiel compatible. Ce modèle libère fréquemment dans le corps du porteur un petit essaim de mécanites biosoudeuses, qui accélère grandement la guérison de ses blessures.</BM_SpacerBiowelderUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCoagulatorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCoagulatorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCoagulatorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerCoagulatorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: coagulator module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerCoagulatorUtilityModule.label>module coagulateur</BM_SpacerCoagulatorUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a heart or any any compatible artificial heart replacement. This particular model releases coagulating factors in response to blood loss, reducing bleeding rate significantly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerCoagulatorUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le cœur ou dans tout cœur artificiel compatible. Ce modèle libère des facteurs de coagulation en réponse à une perte de sang, ce qui réduit nettement les saignements.</BM_SpacerCoagulatorUtilityModule.description>
+
+</LanguageData>

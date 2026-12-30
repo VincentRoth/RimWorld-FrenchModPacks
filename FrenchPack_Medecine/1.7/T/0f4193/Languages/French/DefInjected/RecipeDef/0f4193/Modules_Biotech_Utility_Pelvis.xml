@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Change fertility adjuster's settings (increase fertility) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~77 car. (EN: 57) max=77 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule_IncreaseSeverity.label>régler le régulateur de fertilité (augmenter la fertilité)</BM_SpacerFertilityAdjusterUtilityModule_IncreaseSeverity.label>
+
+  <!-- EN: Adjust the module's settings in order to increase its user's fertility. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFertilityAdjusterUtilityModule_IncreaseSeverity.description>Modifier les réglages du module afin d'augmenter la fertilité de son porteur.</BM_SpacerFertilityAdjusterUtilityModule_IncreaseSeverity.description>
+
+  <!-- EN: Adjusting module settings. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFertilityAdjusterUtilityModule_IncreaseSeverity.jobString>Modifie les réglages d'un module.</BM_SpacerFertilityAdjusterUtilityModule_IncreaseSeverity.jobString>
+
+  <!-- EN: Change fertility adjuster's settings (decrease fertility) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~77 car. (EN: 57) max=77 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule_DecreaseSeverity.label>régler le régulateur de fertilité (réduire la fertilité)</BM_SpacerFertilityAdjusterUtilityModule_DecreaseSeverity.label>
+
+  <!-- EN: Adjust the module's settings in order to decrease its user's fertility. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFertilityAdjusterUtilityModule_DecreaseSeverity.description>Modifier les réglages du module afin de réduire la fertilité de son porteur.</BM_SpacerFertilityAdjusterUtilityModule_DecreaseSeverity.description>
+
+  <!-- EN: Adjusting module settings. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFertilityAdjusterUtilityModule_DecreaseSeverity.jobString>Modifie les réglages d'un module.</BM_SpacerFertilityAdjusterUtilityModule_DecreaseSeverity.jobString>
+
+  <!-- EN: install fertility adjuster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallHuman.label>installer un module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a fertility adjuster module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallHuman.description>Installer un module régulateur de fertilité dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFertilityAdjusterUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallHuman.jobString>Installe un module régulateur de fertilité.</BM_SpacerFertilityAdjusterUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallHuman_Implant.label>installer un module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a fertility adjuster module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallHuman_Implant.description>Installer un module régulateur de fertilité dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFertilityAdjusterUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallHuman_Implant.jobString>Installe un module régulateur de fertilité.</BM_SpacerFertilityAdjusterUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove fertility adjuster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule_RemoveFromReplacement.label>retirer un module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFertilityAdjusterUtilityModule_RemoveFromReplacement.description>Retirer un module régulateur de fertilité.</BM_SpacerFertilityAdjusterUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFertilityAdjusterUtilityModule_RemoveFromReplacement.jobString>Retire un module régulateur de fertilité.</BM_SpacerFertilityAdjusterUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove fertility adjuster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule_RemoveFromNatural.label>retirer un module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFertilityAdjusterUtilityModule_RemoveFromNatural.description>Retirer un module régulateur de fertilité.</BM_SpacerFertilityAdjusterUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFertilityAdjusterUtilityModule_RemoveFromNatural.jobString>Retire un module régulateur de fertilité.</BM_SpacerFertilityAdjusterUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install fertility adjuster module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal.label>installer un module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a fertility adjuster module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal.description>Installer un module régulateur de fertilité dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal.jobString>Installe un module régulateur de fertilité.</BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal_Implant.label>installer un module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a fertility adjuster module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal_Implant.description>Installer un module régulateur de fertilité dans l'emplacement utilitaire de la partie du corps.</BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing fertility adjuster module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal_Implant.jobString>Installe un module régulateur de fertilité.</BM_SpacerFertilityAdjusterUtilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

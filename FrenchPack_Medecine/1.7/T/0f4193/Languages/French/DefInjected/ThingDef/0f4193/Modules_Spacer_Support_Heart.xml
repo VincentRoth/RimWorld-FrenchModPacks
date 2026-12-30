@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerResurrectorSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerResurrectorSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerResurrectorSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerResurrectorSupportModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: resurrector module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerResurrectorSupportModule.label>module ressusciteur</BM_SpacerResurrectorSupportModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a heart or any compatible artificial heart replacement. This particular module is capable of reviving its host. The resurrection process begins shortly after death and might take a few hours or up to a few days depending on the state of the body, damage and decay caused by diseases or toxins slows down the process significantly, but causes no further complications. It needs to be loaded with a resurrector mech serum in order to work, a single serum can supply the implant with enough mechanites to perform two resurrections. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerResurrectorSupportModule.description>Un dispositif de haute technologie qui peut être installé dans le cœur ou dans tout cœur artificiel compatible. Ce module est capable de ramener son porteur à la vie. La résurrection commence peu après la mort et peut prendre de quelques heures à quelques jours selon l'état du corps ; les dégâts et la décomposition causés par les maladies ou les toxines la ralentissent nettement, mais n'entraînent pas d'autres complications. Il doit être chargé d'un mech-sérum de résurrection pour fonctionner ; un seul sérum fournit à l'implant assez de mécanites pour deux résurrections.</BM_SpacerResurrectorSupportModule.description>
+
+</LanguageData>

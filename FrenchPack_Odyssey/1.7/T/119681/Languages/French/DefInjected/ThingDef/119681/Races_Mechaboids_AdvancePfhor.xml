@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Mech_PfhorCompilerMajor.label>compilateur major</Mech_PfhorCompilerMajor.label>
+
+  <!-- EN: A higher-rank lesser cast mechanoid template used by the Tychfor.  Human-sized mechanoids with a thin, flexible plate covering their fragile internals, specialized in hacking, have quasi-human intelligence and are very resistant against EMPs. Equipped with a built-in EMP plasma blaster capable of short-circuiting electronics. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorCompilerMajor.description>Un modèle de mécanoïde de rang supérieur de la caste inférieure, utilisé par les Tychfor. De taille humaine et spécialisés dans le piratage, ces mécanoïdes ont une fine plaque flexible qui couvre leurs fragiles composants internes. Ils ont une intelligence quasi humaine et résistent très bien aux IEM. Équipés d'un blaster à plasma IEM intégré, capable de court-circuiter l'électronique.</Mech_PfhorCompilerMajor.description>
+
+  <!-- EN: left pincer -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <Mech_PfhorCompilerMajor.tools.left_pincer.label>pince gauche</Mech_PfhorCompilerMajor.tools.left_pincer.label>
+
+  <!-- EN: pincer -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_PfhorCompilerMajor.tools.left_pincer.labelNoLocation>pince</Mech_PfhorCompilerMajor.tools.left_pincer.labelNoLocation>
+
+  <!-- EN: right pincer -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <Mech_PfhorCompilerMajor.tools.right_pincer.label>pince droite</Mech_PfhorCompilerMajor.tools.right_pincer.label>
+
+  <!-- EN: pincer -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_PfhorCompilerMajor.tools.right_pincer.labelNoLocation>pince</Mech_PfhorCompilerMajor.tools.right_pincer.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCompilerMajor.tools.head.label>tête</Mech_PfhorCompilerMajor.tools.head.label>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Mech_PfhorCompilerMajorBOSS.label>compilateur major</Mech_PfhorCompilerMajorBOSS.label>
+
+  <!-- EN: A higher-rank lesser cast mechanoid template used by the Tychfor.  Human-sized mechanoids with a thin, flexible plate covering their fragile internals, specialized in hacking, have quasi-human intelligence and are very resistant against EMPs. Equipped with a built-in EMP plasma blaster capable of short-circuiting electronics. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorCompilerMajorBOSS.description>Un modèle de mécanoïde de rang supérieur de la caste inférieure, utilisé par les Tychfor. De taille humaine et spécialisés dans le piratage, ces mécanoïdes ont une fine plaque flexible qui couvre leurs fragiles composants internes. Ils ont une intelligence quasi humaine et résistent très bien aux IEM. Équipés d'un blaster à plasma IEM intégré, capable de court-circuiter l'électronique.</Mech_PfhorCompilerMajorBOSS.description>
+
+  <!-- EN: left pincer -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <Mech_PfhorCompilerMajorBOSS.tools.left_pincer.label>pince gauche</Mech_PfhorCompilerMajorBOSS.tools.left_pincer.label>
+
+  <!-- EN: pincer -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_PfhorCompilerMajorBOSS.tools.left_pincer.labelNoLocation>pince</Mech_PfhorCompilerMajorBOSS.tools.left_pincer.labelNoLocation>
+
+  <!-- EN: right pincer -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <Mech_PfhorCompilerMajorBOSS.tools.right_pincer.label>pince droite</Mech_PfhorCompilerMajorBOSS.tools.right_pincer.label>
+
+  <!-- EN: pincer -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_PfhorCompilerMajorBOSS.tools.right_pincer.labelNoLocation>pince</Mech_PfhorCompilerMajorBOSS.tools.right_pincer.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorCompilerMajorBOSS.tools.head.label>tête</Mech_PfhorCompilerMajorBOSS.tools.head.label>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Mech_PfhorJuggernautMajor.label>juggernaut major</Mech_PfhorJuggernautMajor.label>
+
+  <!-- EN: A higher-rank heavy combat mechanoids that can hover over terrains, designed for combat in a vacuum. Armed with a torpedo launcher and heavy plasma blaster, detonate upon destruction. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorJuggernautMajor.description>Des mécanoïdes de combat lourds de rang supérieur, capables de survoler les terrains et conçus pour le combat dans le vide. Armés d'un lance-torpilles et d'un blaster à plasma lourd, ils explosent quand ils sont détruits.</Mech_PfhorJuggernautMajor.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorJuggernautMajor.tools.head.label>tête</Mech_PfhorJuggernautMajor.tools.head.label>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Mech_PfhorJuggernautMajorBOSS.label>juggernaut major</Mech_PfhorJuggernautMajorBOSS.label>
+
+  <!-- EN: A higher-rank heavy combat mechanoids that can hover over terrains, designed for combat in a vacuum. Armed with a torpedo launcher and heavy plasma blaster, detonate upon destruction. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorJuggernautMajorBOSS.description>Des mécanoïdes de combat lourds de rang supérieur, capables de survoler les terrains et conçus pour le combat dans le vide. Armés d'un lance-torpilles et d'un blaster à plasma lourd, ils explosent quand ils sont détruits.</Mech_PfhorJuggernautMajorBOSS.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorJuggernautMajorBOSS.tools.head.label>tête</Mech_PfhorJuggernautMajorBOSS.tools.head.label>
+
+  <!-- EN: EMP heavy energycaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Gun_EMPPowerCaster.label>lanceur d'énergie lourd IEM</Gun_EMPPowerCaster.label>
+
+  <!-- EN: An EMP energy caster built into the mechanoid body. Capable of electromagnetic energy, stunning mechanical targets (mechanoids, turrets, mortars) and depleting shields in the blast radius. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_EMPPowerCaster.description>Un lanceur d'énergie IEM intégré au corps du mécanoïde. Son énergie électromagnétique étourdit les cibles mécaniques (mécanoïdes, tourelles, mortiers) et épuise les boucliers dans le rayon de l'explosion.</Gun_EMPPowerCaster.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_EMPPowerCaster.tools.barrel.label>canon</Gun_EMPPowerCaster.tools.barrel.label>
+
+  <!-- EN: EMP heavy energycaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <Gun_EMPPowerCaster.verbs.Verb_Shoot.label>lanceur d'énergie lourd IEM</Gun_EMPPowerCaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: EMP plasma bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Bullet_CompilerEMPPowerCaster.label>décharge de plasma IEM</Bullet_CompilerEMPPowerCaster.label>
+
+  <!-- EN: heavy plasma blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Gun_JuggernautBlasterMajor.label>blaster à plasma lourd</Gun_JuggernautBlasterMajor.label>
+
+  <!-- EN: A heavy plasma blaster fires long bursts of plasma projectiles. Have a chance to ignite its target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_JuggernautBlasterMajor.description>Un blaster à plasma lourd qui tire de longues rafales de projectiles à plasma. Il peut enflammer sa cible.</Gun_JuggernautBlasterMajor.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_JuggernautBlasterMajor.tools.barrel.label>canon</Gun_JuggernautBlasterMajor.tools.barrel.label>
+
+  <!-- EN: heavy plasma blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Gun_JuggernautBlasterMajor.verbs.Verb_Shoot.label>blaster à plasma lourd</Gun_JuggernautBlasterMajor.verbs.Verb_Shoot.label>
+
+</LanguageData>

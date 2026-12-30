@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shell section -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientthreat.mo) : à relire -->
+  <MechanicalShellSection.label>section de carapace</MechanicalShellSection.label>
+
+  <!-- EN: antenne -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MechanicalAntenne.label>antenne</MechanicalAntenne.label>
+
+  <!-- EN: tread -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalTreads.label>chenille</MechanicalTreads.label>
+
+  <!-- EN: visual sensor -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <ArmoredSightSensor.label>capteur optique</ArmoredSightSensor.label>
+
+</LanguageData>

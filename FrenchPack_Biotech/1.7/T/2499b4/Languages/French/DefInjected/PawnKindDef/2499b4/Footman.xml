@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <Mech_Footman.label>fantassin</Mech_Footman.label>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <Mech_Footman.labelPlural>fantassins</Mech_Footman.labelPlural>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <Mech_Footman.labelMale>fantassin</Mech_Footman.labelMale>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <Mech_Footman.labelMalePlural>fantassins</Mech_Footman.labelMalePlural>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <Mech_Footman.labelFemale>fantassin</Mech_Footman.labelFemale>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : dankpyon.medieval.overhaul) : à relire -->
+  <Mech_Footman.labelFemalePlural>fantassins</Mech_Footman.labelFemalePlural>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.0.label>fantassin</Mech_Footman.lifeStages.0.label>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.1.label>fantassin</Mech_Footman.lifeStages.1.label>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.0.labelPlural>fantassins</Mech_Footman.lifeStages.0.labelPlural>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.1.labelPlural>fantassins</Mech_Footman.lifeStages.1.labelPlural>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.0.labelMale>fantassin</Mech_Footman.lifeStages.0.labelMale>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.1.labelMale>fantassin</Mech_Footman.lifeStages.1.labelMale>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.0.labelMalePlural>fantassins</Mech_Footman.lifeStages.0.labelMalePlural>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.1.labelMalePlural>fantassins</Mech_Footman.lifeStages.1.labelMalePlural>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.0.labelFemale>fantassin</Mech_Footman.lifeStages.0.labelFemale>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.1.labelFemale>fantassin</Mech_Footman.lifeStages.1.labelFemale>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.0.labelFemalePlural>fantassins</Mech_Footman.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: footman -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Footman.lifeStages.1.labelFemalePlural>fantassins</Mech_Footman.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

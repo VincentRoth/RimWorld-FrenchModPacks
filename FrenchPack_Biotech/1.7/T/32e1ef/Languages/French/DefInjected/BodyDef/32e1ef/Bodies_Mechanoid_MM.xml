@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanical crawler -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MechanicalCrawler.label>rampant mécanique</MechanicalCrawler.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalCrawler.corePart.parts.MechanicalCore.parts.left_sight_sensor.customLabel>capteur optique gauche</MechanicalCrawler.corePart.parts.MechanicalCore.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalCrawler.corePart.parts.MechanicalCore.parts.right_sight_sensor.customLabel>capteur optique droit</MechanicalCrawler.corePart.parts.MechanicalCore.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalCrawler.corePart.parts.MechanicalCore.parts.left_hearing_sensor-0.customLabel>capteur sonore gauche</MechanicalCrawler.corePart.parts.MechanicalCore.parts.left_hearing_sensor-0.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalCrawler.corePart.parts.MechanicalCore.parts.left_hearing_sensor-1.customLabel>capteur sonore gauche</MechanicalCrawler.corePart.parts.MechanicalCore.parts.left_hearing_sensor-1.customLabel>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <MechanicalCrawler.corePart.parts.front_left_leg.customLabel>patte avant gauche</MechanicalCrawler.corePart.parts.front_left_leg.customLabel>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <MechanicalCrawler.corePart.parts.front_right_leg.customLabel>patte avant droite</MechanicalCrawler.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: middle left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <MechanicalCrawler.corePart.parts.middle_left_leg.customLabel>patte médiane gauche</MechanicalCrawler.corePart.parts.middle_left_leg.customLabel>
+
+  <!-- EN: middle right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <MechanicalCrawler.corePart.parts.middle_right_leg.customLabel>patte médiane droite</MechanicalCrawler.corePart.parts.middle_right_leg.customLabel>
+
+  <!-- EN: rear left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <MechanicalCrawler.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</MechanicalCrawler.corePart.parts.rear_left_leg.customLabel>
+
+  <!-- EN: rear right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <MechanicalCrawler.corePart.parts.rear_right_leg.customLabel>patte arrière droite</MechanicalCrawler.corePart.parts.rear_right_leg.customLabel>
+
+  <!-- EN: mechanical skullywag -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MechanicalSkullywag.label>crânaille mécanique</MechanicalSkullywag.label>
+
+  <!-- EN: left wheel -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <MechanicalSkullywag.corePart.parts.WheelsEnclosure.parts.left_wheel.customLabel>roue gauche</MechanicalSkullywag.corePart.parts.WheelsEnclosure.parts.left_wheel.customLabel>
+
+  <!-- EN: right wheel -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <MechanicalSkullywag.corePart.parts.WheelsEnclosure.parts.right_wheel.customLabel>roue droite</MechanicalSkullywag.corePart.parts.WheelsEnclosure.parts.right_wheel.customLabel>
+
+  <!-- EN: back wheel -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MechanicalSkullywag.corePart.parts.WheelsEnclosure.parts.back_wheel.customLabel>roue arrière</MechanicalSkullywag.corePart.parts.WheelsEnclosure.parts.back_wheel.customLabel>
+
+  <!-- EN: human -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.label>humain</AssimilatedHuman.label>
+
+  <!-- EN: left clavicle -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_clavicle.customLabel>clavicule gauche</AssimilatedHuman.corePart.parts.left_clavicle.customLabel>
+
+  <!-- EN: right clavicle -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_clavicle.customLabel>clavicule droite</AssimilatedHuman.corePart.parts.right_clavicle.customLabel>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <AssimilatedHuman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</AssimilatedHuman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <AssimilatedHuman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</AssimilatedHuman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <AssimilatedHuman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</AssimilatedHuman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <AssimilatedHuman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</AssimilatedHuman.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: left should -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AssimilatedHuman.corePart.parts.left_should.customLabel>épaule gauche</AssimilatedHuman.corePart.parts.left_should.customLabel>
+
+  <!-- EN: left arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_should.parts.left_arm.customLabel>bras gauche</AssimilatedHuman.corePart.parts.left_should.parts.left_arm.customLabel>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.customLabel>main gauche</AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.customLabel>
+
+  <!-- EN: left pinky -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>auriculaire gauche</AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+
+  <!-- EN: left middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>majeur gauche</AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+
+  <!-- EN: left index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>index gauche</AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+
+  <!-- EN: left thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>pouce gauche</AssimilatedHuman.corePart.parts.left_should.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+
+  <!-- EN: right shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_shoulder.customLabel>épaule droite</AssimilatedHuman.corePart.parts.right_shoulder.customLabel>
+
+  <!-- EN: right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.customLabel>bras droit</AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>main droite</AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>
+
+  <!-- EN: right pinky -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>auriculaire droit</AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+
+  <!-- EN: right middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>majeur droit</AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+
+  <!-- EN: right index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>index droit</AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+
+  <!-- EN: right thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>pouce droit</AssimilatedHuman.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+
+  <!-- EN: left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_leg.customLabel>jambe gauche</AssimilatedHuman.corePart.parts.left_leg.customLabel>
+
+  <!-- EN: left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</AssimilatedHuman.corePart.parts.left_leg.parts.left_foot.customLabel>
+
+  <!-- EN: right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_leg.customLabel>jambe droite</AssimilatedHuman.corePart.parts.right_leg.customLabel>
+
+  <!-- EN: right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <AssimilatedHuman.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</AssimilatedHuman.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: mechanical scoutbot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MechanicalScoutbot.label>robot éclaireur mécanique</MechanicalScoutbot.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalScoutbot.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</MechanicalScoutbot.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: assaulter -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MechanicalAssaulter.label>assaillant</MechanicalAssaulter.label>
+
+  <!-- EN: bottom left gun protrusion -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MechanicalAssaulter.corePart.parts.FrontShield.parts.bottom_left_gun_protrusion.customLabel>saillie de canon inférieure gauche</MechanicalAssaulter.corePart.parts.FrontShield.parts.bottom_left_gun_protrusion.customLabel>
+
+  <!-- EN: top left gun protrusion -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MechanicalAssaulter.corePart.parts.FrontShield.parts.top_left_gun_protrusion.customLabel>saillie de canon supérieure gauche</MechanicalAssaulter.corePart.parts.FrontShield.parts.top_left_gun_protrusion.customLabel>
+
+  <!-- EN: bottom right gun protrusion -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MechanicalAssaulter.corePart.parts.FrontShield.parts.bottom_right_gun_protrusion.customLabel>saillie de canon inférieure droite</MechanicalAssaulter.corePart.parts.FrontShield.parts.bottom_right_gun_protrusion.customLabel>
+
+  <!-- EN: top right gun protrusion -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MechanicalAssaulter.corePart.parts.FrontShield.parts.top_right_gun_protrusion.customLabel>saillie de canon supérieure droite</MechanicalAssaulter.corePart.parts.FrontShield.parts.top_right_gun_protrusion.customLabel>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalAssaulter.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</MechanicalAssaulter.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalAssaulter.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</MechanicalAssaulter.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalAssaulter.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</MechanicalAssaulter.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalAssaulter.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</MechanicalAssaulter.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: left shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_shoulder.customLabel>épaule gauche</MechanicalAssaulter.corePart.parts.left_shoulder.customLabel>
+
+  <!-- EN: left arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.customLabel>bras gauche</MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.customLabel>
+
+  <!-- EN: left hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>main gauche</MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>
+
+  <!-- EN: left pinky -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>auriculaire gauche</MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+
+  <!-- EN: left middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>majeur gauche</MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+
+  <!-- EN: left index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>index gauche</MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+
+  <!-- EN: left thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>pouce gauche</MechanicalAssaulter.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+
+  <!-- EN: right shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_shoulder.customLabel>épaule droite</MechanicalAssaulter.corePart.parts.right_shoulder.customLabel>
+
+  <!-- EN: right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.customLabel>bras droit</MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: right hand -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>main droite</MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>
+
+  <!-- EN: right pinky -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>auriculaire droit</MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+
+  <!-- EN: right middle finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>majeur droit</MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+
+  <!-- EN: right index finger -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>index droit</MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+
+  <!-- EN: right thumb -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>pouce droit</MechanicalAssaulter.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+
+  <!-- EN: left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_leg.customLabel>jambe gauche</MechanicalAssaulter.corePart.parts.left_leg.customLabel>
+
+  <!-- EN: left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</MechanicalAssaulter.corePart.parts.left_leg.parts.left_foot.customLabel>
+
+  <!-- EN: right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_leg.customLabel>jambe droite</MechanicalAssaulter.corePart.parts.right_leg.customLabel>
+
+  <!-- EN: right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAssaulter.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</MechanicalAssaulter.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: carrier -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MechanicalCarrier.label>porteur</MechanicalCarrier.label>
+
+  <!-- EN: front left mechanical palp -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MechanicalCarrier.corePart.parts.LargeMechanicalAbdomen.parts.front_left_mechanical_palp.customLabel>palpe mécanique avant gauche</MechanicalCarrier.corePart.parts.LargeMechanicalAbdomen.parts.front_left_mechanical_palp.customLabel>
+
+  <!-- EN: front right mechanical palp -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MechanicalCarrier.corePart.parts.LargeMechanicalAbdomen.parts.front_right_mechanical_palp.customLabel>palpe mécanique avant droit</MechanicalCarrier.corePart.parts.LargeMechanicalAbdomen.parts.front_right_mechanical_palp.customLabel>
+
+  <!-- EN: mammoth -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MechanicalMammoth.label>mammouth</MechanicalMammoth.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalMammoth.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</MechanicalMammoth.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalMammoth.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</MechanicalMammoth.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalMammoth.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</MechanicalMammoth.corePart.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalMammoth.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</MechanicalMammoth.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <MechanicalMammoth.corePart.parts.front_left_leg.customLabel>patte avant gauche</MechanicalMammoth.corePart.parts.front_left_leg.customLabel>
+
+  <!-- EN: front left hoof -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalMammoth.corePart.parts.front_left_leg.parts.front_left_hoof.customLabel>sabot avant gauche</MechanicalMammoth.corePart.parts.front_left_leg.parts.front_left_hoof.customLabel>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <MechanicalMammoth.corePart.parts.front_right_leg.customLabel>patte avant droite</MechanicalMammoth.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: front right hoof -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalMammoth.corePart.parts.front_right_leg.parts.front_right_hoof.customLabel>sabot avant droit</MechanicalMammoth.corePart.parts.front_right_leg.parts.front_right_hoof.customLabel>
+
+  <!-- EN: rear left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <MechanicalMammoth.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</MechanicalMammoth.corePart.parts.rear_left_leg.customLabel>
+
+  <!-- EN: rear left hoof -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalMammoth.corePart.parts.rear_left_leg.parts.rear_left_hoof.customLabel>sabot arrière gauche</MechanicalMammoth.corePart.parts.rear_left_leg.parts.rear_left_hoof.customLabel>
+
+  <!-- EN: rear right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <MechanicalMammoth.corePart.parts.rear_right_leg.customLabel>patte arrière droite</MechanicalMammoth.corePart.parts.rear_right_leg.customLabel>
+
+  <!-- EN: rear right hoof -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalMammoth.corePart.parts.rear_right_leg.parts.rear_right_hoof.customLabel>sabot arrière droit</MechanicalMammoth.corePart.parts.rear_right_leg.parts.rear_right_hoof.customLabel>
+
+  <!-- EN: flamebot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MechanicalFlamebot.label>robot incendiaire</MechanicalFlamebot.label>
+
+  <!-- EN: left tubing -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MechanicalFlamebot.corePart.parts.left_tubing.customLabel>tuyauterie gauche</MechanicalFlamebot.corePart.parts.left_tubing.customLabel>
+
+  <!-- EN: right tubing -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MechanicalFlamebot.corePart.parts.right_tubing.customLabel>tuyauterie droite</MechanicalFlamebot.corePart.parts.right_tubing.customLabel>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalFlamebot.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</MechanicalFlamebot.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalFlamebot.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</MechanicalFlamebot.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: boombot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MechanicalBoombot.label>robot explosif</MechanicalBoombot.label>
+
+  <!-- EN: left sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalBoombot.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>capteur optique gauche</MechanicalBoombot.corePart.parts.MechanicalHead.parts.left_sight_sensor.customLabel>
+
+  <!-- EN: right sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <MechanicalBoombot.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>capteur optique droit</MechanicalBoombot.corePart.parts.MechanicalHead.parts.right_sight_sensor.customLabel>
+
+  <!-- EN: left explosive tank -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MechanicalBoombot.corePart.parts.left_explosive_tank.customLabel>réservoir explosif gauche</MechanicalBoombot.corePart.parts.left_explosive_tank.customLabel>
+
+  <!-- EN: right explosive tank -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MechanicalBoombot.corePart.parts.right_explosive_tank.customLabel>réservoir explosif droit</MechanicalBoombot.corePart.parts.right_explosive_tank.customLabel>
+
+</LanguageData>

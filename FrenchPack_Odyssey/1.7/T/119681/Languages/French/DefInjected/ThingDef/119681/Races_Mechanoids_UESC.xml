@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shell spike -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Drone_DefenseDrone.tools.shell_spike.label>pointe de coque</Drone_DefenseDrone.tools.shell_spike.label>
+
+  <!-- EN: automated defense drone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Drone_DefenseDrone.label>drone de défense automatisé</Drone_DefenseDrone.label>
+
+  <!-- EN: A heavy automated security drone. It continuously patrols an area, looking for intruders. Once an intruder is found, it will relentlessly attack with a heavy machine gun. Its long-lasting battery can keep it going for centuries. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Drone_DefenseDrone.description>Un drone de sécurité lourd automatisé. Il patrouille continuellement dans une zone à la recherche d'intrus. Lorsqu'un intrus est détecté, il attaque sans relâche avec une mitrailleuse lourde. Sa batterie de longue durée peut le maintenir opérationnel pendant des siècles.</Drone_DefenseDrone.description>
+
+  <!-- EN: Battery power -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <Drone_TurretDrone.comps.CompMechPowerCell.labelOverride>Énergie de la batterie</Drone_TurretDrone.comps.CompMechPowerCell.labelOverride>
+
+  <!-- EN: Drones have limited battery life. When the battery runs dry, the drone dies. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <Drone_TurretDrone.comps.CompMechPowerCell.tooltipOverride>Les drones ont une autonomie limitée. Quand la batterie est à plat, le drone cesse de fonctionner.</Drone_TurretDrone.comps.CompMechPowerCell.tooltipOverride>
+
+  <!-- EN: shell spike -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Drone_TurretDrone.tools.shell_spike.label>pointe de coque</Drone_TurretDrone.tools.shell_spike.label>
+
+  <!-- EN: automated combat drone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Drone_TurretDrone.label>drone de combat automatisé</Drone_TurretDrone.label>
+
+  <!-- EN: An automated security drone. It continuously patrols an area after being deployed, looking for intruders. Once an intruder is found, it will relentlessly attack with a light machine gun. It has an extended battery. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Drone_TurretDrone.description>Un drone de sécurité automatisé. Une fois déployé, il patrouille continuellement dans une zone à la recherche d'intrus. Lorsqu'un intrus est détecté, il attaque sans relâche avec une mitrailleuse légère. Il possède une batterie longue durée.</Drone_TurretDrone.description>
+
+</LanguageData>

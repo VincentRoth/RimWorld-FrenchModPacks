@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deploy deadlife trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.label>piège de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.label>
+
+  <!-- EN: Launch and deploy a deadlife IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.description>Lance et déploie un piège de résurrection improvisé.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy deadlife trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.label>piège de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.label>
+
+  <!-- EN: Launch and deploy a deadlife IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.description>Lance et déploie un piège de résurrection improvisé.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy deadlife trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.label>piège de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.label>
+
+  <!-- EN: Launch and deploy a deadlife IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.description>Lance et déploie un piège de résurrection improvisé.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy deadlife trap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.label>piège de résurrection</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.label>
+
+  <!-- EN: Launch and deploy a deadlife IED trap. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.description>Lance et déploie un piège de résurrection improvisé.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDeadlifeTrapDeployerAbilityModule_Throw_Four.comps.CompRequiresHediffFuel.noFuel>
+
+</LanguageData>

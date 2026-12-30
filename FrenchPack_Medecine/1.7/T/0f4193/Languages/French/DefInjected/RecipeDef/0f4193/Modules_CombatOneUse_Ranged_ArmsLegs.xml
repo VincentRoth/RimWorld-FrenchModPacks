@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install orbital bombardment module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_InstallHuman.label>installer un module de barrage orbital</BM_SpacerOrbitalBombardmentAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an orbital bombardment module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_InstallHuman.description>Installer un module de barrage orbital dans l'emplacement de capacité de la partie du corps.</BM_SpacerOrbitalBombardmentAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing orbital bombardment module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_InstallHuman.jobString>Installe un module de barrage orbital.</BM_SpacerOrbitalBombardmentAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove orbital bombardment module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_RemoveFromReplacement.label>retirer un module de barrage orbital</BM_SpacerOrbitalBombardmentAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove orbital bombardment module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_RemoveFromReplacement.description>Retirer un module de barrage orbital.</BM_SpacerOrbitalBombardmentAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing orbital bombardment module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_RemoveFromReplacement.jobString>Retire un module de barrage orbital.</BM_SpacerOrbitalBombardmentAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install orbital power beam module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_InstallHuman.label>installer un module de focalisateur d'énergie orbital</BM_SpacerOrbitalPowerBeamAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install an orbital power beam module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_InstallHuman.description>Installer un module de focalisateur d'énergie orbital dans l'emplacement de capacité de la partie du corps.</BM_SpacerOrbitalPowerBeamAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing orbital power beam module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_InstallHuman.jobString>Installe un module de focalisateur d'énergie orbital.</BM_SpacerOrbitalPowerBeamAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove orbital power beam module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_RemoveFromReplacement.label>retirer un module de focalisateur d'énergie orbital</BM_SpacerOrbitalPowerBeamAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove orbital power beam module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_RemoveFromReplacement.description>Retirer un module de focalisateur d'énergie orbital.</BM_SpacerOrbitalPowerBeamAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing orbital power beam module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_RemoveFromReplacement.jobString>Retire un module de focalisateur d'énergie orbital.</BM_SpacerOrbitalPowerBeamAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install tornado generator module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerTornadoGeneratorAbilityModule_InstallHuman.label>installer un module générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a tornado generator module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTornadoGeneratorAbilityModule_InstallHuman.description>Installer un module générateur de tornade dans l'emplacement de capacité de la partie du corps.</BM_SpacerTornadoGeneratorAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing tornado generator module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTornadoGeneratorAbilityModule_InstallHuman.jobString>Installe un module générateur de tornade.</BM_SpacerTornadoGeneratorAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove tornado generator module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerTornadoGeneratorAbilityModule_RemoveFromReplacement.label>retirer un module générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove tornado generator module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTornadoGeneratorAbilityModule_RemoveFromReplacement.description>Retirer un module générateur de tornade.</BM_SpacerTornadoGeneratorAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing tornado generator module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTornadoGeneratorAbilityModule_RemoveFromReplacement.jobString>Retire un module générateur de tornade.</BM_SpacerTornadoGeneratorAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install orbital bombardment module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_InstallAnimal.label>installer un module de barrage orbital</BM_SpacerOrbitalBombardmentAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an orbital bombardment module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_InstallAnimal.description>Installer un module de barrage orbital dans l'emplacement de capacité de la partie du corps.</BM_SpacerOrbitalBombardmentAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing orbital bombardment module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalBombardmentAbilityModule_InstallAnimal.jobString>Installe un module de barrage orbital.</BM_SpacerOrbitalBombardmentAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install orbital power beam module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_InstallAnimal.label>installer un module de focalisateur d'énergie orbital</BM_SpacerOrbitalPowerBeamAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an orbital power beam module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_InstallAnimal.description>Installer un module de focalisateur d'énergie orbital dans l'emplacement de capacité de la partie du corps.</BM_SpacerOrbitalPowerBeamAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing orbital power beam module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule_InstallAnimal.jobString>Installe un module de focalisateur d'énergie orbital.</BM_SpacerOrbitalPowerBeamAbilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install tornado generator module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerTornadoGeneratorAbilityModule_InstallAnimal.label>installer un module générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a tornado generator module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerTornadoGeneratorAbilityModule_InstallAnimal.description>Installer un module générateur de tornade dans l'emplacement de capacité de la partie du corps.</BM_SpacerTornadoGeneratorAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing tornado generator module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerTornadoGeneratorAbilityModule_InstallAnimal.jobString>Installe un module générateur de tornade.</BM_SpacerTornadoGeneratorAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

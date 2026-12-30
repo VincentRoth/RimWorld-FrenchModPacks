@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge rifle -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChargeRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.charge_rifle.label>fusil à impulsion</BM_SpacerChargeRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.charge_rifle.label>
+
+  <!-- EN: charge rifle -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChargeRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>fusil à impulsion</BM_SpacerChargeRifleCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChargeRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChargeRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChargeRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerChargeRifleCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: charge rifle module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerChargeRifleCombatModule.label>module fusil à impulsion</BM_SpacerChargeRifleCombatModule.label>
+
+  <!-- EN: An installed charge rifle combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerChargeRifleCombatModule.description>Un module de combat fusil à impulsion installé.</BM_SpacerChargeRifleCombatModule.description>
+
+  <!-- EN: charge rifle module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerChargeRifleCombatModule.labelNoun>module fusil à impulsion</BM_SpacerChargeRifleCombatModule.labelNoun>
+
+  <!-- EN: charge lance -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChargeLanceCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.charge_lance.label>lance-charges</BM_SpacerChargeLanceCombatModule.comps.HediffComp_ExtendedVerbGiver.verbs.charge_lance.label>
+
+  <!-- EN: charge lance -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChargeLanceCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>lance-charges</BM_SpacerChargeLanceCombatModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChargeLanceCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChargeLanceCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChargeLanceCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerChargeLanceCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: charge lance module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerChargeLanceCombatModule.label>module lance-charges</BM_SpacerChargeLanceCombatModule.label>
+
+  <!-- EN: An installed charge lance combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerChargeLanceCombatModule.description>Un module de combat lance-charges installé.</BM_SpacerChargeLanceCombatModule.description>
+
+  <!-- EN: charge lance module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_SpacerChargeLanceCombatModule.labelNoun>module lance-charges</BM_SpacerChargeLanceCombatModule.labelNoun>
+
+</LanguageData>

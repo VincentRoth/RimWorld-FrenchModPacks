@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <Mechanoid_Kraken.jobString>Produit un mécanoïde.</Mechanoid_Kraken.jobString>
+
+  <!-- EN: gestate Kraken -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Mechanoid_Kraken.label>produire un kraken</Mechanoid_Kraken.label>
+
+  <!-- EN: Gestate a Kraken mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Mechanoid_Kraken.description>Produire un mécanoïde kraken.</Mechanoid_Kraken.description>
+
+</LanguageData>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install animal light receptor -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <InstallLightReceptorAnimal.label>installer un récepteur de lumière animal</InstallLightReceptorAnimal.label>
+
+  <!-- EN: Install an animal light receptor. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallLightReceptorAnimal.description>Installe un récepteur de lumière animal.</InstallLightReceptorAnimal.description>
+
+  <!-- EN: Installing animal light receptor. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallLightReceptorAnimal.jobString>Installe un récepteur de lumière animal.</InstallLightReceptorAnimal.jobString>
+
+  <!-- EN: install replacement animal spine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <InstallSimpleSpineAnimal.label>installer une colonne de remplacement animale</InstallSimpleSpineAnimal.label>
+
+  <!-- EN: Install a replacement animal spine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSimpleSpineAnimal.description>Installe une colonne de remplacement animale.</InstallSimpleSpineAnimal.description>
+
+  <!-- EN: Installing replacement animal spine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleSpineAnimal.jobString>Installe une colonne de remplacement animale.</InstallSimpleSpineAnimal.jobString>
+
+  <!-- EN: install hydraulic animal jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <InstallHydraulicJawAnimal.label>installer une mâchoire hydraulique animale</InstallHydraulicJawAnimal.label>
+
+  <!-- EN: Installs a hydraulic animal jaw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallHydraulicJawAnimal.description>Installe une mâchoire hydraulique animale.</InstallHydraulicJawAnimal.description>
+
+  <!-- EN: Installing hydraulic animal jaw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallHydraulicJawAnimal.jobString>Installe une mâchoire hydraulique animale.</InstallHydraulicJawAnimal.jobString>
+
+  <!-- EN: install artificial animal nose -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <InstallArtificialNoseAnimal.label>installer un nez artificiel animal</InstallArtificialNoseAnimal.label>
+
+  <!-- EN: Install a artificial animal nose. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallArtificialNoseAnimal.description>Installe un nez artificiel animal.</InstallArtificialNoseAnimal.description>
+
+  <!-- EN: Installing artificial animal nose. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallArtificialNoseAnimal.jobString>Installe un nez artificiel animal.</InstallArtificialNoseAnimal.jobString>
+
+  <!-- EN: install surrogate animal lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <InstallSurrogateLungAnimal.label>installer un poumon de substitution animal</InstallSurrogateLungAnimal.label>
+
+  <!-- EN: Install a surrogate animal lung. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSurrogateLungAnimal.description>Installe un poumon de substitution animal.</InstallSurrogateLungAnimal.description>
+
+  <!-- EN: Installing surrogate animal lung. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSurrogateLungAnimal.jobString>Installe un poumon de substitution animal.</InstallSurrogateLungAnimal.jobString>
+
+  <!-- EN: install surrogate animal stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <InstallSurrogateStomachAnimal.label>installer un estomac de substitution animal</InstallSurrogateStomachAnimal.label>
+
+  <!-- EN: Install a surrogate animal stomach. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSurrogateStomachAnimal.description>Installe un estomac de substitution animal.</InstallSurrogateStomachAnimal.description>
+
+  <!-- EN: Installing surrogate animal stomach. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSurrogateStomachAnimal.jobString>Installe un estomac de substitution animal.</InstallSurrogateStomachAnimal.jobString>
+
+  <!-- EN: install surrogate animal liver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <InstallSurrogateLiverAnimal.label>installer un foie de substitution animal</InstallSurrogateLiverAnimal.label>
+
+  <!-- EN: Install a surrogate animal liver. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSurrogateLiverAnimal.description>Installe un foie de substitution animal.</InstallSurrogateLiverAnimal.description>
+
+  <!-- EN: Installing surrogate animal liver. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSurrogateLiverAnimal.jobString>Installe un foie de substitution animal.</InstallSurrogateLiverAnimal.jobString>
+
+  <!-- EN: install surrogate animal kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <InstallSurrogateKidneyAnimal.label>installer un rein de substitution animal</InstallSurrogateKidneyAnimal.label>
+
+  <!-- EN: Install a surrogate animal kidney. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSurrogateKidneyAnimal.description>Installe un rein de substitution animal.</InstallSurrogateKidneyAnimal.description>
+
+  <!-- EN: Installing surrogate animal kidney. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSurrogateKidneyAnimal.jobString>Installe un rein de substitution animal.</InstallSurrogateKidneyAnimal.jobString>
+
+  <!-- EN: install animal brain stimulator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <InstallBrainStimulatorAnimal.label>installer un stimulateur cérébral animal</InstallBrainStimulatorAnimal.label>
+
+  <!-- EN: Install a animal brain stimulator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBrainStimulatorAnimal.description>Installe un stimulateur cérébral animal.</InstallBrainStimulatorAnimal.description>
+
+  <!-- EN: Installing animal brain stimulator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBrainStimulatorAnimal.jobString>Installe un stimulateur cérébral animal.</InstallBrainStimulatorAnimal.jobString>
+
+  <!-- EN: remove animal brain stimulator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <RemoveBrainStimulatorAnimal.label>retirer un stimulateur cérébral animal</RemoveBrainStimulatorAnimal.label>
+
+  <!-- EN: Removes animal brain stimulator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveBrainStimulatorAnimal.description>Retire un stimulateur cérébral animal.</RemoveBrainStimulatorAnimal.description>
+
+  <!-- EN: Installing animal brain stimulator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveBrainStimulatorAnimal.jobString>Installe un stimulateur cérébral animal.</RemoveBrainStimulatorAnimal.jobString>
+
+  <!-- EN: {0} has successfully removed {1}'s brain stimulator. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <RemoveBrainStimulatorAnimal.successfullyRemovedHediffMessage>{0} a retiré avec succès le stimulateur cérébral de {1}.</RemoveBrainStimulatorAnimal.successfullyRemovedHediffMessage>
+
+</LanguageData>

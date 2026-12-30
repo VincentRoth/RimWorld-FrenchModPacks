@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install powerslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPowerslashTailCombatModule_InstallAnimal.label>installer un module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a powerslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerslashTailCombatModule_InstallAnimal.description>Installer un module queue tranchante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerslashTailCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing powerslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerslashTailCombatModule_InstallAnimal.jobString>Installe un module queue tranchante énergétique.</BM_SpacerPowerslashTailCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install powerslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPowerslashTailCombatModule_InstallHuman.label>installer un module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a powerslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerslashTailCombatModule_InstallHuman.description>Installer un module queue tranchante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerslashTailCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing powerslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerslashTailCombatModule_InstallHuman.jobString>Installe un module queue tranchante énergétique.</BM_SpacerPowerslashTailCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install powerslash tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPowerslashTailCombatModule_InstallAnimal_Implant.label>installer un module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a powerslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerslashTailCombatModule_InstallAnimal_Implant.description>Installer un module queue tranchante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerslashTailCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing powerslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerslashTailCombatModule_InstallAnimal_Implant.jobString>Installe un module queue tranchante énergétique.</BM_SpacerPowerslashTailCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install powerslash tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPowerslashTailCombatModule_InstallHuman_Implant.label>installer un module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a powerslash tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerslashTailCombatModule_InstallHuman_Implant.description>Installer un module queue tranchante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerslashTailCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing powerslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerslashTailCombatModule_InstallHuman_Implant.jobString>Installe un module queue tranchante énergétique.</BM_SpacerPowerslashTailCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove powerslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerPowerslashTailCombatModule_RemoveFromReplacement.label>retirer un module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove powerslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerslashTailCombatModule_RemoveFromReplacement.description>Retirer un module queue tranchante énergétique.</BM_SpacerPowerslashTailCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing powerslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerslashTailCombatModule_RemoveFromReplacement.jobString>Retire un module queue tranchante énergétique.</BM_SpacerPowerslashTailCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove powerslash tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerPowerslashTailCombatModule_RemoveFromNatural.label>retirer un module queue tranchante énergétique</BM_SpacerPowerslashTailCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove powerslash tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerslashTailCombatModule_RemoveFromNatural.description>Retirer un module queue tranchante énergétique.</BM_SpacerPowerslashTailCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing powerslash tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerslashTailCombatModule_RemoveFromNatural.jobString>Retire un module queue tranchante énergétique.</BM_SpacerPowerslashTailCombatModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install powerstrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallAnimal.label>installer un module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a powerstrike tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallAnimal.description>Installer un module queue percutante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerstrikeTailCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallAnimal.jobString>Installe un module queue percutante énergétique.</BM_SpacerPowerstrikeTailCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install powerstrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallHuman.label>installer un module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a powerstrike tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallHuman.description>Installer un module queue percutante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerstrikeTailCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallHuman.jobString>Installe un module queue percutante énergétique.</BM_SpacerPowerstrikeTailCombatModule_InstallHuman.jobString>
+
+  <!-- EN: install powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallAnimal_Implant.label>installer un module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a powerstrike tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallAnimal_Implant.description>Installer un module queue percutante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerstrikeTailCombatModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallAnimal_Implant.jobString>Installe un module queue percutante énergétique.</BM_SpacerPowerstrikeTailCombatModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallHuman_Implant.label>installer un module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a powerstrike tail module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallHuman_Implant.description>Installer un module queue percutante énergétique dans l'emplacement de combat de la partie du corps.</BM_SpacerPowerstrikeTailCombatModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerstrikeTailCombatModule_InstallHuman_Implant.jobString>Installe un module queue percutante énergétique.</BM_SpacerPowerstrikeTailCombatModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove powerstrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPowerstrikeTailCombatModule_RemoveFromReplacement.label>retirer un module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerstrikeTailCombatModule_RemoveFromReplacement.description>Retirer un module queue percutante énergétique.</BM_SpacerPowerstrikeTailCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerstrikeTailCombatModule_RemoveFromReplacement.jobString>Retire un module queue percutante énergétique.</BM_SpacerPowerstrikeTailCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove powerstrike tail module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerPowerstrikeTailCombatModule_RemoveFromNatural.label>retirer un module queue percutante énergétique</BM_SpacerPowerstrikeTailCombatModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPowerstrikeTailCombatModule_RemoveFromNatural.description>Retirer un module queue percutante énergétique.</BM_SpacerPowerstrikeTailCombatModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing powerstrike tail module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPowerstrikeTailCombatModule_RemoveFromNatural.jobString>Retire un module queue percutante énergétique.</BM_SpacerPowerstrikeTailCombatModule_RemoveFromNatural.jobString>
+
+</LanguageData>

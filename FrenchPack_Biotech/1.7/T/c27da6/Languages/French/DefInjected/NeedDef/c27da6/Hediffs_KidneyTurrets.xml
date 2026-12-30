@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: The ammo left in this turret. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MR_KidneyTurretAmmoLeft.description>Les munitions restantes dans cette tourelle.</MR_KidneyTurretAmmoLeft.description>
+
+  <!-- EN: left turret -->
+  <!-- Contexte: NeedDef : nom du besoin (onglet Besoins, barre) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_KidneyTurretAmmoLeft.label>tourelle gauche</MR_KidneyTurretAmmoLeft.label>
+
+  <!-- EN: The ammo left in this turret. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MR_KidneyTurretAmmoRight.description>Les munitions restantes dans cette tourelle.</MR_KidneyTurretAmmoRight.description>
+
+  <!-- EN: right turret -->
+  <!-- Contexte: NeedDef : nom du besoin (onglet Besoins, barre) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_KidneyTurretAmmoRight.label>tourelle droite</MR_KidneyTurretAmmoRight.label>
+
+</LanguageData>

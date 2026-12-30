@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_MechanitorApprentice.label>méchanitor</LFM_MechanitorApprentice.label>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <LFM_MechanitorApprentice.labelPlural>méchanitors</LFM_MechanitorApprentice.labelPlural>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <LFM_MechanitorApprentice.labelMale>méchanitor</LFM_MechanitorApprentice.labelMale>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <LFM_MechanitorApprentice.labelMalePlural>méchanitors</LFM_MechanitorApprentice.labelMalePlural>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <LFM_MechanitorApprentice.labelFemale>méchanitor</LFM_MechanitorApprentice.labelFemale>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <LFM_MechanitorApprentice.labelFemalePlural>méchanitors</LFM_MechanitorApprentice.labelFemalePlural>
+
+</LanguageData>

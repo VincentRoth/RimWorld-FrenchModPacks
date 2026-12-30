@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Implant upgrade sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UpgradeSublink.comps.CompUsableImplant.useLabel>Implanter un sous-lien d'amélioration</UpgradeSublink.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: upgrade sublink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <UpgradeSublink.label>sous-lien d'amélioration</UpgradeSublink.label>
+
+  <!-- EN: A neural implant which increases the work speed of a mechanitor's mechs.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UpgradeSublink.description>Un implant neural qui augmente la vitesse de travail des mécanoïdes d'un méchanitor.\n\nIl peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 6 fois pour augmenter son effet.</UpgradeSublink.description>
+
+  <!-- EN: Implant speed sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SpeedSublink.comps.CompUsableImplant.useLabel>Implanter un sous-lien de vitesse</SpeedSublink.comps.CompUsableImplant.useLabel>
+
+  <!-- EN: speed sublink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <SpeedSublink.label>sous-lien de vitesse</SpeedSublink.label>
+
+  <!-- EN: A neural implant which increases the movement speed of a mechanitor's mechs.\n\nIt can be self-installed without surgery.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SpeedSublink.description>Un implant neural qui augmente la vitesse de déplacement des mécanoïdes d'un méchanitor.\n\nIl peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 6 fois pour augmenter son effet.</SpeedSublink.description>
+
+</LanguageData>

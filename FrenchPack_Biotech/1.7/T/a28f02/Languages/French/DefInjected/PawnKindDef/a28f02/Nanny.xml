@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.label>nourrice</Mech_Surrogate.label>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.labelPlural>nourrices</Mech_Surrogate.labelPlural>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.labelMale>nourrice</Mech_Surrogate.labelMale>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.labelMalePlural>nourrices</Mech_Surrogate.labelMalePlural>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.labelFemale>nourrice</Mech_Surrogate.labelFemale>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.labelFemalePlural>nourrices</Mech_Surrogate.labelFemalePlural>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.0.label>nourrice</Mech_Surrogate.lifeStages.0.label>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.1.label>nourrice</Mech_Surrogate.lifeStages.1.label>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.0.labelPlural>nourrices</Mech_Surrogate.lifeStages.0.labelPlural>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.1.labelPlural>nourrices</Mech_Surrogate.lifeStages.1.labelPlural>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.0.labelMale>nourrice</Mech_Surrogate.lifeStages.0.labelMale>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.1.labelMale>nourrice</Mech_Surrogate.lifeStages.1.labelMale>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.0.labelMalePlural>nourrices</Mech_Surrogate.lifeStages.0.labelMalePlural>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.1.labelMalePlural>nourrices</Mech_Surrogate.lifeStages.1.labelMalePlural>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.0.labelFemale>nourrice</Mech_Surrogate.lifeStages.0.labelFemale>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.1.labelFemale>nourrice</Mech_Surrogate.lifeStages.1.labelFemale>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.0.labelFemalePlural>nourrices</Mech_Surrogate.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: surrogate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Mech_Surrogate.lifeStages.1.labelFemalePlural>nourrices</Mech_Surrogate.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

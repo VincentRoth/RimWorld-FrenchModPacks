@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: adrenal heart (chimera) -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AnAl_AdrenalHeartChimera.label>cœur surrénal (chimère)</AnAl_AdrenalHeartChimera.label>
+
+  <!-- EN: A modified animal heart that can release stress hormones and liquid energy into the bloodstream, enhancing a chimera's rage speed to attack faster and move even faster. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AnAl_AdrenalHeartChimera.description>Un cœur d'animal modifié, capable de libérer des hormones de stress et de l'énergie liquide dans le sang. Il renforce la vitesse enragée d'une chimère, qui attaque plus rapidement et se déplace encore plus vite.</AnAl_AdrenalHeartChimera.description>
+
+  <!-- EN: adrenal heart (chimera) -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AnAl_AdrenalHeartChimera.labelNoun>cœur surrénal (chimère)</AnAl_AdrenalHeartChimera.labelNoun>
+
+</LanguageData>

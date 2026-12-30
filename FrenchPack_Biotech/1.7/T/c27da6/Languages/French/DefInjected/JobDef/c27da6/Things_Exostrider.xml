@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: waking TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MR_ExostriderWake.reportString>réveille TargetA.</MR_ExostriderWake.reportString>
+
+  <!-- EN: putting down a turret. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MR_PutDownTurret.reportString>dépose une tourelle.</MR_PutDownTurret.reportString>
+
+  <!-- EN: going to sleep. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MR_ExostriderLayDown.reportString>s'endort.</MR_ExostriderLayDown.reportString>
+
+</LanguageData>

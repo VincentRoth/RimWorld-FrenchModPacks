@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chimera hussar -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassHussar.label>hussard chimère</MR_ChimeraClassHussar.label>
+
+  <!-- EN: chimera hussar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassHussar.labelPlural>hussards chimères</MR_ChimeraClassHussar.labelPlural>
+
+  <!-- EN: chimera hussar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassHussar.labelMale>hussard chimère</MR_ChimeraClassHussar.labelMale>
+
+  <!-- EN: chimera hussar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassHussar.labelMalePlural>hussards chimères</MR_ChimeraClassHussar.labelMalePlural>
+
+  <!-- EN: chimera hussar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassHussar.labelFemale>hussard chimère</MR_ChimeraClassHussar.labelFemale>
+
+  <!-- EN: chimera hussar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassHussar.labelFemalePlural>hussards chimères</MR_ChimeraClassHussar.labelFemalePlural>
+
+  <!-- EN: chimera neanderthal -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassNeanderthal.label>néandertalien chimère</MR_ChimeraClassNeanderthal.label>
+
+  <!-- EN: chimera neanderthal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassNeanderthal.labelPlural>néandertaliens chimères</MR_ChimeraClassNeanderthal.labelPlural>
+
+  <!-- EN: chimera neanderthal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassNeanderthal.labelMale>néandertalien chimère</MR_ChimeraClassNeanderthal.labelMale>
+
+  <!-- EN: chimera neanderthal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassNeanderthal.labelMalePlural>néandertaliens chimères</MR_ChimeraClassNeanderthal.labelMalePlural>
+
+  <!-- EN: chimera neanderthal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassNeanderthal.labelFemale>néandertalienne chimère</MR_ChimeraClassNeanderthal.labelFemale>
+
+  <!-- EN: chimera neanderthal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassNeanderthal.labelFemalePlural>néandertaliennes chimères</MR_ChimeraClassNeanderthal.labelFemalePlural>
+
+  <!-- EN: chimera impid -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassImpid.label>diabloïde chimère</MR_ChimeraClassImpid.label>
+
+  <!-- EN: chimera impid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassImpid.labelPlural>diabloïdes chimères</MR_ChimeraClassImpid.labelPlural>
+
+  <!-- EN: chimera impid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassImpid.labelMale>diabloïde chimère</MR_ChimeraClassImpid.labelMale>
+
+  <!-- EN: chimera impid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassImpid.labelMalePlural>diabloïdes chimères</MR_ChimeraClassImpid.labelMalePlural>
+
+  <!-- EN: chimera impid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassImpid.labelFemale>diabloïde chimère</MR_ChimeraClassImpid.labelFemale>
+
+  <!-- EN: chimera impid -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassImpid.labelFemalePlural>diabloïdes chimères</MR_ChimeraClassImpid.labelFemalePlural>
+
+  <!-- EN: chimera highmate -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassHighmate.label>psycharmeur chimère</MR_ChimeraClassHighmate.label>
+
+  <!-- EN: chimera highmate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassHighmate.labelPlural>psycharmeurs chimères</MR_ChimeraClassHighmate.labelPlural>
+
+  <!-- EN: chimera highmate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassHighmate.labelMale>psycharmeur chimère</MR_ChimeraClassHighmate.labelMale>
+
+  <!-- EN: chimera highmate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassHighmate.labelMalePlural>psycharmeurs chimères</MR_ChimeraClassHighmate.labelMalePlural>
+
+  <!-- EN: chimera highmate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassHighmate.labelFemale>psycharmeur chimère</MR_ChimeraClassHighmate.labelFemale>
+
+  <!-- EN: chimera highmate -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassHighmate.labelFemalePlural>psycharmeurs chimères</MR_ChimeraClassHighmate.labelFemalePlural>
+
+  <!-- EN: chimera genie -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassGenie.label>savant chimère</MR_ChimeraClassGenie.label>
+
+  <!-- EN: chimera genie -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassGenie.labelPlural>savants chimères</MR_ChimeraClassGenie.labelPlural>
+
+  <!-- EN: chimera genie -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassGenie.labelMale>savant chimère</MR_ChimeraClassGenie.labelMale>
+
+  <!-- EN: chimera genie -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassGenie.labelMalePlural>savants chimères</MR_ChimeraClassGenie.labelMalePlural>
+
+  <!-- EN: chimera genie -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassGenie.labelFemale>savante chimère</MR_ChimeraClassGenie.labelFemale>
+
+  <!-- EN: chimera genie -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraClassGenie.labelFemalePlural>savantes chimères</MR_ChimeraClassGenie.labelFemalePlural>
+
+  <!-- EN: chimera pigskin -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassPigskin.label>homme-cochon chimère</MR_ChimeraClassPigskin.label>
+
+  <!-- EN: chimera pigskin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassPigskin.labelPlural>hommes-cochons chimères</MR_ChimeraClassPigskin.labelPlural>
+
+  <!-- EN: chimera pigskin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassPigskin.labelMale>homme-cochon chimère</MR_ChimeraClassPigskin.labelMale>
+
+  <!-- EN: chimera pigskin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassPigskin.labelMalePlural>hommes-cochons chimères</MR_ChimeraClassPigskin.labelMalePlural>
+
+  <!-- EN: chimera pigskin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassPigskin.labelFemale>homme-cochon chimère</MR_ChimeraClassPigskin.labelFemale>
+
+  <!-- EN: chimera pigskin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassPigskin.labelFemalePlural>hommes-cochons chimères</MR_ChimeraClassPigskin.labelFemalePlural>
+
+  <!-- EN: chimera yttakin -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassYttakin.label>yttakin chimère</MR_ChimeraClassYttakin.label>
+
+  <!-- EN: chimera yttakin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassYttakin.labelPlural>yttakins chimères</MR_ChimeraClassYttakin.labelPlural>
+
+  <!-- EN: chimera yttakin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassYttakin.labelMale>yttakin chimère</MR_ChimeraClassYttakin.labelMale>
+
+  <!-- EN: chimera yttakin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassYttakin.labelMalePlural>yttakins chimères</MR_ChimeraClassYttakin.labelMalePlural>
+
+  <!-- EN: chimera yttakin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassYttakin.labelFemale>yttakin chimère</MR_ChimeraClassYttakin.labelFemale>
+
+  <!-- EN: chimera yttakin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ChimeraClassYttakin.labelFemalePlural>yttakins chimères</MR_ChimeraClassYttakin.labelFemalePlural>
+
+  <!-- EN: chimera sanguophage -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassSanguophage.label>sanguophage chimère</MR_ChimeraClassSanguophage.label>
+
+  <!-- EN: chimera sanguophage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassSanguophage.labelPlural>sanguophages chimères</MR_ChimeraClassSanguophage.labelPlural>
+
+  <!-- EN: chimera sanguophage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassSanguophage.labelMale>sanguophage chimère</MR_ChimeraClassSanguophage.labelMale>
+
+  <!-- EN: chimera sanguophage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassSanguophage.labelMalePlural>sanguophages chimères</MR_ChimeraClassSanguophage.labelMalePlural>
+
+  <!-- EN: chimera sanguophage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassSanguophage.labelFemale>sanguophage chimère</MR_ChimeraClassSanguophage.labelFemale>
+
+  <!-- EN: chimera sanguophage -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_ChimeraClassSanguophage.labelFemalePlural>sanguophages chimères</MR_ChimeraClassSanguophage.labelFemalePlural>
+
+  <!-- EN: chimera dirtmole -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassDirtmole.label>homme-taupe chimère</MR_ChimeraClassDirtmole.label>
+
+  <!-- EN: chimera dirtmole -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassDirtmole.labelPlural>hommes-taupes chimères</MR_ChimeraClassDirtmole.labelPlural>
+
+  <!-- EN: chimera dirtmole -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassDirtmole.labelMale>homme-taupe chimère</MR_ChimeraClassDirtmole.labelMale>
+
+  <!-- EN: chimera dirtmole -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassDirtmole.labelMalePlural>hommes-taupes chimères</MR_ChimeraClassDirtmole.labelMalePlural>
+
+  <!-- EN: chimera dirtmole -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassDirtmole.labelFemale>homme-taupe chimère</MR_ChimeraClassDirtmole.labelFemale>
+
+  <!-- EN: chimera dirtmole -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassDirtmole.labelFemalePlural>hommes-taupes chimères</MR_ChimeraClassDirtmole.labelFemalePlural>
+
+  <!-- EN: chimera waster -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassWaster.label>pestilent chimère</MR_ChimeraClassWaster.label>
+
+  <!-- EN: chimera waster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassWaster.labelPlural>pestilents chimères</MR_ChimeraClassWaster.labelPlural>
+
+  <!-- EN: chimera waster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassWaster.labelMale>pestilent chimère</MR_ChimeraClassWaster.labelMale>
+
+  <!-- EN: chimera waster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassWaster.labelMalePlural>pestilents chimères</MR_ChimeraClassWaster.labelMalePlural>
+
+  <!-- EN: chimera waster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassWaster.labelFemale>pestilente chimère</MR_ChimeraClassWaster.labelFemale>
+
+  <!-- EN: chimera waster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassWaster.labelFemalePlural>pestilentes chimères</MR_ChimeraClassWaster.labelFemalePlural>
+
+  <!-- EN: chimera starjack -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassStarjack.label>spacien chimère</MR_ChimeraClassStarjack.label>
+
+  <!-- EN: chimera starjack -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassStarjack.labelPlural>spaciens chimères</MR_ChimeraClassStarjack.labelPlural>
+
+  <!-- EN: chimera starjack -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassStarjack.labelMale>spacien chimère</MR_ChimeraClassStarjack.labelMale>
+
+  <!-- EN: chimera starjack -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassStarjack.labelMalePlural>spaciens chimères</MR_ChimeraClassStarjack.labelMalePlural>
+
+  <!-- EN: chimera starjack -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassStarjack.labelFemale>spacienne chimère</MR_ChimeraClassStarjack.labelFemale>
+
+  <!-- EN: chimera starjack -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_ChimeraClassStarjack.labelFemalePlural>spaciennes chimères</MR_ChimeraClassStarjack.labelFemalePlural>
+
+  <!-- EN: chimera skirmisher -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_ChimeraClassSkirmisher.label>tirailleur chimère</MR_ChimeraClassSkirmisher.label>
+
+  <!-- EN: chimera skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_ChimeraClassSkirmisher.labelPlural>tirailleurs chimères</MR_ChimeraClassSkirmisher.labelPlural>
+
+  <!-- EN: chimera skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_ChimeraClassSkirmisher.labelMale>tirailleur chimère</MR_ChimeraClassSkirmisher.labelMale>
+
+  <!-- EN: chimera skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_ChimeraClassSkirmisher.labelMalePlural>tirailleurs chimères</MR_ChimeraClassSkirmisher.labelMalePlural>
+
+  <!-- EN: chimera skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_ChimeraClassSkirmisher.labelFemale>tirailleuse chimère</MR_ChimeraClassSkirmisher.labelFemale>
+
+  <!-- EN: chimera skirmisher -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_ChimeraClassSkirmisher.labelFemalePlural>tirailleuses chimères</MR_ChimeraClassSkirmisher.labelFemalePlural>
+
+  <!-- EN: chimera zealot -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassZealot.label>zélote chimère</MR_ChimeraClassZealot.label>
+
+  <!-- EN: chimera zealot -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassZealot.labelPlural>zélotes chimères</MR_ChimeraClassZealot.labelPlural>
+
+  <!-- EN: chimera zealot -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassZealot.labelMale>zélote chimère</MR_ChimeraClassZealot.labelMale>
+
+  <!-- EN: chimera zealot -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassZealot.labelMalePlural>zélotes chimères</MR_ChimeraClassZealot.labelMalePlural>
+
+  <!-- EN: chimera zealot -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassZealot.labelFemale>zélote chimère</MR_ChimeraClassZealot.labelFemale>
+
+  <!-- EN: chimera zealot -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ChimeraClassZealot.labelFemalePlural>zélotes chimères</MR_ChimeraClassZealot.labelFemalePlural>
+
+</LanguageData>

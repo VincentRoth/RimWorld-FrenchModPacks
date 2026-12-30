@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <BM_SpacerJumpPackAbilityModule_Ability.label>saut</BM_SpacerJumpPackAbilityModule_Ability.label>
+
+  <!-- EN: Leap to a distant location using the jump pack implant. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerJumpPackAbilityModule_Ability.description>Bondit jusqu'à un endroit éloigné à l'aide de l'implant réacteur dorsal.</BM_SpacerJumpPackAbilityModule_Ability.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <BM_SpacerJumpPackAbilityModule_Ability.verbProperties.label>saut</BM_SpacerJumpPackAbilityModule_Ability.verbProperties.label>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <BM_SpacerNuclearJumpPackAbilityModule_Ability.label>saut</BM_SpacerNuclearJumpPackAbilityModule_Ability.label>
+
+  <!-- EN: Leap to a distant location using the jump pack implant. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerNuclearJumpPackAbilityModule_Ability.description>Bondit jusqu'à un endroit éloigné à l'aide de l'implant réacteur dorsal.</BM_SpacerNuclearJumpPackAbilityModule_Ability.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <BM_SpacerNuclearJumpPackAbilityModule_Ability.verbProperties.label>saut</BM_SpacerNuclearJumpPackAbilityModule_Ability.verbProperties.label>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerNuclearJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerNuclearJumpPackAbilityModule_Ability.comps.CompRequiresHediffFuel.noFuel>
+
+</LanguageData>

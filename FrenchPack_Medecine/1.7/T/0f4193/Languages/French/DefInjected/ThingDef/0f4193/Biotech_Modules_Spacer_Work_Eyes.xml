@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMechanalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMechanalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMechanalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerMechanalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: mechanalyzer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerMechanalyzerWorkModule.label>module mécanalyseur</BM_SpacerMechanalyzerWorkModule.label>
+
+  <!-- EN: A high-tech device that can be installed into an eye or any compatible artificial eye replacement. This particular model is able to pick up on a mech's faint psychic signal containing its self-diagnosis data. A simple interface highlights and describes damaged mechanoid components in real time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMechanalyzerWorkModule.description>Un dispositif de haute technologie qui peut être installé dans un œil ou dans tout œil artificiel compatible. Ce modèle est capable de capter le faible signal psychique d'un mécanoïde, qui contient ses données d'autodiagnostic. Une interface simple signale et décrit en temps réel les composants de mécanoïde endommagés.</BM_SpacerMechanalyzerWorkModule.description>
+
+</LanguageData>

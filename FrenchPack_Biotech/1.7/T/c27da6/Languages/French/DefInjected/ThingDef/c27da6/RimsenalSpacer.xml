@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechKidneyPsiloid.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechKidneyPsiloid.description>
+
+  <!-- EN: psiloid's emergency shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_MechKidneyPsiloid.label>bouclier d'urgence de psiloïde</MR_MechKidneyPsiloid.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinOmniservant.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinOmniservant.description>
+
+  <!-- EN: Install omniservant's joyshell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinOmniservant.comps.CompUsable.useLabel>Installer une carapace de joie d'omniserviteur</MR_MechSkinOmniservant.comps.CompUsable.useLabel>
+
+  <!-- EN: omniservant's joyshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_MechSkinOmniservant.label>carapace de joie d'omniserviteur</MR_MechSkinOmniservant.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechNoseBorer.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechNoseBorer.description>
+
+  <!-- EN: borer's metal detector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_MechNoseBorer.label>détecteur de métaux de perceur</MR_MechNoseBorer.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechEyeBombito.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechEyeBombito.description>
+
+  <!-- EN: bombito's blast calculator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_MechEyeBombito.label>calculateur d'explosion de bombito</MR_MechEyeBombito.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechJawTagmaton.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechJawTagmaton.description>
+
+  <!-- EN: tagmaton's grenade feed -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_MechJawTagmaton.label>chargeur de grenades de tagmaton</MR_MechJawTagmaton.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechEarKrambon.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechEarKrambon.description>
+
+  <!-- EN: krambon's mortar corrector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_MechEarKrambon.label>correcteur de mortier de krambon</MR_MechEarKrambon.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechJawSkutaton.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechJawSkutaton.description>
+
+  <!-- EN: skutaton's intimidator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_MechJawSkutaton.label>intimidateur de skutaton</MR_MechJawSkutaton.label>
+
+</LanguageData>

@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install minigun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerMinigunCombatModule_InstallHuman.label>installer un module minigun</BM_SpacerMinigunCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a minigun module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMinigunCombatModule_InstallHuman.description>Installer un module minigun dans l'emplacement de combat de la partie du corps.</BM_SpacerMinigunCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing minigun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMinigunCombatModule_InstallHuman.jobString>Installe un module minigun.</BM_SpacerMinigunCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove minigun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerMinigunCombatModule_RemoveFromReplacement.label>retirer un module minigun</BM_SpacerMinigunCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove minigun module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMinigunCombatModule_RemoveFromReplacement.description>Retirer un module minigun.</BM_SpacerMinigunCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing minigun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMinigunCombatModule_RemoveFromReplacement.jobString>Retire un module minigun.</BM_SpacerMinigunCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install chain shotgun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerChainShotgunCombatModule_InstallHuman.label>installer un module fusil à pompe automatique</BM_SpacerChainShotgunCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a chain shotgun module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChainShotgunCombatModule_InstallHuman.description>Installer un module fusil à pompe automatique dans l'emplacement de combat de la partie du corps.</BM_SpacerChainShotgunCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing chain shotgun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChainShotgunCombatModule_InstallHuman.jobString>Installe un module fusil à pompe automatique.</BM_SpacerChainShotgunCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove chain shotgun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerChainShotgunCombatModule_RemoveFromReplacement.label>retirer un module fusil à pompe automatique</BM_SpacerChainShotgunCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove chain shotgun module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChainShotgunCombatModule_RemoveFromReplacement.description>Retirer un module fusil à pompe automatique.</BM_SpacerChainShotgunCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing chain shotgun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChainShotgunCombatModule_RemoveFromReplacement.jobString>Retire un module fusil à pompe automatique.</BM_SpacerChainShotgunCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install LMG module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerLMGCombatModule_InstallHuman.label>installer un module mitrailleuse</BM_SpacerLMGCombatModule_InstallHuman.label>
+
+  <!-- EN: Install an LMG module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLMGCombatModule_InstallHuman.description>Installer un module mitrailleuse dans l'emplacement de combat de la partie du corps.</BM_SpacerLMGCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing LMG module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLMGCombatModule_InstallHuman.jobString>Installe un module mitrailleuse.</BM_SpacerLMGCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove LMG module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerLMGCombatModule_RemoveFromReplacement.label>retirer un module mitrailleuse</BM_SpacerLMGCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove LMG module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLMGCombatModule_RemoveFromReplacement.description>Retirer un module mitrailleuse.</BM_SpacerLMGCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing LMG module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLMGCombatModule_RemoveFromReplacement.jobString>Retire un module mitrailleuse.</BM_SpacerLMGCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install sniper rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerSniperRifleCombatModule_InstallHuman.label>installer un module fusil de précision</BM_SpacerSniperRifleCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a sniper rifle module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSniperRifleCombatModule_InstallHuman.description>Installer un module fusil de précision dans l'emplacement de combat de la partie du corps.</BM_SpacerSniperRifleCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing sniper rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSniperRifleCombatModule_InstallHuman.jobString>Installe un module fusil de précision.</BM_SpacerSniperRifleCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove sniper rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerSniperRifleCombatModule_RemoveFromReplacement.label>retirer un module fusil de précision</BM_SpacerSniperRifleCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove sniper rifle module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSniperRifleCombatModule_RemoveFromReplacement.description>Retirer un module fusil de précision.</BM_SpacerSniperRifleCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing sniper rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSniperRifleCombatModule_RemoveFromReplacement.jobString>Retire un module fusil de précision.</BM_SpacerSniperRifleCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install pump shotgun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerPumpShotgunCombatModule_InstallHuman.label>installer un module fusil à pompe</BM_SpacerPumpShotgunCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a pump shotgun module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPumpShotgunCombatModule_InstallHuman.description>Installer un module fusil à pompe dans l'emplacement de combat de la partie du corps.</BM_SpacerPumpShotgunCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing pump shotgun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPumpShotgunCombatModule_InstallHuman.jobString>Installe un module fusil à pompe.</BM_SpacerPumpShotgunCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove pump shotgun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerPumpShotgunCombatModule_RemoveFromReplacement.label>retirer un module fusil à pompe</BM_SpacerPumpShotgunCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove pump shotgun module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPumpShotgunCombatModule_RemoveFromReplacement.description>Retirer un module fusil à pompe.</BM_SpacerPumpShotgunCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing pump shotgun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPumpShotgunCombatModule_RemoveFromReplacement.jobString>Retire un module fusil à pompe.</BM_SpacerPumpShotgunCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install heavy SMG module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerHeavySMGCombatModule_InstallHuman.label>installer un module pistolet-mitrailleur lourd</BM_SpacerHeavySMGCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a heavy SMG module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeavySMGCombatModule_InstallHuman.description>Installer un module pistolet-mitrailleur lourd dans l'emplacement de combat de la partie du corps.</BM_SpacerHeavySMGCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing heavy SMG module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeavySMGCombatModule_InstallHuman.jobString>Installe un module pistolet-mitrailleur lourd.</BM_SpacerHeavySMGCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove heavy SMG module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerHeavySMGCombatModule_RemoveFromReplacement.label>retirer un module pistolet-mitrailleur lourd</BM_SpacerHeavySMGCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove heavy SMG module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeavySMGCombatModule_RemoveFromReplacement.description>Retirer un module pistolet-mitrailleur lourd.</BM_SpacerHeavySMGCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing heavy SMG module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeavySMGCombatModule_RemoveFromReplacement.jobString>Retire un module pistolet-mitrailleur lourd.</BM_SpacerHeavySMGCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install assault rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerAssaultRifleCombatModule_InstallHuman.label>installer un module fusil d'assaut</BM_SpacerAssaultRifleCombatModule_InstallHuman.label>
+
+  <!-- EN: Install an assault rifle module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAssaultRifleCombatModule_InstallHuman.description>Installer un module fusil d'assaut dans l'emplacement de combat de la partie du corps.</BM_SpacerAssaultRifleCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing assault rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAssaultRifleCombatModule_InstallHuman.jobString>Installe un module fusil d'assaut.</BM_SpacerAssaultRifleCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove assault rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerAssaultRifleCombatModule_RemoveFromReplacement.label>retirer un module fusil d'assaut</BM_SpacerAssaultRifleCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove assault rifle module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAssaultRifleCombatModule_RemoveFromReplacement.description>Retirer un module fusil d'assaut.</BM_SpacerAssaultRifleCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing assault rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAssaultRifleCombatModule_RemoveFromReplacement.jobString>Retire un module fusil d'assaut.</BM_SpacerAssaultRifleCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install EMP launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerEMPLauncherCombatModule_InstallHuman.label>installer un module lanceur IEM</BM_SpacerEMPLauncherCombatModule_InstallHuman.label>
+
+  <!-- EN: Install an EMP launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPLauncherCombatModule_InstallHuman.description>Installer un module lanceur IEM dans l'emplacement de combat de la partie du corps.</BM_SpacerEMPLauncherCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing EMP launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPLauncherCombatModule_InstallHuman.jobString>Installe un module lanceur IEM.</BM_SpacerEMPLauncherCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove EMP launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerEMPLauncherCombatModule_RemoveFromReplacement.label>retirer un module lanceur IEM</BM_SpacerEMPLauncherCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove EMP launcher module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPLauncherCombatModule_RemoveFromReplacement.description>Retirer un module lanceur IEM.</BM_SpacerEMPLauncherCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing EMP launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPLauncherCombatModule_RemoveFromReplacement.jobString>Retire un module lanceur IEM.</BM_SpacerEMPLauncherCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install incendiary launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerIncendiaryLauncherCombatModule_InstallHuman.label>installer un module lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule_InstallHuman.label>
+
+  <!-- EN: Install an incendiary launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryLauncherCombatModule_InstallHuman.description>Installer un module lanceur incendiaire dans l'emplacement de combat de la partie du corps.</BM_SpacerIncendiaryLauncherCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing incendiary launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryLauncherCombatModule_InstallHuman.jobString>Installe un module lanceur incendiaire.</BM_SpacerIncendiaryLauncherCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove incendiary launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerIncendiaryLauncherCombatModule_RemoveFromReplacement.label>retirer un module lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove incendiary launcher module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryLauncherCombatModule_RemoveFromReplacement.description>Retirer un module lanceur incendiaire.</BM_SpacerIncendiaryLauncherCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing incendiary launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryLauncherCombatModule_RemoveFromReplacement.jobString>Retire un module lanceur incendiaire.</BM_SpacerIncendiaryLauncherCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install smoke launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerSmokeLauncherCombatModule_InstallHuman.label>installer un module lanceur de fumigène</BM_SpacerSmokeLauncherCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a smoke launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeLauncherCombatModule_InstallHuman.description>Installer un module lanceur de fumigène dans l'emplacement de combat de la partie du corps.</BM_SpacerSmokeLauncherCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing smoke launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeLauncherCombatModule_InstallHuman.jobString>Installe un module lanceur de fumigène.</BM_SpacerSmokeLauncherCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove smoke launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerSmokeLauncherCombatModule_RemoveFromReplacement.label>retirer un module lanceur de fumigène</BM_SpacerSmokeLauncherCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove smoke launcher module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeLauncherCombatModule_RemoveFromReplacement.description>Retirer un module lanceur de fumigène.</BM_SpacerSmokeLauncherCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing smoke launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeLauncherCombatModule_RemoveFromReplacement.jobString>Retire un module lanceur de fumigène.</BM_SpacerSmokeLauncherCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install minigun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerMinigunCombatModule_InstallAnimal.label>installer un module minigun</BM_SpacerMinigunCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a minigun module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerMinigunCombatModule_InstallAnimal.description>Installer un module minigun dans l'emplacement de combat de la partie du corps.</BM_SpacerMinigunCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing minigun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerMinigunCombatModule_InstallAnimal.jobString>Installe un module minigun.</BM_SpacerMinigunCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install chain shotgun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerChainShotgunCombatModule_InstallAnimal.label>installer un module fusil à pompe automatique</BM_SpacerChainShotgunCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a chain shotgun module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerChainShotgunCombatModule_InstallAnimal.description>Installer un module fusil à pompe automatique dans l'emplacement de combat de la partie du corps.</BM_SpacerChainShotgunCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing chain shotgun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerChainShotgunCombatModule_InstallAnimal.jobString>Installe un module fusil à pompe automatique.</BM_SpacerChainShotgunCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install LMG module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerLMGCombatModule_InstallAnimal.label>installer un module mitrailleuse</BM_SpacerLMGCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install an LMG module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerLMGCombatModule_InstallAnimal.description>Installer un module mitrailleuse dans l'emplacement de combat de la partie du corps.</BM_SpacerLMGCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing LMG module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerLMGCombatModule_InstallAnimal.jobString>Installe un module mitrailleuse.</BM_SpacerLMGCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install sniper rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerSniperRifleCombatModule_InstallAnimal.label>installer un module fusil de précision</BM_SpacerSniperRifleCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a sniper rifle module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSniperRifleCombatModule_InstallAnimal.description>Installer un module fusil de précision dans l'emplacement de combat de la partie du corps.</BM_SpacerSniperRifleCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing sniper rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSniperRifleCombatModule_InstallAnimal.jobString>Installe un module fusil de précision.</BM_SpacerSniperRifleCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install pump shotgun module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerPumpShotgunCombatModule_InstallAnimal.label>installer un module fusil à pompe</BM_SpacerPumpShotgunCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a pump shotgun module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerPumpShotgunCombatModule_InstallAnimal.description>Installer un module fusil à pompe dans l'emplacement de combat de la partie du corps.</BM_SpacerPumpShotgunCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing pump shotgun module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerPumpShotgunCombatModule_InstallAnimal.jobString>Installe un module fusil à pompe.</BM_SpacerPumpShotgunCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install heavy SMG module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerHeavySMGCombatModule_InstallAnimal.label>installer un module pistolet-mitrailleur lourd</BM_SpacerHeavySMGCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a heavy SMG module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeavySMGCombatModule_InstallAnimal.description>Installer un module pistolet-mitrailleur lourd dans l'emplacement de combat de la partie du corps.</BM_SpacerHeavySMGCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing heavy SMG module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeavySMGCombatModule_InstallAnimal.jobString>Installe un module pistolet-mitrailleur lourd.</BM_SpacerHeavySMGCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install assault rifle module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerAssaultRifleCombatModule_InstallAnimal.label>installer un module fusil d'assaut</BM_SpacerAssaultRifleCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install an assault rifle module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAssaultRifleCombatModule_InstallAnimal.description>Installer un module fusil d'assaut dans l'emplacement de combat de la partie du corps.</BM_SpacerAssaultRifleCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing assault rifle module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAssaultRifleCombatModule_InstallAnimal.jobString>Installe un module fusil d'assaut.</BM_SpacerAssaultRifleCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install EMP launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerEMPLauncherCombatModule_InstallAnimal.label>installer un module lanceur IEM</BM_SpacerEMPLauncherCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install an EMP launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerEMPLauncherCombatModule_InstallAnimal.description>Installer un module lanceur IEM dans l'emplacement de combat de la partie du corps.</BM_SpacerEMPLauncherCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing EMP launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerEMPLauncherCombatModule_InstallAnimal.jobString>Installe un module lanceur IEM.</BM_SpacerEMPLauncherCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install incendiary launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <BM_SpacerIncendiaryLauncherCombatModule_InstallAnimal.label>installer un module lanceur incendiaire</BM_SpacerIncendiaryLauncherCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install an incendiary launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerIncendiaryLauncherCombatModule_InstallAnimal.description>Installer un module lanceur incendiaire dans l'emplacement de combat de la partie du corps.</BM_SpacerIncendiaryLauncherCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing incendiary launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerIncendiaryLauncherCombatModule_InstallAnimal.jobString>Installe un module lanceur incendiaire.</BM_SpacerIncendiaryLauncherCombatModule_InstallAnimal.jobString>
+
+  <!-- EN: install smoke launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerSmokeLauncherCombatModule_InstallAnimal.label>installer un module lanceur de fumigène</BM_SpacerSmokeLauncherCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a smoke launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerSmokeLauncherCombatModule_InstallAnimal.description>Installer un module lanceur de fumigène dans l'emplacement de combat de la partie du corps.</BM_SpacerSmokeLauncherCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing smoke launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerSmokeLauncherCombatModule_InstallAnimal.jobString>Installe un module lanceur de fumigène.</BM_SpacerSmokeLauncherCombatModule_InstallAnimal.jobString>
+
+</LanguageData>

@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: psiloid's emergency shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechKidneyPsiloid.label>bouclier d'urgence de psiloïde</MR_MechKidneyPsiloid.label>
+
+  <!-- EN: a psiloid's emergency shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechKidneyPsiloid.labelNoun>un bouclier d'urgence de psiloïde</MR_MechKidneyPsiloid.labelNoun>
+
+  <!-- EN: A simple, cheap shield that a Psiloid carries into battle. It can't cover a full human body for long, as it overheats and burns out fast, so it was turned into an emergency shield instead. When its owner is about to take a wound incompatible with life, it fires and wraps the whole body in a strong shield for a short time. It saves its owner, but gets completely ruined in the process and needs a full replacement. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyPsiloid.description>Un bouclier simple et bon marché qu'un psiloïde emporte au combat. Il ne peut pas couvrir longtemps un corps humain entier, car il surchauffe et grille vite ; il a donc été transformé en bouclier d'urgence. Quand son porteur est sur le point de recevoir une blessure mortelle, il se déclenche et enveloppe tout le corps d'un puissant bouclier pendant un court instant. Il sauve son porteur, mais est totalement détruit dans l'opération et doit être entièrement remplacé.</MR_MechKidneyPsiloid.description>
+
+  <!-- EN: biomechanical emergency shield -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyPsiloid.modExtensions.0.label>bouclier d'urgence biomécanique</MR_MechKidneyPsiloid.modExtensions.0.label>
+
+  <!-- EN: A simple, cheap shield that a light mechanoid carries into battle. It can't cover a full human body for long, as it overheats and burns out fast, so it was turned into an emergency shield instead. When its owner is about to take a wound incompatible with life, it fires and wraps the whole body in a strong shield for a short time. It saves its owner, but gets completely ruined in the process and needs a full replacement. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyPsiloid.modExtensions.0.description>Un bouclier simple et bon marché qu'un mécanoïde léger emporte au combat. Il ne peut pas couvrir longtemps un corps humain entier, car il surchauffe et grille vite ; il a donc été transformé en bouclier d'urgence. Quand son porteur est sur le point de recevoir une blessure mortelle, il se déclenche et enveloppe tout le corps d'un puissant bouclier pendant un court instant. Il sauve son porteur, mais est totalement détruit dans l'opération et doit être entièrement remplacé.</MR_MechKidneyPsiloid.modExtensions.0.description>
+
+  <!-- EN: Rimsenal Faction Pack - Spacer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyPsiloid.modExtensions.1.modName>Rimsenal Faction Pack - Spacer</MR_MechKidneyPsiloid.modExtensions.1.modName>
+
+  <!-- EN: Psiloid -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyPsiloid.modExtensions.1.mech>psiloïde</MR_MechKidneyPsiloid.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneyPsiloid.stages.uncontrolled.label>non contrôlé</MR_MechKidneyPsiloid.stages.uncontrolled.label>
+
+  <!-- EN: omniservant's joyshell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechSkinOmniservant.label>carapace de joie d'omniserviteur</MR_MechSkinOmniservant.label>
+
+  <!-- EN: an omniservant's joyshell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechSkinOmniservant.labelNoun>une carapace de joie d'omniserviteur</MR_MechSkinOmniservant.labelNoun>
+
+  <!-- EN: On glitterworlds, an Omniservant is just another household appliance, replaced the moment a newer model comes out. Out on the Rim, its polished shell is a rare luxury. Worn as skin, it lets its owner pass for a glitterworld noble, and few can resist that elegant metal charm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinOmniservant.description>Sur les mondes avancés, un omniserviteur n'est qu'un appareil ménager parmi d'autres, remplacé dès la sortie d'un modèle plus récent. Dans la Bordure, sa carapace polie est un luxe rare. Portée en guise de peau, elle permet à son porteur de se faire passer pour un noble de monde avancé, et peu résistent à cet élégant charme métallique.</MR_MechSkinOmniservant.description>
+
+  <!-- EN: biomechanical joyshell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinOmniservant.modExtensions.0.label>carapace de joie biomécanique</MR_MechSkinOmniservant.modExtensions.0.label>
+
+  <!-- EN: On glitterworlds, a household mechanoid is just another appliance, replaced the moment a newer model comes out. Out on the Rim, its polished shell is a rare luxury. Worn as skin, it lets its owner pass for a glitterworld noble, and few can resist that elegant metal charm. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinOmniservant.modExtensions.0.description>Sur les mondes avancés, un mécanoïde domestique n'est qu'un appareil ménager parmi d'autres, remplacé dès la sortie d'un modèle plus récent. Dans la Bordure, sa carapace polie est un luxe rare. Portée en guise de peau, elle permet à son porteur de se faire passer pour un noble de monde avancé, et peu résistent à cet élégant charme métallique.</MR_MechSkinOmniservant.modExtensions.0.description>
+
+  <!-- EN: Rimsenal Faction Pack - Spacer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinOmniservant.modExtensions.1.modName>Rimsenal Faction Pack - Spacer</MR_MechSkinOmniservant.modExtensions.1.modName>
+
+  <!-- EN: Omniservant -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinOmniservant.modExtensions.1.mech>omniserviteur</MR_MechSkinOmniservant.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinOmniservant.stages.uncontrolled.label>non contrôlé</MR_MechSkinOmniservant.stages.uncontrolled.label>
+
+  <!-- EN: borer's metal detector -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechNoseBorer.label>détecteur de métaux de perceur</MR_MechNoseBorer.label>
+
+  <!-- EN: a borer's metal detector -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechNoseBorer.labelNoun>un détecteur de métaux de perceur</MR_MechNoseBorer.labelNoun>
+
+  <!-- EN: A miniature metal detector taken out of a Borer, where it helped the mech find metal veins deep underground. Now it is attached to a bionic nose, giving its owner an advantage when operating mineral scanners. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechNoseBorer.description>Un détecteur de métaux miniature extrait d'un perceur, qu'il aidait à trouver des filons métalliques en profondeur. Il est désormais fixé à un nez bionique et donne un avantage à son porteur lorsqu'il utilise un scanner minéral.</MR_MechNoseBorer.description>
+
+  <!-- EN: biomechanical metal detector -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseBorer.modExtensions.0.label>détecteur de métaux biomécanique</MR_MechNoseBorer.modExtensions.0.label>
+
+  <!-- EN: A miniature metal detector taken out of a mining mechanoid, where it helped the mech find metal veins deep underground. Now it is attached to a bionic nose, giving its owner an advantage when operating mineral scanners. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseBorer.modExtensions.0.description>Un détecteur de métaux miniature extrait d'un mécanoïde mineur, qu'il aidait à trouver des filons métalliques en profondeur. Il est désormais fixé à un nez bionique et donne un avantage à son porteur lorsqu'il utilise un scanner minéral.</MR_MechNoseBorer.modExtensions.0.description>
+
+  <!-- EN: Rimsenal Faction Pack - Spacer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseBorer.modExtensions.1.modName>Rimsenal Faction Pack - Spacer</MR_MechNoseBorer.modExtensions.1.modName>
+
+  <!-- EN: Borer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNoseBorer.modExtensions.1.mech>perceur</MR_MechNoseBorer.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechNoseBorer.stages.uncontrolled.label>non contrôlé</MR_MechNoseBorer.stages.uncontrolled.label>
+
+  <!-- EN: bombito's blast calculator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechEyeBombito.label>calculateur d'explosion de bombito</MR_MechEyeBombito.label>
+
+  <!-- EN: a bombito's blast calculator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechEyeBombito.labelNoun>un calculateur d'explosion de bombito</MR_MechEyeBombito.labelNoun>
+
+  <!-- EN: A trajectory and blast radius calculator that a Bombito used to get the most damage out of its own explosion, now turned into a portable assistant that makes its new owner's explosives hit harder. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEyeBombito.description>Un calculateur de trajectoire et de rayon d'explosion dont un bombito se servait pour tirer le plus de dégâts possible de sa propre explosion, désormais transformé en assistant portatif qui rend plus puissants les explosifs de son nouveau porteur.</MR_MechEyeBombito.description>
+
+  <!-- EN: biomechanical blast calculator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeBombito.modExtensions.0.label>calculateur d'explosion biomécanique</MR_MechEyeBombito.modExtensions.0.label>
+
+  <!-- EN: A trajectory and blast radius calculator that a suicide mechanoid used to get the most damage out of its own explosion, now turned into a portable assistant that makes its new owner's explosives hit harder. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeBombito.modExtensions.0.description>Un calculateur de trajectoire et de rayon d'explosion dont un mécanoïde kamikaze se servait pour tirer le plus de dégâts possible de sa propre explosion, désormais transformé en assistant portatif qui rend plus puissants les explosifs de son nouveau porteur.</MR_MechEyeBombito.modExtensions.0.description>
+
+  <!-- EN: Rimsenal Faction Pack - Spacer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeBombito.modExtensions.1.modName>Rimsenal Faction Pack - Spacer</MR_MechEyeBombito.modExtensions.1.modName>
+
+  <!-- EN: Bombito -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeBombito.modExtensions.1.mech>bombito</MR_MechEyeBombito.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEyeBombito.stages.uncontrolled.label>non contrôlé</MR_MechEyeBombito.stages.uncontrolled.label>
+
+  <!-- EN: tagmaton's grenade feed -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechJawTagmaton.label>chargeur de grenades de tagmaton</MR_MechJawTagmaton.label>
+
+  <!-- EN: a tagmaton's grenade feed -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechJawTagmaton.labelNoun>un chargeur de grenades de tagmaton</MR_MechJawTagmaton.labelNoun>
+
+  <!-- EN: A Tagmaton's launcher built into a bionic jaw, with an automatic grenade feed that stores grenades deep inside its owner's neck. This deadly machinery lets its owner swallow a grenade and spew it at the enemy three times. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJawTagmaton.description>Le lanceur d'un tagmaton intégré à une mâchoire bionique, avec un chargeur automatique qui stocke les grenades au fond du cou de son porteur. Cette machinerie mortelle permet à son porteur d'avaler une grenade et de la cracher trois fois sur l'ennemi.</MR_MechJawTagmaton.description>
+
+  <!-- EN: biomechanical grenade feed -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawTagmaton.modExtensions.0.label>chargeur de grenades biomécanique</MR_MechJawTagmaton.modExtensions.0.label>
+
+  <!-- EN: A mechanoid grenadier's launcher built into a bionic jaw, with an automatic grenade feed that stores grenades deep inside its owner's neck. This deadly machinery lets its owner swallow a grenade and spew it at the enemy three times. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawTagmaton.modExtensions.0.description>Le lanceur d'un grenadier mécanoïde intégré à une mâchoire bionique, avec un chargeur automatique qui stocke les grenades au fond du cou de son porteur. Cette machinerie mortelle permet à son porteur d'avaler une grenade et de la cracher trois fois sur l'ennemi.</MR_MechJawTagmaton.modExtensions.0.description>
+
+  <!-- EN: Rimsenal Faction Pack - Spacer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawTagmaton.modExtensions.1.modName>Rimsenal Faction Pack - Spacer</MR_MechJawTagmaton.modExtensions.1.modName>
+
+  <!-- EN: Tagmaton -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawTagmaton.modExtensions.1.mech>tagmaton</MR_MechJawTagmaton.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJawTagmaton.stages.uncontrolled.label>non contrôlé</MR_MechJawTagmaton.stages.uncontrolled.label>
+
+  <!-- EN: krambon's mortar corrector -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechEarKrambon.label>correcteur de mortier de krambon</MR_MechEarKrambon.label>
+
+  <!-- EN: a krambon's mortar corrector -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechEarKrambon.labelNoun>un correcteur de mortier de krambon</MR_MechEarKrambon.labelNoun>
+
+  <!-- EN: The targeting module of a Krambon, the walking mortar, rebuilt into a bionic ear. It listens to every shell's flight and corrects the next one, so any mortar its owner mans lands right where it is aimed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEarKrambon.description>Le module de visée du krambon, le mortier ambulant, reconstruit en oreille bionique. Il écoute le vol de chaque obus et corrige le suivant, si bien que tout mortier servi par son porteur frappe exactement là où il est pointé.</MR_MechEarKrambon.description>
+
+  <!-- EN: biomechanical mortar corrector -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarKrambon.modExtensions.0.label>correcteur de mortier biomécanique</MR_MechEarKrambon.modExtensions.0.label>
+
+  <!-- EN: The targeting module of a walking mortar, rebuilt into a bionic ear. It listens to every shell's flight and corrects the next one, so any mortar its owner mans lands right where it is aimed. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarKrambon.modExtensions.0.description>Le module de visée d'un mortier ambulant, reconstruit en oreille bionique. Il écoute le vol de chaque obus et corrige le suivant, si bien que tout mortier servi par son porteur frappe exactement là où il est pointé.</MR_MechEarKrambon.modExtensions.0.description>
+
+  <!-- EN: Rimsenal Faction Pack - Spacer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarKrambon.modExtensions.1.modName>Rimsenal Faction Pack - Spacer</MR_MechEarKrambon.modExtensions.1.modName>
+
+  <!-- EN: Krambon -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarKrambon.modExtensions.1.mech>krambon</MR_MechEarKrambon.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEarKrambon.stages.uncontrolled.label>non contrôlé</MR_MechEarKrambon.stages.uncontrolled.label>
+
+  <!-- EN: skutaton's intimidator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechJawSkutaton.label>intimidateur de skutaton</MR_MechJawSkutaton.label>
+
+  <!-- EN: a skutaton's intimidator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechJawSkutaton.labelNoun>un intimidateur de skutaton</MR_MechJawSkutaton.labelNoun>
+
+  <!-- EN: The intimidation module of a Skutaton, transformed into artificial vocal cords able to strike terror into an enemy or break the will of even the most unwavering prisoners. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJawSkutaton.description>Le module d'intimidation d'un skutaton, transformé en cordes vocales artificielles capables de semer la terreur chez un ennemi ou de briser la volonté des prisonniers les plus inébranlables.</MR_MechJawSkutaton.description>
+
+  <!-- EN: biomechanical intimidator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSkutaton.modExtensions.0.label>intimidateur biomécanique</MR_MechJawSkutaton.modExtensions.0.label>
+
+  <!-- EN: The intimidation module of a mechanoid brawler, transformed into artificial vocal cords able to strike terror into an enemy or break the will of even the most unwavering prisoners. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSkutaton.modExtensions.0.description>Le module d'intimidation d'un mécanoïde bagarreur, transformé en cordes vocales artificielles capables de semer la terreur chez un ennemi ou de briser la volonté des prisonniers les plus inébranlables.</MR_MechJawSkutaton.modExtensions.0.description>
+
+  <!-- EN: Rimsenal Faction Pack - Spacer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSkutaton.modExtensions.1.modName>Rimsenal Faction Pack - Spacer</MR_MechJawSkutaton.modExtensions.1.modName>
+
+  <!-- EN: Skutaton -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSkutaton.modExtensions.1.mech>skutaton</MR_MechJawSkutaton.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJawSkutaton.stages.uncontrolled.label>non contrôlé</MR_MechJawSkutaton.stages.uncontrolled.label>
+
+  <!-- EN: burned psiloid's emergency shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <MR_MechKidneyPsiloidBurned.label>bouclier d'urgence de psiloïde brûlé</MR_MechKidneyPsiloidBurned.label>
+
+  <!-- EN: a burned psiloid's emergency shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <MR_MechKidneyPsiloidBurned.labelNoun>un bouclier d'urgence de psiloïde brûlé</MR_MechKidneyPsiloidBurned.labelNoun>
+
+  <!-- EN: A burned-out emergency shield. It barely works as a kidney and needs to be replaced. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyPsiloidBurned.description>Un bouclier d'urgence grillé. Il fait à peine office de rein et doit être remplacé.</MR_MechKidneyPsiloidBurned.description>
+
+  <!-- EN: burned biomechanical emergency shield -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyPsiloidBurned.modExtensions.0.label>bouclier d'urgence biomécanique grillé</MR_MechKidneyPsiloidBurned.modExtensions.0.label>
+
+  <!-- EN: A burned-out emergency shield. It barely works as a kidney and needs to be replaced. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyPsiloidBurned.modExtensions.0.description>Un bouclier d'urgence grillé. Il fait à peine office de rein et doit être remplacé.</MR_MechKidneyPsiloidBurned.modExtensions.0.description>
+
+  <!-- EN: surrendered -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_Surrendered.label>reddition</MR_Surrendered.label>
+
+  <!-- EN: Gave up the fight after being intimidated. Lies on the ground until the shock passes. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_Surrendered.description>A abandonné le combat après avoir été intimidé. Reste au sol jusqu'à ce que le choc passe.</MR_Surrendered.description>
+
+  <!-- EN: surrendered -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_Surrendered.labelNoun>reddition</MR_Surrendered.labelNoun>
+
+  <!-- EN: emergency coma -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_EmergencyComa.label>coma d'urgence</MR_EmergencyComa.label>
+
+  <!-- EN: Unconscious after the emergency shield saved this pawn's life. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_EmergencyComa.description>Inconscient après que le bouclier d'urgence lui a sauvé la vie.</MR_EmergencyComa.description>
+
+  <!-- EN: emergency coma -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_EmergencyComa.labelNoun>coma d'urgence</MR_EmergencyComa.labelNoun>
+
+  <!-- EN: emergency shield -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_EmergencyShield.label>bouclier d'urgence</MR_EmergencyShield.label>
+
+  <!-- EN: Can't be hurt or targeted until the shield fades. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_EmergencyShield.description>Ne peut être ni blessé ni visé jusqu'à ce que le bouclier se dissipe.</MR_EmergencyShield.description>
+
+  <!-- EN: emergency shield -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_EmergencyShield.labelNoun>bouclier d'urgence</MR_EmergencyShield.labelNoun>
+
+</LanguageData>

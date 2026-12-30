@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: alcohol warmth (synthesised) -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule.stages.alcohol_warmth_synthesised.label>chaleur de l'alcool (synthétisé)</BM_SpacerAlcoholSynthesizerUtilityModule.stages.alcohol_warmth_synthesised.label>
+
+  <!-- EN: Not as good as a proper drink, but makes me feel relaxed nonetheless. That's good. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <BM_SpacerAlcoholSynthesizerUtilityModule.stages.alcohol_warmth_synthesised.description>Ça ne vaut pas un vrai verre, mais ça me détend quand même. C'est bien.</BM_SpacerAlcoholSynthesizerUtilityModule.stages.alcohol_warmth_synthesised.description>
+
+  <!-- EN: psychite high (synthesised) -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule.stages.psychite_high_synthesised.label>sous l'effet du psychoïde (synthétisé)</BM_SpacerPsychiteSynthesizerUtilityModule.stages.psychite_high_synthesised.label>
+
+  <!-- EN: I'm feeling energized, it's great! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <BM_SpacerPsychiteSynthesizerUtilityModule.stages.psychite_high_synthesised.description>Je déborde d'énergie, c'est génial !</BM_SpacerPsychiteSynthesizerUtilityModule.stages.psychite_high_synthesised.description>
+
+  <!-- EN: smokeleaf high (synthesised) -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule.stages.smokeleaf_high_synthesised.label>sous l'effet du smokeleaf (synthétisé)</BM_SpacerSmokeleafSynthesizerUtilityModule.stages.smokeleaf_high_synthesised.label>
+
+  <!-- EN: Smoking's half the fun, but it's still great, man. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <BM_SpacerSmokeleafSynthesizerUtilityModule.stages.smokeleaf_high_synthesised.description>Fumer, c'est la moitié du plaisir, mais c'est quand même le pied, mec.</BM_SpacerSmokeleafSynthesizerUtilityModule.stages.smokeleaf_high_synthesised.description>
+
+  <!-- EN: go-juice high (synthesised) -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule.stages.gojuice_high_synthesised.label>sous l'effet du Go-Juice (synthétisé)</BM_SpacerGoJuiceSynthesizerUtilityModule.stages.gojuice_high_synthesised.label>
+
+  <!-- EN: Swift and steady, fear me! -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <BM_SpacerGoJuiceSynthesizerUtilityModule.stages.gojuice_high_synthesised.description>Rapide et inébranlable, craignez-moi !</BM_SpacerGoJuiceSynthesizerUtilityModule.stages.gojuice_high_synthesised.description>
+
+</LanguageData>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerHandTalonCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHandTalonCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerHandTalonCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerHandTalonCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: talon -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <BM_SpacerHandTalonCombatModule.comps.HediffComp_VerbGiver.tools.talon.label>griffe</BM_SpacerHandTalonCombatModule.comps.HediffComp_VerbGiver.tools.talon.label>
+
+  <!-- EN: hand talon module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerHandTalonCombatModule.label>module de main griffue</BM_SpacerHandTalonCombatModule.label>
+
+  <!-- EN: An installed hand talon combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerHandTalonCombatModule.description>Un module de combat de main griffue installé.</BM_SpacerHandTalonCombatModule.description>
+
+  <!-- EN: hand talon module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerHandTalonCombatModule.labelNoun>module de main griffue</BM_SpacerHandTalonCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerElbowBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerElbowBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerElbowBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerElbowBladeCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: blade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerElbowBladeCombatModule.comps.HediffComp_VerbGiver.tools.blade.label>lame</BM_SpacerElbowBladeCombatModule.comps.HediffComp_VerbGiver.tools.blade.label>
+
+  <!-- EN: elbow blade module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerElbowBladeCombatModule.label>module de lame de coude</BM_SpacerElbowBladeCombatModule.label>
+
+  <!-- EN: An installed elbow blade combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerElbowBladeCombatModule.description>Un module de combat de lame de coude installé.</BM_SpacerElbowBladeCombatModule.description>
+
+  <!-- EN: elbow blade module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerElbowBladeCombatModule.labelNoun>module de lame de coude</BM_SpacerElbowBladeCombatModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerVenomTalonCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerVenomTalonCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerVenomTalonCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerVenomTalonCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: venom talon -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <BM_SpacerVenomTalonCombatModule.comps.HediffComp_VerbGiver.tools.venom_talon.label>pointe</BM_SpacerVenomTalonCombatModule.comps.HediffComp_VerbGiver.tools.venom_talon.label>
+
+  <!-- EN: venom talon module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerVenomTalonCombatModule.label>module de griffe venimeuse</BM_SpacerVenomTalonCombatModule.label>
+
+  <!-- EN: An installed venom talon combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerVenomTalonCombatModule.description>Un module de combat de griffe venimeuse installé.</BM_SpacerVenomTalonCombatModule.description>
+
+  <!-- EN: venom talon module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerVenomTalonCombatModule.labelNoun>module de griffe venimeuse</BM_SpacerVenomTalonCombatModule.labelNoun>
+
+</LanguageData>

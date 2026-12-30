@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install hunter drone deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_InstallHuman.label>installer un module déployeur de drone chasseur</BM_SpacerHunterDroneDeployerAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a hunter drone deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_InstallHuman.description>Installer un module déployeur de drone chasseur dans l'emplacement de capacité de la partie du corps.</BM_SpacerHunterDroneDeployerAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing hunter drone deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_InstallHuman.jobString>Installe un module déployeur de drone chasseur.</BM_SpacerHunterDroneDeployerAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove hunter drone deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_RemoveFromReplacement.label>retirer un module déployeur de drone chasseur</BM_SpacerHunterDroneDeployerAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove hunter drone deployer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_RemoveFromReplacement.description>Retirer un module déployeur de drone chasseur.</BM_SpacerHunterDroneDeployerAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing hunter drone deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_RemoveFromReplacement.jobString>Retire un module déployeur de drone chasseur.</BM_SpacerHunterDroneDeployerAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install hunter drone deployer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_InstallAnimal.label>installer un module déployeur de drone chasseur</BM_SpacerHunterDroneDeployerAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a hunter drone deployer module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_InstallAnimal.description>Installer un module déployeur de drone chasseur dans l'emplacement de capacité de la partie du corps.</BM_SpacerHunterDroneDeployerAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing hunter drone deployer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHunterDroneDeployerAbilityModule_InstallAnimal.jobString>Installe un module déployeur de drone chasseur.</BM_SpacerHunterDroneDeployerAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

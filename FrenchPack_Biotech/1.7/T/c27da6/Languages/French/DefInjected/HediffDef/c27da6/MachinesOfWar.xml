@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: enforcer's shell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MechSkinEnforcer.label>carapace d'exécuteur</MR_MechSkinEnforcer.label>
+
+  <!-- EN: an enforcer's shell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechSkinEnforcer.labelNoun>une carapace d'exécuteur</MR_MechSkinEnforcer.labelNoun>
+
+  <!-- EN: Built as a formidable soldier, the Enforcer makes a perfect protective shell. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinEnforcer.description>Conçu comme un redoutable soldat, l'exécuteur fait une parfaite carapace de protection.</MR_MechSkinEnforcer.description>
+
+  <!-- EN: biomechanical trooper shell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinEnforcer.modExtensions.0.label>carapace de soldat biomécanique</MR_MechSkinEnforcer.modExtensions.0.label>
+
+  <!-- EN: The plating of a mechanoid built as a formidable soldier makes a perfect protective shell. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinEnforcer.modExtensions.0.description>Le blindage d'un mécanoïde conçu comme un redoutable soldat fait une parfaite carapace de protection.</MR_MechSkinEnforcer.modExtensions.0.description>
+
+  <!-- EN: Machines of War -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinEnforcer.modExtensions.1.modName>Machines of War</MR_MechSkinEnforcer.modExtensions.1.modName>
+
+  <!-- EN: Enforcer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinEnforcer.modExtensions.1.mech>exécuteur</MR_MechSkinEnforcer.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinEnforcer.stages.uncontrolled.label>non contrôlé</MR_MechSkinEnforcer.stages.uncontrolled.label>
+
+  <!-- EN: demolisher's heavy frame -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechMuscleDemolisher.label>ossature lourde de démolisseur</MR_MechMuscleDemolisher.label>
+
+  <!-- EN: a demolisher's heavy frame -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechMuscleDemolisher.labelNoun>une ossature lourde de démolisseur</MR_MechMuscleDemolisher.labelNoun>
+
+  <!-- EN: The large artificial muscles and dense hydraulics of the Demolisher cannot fit into a regular human body. Installing this implant inevitably forces the body to grow significantly in size. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleDemolisher.description>Les grands muscles artificiels et l'hydraulique dense du démolisseur ne tiennent pas dans un corps humain ordinaire. L'installation de cet implant force inévitablement le corps à grandir nettement.</MR_MechMuscleDemolisher.description>
+
+  <!-- EN: biomechanical heavy frame -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleDemolisher.modExtensions.0.label>ossature lourde biomécanique</MR_MechMuscleDemolisher.modExtensions.0.label>
+
+  <!-- EN: The large artificial muscles and dense hydraulics of a heavy mechanoid cannot fit into a regular human body. Installing this implant inevitably forces the body to grow significantly in size. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleDemolisher.modExtensions.0.description>Les grands muscles artificiels et l'hydraulique dense d'un mécanoïde lourd ne tiennent pas dans un corps humain ordinaire. L'installation de cet implant force inévitablement le corps à grandir nettement.</MR_MechMuscleDemolisher.modExtensions.0.description>
+
+  <!-- EN: Machines of War -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleDemolisher.modExtensions.1.modName>Machines of War</MR_MechMuscleDemolisher.modExtensions.1.modName>
+
+  <!-- EN: Demolisher -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleDemolisher.modExtensions.1.mech>démolisseur</MR_MechMuscleDemolisher.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleDemolisher.stages.uncontrolled.label>non contrôlé</MR_MechMuscleDemolisher.stages.uncontrolled.label>
+
+  <!-- EN: cicada's psy retranslator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechEarCicada.label>retransmetteur psychique de cigale</MR_MechEarCicada.label>
+
+  <!-- EN: a cicada's psy retranslator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechEarCicada.labelNoun>un retransmetteur psychique de cigale</MR_MechEarCicada.labelNoun>
+
+  <!-- EN: The sonic weapons of the Cicada were reprogrammed to work in unison with the body and act as psy retranslators. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEarCicada.description>Les armes soniques de la cigale, reprogrammées pour fonctionner à l'unisson avec le corps et servir de retransmetteurs psychiques.</MR_MechEarCicada.description>
+
+  <!-- EN: biomechanical psy retranslator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarCicada.modExtensions.0.label>retransmetteur psychique biomécanique</MR_MechEarCicada.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's sonic weapons, reprogrammed to work in unison with the body and act as psy retranslators. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarCicada.modExtensions.0.description>Les armes soniques d'un mécanoïde, reprogrammées pour fonctionner à l'unisson avec le corps et servir de retransmetteurs psychiques.</MR_MechEarCicada.modExtensions.0.description>
+
+  <!-- EN: Machines of War -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarCicada.modExtensions.1.modName>Machines of War</MR_MechEarCicada.modExtensions.1.modName>
+
+  <!-- EN: Cicada -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarCicada.modExtensions.1.mech>cigale</MR_MechEarCicada.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEarCicada.stages.uncontrolled.label>non contrôlé</MR_MechEarCicada.stages.uncontrolled.label>
+
+</LanguageData>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: automated defense turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <Gun_AutoWeapon.label>tourelle de défense automatisée</Gun_AutoWeapon.label>
+
+  <!-- EN: A compact short-range shotgun designed to be mounted on a sentry drone. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutoWeapon.description>Un fusil de chasse compact à courte portée conçu pour être monté sur un drone sentinelle.</Gun_AutoWeapon.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutoWeapon.tools.barrel-0.label>canon</Gun_AutoWeapon.tools.barrel-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutoWeapon.tools.barrel-1.label>canon</Gun_AutoWeapon.tools.barrel-1.label>
+
+  <!-- EN: automated defense turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <Gun_AutoWeapon.verbs.Verb_Shoot.label>tourelle de défense automatisée</Gun_AutoWeapon.verbs.Verb_Shoot.label>
+
+  <!-- EN: mini automated defense turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <Gun_MiniAutoWeapon.label>mini-tourelle de défense automatisée</Gun_MiniAutoWeapon.label>
+
+  <!-- EN: A compact short-range shotgun designed to be mounted on a sentry drone. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_MiniAutoWeapon.description>Un fusil de chasse compact à courte portée conçu pour être monté sur un drone sentinelle.</Gun_MiniAutoWeapon.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_MiniAutoWeapon.tools.barrel-0.label>canon</Gun_MiniAutoWeapon.tools.barrel-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_MiniAutoWeapon.tools.barrel-1.label>canon</Gun_MiniAutoWeapon.tools.barrel-1.label>
+
+  <!-- EN: mini automated defense turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <Gun_MiniAutoWeapon.verbs.Verb_Shoot.label>mini-tourelle de défense automatisée</Gun_MiniAutoWeapon.verbs.Verb_Shoot.label>
+
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: smelt mechanoid implant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_SmeltMechImplant.label>fondre un implant mécanoïde</MR_SmeltMechImplant.label>
+
+  <!-- EN: Disassemble and smelt a mechanoid implant to regain all the resources used, except for the mechanoid body. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_SmeltMechImplant.description>Démonter et fondre un implant mécanoïde pour récupérer toutes les ressources utilisées, sauf le corps du mécanoïde.</MR_SmeltMechImplant.description>
+
+  <!-- EN: Smelting mechanoid implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_SmeltMechImplant.jobString>Fond un implant mécanoïde.</MR_SmeltMechImplant.jobString>
+
+</LanguageData>

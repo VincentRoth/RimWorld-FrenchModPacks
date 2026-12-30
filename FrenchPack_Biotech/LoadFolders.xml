@@ -7,6 +7,8 @@
     <li IfModActive="wyr3d.worthlessmechanoids">1.7/T/da8554</li>
     <!-- biotechpatch.1trickpwnyta -->
     <li IfModActive="biotechpatch.1trickpwnyta">1.7/T/5f1e68</li>
+    <!-- sobb.advancedmechanoids -->
+    <li IfModActive="sobb.advancedmechanoids">1.7/T/7c408e</li>
     <!-- mortis.apexmechanoids -->
     <li IfModActive="mortis.apexmechanoids">1.7/T/1a490c</li>
     <!-- neronix17.archotech.genetics -->
@@ -91,6 +93,8 @@
     <li IfModActive="asunib.lazarusmechanisation">1.7/T/d19cc0</li>
     <!-- danzinagri.lessdeadlydependency -->
     <li IfModActive="danzinagri.lessdeadlydependency">1.7/T/2206cd</li>
+    <!-- gogatio.lostfactorymechanoids -->
+    <li IfModActive="gogatio.lostfactorymechanoids">1.7/T/bcd155</li>
     <!-- azzyh.mechchargerbooster -->
     <li IfModActive="azzyh.mechchargerbooster">1.7/T/dad6b8</li>
     <!-- spacemoth.mechtab -->
@@ -101,6 +105,10 @@
     <li IfModActive="lzzd.mechresonance.universalanalysis">1.7/T/c9159c</li>
     <!-- asunib.mechanoidcaravans -->
     <li IfModActive="asunib.mechanoidcaravans">1.7/T/9bd70f</li>
+    <!-- el.invmech -->
+    <li IfModActive="el.invmech">1.7/T/982d72</li>
+    <!-- am.mechanoidrepurposing -->
+    <li IfModActive="am.mechanoidrepurposing">1.7/T/c27da6</li>
     <!-- gogatio.mechanoidupgrades -->
     <li IfModActive="gogatio.mechanoidupgrades">1.7/T/8b5665</li>
     <!-- gogatio.mechanoidupgrades.anomaly -->
@@ -109,6 +117,8 @@
     <li IfModActive="gogatio.mechanoidupgrades.archotech">1.7/T/622a47</li>
     <!-- gondragon.mechanoidwaiter -->
     <li IfModActive="gondragon.mechanoidwaiter">1.7/T/ad9fbd</li>
+    <!-- spino.mechanoidsextraordinaire -->
+    <li IfModActive="spino.mechanoidsextraordinaire">1.7/T/2be394</li>
     <!-- hyaukyuu.mechlinkreinforcement -->
     <li IfModActive="hyaukyuu.mechlinkreinforcement">1.7/T/f491a7</li>
     <!-- leo.mechscommandrange.psychicsensitivity -->
@@ -117,6 +127,10 @@
     <li IfModActive="jazzberry.mechtechtrader">1.7/T/486940</li>
     <!-- public.learning -->
     <li IfModActive="public.learning">1.7/T/6bd98d</li>
+    <!-- cupofcoffee.mlm -->
+    <li IfModActive="cupofcoffee.mlm">1.7/T/2499b4</li>
+    <!-- zal.moremechanoids -->
+    <li IfModActive="zal.moremechanoids">1.7/T/32e1ef</li>
     <!-- bardez.biotech.necrogeneextractor -->
     <li IfModActive="bardez.biotech.necrogeneextractor">1.7/T/b42be9</li>
     <!-- huurin.nonlethalripscanner -->
@@ -125,6 +139,8 @@
     <li IfModActive="redundant.oopsallgenepacks">1.7/T/15b118</li>
     <!-- zal.orphanageanddaycare -->
     <li IfModActive="zal.orphanageanddaycare">1.7/T/eea272</li>
+    <!-- pphhyy.expandedmechsscyther -->
+    <li IfModActive="pphhyy.expandedmechsscyther">1.7/T/526520</li>
     <!-- carriedactyl.pregnancyattitude -->
     <li IfModActive="carriedactyl.pregnancyattitude">1.7/T/0c1696</li>
     <!-- halicade.psilocapgenes -->
@@ -145,6 +161,8 @@
     <li IfModActive="zilla.fertilityinfo">1.7/T/3b0d2b</li>
     <!-- sinner.xenotype.bun -->
     <li IfModActive="sinner.xenotype.bun">1.7/T/a92f5c</li>
+    <!-- sov.det.surrogatemech -->
+    <li IfModActive="sov.det.surrogatemech">1.7/T/a28f02</li>
     <!-- addie.brimstoneangels -->
     <li IfModActive="addie.brimstoneangels">1.7/T/58b46f</li>
     <!-- addie.spiralbornxenotype -->
@@ -165,10 +183,16 @@
     <li IfModActive="zhuma.xenotypesummary">1.7/T/e14698</li>
     <!-- gege.xenotypexenogerms -->
     <li IfModActive="gege.xenotypexenogerms">1.7/T/44efea</li>
+    <!-- commun am.mechanoidhivestyle + am.mechanoidrepurposing -->
+    <li IfModActive="am.mechanoidhivestyle,am.mechanoidrepurposing">1.7/T/256d3e</li>
+    <!-- el.invmech sans ceteam.combatextended -->
+    <li IfModActive="el.invmech" IfModNotActive="ceteam.combatextended">1.7/T/2c9bc5</li>
     <!-- commun cruesoe.progressionlessrobotics + ferny.progressionrobotics2 + mortis.apexmechanoids -->
     <li IfModActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2,mortis.apexmechanoids">1.7/T/36bab0</li>
     <!-- det.brawnum avec danzinagri.mmmm.rebalances.genetics -->
     <li IfModActive="det.brawnum" IfModActiveAll="danzinagri.mmmm.rebalances.genetics">1.7/T/48b937</li>
+    <!-- el.invmech avec ceteam.combatextended -->
+    <li IfModActive="ceteam.combatextended" IfModActiveAll="el.invmech">1.7/T/4aa973</li>
     <!-- gogatio.mechanoidupgrades sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
     <li IfModActive="gogatio.mechanoidupgrades" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">1.7/T/4cc653</li>
     <!-- vanillaracesexpanded.fungoid avec biomesteam.geneticsmushkin -->
@@ -193,6 +217,8 @@
     <li IfModActive="mortis.apexmechanoids" IfModActiveAll="ferny.progressionrobotics2">1.7/T/cd8962</li>
     <!-- commun erin.auronyabiotech + oskarpotocki.vanillafactionsexpanded.core -->
     <li IfModActive="erin.auronyabiotech,oskarpotocki.vanillafactionsexpanded.core">1.7/T/d0540c</li>
+    <!-- commun icc.fov.orbiter + zal.moremechanoids -->
+    <li IfModActive="icc.fov.orbiter,zal.moremechanoids">1.7/T/e5ff6d</li>
     <!-- mortis.apexmechanoids sans cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
     <li IfModActive="mortis.apexmechanoids" IfModNotActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">1.7/T/f95b89</li>
   </v1.7>

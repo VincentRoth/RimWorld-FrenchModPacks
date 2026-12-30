@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: internal charge blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Gun_ChargeBlasterInternal.label>blaster à charge interne</Gun_ChargeBlasterInternal.label>
+
+  <!-- EN: Charged-shot blaster for area suppressive fire. Mechanoid-built. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_ChargeBlasterInternal.description>Un blaster à impulsion d'énergie pour les tirs de suppression. De fabrication mécanoïde.</Gun_ChargeBlasterInternal.description>
+
+  <!-- EN: internal charge blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Gun_ChargeBlasterInternal.verbs.Verb_Shoot.label>blaster à charge interne</Gun_ChargeBlasterInternal.verbs.Verb_Shoot.label>
+
+  <!-- EN: flame -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <Bullet_FlameThrower.label>flamme</Bullet_FlameThrower.label>
+
+  <!-- EN: mechanoid flamethrower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MechanoidFlameThrower.label>lance-flammes mécanoïde</MechanoidFlameThrower.label>
+
+  <!-- EN: A built in flamethrower. Mechanoid-built. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MechanoidFlameThrower.description>Un lance-flammes intégré. De fabrication mécanoïde.</MechanoidFlameThrower.description>
+
+  <!-- EN: mechanoid flamethrower -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MechanoidFlameThrower.verbs.Verb_Shoot.label>lance-flammes mécanoïde</MechanoidFlameThrower.verbs.Verb_Shoot.label>
+
+  <!-- EN: boom boom -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <BoomBoom.label>boum boum</BoomBoom.label>
+
+  <!-- EN: mechanoid boom -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MechanoidBoom.label>boum mécanoïde</MechanoidBoom.label>
+
+  <!-- EN: This part goes BOOM! -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MechanoidBoom.description>Cette pièce fait BOUM !</MechanoidBoom.description>
+
+  <!-- EN: explode -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MechanoidBoom.verbs.explode.label>exploser</MechanoidBoom.verbs.explode.label>
+
+</LanguageData>

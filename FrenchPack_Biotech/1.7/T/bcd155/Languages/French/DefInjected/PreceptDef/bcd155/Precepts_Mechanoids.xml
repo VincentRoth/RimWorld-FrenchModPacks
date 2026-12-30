@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prevails -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_MechanoidLabor_Prevail.label>dominant</LFM_MechanoidLabor_Prevail.label>
+
+  <!-- EN: Work is mechanoid's employment. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_MechanoidLabor_Prevail.description>Le travail est l'affaire des mécanoïdes.</LFM_MechanoidLabor_Prevail.description>
+
+  <!-- EN: accelerated -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_MechForming_Accelerated.label>accélérée</LFM_MechForming_Accelerated.label>
+
+  <!-- EN: All mechanoids are gestating faster. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_MechForming_Accelerated.description>Tous les mécanoïdes sont produits plus rapidement.</LFM_MechForming_Accelerated.description>
+
+  <!-- EN: required -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_Mechanoids_Required.label>requis</LFM_Mechanoids_Required.label>
+
+  <!-- EN: We should have as much mechanoids as possible, because they help us both in fight and in labor. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_Mechanoids_Required.description>Nous devrions avoir autant de mécanoïdes que possible, car ils nous aident au combat comme au travail.</LFM_Mechanoids_Required.description>
+
+  <!-- EN: No mechanoids -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.0>Aucun mécanoïde</LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.0>
+
+  <!-- EN: Scarce mechanoids {STAGE1} -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Conserver tels quels : {STAGE1} -->
+  <LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.1>Très peu de mécanoïdes {STAGE1}</LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.1>
+
+  <!-- EN: Few mechanoids {STAGE2} -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Conserver tels quels : {STAGE2} -->
+  <LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.2>Peu de mécanoïdes {STAGE2}</LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.2>
+
+  <!-- EN: Some mechanoids {STAGE3} -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Conserver tels quels : {STAGE3} -->
+  <LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.3>Quelques mécanoïdes {STAGE3}</LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.3>
+
+  <!-- EN: Enough mechanoids {STAGE4} -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Conserver tels quels : {STAGE4} -->
+  <LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.4>Assez de mécanoïdes {STAGE4}</LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.4>
+
+  <!-- EN: Lot of mechanoids {STAGE5} -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Conserver tels quels : {STAGE5} -->
+  <LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.5>Beaucoup de mécanoïdes {STAGE5}</LFM_Mechanoids_Required.comps.0.thoughtStageDescriptions.5>
+
+  <!-- EN: Is mechanitor -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_Mechanoids_Required.comps.1.thoughtStageDescriptions.0>Est méchanitor</LFM_Mechanoids_Required.comps.1.thoughtStageDescriptions.0>
+
+  <!-- EN: acceptable -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mechanoids_Acceptable.label>acceptable</LFM_Mechanoids_Acceptable.label>
+
+  <!-- EN: There is nothing bad in mechanoids. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_Mechanoids_Acceptable.description>Il n'y a rien de mal à avoir des mécanoïdes.</LFM_Mechanoids_Acceptable.description>
+
+  <!-- EN: horrible -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_Mechanoids_Horrible.label>horrible</LFM_Mechanoids_Horrible.label>
+
+  <!-- EN: This awful machines are stain of humanity on perfect nature. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_Mechanoids_Horrible.description>Ces affreuses machines sont la souillure de l'humanité sur une nature parfaite.</LFM_Mechanoids_Horrible.description>
+
+  <!-- EN: No mechanoids -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_Mechanoids_Horrible.comps.0.thoughtStageDescriptions.0>Aucun mécanoïde</LFM_Mechanoids_Horrible.comps.0.thoughtStageDescriptions.0>
+
+  <!-- EN: Mechanoids nearby -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <LFM_Mechanoids_Horrible.comps.0.thoughtStageDescriptions.1>Mécanoïdes à proximité</LFM_Mechanoids_Horrible.comps.0.thoughtStageDescriptions.1>
+
+</LanguageData>

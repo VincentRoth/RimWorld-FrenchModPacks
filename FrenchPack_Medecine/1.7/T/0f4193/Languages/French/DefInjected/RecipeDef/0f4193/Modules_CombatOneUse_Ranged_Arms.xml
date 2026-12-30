@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install doomsday rocket launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_InstallHuman.label>installer un module lance-roquettes apocalyptique</BM_SpacerDoomsdayRocketLauncherCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a doomsday rocket launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_InstallHuman.description>Installer un module lance-roquettes apocalyptique dans l'emplacement de combat de la partie du corps.</BM_SpacerDoomsdayRocketLauncherCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing doomsday rocket launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_InstallHuman.jobString>Installe un module lance-roquettes apocalyptique.</BM_SpacerDoomsdayRocketLauncherCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove doomsday rocket launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_RemoveFromReplacement.label>retirer un module lance-roquettes apocalyptique</BM_SpacerDoomsdayRocketLauncherCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove doomsday rocket launcher module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_RemoveFromReplacement.description>Retirer un module lance-roquettes apocalyptique.</BM_SpacerDoomsdayRocketLauncherCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing doomsday rocket launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_RemoveFromReplacement.jobString>Retire un module lance-roquettes apocalyptique.</BM_SpacerDoomsdayRocketLauncherCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install doomsday rocket launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_InstallAnimal.label>installer un module lance-roquettes apocalyptique</BM_SpacerDoomsdayRocketLauncherCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a doomsday rocket launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_InstallAnimal.description>Installer un module lance-roquettes apocalyptique dans l'emplacement de combat de la partie du corps.</BM_SpacerDoomsdayRocketLauncherCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing doomsday rocket launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDoomsdayRocketLauncherCombatModule_InstallAnimal.jobString>Installe un module lance-roquettes apocalyptique.</BM_SpacerDoomsdayRocketLauncherCombatModule_InstallAnimal.jobString>
+
+</LanguageData>

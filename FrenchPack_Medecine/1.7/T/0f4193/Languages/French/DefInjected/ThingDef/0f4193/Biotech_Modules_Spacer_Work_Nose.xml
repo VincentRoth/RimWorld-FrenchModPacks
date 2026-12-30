@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMechsensorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMechsensorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMechsensorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerMechsensorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: mechsensor module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerMechsensorWorkModule.label>module mécacapteur</BM_SpacerMechsensorWorkModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a nose or any compatible artificial nose replacement. This particular model comes with advanced sensors that detect and analyze even the most subtle of changes in a mech gestator's assembler fluid which makes it significantly easier to adjust and calibrate a gestation or resurrection cycle for maximum efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMechsensorWorkModule.description>Un dispositif de haute technologie qui peut être installé dans le nez ou dans tout nez artificiel compatible. Ce modèle est doté de capteurs avancés qui détectent et analysent les changements les plus subtils dans le fluide d'assemblage d'un gestator, ce qui facilite nettement le réglage et le calibrage d'un cycle de gestation ou de résurrection pour une efficacité maximale.</BM_SpacerMechsensorWorkModule.description>
+
+</LanguageData>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmaslash tail module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerPlasmaslashTailCombatModule.label>module queue tranchante plasmique</BM_SpacerPlasmaslashTailCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto any tail or compatible tail replacement. This particular model is equipped with a retractable plasteel blade along with various skeletal and muscle enhancements that allows an animal to use it in combat as if it were an additional limb regardless of how unfit for fighting its natural tail may be.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPlasmaslashTailCombatModule.description>Un dispositif de haute technologie qui peut être installé sur toute queue ou prothèse de queue compatible. Ce modèle est équipé d'une lame rétractable en plastacier et de diverses améliorations osseuses et musculaires qui permettent à un animal de s'en servir au combat comme d'un membre supplémentaire, si peu faite pour se battre que soit sa queue naturelle.\n\nIl a été amélioré avec des composants d'armes à plasma, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée plasmique.</BM_SpacerPlasmaslashTailCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoslashTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monoslash tail module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerMonoslashTailCombatModule.label>module queue tranchante monomoléculaire</BM_SpacerMonoslashTailCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto any tail or compatible tail replacement. This particular model is equipped with a retractable plasteel blade along with various skeletal and muscle enhancements that allows an animal to use it in combat as if it were an additional limb regardless of how unfit for fighting its natural tail may be.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMonoslashTailCombatModule.description>Un dispositif de haute technologie qui peut être installé sur toute queue ou prothèse de queue compatible. Ce modèle est équipé d'une lame rétractable en plastacier et de diverses améliorations osseuses et musculaires qui permettent à un animal de s'en servir au combat comme d'un membre supplémentaire, si peu faite pour se battre que soit sa queue naturelle.\n\nIl a été amélioré avec des composants d'armes monomoléculaires, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée mono-moléculaire.</BM_SpacerMonoslashTailCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeustrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerZeustrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerZeustrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerZeustrikeTailCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: zeustrike tail module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerZeustrikeTailCombatModule.label>module queue percutante de Zeus</BM_SpacerZeustrikeTailCombatModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto any tail or compatible tail replacement. This particular model is equipped with multiple layers of thick metal plates that let it act as a powerful blunt weapon along with various skeletal and muscle enhancements that allows an animal to use it in combat as if it were an additional limb regardless of how unfit for fighting its natural tail may be.\n\nIt has been enhanced using zeus weapon components, resulting in combat performance and effectiveness comparable to that of a zeushammer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerZeustrikeTailCombatModule.description>Un dispositif de haute technologie qui peut être installé sur toute queue ou prothèse de queue compatible. Ce modèle est équipé de plusieurs couches d'épaisses plaques de métal, qui en font une puissante arme contondante, et de diverses améliorations osseuses et musculaires qui permettent à un animal de s'en servir au combat comme d'un membre supplémentaire, si peu faite pour se battre que soit sa queue naturelle.\n\nIl a été amélioré avec des composants d'armes de Zeus, ce qui lui donne des performances et une efficacité au combat comparables à celles d'un marteau de Zeus.</BM_SpacerZeustrikeTailCombatModule.description>
+
+</LanguageData>

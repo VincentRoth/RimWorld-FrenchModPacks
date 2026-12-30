@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerLowShieldDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: low-shield deployer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerLowShieldDeployerAbilityModule.label>module déployeur de bouclier bas</BM_SpacerLowShieldDeployerAbilityModule.label>
+
+  <!-- EN: An installed low-shield deployer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerLowShieldDeployerAbilityModule.description>Un module de capacité déployeur de bouclier bas installé.</BM_SpacerLowShieldDeployerAbilityModule.description>
+
+  <!-- EN: low-shield deployer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerLowShieldDeployerAbilityModule.labelNoun>module déployeur de bouclier bas</BM_SpacerLowShieldDeployerAbilityModule.labelNoun>
+
+</LanguageData>

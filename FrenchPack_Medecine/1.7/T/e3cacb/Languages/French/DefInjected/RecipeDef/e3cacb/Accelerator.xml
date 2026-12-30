@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install cellcycle accelerator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <InstallCellcycleAccelerator.label>installer un accélérateur de cycle cellulaire</InstallCellcycleAccelerator.label>
+
+  <!-- EN: Install Cellcycle Accelerator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallCellcycleAccelerator.description>Installer un accélérateur de cycle cellulaire.</InstallCellcycleAccelerator.description>
+
+  <!-- EN: Installing cellcycle accelerator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallCellcycleAccelerator.jobString>Installe un accélérateur de cycle cellulaire.</InstallCellcycleAccelerator.jobString>
+
+  <!-- EN: remove cellcycle accelerator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <RemoveCellcycleAccelerator.label>retirer un accélérateur de cycle cellulaire</RemoveCellcycleAccelerator.label>
+
+  <!-- EN: Remove cellcycle accelerator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveCellcycleAccelerator.description>Retirer un accélérateur de cycle cellulaire.</RemoveCellcycleAccelerator.description>
+
+  <!-- EN: Removing cellcycle accelerator. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveCellcycleAccelerator.jobString>Retire un accélérateur de cycle cellulaire.</RemoveCellcycleAccelerator.jobString>
+
+</LanguageData>

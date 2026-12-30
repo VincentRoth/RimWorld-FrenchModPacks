@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOverdoseImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerOverdoseImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Drug overdose -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOverdoseImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Overdose</BM_SpacerOverdoseImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOverdoseImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerOverdoseImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOverdoseImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerOverdoseImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: overdose immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerOverdoseImmunizerSupportModule.label>module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule.label>
+
+  <!-- EN: An installed overdose immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerOverdoseImmunizerSupportModule.description>Un module de soutien immunisant contre les overdoses installé.</BM_SpacerOverdoseImmunizerSupportModule.description>
+
+  <!-- EN: overdose immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerOverdoseImmunizerSupportModule.labelNoun>module immunisant contre les overdoses</BM_SpacerOverdoseImmunizerSupportModule.labelNoun>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerScariaImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerScariaImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Scaria -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerScariaImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Scaria</BM_SpacerScariaImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerScariaImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerScariaImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerScariaImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerScariaImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: scaria immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_SpacerScariaImmunizerSupportModule.label>module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule.label>
+
+  <!-- EN: An installed scaria immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerScariaImmunizerSupportModule.description>Un module de soutien immunisant contre la scaria installé.</BM_SpacerScariaImmunizerSupportModule.description>
+
+  <!-- EN: scaria immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_SpacerScariaImmunizerSupportModule.labelNoun>module immunisant contre la scaria</BM_SpacerScariaImmunizerSupportModule.labelNoun>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlagueImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerPlagueImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Plague -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlagueImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Peste</BM_SpacerPlagueImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlagueImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlagueImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlagueImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerPlagueImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plague immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_SpacerPlagueImmunizerSupportModule.label>module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule.label>
+
+  <!-- EN: An installed plague immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPlagueImmunizerSupportModule.description>Un module de soutien immunisant contre la peste installé.</BM_SpacerPlagueImmunizerSupportModule.description>
+
+  <!-- EN: plague immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BM_SpacerPlagueImmunizerSupportModule.labelNoun>module immunisant contre la peste</BM_SpacerPlagueImmunizerSupportModule.labelNoun>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMalariaImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerMalariaImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Malaria -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMalariaImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Malaria</BM_SpacerMalariaImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMalariaImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMalariaImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMalariaImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerMalariaImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: malaria immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BM_SpacerMalariaImmunizerSupportModule.label>module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule.label>
+
+  <!-- EN: An installed malaria immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMalariaImmunizerSupportModule.description>Un module de soutien immunisant contre la malaria installé.</BM_SpacerMalariaImmunizerSupportModule.description>
+
+  <!-- EN: malaria immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BM_SpacerMalariaImmunizerSupportModule.labelNoun>module immunisant contre la malaria</BM_SpacerMalariaImmunizerSupportModule.labelNoun>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerSleepingSicknessImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Sleeping Sickness -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSleepingSicknessImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerSleepingSicknessImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: sleeping sickness immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.label>module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule.label>
+
+  <!-- EN: An installed sleeping sickness immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.description>Un module de soutien immunisant contre la maladie du sommeil installé.</BM_SpacerSleepingSicknessImmunizerSupportModule.description>
+
+  <!-- EN: sleeping sickness immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <BM_SpacerSleepingSicknessImmunizerSupportModule.labelNoun>module immunisant contre la maladie du sommeil</BM_SpacerSleepingSicknessImmunizerSupportModule.labelNoun>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerGutWormsImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerGutWormsImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n -Gut Worms -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerGutWormsImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n -Vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerGutWormsImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerGutWormsImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerGutWormsImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerGutWormsImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: gut worms immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerGutWormsImmunizerSupportModule.label>module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule.label>
+
+  <!-- EN: An installed gut worms immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerGutWormsImmunizerSupportModule.description>Un module de soutien immunisant contre les vers intestinaux installé.</BM_SpacerGutWormsImmunizerSupportModule.description>
+
+  <!-- EN: gut worms immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerGutWormsImmunizerSupportModule.labelNoun>module immunisant contre les vers intestinaux</BM_SpacerGutWormsImmunizerSupportModule.labelNoun>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerMuscleParasitesImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n -Muscle Parasites -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n -Parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMuscleParasitesImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerMuscleParasitesImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: muscle parasites immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.label>module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule.label>
+
+  <!-- EN: An installed muscle parasites immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.description>Un module de soutien immunisant contre les parasites musculaires installé.</BM_SpacerMuscleParasitesImmunizerSupportModule.description>
+
+  <!-- EN: muscle parasites immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <BM_SpacerMuscleParasitesImmunizerSupportModule.labelNoun>module immunisant contre les parasites musculaires</BM_SpacerMuscleParasitesImmunizerSupportModule.labelNoun>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFluImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerFluImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n  -Flu -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFluImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n  -Grippe</BM_SpacerFluImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFluImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFluImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFluImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerFluImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: flu immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerFluImmunizerSupportModule.label>module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule.label>
+
+  <!-- EN: An installed flu immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerFluImmunizerSupportModule.description>Un module de soutien immunisant contre la grippe installé.</BM_SpacerFluImmunizerSupportModule.description>
+
+  <!-- EN: flu immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_SpacerFluImmunizerSupportModule.labelNoun>module immunisant contre la grippe</BM_SpacerFluImmunizerSupportModule.labelNoun>
+
+  <!-- EN: Provides immunity to: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLungRotImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>Confère une immunité contre :</BM_SpacerLungRotImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtraYellowTitle>
+
+  <!-- EN: \n -Lung Rot -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLungRotImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>\n -Pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule.comps.HediffComp_ExtraTip.tipExtra>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLungRotImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerLungRotImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Support -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerLungRotImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Soutien</BM_SpacerLungRotImmunizerSupportModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: lung rot immunizer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerLungRotImmunizerSupportModule.label>module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule.label>
+
+  <!-- EN: An installed lung rot immunizer support module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerLungRotImmunizerSupportModule.description>Un module de soutien immunisant contre la pourriture pulmonaire installé.</BM_SpacerLungRotImmunizerSupportModule.description>
+
+  <!-- EN: lung rot immunizer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerLungRotImmunizerSupportModule.labelNoun>module immunisant contre la pourriture pulmonaire</BM_SpacerLungRotImmunizerSupportModule.labelNoun>
+
+</LanguageData>

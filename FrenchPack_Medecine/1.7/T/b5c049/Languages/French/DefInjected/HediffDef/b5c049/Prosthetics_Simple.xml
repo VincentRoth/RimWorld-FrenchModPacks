@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prosthetic animal tail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SimpleProstheticTailAnimal.label>prothèse de queue animale</SimpleProstheticTailAnimal.label>
+
+  <!-- EN: a prosthetic animal tail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <SimpleProstheticTailAnimal.labelNoun>une prothèse de queue animale</SimpleProstheticTailAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal tail. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's tail. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticTailAnimal.description>Une prothèse de queue animale installée. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie queue animale.</SimpleProstheticTailAnimal.description>
+
+  <!-- EN: prosthetic animal leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <SimpleProstheticLegAnimal.label>prothèse de jambe animale</SimpleProstheticLegAnimal.label>
+
+  <!-- EN: a prosthetic animal leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SimpleProstheticLegAnimal.labelNoun>une prothèse de jambe animale</SimpleProstheticLegAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal leg. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's leg. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticLegAnimal.description>Une prothèse de jambe animale installée. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie jambe animale.</SimpleProstheticLegAnimal.description>
+
+  <!-- EN: prothetic animal leg -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <SimpleProstheticLegAnimal.comps.HediffComp_VerbGiver.tools.prothetic_animal_leg.label>prothèse de jambe animale</SimpleProstheticLegAnimal.comps.HediffComp_VerbGiver.tools.prothetic_animal_leg.label>
+
+  <!-- EN: prosthetic animal arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <SimpleProstheticArmAnimal.label>prothèse de bras animale</SimpleProstheticArmAnimal.label>
+
+  <!-- EN: a prosthetic animal arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SimpleProstheticArmAnimal.labelNoun>une prothèse de bras animale</SimpleProstheticArmAnimal.labelNoun>
+
+  <!-- EN: An installed prosthetic animal arm. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticArmAnimal.description>Une prothèse de bras animale installée. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à un vrai bras animal.</SimpleProstheticArmAnimal.description>
+
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <SimpleProstheticArmAnimal.comps.HediffComp_VerbGiver.tools.fist.label>poing</SimpleProstheticArmAnimal.comps.HediffComp_VerbGiver.tools.fist.label>
+
+  <!-- EN: animal cochlear implant -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <CochlearImplantAnimal.label>prothèse auditive animale</CochlearImplantAnimal.label>
+
+  <!-- EN: an animal cochlear implant -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <CochlearImplantAnimal.labelNoun>une prothèse auditive animale</CochlearImplantAnimal.labelNoun>
+
+  <!-- EN: An installed animal cochlear implant. An external microphone transmits a sound signal to electrodes wrapped around the inner ear's auditory sensing nerves. The electrodes stimulate the nerves according to the sound, creating a sensation of hearing. It's not as good as a natural ear, but it's a lot better than being deaf. Fits all animals. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <CochlearImplantAnimal.description>Une prothèse auditive animale installée. Un microphone externe transmet un signal sonore à des électrodes enroulées autour des nerfs auditifs de l'oreille interne. Les électrodes stimulent les nerfs en fonction du son, créant une sensation d'ouïe. Ce n'est pas aussi bon qu'une oreille naturelle, mais c'est beaucoup mieux que d'être sourd. Convient à tous les animaux.</CochlearImplantAnimal.description>
+
+</LanguageData>

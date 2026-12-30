@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: overclocked -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_Overclocked.label>surcadencé</MR_Overclocked.label>
+
+  <!-- EN: Overclocked to force the implant to function beyond its original factory efficiency. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_Overclocked.description>Surcadencé pour forcer l'implant à dépasser son efficacité d'usine.</MR_Overclocked.description>
+
+  <!-- EN: overclocked -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_Overclocked.labelNoun>surcadencé</MR_Overclocked.labelNoun>
+
+  <!-- EN: overclocked -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_OverclockedNose.label>surcadencé</MR_OverclockedNose.label>
+
+  <!-- EN: Overclocked to force the implant to function beyond its original factory efficiency. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_OverclockedNose.description>Surcadencé pour forcer l'implant à dépasser son efficacité d'usine.</MR_OverclockedNose.description>
+
+  <!-- EN: overclocked -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_OverclockedNose.labelNoun>surcadencé</MR_OverclockedNose.labelNoun>
+
+  <!-- EN: overclocked -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_OverclockedBrain.label>surcadencé</MR_OverclockedBrain.label>
+
+  <!-- EN: Overclocked to force the implant to function beyond its original factory efficiency. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_OverclockedBrain.description>Surcadencé pour forcer l'implant à dépasser son efficacité d'usine.</MR_OverclockedBrain.description>
+
+  <!-- EN: overclocked -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_OverclockedBrain.labelNoun>surcadencé</MR_OverclockedBrain.labelNoun>
+
+  <!-- EN: atmospheric attunement -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_AtmosphericAttunement.label>syntonie atmosphérique</MR_AtmosphericAttunement.label>
+
+  <!-- EN: Attuned to bypass the implant's safeguards and keep its space bonuses working on a planet's surface at half strength. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AtmosphericAttunement.description>Réglé pour contourner les sécurités de l'implant et conserver ses bonus spatiaux à la surface d'une planète, à moitié de leur puissance.</MR_AtmosphericAttunement.description>
+
+  <!-- EN: atmospheric attunement -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_AtmosphericAttunement.labelNoun>syntonie atmosphérique</MR_AtmosphericAttunement.labelNoun>
+
+  <!-- EN: firewall -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkFirewall.label>pare-feu</MR_LinkFirewall.label>
+
+  <!-- EN: Military-grade encryption that keeps malicious code out of the neural link and its implants. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_LinkFirewall.description>Un chiffrement de qualité militaire qui tient tout code malveillant à l'écart du lien neuronal et de ses implants.</MR_LinkFirewall.description>
+
+  <!-- EN: basic -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_LinkFirewall.stages.basic.label>basique</MR_LinkFirewall.stages.basic.label>
+
+  <!-- EN: standard -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkFirewall.stages.standard.label>standard</MR_LinkFirewall.stages.standard.label>
+
+  <!-- EN: high -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_LinkFirewall.stages.high.label>supérieur</MR_LinkFirewall.stages.high.label>
+
+  <!-- EN: firewall -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkFirewall.labelNoun>pare-feu</MR_LinkFirewall.labelNoun>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_LinkNeuralHighways.label>autoroutes neuronales</MR_LinkNeuralHighways.label>
+
+  <!-- EN: Doubled signal lines along the neural link that carry the body's signals faster than any natural spine. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_LinkNeuralHighways.description>Des lignes de signal doublées le long du lien neuronal, qui transmettent les signaux du corps plus vite que n'importe quelle colonne vertébrale naturelle.</MR_LinkNeuralHighways.description>
+
+  <!-- EN: basic -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_LinkNeuralHighways.stages.basic.label>basique</MR_LinkNeuralHighways.stages.basic.label>
+
+  <!-- EN: standard -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkNeuralHighways.stages.standard.label>standard</MR_LinkNeuralHighways.stages.standard.label>
+
+  <!-- EN: high -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_LinkNeuralHighways.stages.high.label>supérieur</MR_LinkNeuralHighways.stages.high.label>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_LinkNeuralHighways.labelNoun>autoroutes neuronales</MR_LinkNeuralHighways.labelNoun>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_NeuralHighwaysHp1.description>Points de vie supplémentaires pour cette partie du corps.</MR_NeuralHighwaysHp1.description>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_NeuralHighwaysHp1.label>autoroutes neuronales</MR_NeuralHighwaysHp1.label>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_NeuralHighwaysHp1.labelNoun>autoroutes neuronales</MR_NeuralHighwaysHp1.labelNoun>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_NeuralHighwaysHp2.description>Points de vie supplémentaires pour cette partie du corps.</MR_NeuralHighwaysHp2.description>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_NeuralHighwaysHp2.label>autoroutes neuronales</MR_NeuralHighwaysHp2.label>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_NeuralHighwaysHp2.labelNoun>autoroutes neuronales</MR_NeuralHighwaysHp2.labelNoun>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_NeuralHighwaysHp3.description>Points de vie supplémentaires pour cette partie du corps.</MR_NeuralHighwaysHp3.description>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_NeuralHighwaysHp3.label>autoroutes neuronales</MR_NeuralHighwaysHp3.label>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_NeuralHighwaysHp3.labelNoun>autoroutes neuronales</MR_NeuralHighwaysHp3.labelNoun>
+
+  <!-- EN: lazarus protocol -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_LinkLazarus.label>protocole Lazare</MR_LinkLazarus.label>
+
+  <!-- EN: Mechanites seeded along the neural link that rebuild the tissue around it, one wound at a time, even old scars. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_LinkLazarus.description>Des mécanites semées le long du lien neuronal, qui reconstruisent les tissus alentour une blessure à la fois, même les vieilles cicatrices.</MR_LinkLazarus.description>
+
+  <!-- EN: basic -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_LinkLazarus.stages.basic.label>basique</MR_LinkLazarus.stages.basic.label>
+
+  <!-- EN: standard -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkLazarus.stages.standard.label>standard</MR_LinkLazarus.stages.standard.label>
+
+  <!-- EN: high -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_LinkLazarus.stages.high.label>supérieur</MR_LinkLazarus.stages.high.label>
+
+  <!-- EN: lazarus protocol -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_LinkLazarus.labelNoun>protocole Lazare</MR_LinkLazarus.labelNoun>
+
+  <!-- EN: short-range intercom -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_LinkIntercom.label>intercom à courte portée</MR_LinkIntercom.label>
+
+  <!-- EN: A radio receiver built into the skull and wired straight to the brain, for hands-free control and communication. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_LinkIntercom.description>Un récepteur radio intégré au crâne et relié directement au cerveau, pour un contrôle et une communication mains libres.</MR_LinkIntercom.description>
+
+  <!-- EN: basic -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_LinkIntercom.stages.basic.label>basique</MR_LinkIntercom.stages.basic.label>
+
+  <!-- EN: standard -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkIntercom.stages.standard.label>standard</MR_LinkIntercom.stages.standard.label>
+
+  <!-- EN: high -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_LinkIntercom.stages.high.label>supérieur</MR_LinkIntercom.stages.high.label>
+
+  <!-- EN: short-range intercom -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_LinkIntercom.labelNoun>intercom à courte portée</MR_LinkIntercom.labelNoun>
+
+  <!-- EN: ability harmonizer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_LinkAbilityHarmonizer.label>harmoniseur de capacités</MR_LinkAbilityHarmonizer.label>
+
+  <!-- EN: An ocular harmonizer chip that synchronizes its host's will with their implants' capabilities, bringing greater cooperation between the two. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_LinkAbilityHarmonizer.description>Une puce d'harmonisation oculaire qui synchronise la volonté de son porteur avec les capacités de ses implants et améliore la coopération entre les deux.</MR_LinkAbilityHarmonizer.description>
+
+  <!-- EN: basic -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_LinkAbilityHarmonizer.stages.basic.label>basique</MR_LinkAbilityHarmonizer.stages.basic.label>
+
+  <!-- EN: standard -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkAbilityHarmonizer.stages.standard.label>standard</MR_LinkAbilityHarmonizer.stages.standard.label>
+
+  <!-- EN: high -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_LinkAbilityHarmonizer.stages.high.label>supérieur</MR_LinkAbilityHarmonizer.stages.high.label>
+
+  <!-- EN: ability harmonizer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_LinkAbilityHarmonizer.labelNoun>harmoniseur de capacités</MR_LinkAbilityHarmonizer.labelNoun>
+
+  <!-- EN: psionic coordinator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_LinkPsionicCoordinator.label>coordinateur psionique</MR_LinkPsionicCoordinator.label>
+
+  <!-- EN: A psionic coordination chip that acts as an antenna for its owner, strengthening their psychic presence and capabilities. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_LinkPsionicCoordinator.description>Une puce de coordination psionique qui sert d'antenne à son porteur et renforce sa présence et ses capacités psychiques.</MR_LinkPsionicCoordinator.description>
+
+  <!-- EN: basic -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_LinkPsionicCoordinator.stages.basic.label>basique</MR_LinkPsionicCoordinator.stages.basic.label>
+
+  <!-- EN: standard -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkPsionicCoordinator.stages.standard.label>standard</MR_LinkPsionicCoordinator.stages.standard.label>
+
+  <!-- EN: high -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_LinkPsionicCoordinator.stages.high.label>supérieur</MR_LinkPsionicCoordinator.stages.high.label>
+
+  <!-- EN: psionic coordinator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_LinkPsionicCoordinator.labelNoun>coordinateur psionique</MR_LinkPsionicCoordinator.labelNoun>
+
+  <!-- EN: mood amplifier -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_LinkMoodAmplifier.label>amplificateur d'humeur</MR_LinkMoodAmplifier.label>
+
+  <!-- EN: An extrasensory amplification chip that alters its owner's brain chemistry, making good feelings stronger, bad ones weaker, and inspirations much more frequent. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_LinkMoodAmplifier.description>Une puce d'amplification extrasensorielle qui modifie la chimie cérébrale de son porteur : les bonnes émotions sont plus fortes, les mauvaises plus faibles et les inspirations bien plus fréquentes.</MR_LinkMoodAmplifier.description>
+
+  <!-- EN: basic -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_LinkMoodAmplifier.stages.basic.label>basique</MR_LinkMoodAmplifier.stages.basic.label>
+
+  <!-- EN: standard -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkMoodAmplifier.stages.standard.label>standard</MR_LinkMoodAmplifier.stages.standard.label>
+
+  <!-- EN: high -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_LinkMoodAmplifier.stages.high.label>supérieur</MR_LinkMoodAmplifier.stages.high.label>
+
+  <!-- EN: mood amplifier -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_LinkMoodAmplifier.labelNoun>amplificateur d'humeur</MR_LinkMoodAmplifier.labelNoun>
+
+  <!-- EN: psyflux projector -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_LinkPsyfluxProjector.label>projecteur de psyflux</MR_LinkPsyfluxProjector.label>
+
+  <!-- EN: A psyflux projection chip that blurs the perception of anyone who means its owner harm, distorting their sense of reality until the wearer seems no more than a ghost. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_LinkPsyfluxProjector.description>Une puce de projection de psyflux qui brouille la perception de quiconque veut du mal à son porteur et déforme son sens de la réalité, jusqu'à ce que le porteur ne semble plus être qu'un fantôme.</MR_LinkPsyfluxProjector.description>
+
+  <!-- EN: basic -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_LinkPsyfluxProjector.stages.basic.label>basique</MR_LinkPsyfluxProjector.stages.basic.label>
+
+  <!-- EN: standard -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_LinkPsyfluxProjector.stages.standard.label>standard</MR_LinkPsyfluxProjector.stages.standard.label>
+
+  <!-- EN: high -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_LinkPsyfluxProjector.stages.high.label>supérieur</MR_LinkPsyfluxProjector.stages.high.label>
+
+  <!-- EN: psyflux projector -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_LinkPsyfluxProjector.labelNoun>projecteur de psyflux</MR_LinkPsyfluxProjector.labelNoun>
+
+</LanguageData>

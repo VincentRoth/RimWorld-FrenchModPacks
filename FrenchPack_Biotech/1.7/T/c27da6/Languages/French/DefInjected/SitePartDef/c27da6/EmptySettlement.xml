@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {FACTION_name} camp -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Conserver tels quels : {FACTION_name} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_EmptySettlement.label>camp ({FACTION_name})</MR_EmptySettlement.label>
+
+  <!-- EN: No movement can be seen from a distance, and nobody answers our calls. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MR_EmptySettlement.description>Aucun mouvement n'est visible de loin, et personne ne répond à nos appels.</MR_EmptySettlement.description>
+
+  <!-- EN: Investigate {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_EmptySettlement.approachOrderString>Enquêter sur {0}</MR_EmptySettlement.approachOrderString>
+
+  <!-- EN: Investigating {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_EmptySettlement.approachingReportString>Enquête sur {0}.</MR_EmptySettlement.approachingReportString>
+
+</LanguageData>

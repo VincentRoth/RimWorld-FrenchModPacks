@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechEarCicada.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechEarCicada.jobString>
+
+  <!-- EN: install cicada's psy retranslator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <MR_Install_MR_MechEarCicada.label>installer un retransmetteur psychique de cigale</MR_Install_MR_MechEarCicada.label>
+
+  <!-- EN: Installs a cicada's psy retranslator. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechEarCicada.description>Installe un retransmetteur psychique de cigale.</MR_Install_MR_MechEarCicada.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkinEnforcer.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinEnforcer.jobString>
+
+  <!-- EN: repurpose enforcer (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Gestate_MR_MechSkinEnforcer.label>reconvertir : exécuteur (peau)</MR_Gestate_MR_MechSkinEnforcer.label>
+
+  <!-- EN: Repurpose an Enforcer corpse - Assaulter or Breacher - into an enforcer's shell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkinEnforcer.description>Reconvertir un cadavre d'exécuteur - Assaillant ou Perceur - en carapace d'exécuteur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinEnforcer.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechMuscleDemolisher.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscleDemolisher.jobString>
+
+  <!-- EN: repurpose demolisher (muscle) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Gestate_MR_MechMuscleDemolisher.label>reconvertir : démolisseur (muscle)</MR_Gestate_MR_MechMuscleDemolisher.label>
+
+  <!-- EN: Repurpose a Demolisher corpse into a demolisher's heavy frame on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechMuscleDemolisher.description>Reconvertir un cadavre de démolisseur en ossature lourde de démolisseur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscleDemolisher.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechEarCicada.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechEarCicada.jobString>
+
+  <!-- EN: repurpose cicada (ear) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Gestate_MR_MechEarCicada.label>reconvertir : cigale (oreille)</MR_Gestate_MR_MechEarCicada.label>
+
+  <!-- EN: Repurpose a Cicada corpse into a cicada's psy retranslator on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechEarCicada.description>Reconvertir un cadavre de cigale en retransmetteur psychique de cigale avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechEarCicada.description>
+
+</LanguageData>

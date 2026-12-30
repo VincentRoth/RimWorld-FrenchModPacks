@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMiniTurretGravdroneAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerMiniTurretGravdroneAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: mini-turret gravdrone module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.label>module gravidrone à mini-tourelle</BM_SpacerMiniTurretGravdroneAbilityModule.label>
+
+  <!-- EN: An installed mini-turret gravdrone ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.description>Un module de capacité gravidrone à mini-tourelle installé.</BM_SpacerMiniTurretGravdroneAbilityModule.description>
+
+  <!-- EN: mini-turret gravdrone module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule.labelNoun>module gravidrone à mini-tourelle</BM_SpacerMiniTurretGravdroneAbilityModule.labelNoun>
+
+  <!-- EN: ability warmup -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule_WarmupJammer.label>préparation de la capacité</BM_SpacerMiniTurretGravdroneAbilityModule_WarmupJammer.label>
+
+  <!-- EN: ability warmup -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule_WarmupJammer.labelNoun>préparation de la capacité</BM_SpacerMiniTurretGravdroneAbilityModule_WarmupJammer.labelNoun>
+
+  <!-- EN: The activate gravdrone ability is warming up. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMiniTurretGravdroneAbilityModule_WarmupJammer.description>La capacité d'activation du gravidrone est en cours de préparation.</BM_SpacerMiniTurretGravdroneAbilityModule_WarmupJammer.description>
+
+  <!-- EN: mini-turret gravdrone support -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <BM_CombatGravdrone_MiniTurret.label>appui du gravidrone à mini-tourelle</BM_CombatGravdrone_MiniTurret.label>
+
+  <!-- EN: an active mini-turret gravdrone -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <BM_CombatGravdrone_MiniTurret.labelNoun>un gravidrone à mini-tourelle actif</BM_CombatGravdrone_MiniTurret.labelNoun>
+
+  <!-- EN: A gravdrone equipped with a mini-turret is following this person. It will target any enemies within range. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_CombatGravdrone_MiniTurret.description>Un gravidrone équipé d'une mini-tourelle suit cette personne. Il prend pour cible tout ennemi à sa portée.</BM_CombatGravdrone_MiniTurret.description>
+
+</LanguageData>

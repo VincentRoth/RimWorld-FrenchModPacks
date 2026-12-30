@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: plasmafang -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaFangCombatModule.comps.HediffComp_VerbGiver.tools.plasmafang.label>croc plasmique</BM_SpacerPlasmaFangCombatModule.comps.HediffComp_VerbGiver.tools.plasmafang.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerPlasmaFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmafang module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPlasmaFangCombatModule.label>module croc plasmique</BM_SpacerPlasmaFangCombatModule.label>
+
+  <!-- EN: An installed plasmafang combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerPlasmaFangCombatModule.description>Un module de combat croc plasmique installé.</BM_SpacerPlasmaFangCombatModule.description>
+
+  <!-- EN: plasmafang module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerPlasmaFangCombatModule.labelNoun>module croc plasmique</BM_SpacerPlasmaFangCombatModule.labelNoun>
+
+  <!-- EN: monofang -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoFangCombatModule.comps.HediffComp_VerbGiver.tools.monofang.label>croc monomoléculaire</BM_SpacerMonoFangCombatModule.comps.HediffComp_VerbGiver.tools.monofang.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMonoFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monofang module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerMonoFangCombatModule.label>module croc monomoléculaire</BM_SpacerMonoFangCombatModule.label>
+
+  <!-- EN: An installed monofang combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMonoFangCombatModule.description>Un module de combat croc monomoléculaire installé.</BM_SpacerMonoFangCombatModule.description>
+
+  <!-- EN: monofang module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerMonoFangCombatModule.labelNoun>module croc monomoléculaire</BM_SpacerMonoFangCombatModule.labelNoun>
+
+  <!-- EN: zeusfang -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeusFangCombatModule.comps.HediffComp_VerbGiver.tools.zeusfang.label>croc de Zeus</BM_SpacerZeusFangCombatModule.comps.HediffComp_VerbGiver.tools.zeusfang.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeusFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerZeusFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerZeusFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerZeusFangCombatModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: zeusfang module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerZeusFangCombatModule.label>module croc de Zeus</BM_SpacerZeusFangCombatModule.label>
+
+  <!-- EN: An installed zeusfang combat module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerZeusFangCombatModule.description>Un module de combat croc de Zeus installé.</BM_SpacerZeusFangCombatModule.description>
+
+  <!-- EN: zeusfang module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerZeusFangCombatModule.labelNoun>module croc de Zeus</BM_SpacerZeusFangCombatModule.labelNoun>
+
+</LanguageData>

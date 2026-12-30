@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: process booster -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <LFM_ProcessBoosterImplant.label>amplificateur de processus</LFM_ProcessBoosterImplant.label>
+
+  <!-- EN: An implant which increases a mechanitor's bandwidth and mech's move speed.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <LFM_ProcessBoosterImplant.description>Un implant qui augmente la bande passante d'un méchanitor et la vitesse de déplacement de ses mécanoïdes.\n\nCet implant peut être installé jusqu'à 6 fois pour augmenter son effet.</LFM_ProcessBoosterImplant.description>
+
+  <!-- EN: process booster -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <LFM_ProcessBoosterImplant.labelNoun>amplificateur de processus</LFM_ProcessBoosterImplant.labelNoun>
+
+  <!-- EN: combat sublink -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_CombatSublinkImplant.label>sous-lien de combat</LFM_CombatSublinkImplant.label>
+
+  <!-- EN: A neural implant which increases the shooting accuracy and melee hit chance of any mechanoids controlled by the mechanitor.\n\nThis implant can be installed up to 6 times to increase its effect. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <LFM_CombatSublinkImplant.description>Un implant neural qui augmente la précision de tir et les chances de toucher en mêlée de tous les mécanoïdes contrôlés par le méchanitor.\n\nCet implant peut être installé jusqu'à 6 fois pour augmenter son effet.</LFM_CombatSublinkImplant.description>
+
+  <!-- EN: combat sublink -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_CombatSublinkImplant.labelNoun>sous-lien de combat</LFM_CombatSublinkImplant.labelNoun>
+
+</LanguageData>

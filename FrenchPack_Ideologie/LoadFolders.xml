@@ -99,6 +99,8 @@
     <li IfModActive="sierraonline.zealot">1.7/T/db0134</li>
     <!-- kirby.morereligiousorigins sans trickity.samurai.faction.morereligiousoriginspatch -->
     <li IfModActive="kirby.morereligiousorigins" IfModNotActive="trickity.samurai.faction.morereligiousoriginspatch">1.7/T/1a5843</li>
+    <!-- commun am.mechanoidhivestyle + am.mechanoidrepurposing -->
+    <li IfModActive="am.mechanoidhivestyle,am.mechanoidrepurposing" IfModNotActive="dibolic.FrenchModsPack.Biotech">1.7/T/256d3e</li>
     <!-- commun trickity.samurai.faction + trickity.samurai.faction.styles -->
     <li IfModActive="trickity.samurai.faction,trickity.samurai.faction.styles" IfModNotActive="dibolic.FrenchModsPack.Factions">1.7/T/2aa6be</li>
     <!-- vanillaexpanded.ideo.dryads avec redmattis.dryads -->

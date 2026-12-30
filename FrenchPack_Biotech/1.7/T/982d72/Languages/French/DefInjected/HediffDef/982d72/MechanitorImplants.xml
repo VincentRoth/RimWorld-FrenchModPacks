@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <IM_SystemInterlinkImplant.label>interconnexion système</IM_SystemInterlinkImplant.label>
+
+  <!-- EN: A mechlink upgrade which allows the mechanitor to interface with a mechanoid to boost its performance and reduce incoming damage. The user psychically links with their target, using their own brain as a backup for critical subsystems.\n\nThis implant can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to boost its range, reduce cooldown and increase the number of charges. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_SystemInterlinkImplant.description>Une amélioration de mécalien qui permet au méchanitor de s'interfacer avec un mécanoïde pour augmenter ses performances et réduire les dégâts qu'il subit. L'utilisateur se lie psychiquement à sa cible et se sert de son propre cerveau comme secours pour les sous-systèmes critiques.\n\nCet implant peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour augmenter sa portée, réduire son temps de recharge et accroître le nombre de charges.</IM_SystemInterlinkImplant.description>
+
+  <!-- EN: An implant which allows the mechanitor to interface with a mechanoid to boost its performance and reduce incoming damage. This can be installed up to 3 times. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <IM_SystemInterlinkImplant.descriptionShort>Un implant qui permet au méchanitor de s'interfacer avec un mécanoïde pour augmenter ses performances et réduire les dégâts qu'il subit. Il peut être installé jusqu'à 3 fois.</IM_SystemInterlinkImplant.descriptionShort>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <IM_SystemInterlinkImplant.labelNoun>interconnexion système</IM_SystemInterlinkImplant.labelNoun>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <IM_SystemInterlink.label>interconnexion système</IM_SystemInterlink.label>
+
+  <!-- EN: A psychic interlinking of a mechanoid system with a mechanitor's psyche. Boosts data processing and mobility while it's active, along with reducing incoming damage by acting as backup for critical subsystems. Unlike a similar connection between mechanoids, system interlink between a mechanoid and a human will not cause adverse effects if ended prematurely. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_SystemInterlink.description>Une interconnexion psychique entre le système d'un mécanoïde et la psyché d'un méchanitor. Tant qu'elle est active, elle augmente le traitement de données et la mobilité et réduit les dégâts subis en servant de secours aux sous-systèmes critiques. Contrairement à une connexion semblable entre mécanoïdes, l'interconnexion entre un mécanoïde et un humain n'a pas d'effets néfastes si elle prend fin prématurément.</IM_SystemInterlink.description>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <IM_SystemInterlink.labelNoun>interconnexion système</IM_SystemInterlink.labelNoun>
+
+</LanguageData>

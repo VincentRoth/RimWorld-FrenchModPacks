@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install jump pack module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerJumpPackAbilityModule_InstallHuman.label>installer un module réacteur dorsal</BM_SpacerJumpPackAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a jump pack module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerJumpPackAbilityModule_InstallHuman.description>Installer un module réacteur dorsal dans l'emplacement de capacité de la partie du corps.</BM_SpacerJumpPackAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing jump pack module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerJumpPackAbilityModule_InstallHuman.jobString>Installe un module réacteur dorsal.</BM_SpacerJumpPackAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove jump pack module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerJumpPackAbilityModule_RemoveFromReplacement.label>retirer un module réacteur dorsal</BM_SpacerJumpPackAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove jump pack module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerJumpPackAbilityModule_RemoveFromReplacement.description>Retirer un module réacteur dorsal.</BM_SpacerJumpPackAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing jump pack module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerJumpPackAbilityModule_RemoveFromReplacement.jobString>Retire un module réacteur dorsal.</BM_SpacerJumpPackAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install nuclear jump pack module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerNuclearJumpPackAbilityModule_InstallHuman.label>installer un module réacteur dorsal nucléaire</BM_SpacerNuclearJumpPackAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a nuclear jump pack module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerNuclearJumpPackAbilityModule_InstallHuman.description>Installer un module réacteur dorsal nucléaire dans l'emplacement de capacité de la partie du corps.</BM_SpacerNuclearJumpPackAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing nuclear jump pack module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerNuclearJumpPackAbilityModule_InstallHuman.jobString>Installe un module réacteur dorsal nucléaire.</BM_SpacerNuclearJumpPackAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove nuclear jump pack module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerNuclearJumpPackAbilityModule_RemoveFromReplacement.label>retirer un module réacteur dorsal nucléaire</BM_SpacerNuclearJumpPackAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove nuclear jump pack module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerNuclearJumpPackAbilityModule_RemoveFromReplacement.description>Retirer un module réacteur dorsal nucléaire.</BM_SpacerNuclearJumpPackAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing nuclear jump pack module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerNuclearJumpPackAbilityModule_RemoveFromReplacement.jobString>Retire un module réacteur dorsal nucléaire.</BM_SpacerNuclearJumpPackAbilityModule_RemoveFromReplacement.jobString>
+
+</LanguageData>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Use dexterity calibrator -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_DexterityCalibrator.comps.CompUsable_UpgradePart.useLabel>Utiliser le calibreur de dextérité</MR_DexterityCalibrator.comps.CompUsable_UpgradePart.useLabel>
+
+  <!-- EN: arm -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_DexterityCalibrator.comps.CompUseEffect_UpgradePart.partLabels.0>bras</MR_DexterityCalibrator.comps.CompUseEffect_UpgradePart.partLabels.0>
+
+  <!-- EN: leg -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_DexterityCalibrator.comps.CompUseEffect_UpgradePart.partLabels.1>jambe</MR_DexterityCalibrator.comps.CompUseEffect_UpgradePart.partLabels.1>
+
+  <!-- EN: jaw -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_DexterityCalibrator.comps.CompUseEffect_UpgradePart.partLabels.2>mâchoire</MR_DexterityCalibrator.comps.CompUseEffect_UpgradePart.partLabels.2>
+
+  <!-- EN: dexterity calibrator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_DexterityCalibrator.label>calibreur de dextérité</MR_DexterityCalibrator.label>
+
+  <!-- EN: A single-use hacking tool made from a signal chip. It overclocks a mechanoid limb to perform even better than before. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_DexterityCalibrator.description>Un outil de piratage à usage unique fabriqué à partir d'une puce de signal. Il surcadence un membre mécanoïde pour le rendre encore plus performant.</MR_DexterityCalibrator.description>
+
+  <!-- EN: Use vitality regulator -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_VitalityRegulator.comps.CompUsable_UpgradePart.useLabel>Utiliser le régulateur de vitalité</MR_VitalityRegulator.comps.CompUsable_UpgradePart.useLabel>
+
+  <!-- EN: lung -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.0>poumon</MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.0>
+
+  <!-- EN: liver -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.1>foie</MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.1>
+
+  <!-- EN: kidney -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.2>rein</MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.2>
+
+  <!-- EN: stomach -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.3>estomac</MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.3>
+
+  <!-- EN: heart -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.4>cœur</MR_VitalityRegulator.comps.CompUseEffect_UpgradePart.partLabels.4>
+
+  <!-- EN: vitality regulator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MR_VitalityRegulator.label>régulateur de vitalité</MR_VitalityRegulator.label>
+
+  <!-- EN: A single-use hacking tool made from a powerfocus chip. It overclocks an internal mechanoid organ to perform even better than before. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_VitalityRegulator.description>Un outil de piratage à usage unique fabriqué à partir d'une puce de focalisation. Il surcadence un organe interne mécanoïde pour le rendre encore plus performant.</MR_VitalityRegulator.description>
+
+  <!-- EN: Use perception tuner -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_PerceptionTuner.comps.CompUsable_UpgradePart.useLabel>Utiliser l'accordeur de perception</MR_PerceptionTuner.comps.CompUsable_UpgradePart.useLabel>
+
+  <!-- EN: eye -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_PerceptionTuner.comps.CompUseEffect_UpgradePart.partLabels.0>œil</MR_PerceptionTuner.comps.CompUseEffect_UpgradePart.partLabels.0>
+
+  <!-- EN: ear -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_PerceptionTuner.comps.CompUseEffect_UpgradePart.partLabels.1>oreille</MR_PerceptionTuner.comps.CompUseEffect_UpgradePart.partLabels.1>
+
+  <!-- EN: nose -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_PerceptionTuner.comps.CompUseEffect_UpgradePart.partLabels.2>nez</MR_PerceptionTuner.comps.CompUseEffect_UpgradePart.partLabels.2>
+
+  <!-- EN: brain -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_PerceptionTuner.comps.CompUseEffect_UpgradePart.partLabels.3>cerveau</MR_PerceptionTuner.comps.CompUseEffect_UpgradePart.partLabels.3>
+
+  <!-- EN: perception tuner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_PerceptionTuner.label>accordeur de perception</MR_PerceptionTuner.label>
+
+  <!-- EN: A single-use hacking tool made from a nano structuring chip. It overclocks mechanoid senses or a brain enhancement to perform even better than before. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_PerceptionTuner.description>Un outil de piratage à usage unique fabriqué à partir d'une nanopuce structurante. Il surcadence les sens mécanoïdes ou une amélioration cérébrale pour les rendre encore plus performants.</MR_PerceptionTuner.description>
+
+  <!-- EN: Use atmospheric attuner -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_AtmosphericAttuner.comps.CompUsable_UpgradePart.useLabel>Utiliser le syntoniseur atmosphérique</MR_AtmosphericAttuner.comps.CompUsable_UpgradePart.useLabel>
+
+  <!-- EN: atmospheric attuner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_AtmosphericAttuner.label>syntoniseur atmosphérique</MR_AtmosphericAttuner.label>
+
+  <!-- EN: A single-use hacking tool made from a tychfor castechip. It tricks a tychfor implant into ignoring its safeguards, keeping its space bonuses working on a planet's surface at half strength. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_AtmosphericAttuner.description>Un outil de piratage à usage unique fabriqué à partir d'une puce de caste tychfor. Il trompe les sécurités d'un implant tychfor et conserve ses bonus spatiaux à la surface d'une planète, à moitié de leur puissance.</MR_AtmosphericAttuner.description>
+
+  <!-- EN: Faction - Orbiters -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_AtmosphericAttuner.modExtensions.0.modName>Faction - Orbiters</MR_AtmosphericAttuner.modExtensions.0.modName>
+
+  <!-- EN: tychfor castechip -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_AtmosphericAttuner.modExtensions.0.chip>puce de caste tychfor</MR_AtmosphericAttuner.modExtensions.0.chip>
+
+  <!-- EN: Install firewall -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_FirewallUpgrade.comps.CompUsable.useLabel>Installer un pare-feu</MR_FirewallUpgrade.comps.CompUsable.useLabel>
+
+  <!-- EN: firewall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <MR_FirewallUpgrade.label>pare-feu</MR_FirewallUpgrade.label>
+
+  <!-- EN: A hyper-linkage chip rewritten into military-grade encryption for the neural link. Each one installed raises the firewall a level, up to three. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_FirewallUpgrade.description>Une puce d'hyperliaison réécrite en chiffrement de qualité militaire pour le lien neuronal. Chaque exemplaire installé augmente le pare-feu d'un niveau, jusqu'à trois.</MR_FirewallUpgrade.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_FirewallUpgrade.modExtensions.0.modName>Alpha Mechs</MR_FirewallUpgrade.modExtensions.0.modName>
+
+  <!-- EN: hyper-linkage chip -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_FirewallUpgrade.modExtensions.0.chip>puce d'hyperliaison</MR_FirewallUpgrade.modExtensions.0.chip>
+
+  <!-- EN: Install neural highways -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_NeuralHighwaysUpgrade.comps.CompUsable.useLabel>Installer des autoroutes neuronales</MR_NeuralHighwaysUpgrade.comps.CompUsable.useLabel>
+
+  <!-- EN: neural highways -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MR_NeuralHighwaysUpgrade.label>autoroutes neuronales</MR_NeuralHighwaysUpgrade.label>
+
+  <!-- EN: A stellar processing chip rewritten into faster signal lines for the neural link. Each one installed raises the neural highways a level, up to three. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_NeuralHighwaysUpgrade.description>Une puce de traitement stellaire réécrite en lignes de signal plus rapides pour le lien neuronal. Chaque exemplaire installé augmente les autoroutes neuronales d'un niveau, jusqu'à trois.</MR_NeuralHighwaysUpgrade.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_NeuralHighwaysUpgrade.modExtensions.0.modName>Alpha Mechs</MR_NeuralHighwaysUpgrade.modExtensions.0.modName>
+
+  <!-- EN: stellar processing chip -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_NeuralHighwaysUpgrade.modExtensions.0.chip>puce de traitement stellaire</MR_NeuralHighwaysUpgrade.modExtensions.0.chip>
+
+  <!-- EN: Install lazarus protocol -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_LazarusUpgrade.comps.CompUsable.useLabel>Installer un protocole Lazare</MR_LazarusUpgrade.comps.CompUsable.useLabel>
+
+  <!-- EN: lazarus protocol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_LazarusUpgrade.label>protocole Lazare</MR_LazarusUpgrade.label>
+
+  <!-- EN: A quantum matrix chip rewritten into a self-repair protocol for the neural link. Each one installed raises the lazarus protocol a level, up to three. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_LazarusUpgrade.description>Une puce à matrice quantique réécrite en protocole d'autoréparation pour le lien neuronal. Chaque exemplaire installé augmente le protocole Lazare d'un niveau, jusqu'à trois.</MR_LazarusUpgrade.description>
+
+  <!-- EN: Alpha Mechs -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_LazarusUpgrade.modExtensions.0.modName>Alpha Mechs</MR_LazarusUpgrade.modExtensions.0.modName>
+
+  <!-- EN: quantum matrix chip -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_LazarusUpgrade.modExtensions.0.chip>puce à matrice quantique</MR_LazarusUpgrade.modExtensions.0.chip>
+
+  <!-- EN: Install short-range intercom -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_IntercomUpgrade.comps.CompUsable.useLabel>Installer un intercom à courte portée</MR_IntercomUpgrade.comps.CompUsable.useLabel>
+
+  <!-- EN: short-range intercom -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_IntercomUpgrade.label>intercom à courte portée</MR_IntercomUpgrade.label>
+
+  <!-- EN: A radio receiver built into the skull and wired straight to the brain, for hands-free control and communication. Each one installed raises it a level. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_IntercomUpgrade.description>Un récepteur radio intégré au crâne et relié directement au cerveau, pour un contrôle et une communication mains libres. Chaque exemplaire installé l'augmente d'un niveau.</MR_IntercomUpgrade.description>
+
+  <!-- EN: Persona Mechanoid Pawns 2 -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_IntercomUpgrade.modExtensions.0.modName>Persona Mechanoid Pawns 2</MR_IntercomUpgrade.modExtensions.0.modName>
+
+  <!-- EN: persona mechanoid components -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_IntercomUpgrade.modExtensions.0.material>composants de mécanoïde à persona</MR_IntercomUpgrade.modExtensions.0.material>
+
+  <!-- EN: Install ability harmonizer -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_AbilityHarmonizerUpgrade.comps.CompUsable.useLabel>Installer un harmoniseur de capacités</MR_AbilityHarmonizerUpgrade.comps.CompUsable.useLabel>
+
+  <!-- EN: ability harmonizer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MR_AbilityHarmonizerUpgrade.label>harmoniseur de capacités</MR_AbilityHarmonizerUpgrade.label>
+
+  <!-- EN: An ocular harmonizer chip rewritten to synchronize its host's will with their implants. Each one installed raises the ability harmonizer a level, up to three. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_AbilityHarmonizerUpgrade.description>Une puce d'harmonisation oculaire réécrite pour synchroniser la volonté de son porteur avec ses implants. Chaque exemplaire installé augmente l'harmoniseur de capacités d'un niveau, jusqu'à trois.</MR_AbilityHarmonizerUpgrade.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_AbilityHarmonizerUpgrade.modExtensions.0.modName>Apex Mechanoids</MR_AbilityHarmonizerUpgrade.modExtensions.0.modName>
+
+  <!-- EN: ocular harmonizer chip -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_AbilityHarmonizerUpgrade.modExtensions.0.chip>puce d'harmonisation oculaire</MR_AbilityHarmonizerUpgrade.modExtensions.0.chip>
+
+  <!-- EN: Install psionic coordinator -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_PsionicCoordinatorUpgrade.comps.CompUsable.useLabel>Installer un coordinateur psionique</MR_PsionicCoordinatorUpgrade.comps.CompUsable.useLabel>
+
+  <!-- EN: psionic coordinator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_PsionicCoordinatorUpgrade.label>coordinateur psionique</MR_PsionicCoordinatorUpgrade.label>
+
+  <!-- EN: A psionic coordination chip rewritten into a psychic antenna for the neural link. Each one installed raises the psionic coordinator a level, up to three. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_PsionicCoordinatorUpgrade.description>Une puce de coordination psionique réécrite en antenne psychique pour le lien neuronal. Chaque exemplaire installé augmente le coordinateur psionique d'un niveau, jusqu'à trois.</MR_PsionicCoordinatorUpgrade.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_PsionicCoordinatorUpgrade.modExtensions.0.modName>Apex Mechanoids</MR_PsionicCoordinatorUpgrade.modExtensions.0.modName>
+
+  <!-- EN: psionic coordination chip -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_PsionicCoordinatorUpgrade.modExtensions.0.chip>puce de coordination psionique</MR_PsionicCoordinatorUpgrade.modExtensions.0.chip>
+
+  <!-- EN: Install mood amplifier -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MoodAmplifierUpgrade.comps.CompUsable.useLabel>Installer un amplificateur d'humeur</MR_MoodAmplifierUpgrade.comps.CompUsable.useLabel>
+
+  <!-- EN: mood amplifier -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MR_MoodAmplifierUpgrade.label>amplificateur d'humeur</MR_MoodAmplifierUpgrade.label>
+
+  <!-- EN: An extrasensory amplification chip rewritten to tune the brain's chemistry through the neural link. Each one installed raises the mood amplifier a level, up to three. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MoodAmplifierUpgrade.description>Une puce d'amplification extrasensorielle réécrite pour régler la chimie du cerveau par le lien neuronal. Chaque exemplaire installé augmente l'amplificateur d'humeur d'un niveau, jusqu'à trois.</MR_MoodAmplifierUpgrade.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_MoodAmplifierUpgrade.modExtensions.0.modName>Apex Mechanoids</MR_MoodAmplifierUpgrade.modExtensions.0.modName>
+
+  <!-- EN: extrasensory amplification chip -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_MoodAmplifierUpgrade.modExtensions.0.chip>puce d'amplification extrasensorielle</MR_MoodAmplifierUpgrade.modExtensions.0.chip>
+
+  <!-- EN: Install psyflux projector -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_PsyfluxProjectorUpgrade.comps.CompUsable.useLabel>Installer un projecteur de psyflux</MR_PsyfluxProjectorUpgrade.comps.CompUsable.useLabel>
+
+  <!-- EN: psyflux projector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_PsyfluxProjectorUpgrade.label>projecteur de psyflux</MR_PsyfluxProjectorUpgrade.label>
+
+  <!-- EN: A psyflux projection chip rewritten to distort the perception of the owner's enemies through the neural link. Each one installed raises the psyflux projector a level, up to three. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_PsyfluxProjectorUpgrade.description>Une puce de projection de psyflux réécrite pour déformer la perception des ennemis de son porteur par le lien neuronal. Chaque exemplaire installé augmente le projecteur de psyflux d'un niveau, jusqu'à trois.</MR_PsyfluxProjectorUpgrade.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_PsyfluxProjectorUpgrade.modExtensions.0.modName>Apex Mechanoids</MR_PsyfluxProjectorUpgrade.modExtensions.0.modName>
+
+  <!-- EN: psyflux projection chip -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <MR_PsyfluxProjectorUpgrade.modExtensions.0.chip>puce de projection de psyflux</MR_PsyfluxProjectorUpgrade.modExtensions.0.chip>
+
+</LanguageData>

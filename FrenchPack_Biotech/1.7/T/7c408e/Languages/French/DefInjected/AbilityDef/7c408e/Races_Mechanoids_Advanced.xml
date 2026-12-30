@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: jump launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <LongjumpMechLauncherLowerCD.label>propulseur</LongjumpMechLauncherLowerCD.label>
+
+  <!-- EN: Jump to a distant location using a built-in jump launcher. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (officiel) : à relire -->
+  <LongjumpMechLauncherLowerCD.description>Sauter vers un endroit éloigné à l'aide d'un propulseur intégré.</LongjumpMechLauncherLowerCD.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <LongjumpMechLauncherLowerCD.verbProperties.label>saut</LongjumpMechLauncherLowerCD.verbProperties.label>
+
+  <!-- EN: firefoam pop -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <FirefoampopMechLowerCD.label>écume ignifuge</FirefoampopMechLowerCD.label>
+
+  <!-- EN: Release a fire-retardant foam in a circular area. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (officiel) : à relire -->
+  <FirefoampopMechLowerCD.description>Libérer une mousse ignifuge sur une zone circulaire.</FirefoampopMechLowerCD.description>
+
+  <!-- EN: mech smokepop -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <SmokepopMechLowerCD.label>enfumoir mech</SmokepopMechLowerCD.label>
+
+  <!-- EN: Release compressed smoke from concealed vents. Smoke reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (mémoire de traduction, autre mod : gogatio.mechanoidupgrades) : à relire -->
+  <SmokepopMechLowerCD.description>Libère de la fumée comprimée par des évents dissimulés. La fumée réduit la précision de tout tir qui la traverse et empêche totalement les tourelles de verrouiller leur cible.</SmokepopMechLowerCD.description>
+
+</LanguageData>

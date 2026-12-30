@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: high-explosive burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_One.label>éruption explosive</BM_SpacerHighExplosiveBurstAbilityModule_One.label>
+
+  <!-- EN: Trigger a high-explosive blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_One.description>Déclenche une puissante explosion.</BM_SpacerHighExplosiveBurstAbilityModule_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerHighExplosiveBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: high-explosive burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Two.label>éruption explosive</BM_SpacerHighExplosiveBurstAbilityModule_Two.label>
+
+  <!-- EN: Trigger a high-explosive blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Two.description>Déclenche une puissante explosion.</BM_SpacerHighExplosiveBurstAbilityModule_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerHighExplosiveBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: high-explosive burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Three.label>éruption explosive</BM_SpacerHighExplosiveBurstAbilityModule_Three.label>
+
+  <!-- EN: Trigger a high-explosive blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Three.description>Déclenche une puissante explosion.</BM_SpacerHighExplosiveBurstAbilityModule_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerHighExplosiveBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: high-explosive burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Four.label>éruption explosive</BM_SpacerHighExplosiveBurstAbilityModule_Four.label>
+
+  <!-- EN: Trigger a high-explosive blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Four.description>Déclenche une puissante explosion.</BM_SpacerHighExplosiveBurstAbilityModule_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerHighExplosiveBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerHighExplosiveBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: firefoam burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <BM_SpacerFirefoamBurstAbilityModule_One.label>éruption de mousse ignifuge</BM_SpacerFirefoamBurstAbilityModule_One.label>
+
+  <!-- EN: Trigger a firefoam blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerFirefoamBurstAbilityModule_One.description>Déclenche une explosion de mousse ignifuge.</BM_SpacerFirefoamBurstAbilityModule_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerFirefoamBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: firefoam burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <BM_SpacerFirefoamBurstAbilityModule_Two.label>éruption de mousse ignifuge</BM_SpacerFirefoamBurstAbilityModule_Two.label>
+
+  <!-- EN: Trigger a firefoam blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerFirefoamBurstAbilityModule_Two.description>Déclenche une explosion de mousse ignifuge.</BM_SpacerFirefoamBurstAbilityModule_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerFirefoamBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: firefoam burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <BM_SpacerFirefoamBurstAbilityModule_Three.label>éruption de mousse ignifuge</BM_SpacerFirefoamBurstAbilityModule_Three.label>
+
+  <!-- EN: Trigger a firefoam blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerFirefoamBurstAbilityModule_Three.description>Déclenche une explosion de mousse ignifuge.</BM_SpacerFirefoamBurstAbilityModule_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerFirefoamBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: firefoam burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <BM_SpacerFirefoamBurstAbilityModule_Four.label>éruption de mousse ignifuge</BM_SpacerFirefoamBurstAbilityModule_Four.label>
+
+  <!-- EN: Trigger a firefoam blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerFirefoamBurstAbilityModule_Four.description>Déclenche une explosion de mousse ignifuge.</BM_SpacerFirefoamBurstAbilityModule_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerFirefoamBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: smoke burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <BM_SpacerSmokeBurstAbilityModule_One.label>éruption fumigène</BM_SpacerSmokeBurstAbilityModule_One.label>
+
+  <!-- EN: Trigger a blast of smoke. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeBurstAbilityModule_One.description>Déclenche une explosion de fumée.</BM_SpacerSmokeBurstAbilityModule_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: smoke burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <BM_SpacerSmokeBurstAbilityModule_Two.label>éruption fumigène</BM_SpacerSmokeBurstAbilityModule_Two.label>
+
+  <!-- EN: Trigger a blast of smoke. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeBurstAbilityModule_Two.description>Déclenche une explosion de fumée.</BM_SpacerSmokeBurstAbilityModule_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: smoke burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <BM_SpacerSmokeBurstAbilityModule_Three.label>éruption fumigène</BM_SpacerSmokeBurstAbilityModule_Three.label>
+
+  <!-- EN: Trigger a blast of smoke. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeBurstAbilityModule_Three.description>Déclenche une explosion de fumée.</BM_SpacerSmokeBurstAbilityModule_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: smoke burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <BM_SpacerSmokeBurstAbilityModule_Four.label>éruption fumigène</BM_SpacerSmokeBurstAbilityModule_Four.label>
+
+  <!-- EN: Trigger a blast of smoke. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerSmokeBurstAbilityModule_Four.description>Déclenche une explosion de fumée.</BM_SpacerSmokeBurstAbilityModule_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerSmokeBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: EMP burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <BM_SpacerEMPBurstAbilityModule_One.label>éruption IEM</BM_SpacerEMPBurstAbilityModule_One.label>
+
+  <!-- EN: Trigger an EMP blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerEMPBurstAbilityModule_One.description>Déclenche une explosion IEM.</BM_SpacerEMPBurstAbilityModule_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerEMPBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: EMP burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <BM_SpacerEMPBurstAbilityModule_Two.label>éruption IEM</BM_SpacerEMPBurstAbilityModule_Two.label>
+
+  <!-- EN: Trigger an EMP blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerEMPBurstAbilityModule_Two.description>Déclenche une explosion IEM.</BM_SpacerEMPBurstAbilityModule_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerEMPBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: EMP burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <BM_SpacerEMPBurstAbilityModule_Three.label>éruption IEM</BM_SpacerEMPBurstAbilityModule_Three.label>
+
+  <!-- EN: Trigger an EMP blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerEMPBurstAbilityModule_Three.description>Déclenche une explosion IEM.</BM_SpacerEMPBurstAbilityModule_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerEMPBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: EMP burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <BM_SpacerEMPBurstAbilityModule_Four.label>éruption IEM</BM_SpacerEMPBurstAbilityModule_Four.label>
+
+  <!-- EN: Trigger an EMP blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerEMPBurstAbilityModule_Four.description>Déclenche une explosion IEM.</BM_SpacerEMPBurstAbilityModule_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerEMPBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: incendiary burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <BM_SpacerIncendiaryBurstAbilityModule_One.label>éruption incendiaire</BM_SpacerIncendiaryBurstAbilityModule_One.label>
+
+  <!-- EN: Trigger an incendiary blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerIncendiaryBurstAbilityModule_One.description>Déclenche une explosion incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerIncendiaryBurstAbilityModule_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: incendiary burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Two.label>éruption incendiaire</BM_SpacerIncendiaryBurstAbilityModule_Two.label>
+
+  <!-- EN: Trigger an incendiary blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Two.description>Déclenche une explosion incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerIncendiaryBurstAbilityModule_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: incendiary burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Three.label>éruption incendiaire</BM_SpacerIncendiaryBurstAbilityModule_Three.label>
+
+  <!-- EN: Trigger an incendiary blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Three.description>Déclenche une explosion incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerIncendiaryBurstAbilityModule_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: incendiary burst -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Four.label>éruption incendiaire</BM_SpacerIncendiaryBurstAbilityModule_Four.label>
+
+  <!-- EN: Trigger an incendiary blast. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Four.description>Déclenche une explosion incendiaire.</BM_SpacerIncendiaryBurstAbilityModule_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerIncendiaryBurstAbilityModule_Four.comps.CompRequiresHediffFuel.noFuel>
+
+</LanguageData>

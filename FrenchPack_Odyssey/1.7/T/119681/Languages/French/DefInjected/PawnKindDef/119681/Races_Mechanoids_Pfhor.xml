@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : botchjob.divineorder) : à relire -->
+  <Mech_PfhorFigther.label>combattant</Mech_PfhorFigther.label>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : botchjob.divineorder) : à relire -->
+  <Mech_PfhorFigther.labelPlural>combattants</Mech_PfhorFigther.labelPlural>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : botchjob.divineorder) : à relire -->
+  <Mech_PfhorFigther.labelMale>combattant</Mech_PfhorFigther.labelMale>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : botchjob.divineorder) : à relire -->
+  <Mech_PfhorFigther.labelMalePlural>combattants</Mech_PfhorFigther.labelMalePlural>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : botchjob.divineorder) : à relire -->
+  <Mech_PfhorFigther.labelFemale>combattant</Mech_PfhorFigther.labelFemale>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : botchjob.divineorder) : à relire -->
+  <Mech_PfhorFigther.labelFemalePlural>combattants</Mech_PfhorFigther.labelFemalePlural>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.0.label>combattant</Mech_PfhorFigther.lifeStages.0.label>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.1.label>combattant</Mech_PfhorFigther.lifeStages.1.label>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.0.labelPlural>combattants</Mech_PfhorFigther.lifeStages.0.labelPlural>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.1.labelPlural>combattants</Mech_PfhorFigther.lifeStages.1.labelPlural>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.0.labelMale>combattant</Mech_PfhorFigther.lifeStages.0.labelMale>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.1.labelMale>combattant</Mech_PfhorFigther.lifeStages.1.labelMale>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.0.labelMalePlural>combattants</Mech_PfhorFigther.lifeStages.0.labelMalePlural>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.1.labelMalePlural>combattants</Mech_PfhorFigther.lifeStages.1.labelMalePlural>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.0.labelFemale>combattant</Mech_PfhorFigther.lifeStages.0.labelFemale>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.1.labelFemale>combattant</Mech_PfhorFigther.lifeStages.1.labelFemale>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.0.labelFemalePlural>combattants</Mech_PfhorFigther.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorFigther.lifeStages.1.labelFemalePlural>combattants</Mech_PfhorFigther.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorTrooper.label>soldat</Mech_PfhorTrooper.label>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <Mech_PfhorTrooper.labelPlural>soldats</Mech_PfhorTrooper.labelPlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <Mech_PfhorTrooper.labelMale>soldat</Mech_PfhorTrooper.labelMale>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <Mech_PfhorTrooper.labelMalePlural>soldats</Mech_PfhorTrooper.labelMalePlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <Mech_PfhorTrooper.labelFemale>soldat</Mech_PfhorTrooper.labelFemale>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <Mech_PfhorTrooper.labelFemalePlural>soldats</Mech_PfhorTrooper.labelFemalePlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.0.label>soldat</Mech_PfhorTrooper.lifeStages.0.label>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.1.label>soldat</Mech_PfhorTrooper.lifeStages.1.label>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.0.labelPlural>soldats</Mech_PfhorTrooper.lifeStages.0.labelPlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.1.labelPlural>soldats</Mech_PfhorTrooper.lifeStages.1.labelPlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.0.labelMale>soldat</Mech_PfhorTrooper.lifeStages.0.labelMale>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.1.labelMale>soldat</Mech_PfhorTrooper.lifeStages.1.labelMale>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.0.labelMalePlural>soldats</Mech_PfhorTrooper.lifeStages.0.labelMalePlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.1.labelMalePlural>soldats</Mech_PfhorTrooper.lifeStages.1.labelMalePlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.0.labelFemale>soldat</Mech_PfhorTrooper.lifeStages.0.labelFemale>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.1.labelFemale>soldat</Mech_PfhorTrooper.lifeStages.1.labelFemale>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.0.labelFemalePlural>soldats</Mech_PfhorTrooper.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_PfhorTrooper.lifeStages.1.labelFemalePlural>soldats</Mech_PfhorTrooper.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.label>exécuteur</Mech_PfhorEnforcer.label>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.labelPlural>exécuteurs</Mech_PfhorEnforcer.labelPlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.labelMale>exécuteur</Mech_PfhorEnforcer.labelMale>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.labelMalePlural>exécuteurs</Mech_PfhorEnforcer.labelMalePlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.labelFemale>exécuteur</Mech_PfhorEnforcer.labelFemale>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.labelFemalePlural>exécuteurs</Mech_PfhorEnforcer.labelFemalePlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.0.label>exécuteur</Mech_PfhorEnforcer.lifeStages.0.label>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.1.label>exécuteur</Mech_PfhorEnforcer.lifeStages.1.label>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.0.labelPlural>exécuteurs</Mech_PfhorEnforcer.lifeStages.0.labelPlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.1.labelPlural>exécuteurs</Mech_PfhorEnforcer.lifeStages.1.labelPlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.0.labelMale>exécuteur</Mech_PfhorEnforcer.lifeStages.0.labelMale>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.1.labelMale>exécuteur</Mech_PfhorEnforcer.lifeStages.1.labelMale>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.0.labelMalePlural>exécuteurs</Mech_PfhorEnforcer.lifeStages.0.labelMalePlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.1.labelMalePlural>exécuteurs</Mech_PfhorEnforcer.lifeStages.1.labelMalePlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.0.labelFemale>exécuteur</Mech_PfhorEnforcer.lifeStages.0.labelFemale>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.1.labelFemale>exécuteur</Mech_PfhorEnforcer.lifeStages.1.labelFemale>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.0.labelFemalePlural>exécuteurs</Mech_PfhorEnforcer.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Mech_PfhorEnforcer.lifeStages.1.labelFemalePlural>exécuteurs</Mech_PfhorEnforcer.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorHunter.label>chasseur</Mech_PfhorHunter.label>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.labelPlural>chasseurs</Mech_PfhorHunter.labelPlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <Mech_PfhorHunter.labelMale>chasseur</Mech_PfhorHunter.labelMale>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <Mech_PfhorHunter.labelMalePlural>chasseurs</Mech_PfhorHunter.labelMalePlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <Mech_PfhorHunter.labelFemale>chasseur</Mech_PfhorHunter.labelFemale>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <Mech_PfhorHunter.labelFemalePlural>chasseurs</Mech_PfhorHunter.labelFemalePlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.0.label>chasseur</Mech_PfhorHunter.lifeStages.0.label>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.1.label>chasseur</Mech_PfhorHunter.lifeStages.1.label>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.0.labelPlural>chasseurs</Mech_PfhorHunter.lifeStages.0.labelPlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.1.labelPlural>chasseurs</Mech_PfhorHunter.lifeStages.1.labelPlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.0.labelMale>chasseur</Mech_PfhorHunter.lifeStages.0.labelMale>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.1.labelMale>chasseur</Mech_PfhorHunter.lifeStages.1.labelMale>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.0.labelMalePlural>chasseurs</Mech_PfhorHunter.lifeStages.0.labelMalePlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.1.labelMalePlural>chasseurs</Mech_PfhorHunter.lifeStages.1.labelMalePlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.0.labelFemale>chasseur</Mech_PfhorHunter.lifeStages.0.labelFemale>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.1.labelFemale>chasseur</Mech_PfhorHunter.lifeStages.1.labelFemale>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.0.labelFemalePlural>chasseurs</Mech_PfhorHunter.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <Mech_PfhorHunter.lifeStages.1.labelFemalePlural>chasseurs</Mech_PfhorHunter.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.label>juggernaut</Mech_PfhorJuggernaut.label>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.labelPlural>juggernauts</Mech_PfhorJuggernaut.labelPlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.labelMale>juggernaut</Mech_PfhorJuggernaut.labelMale>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.labelMalePlural>juggernauts</Mech_PfhorJuggernaut.labelMalePlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.labelFemale>juggernaut</Mech_PfhorJuggernaut.labelFemale>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.labelFemalePlural>juggernauts</Mech_PfhorJuggernaut.labelFemalePlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.0.label>juggernaut</Mech_PfhorJuggernaut.lifeStages.0.label>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.1.label>juggernaut</Mech_PfhorJuggernaut.lifeStages.1.label>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.0.labelPlural>juggernauts</Mech_PfhorJuggernaut.lifeStages.0.labelPlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.1.labelPlural>juggernauts</Mech_PfhorJuggernaut.lifeStages.1.labelPlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.0.labelMale>juggernaut</Mech_PfhorJuggernaut.lifeStages.0.labelMale>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.1.labelMale>juggernaut</Mech_PfhorJuggernaut.lifeStages.1.labelMale>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.0.labelMalePlural>juggernauts</Mech_PfhorJuggernaut.lifeStages.0.labelMalePlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.1.labelMalePlural>juggernauts</Mech_PfhorJuggernaut.lifeStages.1.labelMalePlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.0.labelFemale>juggernaut</Mech_PfhorJuggernaut.lifeStages.0.labelFemale>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.1.labelFemale>juggernaut</Mech_PfhorJuggernaut.lifeStages.1.labelFemale>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.0.labelFemalePlural>juggernauts</Mech_PfhorJuggernaut.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_PfhorJuggernaut.lifeStages.1.labelFemalePlural>juggernauts</Mech_PfhorJuggernaut.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: assemble plasmaclaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Assemble_BM_SpacerPlasmaClawCombatModule.label>assembler un module griffe plasmique</Assemble_BM_SpacerPlasmaClawCombatModule.label>
+  <!-- EN: Assemble a plasmaclaw combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerPlasmaClawCombatModule.description>Assembler un module de combat griffe plasmique.</Assemble_BM_SpacerPlasmaClawCombatModule.description>
+  <!-- EN: Making plasmaclaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerPlasmaClawCombatModule.jobString>Fabrique un module griffe plasmique.</Assemble_BM_SpacerPlasmaClawCombatModule.jobString>
+  <!-- EN: assemble monoclaw module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <Assemble_BM_SpacerMonoClawCombatModule.label>assembler un module griffe monomoléculaire</Assemble_BM_SpacerMonoClawCombatModule.label>
+  <!-- EN: Assemble a monoclaw combat module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Assemble_BM_SpacerMonoClawCombatModule.description>Assembler un module de combat griffe monomoléculaire.</Assemble_BM_SpacerMonoClawCombatModule.description>
+  <!-- EN: Making monoclaw module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Assemble_BM_SpacerMonoClawCombatModule.jobString>Fabrique un module griffe monomoléculaire.</Assemble_BM_SpacerMonoClawCombatModule.jobString></LanguageData>

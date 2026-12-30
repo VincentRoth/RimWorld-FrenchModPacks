@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinPhalanx.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinPhalanx.description>
+
+  <!-- EN: Install phalanx's cryptoshell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinPhalanx.comps.CompUsable.useLabel>Installer une cryptocarapace de phalanx</MR_MechSkinPhalanx.comps.CompUsable.useLabel>
+
+  <!-- EN: phalanx's cryptoshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechSkinPhalanx.label>cryptocarapace de phalanx</MR_MechSkinPhalanx.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkinFireworm.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkinFireworm.description>
+
+  <!-- EN: Install fireworm's thermoshell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkinFireworm.comps.CompUsable.useLabel>Installer une thermocarapace de ver de feu</MR_MechSkinFireworm.comps.CompUsable.useLabel>
+
+  <!-- EN: fireworm's thermoshell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_MechSkinFireworm.label>thermocarapace de ver de feu</MR_MechSkinFireworm.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechMuscleAura.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechMuscleAura.description>
+
+  <!-- EN: Install aura's apparatus -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechMuscleAura.comps.CompUsable.useLabel>Installer un appareil d'aura</MR_MechMuscleAura.comps.CompUsable.useLabel>
+
+  <!-- EN: aura's apparatus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <MR_MechMuscleAura.label>appareil d'aura</MR_MechMuscleAura.label>
+
+</LanguageData>

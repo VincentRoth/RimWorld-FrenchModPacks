@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: self-recharging coma -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_RechargeComa.label>coma de recharge automatique</MR_RechargeComa.label>
+
+  <!-- EN: The power cell ran dry. It forced a shutdown until enough energy is reclaimed to function properly. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_RechargeComa.description>La cellule d'énergie s'est vidée. Elle a imposé un arrêt jusqu'à ce qu'assez d'énergie soit récupérée pour fonctionner correctement.</MR_RechargeComa.description>
+
+  <!-- EN: self-recharging coma -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_RechargeComa.labelNoun>coma de recharge automatique</MR_RechargeComa.labelNoun>
+
+  <!-- EN: no charge -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MR_NoCharge.label>à court de charge</MR_NoCharge.label>
+
+  <!-- EN: The power cell is not functioning properly, forcing the body to break down. Once control is restored, the body slowly regains normal functionality. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_NoCharge.description>La cellule d'énergie ne fonctionne pas correctement, ce qui force le corps à se dégrader. Une fois le contrôle rétabli, le corps retrouve lentement son fonctionnement normal.</MR_NoCharge.description>
+
+  <!-- EN: trivial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_NoCharge.stages.trivial.label>insignifiante</MR_NoCharge.stages.trivial.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_NoCharge.stages.minor.label>mineur</MR_NoCharge.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_NoCharge.stages.moderate.label>modéré</MR_NoCharge.stages.moderate.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_NoCharge.stages.severe.label>sévère</MR_NoCharge.stages.severe.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_NoCharge.stages.extreme.label>extrême</MR_NoCharge.stages.extreme.label>
+
+  <!-- EN: no charge -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MR_NoCharge.labelNoun>à court de charge</MR_NoCharge.labelNoun>
+
+  <!-- EN: no fuel -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_NoFuel.label>à court de carburant</MR_NoFuel.label>
+
+  <!-- EN: The fuel generator is not functioning properly, forcing the body to break down. Once it is refueled and under control, the body slowly regains normal functionality. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_NoFuel.description>Le générateur de carburant ne fonctionne pas correctement, ce qui force le corps à se dégrader. Une fois ravitaillé et sous contrôle, le corps retrouve lentement son fonctionnement normal.</MR_NoFuel.description>
+
+  <!-- EN: trivial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_NoFuel.stages.trivial.label>insignifiante</MR_NoFuel.stages.trivial.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_NoFuel.stages.minor.label>mineur</MR_NoFuel.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_NoFuel.stages.moderate.label>modéré</MR_NoFuel.stages.moderate.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_NoFuel.stages.severe.label>sévère</MR_NoFuel.stages.severe.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_NoFuel.stages.extreme.label>extrême</MR_NoFuel.stages.extreme.label>
+
+  <!-- EN: no fuel -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_NoFuel.labelNoun>à court de carburant</MR_NoFuel.labelNoun>
+
+</LanguageData>

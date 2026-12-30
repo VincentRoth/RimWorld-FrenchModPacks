@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: merge glow aide -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <IM_MergeGlowAide.label>lueur de fusion (assistant)</IM_MergeGlowAide.label>
+
+  <!-- EN: You shouldn't be able to read this outside devmode. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_MergeGlowAide.description>Vous ne devriez pas pouvoir lire ceci hors du mode développeur.</IM_MergeGlowAide.description>
+
+  <!-- EN: merge glow aide -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <IM_MergeGlowAide.labelNoun>lueur de fusion (assistant)</IM_MergeGlowAide.labelNoun>
+
+  <!-- EN: system merge -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IM_SystemMerge.label>fusion de systèmes</IM_SystemMerge.label>
+
+  <!-- EN: An ongoing system merge with another mechanoid. Boosts data processing and mobility while it's active, along with reducing incoming damage by acting as backup for critical subsystems. Premature severing of the connection by the death of the broadcaster will result in severe system disruption. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_SystemMerge.description>Une fusion de systèmes en cours avec un autre mécanoïde. Tant qu'elle est active, elle augmente le traitement de données et la mobilité et réduit les dégâts subis en servant de secours aux sous-systèmes critiques. Une rupture prématurée de la connexion à la mort de l'émetteur entraîne une grave perturbation des systèmes.</IM_SystemMerge.description>
+
+  <!-- EN: system merge -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IM_SystemMerge.labelNoun>fusion de systèmes</IM_SystemMerge.labelNoun>
+
+  <!-- EN: system disruption -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <IM_SystemDisruption.label>perturbation des systèmes</IM_SystemDisruption.label>
+
+  <!-- EN: System disruption resulting from premature end of a merge with another mechanoid. Reduces data processing for its duration, along with possibly causing aimless wandering as the system struggles to regain coherence. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_SystemDisruption.description>Une perturbation des systèmes due à la fin prématurée d'une fusion avec un autre mécanoïde. Elle réduit le traitement de données pendant toute sa durée et peut provoquer une errance sans but, le temps que le système retrouve sa cohérence.</IM_SystemDisruption.description>
+
+  <!-- EN: system disruption -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <IM_SystemDisruption.labelNoun>perturbation des systèmes</IM_SystemDisruption.labelNoun>
+
+  <!-- EN: concealed -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Concealed.label>dissimulé</IM_Concealed.label>
+
+  <!-- EN: An active optical cloak, rendering this mechanoid invisible for the duration. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_Concealed.description>Un camouflage optique actif, qui rend ce mécanoïde invisible pendant toute sa durée.</IM_Concealed.description>
+
+  <!-- EN: concealed -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_Concealed.labelNoun>dissimulé</IM_Concealed.labelNoun>
+
+  <!-- EN: grapple line -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IM_GrappleLine.label>câble de grappin</IM_GrappleLine.label>
+
+  <!-- EN: You shouldn't be able to read this outside devmode. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <IM_GrappleLine.description>Vous ne devriez pas pouvoir lire ceci hors du mode développeur.</IM_GrappleLine.description>
+
+  <!-- EN: grapple line -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IM_GrappleLine.labelNoun>câble de grappin</IM_GrappleLine.labelNoun>
+
+</LanguageData>

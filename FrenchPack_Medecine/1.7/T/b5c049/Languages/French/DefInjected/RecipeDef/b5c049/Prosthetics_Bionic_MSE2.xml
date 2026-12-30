@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install bionic animal forearm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <InstallBionicForearmAnimal.label>installer un avant-bras bionique animal</InstallBionicForearmAnimal.label>
+
+  <!-- EN: Installs a bionic animal forearm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicForearmAnimal.description>Installe un avant-bras bionique animal.</InstallBionicForearmAnimal.description>
+
+  <!-- EN: Installing bionic animal forearm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicForearmAnimal.jobString>Installe un avant-bras bionique animal.</InstallBionicForearmAnimal.jobString>
+
+  <!-- EN: install bionic animal internal support -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <InstallBionicInternalSupportAnimal.label>installer un support interne bionique animal</InstallBionicInternalSupportAnimal.label>
+
+  <!-- EN: Installs a bionic animal internal support. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicInternalSupportAnimal.description>Installe un support interne bionique animal.</InstallBionicInternalSupportAnimal.description>
+
+  <!-- EN: Installing bionic animal internal support. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicInternalSupportAnimal.jobString>Installe un support interne bionique animal.</InstallBionicInternalSupportAnimal.jobString>
+
+  <!-- EN: install bionic animal foot claw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <InstallBionic_RG_FootClaw.label>installer une griffe de pied bionique animale</InstallBionic_RG_FootClaw.label>
+
+  <!-- EN: Installs bionic foot claw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionic_RG_FootClaw.description>Installe une griffe de pied bionique.</InstallBionic_RG_FootClaw.description>
+
+  <!-- EN: Installing bionic animal foot claw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionic_RG_FootClaw.jobString>Installe une griffe de pied bionique animale.</InstallBionic_RG_FootClaw.jobString>
+
+</LanguageData>

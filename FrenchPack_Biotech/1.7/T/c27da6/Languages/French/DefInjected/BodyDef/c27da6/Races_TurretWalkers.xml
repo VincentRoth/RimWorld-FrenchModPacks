@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: turret walker -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_TurretWalker.label>tourelle marcheuse</MR_TurretWalker.label>
+
+  <!-- EN: sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_TurretWalker.corePart.parts.MechanicalHead.parts.sight_sensor.customLabel>capteur optique</MR_TurretWalker.corePart.parts.MechanicalHead.parts.sight_sensor.customLabel>
+
+  <!-- EN: hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_TurretWalker.corePart.parts.MechanicalHead.parts.hearing_sensor.customLabel>capteur sonore</MR_TurretWalker.corePart.parts.MechanicalHead.parts.hearing_sensor.customLabel>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_TurretWalker.corePart.parts.front_left_leg.customLabel>jambe avant gauche</MR_TurretWalker.corePart.parts.front_left_leg.customLabel>
+
+  <!-- EN: front left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_TurretWalker.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>pied avant gauche</MR_TurretWalker.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_TurretWalker.corePart.parts.front_right_leg.customLabel>jambe avant droite</MR_TurretWalker.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: front right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_TurretWalker.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>pied avant droit</MR_TurretWalker.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
+
+  <!-- EN: back left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_TurretWalker.corePart.parts.back_left_leg.customLabel>jambe arrière gauche</MR_TurretWalker.corePart.parts.back_left_leg.customLabel>
+
+  <!-- EN: back left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_TurretWalker.corePart.parts.back_left_leg.parts.back_left_foot.customLabel>pied arrière gauche</MR_TurretWalker.corePart.parts.back_left_leg.parts.back_left_foot.customLabel>
+
+  <!-- EN: back right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_TurretWalker.corePart.parts.back_right_leg.customLabel>jambe arrière droite</MR_TurretWalker.corePart.parts.back_right_leg.customLabel>
+
+  <!-- EN: back right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_TurretWalker.corePart.parts.back_right_leg.parts.back_right_foot.customLabel>pied arrière droit</MR_TurretWalker.corePart.parts.back_right_leg.parts.back_right_foot.customLabel>
+
+</LanguageData>

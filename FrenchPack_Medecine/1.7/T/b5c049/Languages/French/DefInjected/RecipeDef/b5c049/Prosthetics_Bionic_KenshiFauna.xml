@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install bionic animal pincer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <InstallBionicPincerAnimal.label>installer une pince bionique animale</InstallBionicPincerAnimal.label>
+
+  <!-- EN: Installs bionic pincer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicPincerAnimal.description>Installe une pince bionique.</InstallBionicPincerAnimal.description>
+
+  <!-- EN: Installing bionic animal pincer. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicPincerAnimal.jobString>Installe une pince bionique animale.</InstallBionicPincerAnimal.jobString>
+
+  <!-- EN: install bionic animal tremor leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <InstallBionicTremorLegAnimal.label>installer une patte sismique bionique animale</InstallBionicTremorLegAnimal.label>
+
+  <!-- EN: Installs bionic tremor leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicTremorLegAnimal.description>Installe une patte sismique bionique.</InstallBionicTremorLegAnimal.description>
+
+  <!-- EN: Installing bionic animal tremor leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicTremorLegAnimal.jobString>Installe une patte sismique bionique animale.</InstallBionicTremorLegAnimal.jobString>
+
+</LanguageData>

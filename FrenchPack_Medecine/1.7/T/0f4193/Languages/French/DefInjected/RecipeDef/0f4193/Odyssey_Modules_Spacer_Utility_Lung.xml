@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install vacbreath module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerVacbreathUtilityModule_InstallHuman.label>installer un module de respiration dans le vide</BM_SpacerVacbreathUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a vacbreath module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVacbreathUtilityModule_InstallHuman.description>Installer un module de respiration dans le vide dans l'emplacement utilitaire de la partie du corps.</BM_SpacerVacbreathUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing vacbreath module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVacbreathUtilityModule_InstallHuman.jobString>Installe un module de respiration dans le vide.</BM_SpacerVacbreathUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install vacbreath module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerVacbreathUtilityModule_InstallHuman_Implant.label>installer un module de respiration dans le vide</BM_SpacerVacbreathUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a vacbreath module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVacbreathUtilityModule_InstallHuman_Implant.description>Installer un module de respiration dans le vide dans l'emplacement utilitaire de la partie du corps.</BM_SpacerVacbreathUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing vacbreath module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVacbreathUtilityModule_InstallHuman_Implant.jobString>Installe un module de respiration dans le vide.</BM_SpacerVacbreathUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove vacbreath module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerVacbreathUtilityModule_RemoveFromReplacement.label>retirer un module de respiration dans le vide</BM_SpacerVacbreathUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove vacbreath module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVacbreathUtilityModule_RemoveFromReplacement.description>Retirer un module de respiration dans le vide.</BM_SpacerVacbreathUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing vacbreath module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVacbreathUtilityModule_RemoveFromReplacement.jobString>Retire un module de respiration dans le vide.</BM_SpacerVacbreathUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove vacbreath module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerVacbreathUtilityModule_RemoveFromNatural.label>retirer un module de respiration dans le vide</BM_SpacerVacbreathUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove vacbreath module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVacbreathUtilityModule_RemoveFromNatural.description>Retirer un module de respiration dans le vide.</BM_SpacerVacbreathUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing vacbreath module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVacbreathUtilityModule_RemoveFromNatural.jobString>Retire un module de respiration dans le vide.</BM_SpacerVacbreathUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install vacbreath module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerVacbreathUtilityModule_InstallAnimal.label>installer un module de respiration dans le vide</BM_SpacerVacbreathUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a vacbreath module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVacbreathUtilityModule_InstallAnimal.description>Installer un module de respiration dans le vide dans l'emplacement utilitaire de la partie du corps.</BM_SpacerVacbreathUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing vacbreath module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVacbreathUtilityModule_InstallAnimal.jobString>Installe un module de respiration dans le vide.</BM_SpacerVacbreathUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install vacbreath module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerVacbreathUtilityModule_InstallAnimal_Implant.label>installer un module de respiration dans le vide</BM_SpacerVacbreathUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a vacbreath module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVacbreathUtilityModule_InstallAnimal_Implant.description>Installer un module de respiration dans le vide dans l'emplacement utilitaire de la partie du corps.</BM_SpacerVacbreathUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing vacbreath module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVacbreathUtilityModule_InstallAnimal_Implant.jobString>Installe un module de respiration dans le vide.</BM_SpacerVacbreathUtilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

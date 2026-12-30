@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: s'pht mechanoid -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <SphtMechanoid.label>mécanoïde s'pht</SphtMechanoid.label>
+
+  <!-- EN: sight sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <SphtMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.sight_sensor.customLabel>capteur optique</SphtMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.sight_sensor.customLabel>
+
+  <!-- EN: left hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <SphtMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>capteur sonore gauche</SphtMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.left_hearing_sensor.customLabel>
+
+  <!-- EN: right hearing sensor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <SphtMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur sonore droit</SphtMechanoid.corePart.parts.MechanicalNeck.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: left mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (officiel) : à relire -->
+  <SphtMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>épaule gauche mécanique</SphtMechanoid.corePart.parts.left_mechanical_shoulder.customLabel>
+
+  <!-- EN: left arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <SphtMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>bras gauche</SphtMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>
+
+  <!-- EN: left appendage -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SphtMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_appendage-0.customLabel>appendice gauche</SphtMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_appendage-0.customLabel>
+
+  <!-- EN: left appendage -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SphtMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_appendage-1.customLabel>appendice gauche</SphtMechanoid.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_appendage-1.customLabel>
+
+  <!-- EN: right mechanical shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <SphtMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>épaule droite mécanique</SphtMechanoid.corePart.parts.right_mechanical_shoulder.customLabel>
+
+  <!-- EN: top right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.top_right_arm.customLabel>bras haut droit</SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.top_right_arm.customLabel>
+
+  <!-- EN: top right appendage -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.top_right_arm.parts.top_right_appendage-0.customLabel>appendice supérieur droit</SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.top_right_arm.parts.top_right_appendage-0.customLabel>
+
+  <!-- EN: top right appendage -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.top_right_arm.parts.top_right_appendage-1.customLabel>appendice supérieur droit</SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.top_right_arm.parts.top_right_appendage-1.customLabel>
+
+  <!-- EN: bottom right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.bottom_right_arm.customLabel>bras bas droit</SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.bottom_right_arm.customLabel>
+
+  <!-- EN: bottom right appendage -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.bottom_right_arm.parts.bottom_right_appendage-0.customLabel>appendice inférieur droit</SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.bottom_right_arm.parts.bottom_right_appendage-0.customLabel>
+
+  <!-- EN: bottom right appendage -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.bottom_right_arm.parts.bottom_right_appendage-1.customLabel>appendice inférieur droit</SphtMechanoid.corePart.parts.right_mechanical_shoulder.parts.bottom_right_arm.parts.bottom_right_appendage-1.customLabel>
+
+  <!-- EN: tail -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <SphtMechanoid.corePart.parts.tail.customLabel>queue</SphtMechanoid.corePart.parts.tail.customLabel>
+
+</LanguageData>

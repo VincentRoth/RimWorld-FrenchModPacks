@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Global prerequisite technology -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <GlobalTechPrerequisite_Title>Technologie prérequise globale</GlobalTechPrerequisite_Title>
+
+  <!-- EN: The required research technology to gestate advanced mechanoids.\n\nDefaults to: {default}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {default} -->
+  <GlobalTechPrerequisite_Desc>La technologie à rechercher pour pouvoir produire les mécanoïdes avancés.\n\nPar défaut : {default}.</GlobalTechPrerequisite_Desc>
+
+  <!-- EN: Global market price multiplier -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <MarketPriceMult_Title>Multiplicateur global de valeur marchande</MarketPriceMult_Title>
+
+  <!-- EN: Multiplies the market value of the advanced mechanoids relative to their regular variants.\n\nDefaults to: {default}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {default} -->
+  <MarketPriceMult_Desc>Multiplie la valeur marchande des mécanoïdes avancés par rapport à leurs variantes ordinaires.\n\nPar défaut : {default}.</MarketPriceMult_Desc>
+
+  <!-- EN: Show recipe settings -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <ShowRecipes_Title>Afficher les réglages des recettes</ShowRecipes_Title>
+
+  <!-- EN: Show detailed recipe settings for the advanced mechanoids.\n -->
+  <!-- Contexte: Description / infobulle -->
+  <ShowRecipes_Desc>Afficher les réglages détaillés des recettes des mécanoïdes avancés.\n</ShowRecipes_Desc>
+
+  <!-- EN: Recipe -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <Recipe>Recette</Recipe>
+
+  <!-- EN: Advanced Militor -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Header_AdvancedMilitor>Militoïde avancé</Header_AdvancedMilitor>
+
+  <!-- EN: Advanced Constructoid -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Header_AdvancedConstructoid>Constructoïde avancé</Header_AdvancedConstructoid>
+
+  <!-- EN: Advanced Agrihand -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Header_AdvancedAgrihand>Agritoïde avancé</Header_AdvancedAgrihand>
+
+  <!-- EN: Advanced Lifter -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Header_AdvancedLifter>Manutoïde avancé</Header_AdvancedLifter>
+
+  <!-- EN: Advanced Cleansweeper -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Header_AdvancedCleansweeper>Nettoïde avancé</Header_AdvancedCleansweeper>
+
+  <!-- EN: Advanced Tunneler -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Header_AdvancedTunneler>Tunnelier avancé</Header_AdvancedTunneler>
+
+  <!-- EN: Advanced Paramedic -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Header_AdvancedParamedic>Médiktoïde avancé</Header_AdvancedParamedic>
+
+  <!-- EN: Advanced Fabricor -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Header_AdvancedFabricor>Fabritoïde avancé</Header_AdvancedFabricor>
+
+  <!-- EN: advanced militor -->
+  <AdvancedMilitor>militoïde avancé</AdvancedMilitor>
+
+  <!-- EN: advanced constructoid -->
+  <AdvancedConstructoid>constructoïde avancé</AdvancedConstructoid>
+
+  <!-- EN: advanced agrihand -->
+  <AdvancedAgrihand>agritoïde avancé</AdvancedAgrihand>
+
+  <!-- EN: advanced lifter -->
+  <AdvancedLifter>manutoïde avancé</AdvancedLifter>
+
+  <!-- EN: advanced cleansweeper -->
+  <AdvancedCleansweeper>nettoïde avancé</AdvancedCleansweeper>
+
+  <!-- EN: advanced tunneler -->
+  <AdvancedTunneler>tunnelier avancé</AdvancedTunneler>
+
+  <!-- EN: advanced paramedic -->
+  <AdvancedParamedic>médiktoïde avancé</AdvancedParamedic>
+
+  <!-- EN: advanced fabricor -->
+  <AdvancedFabricor>fabritoïde avancé</AdvancedFabricor>
+
+  <!-- EN: Upgrade Sublink -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Header_UpgradeSublink>Sous-lien d'amélioration</Header_UpgradeSublink>
+
+  <!-- EN: upgrade sublink -->
+  <UpgradeSublink>sous-lien d'amélioration</UpgradeSublink>
+
+  <!-- EN: Speed Sublink -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Header_SpeedSublink>Sous-lien de vitesse</Header_SpeedSublink>
+
+  <!-- EN: speed sublink -->
+  <SpeedSublink>sous-lien de vitesse</SpeedSublink>
+
+  <!-- EN: Prerequisite technology -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <TechPrerequisite_Title>Technologie prérequise</TechPrerequisite_Title>
+
+  <!-- EN: The technology which the {mech} is unlocked at.\n\nDefaults to: {default}.\nChanging this requires a restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <TechPrerequisite_Desc>La technologie qui débloque cet élément : {mech}.\n\nPar défaut : {default}.\nToute modification nécessite un redémarrage.</TechPrerequisite_Desc>
+
+  <!-- EN: Use global setting -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Mechtech_UseGlobalSetting>Utiliser le réglage global</Mechtech_UseGlobalSetting>
+
+  <!-- EN: Basic Mechtech -->
+  <Mechtech_BasicMechtech>Mechtech de base</Mechtech_BasicMechtech>
+
+  <!-- EN: Standard Mechtech -->
+  <Mechtech_StandardMechtech>Mechtech améliorée</Mechtech_StandardMechtech>
+
+  <!-- EN: High Mechtech -->
+  <Mechtech_HighMechtech>Mechtech avancée</Mechtech_HighMechtech>
+
+  <!-- EN: Ultra Mechtech -->
+  <Mechtech_UltraMechtech>Mechtech de pointe</Mechtech_UltraMechtech>
+
+  <!-- EN: Use global setting -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UseGlobalSetting>Utiliser le réglage global</UseGlobalSetting>
+
+  <!-- EN: Basic Mechtech -->
+  <BasicMechtech>Mechtech de base</BasicMechtech>
+
+  <!-- EN: Standard Mechtech -->
+  <StandardMechtech>Mechtech améliorée</StandardMechtech>
+
+  <!-- EN: High Mechtech -->
+  <HighMechtech>Mechtech avancée</HighMechtech>
+
+  <!-- EN: Ultra Mechtech -->
+  <UltraMechtech>Mechtech de pointe</UltraMechtech>
+
+  <!-- EN: Move speed multiplier -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MoveSpeedMult_Title>Multiplicateur de vitesse de déplacement</MoveSpeedMult_Title>
+
+  <!-- EN: Multiplies the move speed of the {mech} relative to its regular variant.\n\nDefaults to: {default}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <MoveSpeedMult_Desc>Multiplie la vitesse de déplacement de ce mécanoïde ({mech}) par rapport à sa variante ordinaire.\n\nPar défaut : {default}.</MoveSpeedMult_Desc>
+
+  <!-- EN: Bandwidth -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Bandwidth_Title>Bande passante</Bandwidth_Title>
+
+  <!-- EN: The amount of bandwidth required to maintain the {mech}. Wastepacks generated is multiplied by 5x this value.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <Bandwidth_Desc>La bande passante nécessaire pour maintenir ce mécanoïde ({mech}). Il génère cinq fois cette valeur en ballots de déchets.\n\nPar défaut : {default}</Bandwidth_Desc>
+
+  <!-- EN: Gestation cycles -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <GestationCycles_Title>Cycles de gestation</GestationCycles_Title>
+
+  <!-- EN: The amount of gestation cycles required to gestate the {mech}.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <GestationCycles_Desc>Le nombre de cycles de gestation nécessaires pour produire ce mécanoïde ({mech}).\n\nPar défaut : {default}</GestationCycles_Desc>
+
+  <!-- EN: Global work speed -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GlobalWorkSpeed_Title>Vitesse générale de travail</GlobalWorkSpeed_Title>
+
+  <!-- EN: The global work speed of the {mech}.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <GlobalWorkSpeed_Desc>La vitesse générale de travail de ce mécanoïde ({mech}).\n\nPar défaut : {default}</GlobalWorkSpeed_Desc>
+
+  <!-- EN: Construction speed -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <ConstructionSpeed_Title>Vitesse de construction</ConstructionSpeed_Title>
+
+  <!-- EN: The construction speed of the {mech}. This value is multiplied by the global work speed.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <ConstructionSpeed_Desc>La vitesse de construction de ce mécanoïde ({mech}). Cette valeur est multipliée par la vitesse générale de travail.\n\nPar défaut : {default}</ConstructionSpeed_Desc>
+
+  <!-- EN: Plant work speed -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <PlantWorkSpeed_Title>Vitesse de travail des plantes</PlantWorkSpeed_Title>
+
+  <!-- EN: The plant work speed of the {mech}. This value is multiplied by the global work speed.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <PlantWorkSpeed_Desc>La vitesse de travail des plantes de ce mécanoïde ({mech}). Cette valeur est multipliée par la vitesse générale de travail.\n\nPar défaut : {default}</PlantWorkSpeed_Desc>
+
+  <!-- EN: Cleaning speed -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CleaningSpeed_Title>Vitesse de nettoyage</CleaningSpeed_Title>
+
+  <!-- EN: The cleaning speed of the {mech}. This value is multiplied by the global work speed.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <CleaningSpeed_Desc>La vitesse de nettoyage de ce mécanoïde ({mech}). Cette valeur est multipliée par la vitesse générale de travail.\n\nPar défaut : {default}</CleaningSpeed_Desc>
+
+  <!-- EN: Mining speed -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MiningSpeed_Title>Vitesse de minage</MiningSpeed_Title>
+
+  <!-- EN: The mining speed (and deep drilling speed if applicible) of the {mech}. This value is multiplied by the global work speed.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <MiningSpeed_Desc>La vitesse de minage (et de forage profond, le cas échéant) de ce mécanoïde ({mech}). Cette valeur est multipliée par la vitesse générale de travail.\n\nPar défaut : {default}</MiningSpeed_Desc>
+
+  <!-- EN: Medical tend speed -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MedicalTendSpeed_Title>Vitesse des soins médicaux</MedicalTendSpeed_Title>
+
+  <!-- EN: The medical tending speed of the {mech}. This value is multiplied by the global work speed.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <MedicalTendSpeed_Desc>La vitesse des soins médicaux de ce mécanoïde ({mech}). Cette valeur est multipliée par la vitesse générale de travail.\n\nPar défaut : {default}</MedicalTendSpeed_Desc>
+
+  <!-- EN: Enable hunting jobs -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <CanHunt_Title>Activer les tâches de chasse</CanHunt_Title>
+
+  <!-- EN: Enables hunting jobs for the {mech}.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <CanHunt_Desc>Active les tâches de chasse pour ce mécanoïde ({mech}).\n\nPar défaut : {default}</CanHunt_Desc>
+
+  <!-- EN: Carry capacity multiplier -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <CarryCapacityMult_Title>Multiplicateur de capacité de charge</CarryCapacityMult_Title>
+
+  <!-- EN: Multiplies the carrying capacility of the {mech} relative to its regular variant.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <CarryCapacityMult_Desc>Multiplie la capacité de charge de ce mécanoïde ({mech}) par rapport à sa variante ordinaire.\n\nPar défaut : {default}</CarryCapacityMult_Desc>
+
+  <!-- EN: Skill level -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <FixedSkillLevel_Title>Niveau de compétence</FixedSkillLevel_Title>
+
+  <!-- EN: The skill level of the {mech}. This stat does not affect work speed.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <FixedSkillLevel_Desc>Le niveau de compétence de ce mécanoïde ({mech}). Cette statistique n'influe pas sur la vitesse de travail.\n\nPar défaut : {default}</FixedSkillLevel_Desc>
+
+  <!-- EN: Wastepacks per Bandwidth -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <Wastepacks_Title>Ballots de déchets par bande passante</Wastepacks_Title>
+
+  <!-- EN: The amount of wastepacks generated by the {mech}, multiplied by the bandwidth.\n\nDefaults to: {default} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {mech} {default} -->
+  <Wastepacks_Desc>Le nombre de ballots de déchets générés par ce mécanoïde ({mech}), multiplié par la bande passante.\n\nPar défaut : {default}</Wastepacks_Desc>
+
+  <!-- EN: Steel -->
+  <Cost_Steel>Acier</Cost_Steel>
+
+  <!-- EN: Plasteel -->
+  <Cost_Plasteel>Plastacier</Cost_Plasteel>
+
+  <!-- EN: High subcore -->
+  <Cost_SubcoreHigh>Sous-noyau supérieur</Cost_SubcoreHigh>
+
+  <!-- EN: Standard subcore -->
+  <Cost_SubcoreRegular>Sous-noyau standard</Cost_SubcoreRegular>
+
+  <!-- EN: Basic subcore -->
+  <Cost_SubcoreBasic>Sous-noyau de base</Cost_SubcoreBasic>
+
+  <!-- EN: Advanced component -->
+  <Cost_ComponentSpacer>Composant avancé</Cost_ComponentSpacer>
+
+  <!-- EN: Component -->
+  <Cost_ComponentIndustrial>Composant</Cost_ComponentIndustrial>
+
+  <!-- EN: Advanced Mechanoids -->
+  <AdvancedMechanoids>Advanced Mechanoids</AdvancedMechanoids>
+
+  <!-- EN: Restore defaults -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <ResetDefaults>Rétablir par défaut</ResetDefaults>
+
+  <!-- EN: Press this to reset all options to their default values. -->
+  <!-- Contexte: Description / infobulle -->
+  <ResetDefaults_Desc>Cliquez ici pour rétablir la valeur par défaut de toutes les options.</ResetDefaults_Desc>
+
+  <!-- EN: Are you sure you want to reset all Advanced Mechanoids options to default values? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <ResetDefaults_Confirm>Voulez-vous vraiment rétablir les valeurs par défaut de toutes les options d'Advanced Mechanoids ?</ResetDefaults_Confirm>
+
+</LanguageData>

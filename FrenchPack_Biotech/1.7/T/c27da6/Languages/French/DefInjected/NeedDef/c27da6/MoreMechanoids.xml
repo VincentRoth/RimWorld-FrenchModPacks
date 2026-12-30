@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hatchery -->
+  <!-- Contexte: NeedDef : nom du besoin (onglet Besoins, barre) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_HatcheryBar.label>couveuse</MR_HatcheryBar.label>
+
+  <!-- EN: The mechanoids left in the hatchery. Each release uses one, and steel rebuilds them. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <MR_HatcheryBar.description>Les mécanoïdes restants dans la couveuse. Chaque libération en utilise un, et l'acier permet de les reconstruire.</MR_HatcheryBar.description>
+
+</LanguageData>

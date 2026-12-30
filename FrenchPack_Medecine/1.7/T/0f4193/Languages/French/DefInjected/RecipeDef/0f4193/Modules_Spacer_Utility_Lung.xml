@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install atmofilter module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerAtmofilterUtilityModule_InstallHuman.label>installer un module d'atmofiltre</BM_SpacerAtmofilterUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install an atmofilter module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAtmofilterUtilityModule_InstallHuman.description>Installer un module d'atmofiltre dans l'emplacement utilitaire de la partie du corps.</BM_SpacerAtmofilterUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing atmofilter module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAtmofilterUtilityModule_InstallHuman.jobString>Installe un module d'atmofiltre.</BM_SpacerAtmofilterUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install atmofilter module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerAtmofilterUtilityModule_InstallHuman_Implant.label>installer un module d'atmofiltre</BM_SpacerAtmofilterUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install an atmofilter module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAtmofilterUtilityModule_InstallHuman_Implant.description>Installer un module d'atmofiltre dans l'emplacement utilitaire de la partie du corps.</BM_SpacerAtmofilterUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing atmofilter module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAtmofilterUtilityModule_InstallHuman_Implant.jobString>Installe un module d'atmofiltre.</BM_SpacerAtmofilterUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove atmofilter module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerAtmofilterUtilityModule_RemoveFromReplacement.label>retirer un module d'atmofiltre</BM_SpacerAtmofilterUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove atmofilter module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAtmofilterUtilityModule_RemoveFromReplacement.description>Retirer un module d'atmofiltre.</BM_SpacerAtmofilterUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing atmofilter module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAtmofilterUtilityModule_RemoveFromReplacement.jobString>Retire un module d'atmofiltre.</BM_SpacerAtmofilterUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove atmofilter module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerAtmofilterUtilityModule_RemoveFromNatural.label>retirer un module d'atmofiltre</BM_SpacerAtmofilterUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove atmofilter module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAtmofilterUtilityModule_RemoveFromNatural.description>Retirer un module d'atmofiltre.</BM_SpacerAtmofilterUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing atmofilter module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAtmofilterUtilityModule_RemoveFromNatural.jobString>Retire un module d'atmofiltre.</BM_SpacerAtmofilterUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install heater module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerHeaterUtilityModule_InstallHuman.label>installer un module chauffant</BM_SpacerHeaterUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a heater module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeaterUtilityModule_InstallHuman.description>Installer un module chauffant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerHeaterUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing heater module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeaterUtilityModule_InstallHuman.jobString>Installe un module chauffant.</BM_SpacerHeaterUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install heater module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerHeaterUtilityModule_InstallHuman_Implant.label>installer un module chauffant</BM_SpacerHeaterUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a heater module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeaterUtilityModule_InstallHuman_Implant.description>Installer un module chauffant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerHeaterUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing heater module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeaterUtilityModule_InstallHuman_Implant.jobString>Installe un module chauffant.</BM_SpacerHeaterUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove heater module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerHeaterUtilityModule_RemoveFromReplacement.label>retirer un module chauffant</BM_SpacerHeaterUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove heater module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeaterUtilityModule_RemoveFromReplacement.description>Retirer un module chauffant.</BM_SpacerHeaterUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing heater module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeaterUtilityModule_RemoveFromReplacement.jobString>Retire un module chauffant.</BM_SpacerHeaterUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove heater module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerHeaterUtilityModule_RemoveFromNatural.label>retirer un module chauffant</BM_SpacerHeaterUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove heater module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeaterUtilityModule_RemoveFromNatural.description>Retirer un module chauffant.</BM_SpacerHeaterUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing heater module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeaterUtilityModule_RemoveFromNatural.jobString>Retire un module chauffant.</BM_SpacerHeaterUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install cooler module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerCoolerUtilityModule_InstallHuman.label>installer un module refroidisseur</BM_SpacerCoolerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install a cooler module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCoolerUtilityModule_InstallHuman.description>Installer un module refroidisseur dans l'emplacement utilitaire de la partie du corps.</BM_SpacerCoolerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing cooler module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCoolerUtilityModule_InstallHuman.jobString>Installe un module refroidisseur.</BM_SpacerCoolerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install cooler module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerCoolerUtilityModule_InstallHuman_Implant.label>installer un module refroidisseur</BM_SpacerCoolerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a cooler module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCoolerUtilityModule_InstallHuman_Implant.description>Installer un module refroidisseur dans l'emplacement utilitaire de la partie du corps.</BM_SpacerCoolerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing cooler module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCoolerUtilityModule_InstallHuman_Implant.jobString>Installe un module refroidisseur.</BM_SpacerCoolerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove cooler module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerCoolerUtilityModule_RemoveFromReplacement.label>retirer un module refroidisseur</BM_SpacerCoolerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove cooler module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCoolerUtilityModule_RemoveFromReplacement.description>Retirer un module refroidisseur.</BM_SpacerCoolerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing cooler module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCoolerUtilityModule_RemoveFromReplacement.jobString>Retire un module refroidisseur.</BM_SpacerCoolerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove cooler module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerCoolerUtilityModule_RemoveFromNatural.label>retirer un module refroidisseur</BM_SpacerCoolerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove cooler module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCoolerUtilityModule_RemoveFromNatural.description>Retirer un module refroidisseur.</BM_SpacerCoolerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing cooler module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCoolerUtilityModule_RemoveFromNatural.jobString>Retire un module refroidisseur.</BM_SpacerCoolerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install atmofilter module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerAtmofilterUtilityModule_InstallAnimal.label>installer un module d'atmofiltre</BM_SpacerAtmofilterUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an atmofilter module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAtmofilterUtilityModule_InstallAnimal.description>Installer un module d'atmofiltre dans l'emplacement utilitaire de la partie du corps.</BM_SpacerAtmofilterUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing atmofilter module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAtmofilterUtilityModule_InstallAnimal.jobString>Installe un module d'atmofiltre.</BM_SpacerAtmofilterUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install atmofilter module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerAtmofilterUtilityModule_InstallAnimal_Implant.label>installer un module d'atmofiltre</BM_SpacerAtmofilterUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install an atmofilter module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerAtmofilterUtilityModule_InstallAnimal_Implant.description>Installer un module d'atmofiltre dans l'emplacement utilitaire de la partie du corps.</BM_SpacerAtmofilterUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing atmofilter module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerAtmofilterUtilityModule_InstallAnimal_Implant.jobString>Installe un module d'atmofiltre.</BM_SpacerAtmofilterUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install heater module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerHeaterUtilityModule_InstallAnimal.label>installer un module chauffant</BM_SpacerHeaterUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a heater module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeaterUtilityModule_InstallAnimal.description>Installer un module chauffant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerHeaterUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing heater module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeaterUtilityModule_InstallAnimal.jobString>Installe un module chauffant.</BM_SpacerHeaterUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install heater module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerHeaterUtilityModule_InstallAnimal_Implant.label>installer un module chauffant</BM_SpacerHeaterUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a heater module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHeaterUtilityModule_InstallAnimal_Implant.description>Installer un module chauffant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerHeaterUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing heater module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHeaterUtilityModule_InstallAnimal_Implant.jobString>Installe un module chauffant.</BM_SpacerHeaterUtilityModule_InstallAnimal_Implant.jobString>
+
+  <!-- EN: install cooler module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerCoolerUtilityModule_InstallAnimal.label>installer un module refroidisseur</BM_SpacerCoolerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a cooler module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCoolerUtilityModule_InstallAnimal.description>Installer un module refroidisseur dans l'emplacement utilitaire de la partie du corps.</BM_SpacerCoolerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing cooler module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCoolerUtilityModule_InstallAnimal.jobString>Installe un module refroidisseur.</BM_SpacerCoolerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install cooler module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <BM_SpacerCoolerUtilityModule_InstallAnimal_Implant.label>installer un module refroidisseur</BM_SpacerCoolerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a cooler module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCoolerUtilityModule_InstallAnimal_Implant.description>Installer un module refroidisseur dans l'emplacement utilitaire de la partie du corps.</BM_SpacerCoolerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing cooler module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCoolerUtilityModule_InstallAnimal_Implant.jobString>Installe un module refroidisseur.</BM_SpacerCoolerUtilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

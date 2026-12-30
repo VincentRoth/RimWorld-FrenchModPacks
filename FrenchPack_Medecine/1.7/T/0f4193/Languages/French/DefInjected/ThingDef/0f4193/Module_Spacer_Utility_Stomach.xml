@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerGastrosterilizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerGastrosterilizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerGastrosterilizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerGastrosterilizerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: gastrosterilizer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerGastrosterilizerUtilityModule.label>module gastrostérilisant</BM_SpacerGastrosterilizerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a stomach or any compatible artificial stomach replacement. This particular model is equipped with a broad-spectrum toxin filter and neutralization system, completely removing any risk of food poisoning. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerGastrosterilizerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans l'estomac ou dans tout estomac artificiel compatible. Ce modèle est équipé d'un système de filtration et de neutralisation des toxines à large spectre, qui supprime tout risque d'intoxication alimentaire.</BM_SpacerGastrosterilizerUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerReprocessorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerReprocessorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerReprocessorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerReprocessorUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: reprocessor module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerReprocessorUtilityModule.label>module de retraitement</BM_SpacerReprocessorUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a stomach or any compatible artificial stomach replacement. This particular model is equipped with a chemical processing system that breaks down nutrients the body could normally never use, leading to increased efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerReprocessorUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans l'estomac ou dans tout estomac artificiel compatible. Ce modèle est équipé d'un système de traitement chimique qui décompose des nutriments que le corps ne pourrait normalement jamais utiliser, ce qui accroît l'efficacité.</BM_SpacerReprocessorUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerNuclearUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerNuclearUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerNuclearUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerNuclearUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: nuclear module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BM_SpacerNuclearUtilityModule.label>module nucléaire</BM_SpacerNuclearUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a stomach or any compatible artificial stomach replacement. This particular model is equipped with a micro-nuclear reactor and chemical synthetic system, significantly reducing the required food intake. However, there is little room to shield the reactor, so the radiation increases the risk of cancer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerNuclearUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans l'estomac ou dans tout estomac artificiel compatible. Ce modèle est équipé d'un micro-réacteur nucléaire et d'un système de synthèse chimique, ce qui réduit nettement les besoins en nourriture. Cependant, il reste peu de place pour blinder le réacteur : les radiations augmentent donc le risque de cancer.</BM_SpacerNuclearUtilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFuelmakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFuelmakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFuelmakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerFuelmakerUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: fuelmaker module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerFuelmakerUtilityModule.label>module producteur de carburant</BM_SpacerFuelmakerUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into a stomach or any compatible artificial stomach replacement. This particular model refines excess nutrients along with normally unusable or indigestible biological material into chemfuel. The amount produced depends on the amount of food consumed by its host. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerFuelmakerUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans l'estomac ou dans tout estomac artificiel compatible. Ce modèle transforme en chemfuel les nutriments en excès ainsi que des matières biologiques normalement inutilisables ou indigestes. La quantité produite dépend de la quantité de nourriture consommée par le porteur.</BM_SpacerFuelmakerUtilityModule.description>
+
+</LanguageData>

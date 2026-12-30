@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkinPhalanx.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinPhalanx.jobString>
+
+  <!-- EN: repurpose phalanx (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Gestate_MR_MechSkinPhalanx.label>reconvertir : phalanx (peau)</MR_Gestate_MR_MechSkinPhalanx.label>
+
+  <!-- EN: Repurpose a Phalanx corpse into a phalanx's cryptoshell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkinPhalanx.description>Reconvertir un cadavre de phalanx en cryptocarapace de phalanx avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinPhalanx.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechSkinFireworm.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinFireworm.jobString>
+
+  <!-- EN: repurpose fireworm (skin) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Gestate_MR_MechSkinFireworm.label>reconvertir : ver de feu (peau)</MR_Gestate_MR_MechSkinFireworm.label>
+
+  <!-- EN: Repurpose a Fireworm corpse into a fireworm's thermoshell on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechSkinFireworm.description>Reconvertir un cadavre de ver de feu en thermocarapace de ver de feu avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechSkinFireworm.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechMuscleAura.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscleAura.jobString>
+
+  <!-- EN: repurpose aura (muscle) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechMuscleAura.label>reconvertir : aura (muscle)</MR_Gestate_MR_MechMuscleAura.label>
+
+  <!-- EN: Repurpose an Aura corpse into an aura's apparatus on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechMuscleAura.description>Reconvertir un cadavre d'aura en appareil d'aura avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechMuscleAura.description>
+
+</LanguageData>

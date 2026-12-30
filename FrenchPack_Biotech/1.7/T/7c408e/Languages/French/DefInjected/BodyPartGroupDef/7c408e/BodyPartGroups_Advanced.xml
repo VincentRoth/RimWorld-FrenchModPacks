@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: power blade -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <PowerBlade.label>lame énergétique</PowerBlade.label>
+
+  <!-- EN: power blade -->
+  <!-- Contexte: Version abrégée du nom (utilisée quand la place manque) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <PowerBlade.labelShort>lame énergétique</PowerBlade.labelShort>
+
+  <!-- EN: left power saw -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LeftPowerSaw.label>scie énergétique gauche</LeftPowerSaw.label>
+
+  <!-- EN: power saw -->
+  <!-- Contexte: Version abrégée du nom (utilisée quand la place manque) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <LeftPowerSaw.labelShort>scie énergétique</LeftPowerSaw.labelShort>
+
+  <!-- EN: right hammerhead -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RightHammerhead.label>tête de marteau droite</RightHammerhead.label>
+
+  <!-- EN: hammerhead -->
+  <!-- Contexte: Version abrégée du nom (utilisée quand la place manque) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RightHammerhead.labelShort>tête de marteau</RightHammerhead.labelShort>
+
+  <!-- EN: left power fist -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <LeftPowerFist.label>poing énergétique gauche</LeftPowerFist.label>
+
+  <!-- EN: power fist -->
+  <!-- Contexte: Version abrégée du nom (utilisée quand la place manque) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <LeftPowerFist.labelShort>poing énergétique</LeftPowerFist.labelShort>
+
+  <!-- EN: right power fist -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RightPowerFist.label>poing énergétique droit</RightPowerFist.label>
+
+  <!-- EN: power fist -->
+  <!-- Contexte: Version abrégée du nom (utilisée quand la place manque) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RightPowerFist.labelShort>poing énergétique</RightPowerFist.labelShort>
+
+</LanguageData>

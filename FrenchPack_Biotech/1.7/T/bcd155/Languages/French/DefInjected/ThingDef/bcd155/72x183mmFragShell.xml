@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 72x183mm frag shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <LFM_Ammo_72x183mmFragShell.label>obus à fragmentation 72x183mm</LFM_Ammo_72x183mmFragShell.label>
+
+  <!-- EN: Large fuel container for incendiary shot cannons. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Ammo_72x183mmFragShell.description>Grand conteneur de carburant pour canons incendiaires.</LFM_Ammo_72x183mmFragShell.description>
+
+  <!-- EN: 72x183mm frag shell(Tox) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <LFM_Ammo_72x183mmFragShell_Tox.label>obus à fragmentation 72x183mm (Tox)</LFM_Ammo_72x183mmFragShell_Tox.label>
+
+  <!-- EN: Large fuel container for incendiary shot cannons. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LFM_Ammo_72x183mmFragShell_Tox.description>Grand conteneur de carburant pour canons incendiaires.</LFM_Ammo_72x183mmFragShell_Tox.description>
+
+  <!-- EN: 72x183mm frag shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <LFM_Bullet_72x183mmFragShell.label>obus à fragmentation 72x183mm</LFM_Bullet_72x183mmFragShell.label>
+
+  <!-- EN: 72x183mm frag shell (Tox) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <LFM_Bullet_72x183mmFragShell_Tox.label>obus à fragmentation 72x183mm (Tox)</LFM_Bullet_72x183mmFragShell_Tox.label>
+
+</LanguageData>

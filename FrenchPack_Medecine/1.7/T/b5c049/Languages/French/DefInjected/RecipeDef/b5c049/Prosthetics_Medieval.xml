@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install animal denture -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <InstallDentureAnimal.label>installer un dentier animal</InstallDentureAnimal.label>
+
+  <!-- EN: Installs animal denture. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallDentureAnimal.description>Installe un dentier animal.</InstallDentureAnimal.description>
+
+  <!-- EN: Installing an animal denture. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallDentureAnimal.jobString>Installe un dentier animal.</InstallDentureAnimal.jobString>
+
+  <!-- EN: install animal peg leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <InstallPegLegAnimal.label>installer une jambe de bois animale</InstallPegLegAnimal.label>
+
+  <!-- EN: Installs animal peg leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallPegLegAnimal.description>Installe une jambe de bois animale.</InstallPegLegAnimal.description>
+
+  <!-- EN: Installing peg leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <InstallPegLegAnimal.jobString>Installe une jambe de bois.</InstallPegLegAnimal.jobString>
+
+  <!-- EN: install wooden animal paw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallWoodenPawAnimal.label>installer une patte animale en bois</InstallWoodenPawAnimal.label>
+
+  <!-- EN: Installs a wooden animal paw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallWoodenPawAnimal.description>Installe une patte animale en bois.</InstallWoodenPawAnimal.description>
+
+  <!-- EN: Installing a wooden animal paw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallWoodenPawAnimal.jobString>Installe une patte animale en bois.</InstallWoodenPawAnimal.jobString>
+
+  <!-- EN: install wooden animal hoof -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <InstallWoodenHoofAnimal.label>installer un sabot animal en bois</InstallWoodenHoofAnimal.label>
+
+  <!-- EN: Installs a wooden animal hoof. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallWoodenHoofAnimal.description>Installe un sabot animal en bois.</InstallWoodenHoofAnimal.description>
+
+  <!-- EN: Installing a wooden animal hoof. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallWoodenHoofAnimal.jobString>Installe un sabot animal en bois.</InstallWoodenHoofAnimal.jobString>
+
+  <!-- EN: install wooden animal hand -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <InstallWoodenHandAnimal.label>installer une main animale en bois</InstallWoodenHandAnimal.label>
+
+  <!-- EN: Installs a wooden animal hand. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallWoodenHandAnimal.description>Installe une main animale en bois.</InstallWoodenHandAnimal.description>
+
+  <!-- EN: Installing a wooden animal hand. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallWoodenHandAnimal.jobString>Installe une main animale en bois.</InstallWoodenHandAnimal.jobString>
+
+  <!-- EN: install wooden animal foot -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <InstallWoodenFootAnimal.label>installer un pied animal en bois</InstallWoodenFootAnimal.label>
+
+  <!-- EN: Installs a wooden animal foot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallWoodenFootAnimal.description>Installe un pied animal en bois.</InstallWoodenFootAnimal.description>
+
+  <!-- EN: Installing a wooden animal foot. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallWoodenFootAnimal.jobString>Installe un pied animal en bois.</InstallWoodenFootAnimal.jobString>
+
+</LanguageData>

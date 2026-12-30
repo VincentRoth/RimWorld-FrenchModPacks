@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: An artificial arm which employs all the benefits of a normal archotech arm, but includes new melee combat features based around attrition and enemy capture. With extremely fast servos the fist is able to extend and retract at remarkable speeds, causing a minature shockwave to form infront of the fist. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechObliterator.description>Un bras artificiel qui offre tous les avantages d'un bras archotech normal, avec de nouvelles aptitudes au corps à corps fondées sur l'usure et la capture de l'ennemi. Grâce à des servomoteurs extrêmement rapides, le poing peut se projeter et se rétracter à une vitesse remarquable, ce qui forme une onde de choc miniature devant lui. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechObliterator.description>
+
+  <!-- EN: archotech heart -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <ArchotechHeart.label>cœur archotech</ArchotechHeart.label>
+
+  <!-- EN: An artificial heart built by an archotech. Rather than pumping, the circulation of blood is a constant flow, releasing small nanomachines into the blood when needed. These small machines check for cholesterol, and other harmful things in arteries and capillaries, and metabolizes them into new nanomachinery, or into waste. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechHeart.description>Un cœur artificiel construit par un archotech. Au lieu de pomper, il fait circuler le sang en un flux constant et y libère de petites nanomachines quand c'est nécessaire. Celles-ci traquent le cholestérol et les autres substances nocives dans les artères et les capillaires, et les métabolisent en nouvelle nanomachinerie ou en déchets. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechHeart.description>
+
+  <!-- EN: archotech kidney -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <ArchotechKidney.label>rein archotech</ArchotechKidney.label>
+
+  <!-- EN: An artificial kidney built by an archotech. It's capability to filter waste and extra water from the host's blood is so efficient that there's hardly any waste at all, instead being converted into useful antibodies and vitamins. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechKidney.description>Un rein artificiel construit par un archotech. Il filtre si efficacement les déchets et l'excès d'eau du sang de son hôte qu'il ne reste presque aucun déchet : tout est converti en anticorps et en vitamines utiles. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechKidney.description>
+
+  <!-- EN: archotech liver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <ArchotechLiver.label>foie archotech</ArchotechLiver.label>
+
+  <!-- EN: An artificial liver built by an archotech. It's user is able to metabolize pretty much anything, from being able to drink pure grain alcohol to metabolizing the most harmful of drugs. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechLiver.description>Un foie artificiel construit par un archotech. Son utilisateur peut métaboliser à peu près n'importe quoi, de l'alcool de grain pur aux drogues les plus nocives. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechLiver.description>
+
+  <!-- EN: archotech pelvis -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <ArchotechPelvis.label>bassin archotech</ArchotechPelvis.label>
+
+  <!-- EN: An artificial pelvis built by an archotech. It doesn't do much, but allows for some improvements to the host, along with armor. Its workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechPelvis.description>Un bassin artificiel construit par un archotech. Il ne fait pas grand-chose, mais apporte quelques améliorations à son hôte, ainsi qu'une protection. Son fonctionnement est un mystère pour tout esprit humain.</ArchotechPelvis.description>
+
+  <!-- EN: archotech spine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <ArchotechSpine.label>colonne vertébrale archotech</ArchotechSpine.label>
+
+  <!-- EN: An artificial spine built by an archotech. Each individual disc and sector on the spine interacts with the will of it's host, and proceeds to adjust itself for optimal posture. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechSpine.description>Une colonne vertébrale artificielle construite par un archotech. Chaque disque et chaque segment de la colonne réagit à la volonté de son hôte et s'ajuste pour une posture optimale. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechSpine.description>
+
+  <!-- EN: archotech lung -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <ArchotechLung.label>poumon archotech</ArchotechLung.label>
+
+  <!-- EN: An artificial lung built by an archotech. The optimization of respiration allows for even the smallest of breaths to last minutes. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechLung.description>Un poumon artificiel construit par un archotech. La respiration est optimisée au point que la moindre inspiration peut durer plusieurs minutes. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechLung.description>
+
+  <!-- EN: archotech stomach -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <ArchotechStomach.label>estomac archotech</ArchotechStomach.label>
+
+  <!-- EN: An artificial stomach built by an archotech. It's host is capable of eating as little, or as much as they want, as nutrition is automatically cared for by the stomach. It has full awareness of what it's host needs, from vitamins to minerals, and psychicly communicates this to them. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechStomach.description>Un estomac artificiel construit par un archotech. Son hôte peut manger aussi peu ou autant qu'il le souhaite, car l'estomac s'occupe automatiquement de sa nutrition. Il a pleinement conscience des besoins de son hôte, des vitamines aux minéraux, et les lui communique psychiquement. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechStomach.description>
+
+  <!-- EN: archotech denture -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <ArchotechDenture.label>dentier archotech</ArchotechDenture.label>
+
+  <!-- EN: An artifical denture built by an archotech. Once installed in someone's mouth, it rapidly covers the other teeth until fully covered, or replaces missing teeth. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechDenture.description>Un dentier artificiel construit par un archotech. Une fois installé dans la bouche, il recouvre rapidement et entièrement les autres dents, ou remplace celles qui manquent.</ArchotechDenture.description>
+
+  <!-- EN: archotech ear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <ArchotechEar.label>oreille archotech</ArchotechEar.label>
+
+  <!-- EN: An artificial ear built by an archotech. Once installed at the base of the ear, It's user is able to hear for miles ahead with no loss of quality, allowing them to hear the wingbeats of a fly from miles away if they so wish. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechEar.description>Une oreille artificielle construite par un archotech. Une fois installée à la base de l'oreille, elle permet à son utilisateur d'entendre à des kilomètres sans perte de qualité, jusqu'aux battements d'ailes d'une mouche s'il le souhaite. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechEar.description>
+
+  <!-- EN: An artificial arm built by an archotech. From the arm pertrudes giant spikes and claws which lash out and serrate anything that comes too close. Its internal workings are a mystery to all human minds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechDeathClaw.description>Un bras artificiel construit par un archotech. Il est hérissé de pointes et de griffes géantes qui fouettent et lacèrent tout ce qui s'approche de trop près. Son fonctionnement interne est un mystère pour tout esprit humain.</ArchotechDeathClaw.description>
+
+  <!-- EN: archotech brain melder -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <ArchotechBrainMelder.label>fusionneur cérébral archotech</ArchotechBrainMelder.label>
+
+  <!-- EN: An impressive feat of medical engineering unlike anything else. From what has been gleaned by those who research archotechnologies, it seems to pump attomachines throughout the whole body from it's central core, which heal all scars. On top of this, it stimulates the brain's dopamine and seratonin receptors, giving it's user a great deal of satisfaction. Scientists still don't understand how it manages to do this while also keeping the user fully concious, or how it somehow improves their intellect and learning factors too. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechBrainMelder.description>Une prouesse impressionnante d'ingénierie médicale, qui ne ressemble à rien d'autre. D'après ce qu'ont pu glaner ceux qui étudient les archotechnologies, il semble diffuser dans tout le corps, depuis son noyau central, des attomachines qui guérissent toutes les cicatrices. Il stimule en outre les récepteurs de dopamine et de sérotonine du cerveau, ce qui procure à son utilisateur une grande satisfaction. Les scientifiques ne comprennent toujours pas comment il y parvient en laissant l'utilisateur pleinement conscient, ni comment il améliore aussi son intellect et ses facultés d'apprentissage.</ArchotechBrainMelder.description>
+
+  <!-- EN: archotech membrane -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <ArchotechMembrane.label>membrane archotech</ArchotechMembrane.label>
+
+  <!-- EN: An extremely thin membrane over the entire body. It has many different uses, but it is mainly used for protection. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechMembrane.description>Une membrane extrêmement fine qui recouvre tout le corps. Elle a de nombreux usages, mais sert surtout de protection.</ArchotechMembrane.description>
+
+</LanguageData>

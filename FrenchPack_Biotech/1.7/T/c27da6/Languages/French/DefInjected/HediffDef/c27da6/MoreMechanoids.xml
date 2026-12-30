@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: body, without a shirt or armor -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechSkinAssaulter.comps.HediffComp_BareArmor.zones.0.label>corps, sans chemise ni armure</MR_MechSkinAssaulter.comps.HediffComp_BareArmor.zones.0.label>
+
+  <!-- EN: (without a shirt or armor) -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechSkinAssaulter.comps.HediffComp_BareArmor.zones.0.coveredNote>(sans chemise ni armure)</MR_MechSkinAssaulter.comps.HediffComp_BareArmor.zones.0.coveredNote>
+
+  <!-- EN: When in light of {0} or below with a bare head and torso: camouflage -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MechSkinAssaulter.comps.HediffComp_DarkHiding.effectLine>À une luminosité de {0} ou moins, tête et torse nus : camouflage</MR_MechSkinAssaulter.comps.HediffComp_DarkHiding.effectLine>
+
+  <!-- EN: assaulter's stalkershell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechSkinAssaulter.label>carapace de traqueur d'assaillant</MR_MechSkinAssaulter.label>
+
+  <!-- EN: an assaulter's stalkershell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechSkinAssaulter.labelNoun>une carapace de traqueur d'assaillant</MR_MechSkinAssaulter.labelNoun>
+
+  <!-- EN: Tough plates cut from an Assaulter's heavy armor, set over a synthetic skin. They give their wearer solid protection, but clothing must be kept to a minimum: wearing too much makes the plates retract deep under the skin. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinAssaulter.description>Des plaques résistantes découpées dans l'armure lourde d'un assaillant, posées sur une peau synthétique. Elles offrent une protection solide à leur porteur, mais les vêtements doivent être réduits au minimum : trop en porter fait rentrer les plaques profondément sous la peau.</MR_MechSkinAssaulter.description>
+
+  <!-- EN: biomechanical stalkershell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinAssaulter.modExtensions.0.label>carapace de traqueur biomécanique</MR_MechSkinAssaulter.modExtensions.0.label>
+
+  <!-- EN: Tough plates cut from a mechanoid's heavy armor, set over a synthetic skin. They give their wearer solid protection, but clothing must be kept to a minimum: wearing too much makes the plates retract deep under the skin. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinAssaulter.modExtensions.0.description>Des plaques résistantes découpées dans l'armure lourde d'un mécanoïde, posées sur une peau synthétique. Elles offrent une protection solide à leur porteur, mais les vêtements doivent être réduits au minimum : trop en porter fait rentrer les plaques profondément sous la peau.</MR_MechSkinAssaulter.modExtensions.0.description>
+
+  <!-- EN: More Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinAssaulter.modExtensions.1.modName>More Mechanoids</MR_MechSkinAssaulter.modExtensions.1.modName>
+
+  <!-- EN: Assaulter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinAssaulter.modExtensions.1.mech>assaillant</MR_MechSkinAssaulter.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinAssaulter.stages.uncontrolled.label>non contrôlé</MR_MechSkinAssaulter.stages.uncontrolled.label>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechSkullAssaulter.label>blindage</MR_MechSkullAssaulter.label>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechSkullAssaulter.labelNoun>blindage</MR_MechSkullAssaulter.labelNoun>
+
+  <!-- EN: A tough plate protecting the neck and everything above it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkullAssaulter.description>Une plaque résistante qui protège le cou et tout ce qui se trouve au-dessus.</MR_MechSkullAssaulter.description>
+
+  <!-- EN: head and neck, without headgear -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechSkullAssaulter.comps.HediffComp_BareArmor.zones.0.label>tête et cou, sans couvre-chef</MR_MechSkullAssaulter.comps.HediffComp_BareArmor.zones.0.label>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AssaulterHpNeck.description>Points de vie supplémentaires pour cette partie du corps.</MR_AssaulterHpNeck.description>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AssaulterHpNeck.label>blindage</MR_AssaulterHpNeck.label>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AssaulterHpNeck.labelNoun>blindage</MR_AssaulterHpNeck.labelNoun>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AssaulterHpBrain.description>Points de vie supplémentaires pour cette partie du corps.</MR_AssaulterHpBrain.description>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AssaulterHpBrain.label>blindage</MR_AssaulterHpBrain.label>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AssaulterHpBrain.labelNoun>blindage</MR_AssaulterHpBrain.labelNoun>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AssaulterHpTorso.description>Points de vie supplémentaires pour cette partie du corps.</MR_AssaulterHpTorso.description>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AssaulterHpTorso.label>blindage</MR_AssaulterHpTorso.label>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_AssaulterHpTorso.labelNoun>blindage</MR_AssaulterHpTorso.labelNoun>
+
+  <!-- EN: in the darkness -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_InTheDarkness.label>dans l'obscurité</MR_InTheDarkness.label>
+
+  <!-- EN: This pawn is hidden in the dark, so enemies are not able to perceive it.\n\nAttacking or being hit will reveal the pawn. However, the first attack while this condition is active is guaranteed to hit and deals double damage. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_InTheDarkness.description>Ce personnage est caché dans l'obscurité et les ennemis ne peuvent pas le percevoir.\n\nAttaquer ou être touché le révèle. Cependant, la première attaque effectuée sous cet effet touche à coup sûr et inflige le double de dégâts.</MR_InTheDarkness.description>
+
+  <!-- EN: in the darkness -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_InTheDarkness.labelNoun>dans l'obscurité</MR_InTheDarkness.labelNoun>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneySkullywag.stages.uncontrolled.label>non contrôlé</MR_MechKidneySkullywag.stages.uncontrolled.label>
+
+  <!-- EN: skullywag's turret -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechKidneySkullywag.label>tourelle de crânaille</MR_MechKidneySkullywag.label>
+
+  <!-- EN: a skullywag's turret -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechKidneySkullywag.labelNoun>une tourelle de crânaille</MR_MechKidneySkullywag.labelNoun>
+
+  <!-- EN: A Skullywag's turret, carefully removed, repaired and miniaturized to retract inside a mechanical kidney. Its host can aim it, and in combat it protects them on its own, even while they are down. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneySkullywag.description>La tourelle d'une crânaille, soigneusement prélevée, réparée et miniaturisée pour se rétracter dans un rein mécanique. Son porteur peut la pointer et, au combat, elle le protège d'elle-même, même lorsqu'il est à terre.</MR_MechKidneySkullywag.description>
+
+  <!-- EN: biomechanical turret -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneySkullywag.modExtensions.0.label>tourelle biomécanique</MR_MechKidneySkullywag.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's turret, carefully removed, repaired and miniaturized to retract inside a mechanical kidney. Its host can aim it, and in combat it protects them on its own, even while they are down. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneySkullywag.modExtensions.0.description>La tourelle d'un mécanoïde, soigneusement prélevée, réparée et miniaturisée pour se rétracter dans un rein mécanique. Son porteur peut la pointer et, au combat, elle le protège d'elle-même, même lorsqu'il est à terre.</MR_MechKidneySkullywag.modExtensions.0.description>
+
+  <!-- EN: More Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneySkullywag.modExtensions.1.modName>More Mechanoids</MR_MechKidneySkullywag.modExtensions.1.modName>
+
+  <!-- EN: Skullywag -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneySkullywag.modExtensions.1.mech>crânaille</MR_MechKidneySkullywag.modExtensions.1.mech>
+
+  <!-- EN: mammoth's oxygenator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechLungMammoth.label>oxygénateur de mammouth</MR_MechLungMammoth.label>
+
+  <!-- EN: a mammoth's oxygenator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechLungMammoth.labelNoun>un oxygénateur de mammouth</MR_MechLungMammoth.labelNoun>
+
+  <!-- EN: A powerful air pump that floods the blood with oxygen in a flash. It lets its host charge forward at incredible speed for a moment, knocking down anyone in the way, but it is demanding on the body. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLungMammoth.description>Une puissante pompe à air qui sature le sang d'oxygène en un éclair. Elle permet à son porteur de charger un instant à une vitesse incroyable, en renversant quiconque se trouve sur le passage, mais elle est éprouvante pour l'organisme.</MR_MechLungMammoth.description>
+
+  <!-- EN: biomechanical oxygenator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungMammoth.modExtensions.0.label>oxygénateur biomécanique</MR_MechLungMammoth.modExtensions.0.label>
+
+  <!-- EN: More Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungMammoth.modExtensions.1.modName>More Mechanoids</MR_MechLungMammoth.modExtensions.1.modName>
+
+  <!-- EN: Mammoth -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungMammoth.modExtensions.1.mech>mammouth</MR_MechLungMammoth.modExtensions.1.mech>
+
+  <!-- EN: Rush: launches the pawn up to 10 tiles in a chosen direction, knocking down anyone in the way, damaging obstacles and breaking doors, one charge per lung -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungMammoth.modExtensions.3.text>Ruée : projette le personnage jusqu'à 10 cases dans la direction choisie, renverse quiconque se trouve sur le passage, endommage les obstacles et défonce les portes, une charge par poumon</MR_MechLungMammoth.modExtensions.3.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLungMammoth.stages.uncontrolled.label>non contrôlé</MR_MechLungMammoth.stages.uncontrolled.label>
+
+  <!-- EN: rush strain -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_RushStrain.label>contrecoup de la ruée</MR_RushStrain.label>
+
+  <!-- EN: Accumulated exhaustion from pushing the body to its limit. Nothing a good rest can't fix. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_RushStrain.description>Un épuisement accumulé à force de pousser le corps à sa limite. Rien qu'un bon repos ne puisse arranger.</MR_RushStrain.description>
+
+  <!-- EN: rush strain -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_RushStrain.labelNoun>contrecoup de la ruée</MR_RushStrain.labelNoun>
+
+  <!-- EN: flamebot's fuel generator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechStomachFlamebot.label>générateur de carburant de robot incendiaire</MR_MechStomachFlamebot.label>
+
+  <!-- EN: a flamebot's fuel generator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechStomachFlamebot.labelNoun>un générateur de carburant de robot incendiaire</MR_MechStomachFlamebot.labelNoun>
+
+  <!-- EN: A tank retrofitted from a fallen Flamebot, attached to a small generator that keeps the body running. It turns a human into a machine that needs no food, only fuel. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachFlamebot.description>Un réservoir récupéré sur un robot incendiaire abattu, fixé à un petit générateur qui fait tourner le corps. Il transforme un humain en une machine qui n'a pas besoin de nourriture, seulement de carburant.</MR_MechStomachFlamebot.description>
+
+  <!-- EN: biomechanical fuel generator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachFlamebot.modExtensions.0.label>générateur de carburant biomécanique</MR_MechStomachFlamebot.modExtensions.0.label>
+
+  <!-- EN: A tank retrofitted from a fallen mechanoid, attached to a small generator that keeps the body running. It turns a human into a machine that needs no food, only fuel. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachFlamebot.modExtensions.0.description>Un réservoir récupéré sur un mécanoïde abattu, fixé à un petit générateur qui fait tourner le corps. Il transforme un humain en une machine qui n'a pas besoin de nourriture, seulement de carburant.</MR_MechStomachFlamebot.modExtensions.0.description>
+
+  <!-- EN: More Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachFlamebot.modExtensions.2.modName>More Mechanoids</MR_MechStomachFlamebot.modExtensions.2.modName>
+
+  <!-- EN: Flamebot -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachFlamebot.modExtensions.2.mech>robot incendiaire</MR_MechStomachFlamebot.modExtensions.2.mech>
+
+  <!-- EN: Diet: chemfuel or astrofuel\nShares the tank with jumpjets\nThe body breaks down while the tank is empty\nSours the mood unless the jaw is bionic or better -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachFlamebot.modExtensions.4.text>Régime : chemfuel ou astrofuel\nPartage le réservoir avec les propulseurs de saut\nLe corps se dégrade tant que le réservoir est vide\nGâche l'humeur, sauf avec une mâchoire bionique ou mieux</MR_MechStomachFlamebot.modExtensions.4.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachFlamebot.stages.uncontrolled.label>non contrôlé</MR_MechStomachFlamebot.stages.uncontrolled.label>
+
+  <!-- EN: crawler's hatchery -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechStomachCrawler.label>couveuse de rampant</MR_MechStomachCrawler.label>
+
+  <!-- EN: a crawler's hatchery -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechStomachCrawler.labelNoun>une couveuse de rampant</MR_MechStomachCrawler.labelNoun>
+
+  <!-- EN: A portable gestator programmed with the urchin pattern. It turns steel into small mechanoids, and a bigger body holds more of them. The mechanoids it makes can't be controlled and seek out targets on their own. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachCrawler.description>Un gestator portatif programmé avec le modèle du rejeton. Il transforme l'acier en petits mécanoïdes, et un corps plus grand en contient davantage. Les mécanoïdes qu'il produit ne peuvent pas être contrôlés et cherchent leurs cibles d'eux-mêmes.</MR_MechStomachCrawler.description>
+
+  <!-- EN: biomechanical hatchery -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachCrawler.modExtensions.0.label>couveuse biomécanique</MR_MechStomachCrawler.modExtensions.0.label>
+
+  <!-- EN: More Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachCrawler.modExtensions.1.modName>More Mechanoids</MR_MechStomachCrawler.modExtensions.1.modName>
+
+  <!-- EN: Crawler -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachCrawler.modExtensions.1.mech>rampant</MR_MechStomachCrawler.modExtensions.1.mech>
+
+  <!-- EN: Release urchins: holds 3 urchins for each point of body size inside a body compartment, ready to be released at any moment -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachCrawler.modExtensions.3.text>Libérer des rejetons : contient 3 rejetons par point de taille corporelle dans un compartiment du corps, prêts à être libérés à tout moment</MR_MechStomachCrawler.modExtensions.3.text>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachCrawler.stages.uncontrolled.label>non contrôlé</MR_MechStomachCrawler.stages.uncontrolled.label>
+
+</LanguageData>

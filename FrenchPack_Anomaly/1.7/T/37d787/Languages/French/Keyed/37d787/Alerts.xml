@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Chimera starvation -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AnAl_AlertMeatHungerChimera>Chimère affamée</AnAl_AlertMeatHungerChimera>
+
+  <!-- EN: These chimeras hunger for raw meat:\n{AFFECTEDPAWNS}\n\n -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {AFFECTEDPAWNS} -->
+  <AnAl_AlertMeatHungerChimera_Desc>Ces chimères ont faim de viande crue :\n{AFFECTEDPAWNS}\n\n</AnAl_AlertMeatHungerChimera_Desc>
+
+  <!-- EN: These chimeras hunger for meat:\n{AFFECTEDPAWNS}\n\n -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {AFFECTEDPAWNS} -->
+  <AnAl_AlertMeatHungerChimera_Desc_ChimeraIsNormalCarnivore>Ces chimères ont faim de viande :\n{AFFECTEDPAWNS}\n\n</AnAl_AlertMeatHungerChimera_Desc_ChimeraIsNormalCarnivore>
+
+  <!-- EN: They may attack as a group if they're not fed soon. Get them some meat. -->
+  <!-- Contexte: Description / infobulle -->
+  <AnAl_AlertMeatHungerChimera_Desc_Appended>Si vous ne les nourrissez pas rapidement, elles risquent d'attaquer en groupe. Trouvez-leur de la viande.</AnAl_AlertMeatHungerChimera_Desc_Appended>
+
+</LanguageData>

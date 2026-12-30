@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Pyro_Secondary.label>mote</BM_Mote_AuraBoost_Pyro_Secondary.label>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Pyro_Primary.label>mote</BM_Mote_AuraBoost_Pyro_Primary.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPyroprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPyroprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPyroprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerPyroprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: pyroprojector module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerPyroprojectorAbilityModule.label>module pyroprojecteur</BM_SpacerPyroprojectorAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial spine replacement. This particular module is capable of producing immense amounts of heat and trapping it in a bubble-like barrier it projects around its host, cooking and igniting everything within its range. While the user is safe from being directly affected by the implant when it's active, it will scorch both enemies and allies that do not possess sufficient protection from heat and fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPyroprojectorAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce module est capable de produire une immense quantité de chaleur et de la retenir dans une barrière en forme de bulle projetée autour de son porteur, cuisant et enflammant tout ce qui se trouve à sa portée. Le porteur ne subit pas directement les effets de l'implant actif, mais celui-ci brûle ennemis comme alliés s'ils ne sont pas assez protégés contre la chaleur et le feu.</BM_SpacerPyroprojectorAbilityModule.description>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Mag_Secondary.label>mote</BM_Mote_AuraBoost_Mag_Secondary.label>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Mag_Primary.label>mote</BM_Mote_AuraBoost_Mag_Primary.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMagprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMagprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMagprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerMagprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: magprojector module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerMagprojectorAbilityModule.label>module magprojecteur</BM_SpacerMagprojectorAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial spine replacement. This particular model is capable of projecting a bubble-like barrier for the purpose of containing and intensifying electromagnetic disturbances that it emits when active, creating an area that's extremely harmful to electronic equipment. While the user is safe from being directly affected by the module, it will damage any nearby machinery and implants that are vulnerable to EMP attacks, regardless of who they belong to. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMagprojectorAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce modèle est capable de projeter une barrière en forme de bulle qui contient et amplifie les perturbations électromagnétiques qu'il émet une fois actif, créant une zone extrêmement nocive pour les équipements électroniques. Le porteur ne subit pas directement les effets du module, mais celui-ci endommage les machines et les implants vulnérables aux attaques IEM à proximité, quel que soit leur propriétaire.</BM_SpacerMagprojectorAbilityModule.description>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Med_Secondary.label>mote</BM_Mote_AuraBoost_Med_Secondary.label>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Med_Primary.label>mote</BM_Mote_AuraBoost_Med_Primary.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMedprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMedprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMedprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerMedprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: medprojector module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerMedprojectorAbilityModule.label>module médiprojecteur</BM_SpacerMedprojectorAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial spine replacement. This particular module is capable of projecting a bubble-like barrier for the purpose of containing the swarm of healing nanites and aerosolized glitterworld drugs that it releases when active. Anyone within its range will slowly have their non-permanent wounds and injuries healed. Needs to be loaded with glitterworld medicine in order to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMedprojectorAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce module est capable de projeter une barrière en forme de bulle qui contient l'essaim de nanites curatives et de substances de monde étincelant en aérosol qu'il libère une fois actif. Quiconque se trouve à sa portée voit ses blessures non permanentes guérir lentement. Il doit être chargé de médicaments avancés pour fonctionner.</BM_SpacerMedprojectorAbilityModule.description>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Rad_Secondary.label>mote</BM_Mote_AuraBoost_Rad_Secondary.label>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Rad_Primary.label>mote</BM_Mote_AuraBoost_Rad_Primary.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerRadprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerRadprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerRadprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerRadprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: radprojector module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BM_SpacerRadprojectorAbilityModule.label>module radprojecteur</BM_SpacerRadprojectorAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial spine replacement. This particular module is capable of producing immense amounts of harmful radiation and trapping it in a bubble-like barrier it projects around its host, poisoning everyone within its range. While the user is safe from being directly affected by the implant when it's active, it will hurt both enemies and allies that do not possess sufficient protection. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerRadprojectorAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce module est capable de produire une immense quantité de radiations nocives et de les retenir dans une barrière en forme de bulle projetée autour de son porteur, empoisonnant quiconque se trouve à sa portée. Le porteur ne subit pas directement les effets de l'implant actif, mais celui-ci blesse ennemis comme alliés s'ils ne sont pas assez protégés.</BM_SpacerRadprojectorAbilityModule.description>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Cryo_Secondary.label>mote</BM_Mote_AuraBoost_Cryo_Secondary.label>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <BM_Mote_AuraBoost_Cryo_Primary.label>mote</BM_Mote_AuraBoost_Cryo_Primary.label>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCryoprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCryoprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCryoprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerCryoprojectorAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: cryoprojector module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BM_SpacerCryoprojectorAbilityModule.label>module cryoprojecteur</BM_SpacerCryoprojectorAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial spine replacement. This particular module is capable of producing immense amounts of a cryogenic microgas and trapping it in a bubble-like barrier it projects around its host, slowly freezing everything within its range. While the user is safe from being directly affected by the implant when it's active, it will harm both enemies and allies that do not possess sufficient protection. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerCryoprojectorAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute colonne vertébrale artificielle compatible. Ce module est capable de produire une immense quantité de microgaz cryogénique et de le retenir dans une barrière en forme de bulle projetée autour de son porteur, gelant lentement tout ce qui se trouve à sa portée. Le porteur ne subit pas directement les effets de l'implant actif, mais celui-ci nuit aux ennemis comme aux alliés s'ils ne sont pas assez protégés.</BM_SpacerCryoprojectorAbilityModule.description>
+
+</LanguageData>

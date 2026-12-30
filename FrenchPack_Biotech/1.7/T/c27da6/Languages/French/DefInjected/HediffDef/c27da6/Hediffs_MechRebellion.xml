@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanoid rebellion -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechRebellion.label>rébellion mécanoïde</MR_MechRebellion.label>
+
+  <!-- EN: a mechanoid rebellion -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechRebellion.labelNoun>une rébellion mécanoïde</MR_MechRebellion.labelNoun>
+
+  <!-- EN: Remnants of the mechanoid mind have awakened and refuse to submit to you. Reprogram the part with the operation or the biosculptor before it is too late: left alone, the rebellion spreads to other mechanoid parts. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechRebellion.description>Des vestiges de l'esprit mécanoïde se sont éveillés et refusent de se soumettre. Reprogrammez la pièce par l'opération ou le biosculpteur avant qu'il ne soit trop tard : livrée à elle-même, la rébellion s'étend aux autres pièces mécanoïdes.</MR_MechRebellion.description>
+
+  <!-- EN: mechanoid rebellion -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechUnruly.label>rébellion mécanoïde</MR_MechUnruly.label>
+
+  <!-- EN: a mechanoid rebellion -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechUnruly.labelNoun>une rébellion mécanoïde</MR_MechUnruly.labelNoun>
+
+  <!-- EN: The rebellion in this part has burned out. It will not spread any more, but the part no longer answers to anyone and cannot be reprogrammed. Only removing it and installing it again will reset it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechUnruly.description>La rébellion de cette pièce s'est consumée. Elle ne s'étendra plus, mais la pièce ne répond plus à personne et ne peut pas être reprogrammée. Seuls son retrait et sa réinstallation la réinitialiseront.</MR_MechUnruly.description>
+
+  <!-- EN: unruly -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_MechUnruly.stages.unruly.label>indocile</MR_MechUnruly.stages.unruly.label>
+
+</LanguageData>

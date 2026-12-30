@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: synthetic animal lung -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SyntheticLungAnimal.label>poumon synthétique animal</SyntheticLungAnimal.label>
+
+  <!-- EN: An advanced artificial animal lung. It has synthetic muscle fibers for a realistic breathing, plus a high-flow pump for rapid deep breathes during intensive activities. It is better than a biological lung in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SyntheticLungAnimal.description>Un poumon artificiel animal avancé. Il possède des fibres musculaires synthétiques pour une respiration réaliste, ainsi qu'une pompe à haut débit pour des respirations profondes et rapides lors d'efforts intenses. Il est meilleur qu'un poumon biologique dans presque tous les domaines. Convient à tous les animaux.</SyntheticLungAnimal.description>
+
+  <!-- EN: synthetic animal liver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SyntheticLiverAnimal.label>foie synthétique animal</SyntheticLiverAnimal.label>
+
+  <!-- EN: An advanced artificial animal liver. A set of sensors and chemical synthesizers monitors and replicate the liver's role in metabolism, instantly adapting to changes in the body. It is better than a biological liver in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SyntheticLiverAnimal.description>Un foie artificiel animal avancé. Un ensemble de capteurs et de synthétiseurs chimiques surveille et reproduit le rôle du foie dans le métabolisme, s'adaptant instantanément aux changements du corps. Il est meilleur qu'un foie biologique dans presque tous les domaines. Convient à tous les animaux.</SyntheticLiverAnimal.description>
+
+  <!-- EN: synthetic animal kidney -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SyntheticKidneyAnimal.label>rein synthétique animal</SyntheticKidneyAnimal.label>
+
+  <!-- EN: An advanced artificial animal kidney. A set of sensors and synthetic filters that efficiently removes waste products from the blood. It is better than a biological kidney in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SyntheticKidneyAnimal.description>Un rein artificiel animal avancé. Un ensemble de capteurs et de filtres synthétiques élimine efficacement les déchets du sang. Il est meilleur qu'un rein biologique dans presque tous les domaines. Convient à tous les animaux.</SyntheticKidneyAnimal.description>
+
+</LanguageData>

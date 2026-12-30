@@ -9,12 +9,14 @@ Mise en cohérence de textes pour :
 
 # Anomaly
 Ajout de :
+- Chimera Creation (Continued)
 - T's Seal the Spirits : Tribal Anomaly
 
 Mise à jour de textes suite à la mise à jour du mod :
 - Better Distress Call
 
 Mise en cohérence de textes pour :
+- Dlc collaboration - Void universe
 - Genderbending Corrupted Obelisk
 
 # Aoba
@@ -40,6 +42,7 @@ Mise en cohérence de textes pour :
 
 # Biotech
 Ajout de :
+- Advanced Mechanoids
 - Det's Xenotypes - Avaloi
 - Det's Xenotypes - Boglegs
 - Det's Xenotypes - Brawnum
@@ -52,9 +55,17 @@ Ajout de :
 - Erin's Experiment (Expie)
 - Erin's Fenrisúlfr
 - Erin's Rhy'aeth
+- Lost Factory Mechanoids
+- Mechanoid Invaders
+- Mechanoid Repurposing
 - Mechanoid Upgrades
 - Mechanoid Upgrades - Anomaly
 - Mechanoid Upgrades - Archotech
+- Mechanoids Extraordinaire (Continued)
+- More Light Mechs
+- More Mechanoids (Continued)
+- phynilla Expanded Mechs Scyther (continued)
+- Surrogate Mechanoid
 
 Mise en cohérence de textes pour :
 - Archotech Genetics
@@ -142,10 +153,21 @@ Ajout de :
 - Ushankas Luciferium Expansion
 - Ushankas Necroa Archovirus
 
+Mise en cohérence de textes pour :
+- CeleTech Arsenal MKIII
+
 # Médecine
 Ajout de :
 - [FSF] Advanced Bionics Expansion
+- [FSF] Vanilla Bionics Expansion
+- A Dog Said... Animal Prosthetics 2
+- Archotech Expanded
+- Bionic modularity
+- Bionic modularity - animals
+- Cellcycle Acceleration
 - Det's Battle Meds
+- Injector Implant
+- Royalty eye bionic
 
 Mise à jour de textes suite à la mise à jour du mod :
 - Medical Expansion - Vaccines
@@ -153,7 +175,10 @@ Mise à jour de textes suite à la mise à jour du mod :
 Mise en cohérence de textes pour :
 - EPOE Forked
 - Integrated Implants
+- Integrated Implants - EPOE Modular Compatibility
 - Medical System Expansion 2
+- More Archotech Garbage (Continued)
+- Visible Cybernetics
 
 # Médiéval
 Ajout de :
@@ -179,6 +204,9 @@ Mise en cohérence de textes pour :
 
 # Odyssey
 Ajout de :
+- Arsenal - Orbital Security
+- Extinguisher Drone
+- Faction - Orbiters
 - Odyssey Additions
 
 Mise en cohérence de textes pour :
@@ -233,6 +261,7 @@ Mise en cohérence de textes pour :
 - Progression: Storage
 - Progression: Verticality
 - Progression: Warrants
+- ProgressionLESS: Arsenal
 - ProgressionLESS: Bionics
 - ProgressionLESS: Drugs
 - ProgressionLESS: Production
@@ -240,6 +269,9 @@ Mise en cohérence de textes pour :
 - ProgressionLESS: Storage
 
 # Psycasts
+Ajout de :
+- VPE - Psylink Level Matters
+
 Mise à jour de textes suite à la mise à jour du mod :
 - Psycasts²
 

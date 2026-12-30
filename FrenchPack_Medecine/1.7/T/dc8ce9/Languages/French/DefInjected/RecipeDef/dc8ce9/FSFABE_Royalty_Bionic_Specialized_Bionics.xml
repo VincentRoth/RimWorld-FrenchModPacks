@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install bionic drill arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallFSFBionicDrillArm.label>installer un bras de forage bionique</InstallFSFBionicDrillArm.label>
+  <!-- EN: Install a bionic drill arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFBionicDrillArm.description>Installe un bras de forage bionique.</InstallFSFBionicDrillArm.description>
+  <!-- EN: Installing bionic drill arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFBionicDrillArm.jobString>Installe un bras de forage bionique.</InstallFSFBionicDrillArm.jobString>
+  <!-- EN: install bionic field arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallFSFBionicFieldArm.label>installer un bras vert bionique</InstallFSFBionicFieldArm.label>
+  <!-- EN: Install a bionic field arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallFSFBionicFieldArm.description>Installe un bras vert bionique.</InstallFSFBionicFieldArm.description>
+  <!-- EN: Installing bionic field arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallFSFBionicFieldArm.jobString>Installe un bras vert bionique.</InstallFSFBionicFieldArm.jobString></LanguageData>

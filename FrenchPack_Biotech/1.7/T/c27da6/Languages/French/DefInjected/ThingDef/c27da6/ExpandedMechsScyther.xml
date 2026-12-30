@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmScytherMono.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmScytherMono.description>
+
+  <!-- EN: scyther's retractable mono blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_MechArmScytherMono.label>lame monomoléculaire rétractable de faucheur</MR_MechArmScytherMono.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmScytherPlasma.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmScytherPlasma.description>
+
+  <!-- EN: scyther's retractable plasma blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <MR_MechArmScytherPlasma.label>lame plasmique rétractable de faucheur</MR_MechArmScytherPlasma.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmScytherPrestige.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmScytherPrestige.description>
+
+  <!-- EN: scyther's retractable prestige blade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <MR_MechArmScytherPrestige.label>lame de prestige rétractable de faucheur</MR_MechArmScytherPrestige.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmScytherStunBaton.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmScytherStunBaton.description>
+
+  <!-- EN: scyther's retractable stun baton -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_MechArmScytherStunBaton.label>matraque paralysante rétractable de faucheur</MR_MechArmScytherStunBaton.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmScytherEmpBaton.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmScytherEmpBaton.description>
+
+  <!-- EN: scyther's retractable EMP baton -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <MR_MechArmScytherEmpBaton.label>matraque IEM rétractable de faucheur</MR_MechArmScytherEmpBaton.label>
+
+</LanguageData>

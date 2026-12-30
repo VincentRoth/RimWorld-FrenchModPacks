@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: jump launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_LongjumpMechRocket.label>propulseur</LFM_LongjumpMechRocket.label>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <LFM_LongjumpMechRocket.verbProperties.label>saut</LFM_LongjumpMechRocket.verbProperties.label>
+
+  <!-- EN: Jump to a distant location using a jump launcher. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (mémoire de traduction, autre mod : gogatio.mechanoidupgrades) : à relire -->
+  <LFM_LongjumpMechRocket.description>Saute vers un endroit éloigné à l'aide d'un propulseur.</LFM_LongjumpMechRocket.description>
+
+</LanguageData>

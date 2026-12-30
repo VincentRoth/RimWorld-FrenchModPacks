@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: a synthetic animal heart -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BionicHeartAnimal.labelNoun>un cœur synthétique animal</BionicHeartAnimal.labelNoun>
+  <!-- EN: An installed synthetic animal stomach. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicStomachAnimal.description>Un estomac synthétique animal installé.</BionicStomachAnimal.description>
+  <!-- EN: synthetic animal heart -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <BionicHeartAnimal.label>cœur synthétique animal</BionicHeartAnimal.label>
+  <!-- EN: a synthetic animal stomach -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BionicStomachAnimal.labelNoun>un estomac synthétique animal</BionicStomachAnimal.labelNoun>
+  <!-- EN: An installed synthetic animal heart. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BionicHeartAnimal.description>Un cœur synthétique animal installé.</BionicHeartAnimal.description>
+  <!-- EN: synthetic animal stomach -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BionicStomachAnimal.label>estomac synthétique animal</BionicStomachAnimal.label></LanguageData>

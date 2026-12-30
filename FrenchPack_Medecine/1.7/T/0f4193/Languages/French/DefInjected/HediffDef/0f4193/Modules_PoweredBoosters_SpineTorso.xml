@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerChempowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerChempowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChempowerPowerModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChempowerPowerModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Power -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChempowerPowerModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Énergie</BM_SpacerChempowerPowerModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: chempower module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerChempowerPowerModule.label>module d'énergie chimique</BM_SpacerChempowerPowerModule.label>
+
+  <!-- EN: An installed chempower module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerChempowerPowerModule.description>Un module d'énergie chimique installé.</BM_SpacerChempowerPowerModule.description>
+
+  <!-- EN: Inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BM_SpacerChempowerPowerModule.stages.Inactive.label>inactif</BM_SpacerChempowerPowerModule.stages.Inactive.label>
+
+  <!-- EN: Active -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <BM_SpacerChempowerPowerModule.stages.Active.label>actif</BM_SpacerChempowerPowerModule.stages.Active.label>
+
+  <!-- EN: chempower module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerChempowerPowerModule.labelNoun>module d'énergie chimique</BM_SpacerChempowerPowerModule.labelNoun>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerAtomipowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerAtomipowerPowerModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAtomipowerPowerModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAtomipowerPowerModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Power -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAtomipowerPowerModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Énergie</BM_SpacerAtomipowerPowerModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: atompower module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerAtomipowerPowerModule.label>module d'énergie atomique</BM_SpacerAtomipowerPowerModule.label>
+
+  <!-- EN: An installed atompower module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerAtomipowerPowerModule.description>Un module d'énergie atomique installé.</BM_SpacerAtomipowerPowerModule.description>
+
+  <!-- EN: Inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BM_SpacerAtomipowerPowerModule.stages.Inactive.label>inactif</BM_SpacerAtomipowerPowerModule.stages.Inactive.label>
+
+  <!-- EN: Active -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <BM_SpacerAtomipowerPowerModule.stages.Active.label>actif</BM_SpacerAtomipowerPowerModule.stages.Active.label>
+
+  <!-- EN: atompower module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerAtomipowerPowerModule.labelNoun>module d'énergie atomique</BM_SpacerAtomipowerPowerModule.labelNoun>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerChempowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerChempowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: chempower module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerChempowerPowerModule_Animal.label>module d'énergie chimique</BM_SpacerChempowerPowerModule_Animal.label>
+
+  <!-- EN: An installed chempower module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerChempowerPowerModule_Animal.description>Un module d'énergie chimique installé.</BM_SpacerChempowerPowerModule_Animal.description>
+
+  <!-- EN: Inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BM_SpacerChempowerPowerModule_Animal.stages.Inactive.label>inactif</BM_SpacerChempowerPowerModule_Animal.stages.Inactive.label>
+
+  <!-- EN: Active -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <BM_SpacerChempowerPowerModule_Animal.stages.Active.label>actif</BM_SpacerChempowerPowerModule_Animal.stages.Active.label>
+
+  <!-- EN: chempower module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerChempowerPowerModule_Animal.labelNoun>module d'énergie chimique</BM_SpacerChempowerPowerModule_Animal.labelNoun>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerAtomipowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerAtomipowerPowerModule_Animal.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: atompower module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerAtomipowerPowerModule_Animal.label>module d'énergie atomique</BM_SpacerAtomipowerPowerModule_Animal.label>
+
+  <!-- EN: An installed atompower module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerAtomipowerPowerModule_Animal.description>Un module d'énergie atomique installé.</BM_SpacerAtomipowerPowerModule_Animal.description>
+
+  <!-- EN: Inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BM_SpacerAtomipowerPowerModule_Animal.stages.Inactive.label>inactif</BM_SpacerAtomipowerPowerModule_Animal.stages.Inactive.label>
+
+  <!-- EN: Active -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <BM_SpacerAtomipowerPowerModule_Animal.stages.Active.label>actif</BM_SpacerAtomipowerPowerModule_Animal.stages.Active.label>
+
+  <!-- EN: atompower module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerAtomipowerPowerModule_Animal.labelNoun>module d'énergie atomique</BM_SpacerAtomipowerPowerModule_Animal.labelNoun>
+
+</LanguageData>

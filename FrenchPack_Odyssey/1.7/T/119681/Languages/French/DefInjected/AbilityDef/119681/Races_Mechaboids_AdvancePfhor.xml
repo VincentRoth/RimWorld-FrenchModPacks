@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: warpedo launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <TorpedoLauncherMajor.label>lance-warpilles</TorpedoLauncherMajor.label>
+
+  <!-- EN: Launch a warpedo at a target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <TorpedoLauncherMajor.description>Lance une warpille sur une cible.</TorpedoLauncherMajor.description>
+
+</LanguageData>

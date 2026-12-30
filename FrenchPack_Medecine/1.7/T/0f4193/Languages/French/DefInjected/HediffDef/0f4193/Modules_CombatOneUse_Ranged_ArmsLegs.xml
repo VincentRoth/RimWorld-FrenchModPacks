@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: orbital bombardment -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbs.orbital_bombardment.label>barrage orbital</BM_SpacerOrbitalBombardmentAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbs.orbital_bombardment.label>
+
+  <!-- EN: orbital bombardment -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>barrage orbital</BM_SpacerOrbitalBombardmentAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerOrbitalBombardmentAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerOrbitalBombardmentAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: orbital bombardment module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.label>module de barrage orbital</BM_SpacerOrbitalBombardmentAbilityModule.label>
+
+  <!-- EN: An installed orbital bombardment ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.description>Un module de capacité de barrage orbital installé.</BM_SpacerOrbitalBombardmentAbilityModule.description>
+
+  <!-- EN: orbital bombardment module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerOrbitalBombardmentAbilityModule.labelNoun>module de barrage orbital</BM_SpacerOrbitalBombardmentAbilityModule.labelNoun>
+
+  <!-- EN: orbital power beam -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbs.orbital_power_beam.label>focalisateur d'énergie orbital</BM_SpacerOrbitalPowerBeamAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbs.orbital_power_beam.label>
+
+  <!-- EN: orbital power beam -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>focalisateur d'énergie orbital</BM_SpacerOrbitalPowerBeamAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerOrbitalPowerBeamAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerOrbitalPowerBeamAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: orbital power beam module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.label>module de focalisateur d'énergie orbital</BM_SpacerOrbitalPowerBeamAbilityModule.label>
+
+  <!-- EN: An installed orbital power beam ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.description>Un module de capacité de focalisateur d'énergie orbital installé.</BM_SpacerOrbitalPowerBeamAbilityModule.description>
+
+  <!-- EN: orbital power beam module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerOrbitalPowerBeamAbilityModule.labelNoun>module de focalisateur d'énergie orbital</BM_SpacerOrbitalPowerBeamAbilityModule.labelNoun>
+
+  <!-- EN: tornado generator -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerTornadoGeneratorAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbs.tornado_generator.label>générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbs.tornado_generator.label>
+
+  <!-- EN: tornado generator -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerTornadoGeneratorAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerTornadoGeneratorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerTornadoGeneratorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerTornadoGeneratorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerTornadoGeneratorAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: tornado generator module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BM_SpacerTornadoGeneratorAbilityModule.label>module générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule.label>
+
+  <!-- EN: An installed tornado generator ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerTornadoGeneratorAbilityModule.description>Un module de capacité générateur de tornade installé.</BM_SpacerTornadoGeneratorAbilityModule.description>
+
+  <!-- EN: tornado generator module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BM_SpacerTornadoGeneratorAbilityModule.labelNoun>module générateur de tornade</BM_SpacerTornadoGeneratorAbilityModule.labelNoun>
+
+</LanguageData>

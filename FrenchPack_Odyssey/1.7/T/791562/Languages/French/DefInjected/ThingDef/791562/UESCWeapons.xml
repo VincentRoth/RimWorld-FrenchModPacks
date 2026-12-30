@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fusion pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Gun_FusionPistol.label>pistolet à fusion</Gun_FusionPistol.label>
+
+  <!-- EN: The Zeus-class Fusion pistol. It fires a powerful directed energy projectile with a long charge time and has the ability to short-circuit machinery. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_FusionPistol.description>Le pistolet à fusion de classe Zeus. Il tire un puissant projectile à énergie dirigée après un long temps de charge et peut court-circuiter les machines.</Gun_FusionPistol.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Gun_FusionPistol.tools.stock.label>crosse</Gun_FusionPistol.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_FusionPistol.tools.barrel.label>canon</Gun_FusionPistol.tools.barrel.label>
+
+  <!-- EN: fusion pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Gun_FusionPistol.verbs.Verb_Shoot.label>pistolet à fusion</Gun_FusionPistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: fusion charge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_FusionCharge.label>charge à fusion</Bullet_FusionCharge.label>
+
+  <!-- EN: fusion caster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Gun_FusionCaster.label>lanceur à fusion</Gun_FusionCaster.label>
+
+  <!-- EN: The Zeus-class Fusion caster. It fires a halved-power directed energy bolt in long bursts. Has the ability to short-circuit machinery. Due to its weight and its extensive power, it reduces user mobility quite significantly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_FusionCaster.description>Le lanceur à fusion de classe Zeus. Il tire de longues rafales de traits d'énergie de demi-puissance et peut court-circuiter les machines. Son poids et sa grande puissance réduisent nettement la mobilité de l'utilisateur.</Gun_FusionCaster.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Gun_FusionCaster.tools.stock.label>crosse</Gun_FusionCaster.tools.stock.label>
+
+  <!-- EN: fusion caster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Gun_FusionCaster.verbs.Verb_Shoot.label>lanceur à fusion</Gun_FusionCaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: fusion repeater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Gun_FusionRepeater.label>répétiteur à fusion</Gun_FusionRepeater.label>
+
+  <!-- EN: The Zeus-class Fusion rifle. It fires a halved-power directed energy bolt in bursts with improved accuracy and has the ability to short-circuit machinery. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_FusionRepeater.description>Le fusil à fusion de classe Zeus. Il tire des rafales de traits d'énergie de demi-puissance, avec une précision améliorée, et peut court-circuiter les machines.</Gun_FusionRepeater.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Gun_FusionRepeater.tools.stock.label>crosse</Gun_FusionRepeater.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_FusionRepeater.tools.barrel.label>canon</Gun_FusionRepeater.tools.barrel.label>
+
+  <!-- EN: fusion repeater -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <Gun_FusionRepeater.verbs.Verb_Shoot.label>répétiteur à fusion</Gun_FusionRepeater.verbs.Verb_Shoot.label>
+
+  <!-- EN: fusion bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Bullet_FusionBolt.label>décharge à fusion</Bullet_FusionBolt.label>
+
+  <!-- EN: flechette SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Gun_FlechetteSMG.label>pistolet-mitrailleur à fléchettes</Gun_FlechetteSMG.label>
+
+  <!-- EN: A compact, thin-caliber flechette-thrower. Low damage. But it's got a very fast firerate, good accuracy, and armor-piercing rounds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_FlechetteSMG.description>Un lanceur de fléchettes compact de petit calibre. Il inflige peu de dégâts, mais a une cadence de tir très élevée, une bonne précision et des munitions perforantes.</Gun_FlechetteSMG.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_FlechetteSMG.tools.grip.label>poignée</Gun_FlechetteSMG.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_FlechetteSMG.tools.barrel.label>canon</Gun_FlechetteSMG.tools.barrel.label>
+
+  <!-- EN: flechette SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Gun_FlechetteSMG.verbs.Verb_Shoot.label>pistolet-mitrailleur à fléchettes</Gun_FlechetteSMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: flechette SMG bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Bullet_FlechetteSMG.label>fléchette de pistolet-mitrailleur</Bullet_FlechetteSMG.label>
+
+  <!-- EN: dual rocket launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Gun_DualLauncher.label>lance-roquettes double</Gun_DualLauncher.label>
+
+  <!-- EN: A dual rocket launcher that fires mini explosive rockets. Good against small groups of tough targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_DualLauncher.description>Un lance-roquettes double qui tire des mini-roquettes explosives. Efficace contre de petits groupes de cibles résistantes.</Gun_DualLauncher.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_DualLauncher.tools.barrel.label>canon</Gun_DualLauncher.tools.barrel.label>
+
+  <!-- EN: dual rocket launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Gun_DualLauncher.verbs.Verb_Shoot.label>lance-roquettes double</Gun_DualLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: mini rocket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Bullet_MiniRocket.label>mini-roquette</Bullet_MiniRocket.label>
+
+  <!-- EN: magnum pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Gun_MagnumPistol.label>pistolet magnum</Gun_MagnumPistol.label>
+
+  <!-- EN: A lightweight semi-automatic pistol constructed from plasteel, firing high-velocity magnum rounds. It has impressive stopping power, range, and accuracy. This weapon is standard issue for orbital security forces and active-duty field personnel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_MagnumPistol.description>Un pistolet semi-automatique léger en plastacier, qui tire des balles magnum à grande vitesse. Sa puissance d'arrêt, sa portée et sa précision sont impressionnantes. Cette arme équipe d'office les forces de sécurité orbitales et le personnel en service actif sur le terrain.</Gun_MagnumPistol.description>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_MagnumPistol.tools.grip.label>poignée</Gun_MagnumPistol.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_MagnumPistol.tools.barrel.label>canon</Gun_MagnumPistol.tools.barrel.label>
+
+  <!-- EN: magnum pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Gun_MagnumPistol.verbs.Verb_Shoot.label>pistolet magnum</Gun_MagnumPistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: teflon bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_Teflon.label>balle en téflon</Bullet_Teflon.label>
+
+  <!-- EN: Grenade -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Gun_MultiAssaultRifle.comps.CompEquippableAbilityReloadable.chargeNoun>grenade</Gun_MultiAssaultRifle.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <Gun_MultiAssaultRifle.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</Gun_MultiAssaultRifle.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: multi-combat rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Gun_MultiAssaultRifle.label>fusil de combat polyvalent</Gun_MultiAssaultRifle.label>
+
+  <!-- EN: A multi-purpose gas-operated assault rifle for field and urban combat. It features an underslung grenade launcher. The rifle offers good range and rate of fire, with decent power, but its accuracy is somewhat reduced. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_MultiAssaultRifle.description>Un fusil d'assaut polyvalent à emprunt de gaz, pour le combat en terrain découvert ou urbain. Il est équipé d'un lance-grenades sous le canon. Il offre une bonne portée, une bonne cadence de tir et une puissance correcte, mais sa précision est un peu réduite.</Gun_MultiAssaultRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Gun_MultiAssaultRifle.tools.stock.label>crosse</Gun_MultiAssaultRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_MultiAssaultRifle.tools.barrel.label>canon</Gun_MultiAssaultRifle.tools.barrel.label>
+
+  <!-- EN: multi-combat rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Gun_MultiAssaultRifle.verbs.Verb_Shoot.label>fusil de combat polyvalent</Gun_MultiAssaultRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: light caliber bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Bullet_LightCaliber.label>balle de petit calibre</Bullet_LightCaliber.label>
+
+  <!-- EN: grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <Bullet_GrenadeProj.label>grenade</Bullet_GrenadeProj.label>
+
+</LanguageData>

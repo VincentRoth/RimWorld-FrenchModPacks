@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advance orbital equipment -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 25) max=26 -->
+  <AdvancedOrbitalEquipment.label>équipement orbital avancé</AdvancedOrbitalEquipment.label>
+
+  <!-- EN: Craft improved and lighter orbital apparel that's less restrictive and can protect against the harsh vacuum of space. Note that these also require advanced components. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AdvancedOrbitalEquipment.description>Vous permet de fabriquer des tenues orbitales améliorées et plus légères, moins contraignantes et capables de protéger du vide spatial. Notez qu'elles nécessitent également des composants avancés.</AdvancedOrbitalEquipment.description>
+
+  <!-- EN: orbital armor -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 13) max=26 -->
+  <OrbitalArmor.label>armure orbitale</OrbitalArmor.label>
+
+  <!-- EN: Craft orbital armor, a medium vacuum-sealed powered armor suit used by born-on-board orbital forces. Note that these also require advanced components. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <OrbitalArmor.description>Vous permet de fabriquer l'armure orbitale, une armure assistée moyenne et étanche au vide utilisée par les forces orbitales nées à bord. Notez qu'elle nécessite également des composants avancés.</OrbitalArmor.description>
+
+  <!-- EN: security armor -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <SecurityArmor.label>armure de sécurité</SecurityArmor.label>
+
+  <!-- EN: Craft security armor is a lightweight, vacuum-sealed powered suit used by security forces and battleroids. It offers enhanced mobility and features a built-in range shield. Note that these suits require advanced components. Suits like these were used by battleroids to defend against boarding invaders on starships during orbit. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SecurityArmor.description>Vous permet de fabriquer l'armure de sécurité, une tenue assistée légère et étanche au vide utilisée par les forces de sécurité et les battleroïdes. Elle offre une meilleure mobilité et possède un bouclier d'énergie pour tireur intégré. Notez que ces tenues nécessitent des composants avancés. Les battleroïdes s'en servaient pour défendre les vaisseaux en orbite contre les abordages.</SecurityArmor.description>
+
+</LanguageData>

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechEye.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechEye.description>
+
+  <!-- EN: pikeman's lens -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MR_MechEye.label>lentille de piquier</MR_MechEye.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechEar.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechEar.description>
+
+  <!-- EN: cyclops sensor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MR_MechEar.label>capteur de cyclope</MR_MechEar.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechNose.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechNose.description>
+
+  <!-- EN: militor's nose -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MR_MechNose.label>nez de militoïde</MR_MechNose.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechJaw.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechJaw.description>
+
+  <!-- EN: termite's jaw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MR_MechJaw.label>mâchoire de termite</MR_MechJaw.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArm.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArm.description>
+
+  <!-- EN: lancer's arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <MR_MechArm.label>bras de lancier</MR_MechArm.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechLegScyther.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechLegScyther.description>
+
+  <!-- EN: scyther's leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MR_MechLegScyther.label>jambe de faucheur</MR_MechLegScyther.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechLegLifter.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechLegLifter.description>
+
+  <!-- EN: lifter's leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <MR_MechLegLifter.label>jambe de manutoïde</MR_MechLegLifter.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechKidneyCleansweeper.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechKidneyCleansweeper.description>
+
+  <!-- EN: cleansweeper's toxin filter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_MechKidneyCleansweeper.label>filtre à toxines de nettoïde</MR_MechKidneyCleansweeper.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechHeart.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechHeart.description>
+
+  <!-- EN: diabolus core -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MR_MechHeart.label>noyau de diabolus</MR_MechHeart.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechLung.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechLung.description>
+
+  <!-- EN: scorcher's tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MR_MechLung.label>réservoir de fournaise</MR_MechLung.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechStomach.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechStomach.description>
+
+  <!-- EN: war queen's gut -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MR_MechStomach.label>entrailles de reine de guerre</MR_MechStomach.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechLiver.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechLiver.description>
+
+  <!-- EN: tesseron's burner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechLiver.label>brûleur de tesseron</MR_MechLiver.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechKidney.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechKidney.description>
+
+  <!-- EN: legionary's booster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechKidney.label>amplificateur de légionnaire</MR_MechKidney.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechSkin.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechSkin.description>
+
+  <!-- EN: Install centipede's shell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechSkin.comps.CompUsable.useLabel>Installer une carapace de scolopendre</MR_MechSkin.comps.CompUsable.useLabel>
+
+  <!-- EN: centipede's shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechSkin.label>carapace de scolopendre</MR_MechSkin.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechMuscle.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechMuscle.description>
+
+  <!-- EN: Install centurion's platform -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechMuscle.comps.CompUsable.useLabel>Installer une plateforme de centurion</MR_MechMuscle.comps.CompUsable.useLabel>
+
+  <!-- EN: centurion's platform -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_MechMuscle.label>plateforme de centurion</MR_MechMuscle.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechBrain.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechBrain.description>
+
+  <!-- EN: Install apocriton's neural pathways -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechBrain.comps.CompUsable.useLabel>Installer des voies neuronales d'apocrite</MR_MechBrain.comps.CompUsable.useLabel>
+
+  <!-- EN: apocriton's neural pathways -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_MechBrain.label>voies neuronales d'apocrite</MR_MechBrain.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmTunneler.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmTunneler.description>
+
+  <!-- EN: tunneler's claw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MR_MechArmTunneler.label>griffe de tunnelier</MR_MechArmTunneler.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmFabricor.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmFabricor.description>
+
+  <!-- EN: fabricor's manipulator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_MechArmFabricor.label>manipulateur de fabritoïde</MR_MechArmFabricor.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmConstructoid.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmConstructoid.description>
+
+  <!-- EN: constructoid's power arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_MechArmConstructoid.label>bras motorisé de constructoïde</MR_MechArmConstructoid.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmAgrihand.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmAgrihand.description>
+
+  <!-- EN: agrihand's multitool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_MechArmAgrihand.label>outil multifonction d'agritoïde</MR_MechArmAgrihand.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechArmParamedic.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechArmParamedic.description>
+
+  <!-- EN: paramedic's arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MR_MechArmParamedic.label>bras de médiktoïde</MR_MechArmParamedic.label>
+
+  <!-- EN: An artificial nervous system, coiled for insertion. Applied to the base of the neck, it threads itself down the spinal column over about ten minutes. The ten minutes are not the unpleasant part. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_NeuralInterface.description>Un système nerveux artificiel, enroulé pour l'insertion. Appliqué à la base du cou, il se faufile le long de la colonne vertébrale en une dizaine de minutes. Ces dix minutes ne sont pas la partie désagréable.</MR_NeuralInterface.description>
+
+  <!-- EN: Install mechanoid neural link -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_NeuralInterface.comps.CompUsable.useLabel>Installer un lien neuronal mécanoïde</MR_NeuralInterface.comps.CompUsable.useLabel>
+
+  <!-- EN: mechanoid neural link -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_NeuralInterface.label>lien neuronal mécanoïde</MR_NeuralInterface.label>
+
+  <!-- EN: The coarsest of the three lattice extensions. It fans out from the link into the shoulders and hips, widening it enough to hold two more mech parts under control.\n\nThree can be threaded into one link, taking it from 2 parts to 8. Requires a mechanoid neural link with fewer than three basic sublinks seated. The kinds must be installed in order. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_InterfaceUpgradePrimary.description>La plus grossière des trois extensions de réseau. Elle se déploie depuis le lien jusque dans les épaules et les hanches, et l'élargit assez pour garder deux pièces mécanoïdes de plus sous contrôle.\n\nUn lien peut en recevoir trois, ce qui le fait passer de 2 pièces à 8. Nécessite un lien neuronal mécanoïde comptant moins de trois sous-liens basiques. Les types doivent être installés dans l'ordre.</MR_InterfaceUpgradePrimary.description>
+
+  <!-- EN: Install basic mechanoid sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_InterfaceUpgradePrimary.comps.CompUsable.useLabel>Installer un sous-lien mécanoïde basique</MR_InterfaceUpgradePrimary.comps.CompUsable.useLabel>
+
+  <!-- EN: The lattice is built from basic subcores, helping the operator control more implants at once. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_InterfaceUpgradePrimary.comps.CompUseEffect_UpgradeNeuralInterface.seatedDescription>Le réseau est construit à partir de sous-noyaux de base et aide l'opérateur à contrôler davantage d'implants à la fois.</MR_InterfaceUpgradePrimary.comps.CompUseEffect_UpgradeNeuralInterface.seatedDescription>
+
+  <!-- EN: basic mechanoid sublink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_InterfaceUpgradePrimary.label>sous-lien mécanoïde basique</MR_InterfaceUpgradePrimary.label>
+
+  <!-- EN: A finer lattice extension, threading the ribcage and skull. Worth the same two parts as a basic sublink, but it goes where a basic one cannot reach.\n\nThree can be threaded into one link, taking it from 8 parts to 14. Requires a mechanoid neural link with all three basic sublinks seated and fewer than three standard ones. The kinds must be installed in order. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_InterfaceUpgradeSecondary.description>Une extension de réseau plus fine, qui parcourt la cage thoracique et le crâne. Elle vaut les deux mêmes pièces qu'un sous-lien basique, mais va là où celui-ci ne peut pas aller.\n\nUn lien peut en recevoir trois, ce qui le fait passer de 8 pièces à 14. Nécessite un lien neuronal mécanoïde doté des trois sous-liens basiques et de moins de trois sous-liens standard. Les types doivent être installés dans l'ordre.</MR_InterfaceUpgradeSecondary.description>
+
+  <!-- EN: Install standard mechanoid sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_InterfaceUpgradeSecondary.comps.CompUsable.useLabel>Installer un sous-lien mécanoïde standard</MR_InterfaceUpgradeSecondary.comps.CompUsable.useLabel>
+
+  <!-- EN: The lattice reaches further, built from standard subcores: most of a converted body can be held under control at once. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_InterfaceUpgradeSecondary.comps.CompUseEffect_UpgradeNeuralInterface.seatedDescription>Le réseau s'étend plus loin, construit à partir de sous-noyaux standard : la majeure partie d'un corps converti peut être contrôlée à la fois.</MR_InterfaceUpgradeSecondary.comps.CompUseEffect_UpgradeNeuralInterface.seatedDescription>
+
+  <!-- EN: standard mechanoid sublink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_InterfaceUpgradeSecondary.label>sous-lien mécanoïde standard</MR_InterfaceUpgradeSecondary.label>
+
+  <!-- EN: The finest extension, threading the last of the nerve paths a standard lattice leaves behind. Worth two more parts, like every sublink before it - and with the third one seated the link holds an entire mechanoid body under control: every organ, every limb, nothing left uncontrolled.\n\nThree can be threaded into one link, taking it from 14 parts to 20. Requires a mechanoid neural link with all three standard sublinks seated. The kinds must be installed in order. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_InterfaceUpgradeTertiary.description>L'extension la plus fine, qui parcourt les derniers trajets nerveux qu'un réseau standard laisse de côté. Elle vaut deux pièces de plus, comme tous les sous-liens précédents ; et une fois la troisième en place, le lien contrôle un corps mécanoïde entier : chaque organe, chaque membre, sans rien laisser hors de contrôle.\n\nUn lien peut en recevoir trois, ce qui le fait passer de 14 pièces à 20. Nécessite un lien neuronal mécanoïde doté des trois sous-liens standard. Les types doivent être installés dans l'ordre.</MR_InterfaceUpgradeTertiary.description>
+
+  <!-- EN: Install high mechanoid sublink -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_InterfaceUpgradeTertiary.comps.CompUsable.useLabel>Installer un sous-lien mécanoïde supérieur</MR_InterfaceUpgradeTertiary.comps.CompUsable.useLabel>
+
+  <!-- EN: The lattice is built from high subcores. With all nine seated, the operator controls an entire mechanoid body at once. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_InterfaceUpgradeTertiary.comps.CompUseEffect_UpgradeNeuralInterface.seatedDescription>Le réseau est construit à partir de sous-noyaux supérieurs. Une fois les neuf en place, l'opérateur contrôle un corps mécanoïde entier à la fois.</MR_InterfaceUpgradeTertiary.comps.CompUseEffect_UpgradeNeuralInterface.seatedDescription>
+
+  <!-- EN: high mechanoid sublink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_InterfaceUpgradeTertiary.label>sous-lien mécanoïde supérieur</MR_InterfaceUpgradeTertiary.label>
+
+</LanguageData>

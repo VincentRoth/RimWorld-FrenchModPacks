@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pikeman's lens -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_MechEye.label>lentille de piquier</MR_MechEye.label>
+
+  <!-- EN: a pikeman's lens -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MechEye.labelNoun>une lentille de piquier</MR_MechEye.labelNoun>
+
+  <!-- EN: An advanced visual targeting processor in the form of an eye, taken directly from the best mechanoid marksman, the Pikeman. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEye.description>Un processeur de visée avancé sous forme d'œil, prélevé directement sur le meilleur tireur mécanoïde, le piquier.</MR_MechEye.description>
+
+  <!-- EN: biomechanical lens -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEye.modExtensions.0.label>lentille biomécanique</MR_MechEye.modExtensions.0.label>
+
+  <!-- EN: An advanced visual targeting processor in the form of an eye, taken directly from a mechanoid marksman. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEye.modExtensions.0.description>Un processeur de visée avancé sous forme d'œil, prélevé directement sur un tireur d'élite mécanoïde.</MR_MechEye.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEye.stages.uncontrolled.label>non contrôlé</MR_MechEye.stages.uncontrolled.label>
+
+  <!-- EN: cyclops sensor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_MechEar.label>capteur de cyclope</MR_MechEar.label>
+
+  <!-- EN: a cyclops sensor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MechEar.labelNoun>un capteur de cyclope</MR_MechEar.labelNoun>
+
+  <!-- EN: An advanced sensor which used to belong to a Cyclops, now in the form of an ear-shaped echo locator aimed at increasing hearing beyond human limits. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEar.description>Un capteur avancé ayant appartenu à un cyclope, désormais sous la forme d'un écholocalisateur en forme d'oreille, destiné à porter l'ouïe au-delà des limites humaines.</MR_MechEar.description>
+
+  <!-- EN: biomechanical sensor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEar.modExtensions.0.label>capteur biomécanique</MR_MechEar.modExtensions.0.label>
+
+  <!-- EN: An advanced mechanoid sensor, now in the form of an ear-shaped echo locator aimed at increasing hearing beyond human limits. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEar.modExtensions.0.description>Un capteur mécanoïde avancé, désormais sous la forme d'un écholocalisateur en forme d'oreille, destiné à porter l'ouïe au-delà des limites humaines.</MR_MechEar.modExtensions.0.description>
+
+  <!-- EN: Odyssey -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEar.modExtensions.1.modName>Odyssey</MR_MechEar.modExtensions.1.modName>
+
+  <!-- EN: Cyclops -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEar.modExtensions.1.mech>cyclope</MR_MechEar.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEar.stages.uncontrolled.label>non contrôlé</MR_MechEar.stages.uncontrolled.label>
+
+  <!-- EN: militor's nose -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_MechNose.label>nez de militoïde</MR_MechNose.label>
+
+  <!-- EN: a militor's nose -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MechNose.labelNoun>un nez de militoïde</MR_MechNose.labelNoun>
+
+  <!-- EN: A Militor doesn't have the best vision nor hearing, however it always manages to find the last survivors. This advanced smeller can be the answer why. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechNose.description>Un militoïde n'a ni la meilleure vue ni la meilleure ouïe, et pourtant il parvient toujours à trouver les derniers survivants. Ce flaireur avancé pourrait bien en être la raison.</MR_MechNose.description>
+
+  <!-- EN: biomechanical scent tracker -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNose.modExtensions.0.label>traqueur d'odeurs biomécanique</MR_MechNose.modExtensions.0.label>
+
+  <!-- EN: A small mechanoid doesn't have the best vision nor hearing, however it always manages to find the last survivors. This advanced smeller can be the answer why. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechNose.modExtensions.0.description>Un petit mécanoïde n'a ni la meilleure vue ni la meilleure ouïe, et pourtant il parvient toujours à trouver les derniers survivants. Ce flaireur avancé pourrait bien en être la raison.</MR_MechNose.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechNose.stages.uncontrolled.label>non contrôlé</MR_MechNose.stages.uncontrolled.label>
+
+  <!-- EN: mandibles -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechJaw.comps.HediffComp_VerbGiver.tools.mandibles.label>mandibules</MR_MechJaw.comps.HediffComp_VerbGiver.tools.mandibles.label>
+
+  <!-- EN: termite's jaw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechJaw.label>mâchoire de termite</MR_MechJaw.label>
+
+  <!-- EN: a termite's jaw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechJaw.labelNoun>une mâchoire de termite</MR_MechJaw.labelNoun>
+
+  <!-- EN: Drill-grade mandibles cut off a Termite. They were built to chew rock, so even hard ones are no challenge for them. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJaw.description>Des mandibules dignes d'une foreuse, prélevées sur un termite. Faites pour broyer la roche, elles viennent à bout des plus dures sans difficulté.</MR_MechJaw.description>
+
+  <!-- EN: biomechanical hydraulic jaw -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJaw.modExtensions.0.label>mâchoire hydraulique biomécanique</MR_MechJaw.modExtensions.0.label>
+
+  <!-- EN: Drill-grade mandibles cut off a mechanoid. They were built to chew rock, so even hard ones are no challenge for them. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJaw.modExtensions.0.description>Des mandibules dignes d'une foreuse, prélevées sur un mécanoïde. Faites pour broyer la roche, elles viennent à bout des plus dures sans difficulté.</MR_MechJaw.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJaw.stages.uncontrolled.label>non contrôlé</MR_MechJaw.stages.uncontrolled.label>
+
+  <!-- EN: lancer's arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArm.label>bras de lancier</MR_MechArm.label>
+
+  <!-- EN: a lancer's arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_MechArm.labelNoun>un bras de lancier</MR_MechArm.labelNoun>
+
+  <!-- EN: As the most humanoid-looking mechanoid, a Lancer's arm is incredibly agile and fitting for a human. And some combat protocols seem to still be in place. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArm.description>Le lancier étant le mécanoïde d'allure la plus humaine, son bras est incroyablement agile et convient bien à un humain. Et certains protocoles de combat semblent toujours en place.</MR_MechArm.description>
+
+  <!-- EN: biomechanical ranger arm -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArm.modExtensions.0.label>bras de tireur biomécanique</MR_MechArm.modExtensions.0.label>
+
+  <!-- EN: As the most humanoid-looking part of any mechanoid, this arm is incredibly agile and fitting for a human. And some combat protocols seem to still be in place. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArm.modExtensions.0.description>Pièce mécanoïde d'allure la plus humaine, ce bras est incroyablement agile et convient bien à un humain. Et certains protocoles de combat semblent toujours en place.</MR_MechArm.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArm.stages.uncontrolled.label>non contrôlé</MR_MechArm.stages.uncontrolled.label>
+
+  <!-- EN: scyther's leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechLegScyther.label>jambe de faucheur</MR_MechLegScyther.label>
+
+  <!-- EN: a scyther's leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechLegScyther.labelNoun>une jambe de faucheur</MR_MechLegScyther.labelNoun>
+
+  <!-- EN: A Scyther's combat role is to get close and personal. And it does it very fast. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLegScyther.description>Le rôle d'un faucheur au combat est d'aller au contact. Et il le fait très vite.</MR_MechLegScyther.description>
+
+  <!-- EN: biomechanical runner leg -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegScyther.modExtensions.0.label>jambe de coureur biomécanique</MR_MechLegScyther.modExtensions.0.label>
+
+  <!-- EN: A close-combat mechanoid's role is to get close and personal. And it does it very fast. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegScyther.modExtensions.0.description>Le rôle d'un mécanoïde de mêlée au combat est d'aller au contact. Et il le fait très vite.</MR_MechLegScyther.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLegScyther.stages.uncontrolled.label>non contrôlé</MR_MechLegScyther.stages.uncontrolled.label>
+
+  <!-- EN: lifter's leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLegLifter.label>jambe de manutoïde</MR_MechLegLifter.label>
+
+  <!-- EN: a lifter's leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_MechLegLifter.labelNoun>une jambe de manutoïde</MR_MechLegLifter.labelNoun>
+
+  <!-- EN: As a courier, a Lifter is used to heavy loads. Just remember to lift with your legs, not the spine. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLegLifter.description>En tant que coursier, un manutoïde a l'habitude des lourdes charges. Pensez simplement à soulever avec les jambes, pas avec le dos.</MR_MechLegLifter.description>
+
+  <!-- EN: biomechanical worker leg -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegLifter.modExtensions.0.label>jambe d'ouvrier biomécanique</MR_MechLegLifter.modExtensions.0.label>
+
+  <!-- EN: As a courier, a hauling mechanoid is used to heavy loads. Just remember to lift with your legs, not the spine. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegLifter.modExtensions.0.description>En tant que coursier, un mécanoïde de transport a l'habitude des lourdes charges. Pensez simplement à soulever avec les jambes, pas avec le dos.</MR_MechLegLifter.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLegLifter.stages.uncontrolled.label>non contrôlé</MR_MechLegLifter.stages.uncontrolled.label>
+
+  <!-- EN: diabolus core -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechHeart.label>noyau de diabolus</MR_MechHeart.label>
+
+  <!-- EN: a diabolus core -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechHeart.labelNoun>un noyau de diabolus</MR_MechHeart.labelNoun>
+
+  <!-- EN: A Diabolus core which used to pump coolant for a destructive weapon is now used to pump blood, or its equivalent, throughout the human body. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechHeart.description>Un noyau de diabolus qui pompait jadis le liquide de refroidissement d'une arme destructrice sert désormais à pomper le sang, ou son équivalent, dans tout le corps humain.</MR_MechHeart.description>
+
+  <!-- EN: biomechanical core -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeart.modExtensions.0.label>noyau biomécanique</MR_MechHeart.modExtensions.0.label>
+
+  <!-- EN: A mechanoid core which used to pump coolant for a destructive weapon is now used to pump blood, or its equivalent, throughout the human body. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeart.modExtensions.0.description>Un noyau mécanoïde qui pompait jadis le liquide de refroidissement d'une arme destructrice sert désormais à pomper le sang, ou son équivalent, dans tout le corps humain.</MR_MechHeart.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechHeart.stages.uncontrolled.label>non contrôlé</MR_MechHeart.stages.uncontrolled.label>
+
+  <!-- EN: scorcher's tank -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechLung.label>réservoir de fournaise</MR_MechLung.label>
+
+  <!-- EN: a scorcher's tank -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechLung.labelNoun>un réservoir de fournaise</MR_MechLung.labelNoun>
+
+  <!-- EN: A Scorcher's fuel tanks, rebuilt to breathe. Their reinforced walls shield the chest from damage. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLung.description>Les réservoirs de carburant d'une fournaise, reconstruits pour respirer. Leurs parois renforcées protègent la poitrine des dégâts.</MR_MechLung.description>
+
+  <!-- EN: biomechanical plated tank -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLung.modExtensions.0.label>réservoir blindé biomécanique</MR_MechLung.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's fuel tanks, rebuilt to breathe. Their reinforced walls shield the chest from damage. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLung.modExtensions.0.description>Les réservoirs de carburant d'un mécanoïde, reconstruits pour respirer. Leurs parois renforcées protègent la poitrine des dégâts.</MR_MechLung.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLung.stages.uncontrolled.label>non contrôlé</MR_MechLung.stages.uncontrolled.label>
+
+  <!-- EN: war queen's gut -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechStomach.label>entrailles de reine de guerre</MR_MechStomach.label>
+
+  <!-- EN: a war queen's gut -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechStomach.labelNoun>des entrailles de reine de guerre</MR_MechStomach.labelNoun>
+
+  <!-- EN: A War Queen's gestation gut, repurposed to digest food instead of building children. It is far better at it than the original. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomach.description>Les entrailles de gestation d'une reine de guerre, reconverties pour digérer de la nourriture au lieu de construire une progéniture. Elles y réussissent bien mieux que les originales.</MR_MechStomach.description>
+
+  <!-- EN: biomechanical gut -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomach.modExtensions.0.label>entrailles biomécaniques</MR_MechStomach.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's gestation gut, repurposed to digest food instead of building children. It is far better at it than the original. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomach.modExtensions.0.description>Les entrailles de gestation d'un mécanoïde, reconverties pour digérer de la nourriture au lieu de construire une progéniture. Elles y réussissent bien mieux que les originales.</MR_MechStomach.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomach.stages.uncontrolled.label>non contrôlé</MR_MechStomach.stages.uncontrolled.label>
+
+  <!-- EN: tesseron's burner -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechLiver.label>brûleur de tesseron</MR_MechLiver.label>
+
+  <!-- EN: a tesseron's burner -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechLiver.labelNoun>un brûleur de tesseron</MR_MechLiver.labelNoun>
+
+  <!-- EN: A complicated machine which separates everything that does not belong from the blood and then uses a Tesseron's laser to burn it to ashes. Illness has a hard time keeping up. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLiver.description>Une machine complexe qui sépare du sang tout ce qui n'a rien à y faire, puis utilise le laser d'un tesseron pour le réduire en cendres. La maladie a bien du mal à suivre.</MR_MechLiver.description>
+
+  <!-- EN: biomechanical burner -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiver.modExtensions.0.label>brûleur biomécanique</MR_MechLiver.modExtensions.0.label>
+
+  <!-- EN: A complicated machine which separates everything that does not belong from the blood and then uses a mechanoid's laser to burn it to ashes. Illness has a hard time keeping up. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiver.modExtensions.0.description>Une machine complexe qui sépare du sang tout ce qui n'a rien à y faire, puis utilise le laser d'un mécanoïde pour le réduire en cendres. La maladie a bien du mal à suivre.</MR_MechLiver.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLiver.stages.uncontrolled.label>non contrôlé</MR_MechLiver.stages.uncontrolled.label>
+
+  <!-- EN: cleansweeper's toxin filter -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechKidneyCleansweeper.label>filtre à toxines de nettoïde</MR_MechKidneyCleansweeper.label>
+
+  <!-- EN: a cleansweeper's toxin filter -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_MechKidneyCleansweeper.labelNoun>un filtre à toxines de nettoïde</MR_MechKidneyCleansweeper.labelNoun>
+
+  <!-- EN: Filtration tanks that kept the Cleansweeper's work clean, now used to flush toxic buildup out of the body. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyCleansweeper.description>Des réservoirs de filtration qui gardaient propre le travail du nettoïde, désormais utilisés pour évacuer l'accumulation toxique du corps.</MR_MechKidneyCleansweeper.description>
+
+  <!-- EN: biomechanical toxin filter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyCleansweeper.modExtensions.0.label>filtre à toxines biomécanique</MR_MechKidneyCleansweeper.modExtensions.0.label>
+
+  <!-- EN: Filtration tanks that kept a cleaning mechanoid's work clean, now used to flush toxic buildup out of the body. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyCleansweeper.modExtensions.0.description>Des réservoirs de filtration qui gardaient propre le travail d'un mécanoïde nettoyeur, désormais utilisés pour évacuer l'accumulation toxique du corps.</MR_MechKidneyCleansweeper.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneyCleansweeper.stages.uncontrolled.label>non contrôlé</MR_MechKidneyCleansweeper.stages.uncontrolled.label>
+
+  <!-- EN: legionary's booster -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechKidney.label>amplificateur de légionnaire</MR_MechKidney.label>
+
+  <!-- EN: a legionary's booster -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechKidney.labelNoun>un amplificateur de légionnaire</MR_MechKidney.labelNoun>
+
+  <!-- EN: The booster that powered a Legionary's shield, now filtering human blood. It never forgot its real job: any shield close to its host draws on it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidney.description>L'amplificateur qui alimentait le bouclier d'un légionnaire, désormais chargé de filtrer du sang humain. Il n'a jamais oublié son vrai travail : tout bouclier proche de son porteur puise dans son énergie.</MR_MechKidney.description>
+
+  <!-- EN: biomechanical booster -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidney.modExtensions.0.label>amplificateur biomécanique</MR_MechKidney.modExtensions.0.label>
+
+  <!-- EN: The booster that powered a mechanoid's shield, now filtering human blood. It never forgot its real job: any shield close to its host draws on it. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidney.modExtensions.0.description>L'amplificateur qui alimentait le bouclier d'un mécanoïde, désormais chargé de filtrer du sang humain. Il n'a jamais oublié son vrai travail : tout bouclier proche de son porteur puise dans son énergie.</MR_MechKidney.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidney.stages.uncontrolled.label>non contrôlé</MR_MechKidney.stages.uncontrolled.label>
+
+  <!-- EN: centipede's shell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechSkin.label>carapace de scolopendre</MR_MechSkin.label>
+
+  <!-- EN: a centipede's shell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechSkin.labelNoun>une carapace de scolopendre</MR_MechSkin.labelNoun>
+
+  <!-- EN: Centipede shell cut down into the shape of human skin. Even though the layer is quite thin to keep regular movement possible, it is still quite durable. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkin.description>Une carapace de scolopendre retaillée à la forme d'une peau humaine. La couche est assez fine pour permettre des mouvements normaux, mais elle reste très résistante.</MR_MechSkin.description>
+
+  <!-- EN: biomechanical kinetic shell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkin.modExtensions.0.label>carapace cinétique biomécanique</MR_MechSkin.modExtensions.0.label>
+
+  <!-- EN: Mechanoid plating cut down into the shape of human skin. Even though the layer is quite thin to keep regular movement possible, it is still quite durable. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkin.modExtensions.0.description>Un blindage mécanoïde retaillé à la forme d'une peau humaine. La couche est assez fine pour permettre des mouvements normaux, mais elle reste très résistante.</MR_MechSkin.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkin.stages.uncontrolled.label>non contrôlé</MR_MechSkin.stages.uncontrolled.label>
+
+  <!-- EN: centurion's platform -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechMuscle.label>plateforme de centurion</MR_MechMuscle.label>
+
+  <!-- EN: a centurion's platform -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechMuscle.labelNoun>une plateforme de centurion</MR_MechMuscle.labelNoun>
+
+  <!-- EN: Mechanites extracted from a Centurion rebuild living flesh into synthetic muscle. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscle.description>Des mécanites extraites d'un centurion reconstruisent la chair vivante en muscle synthétique.</MR_MechMuscle.description>
+
+  <!-- EN: biomechanical platform -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscle.modExtensions.0.label>plateforme biomécanique</MR_MechMuscle.modExtensions.0.label>
+
+  <!-- EN: Mechanites extracted from a mechanoid rebuild living flesh into synthetic muscle. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscle.modExtensions.0.description>Des mécanites extraites d'un mécanoïde reconstruisent la chair vivante en muscle synthétique.</MR_MechMuscle.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscle.stages.uncontrolled.label>non contrôlé</MR_MechMuscle.stages.uncontrolled.label>
+
+  <!-- EN: apocriton's neural pathways -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechBrain.label>voies neuronales d'apocrite</MR_MechBrain.label>
+
+  <!-- EN: apocriton's neural pathways -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechBrain.labelNoun>voies neuronales d'apocrite</MR_MechBrain.labelNoun>
+
+  <!-- EN: Mechanites extracted from the fallen Apocriton reinforced the living brain. Now the mind is clear like never before, however strange images fade in and out from time to time. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrain.description>Des mécanites extraites de l'apocrite abattu ont renforcé le cerveau vivant. L'esprit est désormais plus clair que jamais, mais d'étranges images apparaissent et s'effacent de temps à autre.</MR_MechBrain.description>
+
+  <!-- EN: biomechanical neural pathways -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrain.modExtensions.0.label>voies neuronales biomécaniques</MR_MechBrain.modExtensions.0.label>
+
+  <!-- EN: Mechanites extracted from a fallen mechanoid reinforced the living brain. Now the mind is clear like never before, however strange images fade in and out from time to time. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrain.modExtensions.0.description>Des mécanites extraites d'un mécanoïde abattu ont renforcé le cerveau vivant. L'esprit est désormais plus clair que jamais, mais d'étranges images apparaissent et s'effacent de temps à autre.</MR_MechBrain.modExtensions.0.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrain.stages.uncontrolled.label>non contrôlé</MR_MechBrain.stages.uncontrolled.label>
+
+</LanguageData>

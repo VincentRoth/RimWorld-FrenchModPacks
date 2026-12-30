@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install immunoenhancer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallHuman.label>installer un module immunostimulant</BM_SpacerImmunoenhancerUtilityModule_InstallHuman.label>
+
+  <!-- EN: Install an immunoenhancer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallHuman.description>Installer un module immunostimulant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerImmunoenhancerUtilityModule_InstallHuman.description>
+
+  <!-- EN: Installing immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallHuman.jobString>Installe un module immunostimulant.</BM_SpacerImmunoenhancerUtilityModule_InstallHuman.jobString>
+
+  <!-- EN: install immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallHuman_Implant.label>installer un module immunostimulant</BM_SpacerImmunoenhancerUtilityModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install an immunoenhancer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallHuman_Implant.description>Installer un module immunostimulant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerImmunoenhancerUtilityModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallHuman_Implant.jobString>Installe un module immunostimulant.</BM_SpacerImmunoenhancerUtilityModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove immunoenhancer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerImmunoenhancerUtilityModule_RemoveFromReplacement.label>retirer un module immunostimulant</BM_SpacerImmunoenhancerUtilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerImmunoenhancerUtilityModule_RemoveFromReplacement.description>Retirer un module immunostimulant.</BM_SpacerImmunoenhancerUtilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerImmunoenhancerUtilityModule_RemoveFromReplacement.jobString>Retire un module immunostimulant.</BM_SpacerImmunoenhancerUtilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove immunoenhancer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerImmunoenhancerUtilityModule_RemoveFromNatural.label>retirer un module immunostimulant</BM_SpacerImmunoenhancerUtilityModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerImmunoenhancerUtilityModule_RemoveFromNatural.description>Retirer un module immunostimulant.</BM_SpacerImmunoenhancerUtilityModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerImmunoenhancerUtilityModule_RemoveFromNatural.jobString>Retire un module immunostimulant.</BM_SpacerImmunoenhancerUtilityModule_RemoveFromNatural.jobString>
+
+  <!-- EN: install immunoenhancer module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallAnimal.label>installer un module immunostimulant</BM_SpacerImmunoenhancerUtilityModule_InstallAnimal.label>
+
+  <!-- EN: Install an immunoenhancer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallAnimal.description>Installer un module immunostimulant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerImmunoenhancerUtilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallAnimal.jobString>Installe un module immunostimulant.</BM_SpacerImmunoenhancerUtilityModule_InstallAnimal.jobString>
+
+  <!-- EN: install immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallAnimal_Implant.label>installer un module immunostimulant</BM_SpacerImmunoenhancerUtilityModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install an immunoenhancer module into the body part's utility module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallAnimal_Implant.description>Installer un module immunostimulant dans l'emplacement utilitaire de la partie du corps.</BM_SpacerImmunoenhancerUtilityModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing immunoenhancer module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerImmunoenhancerUtilityModule_InstallAnimal_Implant.jobString>Installe un module immunostimulant.</BM_SpacerImmunoenhancerUtilityModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

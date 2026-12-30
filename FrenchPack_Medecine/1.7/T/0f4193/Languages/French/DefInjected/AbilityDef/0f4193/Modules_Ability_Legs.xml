@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanical leap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerLeapAbilityModule_One.label>bond mécanique</BM_SpacerLeapAbilityModule_One.label>
+
+  <!-- EN: Jump to a distant location using special mechanical muscles. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerLeapAbilityModule_One.description>Saute jusqu'à un endroit éloigné à l'aide de muscles mécaniques spéciaux.</BM_SpacerLeapAbilityModule_One.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <BM_SpacerLeapAbilityModule_One.verbProperties.label>saut</BM_SpacerLeapAbilityModule_One.verbProperties.label>
+
+  <!-- EN: Ability warming up -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerLeapAbilityModule_One.comps.CompRequiresLackOfHediff.reason>Capacité en cours de préparation</BM_SpacerLeapAbilityModule_One.comps.CompRequiresLackOfHediff.reason>
+
+  <!-- EN: mechanical leap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerLeapAbilityModule_Two.label>bond mécanique</BM_SpacerLeapAbilityModule_Two.label>
+
+  <!-- EN: Jump to a distant location using special mechanical muscles. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerLeapAbilityModule_Two.description>Saute jusqu'à un endroit éloigné à l'aide de muscles mécaniques spéciaux.</BM_SpacerLeapAbilityModule_Two.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <BM_SpacerLeapAbilityModule_Two.verbProperties.label>saut</BM_SpacerLeapAbilityModule_Two.verbProperties.label>
+
+  <!-- EN: Ability warming up -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerLeapAbilityModule_Two.comps.CompRequiresLackOfHediff.reason>Capacité en cours de préparation</BM_SpacerLeapAbilityModule_Two.comps.CompRequiresLackOfHediff.reason>
+
+</LanguageData>

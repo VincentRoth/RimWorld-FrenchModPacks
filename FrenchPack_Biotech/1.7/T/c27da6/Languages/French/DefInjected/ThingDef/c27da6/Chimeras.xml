@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chimera remains -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MR_ChimeraRemains.label>restes de chimère</MR_ChimeraRemains.label>
+
+  <!-- EN: What's left of a chimera after its mechhive core burned out. Something useful may still be inside: open it to scavenge. It's fragile, and anything stray can destroy it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ChimeraRemains.description>Ce qui reste d'une chimère une fois son noyau de ruche mécanoïde consumé. Il y a peut-être encore quelque chose d'utile à l'intérieur : ouvrez-les pour les fouiller. Ils sont fragiles et le moindre coup perdu peut les détruire.</MR_ChimeraRemains.description>
+
+</LanguageData>

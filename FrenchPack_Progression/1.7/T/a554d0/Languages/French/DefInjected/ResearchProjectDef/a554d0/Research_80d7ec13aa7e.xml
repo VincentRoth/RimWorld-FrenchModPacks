@@ -229,7 +229,7 @@
   <!-- EN: cryoweave module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 16) max=26 -->
-  <Ferny_Bionics_BM_SpacerCryoweaveSupportModule.label>module cryotissage</Ferny_Bionics_BM_SpacerCryoweaveSupportModule.label>
+  <Ferny_Bionics_BM_SpacerCryoweaveSupportModule.label>module cryotrame</Ferny_Bionics_BM_SpacerCryoweaveSupportModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial limb or spine replacement. This particular model, upon detecting an attack on the user, sends out a directional burst of cryogenic micro-gas toward the attacker through the module's vent-like openings. Due to its limited effective range it is most potent in close-quarters combat, especially against assailants within melee range. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -310,11 +310,11 @@
   <!-- EN: EMP launcher module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 19) max=26 -->
-  <Ferny_Bionics_BM_SpacerEMPLauncherCombatModule.label>module lance-IEM</Ferny_Bionics_BM_SpacerEMPLauncherCombatModule.label>
+  <Ferny_Bionics_BM_SpacerEMPLauncherCombatModule.label>module lanceur IEM</Ferny_Bionics_BM_SpacerEMPLauncherCombatModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial arm replacement. The module includes a modified EMP launcher that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Bionics_BM_SpacerEMPLauncherCombatModule.description>Vous permet de fabriquer un module d'implant pour bras artificiel compatible. Il comprend un lance-IEM modifié qui se rétracte entièrement hors combat, pour le porter confortablement sans gêne dans les tâches quotidiennes.</Ferny_Bionics_BM_SpacerEMPLauncherCombatModule.description>
+  <Ferny_Bionics_BM_SpacerEMPLauncherCombatModule.description>Vous permet de fabriquer un module d'implant pour bras artificiel compatible. Il comprend un lanceur IEM modifié qui se rétracte entièrement hors combat, pour le porter confortablement sans gêne dans les tâches quotidiennes.</Ferny_Bionics_BM_SpacerEMPLauncherCombatModule.description>
 
   <!-- EN: EMP trap deployer module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -490,7 +490,7 @@
   <!-- EN: immunoenhancer module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 21) max=26 -->
-  <Ferny_Bionics_BM_SpacerImmunoenhancerUtilityModule.label>module immunoamplificateur</Ferny_Bionics_BM_SpacerImmunoenhancerUtilityModule.label>
+  <Ferny_Bionics_BM_SpacerImmunoenhancerUtilityModule.label>module immunostimulant</Ferny_Bionics_BM_SpacerImmunoenhancerUtilityModule.label>
 
   <!-- EN: Manufacture a high-tech device that can be installed into a liver or kidney along with any compatible artificial replacement. The module boosts the user's resistance to diseases by releasing small swarms of viruskiller mechanites throughout the body. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -580,7 +580,7 @@
   <!-- EN: magweave module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 15) max=26 -->
-  <Ferny_Bionics_BM_SpacerMagweaveSupportModule.label>module magtissage</Ferny_Bionics_BM_SpacerMagweaveSupportModule.label>
+  <Ferny_Bionics_BM_SpacerMagweaveSupportModule.label>module magtrame</Ferny_Bionics_BM_SpacerMagweaveSupportModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial limb or spine replacement. This particular model, upon detecting an attack on the user, sends out a directional electromagnetic pulse towards the attacker. Due to its limited effective range it is most potent in close-quarters combat, especially against assailants within melee range. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -625,7 +625,7 @@
   <!-- EN: mindreader module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 17) max=26 -->
-  <Ferny_Bionics_BM_SpacerMindreaderWorkModule.label>module télépathique</Ferny_Bionics_BM_SpacerMindreaderWorkModule.label>
+  <Ferny_Bionics_BM_SpacerMindreaderWorkModule.label>module liseur de pensées</Ferny_Bionics_BM_SpacerMindreaderWorkModule.label>
 
   <!-- EN: Manufacture a high-tech device that can be installed into an eye or any compatible artificial eye replacement. The module is able to quickly analyze a person's facial expression, speech and body language. The collected data is then forwarded to the user via a simple, non-intrusive interface. It's currently the closest thing to contactless mind reading a non-psycaster can hope for. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -652,7 +652,7 @@
   <!-- EN: monofang module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 15) max=26 -->
-  <Ferny_Bionics_BM_SpacerMonoFangCombatModule.label>module monocroc</Ferny_Bionics_BM_SpacerMonoFangCombatModule.label>
+  <Ferny_Bionics_BM_SpacerMonoFangCombatModule.label>module croc monomoléculaire</Ferny_Bionics_BM_SpacerMonoFangCombatModule.label>
 
   <!-- EN: Manufacture a high-tech combat-oriented device that can be installed into a jaw or any compatible artificial jaw replacement. The module comes with a set of razor-sharp plasteel teeth and compact hydraulics that allow the user to bite with incredible force.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -661,7 +661,7 @@
   <!-- EN: monosaw module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 14) max=26 -->
-  <Ferny_Bionics_BM_SpacerMonoSawCombatModule.label>module monoscie</Ferny_Bionics_BM_SpacerMonoSawCombatModule.label>
+  <Ferny_Bionics_BM_SpacerMonoSawCombatModule.label>module scie monomoléculaire</Ferny_Bionics_BM_SpacerMonoSawCombatModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial arm or leg replacement. This particular model’s retractable parts allow the whole limb to become a deadly chainsaw-like weapon.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -670,7 +670,7 @@
   <!-- EN: monoslash horn module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 21) max=26 -->
-  <Ferny_Bionics_BM_SpacerMonoslashHornCombatModule.label>module corne monotranche</Ferny_Bionics_BM_SpacerMonoslashHornCombatModule.label>
+  <Ferny_Bionics_BM_SpacerMonoslashHornCombatModule.label>module corne tranchante monomoléculaire</Ferny_Bionics_BM_SpacerMonoslashHornCombatModule.label>
 
   <!-- EN: Manufacture a high-tech device that can be installed onto the forehead. Its modular design allows it to instead enhance the host's horn or horns if they already possess any. The module comes with a pair of sharp plasteel horn-shaped protrusions which can act both as an odd fashion statement and an unusual weapon.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -742,7 +742,7 @@
   <!-- EN: plasmablade module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <Ferny_Bionics_BM_SpacerPlasmaBladeCombatModule.label>module plasmalame</Ferny_Bionics_BM_SpacerPlasmaBladeCombatModule.label>
+  <Ferny_Bionics_BM_SpacerPlasmaBladeCombatModule.label>module lame plasmique</Ferny_Bionics_BM_SpacerPlasmaBladeCombatModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial arm or leg replacement. The module is equipped with a retractable, flexible and razor-sharp mantis-like blade. Can be adjusted to fit a variety of fighting styles.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -751,7 +751,7 @@
   <!-- EN: plasmafang module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 17) max=26 -->
-  <Ferny_Bionics_BM_SpacerPlasmaFangCombatModule.label>module plasmacroc</Ferny_Bionics_BM_SpacerPlasmaFangCombatModule.label>
+  <Ferny_Bionics_BM_SpacerPlasmaFangCombatModule.label>module croc plasmique</Ferny_Bionics_BM_SpacerPlasmaFangCombatModule.label>
 
   <!-- EN: Manufacture a high-tech combat-oriented device that can be installed into a jaw or any compatible artificial jaw replacement. The module comes with a set of razor-sharp plasteel teeth and compact hydraulics that allow the user to bite with incredible force.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -760,7 +760,7 @@
   <!-- EN: plasmasaw module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 16) max=26 -->
-  <Ferny_Bionics_BM_SpacerPlasmaSawCombatModule.label>module plasmascie</Ferny_Bionics_BM_SpacerPlasmaSawCombatModule.label>
+  <Ferny_Bionics_BM_SpacerPlasmaSawCombatModule.label>module scie plasmique</Ferny_Bionics_BM_SpacerPlasmaSawCombatModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial arm or leg replacement. This particular model’s retractable parts allow the whole limb to become a deadly chainsaw-like weapon.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -769,7 +769,7 @@
   <!-- EN: plasmaslash horn module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 23) max=26 -->
-  <Ferny_Bionics_BM_SpacerPlasmaslashHornCombatModule.label>module corne plasmatranche</Ferny_Bionics_BM_SpacerPlasmaslashHornCombatModule.label>
+  <Ferny_Bionics_BM_SpacerPlasmaslashHornCombatModule.label>module corne tranchante plasmique</Ferny_Bionics_BM_SpacerPlasmaslashHornCombatModule.label>
 
   <!-- EN: Manufacture a high-tech device that can be installed onto the forehead. Its modular design allows it to instead enhance the host's horn or horns if they already possess any. The module comes with a pair of sharp plasteel horn-shaped protrusions which can act both as an odd fashion statement and an unusual weapon.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -886,7 +886,7 @@
   <!-- EN: pyroweave module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 16) max=26 -->
-  <Ferny_Bionics_BM_SpacerPyroweaveSupportModule.label>module pyrotissage</Ferny_Bionics_BM_SpacerPyroweaveSupportModule.label>
+  <Ferny_Bionics_BM_SpacerPyroweaveSupportModule.label>module pyrotrame</Ferny_Bionics_BM_SpacerPyroweaveSupportModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial limb or spine replacement. This particular model, upon detecting an attack on the user, sends out a directional burst of highly combustible micro-gas toward the attacker through the module's vent-like openings. Due to its limited effective range it is most potent in close-quarters combat, especially against assailants within melee range. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -1066,7 +1066,7 @@
   <!-- EN: toxweave module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 15) max=26 -->
-  <Ferny_Bionics_BM_SpacerToxweaveSupportModule.label>module toxtissage</Ferny_Bionics_BM_SpacerToxweaveSupportModule.label>
+  <Ferny_Bionics_BM_SpacerToxweaveSupportModule.label>module toxtrame</Ferny_Bionics_BM_SpacerToxweaveSupportModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial limb or spine replacement. This particular model, upon detecting an attack on the user, sends out a directional burst of toxic micro-gas toward the attacker through the module's vent-like openings. Due to its limited effective range it is most potent in close-quarters combat, especially against assailants within melee range. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -1120,7 +1120,7 @@
   <!-- EN: zeusfang module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 15) max=26 -->
-  <Ferny_Bionics_BM_SpacerZeusFangCombatModule.label>module zeuscroc</Ferny_Bionics_BM_SpacerZeusFangCombatModule.label>
+  <Ferny_Bionics_BM_SpacerZeusFangCombatModule.label>module croc de Zeus</Ferny_Bionics_BM_SpacerZeusFangCombatModule.label>
 
   <!-- EN: Manufacture a high-tech combat-oriented device that can be installed into a jaw or any compatible artificial jaw replacement. The module comes with a set of razor-sharp plasteel teeth and compact hydraulics that allow the user to bite with incredible force.\n\nIt has been enhanced using zeushammer components, resulting in combat performance and effectiveness comparable to that of a standard zeushammer. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -1129,7 +1129,7 @@
   <!-- EN: zeusfist module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 15) max=26 -->
-  <Ferny_Bionics_BM_SpacerZeusfistCombatModule.label>module zeuspoing</Ferny_Bionics_BM_SpacerZeusfistCombatModule.label>
+  <Ferny_Bionics_BM_SpacerZeusfistCombatModule.label>module poing de Zeus</Ferny_Bionics_BM_SpacerZeusfistCombatModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial arm replacement. The module is equipped with a set of uranium glove-like plates and miniaturized power-thrusters that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks.\n\nIt has been enhanced using zeus weapon components, resulting in combat performance and effectiveness comparable to that of a zeushammer. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -1138,7 +1138,7 @@
   <!-- EN: zeuskick module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 15) max=26 -->
-  <Ferny_Bionics_BM_SpacerZeuskickCombatModule.label>module zeuspied</Ferny_Bionics_BM_SpacerZeuskickCombatModule.label>
+  <Ferny_Bionics_BM_SpacerZeuskickCombatModule.label>module coup de pied de Zeus</Ferny_Bionics_BM_SpacerZeuskickCombatModule.label>
 
   <!-- EN: Manufacture an implant module for compatible artificial leg replacement. The module is equipped with a set of armor-like plates around the foot and knee area along with miniaturized power-thrusters that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks.\n\nIt has been enhanced using zeushammer components, resulting in combat performance and effectiveness comparable to that of a zeushammer. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -1147,7 +1147,7 @@
   <!-- EN: zeustrike horn module -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 21) max=26 -->
-  <Ferny_Bionics_BM_SpacerZeustrikeHornCombatModule.label>module corne zeusfrappe</Ferny_Bionics_BM_SpacerZeustrikeHornCombatModule.label>
+  <Ferny_Bionics_BM_SpacerZeustrikeHornCombatModule.label>module corne percutante de Zeus</Ferny_Bionics_BM_SpacerZeustrikeHornCombatModule.label>
 
   <!-- EN: Manufacture a high-tech device that can be installed onto the forehead. Its modular design allows it to instead enhance the host's horn or horns if they already possess any. The module comes with a pair of sturdy uranium horn-shaped protrusions which can act both as an odd fashion statement and an unusual weapon.\n\nIt has been enhanced using zeushammer components, resulting in a increased combat performance and effectiveness. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->

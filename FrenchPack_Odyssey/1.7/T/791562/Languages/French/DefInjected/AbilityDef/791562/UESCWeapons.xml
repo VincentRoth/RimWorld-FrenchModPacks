@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Grenade launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <Underbarrel_Launcher.label>lance-grenades</Underbarrel_Launcher.label>
+
+  <!-- EN: Fires a grenade that explodes upon impact. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <Underbarrel_Launcher.description>Tire une grenade qui explose à l'impact.</Underbarrel_Launcher.description>
+
+</LanguageData>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install hand talon module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerHandTalonCombatModule_InstallHuman.label>installer un module de main griffue</BM_SpacerHandTalonCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a hand talon module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHandTalonCombatModule_InstallHuman.description>Installer un module de main griffue dans l'emplacement de combat de la partie du corps.</BM_SpacerHandTalonCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing hand talon module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHandTalonCombatModule_InstallHuman.jobString>Installe un module de main griffue.</BM_SpacerHandTalonCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove hand talon module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BM_SpacerHandTalonCombatModule_RemoveFromReplacement.label>retirer un module de main griffue</BM_SpacerHandTalonCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove hand talon module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerHandTalonCombatModule_RemoveFromReplacement.description>Retirer un module de main griffue.</BM_SpacerHandTalonCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing hand talon module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerHandTalonCombatModule_RemoveFromReplacement.jobString>Retire un module de main griffue.</BM_SpacerHandTalonCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install elbow blade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerElbowBladeCombatModule_InstallHuman.label>installer un module de lame de coude</BM_SpacerElbowBladeCombatModule_InstallHuman.label>
+
+  <!-- EN: Install an elbow blade module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerElbowBladeCombatModule_InstallHuman.description>Installer un module de lame de coude dans l'emplacement de combat de la partie du corps.</BM_SpacerElbowBladeCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing elbow blade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerElbowBladeCombatModule_InstallHuman.jobString>Installe un module de lame de coude.</BM_SpacerElbowBladeCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove elbow blade module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerElbowBladeCombatModule_RemoveFromReplacement.label>retirer un module de lame de coude</BM_SpacerElbowBladeCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove elbow blade module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerElbowBladeCombatModule_RemoveFromReplacement.description>Retirer un module de lame de coude.</BM_SpacerElbowBladeCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing elbow blade module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerElbowBladeCombatModule_RemoveFromReplacement.jobString>Retire un module de lame de coude.</BM_SpacerElbowBladeCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install venom talon module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerVenomTalonCombatModule_InstallHuman.label>installer un module de griffe venimeuse</BM_SpacerVenomTalonCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a venom talon module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomTalonCombatModule_InstallHuman.description>Installer un module de griffe venimeuse dans l'emplacement de combat de la partie du corps.</BM_SpacerVenomTalonCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing venom talon module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomTalonCombatModule_InstallHuman.jobString>Installe un module de griffe venimeuse.</BM_SpacerVenomTalonCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove venom talon module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerVenomTalonCombatModule_RemoveFromReplacement.label>retirer un module de griffe venimeuse</BM_SpacerVenomTalonCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove venom talon module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerVenomTalonCombatModule_RemoveFromReplacement.description>Retirer un module de griffe venimeuse.</BM_SpacerVenomTalonCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing venom talon module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerVenomTalonCombatModule_RemoveFromReplacement.jobString>Retire un module de griffe venimeuse.</BM_SpacerVenomTalonCombatModule_RemoveFromReplacement.jobString>
+
+</LanguageData>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shield bearer -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraShieldBearer.label>porte-bouclier</MR_ChimeraShieldBearer.label>
+
+  <!-- EN: Bound to guard the hive's champion. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_ChimeraShieldBearer.description>Tenu de protéger le champion de la ruche.</MR_ChimeraShieldBearer.description>
+
+  <!-- EN: shield bearer -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraShieldBearer.labelNoun>porte-bouclier</MR_ChimeraShieldBearer.labelNoun>
+
+  <!-- EN: skipbarrier -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_ChimeraSkipbarrier.label>barrière de téléportation</MR_ChimeraSkipbarrier.label>
+
+  <!-- EN: A skipgate around this person sends incoming projectiles away. Each one adds neural heat, and at the limit it collapses. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_ChimeraSkipbarrier.description>Un portail de téléportation autour de cette personne renvoie les projectiles entrants. Chacun ajoute de l'échauffement neuronal et, une fois la limite atteinte, le portail s'effondre.</MR_ChimeraSkipbarrier.description>
+
+  <!-- EN: skipbarrier -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_ChimeraSkipbarrier.labelNoun>barrière de téléportation</MR_ChimeraSkipbarrier.labelNoun>
+
+  <!-- EN: suicide run -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_ChimeraSuiciderFocus.label>course suicide</MR_ChimeraSuiciderFocus.label>
+
+  <!-- EN: Set on one target. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_ChimeraSuiciderFocus.description>Lancé sur une seule cible.</MR_ChimeraSuiciderFocus.description>
+
+  <!-- EN: suicide run -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_ChimeraSuiciderFocus.labelNoun>course suicide</MR_ChimeraSuiciderFocus.labelNoun>
+
+  <!-- EN: hunt -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_ChimeraHuntFocus.label>traque</MR_ChimeraHuntFocus.label>
+
+  <!-- EN: Set on one target. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_ChimeraHuntFocus.description>Lancé sur une seule cible.</MR_ChimeraHuntFocus.description>
+
+  <!-- EN: hunt -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_ChimeraHuntFocus.labelNoun>traque</MR_ChimeraHuntFocus.labelNoun>
+
+  <!-- EN: mechhive controller -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechhiveController.label>contrôleur de ruche mécanoïde</MR_MechhiveController.label>
+
+  <!-- EN: a mechhive controller -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechhiveController.labelNoun>un contrôleur de ruche mécanoïde</MR_MechhiveController.labelNoun>
+
+  <!-- EN: A complex receiver built into a bionic spine. It controls a human the same way mechanoids receive their commands. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechhiveController.description>Un récepteur complexe intégré à une colonne vertébrale bionique. Il contrôle un humain de la même façon que les mécanoïdes reçoivent leurs ordres.</MR_MechhiveController.description>
+
+  <!-- EN: mechhive core -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechhiveCore.label>noyau de ruche mécanoïde</MR_MechhiveCore.label>
+
+  <!-- EN: The mechhive controller's hold on the body. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechhiveCore.description>L'emprise du contrôleur de ruche mécanoïde sur le corps.</MR_MechhiveCore.description>
+
+  <!-- EN: mechhive core -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_MechhiveCore.labelNoun>noyau de ruche mécanoïde</MR_MechhiveCore.labelNoun>
+
+</LanguageData>

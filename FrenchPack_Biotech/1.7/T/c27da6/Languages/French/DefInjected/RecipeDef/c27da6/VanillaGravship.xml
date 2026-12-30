@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechNoseAstronaut.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechNoseAstronaut.jobString>
+
+  <!-- EN: install astronaut's sensor array -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <MR_Install_MR_MechNoseAstronaut.label>installer un réseau de capteurs d'astronaute</MR_Install_MR_MechNoseAstronaut.label>
+
+  <!-- EN: Installs an astronaut's sensor array. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechNoseAstronaut.description>Installe un réseau de capteurs d'astronaute.</MR_Install_MR_MechNoseAstronaut.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechLungHunter.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechLungHunter.jobString>
+
+  <!-- EN: install hunter's reserve tank -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Install_MR_MechLungHunter.label>installer un réservoir de secours de chasseur</MR_Install_MR_MechLungHunter.label>
+
+  <!-- EN: Installs a hunter's reserve tank. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechLungHunter.description>Installe un réservoir de secours de chasseur.</MR_Install_MR_MechLungHunter.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechLiverAstropede.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechLiverAstropede.jobString>
+
+  <!-- EN: install astropede's sterilizer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MR_Install_MR_MechLiverAstropede.label>installer un stérilisateur d'astropède</MR_Install_MR_MechLiverAstropede.label>
+
+  <!-- EN: Installs an astropede's sterilizer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechLiverAstropede.description>Installe un stérilisateur d'astropède.</MR_Install_MR_MechLiverAstropede.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechNoseAstronaut.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechNoseAstronaut.jobString>
+
+  <!-- EN: repurpose astronaut (nose) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechNoseAstronaut.label>reconvertir : astronaute (nez)</MR_Gestate_MR_MechNoseAstronaut.label>
+
+  <!-- EN: Repurpose an Astronaut corpse into an astronaut's sensor array on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechNoseAstronaut.description>Reconvertir un cadavre d'astronaute en réseau de capteurs d'astronaute avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechNoseAstronaut.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechLungHunter.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechLungHunter.jobString>
+
+  <!-- EN: repurpose hunter (lung) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <MR_Gestate_MR_MechLungHunter.label>reconvertir : chasseur (poumon)</MR_Gestate_MR_MechLungHunter.label>
+
+  <!-- EN: Repurpose two Hunter corpses into a hunter's reserve tank on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechLungHunter.description>Reconvertir deux cadavres de chasseur en réservoir de secours de chasseur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechLungHunter.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechLiverAstropede.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechLiverAstropede.jobString>
+
+  <!-- EN: repurpose astropede (liver) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Gestate_MR_MechLiverAstropede.label>reconvertir : astropède (foie)</MR_Gestate_MR_MechLiverAstropede.label>
+
+  <!-- EN: Repurpose an Astropede corpse into an astropede's sterilizer on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechLiverAstropede.description>Reconvertir un cadavre d'astropède en stérilisateur d'astropède avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechLiverAstropede.description>
+
+</LanguageData>

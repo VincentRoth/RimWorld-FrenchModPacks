@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalEye.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalEye.description>
+
+  <!-- EN: biomechanical eye -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechanicalEye.label>œil biomécanique</MR_MechanicalEye.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalEar.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalEar.description>
+
+  <!-- EN: biomechanical ear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechanicalEar.label>oreille biomécanique</MR_MechanicalEar.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalNose.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalNose.description>
+
+  <!-- EN: biomechanical nose -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MR_MechanicalNose.label>nez biomécanique</MR_MechanicalNose.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalJaw.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalJaw.description>
+
+  <!-- EN: biomechanical jaw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechanicalJaw.label>mâchoire biomécanique</MR_MechanicalJaw.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalArm.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalArm.description>
+
+  <!-- EN: biomechanical arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechanicalArm.label>bras biomécanique</MR_MechanicalArm.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalLeg.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalLeg.description>
+
+  <!-- EN: biomechanical leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <MR_MechanicalLeg.label>jambe biomécanique</MR_MechanicalLeg.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalHeart.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalHeart.description>
+
+  <!-- EN: biomechanical heart -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechanicalHeart.label>cœur biomécanique</MR_MechanicalHeart.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalLung.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalLung.description>
+
+  <!-- EN: biomechanical lung -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MR_MechanicalLung.label>poumon biomécanique</MR_MechanicalLung.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalStomach.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalStomach.description>
+
+  <!-- EN: biomechanical stomach -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_MechanicalStomach.label>estomac biomécanique</MR_MechanicalStomach.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalLiver.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalLiver.description>
+
+  <!-- EN: biomechanical liver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechanicalLiver.label>foie biomécanique</MR_MechanicalLiver.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalKidney.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalKidney.description>
+
+  <!-- EN: biomechanical kidney -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_MechanicalKidney.label>rein biomécanique</MR_MechanicalKidney.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalShell.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalShell.description>
+
+  <!-- EN: Install biomechanical shell -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechanicalShell.comps.CompUsable.useLabel>Installer une carapace biomécanique</MR_MechanicalShell.comps.CompUsable.useLabel>
+
+  <!-- EN: biomechanical shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechanicalShell.label>carapace biomécanique</MR_MechanicalShell.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalFrame.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalFrame.description>
+
+  <!-- EN: Install biomechanical frame -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechanicalFrame.comps.CompUsable.useLabel>Installer une ossature biomécanique</MR_MechanicalFrame.comps.CompUsable.useLabel>
+
+  <!-- EN: biomechanical frame -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechanicalFrame.label>ossature biomécanique</MR_MechanicalFrame.label>
+
+  <!-- EN: A part cut out of a mechanoid and reshaped to fit a person. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_MechanicalBrain.description>Une pièce prélevée sur un mécanoïde et remodelée pour s'adapter à une personne.</MR_MechanicalBrain.description>
+
+  <!-- EN: Install biomechanical brain -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MR_MechanicalBrain.comps.CompUsable.useLabel>Installer un cerveau biomécanique</MR_MechanicalBrain.comps.CompUsable.useLabel>
+
+  <!-- EN: biomechanical brain -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <MR_MechanicalBrain.label>cerveau biomécanique</MR_MechanicalBrain.label>
+
+</LanguageData>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mini-turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_Gun_KidneyTurret.label>mini-tourelle</MR_Gun_KidneyTurret.label>
+
+  <!-- EN: A miniaturized mechanoid gun, retracted inside its host's kidney. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Gun_KidneyTurret.description>Une arme mécanoïde miniaturisée, rétractée dans le rein de son porteur.</MR_Gun_KidneyTurret.description>
+
+  <!-- EN: mini-turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <MR_Gun_KidneyTurret.verbs.Verb_KidneyTurret.label>mini-tourelle</MR_Gun_KidneyTurret.verbs.Verb_KidneyTurret.label>
+
+  <!-- EN: mini-shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_Gun_KidneyShotgun.label>mini-fusil de chasse</MR_Gun_KidneyShotgun.label>
+
+  <!-- EN: A miniaturized mechanoid gun, retracted inside its host's kidney. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Gun_KidneyShotgun.description>Une arme mécanoïde miniaturisée, rétractée dans le rein de son porteur.</MR_Gun_KidneyShotgun.description>
+
+  <!-- EN: mini-shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_Gun_KidneyShotgun.verbs.Verb_KidneyTurret.label>mini-fusil de chasse</MR_Gun_KidneyShotgun.verbs.Verb_KidneyTurret.label>
+
+  <!-- EN: mini-launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MR_Gun_KidneyLauncher.label>mini-lanceur</MR_Gun_KidneyLauncher.label>
+
+  <!-- EN: A miniaturized mechanoid gun, retracted inside its host's kidney. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_Gun_KidneyLauncher.description>Une arme mécanoïde miniaturisée, rétractée dans le rein de son porteur.</MR_Gun_KidneyLauncher.description>
+
+  <!-- EN: mini-launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_Gun_KidneyLauncher.verbs.Verb_KidneyTurret.label>mini-lanceur</MR_Gun_KidneyLauncher.verbs.Verb_KidneyTurret.label>
+
+  <!-- EN: explosive bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MR_Bullet_KidneyLauncher.label>carreau explosif</MR_Bullet_KidneyLauncher.label>
+
+</LanguageData>

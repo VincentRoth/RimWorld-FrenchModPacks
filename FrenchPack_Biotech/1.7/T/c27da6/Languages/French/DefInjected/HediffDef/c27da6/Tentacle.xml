@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: biomechanical tentacle -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechArmTentacle.label>tentacule biomécanique</MR_MechArmTentacle.label>
+
+  <!-- EN: a biomechanical tentacle -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechArmTentacle.labelNoun>un tentacule biomécanique</MR_MechArmTentacle.labelNoun>
+
+  <!-- EN: A flexible mechanoid tentacle in place of an arm. It grips and works almost like a hand. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmTentacle.description>Un tentacule mécanoïde souple à la place d'un bras. Il saisit et travaille presque comme une main.</MR_MechArmTentacle.description>
+
+  <!-- EN: tentacle -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmTentacle.comps.HediffComp_VerbGiver.tools.tentacle.label>tentacule</MR_MechArmTentacle.comps.HediffComp_VerbGiver.tools.tentacle.label>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmTentacle.stages.uncontrolled.label>non contrôlé</MR_MechArmTentacle.stages.uncontrolled.label>
+
+</LanguageData>

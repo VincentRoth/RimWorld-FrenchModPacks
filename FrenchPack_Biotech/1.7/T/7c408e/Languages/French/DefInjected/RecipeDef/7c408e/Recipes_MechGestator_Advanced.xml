@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <AdvancedMilitor.jobString>Produit un mécanoïde.</AdvancedMilitor.jobString>
+
+  <!-- EN: gestate advanced militor mech -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <AdvancedMilitor.label>produire un militoïde avancé</AdvancedMilitor.label>
+
+  <!-- EN: Gestate an advanced militor mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AdvancedMilitor.description>Produire un mécanoïde militoïde avancé.</AdvancedMilitor.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <AdvancedLifter.jobString>Produit un mécanoïde.</AdvancedLifter.jobString>
+
+  <!-- EN: gestate advanced lifter mech -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <AdvancedLifter.label>produire un manutoïde avancé</AdvancedLifter.label>
+
+  <!-- EN: Gestate an advanced lifter mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AdvancedLifter.description>Produire un mécanoïde manutoïde avancé.</AdvancedLifter.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <AdvancedParamedic.jobString>Produit un mécanoïde.</AdvancedParamedic.jobString>
+
+  <!-- EN: gestate advanced paramedic mech -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <AdvancedParamedic.label>produire un médiktoïde avancé</AdvancedParamedic.label>
+
+  <!-- EN: Gestate an advanced paramedic mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AdvancedParamedic.description>Produire un mécanoïde médiktoïde avancé.</AdvancedParamedic.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <AdvancedTunneler.jobString>Produit un mécanoïde.</AdvancedTunneler.jobString>
+
+  <!-- EN: gestate advanced tunneler mech -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <AdvancedTunneler.label>produire un tunnelier avancé</AdvancedTunneler.label>
+
+  <!-- EN: Gestate an advanced tunneler mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AdvancedTunneler.description>Produire un mécanoïde tunnelier avancé.</AdvancedTunneler.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <AdvancedFabricor.jobString>Produit un mécanoïde.</AdvancedFabricor.jobString>
+
+  <!-- EN: gestate advanced fabricor mech -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <AdvancedFabricor.label>produire un fabritoïde avancé</AdvancedFabricor.label>
+
+  <!-- EN: Gestate an advanced fabricor mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AdvancedFabricor.description>Produire un mécanoïde fabritoïde avancé.</AdvancedFabricor.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <AdvancedConstructoid.jobString>Produit un mécanoïde.</AdvancedConstructoid.jobString>
+
+  <!-- EN: gestate advanced constructoid mech -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <AdvancedConstructoid.label>produire un constructoïde avancé</AdvancedConstructoid.label>
+
+  <!-- EN: Gestate an advanced constructoid mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AdvancedConstructoid.description>Produire un mécanoïde constructoïde avancé.</AdvancedConstructoid.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <AdvancedAgrihand.jobString>Produit un mécanoïde.</AdvancedAgrihand.jobString>
+
+  <!-- EN: gestate advanced agrihand mech -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <AdvancedAgrihand.label>produire un agritoïde avancé</AdvancedAgrihand.label>
+
+  <!-- EN: Gestate an advanced agrihand mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AdvancedAgrihand.description>Produire un mécanoïde agritoïde avancé.</AdvancedAgrihand.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <AdvancedCleansweeper.jobString>Produit un mécanoïde.</AdvancedCleansweeper.jobString>
+
+  <!-- EN: gestate advanced cleansweeper mech -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <AdvancedCleansweeper.label>produire un nettoïde avancé</AdvancedCleansweeper.label>
+
+  <!-- EN: Gestate an advanced cleansweeper mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AdvancedCleansweeper.description>Produire un mécanoïde nettoïde avancé.</AdvancedCleansweeper.description>
+
+  <!-- EN: Resurrecting mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <ResurrectAdvancedMech.jobString>Ressuscite un mécanoïde.</ResurrectAdvancedMech.jobString>
+
+  <!-- EN: resurrect advanced mechanoid -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <ResurrectAdvancedMech.label>ressusciter un mécanoïde avancé</ResurrectAdvancedMech.label>
+
+  <!-- EN: Resurrect a friendly mechanoid of the advanced class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <ResurrectAdvancedMech.description>Ressusciter un mécanoïde amical de classe avancée. Tant que le corps du mécanoïde n'est pas complètement détruit, il peut être ressuscité.</ResurrectAdvancedMech.description>
+
+  <!-- EN: Resurrecting mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <ResurrectLargeAdvancedMech.jobString>Ressuscite un mécanoïde.</ResurrectLargeAdvancedMech.jobString>
+
+  <!-- EN: resurrect large advanced mechanoid -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <ResurrectLargeAdvancedMech.label>ressusciter un grand mécanoïde avancé</ResurrectLargeAdvancedMech.label>
+
+  <!-- EN: Resurrect a large friendly mechanoid of the advanced class. So long as the mechanoid's body is not completely destroyed, it can be resurrected. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <ResurrectLargeAdvancedMech.description>Ressusciter un grand mécanoïde amical de classe avancée. Tant que le corps du mécanoïde n'est pas complètement détruit, il peut être ressuscité.</ResurrectLargeAdvancedMech.description>
+
+</LanguageData>

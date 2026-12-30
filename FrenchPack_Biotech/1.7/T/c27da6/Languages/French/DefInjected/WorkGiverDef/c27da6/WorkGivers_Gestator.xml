@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: assemble implants -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_DoBillsMechGestator.label>assembler des implants</MR_DoBillsMechGestator.label>
+
+  <!-- EN: assemble -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <MR_DoBillsMechGestator.verb>assembler</MR_DoBillsMechGestator.verb>
+
+  <!-- EN: assembling at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <MR_DoBillsMechGestator.gerund>assemble à</MR_DoBillsMechGestator.gerund>
+
+</LanguageData>

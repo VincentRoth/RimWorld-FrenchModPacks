@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: overcharge -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : am.mechanoidrepurposing) : à relire -->
+  <LFM_Overcharge.label>surcharge</LFM_Overcharge.label>
+
+  <!-- EN: Overcharge of mechanoid systems that gives a temporary positive effect and partially EMP resistance. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <LFM_Overcharge.description>Une surcharge des systèmes d'un mécanoïde, qui lui donne un bonus temporaire et une résistance partielle aux IEM.</LFM_Overcharge.description>
+
+  <!-- EN: overcharge -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : am.mechanoidrepurposing) : à relire -->
+  <LFM_Overcharge.labelNoun>surcharge</LFM_Overcharge.labelNoun>
+
+</LanguageData>

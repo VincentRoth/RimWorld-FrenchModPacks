@@ -1,0 +1,2068 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Controlled: {0} of {1} installed mech parts\nBandwidth used: {0} / {2} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_InterfaceCapacityDesc>Contrôlées : {0} pièces mécanoïdes installées sur {1}\nBande passante utilisée : {0} / {2}</MR_InterfaceCapacityDesc>
+
+  <!-- EN: {0} has no {1} to install this on. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_NoBodyPartToInstallOn>{0} n'a pas la partie du corps requise pour cette installation ({1}).</MR_NoBodyPartToInstallOn>
+
+  <!-- EN: {0} already has this implant installed. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AlreadyInstalled>{0} a déjà cet implant.</MR_AlreadyInstalled>
+
+  <!-- EN: Only humanlikes can use this. -->
+  <MR_HumanlikeOnly>Seuls les humanoïdes peuvent utiliser ceci.</MR_HumanlikeOnly>
+
+  <!-- EN: {0}'s mechanoid neural link is upgraded. It can now control {1} implants. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_InterfaceUpgraded>Le lien neuronal mécanoïde de {0} est amélioré. Il peut désormais contrôler {1} implants.</MR_InterfaceUpgraded>
+
+  <!-- EN: {0} has no mechanoid neural link to upgrade. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_NoInterfaceToUpgrade>{0} n'a pas de lien neuronal mécanoïde à améliorer.</MR_NoInterfaceToUpgrade>
+
+  <!-- EN: {0}'s mechanoid neural link has no room for another {1}. The {2} is what comes next. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_InterfaceTierAlready>Le lien neuronal mécanoïde de {0} n'a plus de place pour ce modèle ({1}). Modèle suivant : {2}.</MR_InterfaceTierAlready>
+
+  <!-- EN: {0}'s mechanoid neural link is not ready for this sublink. Install the {1} first - they must be seated in order. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_InterfaceTierTooLow>Le lien neuronal mécanoïde de {0} n'est pas prêt pour ce sous-lien. À installer d'abord : {1}. Ils doivent être posés dans l'ordre.</MR_InterfaceTierTooLow>
+
+  <!-- EN: {0} efficiency for: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_UpgradeDesc_EfficiencyFor>Efficacité de {0} pour :</MR_UpgradeDesc_EfficiencyFor>
+
+  <!-- EN: Space-only bonuses work on a planet at {0} for: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_UpgradeDesc_SpaceFor>Les bonus réservés à l'espace fonctionnent sur une planète à {0} pour :</MR_UpgradeDesc_SpaceFor>
+
+  <!-- EN: immune to mechanoid rebellion -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_UpgradeDesc_RebellionImmune>immunisé contre la rébellion mécanoïde</MR_UpgradeDesc_RebellionImmune>
+
+  <!-- EN: {0} efficiency {1} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_UpgradeDesc_PartEfficiency>{0} : efficacité {1}</MR_UpgradeDesc_PartEfficiency>
+
+  <!-- EN: heals {0} HP an hour on the {1}, one wound at a time, scars too -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_UpgradeDesc_Heals>soigne {0} PV par heure ({1}), une blessure à la fois, cicatrices comprises</MR_UpgradeDesc_Heals>
+
+  <!-- EN: A group of {0} from {1} have arrived nearby. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_GoalRaidArrivedOne>Un groupe de {0} de {1} est arrivé à proximité.</MR_GoalRaidArrivedOne>
+
+  <!-- EN: They are gathering near the map edge and will move in after {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_GoalRaidWaiting>Ils se rassemblent près du bord de la carte et passeront à l'attaque dans {0}.</MR_GoalRaidWaiting>
+
+  <!-- EN: Several separate groups of {0} from {1} have arrived nearby, approaching from multiple angles. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_GoalRaidArrivedSeveral>Plusieurs groupes distincts de {0} de {1} sont arrivés à proximité et approchent sous plusieurs angles.</MR_GoalRaidArrivedSeveral>
+
+  <!-- EN: mechanoid rebellion -->
+  <MR_Tip_MechRebellion>rébellion mécanoïde</MR_Tip_MechRebellion>
+
+  <!-- EN: Regeneration: +{0} HP an hour ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_LazarusRegeneration>Régénération : +{0} PV par heure ({1})</MR_Tip_LazarusRegeneration>
+
+  <!-- EN: talks with others on the intercom from anywhere on the map -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_UpgradeDesc_IntercomTalk>discute avec les autres par intercom depuis n'importe où sur la carte</MR_UpgradeDesc_IntercomTalk>
+
+  <!-- EN: {0} opinion of others on the intercom -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_UpgradeDesc_IntercomOpinion>opinion des autres utilisateurs de l'intercom : {0}</MR_UpgradeDesc_IntercomOpinion>
+
+  <!-- EN: friendlier talks on the intercom -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_UpgradeDesc_IntercomFriendly>discussions plus amicales par intercom</MR_UpgradeDesc_IntercomFriendly>
+
+  <!-- EN: Talks with others on the intercom from anywhere on the map -->
+  <MR_Tip_IntercomTalk>Discute avec les autres par intercom depuis n'importe où sur la carte</MR_Tip_IntercomTalk>
+
+  <!-- EN: Opinion of others on the intercom: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_IntercomOpinion>Opinion des autres utilisateurs de l'intercom : {0}</MR_Tip_IntercomOpinion>
+
+  <!-- EN: Opinion of other mechanoid chimeras: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ChimeraOpinionKin>Opinion des autres chimères mécanoïdes : {0}</MR_Tip_ChimeraOpinionKin>
+
+  <!-- EN: Opinion of everyone else: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ChimeraOpinionOther>Opinion de tous les autres : {0}</MR_Tip_ChimeraOpinionOther>
+
+  <!-- EN: Attraction to other mechanoid chimeras: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ChimeraAttractionKin>Attirance pour les autres chimères mécanoïdes : {0}</MR_Tip_ChimeraAttractionKin>
+
+  <!-- EN: Attraction to everyone else: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ChimeraAttractionOther>Attirance pour tous les autres : {0}</MR_Tip_ChimeraAttractionOther>
+
+  <!-- EN: Friendlier talks on the intercom -->
+  <MR_Tip_IntercomFriendly>Discussions plus amicales par intercom</MR_Tip_IntercomFriendly>
+
+  <!-- EN: Overclock {0} -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_OverclockOption>Surcadencer {0}</MR_OverclockOption>
+
+  <!-- EN: already overclocked -->
+  <MR_OverclockAlready>déjà surcadencé</MR_OverclockAlready>
+
+  <!-- EN: {0} has no implant this can overclock. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_OverclockNothing>{0} n'a aucun implant que cet outil puisse surcadencer.</MR_OverclockNothing>
+
+  <!-- EN: All of {0}'s implants that this fits are overclocked already. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_OverclockAllDone>Tous les implants compatibles de {0} sont déjà surcadencés.</MR_OverclockAllDone>
+
+  <!-- EN: {0}'s {1} is overclocked. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_OverclockDone>Implant surcadencé pour {0} : {1}.</MR_OverclockDone>
+
+  <!-- EN: Attune {0} -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AttuneOption>Syntoniser {0}</MR_AttuneOption>
+
+  <!-- EN: already attuned -->
+  <MR_AttuneAlready>déjà syntonisé</MR_AttuneAlready>
+
+  <!-- EN: {0} has no implant this can attune. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AttuneNothing>{0} n'a aucun implant que cet outil puisse syntoniser.</MR_AttuneNothing>
+
+  <!-- EN: All of {0}'s implants that this fits are attuned already. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AttuneAllDone>Tous les implants compatibles de {0} sont déjà syntonisés.</MR_AttuneAllDone>
+
+  <!-- EN: {0}'s {1} is attuned. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_AttuneDone>Implant syntonisé pour {0} : {1}.</MR_AttuneDone>
+
+  <!-- EN: {0}'s {1} is at its highest level already. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_LinkUpgradeMax>Déjà au niveau maximal pour {0} : {1}.</MR_LinkUpgradeMax>
+
+  <!-- EN: {0}'s {1} is now {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_LinkUpgradeDone>Nouveau niveau pour {0} ({1}) : {2}.</MR_LinkUpgradeDone>
+
+  <!-- EN: {0}'s mechanoid neural link is fully extended - it already controls an entire mechanoid body. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_InterfaceTierMax>Le lien neuronal mécanoïde de {0} est entièrement étendu : il contrôle déjà un corps mécanoïde complet.</MR_InterfaceTierMax>
+
+  <!-- EN: Uncontrolled: no bonus, and the part works at natural efficiency. Needs free mechanoid neural link bandwidth. -->
+  <MR_Tip_Unsynced>Non contrôlée : aucun bonus, et la pièce fonctionne avec une efficacité naturelle. Il faut de la bande passante libre sur le lien neuronal mécanoïde.</MR_Tip_Unsynced>
+
+  <!-- EN: Uncontrolled: no bonus, and the part works at {0} efficiency. Needs free mechanoid neural link bandwidth. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_UnsyncedEfficiency>Non contrôlée : aucun bonus, et la pièce fonctionne avec une efficacité de {0}. Il faut de la bande passante libre sur le lien neuronal mécanoïde.</MR_Tip_UnsyncedEfficiency>
+
+  <!-- EN: Illness worsens {0} more slowly -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_DiseaseSlowed>Aggravation des maladies ralentie de {0}</MR_Tip_DiseaseSlowed>
+
+  <!-- EN: Wound infection worsens {0} more slowly -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_InfectionSlowed>Aggravation des infections ralentie de {0}</MR_Tip_InfectionSlowed>
+
+  <!-- EN: {0} -{1} every {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_Tip_RecoveryFaster>{0} : -{1} par {2}</MR_Tip_RecoveryFaster>
+
+  <!-- EN: Drug tolerance and addiction -{0} every {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_RecoveryChemicals>Tolérance et dépendance aux drogues : -{0} par {1}</MR_Tip_RecoveryChemicals>
+
+  <!-- EN: hour -->
+  <MR_Tip_RecoveryEveryHour>heure</MR_Tip_RecoveryEveryHour>
+
+  <!-- EN: Hunger rate x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_HungerRate>Rythme de la faim x{0}</MR_Tip_HungerRate>
+
+  <!-- EN: Body size x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_BodySize>Taille corporelle x{0}</MR_Tip_BodySize>
+
+  <!-- EN: Aging speed {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_AgingRate>Vitesse de vieillissement {0}</MR_Tip_AgingRate>
+
+  <!-- EN: Learning speed {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_SkillLearning>Vitesse d'apprentissage {0}</MR_Tip_SkillLearning>
+
+  <!-- EN: Skill decay {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_SkillDecay>Perte de compétence {0}</MR_Tip_SkillDecay>
+
+  <!-- EN: (all skills but {0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_SkillLearningExcept>(toutes les compétences sauf {0})</MR_Tip_SkillLearningExcept>
+
+  <!-- EN: Chance to be hit by shots {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_IncomingHitChance>Chances d'être touché par les tirs {0}</MR_Tip_IncomingHitChance>
+
+  <!-- EN: Armor penetration of the pawn's shots {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_RangedArmorPenetration>Pénétration d'armure des tirs du personnage {0}</MR_Tip_RangedArmorPenetration>
+
+  <!-- EN: Caravan carrying capacity {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_CaravanCapacity>Capacité de transport en caravane {0}</MR_Tip_CaravanCapacity>
+
+  <!-- EN: {1} range {0} -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_Tip_BreathBoost>Portée {0} ({1})</MR_Tip_BreathBoost>
+
+  <!-- EN: Control limit {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ControlLimit>Limite de contrôle {0}</MR_Tip_ControlLimit>
+
+  <!-- EN: Its attack applies {0} {1} of the time -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_HediffOnMeleeHit>Son attaque applique un effet ({0}) dans {1} des cas</MR_Tip_HediffOnMeleeHit>
+
+  <!-- EN: Explodes on death -->
+  <MR_Tip_DeathExplosion>Explose à la mort</MR_Tip_DeathExplosion>
+
+  <!-- EN: Prisoner is always loyal -->
+  <MR_Tip_PreventsEscape>Un prisonnier est toujours loyal</MR_Tip_PreventsEscape>
+
+  <!-- EN: (only in space) -->
+  <MR_Tip_OnlyInSpace>(seulement dans l'espace)</MR_Tip_OnlyInSpace>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_BareArmorLine>{0} : {1}</MR_BareArmorLine>
+
+  <!-- EN: (only on a planet) -->
+  <MR_Tip_OnlyOnPlanet>(seulement sur une planète)</MR_Tip_OnlyOnPlanet>
+
+  <!-- EN: Mechanoid parts in space: -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_StatsReport_InSpace>Pièces mécanoïdes dans l'espace :</MR_StatsReport_InSpace>
+
+  <!-- EN: Atmospheric attunement: -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_StatsReport_AtmosphericAttunement>Syntonie atmosphérique :</MR_StatsReport_AtmosphericAttunement>
+
+  <!-- EN: Ignores {0} of the slowdown from terrain -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_TerrainSlowdown>Ignore {0} du ralentissement dû au terrain</MR_Tip_TerrainSlowdown>
+
+  <!-- EN: Psyfocus cost of psycasts {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_PsyfocusCost>Coût en concentration psychique des sorts psychiques {0}</MR_Tip_PsyfocusCost>
+
+  <!-- EN: Its bite sets the target on fire {0} of the time -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_IgniteOnHit>Sa morsure enflamme la cible dans {0} des cas</MR_Tip_IgniteOnHit>
+
+  <!-- EN: Meals give {0} nutrition, no mood penalty for raw food, kibble or paste -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_NutritankDiet>Les repas apportent {0} de nutrition, sans malus d'humeur pour la nourriture crue, les croquettes ou la pâte nutritive</MR_Tip_NutritankDiet>
+
+  <!-- EN: Hemogen packs and bloodfeeding are blood meals: {0} nutrition, then hunger x0.25 until the next ordinary meal. Ordinary food gives {1} nutrition, no mood penalty for hemogen packs -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_BloodDiet>Les packs d'hémogène et l'alimentation sanguine sont des repas de sang : {0} de nutrition, puis faim x0.25 jusqu'au prochain repas ordinaire. La nourriture ordinaire apporte {1} de nutrition ; pas de malus d'humeur pour les packs d'hémogène</MR_Tip_BloodDiet>
+
+  <!-- EN: {0} HP to {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_PartMaxHp>{0} PV ({1})</MR_Tip_PartMaxHp>
+
+  <!-- EN: Gives the {0} trait -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ForcedTrait>Donne un trait : {0}</MR_Tip_ForcedTrait>
+
+  <!-- EN: passions -->
+  <MR_TraitPassions>passions</MR_TraitPassions>
+
+  <!-- EN: {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_TraitPassionLine>{0} {1}</MR_TraitPassionLine>
+
+  <!-- EN: Quality of {0} work {1} level -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_QualityOffset>Qualité du travail ({0}) : {1} niveau</MR_Tip_QualityOffset>
+
+  <!-- EN: Enforces violence on pacifists -->
+  <MR_Tip_EnforcesViolence>Impose la violence aux pacifistes</MR_Tip_EnforcesViolence>
+
+  <!-- EN: Enforces research -->
+  <MR_Tip_EnforcesResearch>Impose la recherche</MR_Tip_EnforcesResearch>
+
+  <!-- EN: Enforces construction -->
+  <MR_Tip_EnforcesConstruction>Impose la construction</MR_Tip_EnforcesConstruction>
+
+  <!-- EN: Enforces growing and plant cutting -->
+  <MR_Tip_EnforcesGrowing>Impose l'agriculture et la coupe de plantes</MR_Tip_EnforcesGrowing>
+
+  <!-- EN: Enforces doctoring -->
+  <MR_Tip_EnforcesDoctoring>Impose les soins</MR_Tip_EnforcesDoctoring>
+
+  <!-- EN: Enforces cleaning -->
+  <MR_Tip_EnforcesCleaning>Impose le nettoyage</MR_Tip_EnforcesCleaning>
+
+  <!-- EN: Enforces hauling -->
+  <MR_Tip_EnforcesHauling>Impose le transport</MR_Tip_EnforcesHauling>
+
+  <!-- EN: Enforces crafting, smithing and tailoring -->
+  <MR_Tip_EnforcesCrafting>Impose l'artisanat, la forge et la couture</MR_Tip_EnforcesCrafting>
+
+  <!-- EN: Enforces mining -->
+  <MR_Tip_EnforcesMining>Impose le minage</MR_Tip_EnforcesMining>
+
+  <!-- EN: Enforces warden work -->
+  <MR_Tip_EnforcesWarden>Impose la gestion des prisonniers</MR_Tip_EnforcesWarden>
+
+  <!-- EN: holding {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_HoldingLabel>retient {0}</MR_HoldingLabel>
+
+  <!-- EN: release -->
+  <MR_GrabRelease>relâcher</MR_GrabRelease>
+
+  <!-- EN: Let {0} go. They are stunned for a moment. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_GrabReleaseDesc>Relâcher {0}, qui restera étourdi un instant.</MR_GrabReleaseDesc>
+
+  <!-- EN: The tail can't hold animals. -->
+  <MR_GrabNoAnimals>La queue ne peut pas retenir d'animaux.</MR_GrabNoAnimals>
+
+  <!-- EN: {0}'s mass -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_HeldCaptiveMass>Masse : {0}</MR_HeldCaptiveMass>
+
+  <!-- EN: Mechanites from the {0} are in the process of restoring this limb. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_RegrowthRestoring>Des mécanites sont en train de restaurer ce membre (source : {0}).</MR_RegrowthRestoring>
+
+  <!-- EN: destroyed -->
+  <MR_RegrowthDestroyed>détruit</MR_RegrowthDestroyed>
+
+  <!-- EN: operational -->
+  <MR_RegrowthOperational>opérationnel</MR_RegrowthOperational>
+
+  <!-- EN: Destroyed, it is restored by its mechanites in {0}-{1} days (while controlled) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_Regrowth>Une fois détruit, il est restauré par ses mécanites en {0}-{1} jours (tant qu'il est contrôlé)</MR_Tip_Regrowth>
+
+  <!-- EN: Psychically deaf becomes dull, dull becomes normal -->
+  <MR_Tip_PsychicStep>Psychiquement hermétique devient psychiquement peu sensible, et peu sensible devient normal</MR_Tip_PsychicStep>
+
+  <!-- EN: immune to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ImmuneTo>immunité : {0}</MR_Tip_ImmuneTo>
+
+  <!-- EN: all diseases -->
+  <MR_Tip_AllDiseases>toutes les maladies</MR_Tip_AllDiseases>
+
+  <!-- EN: Immune to: -->
+  <MR_Tip_ImmuneToList>Immunités :</MR_Tip_ImmuneToList>
+
+  <!-- EN: Immune to (only in space): -->
+  <MR_Tip_ImmuneToListOnlyInSpace>Immunités (seulement dans l'espace) :</MR_Tip_ImmuneToListOnlyInSpace>
+
+  <!-- EN: When controlled: -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ItemDesc_WhenControlled>Sous contrôle :</MR_ItemDesc_WhenControlled>
+
+  <!-- EN: Ability: -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ItemDesc_Ability>Capacité :</MR_ItemDesc_Ability>
+
+  <!-- EN: Abilities: -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ItemDesc_Abilities>Capacités :</MR_ItemDesc_Abilities>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_AbilitySummaryLine>{0} : {1}</MR_AbilitySummaryLine>
+
+  <!-- EN: {ABILITY}: builds up heatstroke while active, but gives buffs -->
+  <!-- Conserver tels quels : {ABILITY} -->
+  <MR_Tip_OverchargeSummary>{ABILITY} : provoque un coup de chaleur progressif tant qu'elle est active, mais donne des bonus</MR_Tip_OverchargeSummary>
+
+  <!-- EN: Can be self-installed. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ItemDesc_SelfInstall>Peut être installé sur soi-même.</MR_ItemDesc_SelfInstall>
+
+  <!-- EN: Can be self-installed or installed via operation. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ItemDesc_SelfInstallOrSurgery>Peut être installé sur soi-même ou par une opération.</MR_ItemDesc_SelfInstallOrSurgery>
+
+  <!-- EN: Assembling: {0} ({1}, {2} left) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <MR_GestatingImplant>Assemblage : {0} ({1}, {2} restant)</MR_GestatingImplant>
+
+  <!-- EN: The mechanoid recycler has started assembling a {0}. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~70 car. (EN: 52) max=70 -->
+  <MR_GestationStarted>Le recycleur de mécanoïdes a commencé un assemblage : {0}.</MR_GestationStarted>
+
+  <!-- EN: The mechanoid recycler has finished a {0}. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <MR_GestationComplete>Le recycleur de mécanoïdes a terminé un assemblage : {0}.</MR_GestationComplete>
+
+  <!-- EN: The mechanoid recycler has finished a {0}, but there is no room to put it down. It will hold the implant until the space around it is cleared. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~187 car. (EN: 142) max=187 -->
+  <MR_GestationNoRoom>Le recycleur de mécanoïdes a terminé un assemblage ({0}), mais il n'y a pas de place pour le déposer. Il conservera l'implant jusqu'à ce que l'espace qui l'entoure soit dégagé.</MR_GestationNoRoom>
+
+  <!-- EN: Holding: {0} (no room to put it down) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <MR_GestationHolding>Contient : {0} (pas de place pour le déposer)</MR_GestationHolding>
+
+  <!-- EN: The assembly failed at {1}. The {0} is a total loss, along with everything loaded into the recycler. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <!-- Limite: ~132 car. (EN: 100) max=132 -->
+  <MR_GestationFailed>L'assemblage a échoué à {1}. Perte totale : {0}, ainsi que tout ce qui avait été chargé dans le recycleur.</MR_GestationFailed>
+
+  <!-- EN: Cancel assembly -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_CancelGestation>Annuler l'assemblage</MR_CancelGestation>
+
+  <!-- EN: Unclamp the workpiece and abandon the run in progress. Nothing is recovered. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_CancelGestationDesc>Libérer la pièce et abandonner l'assemblage en cours. Rien n'est récupéré.</MR_CancelGestationDesc>
+
+  <!-- EN: Assembly success chance -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_Stat_SuccessChance>Chances de réussite de l'assemblage</MR_Stat_SuccessChance>
+
+  <!-- EN: Chance that a finished run yields its implant.\n\nA failed run is a total loss: the corpse and everything else loaded into the recycler are gone with it.\n\nBase chance for the recycler alone: {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Stat_SuccessChanceDesc>Chances qu'un assemblage terminé produise son implant.\n\nUn échec est une perte totale : le cadavre et tout ce qui a été chargé dans le recycleur disparaissent avec lui.\n\nChances de base du recycleur seul : {0}.</MR_Stat_SuccessChanceDesc>
+
+  <!-- EN: Assembly time -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_Stat_GestationTime>Durée d'assemblage</MR_Stat_GestationTime>
+
+  <!-- EN: How long one run takes once a worker has loaded it. The recycler works unattended for the whole of it.\n\nBase time for the recycler alone: {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Stat_GestationTimeDesc>Durée d'un assemblage une fois le recycleur chargé par un ouvrier. Le recycleur fonctionne sans surveillance pendant toute l'opération.\n\nDurée de base du recycleur seul : {0}.</MR_Stat_GestationTimeDesc>
+
+  <!-- EN: Accelerators linked: {0} (+{1} success chance, -{2} assembly time). -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~90 car. (EN: 67) max=90 -->
+  <MR_Stat_AcceleratorsLinked>Accélérateurs reliés : {0} (+{1} de chances de réussite, -{2} de durée d'assemblage).</MR_Stat_AcceleratorsLinked>
+
+  <!-- EN: No accelerators linked. Each one placed within three tiles improves both numbers, and a recycler draws from one of each type - all three together make a run certain and cut it to a quarter of the time. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~264 car. (EN: 201) max=264 -->
+  <MR_Stat_AcceleratorsNone>Aucun accélérateur relié. Chaque accélérateur placé à trois cases ou moins améliore les deux valeurs, et un recycleur en utilise un de chaque type : les trois réunis garantissent la réussite et réduisent la durée à un quart.</MR_Stat_AcceleratorsNone>
+
+  <!-- EN: Assembly success chance -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_Stat_SuccessChanceOffset>Chances de réussite de l'assemblage</MR_Stat_SuccessChanceOffset>
+
+  <!-- EN: Added to the success chance of the mechanoid recycler this accelerator is linked to.\n\nA recycler draws from one accelerator of each type, and all three together make a run certain. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Stat_SuccessChanceOffsetDesc>S'ajoute aux chances de réussite du recycleur de mécanoïdes auquel cet accélérateur est relié.\n\nUn recycleur utilise un accélérateur de chaque type, et les trois réunis garantissent la réussite.</MR_Stat_SuccessChanceOffsetDesc>
+
+  <!-- EN: Assembly time -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_Stat_GestationTimeOffset>Durée d'assemblage</MR_Stat_GestationTimeOffset>
+
+  <!-- EN: Taken off the assembly time of the mechanoid recycler this accelerator is linked to. The cut is off the recycler's base time, so the offsets add rather than compounding: all three together leave a quarter of it. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Stat_GestationTimeOffsetDesc>Se déduit de la durée d'assemblage du recycleur de mécanoïdes auquel cet accélérateur est relié. La réduction s'applique à la durée de base du recycleur : les effets s'additionnent donc au lieu de se multiplier, et les trois réunis n'en laissent qu'un quart.</MR_Stat_GestationTimeOffsetDesc>
+
+  <!-- EN: {PAWN_labelShort} has reconnected to the mech hive and is leaving. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <MR_ConfusedWorkerLeft>{PAWN_labelShort} a retrouvé sa connexion à la ruche mécanoïde et s'en va.</MR_ConfusedWorkerLeft>
+
+  <!-- EN: {PAWN_labelShort} was attacked and is fleeing back to the mech hive. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <MR_ConfusedWorkerAttacked>{PAWN_labelShort} a subi une attaque et fuit vers la ruche mécanoïde.</MR_ConfusedWorkerAttacked>
+
+  <!-- EN: Implants -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_TabImplants>Implants</MR_Settings_TabImplants>
+
+  <!-- EN: Events -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_TabEvents>Évènements</MR_Settings_TabEvents>
+
+  <!-- EN: Chimeras -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_TabChimeras>Chimères</MR_Settings_TabChimeras>
+
+  <!-- EN: Mechanoid raid overhaul -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_TabRaids>Refonte des raids mécanoïdes</MR_Settings_TabRaids>
+
+  <!-- EN: Debug -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_TabDebug>Débogage</MR_Settings_TabDebug>
+
+  <!-- EN: Mechanoid raid overhaul -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_RaidOverhaul>Refonte des raids mécanoïdes</MR_Settings_RaidOverhaul>
+
+  <!-- EN: New mechanoid raids that bring in mechs which never raid on their own, each with a unique role. Every raid has its own target and strategy. These mechs also show up in mech clusters and ancient dangers. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_RaidOverhaulDesc>De nouveaux raids mécanoïdes qui font venir des mécanoïdes ne lançant jamais de raid seuls, chacun avec un rôle unique. Chaque raid a sa propre cible et sa propre stratégie. Ces mécanoïdes apparaissent aussi dans les groupes de mécanoïdes et les dangers anciens.</MR_Settings_RaidOverhaulDesc>
+
+  <!-- EN: Confused mechanoid worker -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_ConfusedWorker>Mécanoïde ouvrier désorienté</MR_Settings_ConfusedWorker>
+
+  <!-- EN: Enable the event -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_ConfusedWorkerEnabled>Activer l'évènement</MR_Settings_ConfusedWorkerEnabled>
+
+  <!-- EN: A worker mechanoid that lost its hive connection wanders into the colony. Take it over with a mechanitor within a day, or it leaves. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ConfusedWorkerEnabledDesc>Un mécanoïde ouvrier qui a perdu sa connexion à la ruche s'égare dans la colonie. Prenez-en le contrôle avec un méchanitor dans la journée, sinon il s'en va.</MR_Settings_ConfusedWorkerEnabledDesc>
+
+  <!-- EN: Shortest wait: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_IntervalMin>Attente minimale : {0}</MR_Settings_IntervalMin>
+
+  <!-- EN: Longest wait: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_IntervalMax>Attente maximale : {0}</MR_Settings_IntervalMax>
+
+  <!-- EN: Mechanite damage on birthdays -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_Birthday>Dégâts des mécanites aux anniversaires</MR_Settings_Birthday>
+
+  <!-- EN: Mechanoid bionics can destroy organs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_OrganDamage>Les prothèses mécanoïdes peuvent détruire des organes</MR_Settings_OrganDamage>
+
+  <!-- EN: On a birthday, a pawn with at least one mechanoid implant may get organ decay in a natural organ. Without a mechanoid brain implant, and with Anomaly, the brain can get crumbling mind instead. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_OrganDamageDesc>Lors d'un anniversaire, un personnage portant au moins un implant mécanoïde peut subir la dégradation d'un organe naturel. Sans implant cérébral mécanoïde, et avec Anomaly, le cerveau peut à la place être atteint d'un esprit en déliquescence.</MR_Settings_OrganDamageDesc>
+
+  <!-- EN: Mechanoid bionics can wither limbs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_LimbWithering>Les prothèses mécanoïdes peuvent atrophier des membres</MR_Settings_LimbWithering>
+
+  <!-- EN: On a birthday, a pawn with at least one mechanoid implant may get a permanent withering scar on a natural arm or leg. Scars stack on the same limb over the years. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_LimbWitheringDesc>Lors d'un anniversaire, un personnage portant au moins un implant mécanoïde peut recevoir une cicatrice d'atrophie permanente sur un bras ou une jambe naturels. Les cicatrices se cumulent sur le même membre au fil des ans.</MR_Settings_LimbWitheringDesc>
+
+  <!-- EN: Boosts shields: shield belts +{0} energy, {3} +{2} energy and +{1} s, {4} +{2} hit points -->
+  <!-- Conserver tels quels : {0} {3} {2} {1} {4} -->
+  <MR_Tip_ShieldBoost>Renforce les boucliers : ceintures-boucliers +{0} d'énergie, {3} +{2} d'énergie et +{1} s, {4} +{2} de points de vie</MR_Tip_ShieldBoost>
+
+  <!-- EN: , {0} +{1} s -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_ShieldBoostEmergency>, {0} +{1} s</MR_Tip_ShieldBoostEmergency>
+
+  <!-- EN: Overclocked: the armor x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ArmorOverclocked>Surcadencé : armure x{0}</MR_Tip_ArmorOverclocked>
+
+  <!-- EN: Mood {0} for each rock mined or drill yield, up to {1}. After {2} days without digging, worse each day, down to {3} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <MR_Tip_DiggingUrge>Humeur {0} par roche minée ou forage abouti, jusqu'à {1}. Après {2} jours sans creuser, elle empire chaque jour, jusqu'à {3}</MR_Tip_DiggingUrge>
+
+  <!-- EN: Last dug {0} days ago -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_DiggingUrgeTip>A creusé pour la dernière fois il y a {0} jours</MR_DiggingUrgeTip>
+
+  <!-- EN: Boosts shields: shield belts +{0} energy, {3} +{2} energy, {4} +{2} hit points -->
+  <!-- Conserver tels quels : {0} {3} {2} {4} -->
+  <MR_Tip_ShieldBoostNoTime>Renforce les boucliers : ceintures-boucliers +{0} d'énergie, {3} +{2} d'énergie, {4} +{2} de points de vie</MR_Tip_ShieldBoostNoTime>
+
+  <!-- EN: Body modifications -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_Stat_ShieldBoost>Modifications corporelles</MR_Stat_ShieldBoost>
+
+  <!-- EN: {1}: {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_ShieldGizmo>{1} : {0}</MR_ShieldGizmo>
+
+  <!-- EN: Creates a shield which blocks bullets and explosions until it is down or its time runs out. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~121 car. (EN: 91) max=121 -->
+  <MR_ShieldGizmoDesc>Crée un bouclier qui bloque les balles et les explosions jusqu'à ce qu'il soit détruit ou que son temps soit écoulé.</MR_ShieldGizmoDesc>
+
+  <!-- EN: Absorbs about {0} damage for {1} seconds. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <MR_ShieldAbilityStats>Absorbe environ {0} dégâts pendant {1} secondes.</MR_ShieldAbilityStats>
+
+  <!-- EN: Mechanoid implants reworked -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_ImplantReworkedLabel>Refonte d'implants mécanoïdes</MR_ImplantReworkedLabel>
+
+  <!-- EN: Some mechanoid implants were reworked in this version of Mechanoid Repurposing. The old versions have been taken out, and these organs are natural again: -->
+  <MR_ImplantReworkedText>Certains implants mécanoïdes ont été refondus dans cette version de Mechanoid Repurposing. Les anciennes versions ont été retirées et ces organes sont redevenus naturels :</MR_ImplantReworkedText>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_ImplantReworkedLine>{0} : {1}</MR_ImplantReworkedLine>
+
+  <!-- EN: Made from {0} corpse, a mech from {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_SourceMod>Fabriqué à partir d'un cadavre de mécanoïde : {0} ({1}).</MR_Tip_SourceMod>
+
+  <!-- EN: Made from {0}, a chip from {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_SourceModChip>Fabriqué à partir d'une puce : {0} ({1}).</MR_Tip_SourceModChip>
+
+  <!-- EN: Made from {0} from {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_SourceModMaterial>Fabriqué à partir de : {0} ({1}).</MR_Tip_SourceModMaterial>
+
+  <!-- EN: Implants crafting mode -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_CraftingMode>Mode de fabrication des implants</MR_Settings_CraftingMode>
+
+  <!-- EN: Specific mechanoid -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_CraftingModeSpecific>Mécanoïde précis</MR_Settings_CraftingModeSpecific>
+
+  <!-- EN: The original way, and the default.\n\nEach implant is made from the corpse of its own mechanoid: a lancer's arm from a lancer, a centipede's shell from a centipede. Implants from other supported mods come only with those mods, so hunt the mechanoids whose parts you want. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_CraftingModeSpecificDesc>La méthode d'origine, sélectionnée par défaut.\n\nChaque implant est fabriqué à partir du cadavre de son propre mécanoïde : un bras de lancier à partir d'un lancier, une carapace de scolopendre à partir d'une scolopendre. Les implants des autres mods pris en charge ne viennent qu'avec ces mods : chassez donc les mécanoïdes dont vous voulez les pièces.</MR_Settings_CraftingModeSpecificDesc>
+
+  <!-- EN: Roulette -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_CraftingModeRoulette>Roulette</MR_Settings_CraftingModeRoulette>
+
+  <!-- EN: Every assembly is a surprise.\n\nYou order a body part instead of an implant: an arm, a kidney, a shell. Haulers load any mechanoid corpses into the recycler, any mix counted by body size: three lancers or one centipede pay for one assembly. When the assembly succeeds, you get the basic biomechanical part or one of the implants for that body part, each as likely as the others. The basic part's chance has its own slider.\n\nImplants from every supported mod can come out, even if you don't have that mod. Implants lose their mechanoid's name: the lancer's arm becomes the biomechanical ranger arm. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_CraftingModeRouletteDesc>Chaque assemblage est une surprise.\n\nVous commandez une partie du corps au lieu d'un implant : un bras, un rein, une carapace. Les transporteurs chargent n'importe quels cadavres de mécanoïdes dans le recycleur, dans n'importe quelle combinaison, comptés selon leur taille corporelle : trois lanciers ou une scolopendre suffisent pour un assemblage. S'il réussit, vous obtenez la pièce biomécanique de base ou l'un des implants de cette partie du corps, tous avec les mêmes chances. Les chances de la pièce de base ont leur propre curseur.\n\nLes implants de tous les mods pris en charge peuvent apparaître, même si vous n'avez pas ces mods. Les implants perdent le nom de leur mécanoïde : le bras de lancier devient le bras de tireur biomécanique.</MR_Settings_CraftingModeRouletteDesc>
+
+  <!-- EN: Any implant -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_CraftingModeAny>Tout implant</MR_Settings_CraftingModeAny>
+
+  <!-- EN: Everything, without the other mods.\n\nYou choose any implant from every supported mod, even if you don't have that mod. Haulers load any mechanoid corpses into the recycler, any mix counted by body size: three lancers or one centipede pay for one assembly.\n\nImplants lose their mechanoid's name: the lancer's arm becomes the biomechanical ranger arm. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_CraftingModeAnyDesc>Tout, sans les autres mods.\n\nVous choisissez n'importe quel implant de tous les mods pris en charge, même si vous n'avez pas ces mods. Les transporteurs chargent n'importe quels cadavres de mécanoïdes dans le recycleur, dans n'importe quelle combinaison, comptés selon leur taille corporelle : trois lanciers ou une scolopendre suffisent pour un assemblage.\n\nLes implants perdent le nom de leur mécanoïde : le bras de lancier devient le bras de tireur biomécanique.</MR_Settings_CraftingModeAnyDesc>
+
+  <!-- EN: Basic part chance: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_RouletteBasic>Chances de la pièce de base : {0}</MR_Settings_RouletteBasic>
+
+  <!-- EN: Chance that a successful roulette assembly gives the basic biomechanical part. Otherwise it is one of the body part's implants, each as likely as the others. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_RouletteBasicDesc>Chances qu'un assemblage réussi en mode roulette donne la pièce biomécanique de base. Sinon, c'est l'un des implants de la partie du corps, tous avec les mêmes chances.</MR_Settings_RouletteBasicDesc>
+
+  <!-- EN: assemble {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_Generic_AssembleLabel>assembler : {0}</MR_Generic_AssembleLabel>
+
+  <!-- EN: Assemble {0} on the mechanoid recycler from {1} body size of mechanoid corpses loaded into it. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Generic_AssembleDesc>Assembler avec le recycleur de mécanoïdes : {0}. Nécessite {1} de taille corporelle de cadavres de mécanoïdes chargés dans le recycleur.</MR_Generic_AssembleDesc>
+
+  <!-- EN: Assemble a random {0} implant on the mechanoid recycler from {1} body size of mechanoid corpses loaded into it. It is a basic biomechanical part or any implant for that body part. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Generic_RouletteDesc>Assembler un implant aléatoire ({0}) avec le recycleur de mécanoïdes. Nécessite {1} de taille corporelle de cadavres de mécanoïdes chargés dans le recycleur. Le résultat est une pièce biomécanique de base ou n'importe quel implant de cette partie du corps.</MR_Generic_RouletteDesc>
+
+  <!-- EN: random {0} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Generic_RouletteRun>{0} aléatoire</MR_Generic_RouletteRun>
+
+  <!-- EN: install {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_Generic_InstallLabel>installer : {0}</MR_Generic_InstallLabel>
+
+  <!-- EN: Installs {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Generic_InstallDesc>Installe : {0}.</MR_Generic_InstallDesc>
+
+  <!-- EN: create {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Generic_CreateLabel>créer : {0}</MR_Generic_CreateLabel>
+
+  <!-- EN: Rework {1} into {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_Generic_CreateDesc>Transformer ({1}) en : {0}.</MR_Generic_CreateDesc>
+
+  <!-- EN: Mechanoid bodies: {0} / {1} body size -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_RecyclerBodies>Corps de mécanoïdes : {0} / {1} de taille corporelle</MR_RecyclerBodies>
+
+  <!-- EN: Auto-load mechanoid bodies -->
+  <MR_RecyclerAutoLoad>Chargement automatique des corps de mécanoïdes</MR_RecyclerAutoLoad>
+
+  <!-- EN: Haulers load mechanoid corpses allowed in the corpses tab until the recycler holds enough for one assembly. Any mix counts, by body size. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_RecyclerAutoLoadDesc>Les transporteurs chargent les cadavres de mécanoïdes autorisés dans l'onglet des cadavres jusqu'à ce que le recycleur en contienne assez pour un assemblage. Toute combinaison compte, selon la taille corporelle.</MR_RecyclerAutoLoadDesc>
+
+  <!-- EN: Corpses -->
+  <MR_TabRecyclerBodies>Cadavres</MR_TabRecyclerBodies>
+
+  <!-- EN: Mechanoid skin color -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_SkinColor>Couleur de la peau mécanoïde</MR_Settings_SkinColor>
+
+  <!-- EN: Ancient (mechanoid) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_SkinColorAncient>Ancienne (mécanoïde)</MR_Settings_SkinColorAncient>
+
+  <!-- EN: The centipede's shell keeps the weathered green of the mechs it was taken from. Ears, noses and other skin-colored parts turn the same color. A pikeman's lens casing is this green on everyone. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_SkinColorAncientDesc>La carapace de scolopendre garde le vert patiné des mécanoïdes sur lesquels elle a été prélevée. Les oreilles, le nez et les autres parties couleur de peau prennent la même teinte. Le boîtier de lentille du piquier est de ce vert pour tout le monde.</MR_Settings_SkinColorAncientDesc>
+
+  <!-- EN: Pristine (white) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_SkinColorPristine>Immaculée (blanc)</MR_Settings_SkinColorPristine>
+
+  <!-- EN: The centipede's shell stays white, like a freshly built mech. Ears, noses and other skin-colored parts turn the same color. A pikeman's lens casing is white on everyone. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_SkinColorPristineDesc>La carapace de scolopendre reste blanche, comme un mécanoïde neuf. Les oreilles, le nez et les autres parties couleur de peau prennent la même teinte. Le boîtier de lentille du piquier est blanc pour tout le monde.</MR_Settings_SkinColorPristineDesc>
+
+  <!-- EN: Natural -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_SkinColorNatural>Naturelle</MR_Settings_SkinColorNatural>
+
+  <!-- EN: The centipede's shell and a pikeman's lens casing take the pawn's own skin color. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_SkinColorNaturalDesc>La carapace de scolopendre et le boîtier de lentille du piquier prennent la couleur de peau du personnage.</MR_Settings_SkinColorNaturalDesc>
+
+  <!-- EN: Crafting cost -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_CraftingCost>Coût de fabrication</MR_Settings_CraftingCost>
+
+  <!-- EN: Efficiency -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_Efficiency>Efficacité</MR_Settings_Efficiency>
+
+  <!-- EN: Other -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_Other>Autre</MR_Settings_Other>
+
+  <!-- EN: Takes effect after restarting the game. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_NeedsRestart>Prend effet après le redémarrage du jeu.</MR_Settings_NeedsRestart>
+
+  <!-- EN: Restart the game to apply these changes. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_ImplantsRestartNow>Redémarrez le jeu pour appliquer ces changements.</MR_Settings_ImplantsRestartNow>
+
+  <!-- EN: Uncontrolled: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_UncontrolledEfficiency>Non contrôlé : {0}</MR_Settings_UncontrolledEfficiency>
+
+  <!-- EN: How well an implant works while the neural link has no bandwidth to control it. 100% is a natural part. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_UncontrolledEfficiencyDesc>Efficacité d'un implant quand le lien neuronal n'a pas de bande passante pour le contrôler. 100 % correspond à une partie naturelle.</MR_Settings_UncontrolledEfficiencyDesc>
+
+  <!-- EN: Controlled: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_ControlledEfficiency>Contrôlé : {0}</MR_Settings_ControlledEfficiency>
+
+  <!-- EN: How well an implant works once it is controlled. Skins, muscle layers and brains are not affected. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ControlledEfficiencyDesc>Efficacité d'un implant une fois contrôlé. Les peaux, couches musculaires et cerveaux ne sont pas concernés.</MR_Settings_ControlledEfficiencyDesc>
+
+  <!-- EN: Overclocked: +{0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_OverclockBonus>Surcadencé : +{0}</MR_Settings_OverclockBonus>
+
+  <!-- EN: Extra efficiency for an implant enhanced with a hacking tool made from a boss chip. Noses and brain enhancements keep their own bonus. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_OverclockBonusDesc>Efficacité supplémentaire d'un implant amélioré par un outil de piratage fabriqué à partir d'une puce de boss. Les nez et les améliorations cérébrales gardent leur propre bonus.</MR_Settings_OverclockBonusDesc>
+
+  <!-- EN: Corpses: {0} (worker mechs: {1}) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Settings_Corpses>Cadavres : {0} (mécanoïdes ouvriers : {1})</MR_Settings_Corpses>
+
+  <!-- EN: How many corpses of the source mech each mechanoid recycler bill takes, times the bill's own count (small mechs need more than one). With roulette or any implant, it multiplies the body size of mechanoid corpses an assembly takes. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_CorpsesDesc>Nombre de cadavres du mécanoïde source requis par ordre du recycleur de mécanoïdes, multiplié par la quantité propre à l'ordre (il en faut plus d'un pour les petits mécanoïdes). En mode roulette ou tout implant, il multiplie la taille corporelle de cadavres de mécanoïdes requise par assemblage.</MR_Settings_CorpsesDesc>
+
+  <!-- EN: Components: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_Components>Composants : {0}</MR_Settings_Components>
+
+  <!-- EN: Industrial components each mechanoid recycler bill takes, and what smelting an implant gives back. The neural link and sublinks are not affected. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ComponentsDesc>Composants industriels requis par ordre du recycleur de mécanoïdes, et rendus quand on fond un implant. Le lien neuronal et les sous-liens ne sont pas concernés.</MR_Settings_ComponentsDesc>
+
+  <!-- EN: ^Repurpose (a|an|two|three) (.+?) corpses?( - .+? -)? into(?= ) -->
+  <MR_CorpseCountPattern>^Reconvertir (un|deux|trois) cadavre(s|) (.+) en( .+)</MR_CorpseCountPattern>
+
+  <!-- EN: Repurpose {0} $2 corpses$3 into -->
+  <!-- Conserver tels quels : {0} $2 $3 -->
+  <MR_CorpseCountReplace>Reconvertir {0} cadavre(s) $3 en$4</MR_CorpseCountReplace>
+
+  <!-- EN: from a mechanoid slag chunk -->
+  <MR_SlagCountFind>à partir de débris mécanoïdes</MR_SlagCountFind>
+
+  <!-- EN: from {0} mechanoid slag chunks -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_SlagCountReplace>à partir de {0} débris mécanoïdes</MR_SlagCountReplace>
+
+  <!-- EN: Plasteel: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_Plasteel>Plastacier : {0}</MR_Settings_Plasteel>
+
+  <!-- EN: Plasteel each mechanoid recycler bill takes, and what smelting an implant gives back. The neural link and sublinks are not affected. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_PlasteelDesc>Plastacier requis par ordre du recycleur de mécanoïdes, et rendu quand on fond un implant. Le lien neuronal et les sous-liens ne sont pas concernés.</MR_Settings_PlasteelDesc>
+
+  <!-- EN: Reset this page to defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_ResetPage>Réinitialiser cette page</MR_Settings_ResetPage>
+
+  <!-- EN: Trade -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_Trade>Commerce</MR_Settings_Trade>
+
+  <!-- EN: Traders buy implants -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_TradeBuy>Les marchands achètent les implants</MR_Settings_TradeBuy>
+
+  <!-- EN: Exotic goods traders buy implants, chips and links for {0} of the price. Off, you can't sell them. No trader ever sells them. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_TradeBuyDesc>Les vendeurs de produits exotiques achètent les implants, les puces et les liens à {0} de leur prix. Désactivé, vous ne pouvez pas les vendre. Aucun marchand n'en vend jamais.</MR_Settings_TradeBuyDesc>
+
+  <!-- EN: Parts from mods you don't have can drop and be sold -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_AllowMissingModImplants>Les pièces de mods absents peuvent être obtenues et vendues</MR_Settings_AllowMissingModImplants>
+
+  <!-- EN: Mechanoid recycler sound -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_RecyclerSound>Son du recycleur de mécanoïdes</MR_Settings_RecyclerSound>
+
+  <!-- EN: Off: the mechanoid recycler works silently. You still hear when it finishes. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_RecyclerSoundDesc>Désactivé : le recycleur de mécanoïdes fonctionne en silence. Vous entendez toujours quand il a terminé.</MR_Settings_RecyclerSoundDesc>
+
+  <!-- EN: Integrate the mecha-tentacle -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_IntegrateMechaTentacle>Intégrer le tentacule mécanoïde</MR_Settings_IntegrateMechaTentacle>
+
+  <!-- EN: With Mechanoids Extraordinaire: if enabled, its tentacle is renamed to fit this mod, requires the control limit and shows on the pawn. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_IntegrateMechaTentacleDesc>Avec Mechanoids Extraordinaire : si cette option est activée, son tentacule est renommé pour s'accorder à ce mod, exige la limite de contrôle et apparaît sur le personnage.</MR_Settings_IntegrateMechaTentacleDesc>
+
+  <!-- EN: Jumpjet flame -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_JumpjetExhaust>Flamme du propulseur de saut</MR_Settings_JumpjetExhaust>
+
+  <!-- EN: Show the flame under the skirmisher's jumpjet while it flies. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_JumpjetExhaustDesc>Afficher la flamme sous le propulseur de saut du tirailleur pendant le vol.</MR_Settings_JumpjetExhaustDesc>
+
+  <!-- EN: Draw bionic eyes -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_DrawBionicEyes>Afficher les yeux bioniques</MR_Settings_DrawBionicEyes>
+
+  <!-- EN: Off: artificial eyes are not drawn on pawns, the mechanoid eyes and vanilla's bionic and archotech eyes alike. They still work. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_DrawBionicEyesDesc>Désactivé : les yeux artificiels ne sont pas affichés sur les personnages, qu'il s'agisse des yeux mécanoïdes ou des yeux bioniques et archotechs du jeu de base. Ils fonctionnent toujours.</MR_Settings_DrawBionicEyesDesc>
+
+  <!-- EN: Draw mechanoid shells -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_DrawShells>Afficher les carapaces mécanoïdes</MR_Settings_DrawShells>
+
+  <!-- EN: Off: pawns with a mechanoid skin keep their own body, head and skin color. The shells still work. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_DrawShellsDesc>Désactivé : les personnages à la peau mécanoïde gardent leur corps, leur tête et leur couleur de peau. Les carapaces fonctionnent toujours.</MR_Settings_DrawShellsDesc>
+
+  <!-- EN: Draw mechanoid stomachs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_DrawStomachs>Afficher les estomacs mécanoïdes</MR_Settings_DrawStomachs>
+
+  <!-- EN: Off: mechanoid stomachs are not drawn on pawns. They still work. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_DrawStomachsDesc>Désactivé : les estomacs mécanoïdes ne sont pas affichés sur les personnages. Ils fonctionnent toujours.</MR_Settings_DrawStomachsDesc>
+
+  <!-- EN: Draw muscle frames -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_DrawMuscleFrames>Afficher les armatures musculaires</MR_Settings_DrawMuscleFrames>
+
+  <!-- EN: Off: the wings and plating of mechanoid muscles are not drawn on pawns. They still work. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_DrawMuscleFramesDesc>Désactivé : les ailes et le blindage des muscles mécanoïdes ne sont pas affichés sur les personnages. Ils fonctionnent toujours.</MR_Settings_DrawMuscleFramesDesc>
+
+  <!-- EN: Draw mechanoid limbs -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_DrawLimbs>Afficher les membres mécanoïdes</MR_Settings_DrawLimbs>
+
+  <!-- EN: Off: mechanoid arms, blades, tentacles, turbines and legs are not drawn on pawns. They still work. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_DrawLimbsDesc>Désactivé : les bras, lames, tentacules, turbines et jambes mécanoïdes ne sont pas affichés sur les personnages. Ils fonctionnent toujours.</MR_Settings_DrawLimbsDesc>
+
+  <!-- EN: Draw kidney turrets -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_DrawKidneyTurrets>Afficher les tourelles de rein</MR_Settings_DrawKidneyTurrets>
+
+  <!-- EN: Off: kidney turrets are not drawn on pawns. They still aim and fire. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_DrawKidneyTurretsDesc>Désactivé : les tourelles de rein ne sont pas affichées sur les personnages. Elles visent et tirent toujours.</MR_Settings_DrawKidneyTurretsDesc>
+
+  <!-- EN: Debug -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_Debug>Débogage</MR_Settings_Debug>
+
+  <!-- EN: Regenerate chimera ideoligion -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_RegenerateChimeraIdeo>Régénérer l'idéoligion des chimères</MR_Settings_RegenerateChimeraIdeo>
+
+  <!-- EN: Rebuilds the chimeras' ideoligion the way a new game makes it, with its fixed memes and the styles your current mods give it. Any change made to it is lost. Use it after adding or removing mods mid-game. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_RegenerateChimeraIdeoDesc>Reconstruit l'idéoligion des chimères comme le fait une nouvelle partie, avec ses mèmes fixes et les styles fournis par vos mods actuels. Toute modification apportée est perdue. À utiliser après avoir ajouté ou retiré des mods en cours de partie.</MR_Settings_RegenerateChimeraIdeoDesc>
+
+  <!-- EN: The chimera ideoligion was regenerated. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_RegenerateChimeraIdeoDone>L'idéoligion des chimères a été régénérée.</MR_Settings_RegenerateChimeraIdeoDone>
+
+  <!-- EN: Load a game first. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_RegenerateNeedsGame>Chargez d'abord une partie.</MR_Settings_RegenerateNeedsGame>
+
+  <!-- EN: Needs Ideology. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_RegenerateNeedsIdeology>Nécessite Ideology.</MR_Settings_RegenerateNeedsIdeology>
+
+  <!-- EN: Fuel consumption: x{0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_JumpjetFuelConsumption>Consommation de carburant : x{0}</MR_Settings_JumpjetFuelConsumption>
+
+  <!-- EN: How fast the skirmisher's jumpjet and the flamebot's fuel generator use fuel. 1 is the default, 0.5 half the fuel. Takes effect at once. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_JumpjetFuelConsumptionDesc>Vitesse à laquelle le propulseur de saut du tirailleur et le générateur à carburant du robot incendiaire consomment le carburant. 1 est la valeur par défaut, 0.5 la moitié du carburant. Prend effet immédiatement.</MR_Settings_JumpjetFuelConsumptionDesc>
+
+  <!-- EN: For parts from mods or DLCs you don't have. On: chimera remains can drop them. Off: only chimeras carry them. Any you get can still be installed. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_AllowMissingModImplantsDesc>Pour les pièces de mods ou de DLC que vous n'avez pas. Activé : les restes de chimères peuvent en contenir. Désactivé : seules les chimères en portent. Celles que vous obtenez peuvent toujours être installées.</MR_Settings_AllowMissingModImplantsDesc>
+
+  <!-- EN: Chimera escort: {BOSS_labelShort} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {BOSS_labelShort} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <MR_ChimeraBossRaidLabel>Escorte de chimères : {BOSS_labelShort}</MR_ChimeraBossRaidLabel>
+
+  <!-- EN: {BOSS_indefinite} is coming, escorted by chimeras of {FACTION} and a few mechanoids.\n\nThey will guard it with their lives. If it falls, they will attack without restraint. -->
+  <!-- Conserver tels quels : {BOSS_indefinite} {FACTION} -->
+  <MR_ChimeraBossRaidText>Un boss approche : {BOSS_labelShort}, escorté par des chimères ({FACTION}) et quelques mécanoïdes.\n\nElles le protégeront au péril de leur vie. S'il tombe, elles attaqueront sans retenue.</MR_ChimeraBossRaidText>
+
+  <!-- EN: The boss has fallen: the chimeras attack! -->
+  <MR_ChimeraBossFallen>Le boss est tombé : les chimères attaquent !</MR_ChimeraBossFallen>
+
+  <!-- EN: Chimera siege -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ChimeraSiegeLabel>Siège de chimères</MR_ChimeraSiegeLabel>
+
+  <!-- EN: Chimeras of {FACTION} have dropped a siege camp: {MORTARS} mechanoid auto mortars and some defenses.\n\nThe mortars are dormant, but in about a day they will wake and start shelling your colony. The chimeras guard them, and will attack if provoked or once the mortars are destroyed. -->
+  <!-- Conserver tels quels : {FACTION} {MORTARS} -->
+  <MR_ChimeraSiegeText>Des chimères ({FACTION}) ont largué un camp de siège : {MORTARS} mortiers automatiques mécanoïdes et quelques défenses.\n\nLes mortiers sont en sommeil, mais ils s'éveilleront dans un jour environ et commenceront à bombarder votre colonie. Les chimères les gardent et attaqueront si on les provoque ou une fois les mortiers détruits.</MR_ChimeraSiegeText>
+
+  <!-- EN: The siege chimeras attack! -->
+  <MR_ChimeraSiegeAttack>Les chimères du siège attaquent !</MR_ChimeraSiegeAttack>
+
+  <!-- EN: Chimera suicide wave -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_ChimeraSuicideWaveLabel>Vague suicide de chimères</MR_ChimeraSuicideWaveLabel>
+
+  <!-- EN: {COUNT} chimeras of {FACTION} are coming in scattered along the edge of the map, lightly armored and running for your base.\n\nEach carries a dead man's switch: it explodes five seconds after it dies, wherever it falls. Kill them before they reach your turrets, workbenches and walls. -->
+  <!-- Conserver tels quels : {COUNT} {FACTION} -->
+  <MR_ChimeraSuicideWaveText>{COUNT} chimères ({FACTION}) arrivent dispersées le long du bord de la carte, légèrement protégées, et courent vers votre base.\n\nChacune porte un détonateur d'homme mort : elle explose cinq secondes après sa mort, où qu'elle tombe. Tuez-les avant qu'elles n'atteignent vos tourelles, vos établis et vos murs.</MR_ChimeraSuicideWaveText>
+
+  <!-- EN: The mechhive has calculated {PAWN_nameDef} to be a threat and released a command to eliminate the target. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_ChimeraAssassinationMark>La ruche mécanoïde a calculé que {PAWN_nameDef} représente une menace et a donné l'ordre d'éliminer la cible.</MR_ChimeraAssassinationMark>
+
+  <!-- EN: The chimeras can't reach {PAWN_nameDef}. They attack whatever is in reach while they wait. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_ChimeraAssassinationOutOfReach>Les chimères ne peuvent pas atteindre {PAWN_nameDef}. En attendant, elles attaquent tout ce qui est à leur portée.</MR_ChimeraAssassinationOutOfReach>
+
+  <!-- EN: {PAWN_nameDef} is in reach again. The chimeras rush for the target! -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_ChimeraAssassinationAppeared>{PAWN_nameDef} est de nouveau à portée. Les chimères se ruent sur la cible !</MR_ChimeraAssassinationAppeared>
+
+  <!-- EN: The chimeras' target is dead. They turn on the colony. -->
+  <MR_ChimeraAssassinationDone>La cible des chimères est morte. Elles se retournent contre la colonie.</MR_ChimeraAssassinationDone>
+
+  <!-- EN: Scavenged {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ChimeraRemainsScavenged>Récupéré : {0}</MR_ChimeraRemainsScavenged>
+
+  <!-- EN: Scavenged nothing from the chimera remains -->
+  <MR_ChimeraRemainsNothing>Rien récupéré sur les restes de chimère</MR_ChimeraRemainsNothing>
+
+  <!-- EN: {PAWN_nameDef}'s mechhive controller rejects {PAWN_possessive} new masters, and {PAWN_pronoun} will fight until destroyed. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} -->
+  <MR_ChimeraRejectsMaster>Le contrôleur de ruche mécanoïde de {PAWN_nameDef} rejette ses nouveaux maîtres : {PAWN_pronoun} se battra jusqu'à sa destruction.</MR_ChimeraRejectsMaster>
+
+  <!-- EN: Chimeras -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_ChimerasEnabled>Chimères</MR_Settings_ChimerasEnabled>
+
+  <!-- EN: Mechanoid chimeras appear in the game. Turned off, none spawn anywhere and no mechanoid is replaced by one. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ChimerasEnabledDesc>Des chimères mécanoïdes apparaissent dans le jeu. Désactivé, il n'en apparaît nulle part et aucun mécanoïde n'est remplacé par une chimère.</MR_Settings_ChimerasEnabledDesc>
+
+  <!-- EN: Chance a mechanoid is a chimera instead: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_ChimeraSwap>Chances qu'un mécanoïde soit une chimère : {0}</MR_Settings_ChimeraSwap>
+
+  <!-- EN: Each time the game picks a hostile mechanoid for a raid, mech cluster or ancient danger, this is the chance it picks a chimera instead and pays its cost from the same budget, so the group keeps its strength. Bosses and their escorts are never replaced. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ChimeraSwapDesc>Chaque fois que le jeu choisit un mécanoïde hostile pour un raid, un groupe de mécanoïdes ou un danger ancien, ce sont les chances qu'il choisisse une chimère à la place, en payant son coût sur le même budget : le groupe garde donc sa force. Les boss et leurs escortes ne sont jamais remplacés.</MR_Settings_ChimeraSwapDesc>
+
+  <!-- EN: Chimera raid frequency: x{0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_ChimeraRaidFrequency>Fréquence des raids de chimères : x{0}</MR_Settings_ChimeraRaidFrequency>
+
+  <!-- EN: Night terror -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_NightTerror>Terreur nocturne</MR_Settings_NightTerror>
+
+  <!-- EN: One of the chimera attacks: at night, chimera beasts and mechanoids dig out of the ground near your batteries and generators, break in to destroy them, then attack the colony. Turned off, the other chimera attacks still come. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_NightTerrorDesc>L'une des attaques de chimères : la nuit, des bêtes chimères et des mécanoïdes surgissent du sol près de vos batteries et générateurs, entrent de force pour les détruire, puis attaquent la colonie. Désactivé, les autres attaques de chimères ont toujours lieu.</MR_Settings_NightTerrorDesc>
+
+  <!-- EN: How often chimeras attack. They raid like the mechanoids, in raids, breach raids and drop pods, and have attacks of their own. Chimeras are meant to be rare: they leave nothing to recycle. 1 is the default, 0 no chimera attacks. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ChimeraRaidFrequencyDesc>Fréquence des attaques de chimères. Elles attaquent comme les mécanoïdes, en raids, raids de percée et capsules de largage, et ont aussi leurs propres attaques. Les chimères sont censées être rares : elles ne laissent rien à recycler. 1 est la valeur par défaut, 0 supprime les attaques de chimères.</MR_Settings_ChimeraRaidFrequencyDesc>
+
+  <!-- EN: Chimera cost: x{0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_ChimeraCost>Coût des chimères : x{0}</MR_Settings_ChimeraCost>
+
+  <!-- EN: Reaver {0}, gunner {1}, psycaster {2}, juggernaut {3}, shield bearer {4}, breacher {5}, suicider {6}, beast {7}. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} {7} -->
+  <MR_Settings_ChimeraCostKinds>Ravageur {0}, mitrailleur {1}, psylanceur {2}, juggernaut {3}, porte-bouclier {4}, perceur {5}, kamikaze {6}, bête {7}.</MR_Settings_ChimeraCostKinds>
+
+  <!-- EN: How many raid points each chimera costs. Cheaper chimeras come in larger numbers and from earlier on. Dearer ones are fewer and later. 1 is the default, 0.5 half the cost. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ChimeraCostDesc>Nombre de points de raid que coûte chaque chimère. Moins chères, elles viennent en plus grand nombre et plus tôt. Plus chères, elles sont plus rares et plus tardives. 1 est la valeur par défaut, 0.5 la moitié du coût.</MR_Settings_ChimeraCostDesc>
+
+  <!-- EN: Gear drop chance: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_ChimeraScavenge>Chances d'obtenir de l'équipement : {0}</MR_Settings_ChimeraScavenge>
+
+  <!-- EN: Chance that a chimera's remains hold one of its implants or a piece of its armor. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ChimeraScavengeDesc>Chances que les restes d'une chimère contiennent l'un de ses implants ou une pièce de son armure.</MR_Settings_ChimeraScavengeDesc>
+
+  <!-- EN: Chimeras awaken after: {0} days -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Settings_ChimeraAwaken>Éveil des chimères après : {0} jours</MR_Settings_ChimeraAwaken>
+
+  <!-- EN: Chimera attacks and quests begin only after a letter, "Mechanical doll incident", which comes once this many days have passed. Before it, a chimera can still turn up now and then among mechanoids. The default is 30 days. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_ChimeraAwakenDesc>Les attaques et les quêtes des chimères ne commencent qu'après une lettre, « Incident de la poupée mécanique », qui arrive une fois ce nombre de jours écoulé. Avant cela, une chimère peut tout de même apparaître de temps à autre parmi les mécanoïdes. La valeur par défaut est de 30 jours.</MR_Settings_ChimeraAwakenDesc>
+
+  <!-- EN: Mechanical doll incident -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_ChimeraAwakeningLabel>Incident de la poupée mécanique</MR_ChimeraAwakeningLabel>
+
+  <!-- EN: Strange news from a distant settlement of {FACTION_name}: mechanical humans have been spotted there, with uncanny expressions and robotic voices. What can it mean? -->
+  <!-- Conserver tels quels : {FACTION_name} -->
+  <MR_ChimeraAwakeningText>D'étranges nouvelles d'une colonie lointaine ({FACTION_name}) : on y a aperçu des humains mécaniques, aux expressions troublantes et à la voix robotique. Qu'est-ce que cela peut bien signifier ?</MR_ChimeraAwakeningText>
+
+  <!-- EN: Strange news from a distant settlement: mechanical humans have been spotted there, with uncanny expressions and robotic voices. What can it mean? -->
+  <MR_ChimeraAwakeningTextNoFaction>D'étranges nouvelles d'une colonie lointaine : on y a aperçu des humains mécaniques, aux expressions troublantes et à la voix robotique. Qu'est-ce que cela peut bien signifier ?</MR_ChimeraAwakeningTextNoFaction>
+
+  <!-- EN: Chimeras come from Mechanoid Repurposing. You can turn them off in the mod settings (Chimeras tab). -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_ChimeraAwakeningSettingsNote>Les chimères viennent de Mechanoid Repurposing. Vous pouvez les désactiver dans les options du mod (onglet Chimères).</MR_ChimeraAwakeningSettingsNote>
+
+  <!-- EN: Signal from the camp -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_EmptySettlementLetterLabel>Signal du camp</MR_EmptySettlementLetterLabel>
+
+  <!-- EN: A call for help went out from a camp of {FACTION_name} on an open frequency, then cut off mid-sentence. The camp hasn't sent anything since, and nobody there answers. Someone will have to go and check in person. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {FACTION_name} -->
+  <MR_EmptySettlementLetterText>Un appel à l'aide a été émis sur une fréquence ouverte depuis un camp ({FACTION_name}), puis s'est coupé au milieu d'une phrase. Le camp n'a plus rien envoyé depuis, et personne n'y répond. Quelqu'un devra aller voir sur place.</MR_EmptySettlementLetterText>
+
+  <!-- EN: Chimeras appeared -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_EmptySettlementAmbushLabel>Apparition de chimères</MR_EmptySettlementAmbushLabel>
+
+  <!-- EN: Now we know why this settlement was abandoned. The chimeras of {FACTION} are coming for you next. -->
+  <!-- Conserver tels quels : {FACTION} -->
+  <MR_EmptySettlementAmbushText>Nous savons maintenant pourquoi cette colonie a été abandonnée. Les chimères ({FACTION}) s'en prendront ensuite à vous.</MR_EmptySettlementAmbushText>
+
+  <!-- EN: Not enough bandwidth -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <MR_AlertHivemindBandwidth>Bande passante insuffisante</MR_AlertHivemindBandwidth>
+
+  <!-- EN: Some colonists don't have enough bandwidth to control their mechanoid parts.\n\nAffected: -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_AlertHivemindBandwidthDesc>Certains colons n'ont pas assez de bande passante pour contrôler leurs pièces mécanoïdes.\n\nColons concernés :</MR_AlertHivemindBandwidthDesc>
+
+  <!-- EN: Unruly implants -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <MR_AlertHivemindUnruly>Implants indociles</MR_AlertHivemindUnruly>
+
+  <!-- EN: Some colonists carry mechanoid parts that refuse to obey them. The only fix is to remove the unruly parts and install them again.\n\nAffected: -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_AlertHivemindUnrulyDesc>Certains colons portent des pièces mécanoïdes qui refusent de leur obéir. La seule solution est de retirer les pièces indociles et de les réinstaller.\n\nColons concernés :</MR_AlertHivemindUnrulyDesc>
+
+  <!-- EN: Mechanoid influence -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <MR_AlertHivemindInfluence>Influence mécanoïde</MR_AlertHivemindInfluence>
+
+  <!-- EN: Uncontrolled mechanoid implants are having a grim influence on some colonists. Act before something terrible happens.\n\nAffected: -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_AlertHivemindInfluenceDesc>Des implants mécanoïdes non contrôlés exercent une sinistre influence sur certains colons. Agissez avant qu'un malheur n'arrive.\n\nColons concernés :</MR_AlertHivemindInfluenceDesc>
+
+  <!-- EN: {PAWN_nameDef} swears {PAWN_pronoun} hears the hivemind giving {PAWN_objective} commands. Do something, and do it fast. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_objective} -->
+  <MR_HivemindRedMessage>{PAWN_nameDef} jure entendre l'esprit collectif lui donner des ordres. Faites quelque chose, et vite.</MR_HivemindRedMessage>
+
+  <!-- EN: Started from the dev tools. -->
+  <MR_HivemindReasonDev>Lancé depuis les outils de développement.</MR_HivemindReasonDev>
+
+  <!-- EN: Puppeted by {CASTER_labelShort}. -->
+  <!-- Conserver tels quels : {CASTER_labelShort} -->
+  <MR_HivePuppetReason>Contrôlé comme une marionnette par {CASTER_labelShort}.</MR_HivePuppetReason>
+
+  <!-- EN: Colonist lost: {PAWN_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_HivemindLostLabel>Colon perdu : {PAWN_nameDef}</MR_HivemindLostLabel>
+
+  <!-- EN: {PAWN_nameDef} has left the colony. Will {PAWN_pronoun} ever return? -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <MR_HivemindLostText>{PAWN_nameDef} a quitté la colonie. {PAWN_gender ? Reviendra-t-il : Reviendra-t-elle} un jour ?</MR_HivemindLostText>
+
+  <!-- EN: Missing colonist {PAWN_nameDef} has returned to the colony. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_MissingColonistFound>{PAWN_nameDef}, colon porté disparu, est de retour à la colonie.</MR_MissingColonistFound>
+
+  <!-- EN: Missing colonist returns -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MissingColonistReturnLabel>Retour d'un colon disparu</MR_MissingColonistReturnLabel>
+
+  <!-- EN: Missing colonists return -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MissingColonistsReturnLabel>Retour de colons disparus</MR_MissingColonistsReturnLabel>
+
+  <!-- EN: Hivemind interference -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_Hivemind>Interférence de l'esprit collectif</MR_Settings_Hivemind>
+
+  <!-- EN: Hivemind interference -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_HivemindEnabled>Interférence de l'esprit collectif</MR_Settings_HivemindEnabled>
+
+  <!-- EN: A colonist whose mechanoid parts are out of control (not enough bandwidth, no neural link, or unruly parts) falls under the hive's influence. After 5 days, the next major mental break walks the colonist off the map, and later back as a chimera in a chimera attack. Turned off, uncontrolled parts only cost their bonuses. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_HivemindEnabledDesc>Un colon dont les pièces mécanoïdes échappent à tout contrôle (bande passante insuffisante, pas de lien neuronal ou pièces indociles) tombe sous l'influence de la ruche. Après 5 jours, sa prochaine crise de nerfs majeure lui fait quitter la carte ; il revient plus tard en chimère, lors d'une attaque de chimères. Désactivé, les pièces non contrôlées perdent seulement leurs bonus.</MR_Settings_HivemindEnabledDesc>
+
+  <!-- EN: Brain implant breaks -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_MechanicalBrainBreak>Crises dues aux implants cérébraux</MR_Settings_MechanicalBrainBreak>
+
+  <!-- EN: A colonist with a mechanoid brain implant (an apocriton's pathways, a legate's database and the like), controlled or not, may answer the hive on an extreme mental break, like giving up and leaving or running wild: hivemind interference walks the colonist off the map, and later back as a chimera. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_MechanicalBrainBreakDesc>Un colon doté d'un implant cérébral mécanoïde (réseaux d'apocrite, base de données de légat, etc.), contrôlé ou non, peut répondre à l'appel de la ruche lors d'une crise de nerfs extrême, comme abandonner la colonie ou devenir sauvage : l'interférence de l'esprit collectif lui fait quitter la carte, et il revient plus tard en chimère.</MR_Settings_MechanicalBrainBreakDesc>
+
+  <!-- EN: Affects: {IMPLANT} -->
+  <!-- Conserver tels quels : {IMPLANT} -->
+  <MR_RebellionAffects>Pièce touchée : {IMPLANT}</MR_RebellionAffects>
+
+  <!-- EN: no effect -->
+  <MR_UpgradeInactive>aucun effet</MR_UpgradeInactive>
+
+  <!-- EN: The mechanoid rebellion in {PAWN_nameDef} has spread to {PAWN_possessive} {IMPLANT}. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {IMPLANT} -->
+  <MR_RebellionSpread>La rébellion mécanoïde s'est étendue chez {PAWN_nameDef} : {IMPLANT}.</MR_RebellionSpread>
+
+  <!-- EN: The mechanoid rebellion in {PAWN_nameDef}'s {IMPLANT} has burned out. The part is unruly now: only removing and reinstalling it will reset it. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {IMPLANT} -->
+  <MR_RebellionBecameUnruly>La rébellion mécanoïde s'est consumée chez {PAWN_nameDef} ({IMPLANT}). La pièce est désormais indocile : seuls son retrait et sa réinstallation la réinitialiseront.</MR_RebellionBecameUnruly>
+
+  <!-- EN: {PAWN_nameDef}'s mechanoid bionics are stabilized and back under control. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_StabilizeCycleDone>Les prothèses mécanoïdes de {PAWN_nameDef} sont stabilisées et de nouveau sous contrôle.</MR_StabilizeCycleDone>
+
+  <!-- EN: {PAWN_nameDef}'s mechanoid bionics had nothing to stabilize. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_StabilizeCycleNothing>Les prothèses mécanoïdes de {PAWN_nameDef} n'avaient rien à stabiliser.</MR_StabilizeCycleNothing>
+
+  <!-- EN: Mechanoid rebellion -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_Rebellion>Rébellion mécanoïde</MR_Settings_Rebellion>
+
+  <!-- EN: Enable the event -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MR_Settings_RebellionEnabled>Activer l'évènement</MR_Settings_RebellionEnabled>
+
+  <!-- EN: A converted colonist's mechanoid part rebels and becomes uncontrollable. Left alone it spreads to other parts or burns out for good. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_Settings_RebellionEnabledDesc>La pièce mécanoïde d'un colon converti se rebelle et devient incontrôlable. Livrée à elle-même, la rébellion s'étend à d'autres pièces ou se consume pour de bon.</MR_Settings_RebellionEnabledDesc>
+
+  <!-- EN: {0} entered a controlled scaria rage. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ControlledScariaStarted>{0} entre dans une rage de scaria contrôlée.</MR_ControlledScariaStarted>
+
+  <!-- EN: {0} is too big to pull. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_GrappleTooBig>{0} : cible trop grande pour être tirée.</MR_GrappleTooBig>
+
+  <!-- EN: Fuel -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_JumpjetFuelLabel>Carburant</MR_JumpjetFuelLabel>
+
+  <!-- EN: Auto refuel: refuels itself below half a tank. -->
+  <!-- Contexte: Infobulle -->
+  <MR_JumpjetAutoRefuelTip>Ravitaillement automatique : fait le plein sous la moitié du réservoir.</MR_JumpjetAutoRefuelTip>
+
+  <!-- EN: Jump -->
+  <MR_JumpjetLocalJump>Sauter</MR_JumpjetLocalJump>
+
+  <!-- EN: Jump to any open-sky tile you can see on this map. Costs {0} fuel. Needs open sky above. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_JumpjetLocalJumpDesc>Saute vers n'importe quelle case à ciel ouvert visible sur cette carte. Coûte {0} de carburant. Nécessite un ciel dégagé au-dessus.</MR_JumpjetLocalJumpDesc>
+
+  <!-- EN: World jump -->
+  <MR_JumpjetWorldJump>Saut mondial</MR_JumpjetWorldJump>
+
+  <!-- EN: Fly to another place on the world, with what's in the inventory. Costs {0} fuel per tile. Every leg must be a jumpjet. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_JumpjetWorldJumpDesc>Vole vers un autre lieu du monde, avec le contenu de l'inventaire. Coûte {0} de carburant par case. Chaque jambe doit être un propulseur de saut.</MR_JumpjetWorldJumpDesc>
+
+  <!-- EN: The jumpjet is not controlled. -->
+  <MR_JumpjetUncontrolled>Le propulseur de saut n'est pas contrôlé.</MR_JumpjetUncontrolled>
+
+  <!-- EN: {0} can't jump now. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_JumpjetCannotNow>{0} ne peut pas sauter maintenant.</MR_JumpjetCannotNow>
+
+  <!-- EN: There's a roof overhead. -->
+  <MR_JumpjetRoofed>Il y a un toit au-dessus.</MR_JumpjetRoofed>
+
+  <!-- EN: Not enough fuel (needs {0}). -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_JumpjetNoFuel>Pas assez de carburant ({0} requis).</MR_JumpjetNoFuel>
+
+  <!-- EN: Every leg must be a controlled jumpjet. -->
+  <MR_JumpjetWorldNeedsAllLegs>Chaque jambe doit être un propulseur de saut contrôlé.</MR_JumpjetWorldNeedsAllLegs>
+
+  <!-- EN: {0} carries too much. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_JumpjetTooHeavy>{0} porte trop de choses.</MR_JumpjetTooHeavy>
+
+  <!-- EN: Can't land in unexplored areas. -->
+  <MR_JumpjetCannotLandFog>Impossible d'atterrir dans une zone inexplorée.</MR_JumpjetCannotLandFog>
+
+  <!-- EN: Can't land under a roof. -->
+  <MR_JumpjetCannotLandRoof>Impossible d'atterrir sous un toit.</MR_JumpjetCannotLandRoof>
+
+  <!-- EN: Can't land there. -->
+  <MR_JumpjetCannotLand>Impossible d'atterrir ici.</MR_JumpjetCannotLand>
+
+  <!-- EN: Jump: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_JumpjetCaravanJump>Saut : {0}</MR_JumpjetCaravanJump>
+
+  <!-- EN: {0} flies alone to another place on the world, with everything in {0}'s inventory. Costs {1} fuel per tile ({2} in the tank). -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_JumpjetCaravanJumpDesc>{0} vole en solitaire vers un autre lieu du monde, avec tout le contenu de son inventaire. Coûte {1} de carburant par case ({2} dans le réservoir).</MR_JumpjetCaravanJumpDesc>
+
+  <!-- EN: {0} is the only one who can lead this caravan. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_JumpjetCaravanLastOwner>Personne d'autre que {0} ne peut mener cette caravane.</MR_JumpjetCaravanLastOwner>
+
+  <!-- EN: Fuel: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_JumpjetWorldCost>Carburant : {0} / {1}</MR_JumpjetWorldCost>
+
+  <!-- EN: Fuel tank low -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <MR_AlertJumpjetFuel>Réservoir de carburant bas</MR_AlertJumpjetFuel>
+
+  <!-- EN: Your colonist {0} is low on fuel. Without fuel, the pawn cannot function properly. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AlertJumpjetFuelOne>Votre colon {0} manque de carburant. Sans carburant, ce personnage ne peut pas fonctionner correctement.</MR_AlertJumpjetFuelOne>
+
+  <!-- EN: Your colonists {0} are low on fuel. Without fuel, the pawns cannot function properly. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AlertJumpjetFuelMany>Vos colons {0} manquent de carburant. Sans carburant, ces personnages ne peuvent pas fonctionner correctement.</MR_AlertJumpjetFuelMany>
+
+  <!-- EN: Power cell low -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <MR_AlertPowerCellLow>Cellule d'énergie faible</MR_AlertPowerCellLow>
+
+  <!-- EN: Energy is required to make this pawn function. If it reaches 0, the pawn will fall into a self-recharging coma until its energy reaches {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_EnergyTip>Ce personnage a besoin d'énergie pour fonctionner. Si elle atteint 0, il tombera dans un coma de recharge automatique jusqu'à ce que son énergie atteigne {0}.</MR_EnergyTip>
+
+  <!-- EN: An uncontrolled power cell doesn't charge. -->
+  <MR_EnergyTipUncontrolled>Une cellule d'énergie non contrôlée ne se recharge pas.</MR_EnergyTipUncontrolled>
+
+  <!-- EN: Your colonist {0} is low on energy and about to fall into a self-recharging coma. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AlertPowerCellLowOne>Votre colon {0} manque d'énergie et va bientôt tomber dans un coma de recharge automatique.</MR_AlertPowerCellLowOne>
+
+  <!-- EN: Your colonists {0} are low on energy and about to fall into a self-recharging coma. -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AlertPowerCellLowMany>Vos colons {0} manquent d'énergie et vont bientôt tomber dans un coma de recharge automatique.</MR_AlertPowerCellLowMany>
+
+  <!-- EN: something else -->
+  <MR_MimicUnknownLook>autre chose</MR_MimicUnknownLook>
+
+  <!-- EN: another pawn -->
+  <MR_HolyWarriorUnknownPawn>un autre personnage</MR_HolyWarriorUnknownPawn>
+
+  <!-- EN: End the holy warrior link. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_HolyWarriorCancelDesc>Mettre fin au lien du guerrier saint.</MR_HolyWarriorCancelDesc>
+
+  <!-- EN: Gun range +{0} tiles, minimum range +{1} tiles -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Effect_GunRange>Portée des armes à feu +{0} cases, portée minimale +{1} cases</MR_Effect_GunRange>
+
+  <!-- EN: A kidney turret: {0}, range {1}, {2}-shot bursts, {3} rounds, reloaded with {4}. Aims with the pawn's own skill. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <MR_Effect_KidneyTurret>Une tourelle de rein : {0}, portée {1}, rafales de {2} tirs, {3} munitions, rechargée avec : {4}. Vise avec la compétence du personnage.</MR_Effect_KidneyTurret>
+
+  <!-- EN: A kidney turret: {0}, range {1}, {2} rounds, reloaded with {3}. Aims with the pawn's own skill. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <MR_Effect_KidneyTurretSingle>Une tourelle de rein : {0}, portée {1}, {2} munitions, rechargée avec : {3}. Vise avec la compétence du personnage.</MR_Effect_KidneyTurretSingle>
+
+  <!-- EN: Turret attack -->
+  <MR_TurretAttack>Attaque de tourelle</MR_TurretAttack>
+
+  <!-- EN: Give the turrets a target to attack. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_TurretAttackDesc>Donner aux tourelles une cible à attaquer.</MR_TurretAttackDesc>
+
+  <!-- EN: No turret can shoot: each is uncontrolled, switched off or empty. -->
+  <MR_TurretAttackNone>Aucune tourelle ne peut tirer : chacune est non contrôlée, éteinte ou vide.</MR_TurretAttackNone>
+
+  <!-- EN: The ammo left in the {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_TurretAmmoDesc>Munitions restantes : {0}.</MR_TurretAmmoDesc>
+
+  <!-- EN: {0} / {1} rounds, reloaded with {2} below {3}%. The tick-box switches it on or off. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <MR_TurretAmmoTip>{0} / {1} munitions, rechargée avec {2} en dessous de {3} %. La case à cocher l'active ou la désactive.</MR_TurretAmmoTip>
+
+  <!-- EN: {0} (left) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_TurretSideLeft>{0} (gauche)</MR_TurretSideLeft>
+
+  <!-- EN: {0} (right) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_TurretSideRight>{0} (droite)</MR_TurretSideRight>
+
+  <!-- EN: lower torso left -->
+  <MR_ExtraLimb_MountLeft>bas du torse gauche</MR_ExtraLimb_MountLeft>
+
+  <!-- EN: lower torso right -->
+  <MR_ExtraLimb_MountRight>bas du torse droit</MR_ExtraLimb_MountRight>
+
+  <!-- EN: lower {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExtraLimb_Part>{0} (bas)</MR_ExtraLimb_Part>
+
+  <!-- EN: {0} has no open slot there. Install a kraken's or hound's quadroshell first. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExtraLimb_SlotClosed>{0} n'a pas d'emplacement libre à cet endroit. Installez d'abord une quadricarapace de kraken ou de limier.</MR_ExtraLimb_SlotClosed>
+
+  <!-- EN: {0} socket -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExtraLimb_Socket>emboîture ({0})</MR_ExtraLimb_Socket>
+
+  <!-- EN: {PAWN_nameDef}'s hatchery is empty. It needs steel to build more {CREATURES}. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {CREATURES} -->
+  <MR_CrawlersEmpty>La couveuse de {PAWN_nameDef} est vide. Il lui faut de l'acier pour construire d'autres {CREATURES}.</MR_CrawlersEmpty>
+
+  <!-- EN: {JAW} ignited {PAWN_labelShort} while {PAWN_pronoun} was drinking fuel. -->
+  <!-- Conserver tels quels : {JAW} {PAWN_labelShort} {PAWN_pronoun} -->
+  <MR_JawIgnitedFuel>{PAWN_labelShort} a pris feu en buvant du carburant (cause : {JAW}).</MR_JawIgnitedFuel>
+
+  <!-- EN: Refill {PART} -->
+  <!-- Conserver tels quels : {PART} -->
+  <MR_RefillPart>Remplir : {PART}</MR_RefillPart>
+
+  <!-- EN: {PAWN_nameDef}'s tank is full -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_DrinkFuelFull>Le réservoir de {PAWN_nameDef} est plein</MR_DrinkFuelFull>
+
+  <!-- EN: This pawn is powered by {0}.\n\n{1} / {2} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_FuelTankTip>Ce personnage est alimenté par : {0}.\n\n{1} / {2}</MR_FuelTankTip>
+
+  <!-- EN: The jumpjets are powered by {0}.\n\n{1} / {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_FuelTankTipJumpjets>Les propulseurs de saut sont alimentés par : {0}.\n\n{1} / {2}</MR_FuelTankTipJumpjets>
+
+  <!-- EN: Heat -->
+  <MR_ExostriderHeat>Chaleur</MR_ExostriderHeat>
+
+  <!-- EN: The main weapon, stomp and jump build heat. At full heat, the exostrider vents it automatically. -->
+  <!-- Contexte: Infobulle -->
+  <MR_ExostriderHeatTip>L'arme principale, le piétinement et le saut accumulent de la chaleur. À chaleur maximale, l'exoplanétaire l'évacue automatiquement.</MR_ExostriderHeatTip>
+
+  <!-- EN: The heat dispensers are destroyed. -->
+  <MR_ExostriderNoDispensers>Les diffuseurs thermiques sont détruits.</MR_ExostriderNoDispensers>
+
+  <!-- EN: No heat to vent. -->
+  <MR_ExostriderNoHeat>Aucune chaleur à évacuer.</MR_ExostriderNoHeat>
+
+  <!-- EN: Too hot: vent heat first. -->
+  <MR_ExostriderTooHot>Trop chaud : évacuez d'abord la chaleur.</MR_ExostriderTooHot>
+
+  <!-- EN: Needs at least {0} legs. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExostriderJumpLegs>Nécessite au moins {0} jambes.</MR_ExostriderJumpLegs>
+
+  <!-- EN: {0} is inside the radius of {1}. Use it anyway? -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_ExostriderFriendInRadius>{0} se trouve dans le rayon de cette capacité : {1}. L'utiliser quand même ?</MR_ExostriderFriendInRadius>
+
+  <!-- EN: Reclaim -->
+  <MR_ExostriderReclaim>Remettre en état</MR_ExostriderReclaim>
+
+  <!-- EN: Restore the {0} wreck into a usable part. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExostriderReclaimDesc>Remettre l'épave en état d'usage : {0}.</MR_ExostriderReclaimDesc>
+
+  <!-- EN: Needs research: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExostriderNeedsResearch>Recherche requise : {0}.</MR_ExostriderNeedsResearch>
+
+  <!-- EN: Wake -->
+  <MR_ExostriderAwake>Réveiller</MR_ExostriderAwake>
+
+  <!-- EN: Order a mechanitor to take control of the exostrider and wake it up. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ExostriderAwakeDesc>Ordonner à un méchanitor de prendre le contrôle de l'exoplanétaire et de le réveiller.</MR_ExostriderAwakeDesc>
+
+  <!-- EN: Missing parts: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExostriderMissingParts>Pièces manquantes : {0}</MR_ExostriderMissingParts>
+
+  <!-- EN: installed -->
+  <MR_ExostriderSlotInstalled>installé</MR_ExostriderSlotInstalled>
+
+  <!-- EN: empty -->
+  <MR_ExostriderSlotEmpty>vide</MR_ExostriderSlotEmpty>
+
+  <!-- EN: Connected -->
+  <MR_ExostriderPartConnected>Connecté</MR_ExostriderPartConnected>
+
+  <!-- EN: Not connected -->
+  <MR_ExostriderPartNotConnected>Non connecté</MR_ExostriderPartNotConnected>
+
+  <!-- EN: Main weapon attack -->
+  <MR_ExostriderCannonAttack>Attaque de l'arme principale</MR_ExostriderCannonAttack>
+
+  <!-- EN: Order the main weapon to attack a target. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ExostriderCannonAttackDesc>Ordonner à l'arme principale d'attaquer une cible.</MR_ExostriderCannonAttackDesc>
+
+  <!-- EN: Cancel main weapon attack -->
+  <MR_ExostriderCannonCancel>Annuler l'attaque de l'arme principale</MR_ExostriderCannonCancel>
+
+  <!-- EN: Stop the forced attack. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ExostriderCannonCancelDesc>Arrêter l'attaque forcée.</MR_ExostriderCannonCancelDesc>
+
+  <!-- EN: Sleep -->
+  <MR_ExostriderSleep>Dormir</MR_ExostriderSleep>
+
+  <!-- EN: Order the exostrider to lie down and fall asleep. While it is asleep, you can restore missing parts or replace its weapons. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_ExostriderSleepDesc>Ordonner à l'exoplanétaire de se coucher et de s'endormir. Pendant son sommeil, vous pouvez restaurer des pièces manquantes ou remplacer ses armes.</MR_ExostriderSleepDesc>
+
+  <!-- EN: No room for the exostrider to lie down there. -->
+  <MR_ExostriderNoRoom>Pas de place ici pour que l'exoplanétaire se couche.</MR_ExostriderNoRoom>
+
+  <!-- EN: The exostrider has fallen. Destroy its midsection to get a new mechanoid transponder. -->
+  <MR_ExostriderFallen>L'exoplanétaire est tombé. Détruisez son corps central pour obtenir un nouveau transpondeur mécanoïde.</MR_ExostriderFallen>
+
+  <!-- EN: Shooting and jumping build heat. At full heat, the mech vents it automatically. -->
+  <!-- Contexte: Infobulle -->
+  <MR_CarrierHeatTip>Les tirs et les sauts accumulent de la chaleur. À chaleur maximale, le mécanoïde l'évacue automatiquement.</MR_CarrierHeatTip>
+
+  <!-- EN: Put down turret -->
+  <MR_CarrierPutDown>Déposer la tourelle</MR_CarrierPutDown>
+
+  <!-- EN: Put the {0} down in the selected place. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_CarrierPutDownDesc>Déposer à l'endroit choisi : {0}.</MR_CarrierPutDownDesc>
+
+  <!-- EN: No room to put the turret down there. -->
+  <MR_CarrierNoRoom>Pas de place ici pour déposer la tourelle.</MR_CarrierNoRoom>
+
+  <!-- EN: Already carries a turret: put it down first. -->
+  <MR_CarrierHasTurret>Porte déjà une tourelle : déposez-la d'abord.</MR_CarrierHasTurret>
+
+  <!-- EN: Must target one of your automatic 1x1 turrets. -->
+  <MR_CarrierWrongTurret_Mini>Doit cibler l'une de vos tourelles automatiques 1x1.</MR_CarrierWrongTurret_Mini>
+
+  <!-- EN: Must target one of your automatic 2x2 turrets. -->
+  <MR_CarrierWrongTurret_Big>Doit cibler l'une de vos tourelles automatiques 2x2.</MR_CarrierWrongTurret_Big>
+
+  <!-- EN: Must target one of your automatic turrets. -->
+  <MR_CarrierWrongTurret_Any>Doit cibler l'une de vos tourelles automatiques.</MR_CarrierWrongTurret_Any>
+
+  <!-- EN: Turret attack -->
+  <MR_CarrierTurretAttack>Attaque de tourelle</MR_CarrierTurretAttack>
+
+  <!-- EN: Order the turret to attack a target. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_CarrierTurretAttackDesc>Ordonner à la tourelle d'attaquer une cible.</MR_CarrierTurretAttackDesc>
+
+  <!-- EN: Cancel turret attack -->
+  <MR_CarrierTurretCancel>Annuler l'attaque de la tourelle</MR_CarrierTurretCancel>
+
+  <!-- EN: Stop the forced attack. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_CarrierTurretCancelDesc>Arrêter l'attaque forcée.</MR_CarrierTurretCancelDesc>
+
+  <!-- EN: Needs a mechanitor with {0} free bandwidth. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExostriderNoMechanitor>Nécessite un méchanitor disposant de {0} de bande passante libre.</MR_ExostriderNoMechanitor>
+
+  <!-- EN: Shells: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_MechMortarShells>Obus : {0} / {1}</MR_MechMortarShells>
+
+  <!-- EN: No allowed shells. -->
+  <MR_MechMortarNoShells>Aucun obus autorisé.</MR_MechMortarNoShells>
+
+  <!-- EN: {0}: firing at {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_ExoTurretFiring>{0} : tire sur {1}</MR_ExoTurretFiring>
+
+  <!-- EN: {0}: aiming at {1}, fires in {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_ExoTurretAiming>{0} : vise {1}, tir dans {2}</MR_ExoTurretAiming>
+
+  <!-- EN: {0}: next shot in {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_ExoTurretCooldown>{0} : prochain tir dans {1}</MR_ExoTurretCooldown>
+
+  <!-- EN: {0}: next shot at {1} in {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_ExoTurretCooldownTarget>{0} : prochain tir sur {1} dans {2}</MR_ExoTurretCooldownTarget>
+
+  <!-- EN: {0}: too hot to fire -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExoTurretTooHot>{0} : trop chaud pour tirer</MR_ExoTurretTooHot>
+
+  <!-- EN: {0}: waiting for an attack order -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExoTurretAwaitOrder>{0} : attend un ordre d'attaque</MR_ExoTurretAwaitOrder>
+
+  <!-- EN: {0}: no target in range -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_ExoTurretReady>{0} : aucune cible à portée</MR_ExoTurretReady>
+
+  <!-- EN: the selected place -->
+  <MR_ExoTurretSpot>l'endroit choisi</MR_ExoTurretSpot>
+
+  <!-- EN: The part is not controlled. -->
+  <MR_PartUncontrolled>La pièce n'est pas contrôlée.</MR_PartUncontrolled>
+
+  <!-- EN: Absorbs {0} explosive damage. The recharge begins {1} after the last damage taken -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_ShockAbsorber>Absorbe {0} dégâts explosifs. La recharge commence {1} après les derniers dégâts subis</MR_Tip_ShockAbsorber>
+
+  <!-- EN: Absorbed -->
+  <MR_ShockAbsorbed>Absorbé</MR_ShockAbsorbed>
+
+  <!-- EN: Hurt by an enemy: stuns enemies within {0} tiles for {1}, then recharges for {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_Tip_StunPulse>Blessé par un ennemi : étourdit les ennemis à {0} cases à la ronde pendant {1}, puis se recharge en {2}</MR_Tip_StunPulse>
+
+  <!-- EN: Heatstroke recovers x{0} faster in a cool place -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_HeatDissipation>Le coup de chaleur se dissipe x{0} plus vite dans un endroit frais</MR_Tip_HeatDissipation>
+
+  <!-- EN: {SHIELD} stops the user's heatstroke build-up while {ABILITY} is active -->
+  <!-- Conserver tels quels : {SHIELD} {ABILITY} -->
+  <MR_Tip_HeatShield>{SHIELD} empêche l'utilisateur d'accumuler un coup de chaleur tant que cette capacité est active : {ABILITY}</MR_Tip_HeatShield>
+
+  <!-- EN: Heatstroke +{0} a second -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_OverchargeHeatLine>Coup de chaleur +{0} par seconde</MR_OverchargeHeatLine>
+
+  <!-- EN: {0} is downed. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_OverchargeDowned>{0} est à terre.</MR_OverchargeDowned>
+
+  <!-- EN: {PAWN_labelShort} is {CONDITION}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {CONDITION} -->
+  <MR_OverchargeBlocked>{PAWN_labelShort} : état bloquant ({CONDITION}).</MR_OverchargeBlocked>
+
+  <!-- EN: Implant ability cooldowns x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_AbilityCooldown>Temps de recharge des capacités d'implants x{0}</MR_Tip_AbilityCooldown>
+
+  <!-- EN: Implant ability damage x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_AbilityDamage>Dégâts des capacités d'implants x{0}</MR_Tip_AbilityDamage>
+
+  <!-- EN: Implant ability range and radius x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_AbilityRange>Portée et rayon des capacités d'implants x{0}</MR_Tip_AbilityRange>
+
+  <!-- EN: Psyfocus +{0} a day on its own (with a psylink) -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_PsyfocusGain>Concentration psychique +{0} par jour sans méditer (avec un lien psychique)</MR_Tip_PsyfocusGain>
+
+  <!-- EN: Good moods x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_PositiveMoods>Bonnes humeurs x{0}</MR_Tip_PositiveMoods>
+
+  <!-- EN: Bad moods x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_NegativeMoods>Mauvaises humeurs x{0}</MR_Tip_NegativeMoods>
+
+  <!-- EN: Inspirations x{0} as often -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_InspirationChance>Inspirations x{0} plus fréquentes</MR_Tip_InspirationChance>
+
+  <!-- EN: Enemies prefer other targets -->
+  <MR_Tip_Imperceptible>Les ennemis préfèrent d'autres cibles</MR_Tip_Imperceptible>
+
+  <!-- EN: Can't be pulled, grabbed or knocked back, or carried off while downed -->
+  <MR_Tip_Anchored>Ne peut pas être tiré, saisi, repoussé ni emporté une fois à terre</MR_Tip_Anchored>
+
+  <!-- EN: Enemies within {0} tiles: shot accuracy {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_WarpedAura>Ennemis à {0} cases à la ronde : précision des tirs {1}</MR_Tip_WarpedAura>
+
+  <!-- EN: {0} is anchored and can't be pulled. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_PawnAnchored>{0} est ancré au sol et ne peut pas être tiré.</MR_PawnAnchored>
+
+  <!-- EN: After an attack: move speed {0} for {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_StrikeAndMove>Après une attaque : vitesse de déplacement {0} pendant {1}</MR_Tip_StrikeAndMove>
+
+  <!-- EN: EMP no longer causes brain shock or stuns a power cell -->
+  <MR_Tip_EmpShield>Les IEM ne provoquent plus de choc cérébral et n'étourdissent plus une cellule d'énergie</MR_Tip_EmpShield>
+
+  <!-- EN: Hit in melee: gives the attacker an EMP shock, then recharges for {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_EmpOnMelee>Touché au corps à corps : inflige un choc IEM à l'attaquant, puis se recharge en {0}</MR_Tip_EmpOnMelee>
+
+  <!-- EN: Chance to be hit by shots {0} after standing still for {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_IncomingHitChanceStill>Chances d'être touché par les tirs {0} après être resté immobile pendant {1}</MR_Tip_IncomingHitChanceStill>
+
+  <!-- EN: Saves from a killing hit once, then burns out: shielded, immune and can't be attacked for {0}, then a coma for {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_EmergencyShield>Sauve une fois d'un coup mortel, puis grille : protégé, immunisé et impossible à attaquer pendant {0}, puis coma pendant {1}</MR_Tip_EmergencyShield>
+
+  <!-- EN: {0} took a deadly hit, but the emergency shield stopped it and burned out. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_EmergencyShieldBurnedOut>{0} a reçu un coup mortel, mais le bouclier d'urgence l'a arrêté et a grillé.</MR_EmergencyShieldBurnedOut>
+
+  <!-- EN: Romance attempts always succeed, lovin' x{0} as often -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_Joyshell>Les avances amoureuses réussissent toujours, galipettes x{0} plus fréquentes</MR_Tip_Joyshell>
+
+  <!-- EN: Mineral scanners x{0} faster -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_MineralScanSpeed>Scanners minéraux x{0} plus rapides</MR_Tip_MineralScanSpeed>
+
+  <!-- EN: Explosive weapon damage {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ExplosiveDamage>Dégâts des armes explosives {0}</MR_Tip_ExplosiveDamage>
+
+  <!-- EN: {PAWN_labelShort}'s explosive weapon damage -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <MR_ExplosiveWeaponUser>Dégâts des armes explosives ({PAWN_labelShort})</MR_ExplosiveWeaponUser>
+
+  <!-- EN: Manned mortar shells land {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_MortarLanding>Les obus des mortiers servis tombent {0}</MR_Tip_MortarLanding>
+
+  <!-- EN: Manned mortar shells land {0}, {1} with both ears -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_Tip_MortarLandingPair>Les obus des mortiers servis tombent {0}, {1} avec les deux oreilles</MR_Tip_MortarLandingPair>
+
+  <!-- EN: within {0} tiles of the target -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MortarWithinTiles>à moins de {0} cases de la cible</MR_MortarWithinTiles>
+
+  <!-- EN: on the target -->
+  <MR_MortarOnTarget>sur la cible</MR_MortarOnTarget>
+
+  <!-- EN: Damage: {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_AbilityLineDamage>Dégâts : {0} ({1})</MR_AbilityLineDamage>
+
+  <!-- EN: Damage: {0} {1} to {2} body parts -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_AbilityLineDamageParts>Dégâts : {0} ({1}) sur {2} parties du corps</MR_AbilityLineDamageParts>
+
+  <!-- EN: {0} +{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_AbilityLineHediffAdd>{0} +{1}</MR_AbilityLineHediffAdd>
+
+  <!-- EN: Applies {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineHediffApply>Applique : {0}</MR_AbilityLineHediffApply>
+
+  <!-- EN: Stun: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineStun>Étourdissement : {0}</MR_AbilityLineStun>
+
+  <!-- EN: Length: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineLength>Longueur : {0} cases</MR_AbilityLineLength>
+
+  <!-- EN: Heatstroke +{0} per cast -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineHeatstrokePerCast>Coup de chaleur +{0} par utilisation</MR_AbilityLineHeatstrokePerCast>
+
+  <!-- EN: Hypothermia +{0} per cast -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineHypothermiaPerCast>Hypothermie +{0} par utilisation</MR_AbilityLineHypothermiaPerCast>
+
+  <!-- EN: Knockback: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineKnockback>Recul : {0} cases</MR_AbilityLineKnockback>
+
+  <!-- EN: Waves: {0}, one every {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_AbilityLineWaves>Vagues : {0}, une toutes les {1}</MR_AbilityLineWaves>
+
+  <!-- EN: Heatstroke +{0} per wave -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineWaveHeat>Coup de chaleur +{0} par vague</MR_AbilityLineWaveHeat>
+
+  <!-- EN: User's heatstroke +{0} per wave -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineWaveUserHeat>Coup de chaleur de l'utilisateur +{0} par vague</MR_AbilityLineWaveUserHeat>
+
+  <!-- EN: Damage to the opponent: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineDamageToOpponent>Dégâts à l'adversaire : {0}</MR_AbilityLineDamageToOpponent>
+
+  <!-- EN: Damage from others: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineDamageFromOthers>Dégâts des autres : {0}</MR_AbilityLineDamageFromOthers>
+
+  <!-- EN: Absorbs: {0} damage -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineAbsorbs>Absorbe : {0} dégâts</MR_AbilityLineAbsorbs>
+
+  <!-- EN: Shield hit points: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineShieldHp>Points de vie du bouclier : {0}</MR_AbilityLineShieldHp>
+
+  <!-- EN: Blast radius: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineBlastRadius>Rayon d'explosion : {0}</MR_AbilityLineBlastRadius>
+
+  <!-- EN: Damage: {0} {1} every {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_AbilityLineGrabDamage>Dégâts : {0} ({1}) toutes les {2}</MR_AbilityLineGrabDamage>
+
+  <!-- EN: Hits to break free: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineBreakFree>Coups pour se libérer : {0}</MR_AbilityLineBreakFree>
+
+  <!-- EN: Knockdown: {0} damage, stun {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_AbilityLineKnockdown>Renversement : {0} dégâts, étourdissement {1}</MR_AbilityLineKnockdown>
+
+  <!-- EN: Damage on the way: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLinePathDamage>Dégâts sur le passage : {0}</MR_AbilityLinePathDamage>
+
+  <!-- EN: Wall damage: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineWallDamage>Dégâts aux murs : {0}</MR_AbilityLineWallDamage>
+
+  <!-- EN: Smoke radius: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineSmokeRadius>Rayon de fumée : {0}</MR_AbilityLineSmokeRadius>
+
+  <!-- EN: Damage taken over: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineDamageTakenOver>Dégâts pris en charge : {0}</MR_AbilityLineDamageTakenOver>
+
+  <!-- EN: Steel per repair: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineSteelPerRepair>Acier par réparation : {0}</MR_AbilityLineSteelPerRepair>
+
+  <!-- EN: Repairs when full: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineRepairsStored>Réparations à plein : {0}</MR_AbilityLineRepairsStored>
+
+  <!-- EN: Release {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MR_AbilityLineReleased>Libère {0} {1}</MR_AbilityLineReleased>
+
+  <!-- EN: Heat +{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_AbilityLineStriderHeat>Chaleur +{0}</MR_AbilityLineStriderHeat>
+
+  <!-- EN: Break unwavering loyalty: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_BreakLoyaltySummary>Briser une loyauté inébranlable : {0}</MR_BreakLoyaltySummary>
+
+  <!-- EN: Resistance -{1}: {0} -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_ResistanceSummary>Résistance -{1} : {0}</MR_ResistanceSummary>
+
+  <!-- EN: If it fails, starts a fight -->
+  <MR_IntimidateFailSummary>En cas d'échec, déclenche une bagarre</MR_IntimidateFailSummary>
+
+  <!-- EN: Must target a prisoner of the colony or an enemy person. -->
+  <MR_BreakPrisonerNotPrisoner>Doit cibler un prisonnier de la colonie ou une personne ennemie.</MR_BreakPrisonerNotPrisoner>
+
+  <!-- EN: Enemy surrender: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_SurrenderSummary>Reddition d'un ennemi : {0}</MR_SurrenderSummary>
+
+  <!-- EN: {0} is already down. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_SurrenderAlreadyDown>{0} est déjà à terre.</MR_SurrenderAlreadyDown>
+
+  <!-- EN: {1} surrenders to {0}'s intimidation. -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_SurrenderSuccess>{1} se rend face à l'intimidation de {0}.</MR_SurrenderSuccess>
+
+  <!-- EN: {1} refuses to surrender to {0}. -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_SurrenderFailed>{1} refuse de se rendre à {0}.</MR_SurrenderFailed>
+
+  <!-- EN: {0} has no resistance left to break. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_BreakPrisonerNothingLeft>{0} n'a plus de résistance à briser.</MR_BreakPrisonerNothingLeft>
+
+  <!-- EN: {1} is no longer unwaveringly loyal. {0} broke the loyalty. -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_BreakPrisonerLoyalty>La loyauté de {1} n'est plus inébranlable. {0} l'a brisée.</MR_BreakPrisonerLoyalty>
+
+  <!-- EN: {0} broke {1}'s will. Resistance is now {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_BreakPrisonerResistance>{0} a entamé la volonté de {1}. Résistance restante : {2}.</MR_BreakPrisonerResistance>
+
+  <!-- EN: {1} fights back against {0}'s intimidation! -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_BreakPrisonerFight>{1} riposte face à l'intimidation de {0} !</MR_BreakPrisonerFight>
+
+  <!-- EN: {1} held firm against {0}'s intimidation. -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_BreakPrisonerFailed>{1} a tenu bon face à l'intimidation de {0}.</MR_BreakPrisonerFailed>
+
+  <!-- EN: Consume an explosive and spew it {0} times -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_ExplosiveJaw>Avale un explosif et le crache {0} fois</MR_Tip_ExplosiveJaw>
+
+  <!-- EN: Swallowed: {0} ({1}/{2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_ExplosiveLoaded>Avalé : {0} ({1}/{2})</MR_ExplosiveLoaded>
+
+  <!-- EN: Must target a throwable explosive, such as a grenade or a molotov cocktail. -->
+  <MR_NotThrowableExplosive>Doit cibler un explosif à lancer, comme une grenade ou un cocktail Molotov.</MR_NotThrowableExplosive>
+
+  <!-- EN: Must target an enemy. -->
+  <MR_DuelNeedsEnemy>Doit cibler un ennemi.</MR_DuelNeedsEnemy>
+
+  <!-- EN: {PAWN_labelShort} is too mighty to be challenged. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <MR_DuelBoss>{PAWN_labelShort} est trop puissant pour être défié.</MR_DuelBoss>
+
+  <!-- EN: Already in a duel. -->
+  <MR_DuelAlready>Déjà en duel.</MR_DuelAlready>
+
+  <!-- EN: Damage to {PAWN_labelShort}: {1} -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
+  <MR_DuelDamageToOpponent>Dégâts infligés à {PAWN_labelShort} : {1}</MR_DuelDamageToOpponent>
+
+  <!-- EN: Damage from others: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_DuelDamageFromOthers>Dégâts des autres : {0}</MR_DuelDamageFromOthers>
+
+  <!-- EN: Damage dealt: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_DamageDealtFactor>Dégâts infligés : {0}</MR_DamageDealtFactor>
+
+  <!-- EN: Can't skip there. -->
+  <MR_SkipBadCell>Téléportation impossible ici.</MR_SkipBadCell>
+
+  <!-- EN: Rituals the pawn organizes: {0} quality -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_RitualQuality>Rituels organisés par le personnage : qualité {0}</MR_Tip_RitualQuality>
+
+  <!-- EN: {PAWN_nameDef}'s steel bar is empty. It needs steel to repair. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_SteelBarEmpty>La barre d'acier de {PAWN_nameDef} est vide. Il faut de l'acier pour réparer.</MR_SteelBarEmpty>
+
+  <!-- EN: {0} / {1} repairs, {2} {3} each. Refilled with {3} below {4} while the tick-box is on. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <MR_SteelBarNeedTip>{0} / {1} réparations, {2} {3} chacune. Remplie avec {3} en dessous de {4} tant que la case est cochée.</MR_SteelBarNeedTip>
+
+  <!-- EN: Refill the steel bar automatically. -->
+  <!-- Contexte: Infobulle -->
+  <MR_SteelBarAutoRefillTip>Remplir automatiquement la barre d'acier.</MR_SteelBarAutoRefillTip>
+
+  <!-- EN: {0} / {1} {2}, {3} {4} to rebuild each. Refilled with {4} below {5} while the tick-box is on. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <MR_HatcheryNeedTip>{0} / {1} {2}, {3} {4} pour en reconstruire un. Remplie avec {4} en dessous de {5} tant que la case est cochée.</MR_HatcheryNeedTip>
+
+  <!-- EN: Refill the hatchery automatically. -->
+  <!-- Contexte: Infobulle -->
+  <MR_HatcheryAutoRefillTip>Remplir automatiquement la couveuse.</MR_HatcheryAutoRefillTip>
+
+  <!-- EN: Must target a mechanoid or a person in a mechanoid shell. -->
+  <MR_RepairNeedsMech>Doit cibler un mécanoïde ou une personne dotée d'une carapace mécanoïde.</MR_RepairNeedsMech>
+
+  <!-- EN: Can't repair an enemy. -->
+  <MR_RepairHostile>Impossible de réparer un ennemi.</MR_RepairHostile>
+
+  <!-- EN: {PAWN_labelShort} has no damage to repair. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <MR_RepairNothing>{PAWN_labelShort} n'a aucun dégât à réparer.</MR_RepairNothing>
+
+  <!-- EN: Heat: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MechPsyHeatShort>Chaleur : {0}</MR_MechPsyHeatShort>
+
+  <!-- EN: Heatstroke: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MechPsyHeatstrokeShort>Coup de chaleur : {0}</MR_MechPsyHeatstrokeShort>
+
+  <!-- EN: Heatstroke +{1} or neural heat +{0} per cast -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <MR_MechPsyCostTip>Coup de chaleur +{1} ou échauffement neuronal +{0} par utilisation</MR_MechPsyCostTip>
+
+  <!-- EN: Casting {ABILITY} would overflow neural heat. -->
+  <!-- Conserver tels quels : {ABILITY} -->
+  <MR_MechPsyTooHot>Utiliser cette capacité ferait déborder l'échauffement neuronal : {ABILITY}.</MR_MechPsyTooHot>
+
+  <!-- EN: {PAWN_nameDef} is too overheated. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_MechPsyOverheated>{PAWN_nameDef} est en surchauffe.</MR_MechPsyOverheated>
+
+  <!-- EN: Pain doesn't lower consciousness -->
+  <MR_Tip_RageConsciousness>La douleur ne réduit pas la conscience</MR_Tip_RageConsciousness>
+
+  <!-- EN: Pain reduction can't lower pain below {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_RagePainFloor>La réduction de la douleur ne peut pas faire passer la douleur sous {0}</MR_Tip_RagePainFloor>
+
+  <!-- EN: Reflects {0} of the damage of each enemy melee attack -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_Tip_MeleeReflect>Renvoie {0} des dégâts de chaque attaque de mêlée ennemie</MR_Tip_MeleeReflect>
+
+  <!-- EN: Rage from pain: up to {0} melee damage and {1} melee and ranged cooldown at {2} pain -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MR_Tip_Rage>Rage due à la douleur : jusqu'à {0} de dégâts de mêlée et {1} de temps de recharge en mêlée et à distance à {2} de douleur</MR_Tip_Rage>
+
+  <!-- EN: End {ABILITY} -->
+  <!-- Conserver tels quels : {ABILITY} -->
+  <MR_EndAbility>Mettre fin à : {ABILITY}</MR_EndAbility>
+
+  <!-- EN: Lower the shield. Its cooldown starts now. -->
+  <!-- Contexte: Description / infobulle -->
+  <MR_BunkerBubbleEndDesc>Baisse le bouclier. Son temps de recharge commence maintenant.</MR_BunkerBubbleEndDesc>
+
+  <!-- EN: The shield's hit points. It stops every shot from outside until they run out, and nobody crosses its edge. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~140 car. (EN: 106) max=140 -->
+  <MR_BunkerBubbleGizmoDesc>Les points de vie du bouclier. Il arrête tous les tirs venus de l'extérieur jusqu'à leur épuisement, et personne ne franchit sa limite.</MR_BunkerBubbleGizmoDesc>
+
+</LanguageData>

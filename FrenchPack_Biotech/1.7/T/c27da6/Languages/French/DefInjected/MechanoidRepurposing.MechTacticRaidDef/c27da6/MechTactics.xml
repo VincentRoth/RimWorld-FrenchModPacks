@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mechanoid harvest -->
+  <!-- Contexte: Titre de lettre (court) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechTactics_CropRaiders.letterLabel>Récolte mécanoïde</MR_MechTactics_CropRaiders.letterLabel>
+
+  <!-- EN: Each group is guarded by combat mechs. Once the workers are done or destroyed, the guards attack. -->
+  <!-- Contexte: Corps de lettre (conserver les placeholders) -->
+  <MR_MechTactics_CropRaiders.letterText>Chaque groupe est protégé par des mécanoïdes de combat. Une fois les ouvriers détruits ou leur travail terminé, les gardes attaquent.</MR_MechTactics_CropRaiders.letterText>
+
+  <!-- EN: Mechanoid harvest -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechTactics_CropRaiders.tactics.0.letterLabel>Récolte mécanoïde</MR_MechTactics_CropRaiders.tactics.0.letterLabel>
+
+  <!-- EN: They brought agrihands to cut down your berry bushes and healroot. -->
+  <MR_MechTactics_CropRaiders.tactics.0.letterLine>Ils ont amené des agritoïdes pour couper vos buissons à baies et votre racine de vie.</MR_MechTactics_CropRaiders.tactics.0.letterLine>
+
+  <!-- EN: Mechanoid polluters -->
+  <!-- Contexte: Titre de lettre (court) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechTactics_Pollution.letterLabel>Pollueurs mécanoïdes</MR_MechTactics_Pollution.letterLabel>
+
+  <!-- EN: Each group is guarded by combat mechs. Once the workers are done or destroyed, the guards attack. -->
+  <!-- Contexte: Corps de lettre (conserver les placeholders) -->
+  <MR_MechTactics_Pollution.letterText>Chaque groupe est protégé par des mécanoïdes de combat. Une fois les ouvriers détruits ou leur travail terminé, les gardes attaquent.</MR_MechTactics_Pollution.letterText>
+
+  <!-- EN: Mechanoid polluters -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechTactics_Pollution.tactics.0.letterLabel>Pollueurs mécanoïdes</MR_MechTactics_Pollution.tactics.0.letterLabel>
+
+  <!-- EN: They brought cleaning mechs to pollute the land around your colony. -->
+  <MR_MechTactics_Pollution.tactics.0.letterLine>Ils ont amené des mécanoïdes nettoyeurs pour polluer les terres autour de votre colonie.</MR_MechTactics_Pollution.tactics.0.letterLine>
+
+  <!-- EN: Mechanoid polluters -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechTactics_Pollution.tactics.1.letterLabel>Pollueurs mécanoïdes</MR_MechTactics_Pollution.tactics.1.letterLabel>
+
+  <!-- EN: They brought fishing mechs to pollute your water. -->
+  <MR_MechTactics_Pollution.tactics.1.letterLine>Ils ont amené des mécanoïdes pêcheurs pour polluer votre eau.</MR_MechTactics_Pollution.tactics.1.letterLine>
+
+  <!-- EN: Mechanoid sabotage -->
+  <!-- Contexte: Titre de lettre (court) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MR_MechTactics_Sabotage.letterLabel>Sabotage mécanoïde</MR_MechTactics_Sabotage.letterLabel>
+
+  <!-- EN: Each group is guarded by combat mechs. Once the workers are done or destroyed, the guards attack. -->
+  <!-- Contexte: Corps de lettre (conserver les placeholders) -->
+  <MR_MechTactics_Sabotage.letterText>Chaque groupe est protégé par des mécanoïdes de combat. Une fois les ouvriers détruits ou leur travail terminé, les gardes attaquent.</MR_MechTactics_Sabotage.letterText>
+
+  <!-- EN: Mechanoid cooking -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechTactics_Sabotage.tactics.0.letterLabel>Cuisine mécanoïde</MR_MechTactics_Sabotage.tactics.0.letterLabel>
+
+  <!-- EN: They brought cooking mechs that leave meals around the map. Don't eat what mechanoids cook. -->
+  <MR_MechTactics_Sabotage.tactics.0.letterLine>Ils ont amené des mécanoïdes cuisiniers qui laissent des repas un peu partout sur la carte. Ne mangez pas ce que cuisinent les mécanoïdes.</MR_MechTactics_Sabotage.tactics.0.letterLine>
+
+  <!-- EN: Mechanoid animal rage -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechTactics_Sabotage.tactics.1.letterLabel>Rage animale mécanoïde</MR_MechTactics_Sabotage.tactics.1.letterLabel>
+
+  <!-- EN: They brought sanguinarii to shoot wild animals and drive them mad. -->
+  <MR_MechTactics_Sabotage.tactics.1.letterLine>Ils ont amené des sanguinarius pour tirer sur les animaux sauvages et les rendre fous.</MR_MechTactics_Sabotage.tactics.1.letterLine>
+
+  <!-- EN: Mechanoid animal rage -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechTactics_Sabotage.tactics.2.letterLabel>Rage animale mécanoïde</MR_MechTactics_Sabotage.tactics.2.letterLabel>
+
+  <!-- EN: They brought paramedics to drive wild animals mad. -->
+  <MR_MechTactics_Sabotage.tactics.2.letterLine>Ils ont amené des médiktoïdes pour rendre fous les animaux sauvages.</MR_MechTactics_Sabotage.tactics.2.letterLine>
+
+  <!-- EN: Mechanoid fortification -->
+  <!-- Contexte: Titre de lettre (court) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechTactics_Fortification.letterLabel>Fortification mécanoïde</MR_MechTactics_Fortification.letterLabel>
+
+  <!-- EN: Each group is guarded by combat mechs. Once the workers are done or destroyed, the guards attack. -->
+  <!-- Contexte: Corps de lettre (conserver les placeholders) -->
+  <MR_MechTactics_Fortification.letterText>Chaque groupe est protégé par des mécanoïdes de combat. Une fois les ouvriers détruits ou leur travail terminé, les gardes attaquent.</MR_MechTactics_Fortification.letterText>
+
+  <!-- EN: Mechanoid mine laying -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechTactics_Fortification.tactics.0.letterLabel>Pose de mines mécanoïde</MR_MechTactics_Fortification.tactics.0.letterLabel>
+
+  <!-- EN: They brought hauling mechs to plant mines near your colony. -->
+  <MR_MechTactics_Fortification.tactics.0.letterLine>Ils ont amené des mécanoïdes de transport pour poser des mines près de votre colonie.</MR_MechTactics_Fortification.tactics.0.letterLine>
+
+  <!-- EN: Mechanoid turret building -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechTactics_Fortification.tactics.1.letterLabel>Construction de tourelles mécanoïde</MR_MechTactics_Fortification.tactics.1.letterLabel>
+
+  <!-- EN: They brought constructoids to build turrets around the map. -->
+  <MR_MechTactics_Fortification.tactics.1.letterLine>Ils ont amené des constructoïdes pour bâtir des tourelles un peu partout sur la carte.</MR_MechTactics_Fortification.tactics.1.letterLine>
+
+  <!-- EN: Mechanoid tunneling -->
+  <!-- Contexte: Titre de lettre (court) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechTactics_Breachers.letterLabel>Tunnels mécanoïdes</MR_MechTactics_Breachers.letterLabel>
+
+  <!-- EN: Combat mechs are escorting them through the breach. -->
+  <!-- Contexte: Corps de lettre (conserver les placeholders) -->
+  <MR_MechTactics_Breachers.letterText>Des mécanoïdes de combat les escortent à travers la brèche.</MR_MechTactics_Breachers.letterText>
+
+  <!-- EN: Mechanoid tunneling -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechTactics_Breachers.tactics.0.letterLabel>Tunnels mécanoïdes</MR_MechTactics_Breachers.tactics.0.letterLabel>
+
+  <!-- EN: They brought tunnelers to dig through your walls and rock, away from your turrets. -->
+  <MR_MechTactics_Breachers.tactics.0.letterLine>Ils ont amené des tunneliers pour creuser à travers vos murs et la roche, loin de vos tourelles.</MR_MechTactics_Breachers.tactics.0.letterLine>
+
+  <!-- EN: Support mechs came with them. Take them out first. -->
+  <!-- Contexte: Corps de lettre (conserver les placeholders) -->
+  <MR_MechTactics_Support.letterText>Des mécanoïdes de soutien les accompagnent. Éliminez-les en premier.</MR_MechTactics_Support.letterText>
+
+  <!-- EN: Guarded worker mechs came with them from other sides, each with its own job. -->
+  <!-- Contexte: Corps de lettre (conserver les placeholders) -->
+  <MR_MechTactics_Mixed.letterText>Des mécanoïdes ouvriers protégés les accompagnent et arrivent d'autres côtés, chacun avec sa propre tâche.</MR_MechTactics_Mixed.letterText>
+
+  <!-- EN: Mechanoid animal rage -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechTactics_Mixed.tactics.7.letterLabel>Rage animale mécanoïde</MR_MechTactics_Mixed.tactics.7.letterLabel>
+
+  <!-- EN: They brought sanguinarii to shoot wild animals and drive them mad. -->
+  <MR_MechTactics_Mixed.tactics.7.letterLine>Ils ont amené des sanguinarius pour tirer sur les animaux sauvages et les rendre fous.</MR_MechTactics_Mixed.tactics.7.letterLine>
+
+  <!-- EN: Mechanoid animal rage -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechTactics_Mixed.tactics.8.letterLabel>Rage animale mécanoïde</MR_MechTactics_Mixed.tactics.8.letterLabel>
+
+  <!-- EN: They brought paramedics to drive wild animals mad. -->
+  <MR_MechTactics_Mixed.tactics.8.letterLine>Ils ont amené des médiktoïdes pour rendre fous les animaux sauvages.</MR_MechTactics_Mixed.tactics.8.letterLine>
+
+</LanguageData>

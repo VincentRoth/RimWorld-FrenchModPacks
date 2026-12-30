@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerDrillWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDrillWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerDrillWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerDrillWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: drill module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <BM_SpacerDrillWorkModule.label>module foreuse</BM_SpacerDrillWorkModule.label>
+
+  <!-- EN: A high-tech work-oriented device that can be installed into any compatible artificial arm replacement. This model features a retractable drill which can act as both a useful tool and a deadly, albeit odd weapon. A compact support system makes it easy and comfortable to carry around. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerDrillWorkModule.description>Un dispositif de travail de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle dispose d'une foreuse rétractable, à la fois outil utile et arme mortelle, quoique étrange. Un système de support compact le rend facile et confortable à porter.</BM_SpacerDrillWorkModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFieldWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFieldWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFieldWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerFieldWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: field module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <BM_SpacerFieldWorkModule.label>module agricole</BM_SpacerFieldWorkModule.label>
+
+  <!-- EN: A high-tech work-oriented device that can be installed into any compatible artificial arm replacement. This particular model is equipped with a variety of miniaturized tools and an advanced bioanalyzer that greatly enhance a farmer’s speed and efficiency. A compact support system makes it easy and comfortable to carry around. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerFieldWorkModule.description>Un dispositif de travail de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle est équipé de divers outils miniaturisés et d'un bioanalyseur avancé qui améliorent grandement la vitesse et l'efficacité d'un agriculteur. Un système de support compact le rend facile et confortable à porter.</BM_SpacerFieldWorkModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAnalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAnalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerAnalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerAnalyzerWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: analyzer module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BM_SpacerAnalyzerWorkModule.label>module analyseur</BM_SpacerAnalyzerWorkModule.label>
+
+  <!-- EN: A high-tech work-oriented device that can be installed into any compatible artificial arm replacement. This model features a small, portable multi-analyzer, which helps analyze and process large amounts of data. A compact support system makes it easy and comfortable to carry around. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerAnalyzerWorkModule.description>Un dispositif de travail de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle dispose d'un petit multi-analyseur portable, qui aide à analyser et à traiter de grandes quantités de données. Un système de support compact le rend facile et confortable à porter.</BM_SpacerAnalyzerWorkModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCrafterWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCrafterWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerCrafterWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerCrafterWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: crafter module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BM_SpacerCrafterWorkModule.label>module d'artisan</BM_SpacerCrafterWorkModule.label>
+
+  <!-- EN: A high-tech work-oriented device that can be installed into any compatible artificial arm replacement. This model is equipped with a variety of retractable multi-purpose tools and measuring equipment, perfect for assembling delicate components or detailed pieces of art. A compact support system makes it easy and comfortable to carry around. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerCrafterWorkModule.description>Un dispositif de travail de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle est équipé de divers outils polyvalents rétractables et d'instruments de mesure, parfaits pour assembler des composants délicats ou des œuvres d'art minutieuses. Un système de support compact le rend facile et confortable à porter.</BM_SpacerCrafterWorkModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerConstructorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerConstructorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerConstructorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerConstructorWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: constructor module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerConstructorWorkModule.label>module de bâtisseur</BM_SpacerConstructorWorkModule.label>
+
+  <!-- EN: A high-tech work-oriented device that can be installed into any compatible artificial arm replacement. This model is equipped with a variety of retractable multi-purpose tools and measuring equipment that greatly speed up repair and construction efforts. A compact support system makes it easy and comfortable to carry around. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerConstructorWorkModule.description>Un dispositif de travail de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle est équipé de divers outils polyvalents rétractables et d'instruments de mesure qui accélèrent grandement les réparations et la construction. Un système de support compact le rend facile et confortable à porter.</BM_SpacerConstructorWorkModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerChefWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChefWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerChefWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerChefWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: chef module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <BM_SpacerChefWorkModule.label>module de chef</BM_SpacerChefWorkModule.label>
+
+  <!-- EN: A high-tech work-oriented device that can be installed into any compatible artificial arm replacement. This model is equipped with a simple bioanalyzer and a variety of cooking utensils. It is also highly resistant to heat, which allows the user to safely make contact with hot surfaces and substances. A compact support system makes it easy and comfortable to carry around. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerChefWorkModule.description>Un dispositif de travail de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle est équipé d'un bioanalyseur simple et de divers ustensiles de cuisine. Il est aussi très résistant à la chaleur, ce qui permet au porteur de toucher sans danger des surfaces et des substances brûlantes. Un système de support compact le rend facile et confortable à porter.</BM_SpacerChefWorkModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMedicWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMedicWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMedicWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerMedicWorkModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: medic module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <BM_SpacerMedicWorkModule.label>module médical</BM_SpacerMedicWorkModule.label>
+
+  <!-- EN: A high-tech work-oriented device that can be installed into any compatible artificial arm replacement. This model is equipped with an advanced bioanalyzer, biowelder and a retractable self-sterilizing scalpel. A compact support system makes it easy and comfortable to carry around. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMedicWorkModule.description>Un dispositif de travail de haute technologie qui peut être installé dans toute prothèse de bras compatible. Ce modèle est équipé d'un bioanalyseur avancé, d'un biosoudeur et d'un scalpel rétractable autostérilisant. Un système de support compact le rend facile et confortable à porter.</BM_SpacerMedicWorkModule.description>
+
+</LanguageData>

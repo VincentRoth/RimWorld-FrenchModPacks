@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Chimeras can betray -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <AnAl_EntitiesCanBetray_Label>Les chimères peuvent trahir</AnAl_EntitiesCanBetray_Label>
+
+  <!-- EN: This setting controls whether chimeras can betray the colony. Tame chimeras can betray if they are hungry for too long (similarly to ghouls), or a colonist tries to slaughter them while mobile.\n\n(Default: ON) -->
+  <!-- Contexte: Infobulle -->
+  <AnAl_EntitiesCanBetray_Tooltip>Détermine si les chimères peuvent trahir la colonie. Les chimères apprivoisées peuvent trahir si elles ont faim trop longtemps (comme les goules), ou si un colon tente de les abattre alors qu'elles peuvent se déplacer.\n\n(Par défaut : activé)</AnAl_EntitiesCanBetray_Tooltip>
+
+  <!-- EN: Betrayal is permanent -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AnAl_BetrayalIsPermanent_Label>La trahison est définitive</AnAl_BetrayalIsPermanent_Label>
+
+  <!-- EN: This setting controls whether chimeras can be retamed after betrayal. With this setting turned on, chimeras can't be retamed after betraying.\n\n(Default: ON) -->
+  <!-- Contexte: Infobulle -->
+  <AnAl_BetrayalIsPermanent_Tooltip>Détermine si les chimères peuvent être apprivoisées de nouveau après une trahison. Si ce réglage est activé, les chimères qui ont trahi ne peuvent plus être apprivoisées.\n\n(Par défaut : activé)</AnAl_BetrayalIsPermanent_Tooltip>
+
+  <!-- EN: Chimeras are normal carnivores -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <AnAl_ChimeraIsNormalCarnivore_Label>Chimères carnivores ordinaires</AnAl_ChimeraIsNormalCarnivore_Label>
+
+  <!-- EN: This setting controls whether chimeras can only eat raw meat and corpses, or can also eat cooked foods like meals, pemmican, kibble, etc. Turn this setting on if you want them to be able to eat cooked foods.\n\n(Default: OFF) -->
+  <!-- Contexte: Infobulle -->
+  <AnAl_ChimeraIsNormalCarnivore_Tooltip>Détermine si les chimères ne mangent que de la viande crue et des cadavres, ou si elles peuvent aussi manger des aliments préparés : plats, pemmican, croquettes, etc. Activez ce réglage pour qu'elles puissent manger des aliments préparés.\n\n(Par défaut : désactivé)</AnAl_ChimeraIsNormalCarnivore_Tooltip>
+
+  <!-- EN: Chimera creation ritual meat offset: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <AnAl_ChimeraMeatRequirementOffset_Label>Ajustement de viande du rituel de chimère :</AnAl_ChimeraMeatRequirementOffset_Label>
+
+  <!-- EN: An offset for the meat yield requirement of the chimera creation ritual. With the current settings, the meat yield required is {MEATREQUIRED}.\n\n(Default: 0) -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {MEATREQUIRED} -->
+  <AnAl_ChimeraMeatRequirementOffset_Tooltip>Ajustement du rendement en viande requis par le rituel de création de chimère. Avec les réglages actuels, le rendement en viande requis est de {MEATREQUIRED}.\n\n(Par défaut : 0)</AnAl_ChimeraMeatRequirementOffset_Tooltip>
+
+  <!-- EN: Wild chimeras are tameable -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <AnAl_WildChimerasAreTameable_Label>Chimères sauvages apprivoisables</AnAl_WildChimerasAreTameable_Label>
+
+  <!-- EN: This setting controls whether wild chimeras can be tamed, instead of having to use the chimera creation ritual to get one. They can be tamed after they have been downed the first time with this setting on. (This setting could be problematic, because internally, the base Anomaly chimera and tame chimeras are separate entities. This setting makes normal chimeras become this mod's chimeras when they are downed. They behave differently, and so they might act strangely when used for normal entity things. I've done some testing to make sure there aren't any obvious issues, but can't guarantee that everything will work as expected. Be warned!)\n\n(Default: OFF) -->
+  <!-- Contexte: Infobulle -->
+  <AnAl_WildChimerasAreTameable_Tooltip>Détermine si les chimères sauvages peuvent être apprivoisées, au lieu de devoir passer par le rituel de création de chimère. Avec ce réglage, elles peuvent l'être une fois mises à terre pour la première fois. (Ce réglage peut poser problème : en interne, la chimère d'Anomaly et les chimères apprivoisées sont des entités distinctes. Avec ce réglage, les chimères ordinaires deviennent celles de ce mod quand elles sont mises à terre. Leur comportement est différent, et elles peuvent donc réagir étrangement aux actions habituelles sur les entités. J'ai fait quelques tests pour écarter les problèmes évidents, mais je ne peux pas garantir que tout fonctionnera comme prévu. Vous voilà prévenus !)\n\n(Par défaut : désactivé)</AnAl_WildChimerasAreTameable_Tooltip>
+
+  <!-- EN:     Warning: Could cause issues! -->
+  <!-- Espaces à conserver : 4 espaces au début (texte assemblé par le code) -->
+  <AnAl_NotRecommendedWarning>    Attention : peut causer des problèmes !</AnAl_NotRecommendedWarning>
+
+  <!-- EN: Reset settings to default -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <AnAl_ResetSettings>Rétablir les réglages par défaut</AnAl_ResetSettings>
+
+</LanguageData>

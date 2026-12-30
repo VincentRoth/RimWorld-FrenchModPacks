@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraChildhood.title>inconnu</MR_ChimeraChildhood.title>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraChildhood.titleShort>inconnu</MR_ChimeraChildhood.titleShort>
+
+  <!-- EN: Nothing is known of [PAWN_nameDef]'s life before the hive. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <MR_ChimeraChildhood.description>On ne sait rien de la vie de [PAWN_nameDef] avant la ruche.</MR_ChimeraChildhood.description>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraChildhood.titleFemale>inconnue</MR_ChimeraChildhood.titleFemale>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraChildhood.titleShortFemale>inconnue</MR_ChimeraChildhood.titleShortFemale>
+
+  <!-- EN: missing child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood1.title>enfant disparu</MR_ChimeraAdulthood1.title>
+
+  <!-- EN: lost child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood1.titleShort>enfant perdu</MR_ChimeraAdulthood1.titleShort>
+
+  <!-- EN: [PAWN_nameDef] is the spitting image of the child on a missing-person poster in some nearby ruins. But that poster is at least a century old. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <MR_ChimeraAdulthood1.description>[PAWN_nameDef] est le portrait craché de l'enfant d'un avis de recherche affiché dans des ruines voisines. Mais cette affiche a au moins un siècle.</MR_ChimeraAdulthood1.description>
+
+  <!-- EN: missing child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood1.titleFemale>enfant disparue</MR_ChimeraAdulthood1.titleFemale>
+
+  <!-- EN: lost child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood1.titleShortFemale>enfant perdue</MR_ChimeraAdulthood1.titleShortFemale>
+
+  <!-- EN: mechanoid war soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood2.title>soldat de la guerre mécanoïde</MR_ChimeraAdulthood2.title>
+
+  <!-- EN: soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood2.titleShort>soldat</MR_ChimeraAdulthood2.titleShort>
+
+  <!-- EN: [PAWN_nameDef] fought in a war against a rebel mechanoid hivemind. [PAWN_pronoun] went missing in action a long time ago. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <MR_ChimeraAdulthood2.description>[PAWN_nameDef] a combattu dans une guerre contre un esprit collectif mécanoïde rebelle. [PAWN_pronoun] a été porté{PAWN_gender ? : e} disparu{PAWN_gender ? : e} au combat il y a longtemps.</MR_ChimeraAdulthood2.description>
+
+  <!-- EN: mechanoid war soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood2.titleFemale>soldate de la guerre mécanoïde</MR_ChimeraAdulthood2.titleFemale>
+
+  <!-- EN: soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood2.titleShortFemale>soldate</MR_ChimeraAdulthood2.titleShortFemale>
+
+  <!-- EN: mechanoid scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood3.title>pilleur de mécanoïdes</MR_ChimeraAdulthood3.title>
+
+  <!-- EN: scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood3.titleShort>pilleur</MR_ChimeraAdulthood3.titleShort>
+
+  <!-- EN: [PAWN_nameDef] made a living picking ancient mechanoid battlefields for anything worth selling. Then [PAWN_pronoun] started hearing voices, and one day [PAWN_pronoun] disappeared for good. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <MR_ChimeraAdulthood3.description>[PAWN_nameDef] gagnait sa vie en fouillant d'anciens champs de bataille mécanoïdes à la recherche de tout ce qui pouvait se vendre. Puis [PAWN_pronoun] a commencé à entendre des voix et, un jour, [PAWN_pronoun] a disparu pour de bon.</MR_ChimeraAdulthood3.description>
+
+  <!-- EN: mechanoid scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood3.titleFemale>pilleuse de mécanoïdes</MR_ChimeraAdulthood3.titleFemale>
+
+  <!-- EN: scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood3.titleShortFemale>pilleuse</MR_ChimeraAdulthood3.titleShortFemale>
+
+  <!-- EN: mechanoid hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood4.title>chasseur de mécanoïdes</MR_ChimeraAdulthood4.title>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood4.titleShort>chasseur</MR_ChimeraAdulthood4.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was famous for hunting down rogue mechanoids and keeping the nearby villages safe, until [PAWN_pronoun] lost an arm. The last time anyone saw [PAWN_objective], [PAWN_pronoun] had a mechanical arm that looked exactly like a lancer's. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_objective] -->
+  <MR_ChimeraAdulthood4.description>[PAWN_nameDef] était célèbre pour traquer les mécanoïdes errants et protéger les villages voisins, jusqu'au jour où [PAWN_pronoun] a perdu un bras. La dernière fois qu'on a vu [PAWN_nameDef], [PAWN_pronoun] avait un bras mécanique identique à celui d'un lancier.</MR_ChimeraAdulthood4.description>
+
+  <!-- EN: mechanoid hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood4.titleFemale>chasseuse de mécanoïdes</MR_ChimeraAdulthood4.titleFemale>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood4.titleShortFemale>chasseuse</MR_ChimeraAdulthood4.titleShortFemale>
+
+  <!-- EN: mech enthusiast -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood5.title>passionné de mécanoïdes</MR_ChimeraAdulthood5.title>
+
+  <!-- EN: enthusiast -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood5.titleShort>passionné</MR_ChimeraAdulthood5.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was a young mechanic fascinated by mechanoid technology. [PAWN_pronoun] spent days studying fallen mechanoids, dreaming of one day commanding an army of mechs. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <MR_ChimeraAdulthood5.description>[PAWN_nameDef] était {PAWN_gender ? un jeune mécanicien fasciné : une jeune mécanicienne fascinée} par la technologie mécanoïde. [PAWN_pronoun] passait ses journées à étudier des mécanoïdes abattus, en rêvant de commander un jour une armée de mécanoïdes.</MR_ChimeraAdulthood5.description>
+
+  <!-- EN: mech enthusiast -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood5.titleFemale>passionnée de mécanoïdes</MR_ChimeraAdulthood5.titleFemale>
+
+  <!-- EN: enthusiast -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood5.titleShortFemale>passionnée</MR_ChimeraAdulthood5.titleShortFemale>
+
+  <!-- EN: settler -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood6.title>colon</MR_ChimeraAdulthood6.title>
+
+  <!-- EN: settler -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood6.titleShort>colon</MR_ChimeraAdulthood6.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was an ordinary colonist in a small settlement, until [PAWN_pronoun] lost a leg in a mechanoid raid. With nothing better at hand, [PAWN_pronoun] repurposed a mechanoid corpse into a working prosthesis. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
+  <MR_ChimeraAdulthood6.description>[PAWN_nameDef] était un colon ordinaire dans une petite colonie, jusqu'au jour où [PAWN_pronoun] a perdu une jambe lors d'un raid mécanoïde. Faute de mieux, [PAWN_pronoun] a reconverti un cadavre de mécanoïde en prothèse fonctionnelle.</MR_ChimeraAdulthood6.description>
+
+  <!-- EN: settler -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood6.titleFemale>colon</MR_ChimeraAdulthood6.titleFemale>
+
+  <!-- EN: settler -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood6.titleShortFemale>colon</MR_ChimeraAdulthood6.titleShortFemale>
+
+  <!-- EN: transhumanist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood7.title>transhumaniste</MR_ChimeraAdulthood7.title>
+
+  <!-- EN: transhumanist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood7.titleShort>transhumaniste</MR_ChimeraAdulthood7.titleShort>
+
+  <!-- EN: [PAWN_nameDef] believes that flesh is weak, and that mechanoids are the pinnacle of technological ascension. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <MR_ChimeraAdulthood7.description>[PAWN_nameDef] croit que la chair est faible et que les mécanoïdes sont l'apogée de l'ascension technologique.</MR_ChimeraAdulthood7.description>
+
+  <!-- EN: transhumanist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood7.titleFemale>transhumaniste</MR_ChimeraAdulthood7.titleFemale>
+
+  <!-- EN: transhumanist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood7.titleShortFemale>transhumaniste</MR_ChimeraAdulthood7.titleShortFemale>
+
+  <!-- EN: blind child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood8.title>enfant aveugle</MR_ChimeraAdulthood8.title>
+
+  <!-- EN: blind -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood8.titleShort>aveugle</MR_ChimeraAdulthood8.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was born blind. On the Rim that is a death sentence, and the only question is when. With no advanced technology at hand, the only way to give [PAWN_objective] sight was to scavenge visual sensors from long-dead mechanoids in the ancient ruins. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
+  <MR_ChimeraAdulthood8.description>[PAWN_nameDef] est né{PAWN_gender ? : e} aveugle. Dans la Bordure, c'est une condamnation à mort, et la seule question est de savoir quand. Sans technologie avancée à disposition, le seul moyen de lui donner la vue était de récupérer les capteurs optiques de mécanoïdes morts depuis longtemps dans d'anciennes ruines.</MR_ChimeraAdulthood8.description>
+
+  <!-- EN: blind child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood8.titleFemale>enfant aveugle</MR_ChimeraAdulthood8.titleFemale>
+
+  <!-- EN: blind -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood8.titleShortFemale>aveugle</MR_ChimeraAdulthood8.titleShortFemale>
+
+  <!-- EN: confused mechanitor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood9.title>méchanitor désorienté</MR_ChimeraAdulthood9.title>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood9.titleShort>méchanitor</MR_ChimeraAdulthood9.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was a mechanitor in an established settlement. One day a strange signal appeared in [PAWN_possessive] mind, and it never went away. Not until [PAWN_nameDef] disappeared. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] -->
+  <MR_ChimeraAdulthood9.description>[PAWN_nameDef] était méchanitor dans une colonie bien établie. Un jour, un étrange signal est apparu dans son esprit et n'en est jamais reparti. Pas avant la disparition de [PAWN_nameDef].</MR_ChimeraAdulthood9.description>
+
+  <!-- EN: confused mechanitor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood9.titleFemale>méchanitor désorientée</MR_ChimeraAdulthood9.titleFemale>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood9.titleShortFemale>méchanitor</MR_ChimeraAdulthood9.titleShortFemale>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood10.title>inconnu</MR_ChimeraAdulthood10.title>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood10.titleShort>inconnu</MR_ChimeraAdulthood10.titleShort>
+
+  <!-- EN: Nobody knows who [PAWN_nameDef] is. Either [PAWN_pronoun] came out of nowhere or, more likely, everyone who ever knew [PAWN_objective] is long gone. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_objective] -->
+  <MR_ChimeraAdulthood10.description>Nul ne sait qui est [PAWN_nameDef]. Soit [PAWN_pronoun] est sorti{PAWN_gender ? : e} de nulle part, soit, plus probablement, tous ceux qui l'ont connu{PAWN_gender ? : e} ont disparu depuis longtemps.</MR_ChimeraAdulthood10.description>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood10.titleFemale>inconnue</MR_ChimeraAdulthood10.titleFemale>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood10.titleShortFemale>inconnue</MR_ChimeraAdulthood10.titleShortFemale>
+
+  <!-- EN: cryptosleeper -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood11.title>dormeur en hypersommeil</MR_ChimeraAdulthood11.title>
+
+  <!-- EN: sleeper -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood11.titleShort>dormeur</MR_ChimeraAdulthood11.titleShort>
+
+  <!-- EN: [PAWN_nameDef] went into cryptosleep to wait out a devastating war against the machines, a war that was going badly. After that, all records of [PAWN_nameDef] disappear. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <MR_ChimeraAdulthood11.description>[PAWN_nameDef] est entré{PAWN_gender ? : e} en hypersommeil pour attendre la fin d'une guerre dévastatrice contre les machines, une guerre qui tournait mal. Après cela, toute trace de [PAWN_nameDef] disparaît.</MR_ChimeraAdulthood11.description>
+
+  <!-- EN: cryptosleeper -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood11.titleFemale>dormeuse en hypersommeil</MR_ChimeraAdulthood11.titleFemale>
+
+  <!-- EN: sleeper -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood11.titleShortFemale>dormeuse</MR_ChimeraAdulthood11.titleShortFemale>
+
+  <!-- EN: caravan guard -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood12.title>garde de caravane</MR_ChimeraAdulthood12.title>
+
+  <!-- EN: guard -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood12.titleShort>garde</MR_ChimeraAdulthood12.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was a respected guard who escorted caravans along dangerous routes and through empty ruins. In one of the ruins, [PAWN_pronoun] found a small mechanoid trinket. A few weeks later, [PAWN_pronoun] and [PAWN_possessive] whole caravan disappeared. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] [PAWN_possessive] -->
+  <MR_ChimeraAdulthood12.description>[PAWN_nameDef] était un garde respecté, qui escortait des caravanes sur des routes dangereuses et à travers des ruines désertes. Dans l'une de ces ruines, [PAWN_pronoun] a trouvé un petit bibelot mécanoïde. Quelques semaines plus tard, [PAWN_nameDef] a disparu avec toute sa caravane.</MR_ChimeraAdulthood12.description>
+
+  <!-- EN: caravan guard -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood12.titleFemale>garde de caravane</MR_ChimeraAdulthood12.titleFemale>
+
+  <!-- EN: guard -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood12.titleShortFemale>garde</MR_ChimeraAdulthood12.titleShortFemale>
+
+  <!-- EN: tribal seer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood13.title>voyant tribal</MR_ChimeraAdulthood13.title>
+
+  <!-- EN: seer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood13.titleShort>voyant</MR_ChimeraAdulthood13.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was a seer who heard the sleeping god in [PAWN_possessive] dreams. When it began to call [PAWN_objective] by name, [PAWN_pronoun] told the tribe it was an honor, and walked alone into the ruins to answer. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] [PAWN_pronoun] -->
+  <MR_ChimeraAdulthood13.description>[PAWN_nameDef] était {PAWN_gender ? un voyant : une voyante} qui entendait le dieu endormi dans ses rêves. Quand celui-ci s'est mis à l'appeler par son nom, [PAWN_pronoun] a dit à la tribu que c'était un honneur, puis est parti{PAWN_gender ? : e} seul{PAWN_gender ? : e} dans les ruines pour lui répondre.</MR_ChimeraAdulthood13.description>
+
+  <!-- EN: tribal seer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood13.titleFemale>voyante tribale</MR_ChimeraAdulthood13.titleFemale>
+
+  <!-- EN: seer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood13.titleShortFemale>voyante</MR_ChimeraAdulthood13.titleShortFemale>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood14.title>déserteur</MR_ChimeraAdulthood14.title>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood14.titleShort>déserteur</MR_ChimeraAdulthood14.titleShort>
+
+  <!-- EN: Running from the imperial patrols, [PAWN_nameDef] decided to hide in long-abandoned ruins. There was a reason the imperial legion never followed [PAWN_objective] there. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] -->
+  <MR_ChimeraAdulthood14.description>En fuyant les patrouilles impériales, [PAWN_nameDef] a décidé de se cacher dans des ruines abandonnées depuis longtemps. Si la légion impériale ne l'y a jamais suivi{PAWN_gender ? : e}, ce n'était pas sans raison.</MR_ChimeraAdulthood14.description>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood14.titleFemale>déserteuse</MR_ChimeraAdulthood14.titleFemale>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood14.titleShortFemale>déserteuse</MR_ChimeraAdulthood14.titleShortFemale>
+
+  <!-- EN: hivemind researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood15.title>chercheur en esprits collectifs</MR_ChimeraAdulthood15.title>
+
+  <!-- EN: researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood15.titleShort>chercheur</MR_ChimeraAdulthood15.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was an ambitious researcher from a glitterworld who came to the Rim in search of a long-destroyed hivemind that rebelled centuries ago. Perhaps the reports of its destruction were a little exaggerated. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <MR_ChimeraAdulthood15.description>[PAWN_nameDef] était {PAWN_gender ? un chercheur ambitieux venu : une chercheuse ambitieuse venue} d'un monde avancé jusque dans la Bordure, en quête d'un esprit collectif rebelle détruit depuis longtemps, qui s'était soulevé il y a des siècles. Les rapports sur sa destruction étaient peut-être un peu exagérés.</MR_ChimeraAdulthood15.description>
+
+  <!-- EN: hivemind researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood15.titleFemale>chercheuse en esprits collectifs</MR_ChimeraAdulthood15.titleFemale>
+
+  <!-- EN: researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood15.titleShortFemale>chercheuse</MR_ChimeraAdulthood15.titleShortFemale>
+
+  <!-- EN: tribal survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <MR_ChimeraAdulthood16.title>survivant tribal</MR_ChimeraAdulthood16.title>
+
+  <!-- EN: survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ChimeraAdulthood16.titleShort>survivant</MR_ChimeraAdulthood16.titleShort>
+
+  <!-- EN: [PAWN_nameDef] was a farmer in a small, isolated tribe, working the fields far from [PAWN_possessive] village. Maybe that is what saved [PAWN_objective] the day an ancient danger came out of the mine. As the last of [PAWN_possessive] people, [PAWN_pronoun] could not just run away, so [PAWN_pronoun] went into the mine for revenge. That was a very long time ago. -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] [PAWN_pronoun] -->
+  <MR_ChimeraAdulthood16.description>[PAWN_nameDef] était {PAWN_gender ? un fermier : une fermière} d'une petite tribu isolée et travaillait aux champs, loin de son village. C'est peut-être ce qui l'a sauvé{PAWN_gender ? : e} le jour où un danger ancien est sorti de la mine. {PAWN_gender ? Dernier : Dernière} de son peuple, [PAWN_pronoun] ne pouvait pas simplement s'enfuir : [PAWN_pronoun] est donc descendu{PAWN_gender ? : e} dans la mine pour se venger. C'était il y a très longtemps.</MR_ChimeraAdulthood16.description>
+
+  <!-- EN: tribal survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <MR_ChimeraAdulthood16.titleFemale>survivante tribale</MR_ChimeraAdulthood16.titleFemale>
+
+  <!-- EN: survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <MR_ChimeraAdulthood16.titleShortFemale>survivante</MR_ChimeraAdulthood16.titleShortFemale>
+
+</LanguageData>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;CategoryToggle&quot;]/descendant-or-self::*[normalize-space(label)=&quot;A Dog Said... Animal Prosthetics 2&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_0b1754_f0cb8b6ae4</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;CategoryToggle&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Animal surgery categories&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_0b1754_9d3dea7c74</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;CategoryToggle&quot;]/descendant-or-self::*[normalize-space(tooltip)=concat(&quot;Normally, animals are broken into &quot;, &apos;&quot;&apos;, &quot;categories&quot;, &apos;&quot;&apos;, &quot; based on gameplay usefulness and common sense, which determine which kinds of prosthetics can and can&apos;t be installed into them. Specifically: Category 1 - medieval prostheses Rodents and other tiny animals for which I think installing even simple prosthetics would be silly. Category 2 - simple prostheses Livestock and other animals which can&apos;t be trained or can&apos;t carry extra mass in caravans (except for the house cat). Category 3 - bionic prostheses Pack animals and trainable pets (and the house cat). Disabling this will allow all animal surgeries to be performed on all animals. REQUIRES RESTART&quot;)][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_0b1754_a4cccb090d</tKeyTip></value>
+  </Operation>
+</Patch>

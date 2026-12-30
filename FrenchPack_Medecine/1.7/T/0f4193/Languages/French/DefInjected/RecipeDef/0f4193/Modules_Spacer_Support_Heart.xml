@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install resurrector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerResurrectorSupportModule_InstallHuman.label>installer un module ressusciteur</BM_SpacerResurrectorSupportModule_InstallHuman.label>
+
+  <!-- EN: Install a resurrector module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerResurrectorSupportModule_InstallHuman.description>Installer un module ressusciteur dans l'emplacement de soutien de la partie du corps.</BM_SpacerResurrectorSupportModule_InstallHuman.description>
+
+  <!-- EN: Installing resurrector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerResurrectorSupportModule_InstallHuman.jobString>Installe un module ressusciteur.</BM_SpacerResurrectorSupportModule_InstallHuman.jobString>
+
+  <!-- EN: install resurrector module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerResurrectorSupportModule_InstallHuman_Implant.label>installer un module ressusciteur</BM_SpacerResurrectorSupportModule_InstallHuman_Implant.label>
+
+  <!-- EN: Install a resurrector module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerResurrectorSupportModule_InstallHuman_Implant.description>Installer un module ressusciteur dans l'emplacement de soutien de la partie du corps.</BM_SpacerResurrectorSupportModule_InstallHuman_Implant.description>
+
+  <!-- EN: Installing resurrector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerResurrectorSupportModule_InstallHuman_Implant.jobString>Installe un module ressusciteur.</BM_SpacerResurrectorSupportModule_InstallHuman_Implant.jobString>
+
+  <!-- EN: remove resurrector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerResurrectorSupportModule_RemoveFromReplacement.label>retirer un module ressusciteur</BM_SpacerResurrectorSupportModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove resurrector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerResurrectorSupportModule_RemoveFromReplacement.description>Retirer un module ressusciteur.</BM_SpacerResurrectorSupportModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing resurrector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerResurrectorSupportModule_RemoveFromReplacement.jobString>Retire un module ressusciteur.</BM_SpacerResurrectorSupportModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: remove resurrector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerResurrectorSupportModule_RemoveFromNatural.label>retirer un module ressusciteur</BM_SpacerResurrectorSupportModule_RemoveFromNatural.label>
+
+  <!-- EN: Remove resurrector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerResurrectorSupportModule_RemoveFromNatural.description>Retirer un module ressusciteur.</BM_SpacerResurrectorSupportModule_RemoveFromNatural.description>
+
+  <!-- EN: Removing resurrector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerResurrectorSupportModule_RemoveFromNatural.jobString>Retire un module ressusciteur.</BM_SpacerResurrectorSupportModule_RemoveFromNatural.jobString>
+
+  <!-- EN: Insert resurrector mech serum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerResurrectorSupportModule_IncreaseFuel.label>insérer un mech-sérum de résurrection</BM_SpacerResurrectorSupportModule_IncreaseFuel.label>
+
+  <!-- EN: Insert a resurrector mech serum into the patient’s resurrector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerResurrectorSupportModule_IncreaseFuel.description>Insérer un mech-sérum de résurrection dans le module ressusciteur du patient.</BM_SpacerResurrectorSupportModule_IncreaseFuel.description>
+
+  <!-- EN: Inserting resurrector mech serum. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerResurrectorSupportModule_IncreaseFuel.jobString>Insère un mech-sérum de résurrection.</BM_SpacerResurrectorSupportModule_IncreaseFuel.jobString>
+
+  <!-- EN: Remove resurrector mech serum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerResurrectorSupportModule_DecreaseFuel.label>retirer un mech-sérum de résurrection</BM_SpacerResurrectorSupportModule_DecreaseFuel.label>
+
+  <!-- EN: Remove the resurrector mech serum from the patient’s resurrector module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerResurrectorSupportModule_DecreaseFuel.description>Retirer un mech-sérum de résurrection du module ressusciteur du patient.</BM_SpacerResurrectorSupportModule_DecreaseFuel.description>
+
+  <!-- EN: Removing resurrector mech serum. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerResurrectorSupportModule_DecreaseFuel.jobString>Retire un mech-sérum de résurrection.</BM_SpacerResurrectorSupportModule_DecreaseFuel.jobString>
+
+  <!-- EN: install resurrector module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <BM_SpacerResurrectorSupportModule_InstallAnimal.label>installer un module ressusciteur</BM_SpacerResurrectorSupportModule_InstallAnimal.label>
+
+  <!-- EN: Install a resurrector module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerResurrectorSupportModule_InstallAnimal.description>Installer un module ressusciteur dans l'emplacement de soutien de la partie du corps.</BM_SpacerResurrectorSupportModule_InstallAnimal.description>
+
+  <!-- EN: Installing resurrector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerResurrectorSupportModule_InstallAnimal.jobString>Installe un module ressusciteur.</BM_SpacerResurrectorSupportModule_InstallAnimal.jobString>
+
+  <!-- EN: install resurrector module. -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerResurrectorSupportModule_InstallAnimal_Implant.label>installer un module ressusciteur</BM_SpacerResurrectorSupportModule_InstallAnimal_Implant.label>
+
+  <!-- EN: Install a resurrector module into the body part's support module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerResurrectorSupportModule_InstallAnimal_Implant.description>Installer un module ressusciteur dans l'emplacement de soutien de la partie du corps.</BM_SpacerResurrectorSupportModule_InstallAnimal_Implant.description>
+
+  <!-- EN: Installing resurrector module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerResurrectorSupportModule_InstallAnimal_Implant.jobString>Installe un module ressusciteur.</BM_SpacerResurrectorSupportModule_InstallAnimal_Implant.jobString>
+
+</LanguageData>

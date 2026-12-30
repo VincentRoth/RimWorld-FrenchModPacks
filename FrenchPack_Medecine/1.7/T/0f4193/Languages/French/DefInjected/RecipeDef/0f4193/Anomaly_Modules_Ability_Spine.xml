@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install revenant vertebrae module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerRevenantVertebraeAbilityModule_InstallHuman.label>installer un module vertèbres de revenant</BM_SpacerRevenantVertebraeAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a revenant vertebrae module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRevenantVertebraeAbilityModule_InstallHuman.description>Installer un module vertèbres de revenant dans l'emplacement de capacité de la partie du corps.</BM_SpacerRevenantVertebraeAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing revenant vertebrae module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRevenantVertebraeAbilityModule_InstallHuman.jobString>Installe un module vertèbres de revenant.</BM_SpacerRevenantVertebraeAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove revenant vertebrae module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <BM_SpacerRevenantVertebraeAbilityModule_RemoveFromReplacement.label>retirer un module vertèbres de revenant</BM_SpacerRevenantVertebraeAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove revenant vertebrae module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRevenantVertebraeAbilityModule_RemoveFromReplacement.description>Retirer un module vertèbres de revenant.</BM_SpacerRevenantVertebraeAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing revenant vertebrae module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRevenantVertebraeAbilityModule_RemoveFromReplacement.jobString>Retire un module vertèbres de revenant.</BM_SpacerRevenantVertebraeAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install revenant vertebrae module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <BM_SpacerRevenantVertebraeAbilityModule_InstallAnimal.label>installer un module vertèbres de revenant</BM_SpacerRevenantVertebraeAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a revenant vertebrae module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerRevenantVertebraeAbilityModule_InstallAnimal.description>Installer un module vertèbres de revenant dans l'emplacement de capacité de la partie du corps.</BM_SpacerRevenantVertebraeAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing revenant vertebrae module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerRevenantVertebraeAbilityModule_InstallAnimal.jobString>Installe un module vertèbres de revenant.</BM_SpacerRevenantVertebraeAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

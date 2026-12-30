@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: vent heat -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <MR_ExostriderVent.label>évacuer la chaleur</MR_ExostriderVent.label>
+
+  <!-- EN: Release all the heat through the heat dispensers. While it lasts, the exostrider doesn't move or attack. The area around it heats up, affecting living creatures. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_ExostriderVent.description>Libère toute la chaleur par les diffuseurs thermiques. Pendant ce temps, l'exoplanétaire ne peut ni bouger ni attaquer. La zone autour de lui se réchauffe et affecte les créatures vivantes.</MR_ExostriderVent.description>
+
+  <!-- EN: stomp -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 5) max=22 -->
+  <MR_ExostriderStomp.label>piétinement</MR_ExostriderStomp.label>
+
+  <!-- EN: The exostrider raises its body and slams it on the ground, creating a shock wave that damages and stuns everyone within 2 tiles. Builds heat. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_ExostriderStomp.description>L'exoplanétaire soulève son corps et l'abat au sol, ce qui crée une onde de choc qui blesse et étourdit tout le monde à 2 cases à la ronde. Accumule de la chaleur.</MR_ExostriderStomp.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 4) max=22 -->
+  <MR_ExostriderJump.label>saut</MR_ExostriderJump.label>
+
+  <!-- EN: The exostrider jumps to the selected place and creates a shock wave on landing that damages and stuns everyone within 2 tiles. Needs at least 4 legs and builds heat. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_ExostriderJump.description>L'exoplanétaire saute à l'endroit choisi et crée à l'atterrissage une onde de choc qui blesse et étourdit tout le monde à 2 cases à la ronde. Nécessite au moins 4 jambes et accumule de la chaleur.</MR_ExostriderJump.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ExostriderJump.verbProperties.label>saut</MR_ExostriderJump.verbProperties.label>
+
+</LanguageData>

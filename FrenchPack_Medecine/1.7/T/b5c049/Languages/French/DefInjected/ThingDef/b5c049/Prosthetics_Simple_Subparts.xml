@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prosthetic animal hand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SimpleProstheticHandAnimal.label>prothèse de main animale</SimpleProstheticHandAnimal.label>
+
+  <!-- EN: An animal hand prosthesis. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's hand. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProstheticHandAnimal.description>Une prothèse de main animale. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie main animale. Convient à tous les animaux.</SimpleProstheticHandAnimal.description>
+
+  <!-- EN: prosthetic animal finger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SimpleProstheticFingerAnimal.label>prothèse de doigt animale</SimpleProstheticFingerAnimal.label>
+
+  <!-- EN: Archaic and crude replacement for lost animal fingers. Not terribly efficient and certainly not comfortable, but gets the job done. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProstheticFingerAnimal.description>Un remplacement archaïque et grossier pour les doigts perdus d'un animal. Pas très efficace et certainement pas confortable, mais il fait le travail. Convient à tous les animaux.</SimpleProstheticFingerAnimal.description>
+
+  <!-- EN: prosthetic animal foot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SimpleProstheticFootAnimal.label>prothèse de pied animale</SimpleProstheticFootAnimal.label>
+
+  <!-- EN: An animal foot prosthesis. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's foot. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProstheticFootAnimal.description>Une prothèse de pied animale. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à un vrai pied animal. Convient à tous les animaux.</SimpleProstheticFootAnimal.description>
+
+  <!-- EN: prosthetic animal toe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SimpleProstheticToeAnimal.label>prothèse d'orteil animale</SimpleProstheticToeAnimal.label>
+
+  <!-- EN: Archaic and crude replacement for lost animal toes. Inefficient and uncomfortable, they generate a lot of noise while walking, but they get the job done. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProstheticToeAnimal.description>Un remplacement archaïque et grossier pour les orteils perdus d'un animal. Inefficace et inconfortable, il fait beaucoup de bruit à la marche, mais il fait le travail. Convient à tous les animaux.</SimpleProstheticToeAnimal.description>
+
+  <!-- EN: prosthetic animal paw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <SimpleProstheticPawAnimal.label>prothèse de patte animale</SimpleProstheticPawAnimal.label>
+
+  <!-- EN: An animal paw prosthesis. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's paw. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProstheticPawAnimal.description>Une prothèse de patte animale. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie patte animale. Convient à tous les animaux.</SimpleProstheticPawAnimal.description>
+
+  <!-- EN: prosthetic animal hoof -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SimpleProstheticHoofAnimal.label>prothèse de sabot animale</SimpleProstheticHoofAnimal.label>
+
+  <!-- EN: An animal hoof prosthesis. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's hoof. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProstheticHoofAnimal.description>Une prothèse de sabot animale. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à un vrai sabot animal. Convient à tous les animaux.</SimpleProstheticHoofAnimal.description>
+
+  <!-- EN: prosthetic animal claw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <SimpleProstheticClawAnimal.label>prothèse de griffe animale</SimpleProstheticClawAnimal.label>
+
+  <!-- EN: An animal claw prosthesis. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's claw. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProstheticClawAnimal.description>Une prothèse de griffe animale. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie griffe animale. Convient à tous les animaux.</SimpleProstheticClawAnimal.description>
+
+</LanguageData>

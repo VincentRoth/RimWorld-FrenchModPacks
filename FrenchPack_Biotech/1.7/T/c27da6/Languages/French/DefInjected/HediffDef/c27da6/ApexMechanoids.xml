@@ -1,0 +1,824 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: vassal's stoicshell -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechSkinVassal.label>carapace stoïque de vassal</MR_MechSkinVassal.label>
+
+  <!-- EN: a vassal's stoicshell -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechSkinVassal.labelNoun>une carapace stoïque de vassal</MR_MechSkinVassal.labelNoun>
+
+  <!-- EN: Once a strong officer of the mechhive army, this Vassal was turned into a robust and elegant skin replacement. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechSkinVassal.description>Jadis officier redoutable de l'armée de la ruche mécanoïde, ce vassal est devenu un substitut de peau robuste et élégant.</MR_MechSkinVassal.description>
+
+  <!-- EN: biomechanical stoicshell -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinVassal.modExtensions.0.label>carapace stoïque biomécanique</MR_MechSkinVassal.modExtensions.0.label>
+
+  <!-- EN: Once a strong officer of the mechhive army, this mechanoid was turned into a robust and elegant skin replacement. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinVassal.modExtensions.0.description>Jadis officier redoutable de l'armée de la ruche mécanoïde, ce mécanoïde est devenu un substitut de peau robuste et élégant.</MR_MechSkinVassal.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinVassal.modExtensions.1.modName>Apex Mechanoids</MR_MechSkinVassal.modExtensions.1.modName>
+
+  <!-- EN: Vassal -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechSkinVassal.modExtensions.1.mech>vassal</MR_MechSkinVassal.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechSkinVassal.stages.uncontrolled.label>non contrôlé</MR_MechSkinVassal.stages.uncontrolled.label>
+
+  <!-- EN: mantis's reflex core -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechHeartMantis.label>noyau réflexe de mante</MR_MechHeartMantis.label>
+
+  <!-- EN: a mantis's reflex core -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechHeartMantis.labelNoun>un noyau réflexe de mante</MR_MechHeartMantis.labelNoun>
+
+  <!-- EN: A bionic heart built from a Mantis. This distant scyther variant is a perfect melee fighting machine. The implant honors its heritage and helps its owner repay every enemy who dares to attack them. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechHeartMantis.description>Un cœur bionique construit à partir d'une mante. Cette lointaine variante du faucheur est une parfaite machine de combat au corps à corps. L'implant fait honneur à son héritage et aide son porteur à rendre coup pour coup à tout ennemi qui ose l'attaquer.</MR_MechHeartMantis.description>
+
+  <!-- EN: biomechanical reflex core -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartMantis.modExtensions.0.label>noyau réflexe biomécanique</MR_MechHeartMantis.modExtensions.0.label>
+
+  <!-- EN: A bionic heart built from a melee mechanoid, a distant scyther variant and a perfect fighting machine. The implant honors its heritage and helps its owner repay every enemy who dares to attack them. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartMantis.modExtensions.0.description>Un cœur bionique construit à partir d'une machine de mêlée, lointaine variante du faucheur et parfaite unité de combat au corps à corps. L'implant fait honneur à son héritage et aide son porteur à rendre coup pour coup à tout ennemi qui ose l'attaquer.</MR_MechHeartMantis.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartMantis.modExtensions.1.modName>Apex Mechanoids</MR_MechHeartMantis.modExtensions.1.modName>
+
+  <!-- EN: Mantis -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartMantis.modExtensions.1.mech>mante</MR_MechHeartMantis.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechHeartMantis.stages.uncontrolled.label>non contrôlé</MR_MechHeartMantis.stages.uncontrolled.label>
+
+  <!-- EN: pulse's resonator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechHeartPulse.label>résonateur d'impulsion</MR_MechHeartPulse.label>
+
+  <!-- EN: a pulse's resonator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechHeartPulse.labelNoun>un résonateur d'impulsion</MR_MechHeartPulse.labelNoun>
+
+  <!-- EN: A strong acoustic resonator, rebuilt from a defeated Pulse. It is a vital escape measure: when its owner is in danger, it automatically emits a strong stun pulse around them, winning precious seconds to attack or escape. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechHeartPulse.description>Un puissant résonateur acoustique, reconstruit à partir d'une impulsion vaincue. C'est un moyen d'évasion vital : quand son porteur est en danger, il émet automatiquement autour de lui une forte impulsion paralysante, ce qui lui fait gagner de précieuses secondes pour attaquer ou fuir.</MR_MechHeartPulse.description>
+
+  <!-- EN: biomechanical resonator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartPulse.modExtensions.0.label>résonateur biomécanique</MR_MechHeartPulse.modExtensions.0.label>
+
+  <!-- EN: A strong acoustic resonator, rebuilt from a defeated mechanoid breacher. It is a vital escape measure: when its owner is in danger, it automatically emits a strong stun pulse around them, winning precious seconds to attack or escape. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartPulse.modExtensions.0.description>Un puissant résonateur acoustique, reconstruit à partir d'un mécanoïde de brèche vaincu. C'est un moyen d'évasion vital : quand son porteur est en danger, il émet automatiquement autour de lui une forte impulsion paralysante, ce qui lui fait gagner de précieuses secondes pour attaquer ou fuir.</MR_MechHeartPulse.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartPulse.modExtensions.1.modName>Apex Mechanoids</MR_MechHeartPulse.modExtensions.1.modName>
+
+  <!-- EN: Pulse -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartPulse.modExtensions.1.mech>impulsion</MR_MechHeartPulse.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechHeartPulse.stages.uncontrolled.label>non contrôlé</MR_MechHeartPulse.stages.uncontrolled.label>
+
+  <!-- EN: lasher's pheromone emitters -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechEarLasher.label>émetteurs de phéromones de fouetteur</MR_MechEarLasher.label>
+
+  <!-- EN: lasher's pheromone emitters -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechEarLasher.labelNoun>émetteurs de phéromones de fouetteur</MR_MechEarLasher.labelNoun>
+
+  <!-- EN: The Lasher's cruel design and pheromone protocols are incredibly efficient at making animals cooperate. Its brutal nature now serves a better cause for its new owner, in the form of an ear. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEarLasher.description>La conception cruelle du fouetteur et ses protocoles à phéromones sont d'une efficacité incroyable pour faire coopérer les animaux. Sa nature brutale sert désormais une meilleure cause pour son nouveau porteur, sous la forme d'une oreille.</MR_MechEarLasher.description>
+
+  <!-- EN: biomechanical pheromone emitters -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarLasher.modExtensions.0.label>émetteurs de phéromones biomécaniques</MR_MechEarLasher.modExtensions.0.label>
+
+  <!-- EN: A mechanoid animal handler's cruel design and pheromone protocols are incredibly efficient at making animals cooperate. Its brutal nature now serves a better cause for its new owner, in the form of an ear. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarLasher.modExtensions.0.description>La conception cruelle d'un mécanoïde dresseur et ses protocoles à phéromones sont d'une efficacité incroyable pour faire coopérer les animaux. Sa nature brutale sert désormais une meilleure cause pour son nouveau porteur, sous la forme d'une oreille.</MR_MechEarLasher.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarLasher.modExtensions.1.modName>Apex Mechanoids</MR_MechEarLasher.modExtensions.1.modName>
+
+  <!-- EN: Lasher -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEarLasher.modExtensions.1.mech>fouetteur</MR_MechEarLasher.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEarLasher.stages.uncontrolled.label>non contrôlé</MR_MechEarLasher.stages.uncontrolled.label>
+
+  <!-- EN: javelin's shock absorbers -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechKidneyJavelin.label>amortisseurs de javelot</MR_MechKidneyJavelin.label>
+
+  <!-- EN: javelin's shock absorbers -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechKidneyJavelin.labelNoun>amortisseurs de javelot</MR_MechKidneyJavelin.labelNoun>
+
+  <!-- EN: The intact shock absorbers of a fallen Javelin, fitted inside the human body. They constantly generate mechanites that form a thin shield over the skin, absorbing explosive damage on behalf of their owner and dying in the process. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechKidneyJavelin.description>Les amortisseurs intacts d'un javelot abattu, intégrés au corps humain. Ils produisent en permanence des mécanites qui forment un mince bouclier sur la peau, absorbent les dégâts explosifs à la place de leur porteur et meurent dans l'opération.</MR_MechKidneyJavelin.description>
+
+  <!-- EN: biomechanical shock absorbers -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyJavelin.modExtensions.0.label>amortisseurs biomécaniques</MR_MechKidneyJavelin.modExtensions.0.label>
+
+  <!-- EN: The intact shock absorbers of a fallen mechanoid missile carrier, fitted inside the human body. They constantly generate mechanites that form a thin shield over the skin, absorbing explosive damage on behalf of their owner and dying in the process. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyJavelin.modExtensions.0.description>Les amortisseurs intacts d'un mécanoïde porte-missiles abattu, intégrés au corps humain. Ils produisent en permanence des mécanites qui forment un mince bouclier sur la peau, absorbent les dégâts explosifs à la place de leur porteur et meurent dans l'opération.</MR_MechKidneyJavelin.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyJavelin.modExtensions.1.modName>Apex Mechanoids</MR_MechKidneyJavelin.modExtensions.1.modName>
+
+  <!-- EN: Javelin -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechKidneyJavelin.modExtensions.1.mech>javelot</MR_MechKidneyJavelin.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechKidneyJavelin.stages.uncontrolled.label>non contrôlé</MR_MechKidneyJavelin.stages.uncontrolled.label>
+
+  <!-- EN: ravager's heat sink -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechLiverRavager.label>dissipateur thermique de ravageur</MR_MechLiverRavager.label>
+
+  <!-- EN: a ravager's heat sink -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechLiverRavager.labelNoun>un dissipateur thermique de ravageur</MR_MechLiverRavager.labelNoun>
+
+  <!-- EN: The pinnacle of mechanoid design, this heat dissipation unit was once used to cool the giant Ravager's weapon, capable of great destruction. Now it helps its owner recover from heatstroke and neural heat by venting the excess out of their body. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLiverRavager.description>Sommet de la conception mécanoïde, cette unité de dissipation thermique refroidissait jadis l'arme du ravageur géant, capable de grandes destructions. Elle aide désormais son porteur à se remettre des coups de chaleur et de l'échauffement neuronal en évacuant l'excédent hors de son corps.</MR_MechLiverRavager.description>
+
+  <!-- EN: biomechanical heat sink -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverRavager.modExtensions.0.label>dissipateur thermique biomécanique</MR_MechLiverRavager.modExtensions.0.label>
+
+  <!-- EN: The pinnacle of mechanoid design, this heat dissipation unit was once used to cool a giant mechanoid's weapon, capable of great destruction. Now it helps its owner recover from heatstroke and neural heat by venting the excess out of their body. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverRavager.modExtensions.0.description>Sommet de la conception mécanoïde, cette unité de dissipation thermique refroidissait jadis l'arme d'un mécanoïde géant, capable de grandes destructions. Elle aide désormais son porteur à se remettre des coups de chaleur et de l'échauffement neuronal en évacuant l'excédent hors de son corps.</MR_MechLiverRavager.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverRavager.modExtensions.1.modName>Apex Mechanoids</MR_MechLiverRavager.modExtensions.1.modName>
+
+  <!-- EN: Ravager -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLiverRavager.modExtensions.1.mech>ravageur</MR_MechLiverRavager.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLiverRavager.stages.uncontrolled.label>non contrôlé</MR_MechLiverRavager.stages.uncontrolled.label>
+
+  <!-- EN: conqueror's overcharge processor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <MR_MechBrainConqueror.label>processeur de surcharge de conquérant</MR_MechBrainConqueror.label>
+
+  <!-- EN: a conqueror's overcharge processor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <MR_MechBrainConqueror.labelNoun>un processeur de surcharge de conquérant</MR_MechBrainConqueror.labelNoun>
+
+  <!-- EN: A processor ripped from a Conqueror as a trophy, now turned into a synapse reinforcer. It lets its owner process information at a mechanoid level, often leaving the body struggling to catch up. However, when active, the machinery inside the brain overheats, boiling the owner's blood and organs and making it impossible to use for long. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainConqueror.description>Un processeur arraché comme trophée à un conquérant, désormais transformé en renforçateur de synapses. Il permet à son porteur de traiter l'information au niveau d'un mécanoïde, laissant souvent le corps à la traîne. Cependant, une fois active, la machinerie logée dans le cerveau surchauffe, fait bouillir le sang et les organes de son porteur et ne peut pas être utilisée longtemps.</MR_MechBrainConqueror.description>
+
+  <!-- EN: biomechanical overcharge processor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainConqueror.modExtensions.0.label>processeur de surcharge biomécanique</MR_MechBrainConqueror.modExtensions.0.label>
+
+  <!-- EN: A processor ripped from a mechanoid commander as a trophy, now turned into a synapse reinforcer. It lets its owner process information at a mechanoid level, often leaving the body struggling to catch up. However, when active, the machinery inside the brain overheats, boiling the owner's blood and organs and making it impossible to use for long. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainConqueror.modExtensions.0.description>Un processeur arraché comme trophée à un commandant mécanoïde, désormais transformé en renforçateur de synapses. Il permet à son porteur de traiter l'information au niveau d'un mécanoïde, laissant souvent le corps à la traîne. Cependant, une fois active, la machinerie logée dans le cerveau surchauffe, fait bouillir le sang et les organes de son porteur et ne peut pas être utilisée longtemps.</MR_MechBrainConqueror.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainConqueror.modExtensions.1.modName>Apex Mechanoids</MR_MechBrainConqueror.modExtensions.1.modName>
+
+  <!-- EN: Conqueror -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainConqueror.modExtensions.1.mech>conquérant</MR_MechBrainConqueror.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainConqueror.stages.uncontrolled.label>non contrôlé</MR_MechBrainConqueror.stages.uncontrolled.label>
+
+  <!-- EN: tinker's repair arms -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechMuscleTinker.label>bras de réparation de bricoleur</MR_MechMuscleTinker.label>
+
+  <!-- EN: tinker's repair arms -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechMuscleTinker.labelNoun>bras de réparation de bricoleur</MR_MechMuscleTinker.labelNoun>
+
+  <!-- EN: A Tinker's pair of repair arms, first created to keep the mechanoid army in working order during active deployment. They now belong to a new owner, but their purpose remains the same. Each repair of a mechanoid or cyborg unit uses up steel, so the arms need frequent refills. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleTinker.description>La paire de bras de réparation d'un bricoleur, créée à l'origine pour maintenir l'armée mécanoïde en état de marche pendant les déploiements. Elle a un nouveau propriétaire, mais sa fonction reste la même. Chaque réparation d'un mécanoïde ou d'un cyborg consomme de l'acier : les bras doivent donc être souvent réapprovisionnés.</MR_MechMuscleTinker.description>
+
+  <!-- EN: biomechanical repair arms -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleTinker.modExtensions.0.label>bras de réparation biomécaniques</MR_MechMuscleTinker.modExtensions.0.label>
+
+  <!-- EN: A mechanoid engineer's pair of repair arms, first created to keep the mechanoid army in working order during active deployment. They now belong to a new owner, but their purpose remains the same. Each repair of a mechanoid or cyborg unit uses up steel, so the arms need frequent refills. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleTinker.modExtensions.0.description>La paire de bras de réparation d'un ingénieur mécanoïde, créée à l'origine pour maintenir l'armée mécanoïde en état de marche pendant les déploiements. Elle a un nouveau propriétaire, mais sa fonction reste la même. Chaque réparation d'un mécanoïde ou d'un cyborg consomme de l'acier : les bras doivent donc être souvent réapprovisionnés.</MR_MechMuscleTinker.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleTinker.modExtensions.1.modName>Apex Mechanoids</MR_MechMuscleTinker.modExtensions.1.modName>
+
+  <!-- EN: Tinker -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleTinker.modExtensions.1.mech>bricoleur</MR_MechMuscleTinker.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleTinker.stages.uncontrolled.label>non contrôlé</MR_MechMuscleTinker.stages.uncontrolled.label>
+
+  <!-- EN: gazer's sun emitter -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechJawGazer.label>émetteur solaire de scrutateur</MR_MechJawGazer.label>
+
+  <!-- EN: a gazer's sun emitter -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechJawGazer.labelNoun>un émetteur solaire de scrutateur</MR_MechJawGazer.labelNoun>
+
+  <!-- EN: The unstable weapon core of a giant Gazer, extracted from its eye. Due to its miniaturization, it can no longer maintain a straight line of fire and instead sends waves of fire out around its owner. Nobody is safe from the heat in the area of its attack once it is active. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJawGazer.description>Le noyau d'arme instable d'un scrutateur géant, extrait de son œil. Miniaturisé, il ne peut plus maintenir une ligne de tir droite et projette à la place des vagues de feu autour de son porteur. Une fois actif, personne n'est à l'abri de la chaleur dans sa zone d'attaque.</MR_MechJawGazer.description>
+
+  <!-- EN: biomechanical sun emitter -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawGazer.modExtensions.0.label>émetteur solaire biomécanique</MR_MechJawGazer.modExtensions.0.label>
+
+  <!-- EN: The unstable weapon core of a giant mechanoid, extracted from its eye. Due to its miniaturization, it can no longer maintain a straight line of fire and instead sends waves of fire out around its owner. Nobody is safe from the heat in the area of its attack once it is active. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawGazer.modExtensions.0.description>Le noyau d'arme instable d'un mécanoïde géant, extrait de son œil. Miniaturisé, il ne peut plus maintenir une ligne de tir droite et projette à la place des vagues de feu autour de son porteur. Une fois actif, personne n'est à l'abri de la chaleur dans sa zone d'attaque.</MR_MechJawGazer.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawGazer.modExtensions.1.modName>Apex Mechanoids</MR_MechJawGazer.modExtensions.1.modName>
+
+  <!-- EN: Gazer -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawGazer.modExtensions.1.mech>scrutateur</MR_MechJawGazer.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJawGazer.stages.uncontrolled.label>non contrôlé</MR_MechJawGazer.stages.uncontrolled.label>
+
+  <!-- EN: siren's vocal cords -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechJawSiren.label>cordes vocales de sirène</MR_MechJawSiren.label>
+
+  <!-- EN: siren's vocal cords -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechJawSiren.labelNoun>cordes vocales de sirène</MR_MechJawSiren.labelNoun>
+
+  <!-- EN: A vocal cord replacement with built-in psychic emitters, originally belonging to a Siren. Those who hear its call are enchanted and switch sides for a moment, unable to resist the will of its owner, unless their minds are deaf to psychic phenomena. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJawSiren.description>Un remplacement de cordes vocales doté d'émetteurs psychiques intégrés, ayant appartenu à une sirène. Ceux qui entendent son appel sont envoûtés et changent de camp un instant, incapables de résister à la volonté de son porteur, à moins que leur esprit ne soit hermétique aux phénomènes psychiques.</MR_MechJawSiren.description>
+
+  <!-- EN: biomechanical vocal cords -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSiren.modExtensions.0.label>cordes vocales biomécaniques</MR_MechJawSiren.modExtensions.0.label>
+
+  <!-- EN: A vocal cord replacement with built-in psychic emitters, originally belonging to a psychic mechanoid. Those who hear its call are enchanted and switch sides for a moment, unable to resist the will of its owner, unless their minds are deaf to psychic phenomena. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSiren.modExtensions.0.description>Un remplacement de cordes vocales doté d'émetteurs psychiques intégrés, ayant appartenu à un mécanoïde psychique. Ceux qui entendent son appel sont envoûtés et changent de camp un instant, incapables de résister à la volonté de son porteur, à moins que leur esprit ne soit hermétique aux phénomènes psychiques.</MR_MechJawSiren.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSiren.modExtensions.2.modName>Apex Mechanoids</MR_MechJawSiren.modExtensions.2.modName>
+
+  <!-- EN: Siren -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawSiren.modExtensions.2.mech>sirène</MR_MechJawSiren.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJawSiren.stages.uncontrolled.label>non contrôlé</MR_MechJawSiren.stages.uncontrolled.label>
+
+  <!-- EN: jaw and neck -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechJawAegis.comps.HediffComp_BareArmor.zones.0.label>mâchoire et cou</MR_MechJawAegis.comps.HediffComp_BareArmor.zones.0.label>
+
+  <!-- EN: aegis's ballistic collar -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechJawAegis.label>collier balistique d'égide</MR_MechJawAegis.label>
+
+  <!-- EN: an aegis's ballistic collar -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechJawAegis.labelNoun>un collier balistique d'égide</MR_MechJawAegis.labelNoun>
+
+  <!-- EN: Precisely cut shards of an Aegis's mighty shield form a collar-like plating that covers the neck and the lower part of the head, offering great protection against attacks on those areas. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJawAegis.description>Des éclats taillés avec précision dans le puissant bouclier d'une égide forment un blindage en collier qui couvre le cou et le bas de la tête et offre une grande protection contre les attaques visant ces zones.</MR_MechJawAegis.description>
+
+  <!-- EN: biomechanical ballistic collar -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawAegis.modExtensions.0.label>collier balistique biomécanique</MR_MechJawAegis.modExtensions.0.label>
+
+  <!-- EN: Precisely cut shards of a mechanoid shield-bearer's mighty shield form a collar-like plating that covers the neck and the lower part of the head, offering great protection against attacks on those areas. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawAegis.modExtensions.0.description>Des éclats taillés avec précision dans le puissant bouclier d'un mécanoïde porte-bouclier forment un blindage en collier qui couvre le cou et le bas de la tête et offre une grande protection contre les attaques visant ces zones.</MR_MechJawAegis.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawAegis.modExtensions.1.modName>Apex Mechanoids</MR_MechJawAegis.modExtensions.1.modName>
+
+  <!-- EN: Aegis -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawAegis.modExtensions.1.mech>égide</MR_MechJawAegis.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJawAegis.stages.uncontrolled.label>non contrôlé</MR_MechJawAegis.stages.uncontrolled.label>
+
+  <!-- EN: Extra health for this body part. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_AegisCollarHpNeck.description>Points de vie supplémentaires pour cette partie du corps.</MR_AegisCollarHpNeck.description>
+
+  <!-- EN: ballistic collar -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_AegisCollarHpNeck.label>collier balistique</MR_AegisCollarHpNeck.label>
+
+  <!-- EN: ballistic collar -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_AegisCollarHpNeck.labelNoun>collier balistique</MR_AegisCollarHpNeck.labelNoun>
+
+  <!-- EN: dominus's duel cortex -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechBrainDominus.label>cortex de duel de dominus</MR_MechBrainDominus.label>
+
+  <!-- EN: a dominus's duel cortex -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechBrainDominus.labelNoun>un cortex de duel de dominus</MR_MechBrainDominus.labelNoun>
+
+  <!-- EN: The psychic presence of the Dominus still lingers inside this brain implant. It teaches its owner the art of the duel: they pick a target, and neither can rest until one of them is dead or downed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainDominus.description>La présence psychique du dominus subsiste dans cet implant cérébral. Elle enseigne à son porteur l'art du duel : il choisit une cible, et aucun des deux n'a de repos tant que l'un d'eux n'est pas mort ou à terre.</MR_MechBrainDominus.description>
+
+  <!-- EN: biomechanical duel cortex -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainDominus.modExtensions.0.label>cortex de duel biomécanique</MR_MechBrainDominus.modExtensions.0.label>
+
+  <!-- EN: The psychic presence of a mechanoid lord still lingers inside this brain implant. It teaches its owner the art of the duel: they pick a target, and neither can rest until one of them is dead or downed. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainDominus.modExtensions.0.description>La présence psychique d'un seigneur mécanoïde subsiste dans cet implant cérébral. Elle enseigne à son porteur l'art du duel : il choisit une cible, et aucun des deux n'a de repos tant que l'un d'eux n'est pas mort ou à terre.</MR_MechBrainDominus.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainDominus.modExtensions.1.modName>Apex Mechanoids</MR_MechBrainDominus.modExtensions.1.modName>
+
+  <!-- EN: Dominus -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainDominus.modExtensions.1.mech>dominus</MR_MechBrainDominus.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainDominus.stages.uncontrolled.label>non contrôlé</MR_MechBrainDominus.stages.uncontrolled.label>
+
+  <!-- EN: celerus's skip cortex -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechBrainCelerus.label>cortex de téléportation de celerus</MR_MechBrainCelerus.label>
+
+  <!-- EN: a celerus's skip cortex -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechBrainCelerus.labelNoun>un cortex de téléportation de celerus</MR_MechBrainCelerus.labelNoun>
+
+  <!-- EN: The psychic presence of the Celerus still lingers inside this brain implant. It teaches its owner the ability to warp space, to escape or advance toward the enemy in the blink of an eye. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainCelerus.description>La présence psychique du celerus subsiste dans cet implant cérébral. Elle enseigne à son porteur l'art de déformer l'espace, pour fuir ou fondre sur l'ennemi en un clin d'œil.</MR_MechBrainCelerus.description>
+
+  <!-- EN: biomechanical skip cortex -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainCelerus.modExtensions.0.label>cortex de téléportation biomécanique</MR_MechBrainCelerus.modExtensions.0.label>
+
+  <!-- EN: The psychic presence of a swift mechanoid lord still lingers inside this brain implant. It teaches its owner the ability to warp space, to escape or advance toward the enemy in the blink of an eye. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainCelerus.modExtensions.0.description>La présence psychique d'un seigneur mécanoïde véloce subsiste dans cet implant cérébral. Elle enseigne à son porteur l'art de déformer l'espace, pour fuir ou fondre sur l'ennemi en un clin d'œil.</MR_MechBrainCelerus.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainCelerus.modExtensions.1.modName>Apex Mechanoids</MR_MechBrainCelerus.modExtensions.1.modName>
+
+  <!-- EN: Celerus -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainCelerus.modExtensions.1.mech>celerus</MR_MechBrainCelerus.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainCelerus.stages.uncontrolled.label>non contrôlé</MR_MechBrainCelerus.stages.uncontrolled.label>
+
+  <!-- EN: haze's tox depository -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechLungHaze.label>réservoir tox de brume</MR_MechLungHaze.label>
+
+  <!-- EN: a haze's tox depository -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechLungHaze.labelNoun>un réservoir tox de brume</MR_MechLungHaze.labelNoun>
+
+  <!-- EN: A Haze's acid synthesizer, attached to a bionic lung. It lets its owner spew toxins directly at advancing enemies, filling their bodies with acid that corrodes both flesh and metal, and leaving a polluted trail on the ground. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLungHaze.description>Le synthétiseur d'acide d'une brume, fixé à un poumon bionique. Il permet à son porteur de cracher des toxines directement sur les ennemis qui avancent, emplissant leur corps d'un acide qui corrode la chair comme le métal et laissant au sol une traînée de pollution.</MR_MechLungHaze.description>
+
+  <!-- EN: biomechanical tox depository -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungHaze.modExtensions.0.label>réservoir tox biomécanique</MR_MechLungHaze.modExtensions.0.label>
+
+  <!-- EN: A toxic mechanoid's acid synthesizer, attached to a bionic lung. It lets its owner spew toxins directly at advancing enemies, filling their bodies with acid that corrodes both flesh and metal, and leaving a polluted trail on the ground. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungHaze.modExtensions.0.description>Le synthétiseur d'acide d'un mécanoïde toxique, fixé à un poumon bionique. Il permet à son porteur de cracher des toxines directement sur les ennemis qui avancent, emplissant leur corps d'un acide qui corrode la chair comme le métal et laissant au sol une traînée de pollution.</MR_MechLungHaze.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungHaze.modExtensions.1.modName>Apex Mechanoids</MR_MechLungHaze.modExtensions.1.modName>
+
+  <!-- EN: Haze -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungHaze.modExtensions.1.mech>brume</MR_MechLungHaze.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLungHaze.stages.uncontrolled.label>non contrôlé</MR_MechLungHaze.stages.uncontrolled.label>
+
+  <!-- EN: frostivus's cryo depository -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechLungFrostivus.label>réservoir cryogénique de frostivus</MR_MechLungFrostivus.label>
+
+  <!-- EN: a frostivus's cryo depository -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <MR_MechLungFrostivus.labelNoun>un réservoir cryogénique de frostivus</MR_MechLungFrostivus.labelNoun>
+
+  <!-- EN: A Frostivus's hyper-coolant reservoir, attached to a bionic lung. It lets its owner breathe frost directly at advancing enemies, covering them with ice that both damages and slows them, and leaving a trail of snow on the ground. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLungFrostivus.description>Le réservoir d'hyper-réfrigérant d'un frostivus, fixé à un poumon bionique. Il permet à son porteur de souffler du givre directement sur les ennemis qui avancent, les couvrant d'une glace qui les blesse et les ralentit, et laissant au sol une traînée de neige.</MR_MechLungFrostivus.description>
+
+  <!-- EN: biomechanical cryo depository -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungFrostivus.modExtensions.0.label>réservoir cryogénique biomécanique</MR_MechLungFrostivus.modExtensions.0.label>
+
+  <!-- EN: A frost mechanoid's hyper-coolant reservoir, attached to a bionic lung. It lets its owner breathe frost directly at advancing enemies, covering them with ice that both damages and slows them, and leaving a trail of snow on the ground. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungFrostivus.modExtensions.0.description>Le réservoir d'hyper-réfrigérant d'un mécanoïde de givre, fixé à un poumon bionique. Il permet à son porteur de souffler du givre directement sur les ennemis qui avancent, les couvrant d'une glace qui les blesse et les ralentit, et laissant au sol une traînée de neige.</MR_MechLungFrostivus.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungFrostivus.modExtensions.1.modName>Apex Mechanoids</MR_MechLungFrostivus.modExtensions.1.modName>
+
+  <!-- EN: Frostivus -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLungFrostivus.modExtensions.1.mech>frostivus</MR_MechLungFrostivus.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLungFrostivus.stages.uncontrolled.label>non contrôlé</MR_MechLungFrostivus.stages.uncontrolled.label>
+
+  <!-- EN: sun pulse -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MR_SunPulsing.label>impulsion solaire</MR_SunPulsing.label>
+
+  <!-- EN: Sending out waves of heat. Can't move until it ends. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_SunPulsing.description>Émet des vagues de chaleur. Ne peut pas bouger avant la fin.</MR_SunPulsing.description>
+
+  <!-- EN: sun pulse -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MR_SunPulsing.labelNoun>impulsion solaire</MR_SunPulsing.labelNoun>
+
+  <!-- EN: charmed -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_SirenCharmed.label>envoûtement</MR_SirenCharmed.label>
+
+  <!-- EN: Fighting for the siren's side until the call fades. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_SirenCharmed.description>Combat dans le camp de la sirène jusqu'à ce que l'appel s'estompe.</MR_SirenCharmed.description>
+
+  <!-- EN: charmed -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_SirenCharmed.labelNoun>envoûtement</MR_SirenCharmed.labelNoun>
+
+  <!-- EN: dueling -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_Dueling.label>en duel</MR_Dueling.label>
+
+  <!-- EN: Deals more damage to the opponent and takes less from everyone else. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_Dueling.description>Inflige plus de dégâts à son adversaire et en subit moins de tous les autres.</MR_Dueling.description>
+
+  <!-- EN: dueling -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_Dueling.labelNoun>en duel</MR_Dueling.labelNoun>
+
+  <!-- EN: duel victory -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_DuelVictory.label>victoire en duel</MR_DuelVictory.label>
+
+  <!-- EN: Deals more damage for a while after winning a duel. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_DuelVictory.description>Inflige plus de dégâts pendant un moment après avoir remporté un duel.</MR_DuelVictory.description>
+
+  <!-- EN: duel victory -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_DuelVictory.labelNoun>victoire en duel</MR_DuelVictory.labelNoun>
+
+  <!-- EN: duel exhaustion -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_DuelExhaustion.label>épuisement de duel</MR_DuelExhaustion.label>
+
+  <!-- EN: Worn out by a duel that nobody won. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_DuelExhaustion.description>Épuisement dû à un duel que personne n'a remporté.</MR_DuelExhaustion.description>
+
+  <!-- EN: duel exhaustion -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_DuelExhaustion.labelNoun>épuisement de duel</MR_DuelExhaustion.labelNoun>
+
+  <!-- EN: skip landing -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_SkipLanding.label>arrivée de téléportation</MR_SkipLanding.label>
+
+  <!-- EN: Just skipped in. Can't be hurt for a moment. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_SkipLanding.description>Vient de se téléporter. Ne peut pas être blessé pendant un instant.</MR_SkipLanding.description>
+
+  <!-- EN: skip landing -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_SkipLanding.labelNoun>arrivée de téléportation</MR_SkipLanding.labelNoun>
+
+  <!-- EN: chilled -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_FrostChill.label>refroidissement</MR_FrostChill.label>
+
+  <!-- EN: Covered in ice that slows movement. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_FrostChill.description>Couvert d'une glace qui ralentit les mouvements.</MR_FrostChill.description>
+
+  <!-- EN: chilled -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_FrostChill.labelNoun>refroidissement</MR_FrostChill.labelNoun>
+
+  <!-- EN: terminus's sweep cortex -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechBrainTerminus.label>cortex de balayage de terminus</MR_MechBrainTerminus.label>
+
+  <!-- EN: a terminus's sweep cortex -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MR_MechBrainTerminus.labelNoun>un cortex de balayage de terminus</MR_MechBrainTerminus.labelNoun>
+
+  <!-- EN: The psychic presence of the Terminus still lingers inside this brain implant. It teaches its owner to push back advancing enemies, knocking them down for a few seconds in the middle of battle. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBrainTerminus.description>La présence psychique du terminus subsiste dans cet implant cérébral. Elle enseigne à son porteur à repousser les ennemis qui avancent, en les mettant à terre quelques secondes en pleine bataille.</MR_MechBrainTerminus.description>
+
+  <!-- EN: biomechanical sweep cortex -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainTerminus.modExtensions.0.label>cortex de balayage biomécanique</MR_MechBrainTerminus.modExtensions.0.label>
+
+  <!-- EN: The psychic presence of a mechanoid warlord still lingers inside this brain implant. It teaches its owner to push back advancing enemies, knocking them down for a few seconds in the middle of battle. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainTerminus.modExtensions.0.description>La présence psychique d'un seigneur de guerre mécanoïde subsiste dans cet implant cérébral. Elle enseigne à son porteur à repousser les ennemis qui avancent, en les mettant à terre quelques secondes en pleine bataille.</MR_MechBrainTerminus.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainTerminus.modExtensions.1.modName>Apex Mechanoids</MR_MechBrainTerminus.modExtensions.1.modName>
+
+  <!-- EN: Terminus -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechBrainTerminus.modExtensions.1.mech>terminus</MR_MechBrainTerminus.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechBrainTerminus.stages.uncontrolled.label>non contrôlé</MR_MechBrainTerminus.stages.uncontrolled.label>
+
+  <!-- EN: dynamo's bunker frame -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechMuscleDynamo.label>ossature de bunker de dynamo</MR_MechMuscleDynamo.label>
+
+  <!-- EN: a dynamo's bunker frame -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechMuscleDynamo.labelNoun>une ossature de bunker de dynamo</MR_MechMuscleDynamo.labelNoun>
+
+  <!-- EN: An upscaled version of the shield generator usually worn as a belt. This one, once belonging to a Dynamo, casts a strong, impassable shield. It is in fact a portable bunker that protects allies inside and pushes enemies out, but once activated, it must be constantly maintained to stay up. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleDynamo.description>Une version agrandie du générateur de bouclier habituellement porté à la ceinture. Celui-ci, ayant appartenu à une dynamo, projette un puissant bouclier infranchissable. C'est en fait un bunker portatif qui protège les alliés à l'intérieur et repousse les ennemis, mais une fois activé, il doit être maintenu en permanence pour rester en place.</MR_MechMuscleDynamo.description>
+
+  <!-- EN: biomechanical bunker frame -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleDynamo.modExtensions.0.label>ossature de bunker biomécanique</MR_MechMuscleDynamo.modExtensions.0.label>
+
+  <!-- EN: An upscaled version of the shield generator usually worn as a belt. This one, once belonging to a mechanoid reactor, casts a strong, impassable shield. It is in fact a portable bunker that protects allies inside and pushes enemies out, but once activated, it must be constantly maintained to stay up. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleDynamo.modExtensions.0.description>Une version agrandie du générateur de bouclier habituellement porté à la ceinture. Celui-ci, ayant appartenu à un réacteur mécanoïde, projette un puissant bouclier infranchissable. C'est en fait un bunker portatif qui protège les alliés à l'intérieur et repousse les ennemis, mais une fois activé, il doit être maintenu en permanence pour rester en place.</MR_MechMuscleDynamo.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleDynamo.modExtensions.1.modName>Apex Mechanoids</MR_MechMuscleDynamo.modExtensions.1.modName>
+
+  <!-- EN: Dynamo -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleDynamo.modExtensions.1.mech>dynamo</MR_MechMuscleDynamo.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleDynamo.stages.uncontrolled.label>non contrôlé</MR_MechMuscleDynamo.stages.uncontrolled.label>
+
+  <!-- EN: ingestor's portable furnace -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MR_MechStomachIngestor.label>four portatif d'ingesteur</MR_MechStomachIngestor.label>
+
+  <!-- EN: an ingestor's portable furnace -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <MR_MechStomachIngestor.labelNoun>un four portatif d'ingesteur</MR_MechStomachIngestor.labelNoun>
+
+  <!-- EN: A mechanite factory, furnace and metal storage, all at once. This bionic stomach, filled with parts from a deconstructed Ingestor, produces mechanites that sustain the body instead of regular nutrition. However, it requires a constant supply of metal, which can be an unpleasant experience unless its owner has an incredibly strong pair of jaws. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechStomachIngestor.description>Une usine à mécanites, un four et une réserve de métal, tout en un. Cet estomac bionique, rempli de pièces d'un ingesteur démonté, produit des mécanites qui font vivre le corps à la place d'une alimentation ordinaire. Il exige toutefois un apport constant de métal, ce qui peut être une expérience désagréable à moins d'avoir des mâchoires d'une solidité incroyable.</MR_MechStomachIngestor.description>
+
+  <!-- EN: biomechanical portable furnace -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachIngestor.modExtensions.0.label>four portatif biomécanique</MR_MechStomachIngestor.modExtensions.0.label>
+
+  <!-- EN: A mechanite factory, furnace and metal storage, all at once. This bionic stomach, filled with parts from a deconstructed scavenger mechanoid, produces mechanites that sustain the body instead of regular nutrition. However, it requires a constant supply of metal, which can be an unpleasant experience unless its owner has an incredibly strong pair of jaws. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachIngestor.modExtensions.0.description>Une usine à mécanites, un four et une réserve de métal, tout en un. Cet estomac bionique, rempli de pièces d'un mécanoïde récupérateur démonté, produit des mécanites qui font vivre le corps à la place d'une alimentation ordinaire. Il exige toutefois un apport constant de métal, ce qui peut être une expérience désagréable à moins d'avoir des mâchoires d'une solidité incroyable.</MR_MechStomachIngestor.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachIngestor.modExtensions.1.modName>Apex Mechanoids</MR_MechStomachIngestor.modExtensions.1.modName>
+
+  <!-- EN: Ingestor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechStomachIngestor.modExtensions.1.mech>ingesteur</MR_MechStomachIngestor.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechStomachIngestor.stages.uncontrolled.label>non contrôlé</MR_MechStomachIngestor.stages.uncontrolled.label>
+
+  <!-- EN: maul's rage heart -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechHeartMaul.label>cœur de rage de broyeur</MR_MechHeartMaul.label>
+
+  <!-- EN: a maul's rage heart -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechHeartMaul.labelNoun>un cœur de rage de broyeur</MR_MechHeartMaul.labelNoun>
+
+  <!-- EN: The spirit of the Maul still lives inside this heart that never stops beating. It drives its owner to be strong, resilient and to fight to the very end, shrugging off battle scars and growing fiercer with each new wound. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechHeartMaul.description>L'esprit du broyeur vit encore dans ce cœur qui ne cesse jamais de battre. Il pousse son porteur à être fort et résistant et à se battre jusqu'au bout, sans se soucier des cicatrices, plus féroce à chaque nouvelle blessure.</MR_MechHeartMaul.description>
+
+  <!-- EN: biomechanical rage heart -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartMaul.modExtensions.0.label>cœur de rage biomécanique</MR_MechHeartMaul.modExtensions.0.label>
+
+  <!-- EN: The spirit of a mechanoid brute still lives inside this heart that never stops beating. It drives its owner to be strong, resilient and to fight to the very end, shrugging off battle scars and growing fiercer with each new wound. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartMaul.modExtensions.0.description>L'esprit d'une brute mécanoïde vit encore dans ce cœur qui ne cesse jamais de battre. Il pousse son porteur à être fort et résistant et à se battre jusqu'au bout, sans se soucier des cicatrices, plus féroce à chaque nouvelle blessure.</MR_MechHeartMaul.modExtensions.0.description>
+
+  <!-- EN: Apex Mechanoids -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartMaul.modExtensions.1.modName>Apex Mechanoids</MR_MechHeartMaul.modExtensions.1.modName>
+
+  <!-- EN: Maul -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartMaul.modExtensions.1.mech>broyeur</MR_MechHeartMaul.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechHeartMaul.stages.uncontrolled.label>non contrôlé</MR_MechHeartMaul.stages.uncontrolled.label>
+
+  <!-- EN: rage -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_MaulRage.label>rage</MR_MaulRage.label>
+
+  <!-- EN: Pain drives this pawn into a rage. The more pain, the harder and faster they attack. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MaulRage.description>La douleur plonge ce personnage dans la rage. Plus elle est forte, plus il attaque fort et vite.</MR_MaulRage.description>
+
+  <!-- EN: simmering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MR_MaulRage.stages.simmering.label>frémissante</MR_MaulRage.stages.simmering.label>
+
+  <!-- EN: angry -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_MaulRage.stages.angry.label>colère</MR_MaulRage.stages.angry.label>
+
+  <!-- EN: furious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_MaulRage.stages.furious.label>fureur</MR_MaulRage.stages.furious.label>
+
+  <!-- EN: raging -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_MaulRage.stages.raging.label>déchaînée</MR_MaulRage.stages.raging.label>
+
+  <!-- EN: berserk fury -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MaulRage.stages.berserk_fury.label>fureur de berserker</MR_MaulRage.stages.berserk_fury.label>
+
+  <!-- EN: rage -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <MR_MaulRage.labelNoun>rage</MR_MaulRage.labelNoun>
+
+</LanguageData>

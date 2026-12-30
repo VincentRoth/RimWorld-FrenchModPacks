@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.label>assistant</IM_Mech_Aide.label>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.labelPlural>assistants</IM_Mech_Aide.labelPlural>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.labelMale>assistant</IM_Mech_Aide.labelMale>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.labelMalePlural>assistants</IM_Mech_Aide.labelMalePlural>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.labelFemale>assistant</IM_Mech_Aide.labelFemale>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.labelFemalePlural>assistants</IM_Mech_Aide.labelFemalePlural>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.0.label>assistant</IM_Mech_Aide.lifeStages.0.label>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.1.label>assistant</IM_Mech_Aide.lifeStages.1.label>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.0.labelPlural>assistants</IM_Mech_Aide.lifeStages.0.labelPlural>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.1.labelPlural>assistants</IM_Mech_Aide.lifeStages.1.labelPlural>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.0.labelMale>assistant</IM_Mech_Aide.lifeStages.0.labelMale>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.1.labelMale>assistant</IM_Mech_Aide.lifeStages.1.labelMale>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.0.labelMalePlural>assistants</IM_Mech_Aide.lifeStages.0.labelMalePlural>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.1.labelMalePlural>assistants</IM_Mech_Aide.lifeStages.1.labelMalePlural>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.0.labelFemale>assistant</IM_Mech_Aide.lifeStages.0.labelFemale>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.1.labelFemale>assistant</IM_Mech_Aide.lifeStages.1.labelFemale>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.0.labelFemalePlural>assistants</IM_Mech_Aide.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: aide -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <IM_Mech_Aide.lifeStages.1.labelFemalePlural>assistants</IM_Mech_Aide.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.label>éventrelin</IM_Mech_Ripperling.label>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.labelPlural>éventrelins</IM_Mech_Ripperling.labelPlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.labelMale>éventrelin</IM_Mech_Ripperling.labelMale>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.labelMalePlural>éventrelins</IM_Mech_Ripperling.labelMalePlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.labelFemale>éventrelin</IM_Mech_Ripperling.labelFemale>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.labelFemalePlural>éventrelins</IM_Mech_Ripperling.labelFemalePlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.0.label>éventrelin</IM_Mech_Ripperling.lifeStages.0.label>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.1.label>éventrelin</IM_Mech_Ripperling.lifeStages.1.label>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.0.labelPlural>éventrelins</IM_Mech_Ripperling.lifeStages.0.labelPlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.1.labelPlural>éventrelins</IM_Mech_Ripperling.lifeStages.1.labelPlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.0.labelMale>éventrelin</IM_Mech_Ripperling.lifeStages.0.labelMale>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.1.labelMale>éventrelin</IM_Mech_Ripperling.lifeStages.1.labelMale>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.0.labelMalePlural>éventrelins</IM_Mech_Ripperling.lifeStages.0.labelMalePlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.1.labelMalePlural>éventrelins</IM_Mech_Ripperling.lifeStages.1.labelMalePlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.0.labelFemale>éventrelin</IM_Mech_Ripperling.lifeStages.0.labelFemale>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.1.labelFemale>éventrelin</IM_Mech_Ripperling.lifeStages.1.labelFemale>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.0.labelFemalePlural>éventrelins</IM_Mech_Ripperling.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: ripperling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_Mech_Ripperling.lifeStages.1.labelFemalePlural>éventrelins</IM_Mech_Ripperling.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

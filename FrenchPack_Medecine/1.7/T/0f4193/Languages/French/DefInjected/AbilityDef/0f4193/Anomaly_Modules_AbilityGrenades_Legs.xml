@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deploy flare -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.label>déployer la fusée</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.label>
+
+  <!-- EN: Deploy a disruptor flare, it will create a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.description>Déploie une fusée disruptive, qui produit un éclair aveuglant et une perturbation psychique locale. Elle étourdit les créatures psycho-sensibles, révèle celles qui sont invisibles et réduit un court moment leur conscience et leur vitesse de déplacement. La fusée continue ensuite de brûler et éclaire une large zone pendant un certain temps.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_One.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy flare -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.label>déployer la fusée</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.label>
+
+  <!-- EN: Deploy a disruptor flare, it will create a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.description>Déploie une fusée disruptive, qui produit un éclair aveuglant et une perturbation psychique locale. Elle étourdit les créatures psycho-sensibles, révèle celles qui sont invisibles et réduit un court moment leur conscience et leur vitesse de déplacement. La fusée continue ensuite de brûler et éclaire une large zone pendant un certain temps.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Two.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy flare -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.label>déployer la fusée</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.label>
+
+  <!-- EN: Deploy a disruptor flare, it will create a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.description>Déploie une fusée disruptive, qui produit un éclair aveuglant et une perturbation psychique locale. Elle étourdit les créatures psycho-sensibles, révèle celles qui sont invisibles et réduit un court moment leur conscience et leur vitesse de déplacement. La fusée continue ensuite de brûler et éclaire une large zone pendant un certain temps.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Three.comps.CompRequiresHediffFuel.noFuel>
+
+  <!-- EN: deploy flare -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.label>déployer la fusée</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.label>
+
+  <!-- EN: Deploy a disruptor flare, it will create a bright flash and a local psychic disruption. This stuns psychically sensitive creatures, revealing those that are invisible, and reducing their consciousness and movement speed for a short while. Afterwards, the flare continues to burn, lighting up a wide area for some time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.description>Déploie une fusée disruptive, qui produit un éclair aveuglant et une perturbation psychique locale. Elle étourdit les créatures psycho-sensibles, révèle celles qui sont invisibles et réduit un court moment leur conscience et leur vitesse de déplacement. La fusée continue ensuite de brûler et éclaire une large zone pendant un certain temps.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.description>
+
+  <!-- EN: No fuel available. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.comps.CompRequiresHediffFuel.noFuel>Pas de carburant.</BM_SpacerDisruptorFlareAbilityModule_ThrowFlare_Four.comps.CompRequiresHediffFuel.noFuel>
+
+</LanguageData>

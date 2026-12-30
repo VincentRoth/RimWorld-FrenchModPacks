@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install crypto turret gravdrone module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <BM_SpacerCryptoTurretGravdroneAbilityModule_InstallHuman.label>installer un module gravidrone à tourelle crypto</BM_SpacerCryptoTurretGravdroneAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a crypto turret gravdrone module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryptoTurretGravdroneAbilityModule_InstallHuman.description>Installer un module gravidrone à tourelle crypto dans l'emplacement de capacité de la partie du corps.</BM_SpacerCryptoTurretGravdroneAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing crypto turret gravdrone module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryptoTurretGravdroneAbilityModule_InstallHuman.jobString>Installe un module gravidrone à tourelle crypto.</BM_SpacerCryptoTurretGravdroneAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove crypto turret gravdrone module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <BM_SpacerCryptoTurretGravdroneAbilityModule_RemoveFromReplacement.label>retirer un module gravidrone à tourelle crypto</BM_SpacerCryptoTurretGravdroneAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove crypto turret gravdrone module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerCryptoTurretGravdroneAbilityModule_RemoveFromReplacement.description>Retirer un module gravidrone à tourelle crypto.</BM_SpacerCryptoTurretGravdroneAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing crypto turret gravdrone module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerCryptoTurretGravdroneAbilityModule_RemoveFromReplacement.jobString>Retire un module gravidrone à tourelle crypto.</BM_SpacerCryptoTurretGravdroneAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: make crypto turret gravdrone module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <Make_BM_SpacerCryptoTurretGravdroneAbilityModule.label>fabriquer un module gravidrone à tourelle crypto</Make_BM_SpacerCryptoTurretGravdroneAbilityModule.label>
+
+  <!-- EN: Make a crypto turret gravdrone module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Make_BM_SpacerCryptoTurretGravdroneAbilityModule.description>Fabriquer un module gravidrone à tourelle crypto.</Make_BM_SpacerCryptoTurretGravdroneAbilityModule.description>
+
+  <!-- EN: Making crypto turret gravdrone module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Make_BM_SpacerCryptoTurretGravdroneAbilityModule.jobString>Fabrique un module gravidrone à tourelle crypto.</Make_BM_SpacerCryptoTurretGravdroneAbilityModule.jobString>
+
+</LanguageData>

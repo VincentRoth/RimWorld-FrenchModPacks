@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: plasma cutter -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PlasmaCutter.label>découpeur à plasma</PlasmaCutter.label>
+
+  <!-- EN: antenna -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalAntenna.label>antenne</MechanicalAntenna.label>
+
+  <!-- EN: infrared sensor -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <InfraredSensor.label>capteur infrarouge</InfraredSensor.label>
+
+  <!-- EN: mechanical leg -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <MechanicalCrawlerLeg.label>patte mécanique</MechanicalCrawlerLeg.label>
+
+  <!-- EN: gear box -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MechanicalGearBox.label>boîte de vitesses</MechanicalGearBox.label>
+
+  <!-- EN: paralytic component -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FrontParalyzeComponent.label>composant paralysant</FrontParalyzeComponent.label>
+
+  <!-- EN: wheels enclosure -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <WheelsEnclosure.label>carter de roues</WheelsEnclosure.label>
+
+  <!-- EN: wheel -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <Wheel.label>roue</Wheel.label>
+
+  <!-- EN: core -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalCoreSkullywag.label>noyau</MechanicalCoreSkullywag.label>
+
+  <!-- EN: core processor -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CoreProcessor.label>processeur central</CoreProcessor.label>
+
+  <!-- EN: shield generator -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.reinforcedmechanoid2) : à relire -->
+  <ShieldGenerator.label>générateur de bouclier</ShieldGenerator.label>
+
+  <!-- EN: steel skull -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MechanicalSkull.label>crâne en acier</MechanicalSkull.label>
+
+  <!-- EN: core -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalCoreScoutbot.label>noyau</MechanicalCoreScoutbot.label>
+
+  <!-- EN: hover component -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MechanicalHoverComponent.label>module de sustentation</MechanicalHoverComponent.label>
+
+  <!-- EN: backup hover component -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MechanicalBackupHoverComponent.label>module de sustentation de secours</MechanicalBackupHoverComponent.label>
+
+  <!-- EN: front gun -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FrontGun.label>canon avant</FrontGun.label>
+
+  <!-- EN: gun protrusion -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <GunProtrusion.label>saillie de canon</GunProtrusion.label>
+
+  <!-- EN: front shield -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FrontShield.label>bouclier avant</FrontShield.label>
+
+  <!-- EN: front shield window -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ShieldWindow.label>fenêtre du bouclier avant</ShieldWindow.label>
+
+  <!-- EN: cephalothorax -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MechanicalCephalothorax.label>céphalothorax</MechanicalCephalothorax.label>
+
+  <!-- EN: large abdomen -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <LargeMechanicalAbdomen.label>grand abdomen</LargeMechanicalAbdomen.label>
+
+  <!-- EN: tentacle -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalTentacle.label>tentacule</MechanicalTentacle.label>
+
+  <!-- EN: tentacle section -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MechanicalTentacleSection.label>section de tentacule</MechanicalTentacleSection.label>
+
+  <!-- EN: claw -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Claw.label>griffe</Claw.label>
+
+  <!-- EN: claw grip -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <ClawGrip.label>pince à griffes</ClawGrip.label>
+
+  <!-- EN: mechanical palp -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MechanicalPalp.label>palpe mécanique</MechanicalPalp.label>
+
+  <!-- EN: mechanical body -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MechanicalBody.label>corps mécanique</MechanicalBody.label>
+
+  <!-- EN: armor plating -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <ArmorPlating.label>blindage</ArmorPlating.label>
+
+  <!-- EN: internal metal plate -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <InternalMetalPlate.label>plaque métallique interne</InternalMetalPlate.label>
+
+  <!-- EN: metal tusk -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MetalTusk.label>défense métallique</MetalTusk.label>
+
+  <!-- EN: mechanical leg -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <MechanicalMammothLeg.label>patte mécanique</MechanicalMammothLeg.label>
+
+  <!-- EN: mechanical hoof -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MechanicalMammothHoof.label>sabot mécanique</MechanicalMammothHoof.label>
+
+  <!-- EN: body -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MechanicalBodySmall.label>corps</MechanicalBodySmall.label>
+
+  <!-- EN: tubing -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <FlamebotTubing.label>tuyauterie</FlamebotTubing.label>
+
+  <!-- EN: fuel container -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FuelContainer.label>réservoir de carburant</FuelContainer.label>
+
+  <!-- EN: igniter -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Igniter.label>allumeur</Igniter.label>
+
+  <!-- EN: small wheel -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <SmallWheel.label>petite roue</SmallWheel.label>
+
+  <!-- EN: explosive tank -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ExplosiveTank.label>réservoir explosif</ExplosiveTank.label>
+
+  <!-- EN: rolling component -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RollComponent.label>module de roulement</RollComponent.label>
+
+</LanguageData>

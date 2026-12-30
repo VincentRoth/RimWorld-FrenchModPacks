@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: attosoil -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <AttomachineryNaturalsoil.label>attosol</AttomachineryNaturalsoil.label>
+
+  <!-- EN: The Attomachines pull energy from the quantum foam in order to nutriate the plant beyond comprehension. It perfectly assembles itself in such a way that the plant is perfectly grown within no time at all. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <AttomachineryNaturalsoil.description>Les attomachines puisent leur énergie dans la mousse quantique pour nourrir la plante au-delà de l'imaginable. Elles s'assemblent si parfaitement que la plante arrive à pleine maturité en un rien de temps.</AttomachineryNaturalsoil.description>
+
+  <!-- EN: picosoil -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <PicomachineryNaturalsoil.label>picosol</PicomachineryNaturalsoil.label>
+
+  <!-- EN: Picomachines which simulate the near perfect environment for any plant. It first scans the plant, finds out what it needs, and then provides it perfectly, allowing for perfect growth rates. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <PicomachineryNaturalsoil.description>Des picomachines qui simulent l'environnement presque parfait pour n'importe quelle plante. Elles analysent d'abord la plante, découvrent ses besoins, puis y répondent à la perfection, ce qui permet des taux de croissance parfaits.</PicomachineryNaturalsoil.description>
+
+  <!-- EN: nanosoil -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <NanomachineryNaturalsoil.label>nanosol</NanomachineryNaturalsoil.label>
+
+  <!-- EN: The nanomachines reconfigure themselves into a soil like analogue, while also simulating nutrients and certain trace elements perfect for growing. While not as good as Picosoil or Attosoil, it certainly is a step up from regular dirt. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <NanomachineryNaturalsoil.description>Les nanomachines se reconfigurent en un équivalent de terre et simulent les nutriments et certains oligoéléments idéaux pour la culture. Moins bon que le picosol ou l'attosol, il est tout de même un cran au-dessus de la terre ordinaire.</NanomachineryNaturalsoil.description>
+
+</LanguageData>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanization -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.label>mécanisation</LFM_Mechanization.label>
+
+  <!-- EN: Mechanoids are the greatest humanity invention. Without them progress is unavailable. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.description>Les mécanoïdes sont la plus grande invention de l'humanité. Sans eux, le progrès est impossible.</LFM_Mechanization.description>
+
+  <!-- EN: 
+    <li>memeAdjective->technological</li>
+    <li>memeAdjective->machine</li>
+    <li>memeAdjective->robotic</li>
+    <li>memeCreed->school</li>
+    <li>memeCreed->academy</li>
+    <li>memeCreed->university</li>
+    <li>memeCreed->philosophy</li>
+    <li>memeHyphenPrefix->mecha</li>
+    <li>memeHyphenPrefix->robo</li>
+    <li>memeHyphenPrefix->droid</li>
+    <li>memeHyphenPrefix->techno</li>
+    <li>memeConcept->technology</li>
+    <li>memeConcept->mechanizm</li>
+    <li>memeConcept->mechanoid</li>
+    <li>memeConcept->droid</li>
+    <li>memeConcept->robot</li>
+    <li>memeLeaderNoun->haxor</li>
+    <li>memeLeaderNoun->superuser</li>
+    <li>memeLeaderNoun->booster</li>
+    <li>memeLeaderAdjective->techno</li>
+    <li>memeLeaderAdjective->cyber</li>
+    <li>memeMoralist->mechanoider</li>
+    <li>memeMoralist->fixer</li>
+    <li>memeMoralist->roboter</li>
+    <li>memeMoralist->droidist</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;technologique</li>
+    <li>memeAdjective-&gt;mécanique</li>
+    <li>memeAdjective-&gt;robotique</li>
+    <li>memeCreed-&gt;école</li>
+    <li>memeCreed-&gt;académie</li>
+    <li>memeCreed-&gt;université</li>
+    <li>memeCreed-&gt;philosophie</li>
+    <li>memeHyphenPrefix-&gt;méca</li>
+    <li>memeHyphenPrefix-&gt;robo</li>
+    <li>memeHyphenPrefix-&gt;droïdo</li>
+    <li>memeHyphenPrefix-&gt;techno</li>
+    <li>memeConcept-&gt;technologie</li>
+    <li>memeConcept-&gt;mécanisme</li>
+    <li>memeConcept-&gt;mécanoïde</li>
+    <li>memeConcept-&gt;droïde</li>
+    <li>memeConcept-&gt;robot</li>
+    <li>memeLeaderNoun-&gt;hackeur</li>
+    <li>memeLeaderNoun-&gt;superutilisateur</li>
+    <li>memeLeaderNoun-&gt;amplificateur</li>
+    <li>memeLeaderAdjective-&gt;techno</li>
+    <li>memeLeaderAdjective-&gt;cyber</li>
+    <li>memeMoralist-&gt;mécanoïdiste</li>
+    <li>memeMoralist-&gt;réparateur</li>
+    <li>memeMoralist-&gt;robotiste</li>
+    <li>memeMoralist-&gt;droïdiste</li>
+  </LFM_Mechanization.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>episode(uses=1,tag=meme_LFM_Mechanization)  ->[founderName] found ancient mechanoid technology and studied how it works. Then [founder_pronoun] created mechanoid army to gain power.</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [founderName] [founder_pronoun] -->
+  <LFM_Mechanization.descriptionMaker.rules.rulesStrings>
+    <li>episode(uses=1,tag=meme_LFM_Mechanization)  -&gt;[founderName] a découvert une ancienne technologie mécanoïde et en a étudié le fonctionnement. Puis [founder_pronoun] a créé une armée de mécanoïdes pour conquérir le pouvoir.</li>
+  </LFM_Mechanization.descriptionMaker.rules.rulesStrings>
+
+  <!-- EN: Robotism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.0.ideoName>Robotisme</LFM_Mechanization.symbolPacks.0.ideoName>
+
+  <!-- EN: robots -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.0.theme>robots</LFM_Mechanization.symbolPacks.0.theme>
+
+  <!-- EN: robotic -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.0.adjective>robotique</LFM_Mechanization.symbolPacks.0.adjective>
+
+  <!-- EN: roboter -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.0.member>robotiste</LFM_Mechanization.symbolPacks.0.member>
+
+  <!-- EN: Droidism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.1.ideoName>Droïdisme</LFM_Mechanization.symbolPacks.1.ideoName>
+
+  <!-- EN: droids -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.1.theme>droïdes</LFM_Mechanization.symbolPacks.1.theme>
+
+  <!-- EN: droidic -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.1.adjective>droïdique</LFM_Mechanization.symbolPacks.1.adjective>
+
+  <!-- EN: droidist -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.1.member>droïdiste</LFM_Mechanization.symbolPacks.1.member>
+
+  <!-- EN: Mechanoidism -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.2.ideoName>Mécanoïdisme</LFM_Mechanization.symbolPacks.2.ideoName>
+
+  <!-- EN: mechanoids -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <LFM_Mechanization.symbolPacks.2.theme>mécanoïdes</LFM_Mechanization.symbolPacks.2.theme>
+
+  <!-- EN: mechanoid -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <LFM_Mechanization.symbolPacks.2.adjective>mécanoïde</LFM_Mechanization.symbolPacks.2.adjective>
+
+  <!-- EN: mechanoider -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <LFM_Mechanization.symbolPacks.2.member>mécanoïdiste</LFM_Mechanization.symbolPacks.2.member>
+
+</LanguageData>

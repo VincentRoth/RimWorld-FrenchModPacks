@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mecha-tentacle -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MechaTentacleME.label>mécha-tentacule</MechaTentacleME.label>
+
+  <!-- EN: Arm replacement with a mechanical tentacle. Scavenged from a dead kraken mechanoid. Decent manipulation abilities and not too shabby of a melee weapon. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MechaTentacleME.description>Un tentacule mécanique qui remplace un bras, récupéré sur un kraken mort. Ses capacités de manipulation sont correctes et il ne fait pas mauvaise figure comme arme de mêlée.</MechaTentacleME.description>
+
+  <!-- EN: a mecha-tentacle -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MechaTentacleME.labelNoun>un mécha-tentacule</MechaTentacleME.labelNoun>
+
+  <!-- EN: mecha-tentacle -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MechaTentacleME.comps.HediffComp_VerbGiver.tools.mechatentacle.label>mécha-tentacule</MechaTentacleME.comps.HediffComp_VerbGiver.tools.mechatentacle.label>
+
+</LanguageData>

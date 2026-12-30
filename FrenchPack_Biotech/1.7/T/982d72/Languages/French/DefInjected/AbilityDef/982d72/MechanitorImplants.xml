@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <IM_SystemInterlink_1.label>interconnexion système</IM_SystemInterlink_1.label>
+
+  <!-- EN: Psychically interlink with a mechanoid's system, boosting its data processing and mobility, while reducing incoming damage by acting as backup for critical subsystems. Unlike a similar connection between mechanoids, system interlink between a mechanoid and a human will not cause adverse effects if ended prematurely. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <IM_SystemInterlink_1.description>S'interconnecte psychiquement avec le système d'un mécanoïde, ce qui augmente son traitement de données et sa mobilité et réduit les dégâts subis en servant de secours aux sous-systèmes critiques. Contrairement à une connexion semblable entre mécanoïdes, l'interconnexion entre un mécanoïde et un humain n'a pas d'effets néfastes si elle prend fin prématurément.</IM_SystemInterlink_1.description>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (mémoire de traduction, autre mod : gogatio.mechanoidupgrades) : à relire -->
+  <IM_SystemInterlink_1.verbProperties.label>interconnexion système</IM_SystemInterlink_1.verbProperties.label>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <IM_SystemInterlink_2.label>interconnexion système</IM_SystemInterlink_2.label>
+
+  <!-- EN: Psychically interlink with a mechanoid's system, boosting its data processing and mobility, while reducing incoming damage by acting as backup for critical subsystems. Unlike a similar connection between mechanoids, system interlink between a mechanoid and a human will not cause adverse effects if ended prematurely. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <IM_SystemInterlink_2.description>S'interconnecte psychiquement avec le système d'un mécanoïde, ce qui augmente son traitement de données et sa mobilité et réduit les dégâts subis en servant de secours aux sous-systèmes critiques. Contrairement à une connexion semblable entre mécanoïdes, l'interconnexion entre un mécanoïde et un humain n'a pas d'effets néfastes si elle prend fin prématurément.</IM_SystemInterlink_2.description>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (mémoire de traduction, autre mod : gogatio.mechanoidupgrades) : à relire -->
+  <IM_SystemInterlink_2.verbProperties.label>interconnexion système</IM_SystemInterlink_2.verbProperties.label>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <IM_SystemInterlink_3.label>interconnexion système</IM_SystemInterlink_3.label>
+
+  <!-- EN: Psychically interlink with a mechanoid's system, boosting its data processing and mobility, while reducing incoming damage by acting as backup for critical subsystems. Unlike a similar connection between mechanoids, system interlink between a mechanoid and a human will not cause adverse effects if ended prematurely. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <IM_SystemInterlink_3.description>S'interconnecte psychiquement avec le système d'un mécanoïde, ce qui augmente son traitement de données et sa mobilité et réduit les dégâts subis en servant de secours aux sous-systèmes critiques. Contrairement à une connexion semblable entre mécanoïdes, l'interconnexion entre un mécanoïde et un humain n'a pas d'effets néfastes si elle prend fin prématurément.</IM_SystemInterlink_3.description>
+
+  <!-- EN: system interlink -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (mémoire de traduction, autre mod : gogatio.mechanoidupgrades) : à relire -->
+  <IM_SystemInterlink_3.verbProperties.label>interconnexion système</IM_SystemInterlink_3.verbProperties.label>
+
+</LanguageData>

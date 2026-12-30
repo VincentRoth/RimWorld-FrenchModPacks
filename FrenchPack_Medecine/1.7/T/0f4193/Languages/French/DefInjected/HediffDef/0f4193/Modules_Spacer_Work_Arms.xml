@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: drill -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <BM_SpacerDrillWorkModule.comps.HediffComp_VerbGiver.tools.drill.label>foret</BM_SpacerDrillWorkModule.comps.HediffComp_VerbGiver.tools.drill.label>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerDrillWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerDrillWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerDrillWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerDrillWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: drill module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BM_SpacerDrillWorkModule.label>module foreuse</BM_SpacerDrillWorkModule.label>
+
+  <!-- EN: An installed drill work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerDrillWorkModule.description>Un module de travail foreuse installé.</BM_SpacerDrillWorkModule.description>
+
+  <!-- EN: drill module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BM_SpacerDrillWorkModule.labelNoun>module foreuse</BM_SpacerDrillWorkModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFieldWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFieldWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFieldWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerFieldWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: field module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BM_SpacerFieldWorkModule.label>module agricole</BM_SpacerFieldWorkModule.label>
+
+  <!-- EN: An installed field work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerFieldWorkModule.description>Un module de travail agricole installé.</BM_SpacerFieldWorkModule.description>
+
+  <!-- EN: field module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BM_SpacerFieldWorkModule.labelNoun>module agricole</BM_SpacerFieldWorkModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAnalyzerWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAnalyzerWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAnalyzerWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerAnalyzerWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: analyzer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerAnalyzerWorkModule.label>module analyseur</BM_SpacerAnalyzerWorkModule.label>
+
+  <!-- EN: An installed analyzer work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerAnalyzerWorkModule.description>Un module de travail analyseur installé.</BM_SpacerAnalyzerWorkModule.description>
+
+  <!-- EN: analyzer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BM_SpacerAnalyzerWorkModule.labelNoun>module analyseur</BM_SpacerAnalyzerWorkModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCrafterWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerCrafterWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerCrafterWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerCrafterWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: crafter module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerCrafterWorkModule.label>module d'artisan</BM_SpacerCrafterWorkModule.label>
+
+  <!-- EN: An installed crafter work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerCrafterWorkModule.description>Un module de travail d'artisan installé.</BM_SpacerCrafterWorkModule.description>
+
+  <!-- EN: crafter module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_SpacerCrafterWorkModule.labelNoun>module d'artisan</BM_SpacerCrafterWorkModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerConstructorWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerConstructorWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerConstructorWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerConstructorWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: constructor module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerConstructorWorkModule.label>module de bâtisseur</BM_SpacerConstructorWorkModule.label>
+
+  <!-- EN: An installed constructor work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerConstructorWorkModule.description>Un module de travail de bâtisseur installé.</BM_SpacerConstructorWorkModule.description>
+
+  <!-- EN: constructor module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_SpacerConstructorWorkModule.labelNoun>module de bâtisseur</BM_SpacerConstructorWorkModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChefWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerChefWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerChefWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerChefWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: chef module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BM_SpacerChefWorkModule.label>module de chef</BM_SpacerChefWorkModule.label>
+
+  <!-- EN: An installed chef work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerChefWorkModule.description>Un module de travail de chef installé.</BM_SpacerChefWorkModule.description>
+
+  <!-- EN: chef module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BM_SpacerChefWorkModule.labelNoun>module de chef</BM_SpacerChefWorkModule.labelNoun>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMedicWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMedicWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMedicWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerMedicWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: medic module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BM_SpacerMedicWorkModule.label>module médical</BM_SpacerMedicWorkModule.label>
+
+  <!-- EN: An installed medic work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMedicWorkModule.description>Un module de travail médical installé.</BM_SpacerMedicWorkModule.description>
+
+  <!-- EN: medic module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BM_SpacerMedicWorkModule.labelNoun>module médical</BM_SpacerMedicWorkModule.labelNoun>
+
+</LanguageData>

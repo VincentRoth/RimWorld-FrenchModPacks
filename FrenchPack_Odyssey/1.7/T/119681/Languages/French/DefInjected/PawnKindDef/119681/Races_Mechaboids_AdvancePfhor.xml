@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.label>compilateur major</Mech_PfhorCompilerMajor.label>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.labelPlural>compilateurs majors</Mech_PfhorCompilerMajor.labelPlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.labelMale>compilateur major</Mech_PfhorCompilerMajor.labelMale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.labelMalePlural>compilateurs majors</Mech_PfhorCompilerMajor.labelMalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.labelFemale>compilateur major</Mech_PfhorCompilerMajor.labelFemale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.labelFemalePlural>compilateurs majors</Mech_PfhorCompilerMajor.labelFemalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.0.label>compilateur major</Mech_PfhorCompilerMajor.lifeStages.0.label>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.1.label>compilateur major</Mech_PfhorCompilerMajor.lifeStages.1.label>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.0.labelPlural>compilateurs majors</Mech_PfhorCompilerMajor.lifeStages.0.labelPlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.1.labelPlural>compilateurs majors</Mech_PfhorCompilerMajor.lifeStages.1.labelPlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.0.labelMale>compilateur major</Mech_PfhorCompilerMajor.lifeStages.0.labelMale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.1.labelMale>compilateur major</Mech_PfhorCompilerMajor.lifeStages.1.labelMale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.0.labelMalePlural>compilateurs majors</Mech_PfhorCompilerMajor.lifeStages.0.labelMalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.1.labelMalePlural>compilateurs majors</Mech_PfhorCompilerMajor.lifeStages.1.labelMalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.0.labelFemale>compilateur major</Mech_PfhorCompilerMajor.lifeStages.0.labelFemale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.1.labelFemale>compilateur major</Mech_PfhorCompilerMajor.lifeStages.1.labelFemale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.0.labelFemalePlural>compilateurs majors</Mech_PfhorCompilerMajor.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajor.lifeStages.1.labelFemalePlural>compilateurs majors</Mech_PfhorCompilerMajor.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.label>compilateur major</Mech_PfhorCompilerMajorBOSS.label>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.labelPlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.labelPlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.labelMale>compilateur major</Mech_PfhorCompilerMajorBOSS.labelMale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.labelMalePlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.labelMalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.labelFemale>compilateur major</Mech_PfhorCompilerMajorBOSS.labelFemale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.labelFemalePlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.labelFemalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.0.label>compilateur major</Mech_PfhorCompilerMajorBOSS.lifeStages.0.label>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.1.label>compilateur major</Mech_PfhorCompilerMajorBOSS.lifeStages.1.label>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelPlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelPlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelPlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelPlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelMale>compilateur major</Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelMale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelMale>compilateur major</Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelMale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelMalePlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelMalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelMalePlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelMalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelFemale>compilateur major</Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelFemale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelFemale>compilateur major</Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelFemale>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelFemalePlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: compiler major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelFemalePlural>compilateurs majors</Mech_PfhorCompilerMajorBOSS.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.label>juggernaut major</Mech_PfhorJuggernautMajor.label>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.labelPlural>juggernauts majors</Mech_PfhorJuggernautMajor.labelPlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.labelMale>juggernaut major</Mech_PfhorJuggernautMajor.labelMale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.labelMalePlural>juggernauts majors</Mech_PfhorJuggernautMajor.labelMalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.labelFemale>juggernaut major</Mech_PfhorJuggernautMajor.labelFemale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.labelFemalePlural>juggernauts majors</Mech_PfhorJuggernautMajor.labelFemalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.0.label>juggernaut major</Mech_PfhorJuggernautMajor.lifeStages.0.label>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.1.label>juggernaut major</Mech_PfhorJuggernautMajor.lifeStages.1.label>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.0.labelPlural>juggernauts majors</Mech_PfhorJuggernautMajor.lifeStages.0.labelPlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.1.labelPlural>juggernauts majors</Mech_PfhorJuggernautMajor.lifeStages.1.labelPlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.0.labelMale>juggernaut major</Mech_PfhorJuggernautMajor.lifeStages.0.labelMale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.1.labelMale>juggernaut major</Mech_PfhorJuggernautMajor.lifeStages.1.labelMale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.0.labelMalePlural>juggernauts majors</Mech_PfhorJuggernautMajor.lifeStages.0.labelMalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.1.labelMalePlural>juggernauts majors</Mech_PfhorJuggernautMajor.lifeStages.1.labelMalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.0.labelFemale>juggernaut major</Mech_PfhorJuggernautMajor.lifeStages.0.labelFemale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.1.labelFemale>juggernaut major</Mech_PfhorJuggernautMajor.lifeStages.1.labelFemale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.0.labelFemalePlural>juggernauts majors</Mech_PfhorJuggernautMajor.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajor.lifeStages.1.labelFemalePlural>juggernauts majors</Mech_PfhorJuggernautMajor.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.label>juggernaut major</Mech_PfhorJuggernautMajorBOSS.label>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.labelPlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.labelPlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.labelMale>juggernaut major</Mech_PfhorJuggernautMajorBOSS.labelMale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.labelMalePlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.labelMalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.labelFemale>juggernaut major</Mech_PfhorJuggernautMajorBOSS.labelFemale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.labelFemalePlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.labelFemalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.0.label>juggernaut major</Mech_PfhorJuggernautMajorBOSS.lifeStages.0.label>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.1.label>juggernaut major</Mech_PfhorJuggernautMajorBOSS.lifeStages.1.label>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelPlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelPlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelPlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelPlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelMale>juggernaut major</Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelMale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelMale>juggernaut major</Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelMale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelMalePlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelMalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelMalePlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelMalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelFemale>juggernaut major</Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelFemale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelFemale>juggernaut major</Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelFemale>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelFemalePlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: juggernaut major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelFemalePlural>juggernauts majors</Mech_PfhorJuggernautMajorBOSS.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

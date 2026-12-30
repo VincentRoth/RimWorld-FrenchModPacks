@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Aide.jobString>Produit un mécanoïde.</IM_Aide.jobString>
+
+  <!-- EN: gestate aide -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <IM_Aide.label>produire un assistant</IM_Aide.label>
+
+  <!-- EN: Gestate an aide mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <IM_Aide.description>Produire un mécanoïde assistant.</IM_Aide.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Skirmisher.jobString>Produit un mécanoïde.</IM_Skirmisher.jobString>
+
+  <!-- EN: gestate skirmisher -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <IM_Skirmisher.label>produire un tirailleur</IM_Skirmisher.label>
+
+  <!-- EN: Gestate a skirmisher mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <IM_Skirmisher.description>Produire un mécanoïde tirailleur.</IM_Skirmisher.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Ripper.jobString>Produit un mécanoïde.</IM_Ripper.jobString>
+
+  <!-- EN: gestate ripper -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <IM_Ripper.label>produire un éventreur</IM_Ripper.label>
+
+  <!-- EN: Gestate a ripper mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <IM_Ripper.description>Produire un mécanoïde éventreur.</IM_Ripper.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Infiltrator.jobString>Produit un mécanoïde.</IM_Infiltrator.jobString>
+
+  <!-- EN: gestate infiltrator -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <IM_Infiltrator.label>produire un infiltrateur</IM_Infiltrator.label>
+
+  <!-- EN: Gestate an infiltrator mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <IM_Infiltrator.description>Produire un mécanoïde infiltrateur.</IM_Infiltrator.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Constrictor.jobString>Produit un mécanoïde.</IM_Constrictor.jobString>
+
+  <!-- EN: gestate constrictor -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <IM_Constrictor.label>produire un constricteur</IM_Constrictor.label>
+
+  <!-- EN: Gestate an constrictor mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <IM_Constrictor.description>Produire un mécanoïde constricteur.</IM_Constrictor.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Templar.jobString>Produit un mécanoïde.</IM_Templar.jobString>
+
+  <!-- EN: gestate templar -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <IM_Templar.label>produire un templier</IM_Templar.label>
+
+  <!-- EN: Gestate a templar mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <IM_Templar.description>Produire un mécanoïde templier.</IM_Templar.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Berserker.jobString>Produit un mécanoïde.</IM_Berserker.jobString>
+
+  <!-- EN: gestate berserker -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <IM_Berserker.label>produire un berserker</IM_Berserker.label>
+
+  <!-- EN: Gestate a berserker mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <IM_Berserker.description>Produire un mécanoïde berserker.</IM_Berserker.description>
+
+  <!-- EN: Gestating mech. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Bombardier.jobString>Produit un mécanoïde.</IM_Bombardier.jobString>
+
+  <!-- EN: gestate bombardier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <IM_Bombardier.label>produire un bombardier</IM_Bombardier.label>
+
+  <!-- EN: Gestate a bombardier mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <IM_Bombardier.description>Produire un mécanoïde bombardier.</IM_Bombardier.description>
+
+</LanguageData>

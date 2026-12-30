@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHighExplosiveBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHighExplosiveBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerHighExplosiveBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerHighExplosiveBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: high-explosive burst module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BM_SpacerHighExplosiveBurstAbilityModule.label>module d'éruption explosive</BM_SpacerHighExplosiveBurstAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial arm or leg replacement. This particular module is capable of producing a powerful explosion around its user by releasing a concoction of volatile chemicals through vent-like openings. While the host is shielded from the blast, any nearby allies or structures will be affected. Syncing with other modules of the same kind allows it to work with greater efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerHighExplosiveBurstAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est capable de provoquer une puissante explosion autour de son porteur en libérant un mélange de substances volatiles par des ouvertures en forme d'évents. Le porteur est protégé du souffle, mais les alliés et les structures à proximité seront touchés. La synchronisation avec d'autres modules du même type accroît son efficacité.</BM_SpacerHighExplosiveBurstAbilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFirefoamBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFirefoamBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFirefoamBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerFirefoamBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: firefoam burst module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BM_SpacerFirefoamBurstAbilityModule.label>module d'éruption de mousse ignifuge</BM_SpacerFirefoamBurstAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial arm or leg replacement. This particular module is capable of ejecting a burst of firefoam through vent-like openings. Syncing with other modules of the same kind allows it to work with greater efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerFirefoamBurstAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est capable d'éjecter un jet de mousse ignifuge par des ouvertures en forme d'évents. La synchronisation avec d'autres modules du même type accroît son efficacité.</BM_SpacerFirefoamBurstAbilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerSmokeBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerSmokeBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: smoke burst module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerSmokeBurstAbilityModule.label>module d'éruption fumigène</BM_SpacerSmokeBurstAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial arm or leg replacement. This particular module is capable of producing a cloud of smoke around its user by releasing a concoction of volatile chemicals through vent-like openings. Syncing with other modules of the same kind allows it to work with greater efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerSmokeBurstAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est capable de produire un nuage de fumée autour de son porteur en libérant un mélange de substances volatiles par des ouvertures en forme d'évents. La synchronisation avec d'autres modules du même type accroît son efficacité.</BM_SpacerSmokeBurstAbilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerEMPBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerEMPBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerEMPBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: EMP burst module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerEMPBurstAbilityModule.label>module d'éruption IEM</BM_SpacerEMPBurstAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial arm or leg replacement. This particular module is capable of producing an EMP blast around its user. While the host is shielded from the blast, any nearby allies or structures will be affected. Syncing with other modules of the same kind allows it to work with greater efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerEMPBurstAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est capable de provoquer une explosion IEM autour de son porteur. Le porteur est protégé du souffle, mais les alliés et les structures à proximité seront touchés. La synchronisation avec d'autres modules du même type accroît son efficacité.</BM_SpacerEMPBurstAbilityModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerIncendiaryBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerIncendiaryBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerIncendiaryBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerIncendiaryBurstAbilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: incendiary burst module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BM_SpacerIncendiaryBurstAbilityModule.label>module d'éruption incendiaire</BM_SpacerIncendiaryBurstAbilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed into any compatible artificial arm or leg replacement. This particular module is capable of producing an incendiary explosion around its user by releasing a concoction of volatile chemicals through vent-like openings. While the host is shielded from the blast, any nearby allies or structures will be affected. Syncing with other modules of the same kind allows it to work with greater efficiency. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerIncendiaryBurstAbilityModule.description>Un dispositif de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce module est capable de provoquer une explosion incendiaire autour de son porteur en libérant un mélange de substances volatiles par des ouvertures en forme d'évents. Le porteur est protégé du souffle, mais les alliés et les structures à proximité seront touchés. La synchronisation avec d'autres modules du même type accroît son efficacité.</BM_SpacerIncendiaryBurstAbilityModule.description>
+
+</LanguageData>

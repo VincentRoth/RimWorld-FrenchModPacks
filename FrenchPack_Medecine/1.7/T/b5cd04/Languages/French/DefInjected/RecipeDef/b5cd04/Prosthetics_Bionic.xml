@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install bionic animal heart -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <InstallBionicHeartAnimal.label>installer un cœur bionique animal</InstallBionicHeartAnimal.label>
+  <!-- EN: Installs a bionic animal heart. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicHeartAnimal.description>Installe un cœur bionique animal.</InstallBionicHeartAnimal.description>
+  <!-- EN: Installing bionic animal heart. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicHeartAnimal.jobString>Installe un cœur bionique animal.</InstallBionicHeartAnimal.jobString>
+  <!-- EN: install bionic animal stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <InstallBionicStomachAnimal.label>installer un estomac bionique animal</InstallBionicStomachAnimal.label>
+  <!-- EN: Installs a bionic animal stomach. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicStomachAnimal.description>Installe un estomac bionique animal.</InstallBionicStomachAnimal.description>
+  <!-- EN: Installing bionic animal stomach. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicStomachAnimal.jobString>Installe un estomac bionique animal.</InstallBionicStomachAnimal.jobString></LanguageData>

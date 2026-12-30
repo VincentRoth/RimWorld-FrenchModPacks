@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fueling part with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <RefuelHediff_BM.reportString>recharge une partie du corps avec TargetA.</RefuelHediff_BM.reportString>
+
+  <!-- EN: ejecting resource from part. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <EjectItemProducerResources_BM.reportString>éjecte les ressources d'une partie du corps.</EjectItemProducerResources_BM.reportString>
+
+</LanguageData>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.label>rejeton</MR_Crawler.label>
+
+  <!-- EN: urchins -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MR_Crawler.labelPlural>rejetons</MR_Crawler.labelPlural>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.labelMale>rejeton</MR_Crawler.labelMale>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.labelMalePlural>rejetons</MR_Crawler.labelMalePlural>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.labelFemale>rejeton</MR_Crawler.labelFemale>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.labelFemalePlural>rejetons</MR_Crawler.labelFemalePlural>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.lifeStages.0.label>rejeton</MR_Crawler.lifeStages.0.label>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.lifeStages.0.labelPlural>rejetons</MR_Crawler.lifeStages.0.labelPlural>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.lifeStages.0.labelMale>rejeton</MR_Crawler.lifeStages.0.labelMale>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.lifeStages.0.labelMalePlural>rejetons</MR_Crawler.lifeStages.0.labelMalePlural>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.lifeStages.0.labelFemale>rejeton</MR_Crawler.lifeStages.0.labelFemale>
+
+  <!-- EN: urchin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_Crawler.lifeStages.0.labelFemalePlural>rejetons</MR_Crawler.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

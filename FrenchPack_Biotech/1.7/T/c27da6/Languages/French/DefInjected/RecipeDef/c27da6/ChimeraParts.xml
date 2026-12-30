@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalEye.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalEye.jobString>
+
+  <!-- EN: install biomechanical eye -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Install_MR_MechanicalEye.label>installer un œil biomécanique</MR_Install_MR_MechanicalEye.label>
+
+  <!-- EN: Installs a biomechanical eye. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalEye.description>Installe un œil biomécanique.</MR_Install_MR_MechanicalEye.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalEye.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalEye.jobString>
+
+  <!-- EN: assemble biomechanical eye -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechanicalEye.label>assembler un œil biomécanique</MR_Gestate_MR_MechanicalEye.label>
+
+  <!-- EN: Assemble a biomechanical eye from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalEye.description>Assembler un œil biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalEye.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalEar.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalEar.jobString>
+
+  <!-- EN: install biomechanical ear -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Install_MR_MechanicalEar.label>installer une oreille biomécanique</MR_Install_MR_MechanicalEar.label>
+
+  <!-- EN: Installs a biomechanical ear. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalEar.description>Installe une oreille biomécanique.</MR_Install_MR_MechanicalEar.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalEar.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalEar.jobString>
+
+  <!-- EN: assemble biomechanical ear -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechanicalEar.label>assembler une oreille biomécanique</MR_Gestate_MR_MechanicalEar.label>
+
+  <!-- EN: Assemble a biomechanical ear from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalEar.description>Assembler une oreille biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalEar.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalNose.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalNose.jobString>
+
+  <!-- EN: install biomechanical nose -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Install_MR_MechanicalNose.label>installer un nez biomécanique</MR_Install_MR_MechanicalNose.label>
+
+  <!-- EN: Installs a biomechanical nose. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalNose.description>Installe un nez biomécanique.</MR_Install_MR_MechanicalNose.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalNose.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalNose.jobString>
+
+  <!-- EN: assemble biomechanical nose -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Gestate_MR_MechanicalNose.label>assembler un nez biomécanique</MR_Gestate_MR_MechanicalNose.label>
+
+  <!-- EN: Assemble a biomechanical nose from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalNose.description>Assembler un nez biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalNose.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalJaw.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalJaw.jobString>
+
+  <!-- EN: install biomechanical jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Install_MR_MechanicalJaw.label>installer une mâchoire biomécanique</MR_Install_MR_MechanicalJaw.label>
+
+  <!-- EN: Installs a biomechanical jaw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalJaw.description>Installe une mâchoire biomécanique.</MR_Install_MR_MechanicalJaw.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalJaw.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalJaw.jobString>
+
+  <!-- EN: assemble biomechanical jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechanicalJaw.label>assembler une mâchoire biomécanique</MR_Gestate_MR_MechanicalJaw.label>
+
+  <!-- EN: Assemble a biomechanical jaw from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalJaw.description>Assembler une mâchoire biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalJaw.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalArm.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalArm.jobString>
+
+  <!-- EN: install biomechanical arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Install_MR_MechanicalArm.label>installer un bras biomécanique</MR_Install_MR_MechanicalArm.label>
+
+  <!-- EN: Installs a biomechanical arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalArm.description>Installe un bras biomécanique.</MR_Install_MR_MechanicalArm.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalArm.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalArm.jobString>
+
+  <!-- EN: assemble biomechanical arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechanicalArm.label>assembler un bras biomécanique</MR_Gestate_MR_MechanicalArm.label>
+
+  <!-- EN: Assemble a biomechanical arm from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalArm.description>Assembler un bras biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalArm.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalLeg.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalLeg.jobString>
+
+  <!-- EN: install biomechanical leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Install_MR_MechanicalLeg.label>installer une jambe biomécanique</MR_Install_MR_MechanicalLeg.label>
+
+  <!-- EN: Installs a biomechanical leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalLeg.description>Installe une jambe biomécanique.</MR_Install_MR_MechanicalLeg.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalLeg.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalLeg.jobString>
+
+  <!-- EN: assemble biomechanical leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Gestate_MR_MechanicalLeg.label>assembler une jambe biomécanique</MR_Gestate_MR_MechanicalLeg.label>
+
+  <!-- EN: Assemble a biomechanical leg from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalLeg.description>Assembler une jambe biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalLeg.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalHeart.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalHeart.jobString>
+
+  <!-- EN: install biomechanical heart -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Install_MR_MechanicalHeart.label>installer un cœur biomécanique</MR_Install_MR_MechanicalHeart.label>
+
+  <!-- EN: Installs a biomechanical heart. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalHeart.description>Installe un cœur biomécanique.</MR_Install_MR_MechanicalHeart.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalHeart.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalHeart.jobString>
+
+  <!-- EN: assemble biomechanical heart -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Gestate_MR_MechanicalHeart.label>assembler un cœur biomécanique</MR_Gestate_MR_MechanicalHeart.label>
+
+  <!-- EN: Assemble a biomechanical heart from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalHeart.description>Assembler un cœur biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalHeart.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalLung.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalLung.jobString>
+
+  <!-- EN: install biomechanical lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MR_Install_MR_MechanicalLung.label>installer un poumon biomécanique</MR_Install_MR_MechanicalLung.label>
+
+  <!-- EN: Installs a biomechanical lung. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalLung.description>Installe un poumon biomécanique.</MR_Install_MR_MechanicalLung.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalLung.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalLung.jobString>
+
+  <!-- EN: assemble biomechanical lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Gestate_MR_MechanicalLung.label>assembler un poumon biomécanique</MR_Gestate_MR_MechanicalLung.label>
+
+  <!-- EN: Assemble a biomechanical lung from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalLung.description>Assembler un poumon biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalLung.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalStomach.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalStomach.jobString>
+
+  <!-- EN: install biomechanical stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Install_MR_MechanicalStomach.label>installer un estomac biomécanique</MR_Install_MR_MechanicalStomach.label>
+
+  <!-- EN: Installs a biomechanical stomach. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalStomach.description>Installe un estomac biomécanique.</MR_Install_MR_MechanicalStomach.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalStomach.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalStomach.jobString>
+
+  <!-- EN: assemble biomechanical stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MR_Gestate_MR_MechanicalStomach.label>assembler un estomac biomécanique</MR_Gestate_MR_MechanicalStomach.label>
+
+  <!-- EN: Assemble a biomechanical stomach from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalStomach.description>Assembler un estomac biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalStomach.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalLiver.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalLiver.jobString>
+
+  <!-- EN: install biomechanical liver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MR_Install_MR_MechanicalLiver.label>installer un foie biomécanique</MR_Install_MR_MechanicalLiver.label>
+
+  <!-- EN: Installs a biomechanical liver. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalLiver.description>Installe un foie biomécanique.</MR_Install_MR_MechanicalLiver.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalLiver.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalLiver.jobString>
+
+  <!-- EN: assemble biomechanical liver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Gestate_MR_MechanicalLiver.label>assembler un foie biomécanique</MR_Gestate_MR_MechanicalLiver.label>
+
+  <!-- EN: Assemble a biomechanical liver from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalLiver.description>Assembler un foie biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalLiver.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechanicalKidney.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechanicalKidney.jobString>
+
+  <!-- EN: install biomechanical kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Install_MR_MechanicalKidney.label>installer un rein biomécanique</MR_Install_MR_MechanicalKidney.label>
+
+  <!-- EN: Installs a biomechanical kidney. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechanicalKidney.description>Installe un rein biomécanique.</MR_Install_MR_MechanicalKidney.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalKidney.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalKidney.jobString>
+
+  <!-- EN: assemble biomechanical kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <MR_Gestate_MR_MechanicalKidney.label>assembler un rein biomécanique</MR_Gestate_MR_MechanicalKidney.label>
+
+  <!-- EN: Assemble a biomechanical kidney from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalKidney.description>Assembler un rein biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalKidney.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalShell.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalShell.jobString>
+
+  <!-- EN: assemble biomechanical shell -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Gestate_MR_MechanicalShell.label>assembler une carapace biomécanique</MR_Gestate_MR_MechanicalShell.label>
+
+  <!-- EN: Assemble a biomechanical shell from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalShell.description>Assembler une carapace biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalShell.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalFrame.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalFrame.jobString>
+
+  <!-- EN: assemble biomechanical frame -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Gestate_MR_MechanicalFrame.label>assembler une ossature biomécanique</MR_Gestate_MR_MechanicalFrame.label>
+
+  <!-- EN: Assemble a biomechanical frame from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalFrame.description>Assembler une ossature biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalFrame.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechanicalBrain.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalBrain.jobString>
+
+  <!-- EN: assemble biomechanical brain -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <MR_Gestate_MR_MechanicalBrain.label>assembler un cerveau biomécanique</MR_Gestate_MR_MechanicalBrain.label>
+
+  <!-- EN: Assemble a biomechanical brain from a mechanoid slag chunk on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechanicalBrain.description>Assembler un cerveau biomécanique à partir de débris mécanoïdes avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechanicalBrain.description>
+
+</LanguageData>

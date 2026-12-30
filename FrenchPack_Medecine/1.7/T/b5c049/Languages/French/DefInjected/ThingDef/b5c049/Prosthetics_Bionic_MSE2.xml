@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bionic animal forearm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <BionicForearmAnimal.label>avant-bras bionique animal</BionicForearmAnimal.label>
+
+  <!-- EN: An advanced artificial animal forearm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicForearmAnimal.description>Un avant-bras artificiel animal avancé. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la connexion nerveuse biogel offre un contrôle exquis. Un système d'autoréparation lui permet de se remettre de ses dégâts. Il est meilleur qu'un bras biologique dans presque tous les domaines. Convient à tous les animaux.</BionicForearmAnimal.description>
+
+  <!-- EN: bionic animal internal support -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BionicInternalSupportAnimal.label>support interne bionique animal</BionicInternalSupportAnimal.label>
+
+  <!-- EN: An advanced artificial animal internal support. Useful replacement to have on hand for when an internal component of a bionic prosthesis breaks. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BionicInternalSupportAnimal.description>Un support interne artificiel animal avancé. Un remplacement utile à avoir sous la main quand un composant interne d'une prothèse bionique se brise. Convient à tous les animaux.</BionicInternalSupportAnimal.description>
+
+  <!-- EN: bionic animal foot claw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Bionic_RG_FootClaw.label>griffe de pied bionique animale</Bionic_RG_FootClaw.label>
+
+  <!-- EN: An advanced artificial animal foot claw. With its biogel nerve-link, powerful mini-servos, lattice-dust healing system, and sharp plasteel blade, it is better than a biological foot claw in almost every way. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Bionic_RG_FootClaw.description>Une griffe de pied artificielle animale avancée. Avec sa connexion nerveuse biogel, ses puissants mini-servomoteurs, son système d'autoréparation et sa lame affûtée en plastacier, elle est meilleure qu'une griffe de pied biologique dans presque tous les domaines. Convient à tous les animaux.</Bionic_RG_FootClaw.description>
+
+</LanguageData>

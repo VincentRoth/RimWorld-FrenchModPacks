@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: diabolus accelerator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <MR_DiabolusAccelerator.label>accélérateur de diabolus</MR_DiabolusAccelerator.label>
+
+  <!-- EN: A rebuilt Diabolus coil acting as a power regulator for a mechanoid recycler.\n\nAllows for much faster and more successful mechanoid conversion.\n\nPlace within three tiles of a mechanoid recycler. Only one accelerator of each type gives a bonus. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_DiabolusAccelerator.description>Une bobine de diabolus reconstruite, qui sert de régulateur de puissance à un recycleur de mécanoïdes.\n\nPermet une conversion des mécanoïdes bien plus rapide et plus fiable.\n\nÀ placer à trois cases au plus d'un recycleur de mécanoïdes. Un seul accélérateur de chaque type donne un bonus.</MR_DiabolusAccelerator.description>
+
+  <!-- EN: war queen accelerator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_WarQueenAccelerator.label>accélérateur de reine de guerre</MR_WarQueenAccelerator.label>
+
+  <!-- EN: A rebuilt War Queen brood tank, reprogrammed to gestate smaller parts and components to repair battle damage on fallen mechanoids.\n\nAllows for much faster and more successful mechanoid conversion.\n\nPlace within three tiles of a mechanoid recycler. Only one accelerator of each type gives a bonus. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_WarQueenAccelerator.description>Une cuve de couvée de reine de guerre reconstruite et reprogrammée pour produire les petites pièces et les composants qui réparent les dégâts de combat des mécanoïdes abattus.\n\nPermet une conversion des mécanoïdes bien plus rapide et plus fiable.\n\nÀ placer à trois cases au plus d'un recycleur de mécanoïdes. Un seul accélérateur de chaque type donne un bonus.</MR_WarQueenAccelerator.description>
+
+  <!-- EN: apocriton accelerator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MR_ApocritonAccelerator.label>accélérateur d'apocrite</MR_ApocritonAccelerator.label>
+
+  <!-- EN: A rebuilt Apocriton command node, used for advanced calculations and mechanoid reprogramming.\n\nAllows for much faster and more successful mechanoid conversion.\n\nPlace within three tiles of a mechanoid recycler. Only one accelerator of each type gives a bonus. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MR_ApocritonAccelerator.description>Un nœud de commandement d'apocrite reconstruit, utilisé pour les calculs avancés et la reprogrammation des mécanoïdes.\n\nPermet une conversion des mécanoïdes bien plus rapide et plus fiable.\n\nÀ placer à trois cases au plus d'un recycleur de mécanoïdes. Un seul accélérateur de chaque type donne un bonus.</MR_ApocritonAccelerator.description>
+
+</LanguageData>

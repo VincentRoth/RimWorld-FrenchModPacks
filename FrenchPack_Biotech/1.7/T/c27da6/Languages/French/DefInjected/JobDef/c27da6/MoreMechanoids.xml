@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: refilling the hatchery with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MR_RefillCrawlerHatchery.reportString>remplit la couveuse avec TargetA.</MR_RefillCrawlerHatchery.reportString>
+
+  <!-- EN: refilling TargetA's hatchery. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <MR_RefillCrawlerHatcheryPatient.reportString>remplit la couveuse de TargetA.</MR_RefillCrawlerHatcheryPatient.reportString>
+
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bionic modules -->
+  <!-- Contexte: Catégorie d'objets (filtres de stockage, d'ordres de fabrication) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BM_BionicModules.label>modules bioniques</BM_BionicModules.label>
+
+  <!-- EN: utility slot modules -->
+  <!-- Contexte: Catégorie d'objets (filtres de stockage, d'ordres de fabrication) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_BionicModules_UtilitySlot.label>modules utilitaires</BM_BionicModules_UtilitySlot.label>
+
+  <!-- EN: work slot modules -->
+  <!-- Contexte: Catégorie d'objets (filtres de stockage, d'ordres de fabrication) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_BionicModules_WorkSlot.label>modules de travail</BM_BionicModules_WorkSlot.label>
+
+  <!-- EN: combat slot modules -->
+  <!-- Contexte: Catégorie d'objets (filtres de stockage, d'ordres de fabrication) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BM_BionicModules_CombatSlot.label>modules de combat</BM_BionicModules_CombatSlot.label>
+
+  <!-- EN: support slot modules -->
+  <!-- Contexte: Catégorie d'objets (filtres de stockage, d'ordres de fabrication) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_BionicModules_SupportSlot.label>modules de soutien</BM_BionicModules_SupportSlot.label>
+
+  <!-- EN: ability slot modules -->
+  <!-- Contexte: Catégorie d'objets (filtres de stockage, d'ordres de fabrication) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BM_BionicModules_AbilitySlot.label>modules de capacité</BM_BionicModules_AbilitySlot.label>
+
+  <!-- EN: power slot modules -->
+  <!-- Contexte: Catégorie d'objets (filtres de stockage, d'ordres de fabrication) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BM_BionicModules_PowerSlot.label>modules d'énergie</BM_BionicModules_PowerSlot.label>
+
+</LanguageData>

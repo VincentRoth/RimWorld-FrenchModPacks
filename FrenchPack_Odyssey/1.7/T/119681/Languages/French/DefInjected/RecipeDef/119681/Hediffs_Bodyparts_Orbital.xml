@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install archotech cortex -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallArchotechBrainEnhancer.label>installer un cortex archotech</InstallArchotechBrainEnhancer.label>
+
+  <!-- EN: Install an archotech cortex. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallArchotechBrainEnhancer.description>Installer un cortex archotech.</InstallArchotechBrainEnhancer.description>
+
+  <!-- EN: Installing archotech cortex. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallArchotechBrainEnhancer.jobString>Installe un cortex archotech.</InstallArchotechBrainEnhancer.jobString>
+
+  <!-- EN: install titanium skeleton -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallTitaniumSkeleton.label>installer un squelette en titane</InstallTitaniumSkeleton.label>
+
+  <!-- EN: Install titanium skeleton. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallTitaniumSkeleton.description>Installer un squelette en titane.</InstallTitaniumSkeleton.description>
+
+  <!-- EN: Installing titanium skeleton. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallTitaniumSkeleton.jobString>Installe un squelette en titane.</InstallTitaniumSkeleton.jobString>
+
+  <!-- EN: install countermeasure -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <InstallCounterMeasure.label>installer une contre-mesure</InstallCounterMeasure.label>
+
+  <!-- EN: Install a countermeasure. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallCounterMeasure.description>Installer une contre-mesure.</InstallCounterMeasure.description>
+
+  <!-- EN: Installing countermeasure. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallCounterMeasure.jobString>Installe une contre-mesure.</InstallCounterMeasure.jobString>
+
+</LanguageData>

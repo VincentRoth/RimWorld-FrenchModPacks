@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechEarSickle.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechEarSickle.jobString>
+
+  <!-- EN: install sickle's longear -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Install_MR_MechEarSickle.label>installer une longue-oreille de faucille</MR_Install_MR_MechEarSickle.label>
+
+  <!-- EN: Installs a sickle's longear. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechEarSickle.description>Installe une longue-oreille de faucille.</MR_Install_MR_MechEarSickle.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechNoseFootman.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechNoseFootman.jobString>
+
+  <!-- EN: install footman's face plating -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MR_Install_MR_MechNoseFootman.label>installer un blindage facial de fantassin</MR_Install_MR_MechNoseFootman.label>
+
+  <!-- EN: Installs a footman's face plating. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechNoseFootman.description>Installe un blindage facial de fantassin.</MR_Install_MR_MechNoseFootman.description>
+
+  <!-- EN: Installing mech implant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Install_MR_MechLiverDriller.jobString>Installe un implant mécanoïde.</MR_Install_MR_MechLiverDriller.jobString>
+
+  <!-- EN: install driller's dig compulsor -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <MR_Install_MR_MechLiverDriller.label>installer un compulseur de forage de foreur</MR_Install_MR_MechLiverDriller.label>
+
+  <!-- EN: Installs a driller's dig compulsor. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Install_MR_MechLiverDriller.description>Installe un compulseur de forage de foreur.</MR_Install_MR_MechLiverDriller.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechEarSickle.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechEarSickle.jobString>
+
+  <!-- EN: repurpose sickle (ear) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <MR_Gestate_MR_MechEarSickle.label>reconvertir : faucille (oreille)</MR_Gestate_MR_MechEarSickle.label>
+
+  <!-- EN: Repurpose two Sickle corpses into a sickle's longear on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechEarSickle.description>Reconvertir deux cadavres de faucille en longue-oreille de faucille avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechEarSickle.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechNoseFootman.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechNoseFootman.jobString>
+
+  <!-- EN: repurpose footman (nose) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <MR_Gestate_MR_MechNoseFootman.label>reconvertir : fantassin (nez)</MR_Gestate_MR_MechNoseFootman.label>
+
+  <!-- EN: Repurpose two Footman corpses into a footman's face plating on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechNoseFootman.description>Reconvertir deux cadavres de fantassin en blindage facial de fantassin avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechNoseFootman.description>
+
+  <!-- EN: Loading mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MR_Gestate_MR_MechLiverDriller.jobString>Charge le recycleur de mécanoïdes.</MR_Gestate_MR_MechLiverDriller.jobString>
+
+  <!-- EN: repurpose driller (liver) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <MR_Gestate_MR_MechLiverDriller.label>reconvertir : foreur (foie)</MR_Gestate_MR_MechLiverDriller.label>
+
+  <!-- EN: Repurpose two Driller corpses into a driller's dig compulsor on the mechanoid recycler. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MR_Gestate_MR_MechLiverDriller.description>Reconvertir deux cadavres de foreur en compulseur de forage de foreur avec le recycleur de mécanoïdes.</MR_Gestate_MR_MechLiverDriller.description>
+
+</LanguageData>

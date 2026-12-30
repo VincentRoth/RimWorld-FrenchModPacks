@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFertilityAdjusterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFertilityAdjusterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerFertilityAdjusterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerFertilityAdjusterUtilityModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: fertility adjuster module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <BM_SpacerFertilityAdjusterUtilityModule.label>module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule.label>
+
+  <!-- EN: A high-tech device that can be installed onto a pelvis or any compatible artificial pelvis replacement. This particular module can affect an organism's reproductive system in a variety of ways. The host's fertility can be suppressed or enhanced depending on the settings that are adjustable via a quick and non-invasive medical procedure. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerFertilityAdjusterUtilityModule.description>Un dispositif de haute technologie qui peut être installé dans le bassin ou dans tout bassin artificiel compatible. Ce module peut agir de diverses façons sur le système reproducteur d'un organisme. La fertilité du porteur peut être supprimée ou accrue selon les réglages, modifiables par une intervention médicale rapide et non invasive.</BM_SpacerFertilityAdjusterUtilityModule.description>
+
+</LanguageData>

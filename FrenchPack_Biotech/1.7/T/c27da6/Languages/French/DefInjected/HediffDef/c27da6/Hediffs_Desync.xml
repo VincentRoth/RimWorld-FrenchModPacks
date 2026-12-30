@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: uncontrolled mechanoid parts -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_Desynchronized.label>pièces mécanoïdes non contrôlées</MR_Desynchronized.label>
+
+  <!-- EN: uncontrolled mechanoid parts -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_Desynchronized.labelNoun>pièces mécanoïdes non contrôlées</MR_Desynchronized.labelNoun>
+
+  <!-- EN: The mechanoid spirit inside this body part is uncontrolled. I can feel the anger and disobedience of my own body fighting me for control.\n\nMore neural link capacity is needed to take full control of my body. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_Desynchronized.description>L'esprit mécanoïde qui habite cette partie du corps n'est pas contrôlé. Je sens la colère et la désobéissance de mon propre corps, qui me dispute le contrôle.\n\nIl faut plus de capacité de lien neuronal pour prendre le contrôle total de mon corps.</MR_Desynchronized.description>
+
+  <!-- EN: one part -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_Desynchronized.stages.one_part.label>une pièce</MR_Desynchronized.stages.one_part.label>
+
+  <!-- EN: several parts -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_Desynchronized.stages.several_parts.label>plusieurs pièces</MR_Desynchronized.stages.several_parts.label>
+
+  <!-- EN: widespread -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_Desynchronized.stages.widespread.label>étendu</MR_Desynchronized.stages.widespread.label>
+
+  <!-- EN: bodywide -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <MR_Desynchronized.stages.bodywide.label>corps entier</MR_Desynchronized.stages.bodywide.label>
+
+</LanguageData>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: claw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_MechArmTunneler.comps.HediffComp_VerbGiver.tools.claw.label>griffe</MR_MechArmTunneler.comps.HediffComp_VerbGiver.tools.claw.label>
+
+  <!-- EN: tunneler's claw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechArmTunneler.label>griffe de tunnelier</MR_MechArmTunneler.label>
+
+  <!-- EN: a tunneler's claw -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechArmTunneler.labelNoun>une griffe de tunnelier</MR_MechArmTunneler.labelNoun>
+
+  <!-- EN: biomechanical claw -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmTunneler.modExtensions.1.label>griffe biomécanique</MR_MechArmTunneler.modExtensions.1.label>
+
+  <!-- EN: A mining mechanoid's claw, able to cut through rock like scissors cut cloth. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmTunneler.modExtensions.1.description>La griffe d'un mécanoïde mineur, capable de trancher la roche comme des ciseaux coupent le tissu.</MR_MechArmTunneler.modExtensions.1.description>
+
+  <!-- EN: A Tunneler's claw able to cut through rock like scissors cut cloth. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmTunneler.description>La griffe d'un tunnelier, capable de trancher la roche comme des ciseaux coupent le tissu.</MR_MechArmTunneler.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmTunneler.stages.uncontrolled.label>non contrôlé</MR_MechArmTunneler.stages.uncontrolled.label>
+
+  <!-- EN: fabricor's manipulator -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechArmFabricor.label>manipulateur de fabritoïde</MR_MechArmFabricor.label>
+
+  <!-- EN: a fabricor's manipulator -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechArmFabricor.labelNoun>un manipulateur de fabritoïde</MR_MechArmFabricor.labelNoun>
+
+  <!-- EN: biomechanical manipulator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmFabricor.modExtensions.1.label>manipulateur biomécanique</MR_MechArmFabricor.modExtensions.1.label>
+
+  <!-- EN: A delicate and agile manipulator able to move in directions human anatomy denies. A crafting mechanoid's manipulator is what every craftsman dreams of. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmFabricor.modExtensions.1.description>Un manipulateur délicat et agile, capable de mouvements que l'anatomie humaine interdit. Le manipulateur d'un mécanoïde artisan est le rêve de tout artisan.</MR_MechArmFabricor.modExtensions.1.description>
+
+  <!-- EN: A delicate and agile manipulator able to move in directions human anatomy denies. A Fabricor's manipulator is what every craftsman dreams of. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmFabricor.description>Un manipulateur délicat et agile, capable de mouvements que l'anatomie humaine interdit. Le manipulateur d'un fabritoïde est le rêve de tout artisan.</MR_MechArmFabricor.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmFabricor.stages.uncontrolled.label>non contrôlé</MR_MechArmFabricor.stages.uncontrolled.label>
+
+  <!-- EN: power arm -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmConstructoid.comps.HediffComp_VerbGiver.tools.power_arm.label>bras motorisé</MR_MechArmConstructoid.comps.HediffComp_VerbGiver.tools.power_arm.label>
+
+  <!-- EN: constructoid's power arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechArmConstructoid.label>bras motorisé de constructoïde</MR_MechArmConstructoid.label>
+
+  <!-- EN: a constructoid's power arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechArmConstructoid.labelNoun>un bras motorisé de constructoïde</MR_MechArmConstructoid.labelNoun>
+
+  <!-- EN: biomechanical power arm -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmConstructoid.modExtensions.1.label>bras motorisé biomécanique</MR_MechArmConstructoid.modExtensions.1.label>
+
+  <!-- EN: Strong and bulky, a building mechanoid's power arm is perfect for manual labor without sacrificing delicate work. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmConstructoid.modExtensions.1.description>Puissant et massif, le bras motorisé d'un mécanoïde bâtisseur est parfait pour le travail manuel, sans sacrifier les tâches délicates.</MR_MechArmConstructoid.modExtensions.1.description>
+
+  <!-- EN: Strong and bulky, a Constructoid's power arm is perfect for manual labor without sacrificing delicate work. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmConstructoid.description>Puissant et massif, le bras motorisé d'un constructoïde est parfait pour le travail manuel, sans sacrifier les tâches délicates.</MR_MechArmConstructoid.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmConstructoid.stages.uncontrolled.label>non contrôlé</MR_MechArmConstructoid.stages.uncontrolled.label>
+
+  <!-- EN: agrihand's multitool -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechArmAgrihand.label>outil multifonction d'agritoïde</MR_MechArmAgrihand.label>
+
+  <!-- EN: an agrihand's multitool -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechArmAgrihand.labelNoun>un outil multifonction d'agritoïde</MR_MechArmAgrihand.labelNoun>
+
+  <!-- EN: biomechanical multitool -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmAgrihand.modExtensions.1.label>outil multifonction biomécanique</MR_MechArmAgrihand.modExtensions.1.label>
+
+  <!-- EN: A set of all the tools an experienced gardener needs, in the form of a single limb stripped from a farming mechanoid. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmAgrihand.modExtensions.1.description>Un ensemble de tous les outils dont un jardinier expérimenté a besoin, réunis en un seul membre prélevé sur un mécanoïde agricole.</MR_MechArmAgrihand.modExtensions.1.description>
+
+  <!-- EN: A set of all the tools an experienced gardener needs, in the form of a single limb stripped from an Agrihand. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmAgrihand.description>Un ensemble de tous les outils dont un jardinier expérimenté a besoin, réunis en un seul membre prélevé sur un agritoïde.</MR_MechArmAgrihand.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmAgrihand.stages.uncontrolled.label>non contrôlé</MR_MechArmAgrihand.stages.uncontrolled.label>
+
+  <!-- EN: paramedic's arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_MechArmParamedic.label>bras de médiktoïde</MR_MechArmParamedic.label>
+
+  <!-- EN: a paramedic's arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <MR_MechArmParamedic.labelNoun>un bras de médiktoïde</MR_MechArmParamedic.labelNoun>
+
+  <!-- EN: biomechanical surgeon arm -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmParamedic.modExtensions.1.label>bras de chirurgien biomécanique</MR_MechArmParamedic.modExtensions.1.label>
+
+  <!-- EN: A slim but steady arm with embedded surgical tools and drugs, which used to belong to a medical mechanoid. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmParamedic.modExtensions.1.description>Un bras fin mais stable, doté d'instruments chirurgicaux et de médicaments intégrés, ayant appartenu à un mécanoïde médical.</MR_MechArmParamedic.modExtensions.1.description>
+
+  <!-- EN: A slim but steady arm with embedded surgical tools and drugs, which used to belong to a Paramedic mech. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmParamedic.description>Un bras fin mais stable, doté d'instruments chirurgicaux et de médicaments intégrés, ayant appartenu à un médiktoïde.</MR_MechArmParamedic.description>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmParamedic.stages.uncontrolled.label>non contrôlé</MR_MechArmParamedic.stages.uncontrolled.label>
+
+</LanguageData>

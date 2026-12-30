@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerRevenantVertebraeAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerRevenantVertebraeAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerRevenantVertebraeAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerRevenantVertebraeAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: revenant vertebrae module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerRevenantVertebraeAbilityModule.label>module vertèbres de revenant</BM_SpacerRevenantVertebraeAbilityModule.label>
+
+  <!-- EN: An installed revenant vertebrae ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerRevenantVertebraeAbilityModule.description>Un module de capacité vertèbres de revenant installé.</BM_SpacerRevenantVertebraeAbilityModule.description>
+
+  <!-- EN: revenant vertebrae module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerRevenantVertebraeAbilityModule.labelNoun>module vertèbres de revenant</BM_SpacerRevenantVertebraeAbilityModule.labelNoun>
+
+</LanguageData>

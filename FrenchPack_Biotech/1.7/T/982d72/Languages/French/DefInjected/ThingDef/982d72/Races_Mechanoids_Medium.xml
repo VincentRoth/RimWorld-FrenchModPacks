@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: skirmisher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <IM_Mech_Skirmisher.label>tirailleur</IM_Mech_Skirmisher.label>
+
+  <!-- EN: An agile combat mechanoid with a bizarre frame resembling a floating human torso. Relying on a built-in hoverjet instead of legs for locomotion, the skirmisher levitates above ground, safe from traps and unhindered by terrain difficulties. When in danger, it can quickly reposition to a safe distance with a burst from its jets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Skirmisher.description>Un mécanoïde de combat agile à l'étrange silhouette de torse humain flottant. Mû par un réacteur de sustentation intégré plutôt que par des jambes, le tirailleur lévite au-dessus du sol, à l'abri des pièges et insensible aux difficultés du terrain. En cas de danger, il peut vite se replacer à distance sûre d'une poussée de ses réacteurs.</IM_Mech_Skirmisher.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Skirmisher.tools.left_fist.label>poing gauche</IM_Mech_Skirmisher.tools.left_fist.label>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Skirmisher.tools.right_fist.label>poing droit</IM_Mech_Skirmisher.tools.right_fist.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Skirmisher.tools.head.label>tête</IM_Mech_Skirmisher.tools.head.label>
+
+  <!-- EN: ripper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <IM_Mech_Ripper.label>éventreur</IM_Mech_Ripper.label>
+
+  <!-- EN: A fast, insectile combat mechanoid designed to wreak havoc in close quarters. The ripper's bladed forelegs hide injector needles, dosing its target with mechanite-derived toxin with every slash. The toxin, beyond slowly dissolving the victim, uses their body as a mech gestator - creating mechanoid reinforcements on-site at the expense of its unfortunate foes. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Ripper.description>Un mécanoïde de combat rapide, semblable à un insecte, conçu pour semer le chaos en combat rapproché. Ses pattes avant tranchantes cachent des aiguilles d'injection qui inoculent à la cible, à chaque entaille, une toxine dérivée de mécanites. En plus de dissoudre lentement la victime, la toxine se sert de son corps comme gestateur de mécanoïdes et crée des renforts sur place, aux dépens de ses malheureux ennemis.</IM_Mech_Ripper.description>
+
+  <!-- EN: left leg blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IM_Mech_Ripper.tools.left_leg_blade.label>lame de patte gauche</IM_Mech_Ripper.tools.left_leg_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripper.tools.left_leg_blade.labelNoLocation>lame</IM_Mech_Ripper.tools.left_leg_blade.labelNoLocation>
+
+  <!-- EN: right leg blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <IM_Mech_Ripper.tools.right_leg_blade.label>lame de patte droite</IM_Mech_Ripper.tools.right_leg_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripper.tools.right_leg_blade.labelNoLocation>lame</IM_Mech_Ripper.tools.right_leg_blade.labelNoLocation>
+
+  <!-- EN: left mandible blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <IM_Mech_Ripper.tools.left_mandible_blade.label>lame mandibulaire gauche</IM_Mech_Ripper.tools.left_mandible_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripper.tools.left_mandible_blade.labelNoLocation>lame</IM_Mech_Ripper.tools.left_mandible_blade.labelNoLocation>
+
+  <!-- EN: right mandible blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <IM_Mech_Ripper.tools.right_mandible_blade.label>lame mandibulaire droite</IM_Mech_Ripper.tools.right_mandible_blade.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripper.tools.right_mandible_blade.labelNoLocation>lame</IM_Mech_Ripper.tools.right_mandible_blade.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Ripper.tools.head.label>tête</IM_Mech_Ripper.tools.head.label>
+
+  <!-- EN: infiltrator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <IM_Mech_Infiltrator.label>infiltrateur</IM_Mech_Infiltrator.label>
+
+  <!-- EN: A tall, spindly assassin mechanoid. The infiltrator's flexible carapace and telescopic limbs let it assume any stature it desires - and when covered in a biomimetic disguise, convincingly imitate human likeness. Employed by mechanitors and rogue swarms as covert operatives, infiltrators use their advanced optical cloaking to scout enemy positions, gather intel, and assassinate high-value targets using toxin-coated concealed weapons. Additionally, the disguise serves as a layer of ablative armor - under most circumstances, destroying it will not damage the mechanoid hidden within.\n\nEven when hiding behind a human facade, the infiltrator is still a mechanoid by nature - it remains vulnerable to EMP, and being an unfeeling machine, is unable to form relationships. When disguised, it will periodically relay data to its overseer, which can be intercepted by a savvy colony to find it out. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Infiltrator.description>Un mécanoïde assassin grand et filiforme. Sa carapace souple et ses membres télescopiques lui permettent de prendre la stature qu'il veut et, sous un déguisement biomimétique, d'imiter de façon convaincante l'apparence humaine. Employés comme agents secrets par les méchanitors et les essaims rebelles, les infiltrateurs utilisent leur camouflage optique avancé pour repérer les positions ennemies, recueillir des renseignements et assassiner des cibles de grande valeur avec des armes dissimulées enduites de toxine. Le déguisement sert aussi de couche d'armure ablative : dans la plupart des cas, sa destruction n'endommage pas le mécanoïde caché dessous.\n\nMême derrière une façade humaine, l'infiltrateur reste un mécanoïde par nature : il est vulnérable aux IEM et, machine sans émotions, il est incapable de nouer des relations. Sous son déguisement, il transmet régulièrement des données à son superviseur, qu'une colonie avisée peut intercepter pour le démasquer.</IM_Mech_Infiltrator.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Infiltrator.tools.left_fist.label>poing gauche</IM_Mech_Infiltrator.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Infiltrator.tools.left_fist.labelNoLocation>poing</IM_Mech_Infiltrator.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Infiltrator.tools.right_fist.label>poing droit</IM_Mech_Infiltrator.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Infiltrator.tools.right_fist.labelNoLocation>poing</IM_Mech_Infiltrator.tools.right_fist.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Infiltrator.tools.head.label>tête</IM_Mech_Infiltrator.tools.head.label>
+
+  <!-- EN: constrictor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <IM_Mech_Constrictor.label>constricteur</IM_Mech_Constrictor.label>
+
+  <!-- EN: A combat mechanoid vaguely resembling a cross between human and snake. The constrictor is designed to pick off priority targets on the field of battle, pulling them from behind cover with its grappling “tongue”, before crushing them with its powerful tail. Exceedingly effective against organics thanks to their hardware and toxic weaponry, constrictors are favoured by rogue mechives as a means of crushing human resistance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IM_Mech_Constrictor.description>Un mécanoïde de combat qui évoque vaguement un croisement d'humain et de serpent. Le constricteur est conçu pour éliminer les cibles prioritaires sur le champ de bataille : il les tire de leur couvert avec sa « langue » à grappin, puis les broie de sa puissante queue. Extrêmement efficaces contre les organiques grâce à leur équipement et à leur armement toxique, les constricteurs sont prisés des ruches mécanoïdes rebelles pour écraser la résistance humaine.</IM_Mech_Constrictor.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Constrictor.tools.left_fist.label>poing gauche</IM_Mech_Constrictor.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Constrictor.tools.left_fist.labelNoLocation>poing</IM_Mech_Constrictor.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Constrictor.tools.right_fist.label>poing droit</IM_Mech_Constrictor.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Constrictor.tools.right_fist.labelNoLocation>poing</IM_Mech_Constrictor.tools.right_fist.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_Mech_Constrictor.tools.head.label>tête</IM_Mech_Constrictor.tools.head.label>
+
+</LanguageData>

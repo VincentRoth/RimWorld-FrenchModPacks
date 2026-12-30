@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: crawler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Mech_Crawler.label>rampant</Mech_Crawler.label>
+
+  <!-- EN: Small bug-like robots. While not particularly sturdy, their speed, size and numbers more than make up for it. A tiny plasma cutter at their front allows them to cut through metal like butter. Their favorite passtime is open surgery. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_Crawler.description>De petits robots semblables à des insectes. Ils ne sont pas particulièrement robustes, mais leur vitesse, leur taille et leur nombre compensent largement. Un minuscule découpeur à plasma à l'avant leur permet de trancher le métal comme du beurre. Leur passe-temps favori : la chirurgie à cœur ouvert.</Mech_Crawler.description>
+
+  <!-- EN: plasma cutter -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : am.mechanoidrepurposing) : à relire -->
+  <Mech_Crawler.tools.plasma_cutter.label>découpeur à plasma</Mech_Crawler.tools.plasma_cutter.label>
+
+  <!-- EN: front legs -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mech_Crawler.tools.front_legs.label>pattes avant</Mech_Crawler.tools.front_legs.label>
+
+  <!-- EN: skullywag -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Mech_Skullywag.label>crânaille</Mech_Skullywag.label>
+
+  <!-- EN: The skullywag is a light armored mechanoid with one thing on it's artificial mind: Incapacitate all hostiles. Beware its paralyzing cattle prod. It can also force your doors open. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_Skullywag.description>La crânaille est un mécanoïde au blindage léger qui n'a qu'une idée dans son esprit artificiel : neutraliser tous les ennemis. Méfiez-vous de son aiguillon électrique paralysant. Elle peut aussi forcer vos portes.</Mech_Skullywag.description>
+
+  <!-- EN: front paralyze component -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <Mech_Skullywag.tools.front_paralyze_component.label>composant paralysant avant</Mech_Skullywag.tools.front_paralyze_component.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Skullywag.tools.head.label>tête</Mech_Skullywag.tools.head.label>
+
+  <!-- EN: flamebot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Mech_Flamebot.label>robot incendiaire</Mech_Flamebot.label>
+
+  <!-- EN: A small mechanoid that spews fire. Though they are lightly armored, they can quickly cause chaos within your colony. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_Flamebot.description>Un petit mécanoïde qui crache du feu. Malgré leur blindage léger, ces robots peuvent rapidement semer le chaos dans votre colonie.</Mech_Flamebot.description>
+
+  <!-- EN: igniter -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Mech_Flamebot.tools.igniter.label>allumeur</Mech_Flamebot.tools.igniter.label>
+
+  <!-- EN: mammoth -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Mech_Mammoth.label>mammouth</Mech_Mammoth.label>
+
+  <!-- EN: Mammoths are heavily armored, heavily armed combat mechanoids. These will be a challenge to take down. They are protected with a heavy duty EMP shield. Mammoths will sometimes try to break through your walls. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_Mammoth.description>Les mammouths sont des mécanoïdes de combat lourdement blindés et lourdement armés. Ils seront difficiles à abattre. Un puissant bouclier anti-IEM les protège. Les mammouths essaient parfois de défoncer vos murs.</Mech_Mammoth.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Mammoth.tools.head.label>tête</Mech_Mammoth.tools.head.label>
+
+  <!-- EN: tusk -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_Mammoth.tools.tusk.label>défense</Mech_Mammoth.tools.tusk.label>
+
+  <!-- EN: leg -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <Mech_Mammoth.tools.leg.label>patte</Mech_Mammoth.tools.leg.label>
+
+  <!-- EN: assaulter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Mech_Assaulter.label>assaillant</Mech_Assaulter.label>
+
+  <!-- EN: The assaulter is a heavy combat mechanoid. It's built in front shield protects it from most gunfire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_Assaulter.description>L'assaillant est un mécanoïde de combat lourd. Son bouclier avant intégré le protège de la plupart des tirs.</Mech_Assaulter.description>
+
+  <!-- EN: shield -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Mech_Assaulter.tools.shield.label>bouclier</Mech_Assaulter.tools.shield.label>
+
+  <!-- EN: gun protrusion -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Mech_Assaulter.tools.gun_protrusion.label>saillie de canon</Mech_Assaulter.tools.gun_protrusion.label>
+
+  <!-- EN: crawler corpse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Corpse_Mech_Crawler.label>cadavre de rampant</Corpse_Mech_Crawler.label>
+
+  <!-- EN: crawler corpse -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <Corpse_Mech_Crawler.description>cadavre de rampant</Corpse_Mech_Crawler.description>
+
+  <!-- EN: skullywag corpse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Corpse_Mech_Skullywag.label>cadavre de crânaille</Corpse_Mech_Skullywag.label>
+
+  <!-- EN: skullywag corpse -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <Corpse_Mech_Skullywag.description>cadavre de crânaille</Corpse_Mech_Skullywag.description>
+
+  <!-- EN: flamebot corpse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Corpse_Mech_Flamebot.label>cadavre de robot incendiaire</Corpse_Mech_Flamebot.label>
+
+  <!-- EN: flamebot corpse -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <Corpse_Mech_Flamebot.description>cadavre de robot incendiaire</Corpse_Mech_Flamebot.description>
+
+  <!-- EN: mammoth corpse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Corpse_Mech_Mammoth.label>cadavre de mammouth</Corpse_Mech_Mammoth.label>
+
+  <!-- EN: mammoth corpse -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <Corpse_Mech_Mammoth.description>cadavre de mammouth</Corpse_Mech_Mammoth.description>
+
+  <!-- EN: assaulter corpse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Corpse_Mech_Assaulter.label>cadavre d'assaillant</Corpse_Mech_Assaulter.label>
+
+  <!-- EN: assaulter corpse -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <Corpse_Mech_Assaulter.description>cadavre d'assaillant</Corpse_Mech_Assaulter.description>
+
+</LanguageData>

@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fighter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Mech_PfhorFigther.label>combattant</Mech_PfhorFigther.label>
+
+  <!-- EN: Fast human-sized combat mechanoid. Made for close-quarters combat, it came with a plasma staff with the ability to throw a plasma projectile at the out-of-reach enemies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorFigther.description>Un mécanoïde de combat rapide, de taille humaine. Conçu pour le combat rapproché, il est équipé d'un bâton à plasma capable de lancer un projectile à plasma sur les ennemis hors d'atteinte.</Mech_PfhorFigther.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorFigther.tools.left_fist.label>poing gauche</Mech_PfhorFigther.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorFigther.tools.left_fist.labelNoLocation>poing</Mech_PfhorFigther.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorFigther.tools.right_fist.label>poing droit</Mech_PfhorFigther.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorFigther.tools.right_fist.labelNoLocation>poing</Mech_PfhorFigther.tools.right_fist.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorFigther.tools.head.label>tête</Mech_PfhorFigther.tools.head.label>
+
+  <!-- EN: trooper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Mech_PfhorTrooper.label>soldat</Mech_PfhorTrooper.label>
+
+  <!-- EN: Human-sized combat mechanoid specialized in mobility, equipped with a built-in jetpack that allows it to hover and rapidly move from position to position. Designed for vacuum combat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorTrooper.description>Un mécanoïde de combat de taille humaine spécialisé dans la mobilité, équipé d'un réacteur dorsal intégré qui lui permet de planer et de passer rapidement d'une position à l'autre. Conçu pour le combat dans le vide.</Mech_PfhorTrooper.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorTrooper.tools.left_fist.label>poing gauche</Mech_PfhorTrooper.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorTrooper.tools.left_fist.labelNoLocation>poing</Mech_PfhorTrooper.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorTrooper.tools.right_fist.label>poing droit</Mech_PfhorTrooper.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorTrooper.tools.right_fist.labelNoLocation>poing</Mech_PfhorTrooper.tools.right_fist.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorTrooper.tools.head.label>tête</Mech_PfhorTrooper.tools.head.label>
+
+  <!-- EN: enforcer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Mech_PfhorEnforcer.label>exécuteur</Mech_PfhorEnforcer.label>
+
+  <!-- EN: Tall and thin mechanoids come equipped with a built-in smoke pop. Designed for long-range combat, they typically remain stationary and attack from a distance. However, due to their slender build, they are vulnerable to melee combat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorEnforcer.description>De grands mécanoïdes minces équipés d'un fumigène intégré. Conçus pour le combat à longue portée, ils restent en général immobiles et attaquent à distance. Leur carrure élancée les rend toutefois vulnérables au corps à corps.</Mech_PfhorEnforcer.description>
+
+  <!-- EN: left fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorEnforcer.tools.left_fist.label>poing gauche</Mech_PfhorEnforcer.tools.left_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorEnforcer.tools.left_fist.labelNoLocation>poing</Mech_PfhorEnforcer.tools.left_fist.labelNoLocation>
+
+  <!-- EN: right fist -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorEnforcer.tools.right_fist.label>poing droit</Mech_PfhorEnforcer.tools.right_fist.label>
+
+  <!-- EN: fist -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorEnforcer.tools.right_fist.labelNoLocation>poing</Mech_PfhorEnforcer.tools.right_fist.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorEnforcer.tools.head.label>tête</Mech_PfhorEnforcer.tools.head.label>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <Mech_PfhorHunter.label>chasseur</Mech_PfhorHunter.label>
+
+  <!-- EN: Heavily armored combat mechanoids capable of withstanding most projectiles. Made for close combat and breaching combat lines. Came with a shield generator and shields. Equipped with a shoulder-mounted plasma cannon for out-of-reach enemies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorHunter.description>Des mécanoïdes de combat lourdement blindés, capables de résister à la plupart des projectiles. Conçus pour le combat rapproché et pour percer les lignes ennemies, ils possèdent un générateur de bouclier et des boucliers. Un canon à plasma monté sur l'épaule leur permet d'atteindre les ennemis éloignés.</Mech_PfhorHunter.description>
+
+  <!-- EN: left shield -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <Mech_PfhorHunter.tools.left_shield.label>bouclier gauche</Mech_PfhorHunter.tools.left_shield.label>
+
+  <!-- EN: shield -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <Mech_PfhorHunter.tools.left_shield.labelNoLocation>bouclier</Mech_PfhorHunter.tools.left_shield.labelNoLocation>
+
+  <!-- EN: right shield -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <Mech_PfhorHunter.tools.right_shield.label>bouclier droit</Mech_PfhorHunter.tools.right_shield.label>
+
+  <!-- EN: shield -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : mortis.apexmechanoids) : à relire -->
+  <Mech_PfhorHunter.tools.right_shield.labelNoLocation>bouclier</Mech_PfhorHunter.tools.right_shield.labelNoLocation>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorHunter.tools.head.label>tête</Mech_PfhorHunter.tools.head.label>
+
+  <!-- EN: juggernaut -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Mech_PfhorJuggernaut.label>juggernaut</Mech_PfhorJuggernaut.label>
+
+  <!-- EN: Heavy combat mechanoids that can hover over terrains, designed for combat in a vacuum. Armed with a torpedo launcher and heavy plasma blaster, detonate upon destruction. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Mech_PfhorJuggernaut.description>Des mécanoïdes de combat lourds, capables de survoler les terrains et conçus pour le combat dans le vide. Armés d'un lance-torpilles et d'un blaster à plasma lourd, ils explosent quand ils sont détruits.</Mech_PfhorJuggernaut.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <Mech_PfhorJuggernaut.tools.head.label>tête</Mech_PfhorJuggernaut.tools.head.label>
+
+  <!-- EN: Grenade -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MeleeWeapon_FigtherSpear.comps.CompEquippableAbilityReloadable.chargeNoun>grenade</MeleeWeapon_FigtherSpear.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <MeleeWeapon_FigtherSpear.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</MeleeWeapon_FigtherSpear.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: plasma spear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <MeleeWeapon_FigtherSpear.label>lance à plasma</MeleeWeapon_FigtherSpear.label>
+
+  <!-- EN: A plasma polearm. Deals extra burn damage on hit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MeleeWeapon_FigtherSpear.description>Une arme d'hast à plasma. Inflige des dégâts de brûlure supplémentaires à l'impact.</MeleeWeapon_FigtherSpear.description>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <MeleeWeapon_FigtherSpear.tools.shaft.label>hampe</MeleeWeapon_FigtherSpear.tools.shaft.label>
+
+  <!-- EN: point -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <MeleeWeapon_FigtherSpear.tools.point.label>pointe</MeleeWeapon_FigtherSpear.tools.point.label>
+
+  <!-- EN: plasma bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : hol.dragongenetics) : à relire -->
+  <Bullet_StaffPlasmaBolt.label>décharge de plasma</Bullet_StaffPlasmaBolt.label>
+
+  <!-- EN: Grenade -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Gun_TrooperBlaster.comps.CompEquippableAbilityReloadable.chargeNoun>grenade</Gun_TrooperBlaster.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : als.gravtech) : à relire -->
+  <Gun_TrooperBlaster.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</Gun_TrooperBlaster.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: multi blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Gun_TrooperBlaster.label>multiblaster</Gun_TrooperBlaster.label>
+
+  <!-- EN: A rapid-fire mechanoid blaster, has reduced accuracy in long-range combat. It comes with an underbarrel torpedo launcher. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_TrooperBlaster.description>Un blaster mécanoïde à tir rapide, moins précis au combat à longue portée. Il est équipé d'un lance-torpilles sous le canon.</Gun_TrooperBlaster.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Gun_TrooperBlaster.tools.stock.label>crosse</Gun_TrooperBlaster.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_TrooperBlaster.tools.barrel.label>canon</Gun_TrooperBlaster.tools.barrel.label>
+
+  <!-- EN: multi blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Gun_TrooperBlaster.verbs.Verb_Shoot.label>multiblaster</Gun_TrooperBlaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge blaster shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Bullet_ChargeBlasterLight.label>charge de blaster</Bullet_ChargeBlasterLight.label>
+
+  <!-- EN: torpedo -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Bullet_TrooperTorpedoProj.label>torpille</Bullet_TrooperTorpedoProj.label>
+
+  <!-- EN: plasma blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : det.spacerarsenal) : à relire -->
+  <Gun_EnforcerBlaster.label>blaster à plasma</Gun_EnforcerBlaster.label>
+
+  <!-- EN: A plasma blaster, designed for long-range combat with short bursts. Have a chance to ignite its target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_EnforcerBlaster.description>Un blaster à plasma conçu pour le combat à longue portée, qui tire de courtes rafales. Il peut enflammer sa cible.</Gun_EnforcerBlaster.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <Gun_EnforcerBlaster.tools.stock.label>crosse</Gun_EnforcerBlaster.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_EnforcerBlaster.tools.barrel.label>canon</Gun_EnforcerBlaster.tools.barrel.label>
+
+  <!-- EN: plasma blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : det.spacerarsenal) : à relire -->
+  <Gun_EnforcerBlaster.verbs.Verb_Shoot.label>blaster à plasma</Gun_EnforcerBlaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: enforcer bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_EnforcerBolt.label>décharge d'exécuteur</Bullet_EnforcerBolt.label>
+
+  <!-- EN: caster bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Bullet_PlasmaCaster.label>décharge de lanceur</Bullet_PlasmaCaster.label>
+
+  <!-- EN: heavy plasma blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Gun_JuggernautBlaster.label>blaster à plasma lourd</Gun_JuggernautBlaster.label>
+
+  <!-- EN: A heavy plasma blaster fires long bursts of plasma projectiles. Have a chance to ignite its target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_JuggernautBlaster.description>Un blaster à plasma lourd qui tire de longues rafales de projectiles à plasma. Il peut enflammer sa cible.</Gun_JuggernautBlaster.description>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_JuggernautBlaster.tools.barrel.label>canon</Gun_JuggernautBlaster.tools.barrel.label>
+
+  <!-- EN: heavy plasma blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Gun_JuggernautBlaster.verbs.Verb_Shoot.label>blaster à plasma lourd</Gun_JuggernautBlaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: warpedo rocket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Bullet_WarpedoRocket.label>warpille</Bullet_WarpedoRocket.label>
+
+</LanguageData>

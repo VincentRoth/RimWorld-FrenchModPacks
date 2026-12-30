@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stun baton pain -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_StunBatonPain.label>douleur de matraque paralysante</MR_StunBatonPain.label>
+
+  <!-- EN: Strong pain. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_StunBatonPain.description>Forte douleur.</MR_StunBatonPain.description>
+
+  <!-- EN: stun baton pain -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_StunBatonPain.labelNoun>douleur de matraque paralysante</MR_StunBatonPain.labelNoun>
+
+  <!-- EN: mono blade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmScytherMono.comps.HediffComp_VerbGiver.tools.mono_blade.label>lame monomoléculaire</MR_MechArmScytherMono.comps.HediffComp_VerbGiver.tools.mono_blade.label>
+
+  <!-- EN: scyther's retractable mono blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <MR_MechArmScytherMono.label>lame monomoléculaire rétractable de faucheur</MR_MechArmScytherMono.label>
+
+  <!-- EN: a scyther's retractable mono blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <MR_MechArmScytherMono.labelNoun>une lame monomoléculaire rétractable de faucheur</MR_MechArmScytherMono.labelNoun>
+
+  <!-- EN: An armor-piercing Mono scyther's blade, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmScytherMono.description>La lame perforante d'un faucheur monomoléculaire, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherMono.description>
+
+  <!-- EN: biomechanical retractable mono blade -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherMono.modExtensions.0.label>lame monomoléculaire rétractable biomécanique</MR_MechArmScytherMono.modExtensions.0.label>
+
+  <!-- EN: An armor-piercing mechanoid blade, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherMono.modExtensions.0.description>La lame perforante d'un mécanoïde, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherMono.modExtensions.0.description>
+
+  <!-- EN: Expanded Mechs Scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherMono.modExtensions.1.modName>Expanded Mechs Scyther</MR_MechArmScytherMono.modExtensions.1.modName>
+
+  <!-- EN: Mono scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherMono.modExtensions.1.mech>faucheur monomoléculaire</MR_MechArmScytherMono.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmScytherMono.stages.uncontrolled.label>non contrôlé</MR_MechArmScytherMono.stages.uncontrolled.label>
+
+  <!-- EN: plasma blade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmScytherPlasma.comps.HediffComp_VerbGiver.tools.plasma_blade.label>lame plasmique</MR_MechArmScytherPlasma.comps.HediffComp_VerbGiver.tools.plasma_blade.label>
+
+  <!-- EN: scyther's retractable plasma blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <MR_MechArmScytherPlasma.label>lame plasmique rétractable de faucheur</MR_MechArmScytherPlasma.label>
+
+  <!-- EN: a scyther's retractable plasma blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <MR_MechArmScytherPlasma.labelNoun>une lame plasmique rétractable de faucheur</MR_MechArmScytherPlasma.labelNoun>
+
+  <!-- EN: A Searing scyther's burning plasma blade, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmScytherPlasma.description>La lame plasmique brûlante d'un faucheur ardent, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherPlasma.description>
+
+  <!-- EN: biomechanical retractable plasma blade -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherPlasma.modExtensions.0.label>lame plasmique rétractable biomécanique</MR_MechArmScytherPlasma.modExtensions.0.label>
+
+  <!-- EN: A burning mechanoid plasma blade, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherPlasma.modExtensions.0.description>La lame plasmique brûlante d'un mécanoïde, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherPlasma.modExtensions.0.description>
+
+  <!-- EN: Expanded Mechs Scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherPlasma.modExtensions.2.modName>Expanded Mechs Scyther</MR_MechArmScytherPlasma.modExtensions.2.modName>
+
+  <!-- EN: Searing scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherPlasma.modExtensions.2.mech>faucheur ardent</MR_MechArmScytherPlasma.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmScytherPlasma.stages.uncontrolled.label>non contrôlé</MR_MechArmScytherPlasma.stages.uncontrolled.label>
+
+  <!-- EN: prestige blade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmScytherPrestige.comps.HediffComp_VerbGiver.tools.prestige_blade.label>lame de prestige</MR_MechArmScytherPrestige.comps.HediffComp_VerbGiver.tools.prestige_blade.label>
+
+  <!-- EN: scyther's retractable prestige blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <MR_MechArmScytherPrestige.label>lame de prestige rétractable de faucheur</MR_MechArmScytherPrestige.label>
+
+  <!-- EN: a scyther's retractable prestige blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <MR_MechArmScytherPrestige.labelNoun>une lame de prestige rétractable de faucheur</MR_MechArmScytherPrestige.labelNoun>
+
+  <!-- EN: A psy-tuned Prestige scyther's blade, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmScytherPrestige.description>La lame à syntonie psychique d'un faucheur de prestige, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherPrestige.description>
+
+  <!-- EN: biomechanical retractable prestige blade -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherPrestige.modExtensions.0.label>lame de prestige rétractable biomécanique</MR_MechArmScytherPrestige.modExtensions.0.label>
+
+  <!-- EN: A psy-tuned mechanoid blade, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherPrestige.modExtensions.0.description>La lame à syntonie psychique d'un mécanoïde, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherPrestige.modExtensions.0.description>
+
+  <!-- EN: Expanded Mechs Scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherPrestige.modExtensions.1.modName>Expanded Mechs Scyther</MR_MechArmScytherPrestige.modExtensions.1.modName>
+
+  <!-- EN: Prestige scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherPrestige.modExtensions.1.mech>faucheur de prestige</MR_MechArmScytherPrestige.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmScytherPrestige.stages.uncontrolled.label>non contrôlé</MR_MechArmScytherPrestige.stages.uncontrolled.label>
+
+  <!-- EN: stun baton -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmScytherStunBaton.comps.HediffComp_VerbGiver.tools.stun_baton.label>matraque paralysante</MR_MechArmScytherStunBaton.comps.HediffComp_VerbGiver.tools.stun_baton.label>
+
+  <!-- EN: scyther's retractable stun baton -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <MR_MechArmScytherStunBaton.label>matraque paralysante rétractable de faucheur</MR_MechArmScytherStunBaton.label>
+
+  <!-- EN: a scyther's retractable stun baton -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <MR_MechArmScytherStunBaton.labelNoun>une matraque paralysante rétractable de faucheur</MR_MechArmScytherStunBaton.labelNoun>
+
+  <!-- EN: A pain-inducing Scyther guard's stun baton, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmScytherStunBaton.description>La douloureuse matraque paralysante d'un faucheur garde, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherStunBaton.description>
+
+  <!-- EN: biomechanical retractable stun baton -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherStunBaton.modExtensions.0.label>matraque paralysante rétractable biomécanique</MR_MechArmScytherStunBaton.modExtensions.0.label>
+
+  <!-- EN: A pain-inducing mechanoid stun baton, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherStunBaton.modExtensions.0.description>La douloureuse matraque paralysante d'un mécanoïde, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherStunBaton.modExtensions.0.description>
+
+  <!-- EN: Expanded Mechs Scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherStunBaton.modExtensions.1.modName>Expanded Mechs Scyther</MR_MechArmScytherStunBaton.modExtensions.1.modName>
+
+  <!-- EN: Scyther guard -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherStunBaton.modExtensions.1.mech>faucheur garde</MR_MechArmScytherStunBaton.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmScytherStunBaton.stages.uncontrolled.label>non contrôlé</MR_MechArmScytherStunBaton.stages.uncontrolled.label>
+
+  <!-- EN: EMP baton -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmScytherEmpBaton.comps.HediffComp_VerbGiver.tools.EMP_baton.label>matraque IEM</MR_MechArmScytherEmpBaton.comps.HediffComp_VerbGiver.tools.EMP_baton.label>
+
+  <!-- EN: scyther's retractable EMP baton -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <MR_MechArmScytherEmpBaton.label>matraque IEM rétractable de faucheur</MR_MechArmScytherEmpBaton.label>
+
+  <!-- EN: a scyther's retractable EMP baton -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <MR_MechArmScytherEmpBaton.labelNoun>une matraque IEM rétractable de faucheur</MR_MechArmScytherEmpBaton.labelNoun>
+
+  <!-- EN: An EMP-charged Arch scyther's baton, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmScytherEmpBaton.description>La matraque chargée d'IEM d'un faucheur Zeus, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherEmpBaton.description>
+
+  <!-- EN: biomechanical retractable EMP baton -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherEmpBaton.modExtensions.0.label>matraque IEM rétractable biomécanique</MR_MechArmScytherEmpBaton.modExtensions.0.label>
+
+  <!-- EN: An EMP-charged mechanoid baton, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherEmpBaton.modExtensions.0.description>La matraque chargée d'IEM d'un mécanoïde, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmScytherEmpBaton.modExtensions.0.description>
+
+  <!-- EN: Expanded Mechs Scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherEmpBaton.modExtensions.1.modName>Expanded Mechs Scyther</MR_MechArmScytherEmpBaton.modExtensions.1.modName>
+
+  <!-- EN: Arch scyther -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmScytherEmpBaton.modExtensions.1.mech>faucheur Zeus</MR_MechArmScytherEmpBaton.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmScytherEmpBaton.stages.uncontrolled.label>non contrôlé</MR_MechArmScytherEmpBaton.stages.uncontrolled.label>
+
+</LanguageData>

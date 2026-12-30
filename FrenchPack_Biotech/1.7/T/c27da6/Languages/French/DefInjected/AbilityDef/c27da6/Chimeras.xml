@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: skipbarrier -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <MR_ChimeraSkipbarrier.label>barrière de téléportation</MR_ChimeraSkipbarrier.label>
+
+  <!-- EN: Wrap a skipgate around the caster that follows them and sends incoming projectiles to some distant place, while their own shots fly out. Every projectile it turns away heats the mind, and at the limit the barrier collapses. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_ChimeraSkipbarrier.description>Enveloppe l'utilisateur d'un portail de téléportation qui le suit et renvoie au loin les projectiles entrants, tout en laissant passer ses propres tirs. Chaque projectile détourné échauffe l'esprit et, une fois la limite atteinte, la barrière s'effondre.</MR_ChimeraSkipbarrier.description>
+
+</LanguageData>

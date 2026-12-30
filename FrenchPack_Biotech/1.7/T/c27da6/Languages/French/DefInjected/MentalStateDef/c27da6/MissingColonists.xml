@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hivemind interference -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <MR_HivemindInterference.label>interférence de l'esprit collectif</MR_HivemindInterference.label>
+
+  <!-- EN: hivemind interference -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) -->
+  <MR_HivemindInterference.beginLetterLabel>interférence de l'esprit collectif</MR_HivemindInterference.beginLetterLabel>
+
+  <!-- EN: Something is wrong with {PAWN_nameDef}. {PAWN_pronoun} stares with dead eyes and moves like a puppet on strings, heading for the edge of the map. The mechanoid parts inside {PAWN_objective} have let the hive in.\n\nDown or arrest {PAWN_objective} before {PAWN_pronoun} leaves. -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_objective} -->
+  <MR_HivemindInterference.beginLetter>Quelque chose ne va pas chez {PAWN_nameDef}. {PAWN_pronoun} a le regard mort et se déplace comme une marionnette au bout de ses fils, en direction du bord de la carte. Les pièces mécanoïdes de son corps ont laissé entrer la ruche.\n\nMettez {PAWN_nameDef} à terre ou en état d'arrestation avant son départ.</MR_HivemindInterference.beginLetter>
+
+  <!-- EN: Mental state: Hivemind interference -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <MR_HivemindInterference.baseInspectLine>État mental : interférence de l'esprit collectif</MR_HivemindInterference.baseInspectLine>
+
+</LanguageData>

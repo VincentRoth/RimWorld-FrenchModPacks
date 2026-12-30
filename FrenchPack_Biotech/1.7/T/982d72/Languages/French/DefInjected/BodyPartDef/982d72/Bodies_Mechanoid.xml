@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: thorax -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_ReinforcedMechanicalThorax.label>thorax</IM_ReinforcedMechanicalThorax.label>
+
+  <!-- EN: neck -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_ReinforcedMechanicalNeck.label>cou</IM_ReinforcedMechanicalNeck.label>
+
+  <!-- EN: shoulder -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_ReinforcedMechanicalShoulder.label>épaule</IM_ReinforcedMechanicalShoulder.label>
+
+  <!-- EN: arm -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_ReinforcedMechanicalArm.label>bras</IM_ReinforcedMechanicalArm.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_MechanicalBigHead.label>tête</IM_MechanicalBigHead.label>
+
+  <!-- EN: artificial brain -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <IM_ArtificialBigBrain.label>cerveau artificiel</IM_ArtificialBigBrain.label>
+
+  <!-- EN: hover-thorax -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <IM_HoverThorax.label>thorax sustentateur</IM_HoverThorax.label>
+
+  <!-- EN: jet intake -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IM_JetIntake.label>prise d'air</IM_JetIntake.label>
+
+  <!-- EN: leg blade -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <IM_LegBlade.label>lame de patte</IM_LegBlade.label>
+
+  <!-- EN: mandible blade -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IM_MandibleBlade.label>lame mandibulaire</IM_MandibleBlade.label>
+
+  <!-- EN: turret hardpoint -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <IM_TurretHardpoint.label>support de tourelle</IM_TurretHardpoint.label>
+
+  <!-- EN: mechanical snake tail -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <IM_MechanicalSnakeTail.label>queue de serpent mécanique</IM_MechanicalSnakeTail.label>
+
+</LanguageData>

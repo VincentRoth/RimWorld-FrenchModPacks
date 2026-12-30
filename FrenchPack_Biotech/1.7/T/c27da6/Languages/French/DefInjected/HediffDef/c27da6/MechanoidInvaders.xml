@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: aide's psymuscle -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MR_MechMuscleAide.label>psymuscle d'assistant</MR_MechMuscleAide.label>
+
+  <!-- EN: an aide's psymuscle -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MR_MechMuscleAide.labelNoun>un psymuscle d'assistant</MR_MechMuscleAide.labelNoun>
+
+  <!-- EN: A complex psy coil capable of generating a strong shield, extracted from the Aide mechanoid and fitted into a human frame. Due to the size limits of the original donor the user looks thinner, but a strong ability makes up for it. Gives the holy warrior ability: a psycaster pays with neural heat, anyone else overheats. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleAide.description>Une bobine psychique complexe capable de générer un puissant bouclier, extraite d'un mécanoïde assistant et intégrée à une ossature humaine. Vu la petite taille du donneur d'origine, l'utilisateur paraît plus mince, mais une capacité puissante compense ce défaut. Donne la capacité « guerrier saint » : un psylanceur en paie le prix en échauffement neuronal, les autres surchauffent.</MR_MechMuscleAide.description>
+
+  <!-- EN: biomechanical psymuscle -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleAide.modExtensions.0.label>psymuscle biomécanique</MR_MechMuscleAide.modExtensions.0.label>
+
+  <!-- EN: A complex psy coil capable of generating a strong shield, extracted from a mechanoid and fitted into a human frame. Due to the size limits of the original donor the user looks thinner, but a strong ability makes up for it. Gives the holy warrior ability: a psycaster pays with neural heat, anyone else overheats. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleAide.modExtensions.0.description>Une bobine psychique complexe capable de générer un puissant bouclier, extraite d'un mécanoïde et intégrée à une ossature humaine. Vu la petite taille du donneur d'origine, l'utilisateur paraît plus mince, mais une capacité puissante compense ce défaut. Donne la capacité « guerrier saint » : un psylanceur en paie le prix en échauffement neuronal, les autres surchauffent.</MR_MechMuscleAide.modExtensions.0.description>
+
+  <!-- EN: Mechanoid Invaders -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleAide.modExtensions.1.modName>Mechanoid Invaders</MR_MechMuscleAide.modExtensions.1.modName>
+
+  <!-- EN: Aide -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleAide.modExtensions.1.mech>assistant</MR_MechMuscleAide.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleAide.stages.uncontrolled.label>non contrôlé</MR_MechMuscleAide.stages.uncontrolled.label>
+
+  <!-- EN: infiltrator's reflectors -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechMuscleInfiltrator.label>réflecteurs d'infiltrateur</MR_MechMuscleInfiltrator.label>
+
+  <!-- EN: infiltrator's reflectors -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechMuscleInfiltrator.labelNoun>réflecteurs d'infiltrateur</MR_MechMuscleInfiltrator.labelNoun>
+
+  <!-- EN: The Infiltrator's light reflectors, hidden inside the bone structure until triggered, can make a realistic mirage of anything or anybody for a short duration. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechMuscleInfiltrator.description>Les réflecteurs de lumière de l'infiltrateur, cachés dans la structure osseuse jusqu'à leur déclenchement, peuvent créer pendant un court instant un mirage réaliste de n'importe quoi ou de n'importe qui.</MR_MechMuscleInfiltrator.description>
+
+  <!-- EN: biomechanical reflectors -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleInfiltrator.modExtensions.0.label>réflecteurs biomécaniques</MR_MechMuscleInfiltrator.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's light reflectors, hidden inside the bone structure until triggered, can make a realistic mirage of anything or anybody for a short duration. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleInfiltrator.modExtensions.0.description>Les réflecteurs de lumière d'un mécanoïde, cachés dans la structure osseuse jusqu'à leur déclenchement, peuvent créer pendant un court instant un mirage réaliste de n'importe quoi ou de n'importe qui.</MR_MechMuscleInfiltrator.modExtensions.0.description>
+
+  <!-- EN: Mechanoid Invaders -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleInfiltrator.modExtensions.1.modName>Mechanoid Invaders</MR_MechMuscleInfiltrator.modExtensions.1.modName>
+
+  <!-- EN: Infiltrator -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechMuscleInfiltrator.modExtensions.1.mech>infiltrateur</MR_MechMuscleInfiltrator.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechMuscleInfiltrator.stages.uncontrolled.label>non contrôlé</MR_MechMuscleInfiltrator.stages.uncontrolled.label>
+
+  <!-- EN: templar's lazarus leg -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MR_MechLegTemplar.label>jambe Lazare de templier</MR_MechLegTemplar.label>
+
+  <!-- EN: a templar's lazarus leg -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MR_MechLegTemplar.labelNoun>une jambe Lazare de templier</MR_MechLegTemplar.labelNoun>
+
+  <!-- EN: A heavy, armored and tireless leg that used to belong to the zealous Templar. It is superior to a human's in every way, but its biggest strength is the ability to regrow from nothing in a matter of days, like a reptile's tail. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLegTemplar.description>Une jambe lourde, blindée et infatigable ayant appartenu à un templier zélé. Elle est supérieure à celle d'un humain à tous égards, mais sa plus grande force est de repousser à partir de rien en quelques jours, comme la queue d'un reptile.</MR_MechLegTemplar.description>
+
+  <!-- EN: biomechanical lazarus leg -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTemplar.modExtensions.0.label>jambe Lazare biomécanique</MR_MechLegTemplar.modExtensions.0.label>
+
+  <!-- EN: A heavy, armored and tireless leg that used to belong to a zealous mechanoid. It is superior to a human's in every way, but its biggest strength is the ability to regrow from nothing in a matter of days, like a reptile's tail. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTemplar.modExtensions.0.description>Une jambe lourde, blindée et infatigable ayant appartenu à un mécanoïde zélé. Elle est supérieure à celle d'un humain à tous égards, mais sa plus grande force est de repousser à partir de rien en quelques jours, comme la queue d'un reptile.</MR_MechLegTemplar.modExtensions.0.description>
+
+  <!-- EN: Mechanoid Invaders -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTemplar.modExtensions.2.modName>Mechanoid Invaders</MR_MechLegTemplar.modExtensions.2.modName>
+
+  <!-- EN: Templar -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegTemplar.modExtensions.2.mech>templier</MR_MechLegTemplar.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLegTemplar.stages.uncontrolled.label>non contrôlé</MR_MechLegTemplar.stages.uncontrolled.label>
+
+  <!-- EN: acid blade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <MR_MechArmRipper.comps.HediffComp_VerbGiver.tools.acid_blade.label>lame acide</MR_MechArmRipper.comps.HediffComp_VerbGiver.tools.acid_blade.label>
+
+  <!-- EN: ripper's retractable blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechArmRipper.label>lame rétractable d'éventreur</MR_MechArmRipper.label>
+
+  <!-- EN: a ripper's retractable blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechArmRipper.labelNoun>une lame rétractable d'éventreur</MR_MechArmRipper.labelNoun>
+
+  <!-- EN: An acid-dripping Ripper's blade, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechArmRipper.description>La lame ruisselante d'acide d'un éventreur, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmRipper.description>
+
+  <!-- EN: biomechanical retractable acid blade -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmRipper.modExtensions.0.label>lame acide rétractable biomécanique</MR_MechArmRipper.modExtensions.0.label>
+
+  <!-- EN: An acid-dripping mechanoid blade, retrofitted with a hydraulic ejection system and fitted inside a bionic arm. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmRipper.modExtensions.0.description>La lame ruisselante d'acide d'un mécanoïde, équipée d'un système d'éjection hydraulique et logée dans un bras bionique.</MR_MechArmRipper.modExtensions.0.description>
+
+  <!-- EN: Mechanoid Invaders -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmRipper.modExtensions.2.modName>Mechanoid Invaders</MR_MechArmRipper.modExtensions.2.modName>
+
+  <!-- EN: Ripper -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechArmRipper.modExtensions.2.mech>éventreur</MR_MechArmRipper.modExtensions.2.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechArmRipper.stages.uncontrolled.label>non contrôlé</MR_MechArmRipper.stages.uncontrolled.label>
+
+  <!-- EN: skirmisher's jumpjet -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechLegSkirmisher.label>propulseur de saut de tirailleur</MR_MechLegSkirmisher.label>
+
+  <!-- EN: a skirmisher's jumpjet -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechLegSkirmisher.labelNoun>un propulseur de saut de tirailleur</MR_MechLegSkirmisher.labelNoun>
+
+  <!-- EN: The Skirmisher's jumpjet drive, attached to the pelvis with a fuel tank of its own. It can carry the user across a battlefield or over the horizon, but an empty tank leaves the thruster all but useless. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechLegSkirmisher.description>Le propulseur de saut du tirailleur, fixé au bassin avec son propre réservoir de carburant. Il peut porter l'utilisateur à travers un champ de bataille ou par-delà l'horizon, mais avec un réservoir vide, il ne sert presque plus à rien.</MR_MechLegSkirmisher.description>
+
+  <!-- EN: biomechanical jumpjet -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegSkirmisher.modExtensions.0.label>propulseur de saut biomécanique</MR_MechLegSkirmisher.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's jumpjet drive, attached to the pelvis with a fuel tank of its own. It can carry the user across a battlefield or over the horizon, but an empty tank leaves the thruster all but useless. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegSkirmisher.modExtensions.0.description>Le propulseur de saut d'un mécanoïde, fixé au bassin avec son propre réservoir de carburant. Il peut porter l'utilisateur à travers un champ de bataille ou par-delà l'horizon, mais avec un réservoir vide, il ne sert presque plus à rien.</MR_MechLegSkirmisher.modExtensions.0.description>
+
+  <!-- EN: Mechanoid Invaders -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegSkirmisher.modExtensions.3.modName>Mechanoid Invaders</MR_MechLegSkirmisher.modExtensions.3.modName>
+
+  <!-- EN: Skirmisher -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechLegSkirmisher.modExtensions.3.mech>tirailleur</MR_MechLegSkirmisher.modExtensions.3.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechLegSkirmisher.stages.uncontrolled.label>non contrôlé</MR_MechLegSkirmisher.stages.uncontrolled.label>
+
+  <!-- EN: berserker's scaria injectors -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechHeartBerserker.label>injecteurs de scaria de berserker</MR_MechHeartBerserker.label>
+
+  <!-- EN: berserker's scaria injectors -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MR_MechHeartBerserker.labelNoun>injecteurs de scaria de berserker</MR_MechHeartBerserker.labelNoun>
+
+  <!-- EN: Named after the berserkers of ancient Terran stories, this artificial heart built from a Berserker's scrap uses scaria as a stimulant. Small doses injected during a fight throw the user into a rage. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechHeartBerserker.description>Nommé d'après les guerriers fous des anciens récits terriens, ce cœur artificiel construit à partir de débris de berserker utilise la scaria comme stimulant. De petites doses injectées pendant le combat plongent l'utilisateur dans la rage.</MR_MechHeartBerserker.description>
+
+  <!-- EN: biomechanical scaria injectors -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartBerserker.modExtensions.0.label>injecteurs de scaria biomécaniques</MR_MechHeartBerserker.modExtensions.0.label>
+
+  <!-- EN: Named after the berserkers of ancient Terran stories, this artificial heart built from mechanoid scrap uses scaria as a stimulant. Small doses injected during a fight throw the user into a rage. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartBerserker.modExtensions.0.description>Nommé d'après les guerriers fous des anciens récits terriens, ce cœur artificiel construit à partir de débris de mécanoïdes utilise la scaria comme stimulant. De petites doses injectées pendant le combat plongent l'utilisateur dans la rage.</MR_MechHeartBerserker.modExtensions.0.description>
+
+  <!-- EN: Mechanoid Invaders -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartBerserker.modExtensions.1.modName>Mechanoid Invaders</MR_MechHeartBerserker.modExtensions.1.modName>
+
+  <!-- EN: Berserker -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechHeartBerserker.modExtensions.1.mech>berserker</MR_MechHeartBerserker.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechHeartBerserker.stages.uncontrolled.label>non contrôlé</MR_MechHeartBerserker.stages.uncontrolled.label>
+
+  <!-- EN: bombardier's rangefinder -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MR_MechEyeBombardier.label>télémètre de bombardier</MR_MechEyeBombardier.label>
+
+  <!-- EN: a bombardier's rangefinder -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MR_MechEyeBombardier.labelNoun>un télémètre de bombardier</MR_MechEyeBombardier.labelNoun>
+
+  <!-- EN: A complex scope designed for the long-range artillery of the Bombardier's body, miniaturized and converted into lenses. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechEyeBombardier.description>Une lunette complexe conçue pour l'artillerie à longue portée du bombardier, miniaturisée et convertie en lentilles.</MR_MechEyeBombardier.description>
+
+  <!-- EN: biomechanical rangefinder -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeBombardier.modExtensions.0.label>télémètre biomécanique</MR_MechEyeBombardier.modExtensions.0.label>
+
+  <!-- EN: A complex scope designed for a mechanoid's long-range artillery, miniaturized and converted into lenses. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeBombardier.modExtensions.0.description>Une lunette complexe conçue pour l'artillerie à longue portée d'un mécanoïde, miniaturisée et convertie en lentilles.</MR_MechEyeBombardier.modExtensions.0.description>
+
+  <!-- EN: Mechanoid Invaders -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeBombardier.modExtensions.1.modName>Mechanoid Invaders</MR_MechEyeBombardier.modExtensions.1.modName>
+
+  <!-- EN: Bombardier -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechEyeBombardier.modExtensions.1.mech>bombardier</MR_MechEyeBombardier.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechEyeBombardier.stages.uncontrolled.label>non contrôlé</MR_MechEyeBombardier.stages.uncontrolled.label>
+
+  <!-- EN: constrictor's tongue -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechJawConstrictor.label>langue de constricteur</MR_MechJawConstrictor.label>
+
+  <!-- EN: a constrictor's tongue -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechJawConstrictor.labelNoun>une langue de constricteur</MR_MechJawConstrictor.labelNoun>
+
+  <!-- EN: The Constrictor's grapple mechanism, transferred into a bionic jaw. This makes kisses a little awkward and leaves a taste of dirt in the mouth, but being able to change position in an instant makes up for it. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechJawConstrictor.description>Le mécanisme de grappin du constricteur, transféré dans une mâchoire bionique. Les baisers en deviennent un peu maladroits et il laisse un goût de terre dans la bouche, mais pouvoir changer de position en un instant compense largement.</MR_MechJawConstrictor.description>
+
+  <!-- EN: biomechanical tongue -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawConstrictor.modExtensions.0.label>langue biomécanique</MR_MechJawConstrictor.modExtensions.0.label>
+
+  <!-- EN: A mechanoid's grapple mechanism, transferred into a bionic jaw. This makes kisses a little awkward and leaves a taste of dirt in the mouth, but being able to change position in an instant makes up for it. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawConstrictor.modExtensions.0.description>Le mécanisme de grappin d'un mécanoïde, transféré dans une mâchoire bionique. Les baisers en deviennent un peu maladroits et il laisse un goût de terre dans la bouche, mais pouvoir changer de position en un instant compense largement.</MR_MechJawConstrictor.modExtensions.0.description>
+
+  <!-- EN: Mechanoid Invaders -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawConstrictor.modExtensions.1.modName>Mechanoid Invaders</MR_MechJawConstrictor.modExtensions.1.modName>
+
+  <!-- EN: Constrictor -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <MR_MechJawConstrictor.modExtensions.1.mech>constricteur</MR_MechJawConstrictor.modExtensions.1.mech>
+
+  <!-- EN: uncontrolled -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_MechJawConstrictor.stages.uncontrolled.label>non contrôlé</MR_MechJawConstrictor.stages.uncontrolled.label>
+
+</LanguageData>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: security helmet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Apparel_SecurityHelmet.label>casque de sécurité</Apparel_SecurityHelmet.label>
+
+  <!-- EN: A security armor helmet featuring a built-in status computer, mental stabilizer, and plasteel-weave plates and visors. It has enhanced efficiency in recycling the user's oxygen, enabling them to breathe in the vacuum of space for hours at a time. Armor like this is commonly used by security forces and battle droids. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Apparel_SecurityHelmet.description>Un casque d'armure de sécurité doté d'un ordinateur de contrôle intégré, d'un stabilisateur mental, ainsi que de plaques et de visières en plastacier tissé. Il recycle plus efficacement l'oxygène de l'utilisateur, lui permettant de respirer dans le vide spatial pendant des heures. Une armure comme celle-ci est couramment utilisée par les forces de sécurité et les battleroïdes.</Apparel_SecurityHelmet.description>
+
+  <!-- EN: security armor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Apparel_SecurityArmor.label>armure de sécurité</Apparel_SecurityArmor.label>
+
+  <!-- EN: A suit of very light vacuum-sealed partially-powered armor, designed for rapid response to incursions. Lightweight plasteel-weave plates block attacks without compromising mobility, and neuro-memetic enhancers in the lower body allow a human to wear the armor with improved mobility. Comes with a built-in range shield belt. Armor like this is often used by security forces and battleriods to protect the orbital stations. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Apparel_SecurityArmor.description>Une armure très légère, étanche au vide et partiellement assistée, conçue pour réagir rapidement aux incursions. De légères plaques de plastacier tissé arrêtent les attaques sans nuire à la mobilité, et des amplificateurs neuromimétiques dans le bas du corps permettent à un humain de se déplacer plus aisément en la portant. Livrée avec un bouclier d'énergie pour tireur intégré. Une armure comme celle-ci est souvent utilisée par les forces de sécurité et les battleroïdes pour protéger les stations orbitales.</Apparel_SecurityArmor.description>
+
+  <!-- EN: orbital helmet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Apparel_OrbitalHelmet.label>casque orbital</Apparel_OrbitalHelmet.label>
+
+  <!-- EN: An orbital armor helmet, with a built-in status computer, layered plasteel-weave plates, improved efficiency to recycles the user's oxygen, allowing them to breathe in the vacuum of space for hours at a time. Armor like this is often used by born-on-board orbital forces. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Apparel_OrbitalHelmet.description>Un casque d'armure orbitale, avec un ordinateur de contrôle intégré et des plaques de plastacier tissées en couches. Il recycle plus efficacement l'oxygène de l'utilisateur, lui permettant de respirer dans le vide spatial pendant des heures. Une armure comme celle-ci est souvent utilisée par les forces orbitales nées à bord.</Apparel_OrbitalHelmet.description>
+
+  <!-- EN: orbital armor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Apparel_OrbitalArmor.label>armure orbitale</Apparel_OrbitalArmor.label>
+
+  <!-- EN: A suit of vacuum-sealed partially-powered armor. Lightly layered plasteel-weave plates are effective at stopping attacks, with few vulnerable joint sections. Neuro-memetic assistors allow a human to wear the armor and still move easily. Armor like this is often used by born-on-board orbital forces. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Apparel_OrbitalArmor.description>Une armure étanche au vide et partiellement assistée. Ses plaques de plastacier tissées en fines couches arrêtent efficacement les attaques, avec peu de points faibles aux jointures. Des assistants neuromimétiques permettent à un humain de porter cette armure tout en se déplaçant facilement. Une armure comme celle-ci est souvent utilisée par les forces orbitales nées à bord.</Apparel_OrbitalArmor.description>
+
+  <!-- EN: sealed undersuit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Apparel_SealedUndersuit.label>sous-combinaison étanche</Apparel_SealedUndersuit.label>
+
+  <!-- EN: A sealed undersuit that has minimal protection against the vacuum of space. designed to be worn under other outfits. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Apparel_SealedUndersuit.description>Une sous-combinaison étanche qui offre une protection minimale contre le vide spatial. Conçue pour être portée sous d'autres tenues.</Apparel_SealedUndersuit.description>
+
+  <!-- EN: EVA suit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Apparel_EVAsuit.label>combinaison EVA</Apparel_EVAsuit.label>
+
+  <!-- EN: An improved protective suit that keeps the user safe in the vacuum of space. The suit has lightweight plasteel weave to improve mobility and protection, slightly reducing their movement speed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Apparel_EVAsuit.description>Une combinaison de protection améliorée qui garde l'utilisateur en sécurité dans le vide spatial. Son plastacier tissé léger améliore la mobilité et la protection, ne réduisant que légèrement la vitesse de déplacement.</Apparel_EVAsuit.description>
+
+  <!-- EN: astrosuit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Apparel_AstroSuit.label>astrocombinaison</Apparel_AstroSuit.label>
+
+  <!-- EN: A light protective suit that keeps the user safe in the vacuum of space. It does not restricts the wearer's movement and can be worn under a coat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Apparel_AstroSuit.description>Une combinaison de protection légère qui garde l'utilisateur en sécurité dans le vide spatial. Elle ne restreint pas les mouvements du porteur et peut être portée sous un manteau.</Apparel_AstroSuit.description>
+
+  <!-- EN: astromask -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Apparel_AstroMask.label>astromasque</Apparel_AstroMask.label>
+
+  <!-- EN: A facemask that recycles the user's oxygen, allowing them to breathe in the vacuum of space for hours at a time. The process isn't perfectly efficient, so the user must periodically return to a pressurized environment. Can be worn under a hat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Apparel_AstroMask.description>Un masque facial qui recycle l'oxygène de l'utilisateur, lui permettant de respirer dans le vide spatial pendant des heures. Le processus n'est pas parfaitement efficace, donc l'utilisateur doit périodiquement retourner dans un environnement pressurisé. Peut être porté sous un chapeau.</Apparel_AstroMask.description>
+
+</LanguageData>

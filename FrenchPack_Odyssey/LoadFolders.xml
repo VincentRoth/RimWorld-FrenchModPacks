@@ -19,6 +19,8 @@
     <li IfModActive="zoarak.anomalyplat">1.7/T/0d1eb9</li>
     <!-- bart.wbe -->
     <li IfModActive="bart.wbe">1.7/T/d04e0e</li>
+    <!-- icc.aov.osec -->
+    <li IfModActive="icc.aov.osec">1.7/T/791562</li>
     <!-- broms.asteroidmineralscanner -->
     <li IfModActive="broms.asteroidmineralscanner">1.7/T/a2c375</li>
     <!-- als.biotechgravship -->
@@ -33,8 +35,12 @@
     <li IfModActive="redmattis.sentientanimals">1.7/T/e4e27e</li>
     <!-- rabiosus.emergencyforcefield -->
     <li IfModActive="rabiosus.emergencyforcefield">1.7/T/eab7fe</li>
+    <!-- rabiosus.extinguisherdrone -->
+    <li IfModActive="rabiosus.extinguisherdrone">1.7/T/171e39</li>
     <!-- pvbo.extractedpsilocap -->
     <li IfModActive="pvbo.extractedpsilocap">1.7/T/6ec981</li>
+    <!-- icc.fov.orbiter -->
+    <li IfModActive="icc.fov.orbiter">1.7/T/119681</li>
     <!-- quartz.floorstoragetanks -->
     <li IfModActive="quartz.floorstoragetanks">1.7/T/bddcd1</li>
     <!-- nep.getoffmygravship -->
@@ -133,6 +139,10 @@
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="botchjob.medievalfantasythemedrelicquests">1.7/T/252979</li>
     <!-- commun asunib.gravshipcutscenespeed + asunib.gravshipfleet -->
     <li IfModActive="asunib.gravshipcutscenespeed,asunib.gravshipfleet">1.7/T/2b9024</li>
+    <!-- icc.aov.osec avec cruesoe.progressionlessarsenal -->
+    <li IfModActive="icc.aov.osec" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/2f7718</li>
+    <!-- icc.aov.osec sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="icc.aov.osec" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">1.7/T/36276a</li>
     <!-- vanillaexpanded.gravship sans ferny.progressiongravship -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="ferny.progressiongravship">1.7/T/3950e0</li>
     <!-- als.gravtech sans vanillaexpanded.gravship -->
@@ -145,6 +155,8 @@
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="asunib.gravshipfleet">1.7/T/5f4b92</li>
     <!-- als.gravtech avec als.gravtech.bc -->
     <li IfModActive="als.gravtech" IfModActiveAll="als.gravtech.bc">1.7/T/72278b</li>
+    <!-- icc.fov.orbiter sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="icc.fov.orbiter" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/72f2e8</li>
     <!-- vanillaexpanded.gravship sans onetimeyapper57.entitledspecialists -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="onetimeyapper57.entitledspecialists">1.7/T/740fd5</li>
     <!-- toshtaru.odyssey.transport.shuttle sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
@@ -157,6 +169,10 @@
     <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="botchjob.medievalfantasythemedrelicquests">1.7/T/8af304</li>
     <!-- als.gravtech sans als.gravtech.bc -->
     <li IfModActive="als.gravtech" IfModNotActive="als.gravtech.bc">1.7/T/9fc864</li>
+    <!-- icc.fov.orbiter avec ferny.progressionbionics -->
+    <li IfModActive="icc.fov.orbiter" IfModActiveAll="ferny.progressionbionics">1.7/T/a02693</li>
+    <!-- commun icc.fov.orbiter + tot.celetech.mkiii -->
+    <li IfModActive="icc.fov.orbiter,tot.celetech.mkiii" IfModNotActive="dibolic.FrenchModsPack.HighTech">1.7/T/b1aa29</li>
     <!-- als.gravtech sans ceteam.combatextended -->
     <li IfModActive="als.gravtech" IfModNotActive="ceteam.combatextended">1.7/T/bcd199</li>
     <!-- chrisb.craftablegravcoremechhips sans chrisb.recipesoftherim -->
@@ -169,14 +185,20 @@
     <li IfModActive="toshtaru.odyssey.transport.shuttle" IfModActiveAll="cruesoe.progressionlessvehicles">1.7/T/caeb61</li>
     <!-- vanillaexpanded.gravship avec onetimeyapper57.entitledspecialists -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="onetimeyapper57.entitledspecialists">1.7/T/d5f871</li>
+    <!-- icc.aov.osec avec ferny.progressionarsenal -->
+    <li IfModActive="icc.aov.osec" IfModActiveAll="ferny.progressionarsenal">1.7/T/d9e087</li>
     <!-- commun chrisb.craftablegravcoremechhips + chrisb.recipesoftherim -->
     <li IfModActive="chrisb.craftablegravcoremechhips,chrisb.recipesoftherim">1.7/T/db6ab1</li>
     <!-- als.gravtech sans cerebrexnodeunleashed.sentinel -->
     <li IfModActive="als.gravtech" IfModNotActive="cerebrexnodeunleashed.sentinel">1.7/T/de4db9</li>
     <!-- als.gravtech avec vanillaexpanded.gravship -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="als.gravtech">1.7/T/dfc451</li>
+    <!-- icc.fov.orbiter avec cruesoe.progressionlessbionics -->
+    <li IfModActive="icc.fov.orbiter" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/e0ff9e</li>
     <!-- vanillaexpanded.gravship2 avec ferny.progressionscenarios -->
     <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="ferny.progressionscenarios">1.7/T/e5e9af</li>
+    <!-- commun icc.fov.orbiter + zal.moremechanoids -->
+    <li IfModActive="icc.fov.orbiter,zal.moremechanoids" IfModNotActive="dibolic.FrenchModsPack.Biotech">1.7/T/e5ff6d</li>
     <!-- vanillaexpanded.gravship2 sans ferny.progressiongravship -->
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="ferny.progressiongravship">1.7/T/e61fb3</li>
     <!-- vanillaexpanded.gravship sans ferny.betterarchitect -->

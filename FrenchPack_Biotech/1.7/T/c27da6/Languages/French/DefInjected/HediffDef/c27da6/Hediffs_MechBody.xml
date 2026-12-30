@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanoid conversion -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MR_MechBody.label>conversion mécanoïde</MR_MechBody.label>
+
+  <!-- EN: a mechanoid conversion -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_MechBody.labelNoun>une conversion mécanoïde</MR_MechBody.labelNoun>
+
+  <!-- EN: Natural body parts of this person were replaced with mechanical ones from fallen mechanoids. At what point does this individual stop being a human and become a mechanoid? -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <MR_MechBody.description>Les parties naturelles du corps de cette personne ont été remplacées par des pièces mécaniques issues de mécanoïdes abattus. À quel moment cesse-t-on d'être humain pour devenir un mécanoïde ?</MR_MechBody.description>
+
+  <!-- EN: mechanoid chimera -->
+  <!-- Contexte: HediffDef : texte d'un stade de gravité (infobulle Santé / lettre) -->
+  <MR_MechBody.stages.1.overrideLabel>chimère mécanoïde</MR_MechBody.stages.1.overrideLabel>
+
+  <!-- EN: This mechanoid chimera, who once was human, now is an amalgamation of dozens of dead war machines with the human ghost inside. A deadly and strangely beautiful creation. -->
+  <!-- Contexte: HediffDef : texte d'un stade de gravité (infobulle Santé / lettre) -->
+  <MR_MechBody.stages.1.overrideTooltip>Cette chimère mécanoïde, jadis humaine, est désormais un amalgame de dizaines de machines de guerre mortes habité par un fantôme humain. Une création mortelle et d'une étrange beauté.</MR_MechBody.stages.1.overrideTooltip>
+
+</LanguageData>

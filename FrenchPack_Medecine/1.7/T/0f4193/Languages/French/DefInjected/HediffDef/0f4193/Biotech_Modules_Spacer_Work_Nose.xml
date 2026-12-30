@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMechsensorWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMechsensorWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Work -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerMechsensorWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Travail</BM_SpacerMechsensorWorkModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: mechsensor module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerMechsensorWorkModule.label>module mécacapteur</BM_SpacerMechsensorWorkModule.label>
+
+  <!-- EN: An installed mechsensor work module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerMechsensorWorkModule.description>Un module de travail mécacapteur installé.</BM_SpacerMechsensorWorkModule.description>
+
+  <!-- EN: mechsensor module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BM_SpacerMechsensorWorkModule.labelNoun>module mécacapteur</BM_SpacerMechsensorWorkModule.labelNoun>
+
+</LanguageData>

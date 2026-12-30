@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: plasma cutter -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PlasmaCutter.label>découpeur à plasma</PlasmaCutter.label>
+
+  <!-- EN: front leg -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FrontLegs.label>patte avant</FrontLegs.label>
+
+  <!-- EN: paralytic component -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FrontParalyzeComponent.label>composant paralysant</FrontParalyzeComponent.label>
+
+  <!-- EN: wheels enclosure -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <WheelsEnclosure.label>carter de roues</WheelsEnclosure.label>
+
+  <!-- EN: core -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MechanicalCoreSkullywag.label>noyau</MechanicalCoreSkullywag.label>
+
+  <!-- EN: shield generator -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <ShieldGenerator.label>générateur de bouclier</ShieldGenerator.label>
+
+  <!-- EN: core -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <MechanicalCoreScoutbot.label>noyau</MechanicalCoreScoutbot.label>
+
+  <!-- EN: shield -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <CoveredByShield.label>bouclier</CoveredByShield.label>
+
+  <!-- EN: gun protrusion -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <GunProtrusion.label>saillie de canon</GunProtrusion.label>
+
+  <!-- EN: tentacle -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <MeleeTentacles.label>tentacule</MeleeTentacles.label>
+
+  <!-- EN: tusk -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <Tusk.label>défense</Tusk.label>
+
+  <!-- EN: igniter -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Igniter.label>allumeur</Igniter.label>
+
+  <!-- EN: fuel container -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FuelContainer.label>réservoir de carburant</FuelContainer.label>
+
+</LanguageData>

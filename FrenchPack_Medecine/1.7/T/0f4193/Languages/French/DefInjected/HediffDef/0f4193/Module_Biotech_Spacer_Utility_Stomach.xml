@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Resource Produced: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>Ressource produite :</BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLabelString>
+
+  <!-- EN: Resource Amount: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>Quantité de ressource :</BM_SpacerHemomakerUtilityModule.comps.HediffComp_ItemProductionPerNutritionNeed.resourceLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerHemomakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerHemomakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerHemomakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerHemomakerUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: hemomaker module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerHemomakerUtilityModule.label>module producteur d'hémogène</BM_SpacerHemomakerUtilityModule.label>
+
+  <!-- EN: An installed hemomaker utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerHemomakerUtilityModule.description>Un module utilitaire producteur d'hémogène installé.</BM_SpacerHemomakerUtilityModule.description>
+
+  <!-- EN: hemomaker module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BM_SpacerHemomakerUtilityModule.labelNoun>module producteur d'hémogène</BM_SpacerHemomakerUtilityModule.labelNoun>
+
+</LanguageData>

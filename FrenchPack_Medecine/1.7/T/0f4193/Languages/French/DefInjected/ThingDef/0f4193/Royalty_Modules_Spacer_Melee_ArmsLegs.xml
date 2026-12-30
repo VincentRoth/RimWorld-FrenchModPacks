@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmaclaw module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <BM_SpacerPlasmaClawCombatModule.label>module griffe plasmique</BM_SpacerPlasmaClawCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model is equipped with a set of plasteel claws that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPlasmaClawCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce modèle est équipé d'un jeu de griffes en plastacier, entièrement escamotables hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.\n\nIl a été amélioré avec des composants d'armes à plasma, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée plasmique.</BM_SpacerPlasmaClawCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmablade module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BM_SpacerPlasmaBladeCombatModule.label>module lame plasmique</BM_SpacerPlasmaBladeCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model is equipped with a retractable, flexible and razor-sharp mantis-like blade. Can be adjusted to fit a variety of fighting styles.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPlasmaBladeCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce modèle est équipé d'une lame rétractable, souple et tranchante comme un rasoir, semblable à celle d'une mante. Il peut être réglé pour s'adapter à divers styles de combat.\n\nIl a été amélioré avec des composants d'armes à plasma, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée plasmique.</BM_SpacerPlasmaBladeCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerPlasmaSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerPlasmaSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerPlasmaSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: plasmasaw module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerPlasmaSawCombatModule.label>module scie plasmique</BM_SpacerPlasmaSawCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model’s retractable parts allow the whole limb to become a deadly chainsaw-like weapon.\n\nIt has been enhanced using plasma weapon components, resulting in combat performance and effectiveness comparable to that of a plasmasword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerPlasmaSawCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Les pièces rétractables de ce modèle transforment le membre entier en une arme mortelle semblable à une tronçonneuse.\n\nIl a été amélioré avec des composants d'armes à plasma, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée plasmique.</BM_SpacerPlasmaSawCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoClawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monoclaw module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <BM_SpacerMonoClawCombatModule.label>module griffe monomoléculaire</BM_SpacerMonoClawCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model is equipped with a set of plasteel claws that can be fully retracted outside of combat, allowing the wielder to carry it around comfortably with no interference during daily tasks.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMonoClawCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce modèle est équipé d'un jeu de griffes en plastacier, entièrement escamotables hors combat, que le porteur peut garder confortablement sur lui sans être gêné dans ses tâches quotidiennes.\n\nIl a été amélioré avec des composants d'armes monomoléculaires, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée mono-moléculaire.</BM_SpacerMonoClawCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoBladeCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monoblade module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <BM_SpacerMonoBladeCombatModule.label>module lame monomoléculaire</BM_SpacerMonoBladeCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model is equipped with a retractable, flexible and razor-sharp mantis-like blade. Can be adjusted to fit a variety of fighting styles.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMonoBladeCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Ce modèle est équipé d'une lame rétractable, souple et tranchante comme un rasoir, semblable à celle d'une mante. Il peut être réglé pour s'adapter à divers styles de combat.\n\nIl a été amélioré avec des composants d'armes monomoléculaires, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée mono-moléculaire.</BM_SpacerMonoBladeCombatModule.description>
+
+  <!-- EN: Occupies slot: -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerMonoSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Combat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BM_SpacerMonoSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>Combat</BM_SpacerMonoSawCombatModule.comps.Comp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: monosaw module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BM_SpacerMonoSawCombatModule.label>module scie monomoléculaire</BM_SpacerMonoSawCombatModule.label>
+
+  <!-- EN: A high-tech combat-oriented device that can be installed into any compatible artificial arm or leg replacement. This particular model’s retractable parts allow the whole limb to become a deadly chainsaw-like weapon.\n\nIt has been enhanced using mono weapon components, resulting in combat performance and effectiveness comparable to that of a monosword. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BM_SpacerMonoSawCombatModule.description>Un dispositif de combat de haute technologie qui peut être installé dans toute prothèse de bras ou de jambe compatible. Les pièces rétractables de ce modèle transforment le membre entier en une arme mortelle semblable à une tronçonneuse.\n\nIl a été amélioré avec des composants d'armes monomoléculaires, ce qui lui donne des performances et une efficacité au combat comparables à celles d'une épée mono-moléculaire.</BM_SpacerMonoSawCombatModule.description>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shield projector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Gear_MechanoidShield.label>projecteur de bouclier</Gear_MechanoidShield.label>
+
+  <!-- EN: A projectile-repulsion device. It will attempt to stop incoming projectiles or shrapnel, but does nothing against melee attacks or heat. It prevents the wearer from firing out, and shuts down instantly if hit by EMP. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gear_MechanoidShield.description>Un dispositif qui repousse les projectiles. Il tente d'arrêter les projectiles et les éclats qui arrivent, mais ne protège ni des attaques de mêlée ni de la chaleur. Il empêche le porteur de tirer vers l'extérieur et s'éteint instantanément s'il est touché par une IEM.</Gear_MechanoidShield.description>
+
+  <!-- EN: EMP shield projector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Gear_MechanoidShieldEMP.label>projecteur de bouclier IEM</Gear_MechanoidShieldEMP.label>
+
+  <!-- EN: An EMP protection device. It can absorb a large amount of EMP damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gear_MechanoidShieldEMP.description>Un dispositif de protection contre les IEM. Il peut absorber une grande quantité de dégâts IEM.</Gear_MechanoidShieldEMP.description>
+
+</LanguageData>

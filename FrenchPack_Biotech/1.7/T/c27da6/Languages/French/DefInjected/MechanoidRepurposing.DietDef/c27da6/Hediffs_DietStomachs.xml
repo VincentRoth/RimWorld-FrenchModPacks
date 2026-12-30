@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: wastepacks -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_WastepackDiet.label>déchets toxiques</MR_WastepackDiet.label>
+
+  <!-- EN: Diet: wastepacks\nA little toxic buildup per pack\nSours the mood unless the jaw is bionic or better -->
+  <MR_WastepackDiet.effectLine>Régime : déchets toxiques\nUn peu d'accumulation toxique par déchet\nGâche l'humeur, sauf avec une mâchoire bionique ou mieux</MR_WastepackDiet.effectLine>
+
+  <!-- EN: Eat {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_WastepackDiet.foods.0.ingestCommand>Manger {0}</MR_WastepackDiet.foods.0.ingestCommand>
+
+  <!-- EN: Eating {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_WastepackDiet.foods.0.ingestReport>Mange {0}.</MR_WastepackDiet.foods.0.ingestReport>
+
+  <!-- EN: metal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MR_MetalDiet.label>métal</MR_MetalDiet.label>
+
+  <!-- EN: Diet: steel, plasteel, steel slag, components and mechanoid corpses\nEach meal cuts the jaw unless it is bionic or better -->
+  <MR_MetalDiet.effectLine>Régime : acier, plastacier, débris d'acier, composants et cadavres de mécanoïdes\nChaque repas entaille la mâchoire, sauf si elle est bionique ou mieux</MR_MetalDiet.effectLine>
+
+  <!-- EN: Consume {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.0.ingestCommand>Consommer {0}</MR_MetalDiet.foods.0.ingestCommand>
+
+  <!-- EN: Consuming {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.0.ingestReport>Consomme {0}.</MR_MetalDiet.foods.0.ingestReport>
+
+  <!-- EN: Consume {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.1.ingestCommand>Consommer {0}</MR_MetalDiet.foods.1.ingestCommand>
+
+  <!-- EN: Consuming {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.1.ingestReport>Consomme {0}.</MR_MetalDiet.foods.1.ingestReport>
+
+  <!-- EN: Consume {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.2.ingestCommand>Consommer {0}</MR_MetalDiet.foods.2.ingestCommand>
+
+  <!-- EN: Consuming {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.2.ingestReport>Consomme {0}.</MR_MetalDiet.foods.2.ingestReport>
+
+  <!-- EN: Consume {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.3.ingestCommand>Consommer {0}</MR_MetalDiet.foods.3.ingestCommand>
+
+  <!-- EN: Consuming {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.3.ingestReport>Consomme {0}.</MR_MetalDiet.foods.3.ingestReport>
+
+  <!-- EN: Consume {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.4.ingestCommand>Consommer {0}</MR_MetalDiet.foods.4.ingestCommand>
+
+  <!-- EN: Consuming {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.foods.4.ingestReport>Consomme {0}.</MR_MetalDiet.foods.4.ingestReport>
+
+  <!-- EN: Consume {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.mechCorpses.ingestCommand>Consommer {0}</MR_MetalDiet.mechCorpses.ingestCommand>
+
+  <!-- EN: Consuming {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MR_MetalDiet.mechCorpses.ingestReport>Consomme {0}.</MR_MetalDiet.mechCorpses.ingestReport>
+
+  <!-- EN: power cell -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_PowerCellDiet.label>cellule d'énergie</MR_PowerCellDiet.label>
+
+  <!-- EN: energy -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MR_PowerCellDiet.needLabel>énergie</MR_PowerCellDiet.needLabel>
+
+  <!-- EN: Diet: electricity from a mechanoid recharger\nA self-recharging coma when empty\nEMP stuns the pawn like a mechanoid -->
+  <MR_PowerCellDiet.effectLine>Régime : électricité d'un chargeur de mécanoïdes\nComa de recharge automatique une fois à plat\nLes IEM étourdissent le personnage comme un mécanoïde</MR_PowerCellDiet.effectLine>
+
+</LanguageData>

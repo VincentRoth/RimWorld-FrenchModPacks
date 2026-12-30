@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: psy attuned -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_PsyAttuned.degreeDatas.psy_attuned.label>syntonie psychique</MR_PsyAttuned.degreeDatas.psy_attuned.label>
+
+  <!-- EN: {PAWN_nameDef} now feels connected to a massive hivemind full of psychic energy. The feeling is intoxicating. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <MR_PsyAttuned.degreeDatas.psy_attuned.description>{PAWN_nameDef} se sent désormais connecté{PAWN_gender ? : e} à un immense esprit collectif empli d'énergie psychique. La sensation est grisante.</MR_PsyAttuned.degreeDatas.psy_attuned.description>
+
+  <!-- EN: psy attuned -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_PsyAttuned.degreeDatas.psy_attuned.labelFemale>syntonie psychique</MR_PsyAttuned.degreeDatas.psy_attuned.labelFemale>
+
+</LanguageData>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: midsection -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MR_ExostriderBody.label>corps central</MR_ExostriderBody.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_ExostriderHead.label>tête</MR_ExostriderHead.label>
+
+  <!-- EN: outer plating -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ExostriderOuterPlating.label>blindage extérieur</MR_ExostriderOuterPlating.label>
+
+  <!-- EN: middle plating -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <MR_ExostriderMiddlePlating.label>blindage intermédiaire</MR_ExostriderMiddlePlating.label>
+
+  <!-- EN: internals -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MR_ExostriderInternals.label>organes internes</MR_ExostriderInternals.label>
+
+  <!-- EN: inner plating -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MR_ExostriderInnerPlating.label>blindage intérieur</MR_ExostriderInnerPlating.label>
+
+  <!-- EN: head plating -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <MR_ExostriderHeadPlating.label>blindage de la tête</MR_ExostriderHeadPlating.label>
+
+  <!-- EN: leg -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <MR_ExostriderLeg.label>jambe</MR_ExostriderLeg.label>
+
+  <!-- EN: main weapon -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_ExostriderCannon.label>arme principale</MR_ExostriderCannon.label>
+
+  <!-- EN: mini turret -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_ExostriderMiniTurret.label>mini-tourelle</MR_ExostriderMiniTurret.label>
+
+  <!-- EN: heat dispensers -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MR_ExostriderHeatDispensers.label>diffuseurs thermiques</MR_ExostriderHeatDispensers.label>
+
+</LanguageData>

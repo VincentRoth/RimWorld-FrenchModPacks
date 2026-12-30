@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerExplosiveTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: explosive trap deployer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.label>module lance-pièges explosifs</BM_SpacerExplosiveTrapDeployerAbilityModule.label>
+
+  <!-- EN: An installed explosive trap deployer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.description>Un module de capacité lance-pièges explosifs installé.</BM_SpacerExplosiveTrapDeployerAbilityModule.description>
+
+  <!-- EN: explosive trap deployer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <BM_SpacerExplosiveTrapDeployerAbilityModule.labelNoun>module lance-pièges explosifs</BM_SpacerExplosiveTrapDeployerAbilityModule.labelNoun>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerAntigrainTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: antigrain trap deployer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.label>module lance-pièges à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule.label>
+
+  <!-- EN: An installed antigrain trap deployer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.description>Un module de capacité lance-pièges à antimatière installé.</BM_SpacerAntigrainTrapDeployerAbilityModule.description>
+
+  <!-- EN: antigrain trap deployer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <BM_SpacerAntigrainTrapDeployerAbilityModule.labelNoun>module lance-pièges à antimatière</BM_SpacerAntigrainTrapDeployerAbilityModule.labelNoun>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerFirefoamTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: firefoam trap deployer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.label>module lance-pièges anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule.label>
+
+  <!-- EN: An installed firefoam trap deployer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.description>Un module de capacité lance-pièges anti-incendie installé.</BM_SpacerFirefoamTrapDeployerAbilityModule.description>
+
+  <!-- EN: firefoam trap deployer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <BM_SpacerFirefoamTrapDeployerAbilityModule.labelNoun>module lance-pièges anti-incendie</BM_SpacerFirefoamTrapDeployerAbilityModule.labelNoun>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerSmokeTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: smoke trap deployer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.label>module lance-pièges fumigènes</BM_SpacerSmokeTrapDeployerAbilityModule.label>
+
+  <!-- EN: An installed smoke trap deployer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.description>Un module de capacité lance-pièges fumigènes installé.</BM_SpacerSmokeTrapDeployerAbilityModule.description>
+
+  <!-- EN: smoke trap deployer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <BM_SpacerSmokeTrapDeployerAbilityModule.labelNoun>module lance-pièges fumigènes</BM_SpacerSmokeTrapDeployerAbilityModule.labelNoun>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerEMPTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: EMP trap deployer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.label>module lance-pièges IEM</BM_SpacerEMPTrapDeployerAbilityModule.label>
+
+  <!-- EN: An installed EMP trap deployer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.description>Un module de capacité lance-pièges IEM installé.</BM_SpacerEMPTrapDeployerAbilityModule.description>
+
+  <!-- EN: EMP trap deployer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BM_SpacerEMPTrapDeployerAbilityModule.labelNoun>module lance-pièges IEM</BM_SpacerEMPTrapDeployerAbilityModule.labelNoun>
+
+  <!-- EN: Fuel level: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>Niveau de carburant :</BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_RefuleableHediffBase.fuelLevelString>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Ability -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Capacité</BM_SpacerIncendiaryTrapDeployerAbilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: incendiary trap deployer module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.label>module lance-pièges incendiaires</BM_SpacerIncendiaryTrapDeployerAbilityModule.label>
+
+  <!-- EN: An installed incendiary trap deployer ability module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.description>Un module de capacité lance-pièges incendiaires installé.</BM_SpacerIncendiaryTrapDeployerAbilityModule.description>
+
+  <!-- EN: incendiary trap deployer module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <BM_SpacerIncendiaryTrapDeployerAbilityModule.labelNoun>module lance-pièges incendiaires</BM_SpacerIncendiaryTrapDeployerAbilityModule.labelNoun>
+
+</LanguageData>

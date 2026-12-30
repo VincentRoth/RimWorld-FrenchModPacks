@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: load mechanoid mortars -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MR_LoadMechMortar.label>charger les mortiers mécanoïdes</MR_LoadMechMortar.label>
+
+  <!-- EN: load -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <MR_LoadMechMortar.verb>charger</MR_LoadMechMortar.verb>
+
+  <!-- EN: loading -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <MR_LoadMechMortar.gerund>charge</MR_LoadMechMortar.gerund>
+
+</LanguageData>

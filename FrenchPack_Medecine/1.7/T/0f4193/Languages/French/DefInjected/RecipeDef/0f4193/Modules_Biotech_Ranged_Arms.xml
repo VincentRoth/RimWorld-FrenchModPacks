@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install toxbomb launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerToxbombLauncherCombatModule_InstallHuman.label>installer un module lanceur de bombes tox</BM_SpacerToxbombLauncherCombatModule_InstallHuman.label>
+
+  <!-- EN: Install a toxbomb launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxbombLauncherCombatModule_InstallHuman.description>Installer un module lanceur de bombes tox dans l'emplacement de combat de la partie du corps.</BM_SpacerToxbombLauncherCombatModule_InstallHuman.description>
+
+  <!-- EN: Installing toxbomb launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxbombLauncherCombatModule_InstallHuman.jobString>Installe un module lanceur de bombes tox.</BM_SpacerToxbombLauncherCombatModule_InstallHuman.jobString>
+
+  <!-- EN: remove toxbomb launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <BM_SpacerToxbombLauncherCombatModule_RemoveFromReplacement.label>retirer un module lanceur de bombes tox</BM_SpacerToxbombLauncherCombatModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove toxbomb launcher module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxbombLauncherCombatModule_RemoveFromReplacement.description>Retirer un module lanceur de bombes tox.</BM_SpacerToxbombLauncherCombatModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing toxbomb launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxbombLauncherCombatModule_RemoveFromReplacement.jobString>Retire un module lanceur de bombes tox.</BM_SpacerToxbombLauncherCombatModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install toxbomb launcher module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <BM_SpacerToxbombLauncherCombatModule_InstallAnimal.label>installer un module lanceur de bombes tox</BM_SpacerToxbombLauncherCombatModule_InstallAnimal.label>
+
+  <!-- EN: Install a toxbomb launcher module into the body part's combat module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerToxbombLauncherCombatModule_InstallAnimal.description>Installer un module lanceur de bombes tox dans l'emplacement de combat de la partie du corps.</BM_SpacerToxbombLauncherCombatModule_InstallAnimal.description>
+
+  <!-- EN: Installing toxbomb launcher module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerToxbombLauncherCombatModule_InstallAnimal.jobString>Installe un module lanceur de bombes tox.</BM_SpacerToxbombLauncherCombatModule_InstallAnimal.jobString>
+
+</LanguageData>

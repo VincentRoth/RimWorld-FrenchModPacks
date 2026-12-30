@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.label>frondeur</LFM_Mech_Slinger.label>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.labelPlural>frondeurs</LFM_Mech_Slinger.labelPlural>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.labelMale>frondeur</LFM_Mech_Slinger.labelMale>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.labelMalePlural>frondeurs</LFM_Mech_Slinger.labelMalePlural>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.labelFemale>frondeur</LFM_Mech_Slinger.labelFemale>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.labelFemalePlural>frondeurs</LFM_Mech_Slinger.labelFemalePlural>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.0.label>frondeur</LFM_Mech_Slinger.lifeStages.0.label>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.1.label>frondeur</LFM_Mech_Slinger.lifeStages.1.label>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.0.labelPlural>frondeurs</LFM_Mech_Slinger.lifeStages.0.labelPlural>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.1.labelPlural>frondeurs</LFM_Mech_Slinger.lifeStages.1.labelPlural>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.0.labelMale>frondeur</LFM_Mech_Slinger.lifeStages.0.labelMale>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.1.labelMale>frondeur</LFM_Mech_Slinger.lifeStages.1.labelMale>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.0.labelMalePlural>frondeurs</LFM_Mech_Slinger.lifeStages.0.labelMalePlural>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.1.labelMalePlural>frondeurs</LFM_Mech_Slinger.lifeStages.1.labelMalePlural>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.0.labelFemale>frondeur</LFM_Mech_Slinger.lifeStages.0.labelFemale>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.1.labelFemale>frondeur</LFM_Mech_Slinger.lifeStages.1.labelFemale>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.0.labelFemalePlural>frondeurs</LFM_Mech_Slinger.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Slinger.lifeStages.1.labelFemalePlural>frondeurs</LFM_Mech_Slinger.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.label>arbitre</LFM_Mech_Arbiter.label>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.labelPlural>arbitres</LFM_Mech_Arbiter.labelPlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.labelMale>arbitre</LFM_Mech_Arbiter.labelMale>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.labelMalePlural>arbitres</LFM_Mech_Arbiter.labelMalePlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.labelFemale>arbitre</LFM_Mech_Arbiter.labelFemale>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.labelFemalePlural>arbitres</LFM_Mech_Arbiter.labelFemalePlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.0.label>arbitre</LFM_Mech_Arbiter.lifeStages.0.label>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.1.label>arbitre</LFM_Mech_Arbiter.lifeStages.1.label>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.0.labelPlural>arbitres</LFM_Mech_Arbiter.lifeStages.0.labelPlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.1.labelPlural>arbitres</LFM_Mech_Arbiter.lifeStages.1.labelPlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.0.labelMale>arbitre</LFM_Mech_Arbiter.lifeStages.0.labelMale>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.1.labelMale>arbitre</LFM_Mech_Arbiter.lifeStages.1.labelMale>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.0.labelMalePlural>arbitres</LFM_Mech_Arbiter.lifeStages.0.labelMalePlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.1.labelMalePlural>arbitres</LFM_Mech_Arbiter.lifeStages.1.labelMalePlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.0.labelFemale>arbitre</LFM_Mech_Arbiter.lifeStages.0.labelFemale>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.1.labelFemale>arbitre</LFM_Mech_Arbiter.lifeStages.1.labelFemale>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.0.labelFemalePlural>arbitres</LFM_Mech_Arbiter.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: arbiter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LFM_Mech_Arbiter.lifeStages.1.labelFemalePlural>arbitres</LFM_Mech_Arbiter.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.label>frondeur à réaction</LFM_Mech_RocketSlinger.label>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.labelPlural>frondeurs à réaction</LFM_Mech_RocketSlinger.labelPlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.labelMale>frondeur à réaction</LFM_Mech_RocketSlinger.labelMale>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.labelMalePlural>frondeurs à réaction</LFM_Mech_RocketSlinger.labelMalePlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.labelFemale>frondeur à réaction</LFM_Mech_RocketSlinger.labelFemale>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.labelFemalePlural>frondeurs à réaction</LFM_Mech_RocketSlinger.labelFemalePlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.0.label>frondeur à réaction</LFM_Mech_RocketSlinger.lifeStages.0.label>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.1.label>frondeur à réaction</LFM_Mech_RocketSlinger.lifeStages.1.label>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.0.labelPlural>frondeurs à réaction</LFM_Mech_RocketSlinger.lifeStages.0.labelPlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.1.labelPlural>frondeurs à réaction</LFM_Mech_RocketSlinger.lifeStages.1.labelPlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.0.labelMale>frondeur à réaction</LFM_Mech_RocketSlinger.lifeStages.0.labelMale>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.1.labelMale>frondeur à réaction</LFM_Mech_RocketSlinger.lifeStages.1.labelMale>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.0.labelMalePlural>frondeurs à réaction</LFM_Mech_RocketSlinger.lifeStages.0.labelMalePlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.1.labelMalePlural>frondeurs à réaction</LFM_Mech_RocketSlinger.lifeStages.1.labelMalePlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.0.labelFemale>frondeur à réaction</LFM_Mech_RocketSlinger.lifeStages.0.labelFemale>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.1.labelFemale>frondeur à réaction</LFM_Mech_RocketSlinger.lifeStages.1.labelFemale>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.0.labelFemalePlural>frondeurs à réaction</LFM_Mech_RocketSlinger.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: rocket slinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <LFM_Mech_RocketSlinger.lifeStages.1.labelFemalePlural>frondeurs à réaction</LFM_Mech_RocketSlinger.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

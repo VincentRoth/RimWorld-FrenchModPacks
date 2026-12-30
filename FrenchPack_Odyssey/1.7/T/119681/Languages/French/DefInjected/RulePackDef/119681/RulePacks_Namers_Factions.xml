@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[tradeAdj] [tradeNoun]</li>
+    <li>tradeAdj->united's</li>
+    <li>tradeAdj->orbital</li>
+    <li>tradeAdj->spacer's</li>
+    <li>tradeAdj->space</li>
+    <li>tradeAdj->tau ceti</li>
+    <li>tradeAdj->deimos</li>
+    <li>tradeAdj->outer</li>
+    <li>tradeNoun->council</li>
+    <li>tradeNoun->alliance</li>
+    <li>tradeNoun->coalition</li>
+    <li>tradeNoun->federation</li>
+    <li>tradeNoun->colony</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [tradeAdj] [tradeNoun] -->
+  <NamerFactionOrbitalSettler.rulePack.rulesStrings>
+    <li>r_name-&gt;[tradeNoun] [tradeAdj]</li>
+    <li>tradeAdj-&gt;de l'Union</li>
+    <li>tradeAdj-&gt;de l'orbite</li>
+    <li>tradeAdj-&gt;des voyageurs de l'espace</li>
+    <li>tradeAdj-&gt;de l'espace</li>
+    <li>tradeAdj-&gt;de Tau Ceti</li>
+    <li>tradeAdj-&gt;de Deimos</li>
+    <li>tradeAdj-&gt;des confins</li>
+    <li>tradeNoun-&gt;conseil</li>
+    <li>tradeNoun-&gt;alliance</li>
+    <li>tradeNoun-&gt;coalition</li>
+    <li>tradeNoun-&gt;fédération</li>
+    <li>tradeNoun-&gt;colonie</li>
+  </NamerFactionOrbitalSettler.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[platAdj] [platform]</li>
+    <li>platAdj->durandal</li>
+    <li>platAdj->cortana</li>
+    <li>platAdj->joyeuse</li>
+    <li>platAdj->tycho</li>
+    <li>platAdj->leela</li>
+    <li>platAdj->roland</li>
+    <li>platAdj->beowulf</li>
+    <li>platAdj->achiles</li>
+    <li>platAdj->gilgamesh</li>
+    <li>platAdj->matrigel</li>
+    <li>platAdj->tyr</li>
+    <li>platAdj->myrgard</li>
+    <li>platAdj->muirthemne</li>
+    <li>platAdj->marathon</li>
+    <li>platAdj->tau</li>
+    <li>platform->platform</li>
+    <li>platform->station</li>
+    <li>platform->colony</li>
+    <li>platform->station</li>
+    <li>platform->base</li>
+    <li>platform->dock</li>
+    <li>platform->ring</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [platAdj] [platform] -->
+  <NamerSettlementOrbitalSettler.rulePack.rulesStrings>
+    <li>r_name-&gt;[platform] [platAdj]</li>
+    <li>platAdj-&gt;Durandal</li>
+    <li>platAdj-&gt;Cortana</li>
+    <li>platAdj-&gt;Joyeuse</li>
+    <li>platAdj-&gt;Tycho</li>
+    <li>platAdj-&gt;Leela</li>
+    <li>platAdj-&gt;Roland</li>
+    <li>platAdj-&gt;Beowulf</li>
+    <li>platAdj-&gt;Achille</li>
+    <li>platAdj-&gt;Gilgamesh</li>
+    <li>platAdj-&gt;Matrigel</li>
+    <li>platAdj-&gt;Tyr</li>
+    <li>platAdj-&gt;Myrgard</li>
+    <li>platAdj-&gt;Muirthemne</li>
+    <li>platAdj-&gt;Marathon</li>
+    <li>platAdj-&gt;Tau</li>
+    <li>platform-&gt;plateforme</li>
+    <li>platform-&gt;station</li>
+    <li>platform-&gt;colonie</li>
+    <li>platform-&gt;station</li>
+    <li>platform-&gt;base</li>
+    <li>platform-&gt;quai</li>
+    <li>platform-&gt;anneau</li>
+  </NamerSettlementOrbitalSettler.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[msyl] [mechhive]</li>
+    <li>mechhive->mechgroup</li>
+    <li>msyl->pfhor</li>
+    <li>msyl->sfiera</li>
+    <li>msyl->khfiva</li>
+    <li>msyl->hfarl</li>
+    <li>msyl->tfear</li>
+    <li>msyl->re'eer</li>
+    <li>msyl->rr'pt</li>
+    <li>msyl->r'chzne</li>
+    <li>msyl->st'ngr</li>
+    <li>msyl->w'rrl</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [msyl] [mechhive] -->
+  <NamerFactionPfhor.rulePack.rulesStrings>
+    <li>r_name-&gt;[mechhive] [msyl]</li>
+    <li>mechhive-&gt;groupe mécanoïde</li>
+    <li>msyl-&gt;pfhor</li>
+    <li>msyl-&gt;sfiera</li>
+    <li>msyl-&gt;khfiva</li>
+    <li>msyl-&gt;hfarl</li>
+    <li>msyl-&gt;tfear</li>
+    <li>msyl-&gt;re'eer</li>
+    <li>msyl-&gt;rr'pt</li>
+    <li>msyl-&gt;r'chzne</li>
+    <li>msyl-&gt;st'ngr</li>
+    <li>msyl-&gt;w'rrl</li>
+  </NamerFactionPfhor.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[s] [pht] [lhar] [mechhive]</li>
+    <li>mechhive->mechclan</li>
+    <li>s->s</li>
+    <li>pht->'pht</li>
+    <li>lhar->'lhar</li>
+    <li>lhar->'hra</li>
+    <li>lhar->'nma</li>
+    <li>lhar->'kah</li>
+    <li>lhar->'vir</li>
+    <li>lhar->'vra</li>
+    <li>lhar->'val</li>
+    <li>lhar->'shr</li>
+    <li>lhar->'mnr</li>
+    <li>lhar->'yor</li>
+    <li>lhar->'kr</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [s] [pht] [lhar] [mechhive] -->
+  <NamerFactionSpht.rulePack.rulesStrings>
+    <li>r_name-&gt;[mechhive] [s][pht][lhar]</li>
+    <li>mechhive-&gt;clan mécanoïde</li>
+    <li>s-&gt;s</li>
+    <li>pht-&gt;'pht</li>
+    <li>lhar-&gt;'lhar</li>
+    <li>lhar-&gt;'hra</li>
+    <li>lhar-&gt;'nma</li>
+    <li>lhar-&gt;'kah</li>
+    <li>lhar-&gt;'vir</li>
+    <li>lhar-&gt;'vra</li>
+    <li>lhar-&gt;'val</li>
+    <li>lhar-&gt;'shr</li>
+    <li>lhar-&gt;'mnr</li>
+    <li>lhar-&gt;'yor</li>
+    <li>lhar-&gt;'kr</li>
+  </NamerFactionSpht.rulePack.rulesStrings>
+
+</LanguageData>

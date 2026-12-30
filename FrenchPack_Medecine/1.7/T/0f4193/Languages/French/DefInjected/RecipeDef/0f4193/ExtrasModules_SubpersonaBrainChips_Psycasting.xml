@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install psywielder subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <Install_BM_SpacerPsywielderSubpersonaChip.label>installer une sous-persona de psylanceur</Install_BM_SpacerPsywielderSubpersonaChip.label>
+
+  <!-- EN: Install psywielder subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Install_BM_SpacerPsywielderSubpersonaChip.description>Installer une sous-persona de psylanceur.</Install_BM_SpacerPsywielderSubpersonaChip.description>
+
+  <!-- EN: Installing psywielder subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Install_BM_SpacerPsywielderSubpersonaChip.jobString>Installe une sous-persona de psylanceur.</Install_BM_SpacerPsywielderSubpersonaChip.jobString>
+
+  <!-- EN: remove psywielder subpersona -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <Remove_BM_SpacerPsywielderSubpersonaChip.label>retirer une sous-persona de psylanceur</Remove_BM_SpacerPsywielderSubpersonaChip.label>
+
+  <!-- EN: Remove psywielder subpersona. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Remove_BM_SpacerPsywielderSubpersonaChip.description>Retirer une sous-persona de psylanceur.</Remove_BM_SpacerPsywielderSubpersonaChip.description>
+
+  <!-- EN: Removing psywielder subpersona. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <Remove_BM_SpacerPsywielderSubpersonaChip.jobString>Retire une sous-persona de psylanceur.</Remove_BM_SpacerPsywielderSubpersonaChip.jobString>
+
+</LanguageData>

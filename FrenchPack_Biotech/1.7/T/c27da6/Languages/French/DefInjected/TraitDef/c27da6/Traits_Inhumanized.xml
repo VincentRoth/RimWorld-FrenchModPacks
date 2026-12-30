@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: inhumanized -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MR_Inhumanized.degreeDatas.inhumanized.label>déshumanisé</MR_Inhumanized.degreeDatas.inhumanized.label>
+
+  <!-- EN: The Apocriton inside {PAWN_nameDef}'s head has opinions, and they have become {PAWN_possessive} own. Company is a poor substitute for purpose: {PAWN_pronoun} gets only half the mood from kind words, parties and lovers, thinks a little less of every meatbag around {PAWN_objective}, and now and then rambles at them about the machines. -->
+  <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} {PAWN_objective} -->
+  <MR_Inhumanized.degreeDatas.inhumanized.description>L'apocrite logé dans la tête de {PAWN_nameDef} a des opinions, et elles sont devenues les siennes. La compagnie remplace mal un but : {PAWN_pronoun} ne tire que la moitié de la bonne humeur des mots gentils, des fêtes et des amants, estime un peu moins chaque sac à viande de son entourage et, de temps en temps, se lance dans des divagations sur les machines.</MR_Inhumanized.degreeDatas.inhumanized.description>
+
+  <!-- EN: inhumanized -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MR_Inhumanized.degreeDatas.inhumanized.labelFemale>déshumanisée</MR_Inhumanized.degreeDatas.inhumanized.labelFemale>
+
+</LanguageData>

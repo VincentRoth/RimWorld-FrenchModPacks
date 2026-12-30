@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: aura's leap -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <MR_AuraLeap.label>bond de l'aura</MR_AuraLeap.label>
+
+  <!-- EN: Spread the Aura's wings and leap to a distant spot. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <MR_AuraLeap.description>Déploie les ailes de l'aura et bondit vers un endroit éloigné.</MR_AuraLeap.description>
+
+  <!-- EN: leap -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_AuraLeap.verbProperties.label>bond</MR_AuraLeap.verbProperties.label>
+
+  <!-- EN: leap -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_AuraLeap.modExtensions.0.label>bond</MR_AuraLeap.modExtensions.0.label>
+
+  <!-- EN: leap to a distant spot -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <MR_AuraLeap.modExtensions.1.summary>bondit vers un endroit éloigné</MR_AuraLeap.modExtensions.1.summary>
+
+</LanguageData>

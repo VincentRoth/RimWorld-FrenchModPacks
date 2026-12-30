@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Occupied slot: -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFertilityAdjusterUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>Emplacement occupé :</BM_SpacerFertilityAdjusterUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtraYellowTitle>
+
+  <!-- EN: Utility -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <BM_SpacerFertilityAdjusterUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>Utilitaire</BM_SpacerFertilityAdjusterUtilityModule.comps.HediffComp_ExtraTip_ModuleSlotInfo.tipExtra>
+
+  <!-- EN: fertility adjuster module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerFertilityAdjusterUtilityModule.label>module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule.label>
+
+  <!-- EN: An installed fertility adjuster utility module. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <BM_SpacerFertilityAdjusterUtilityModule.description>Un module utilitaire régulateur de fertilité installé.</BM_SpacerFertilityAdjusterUtilityModule.description>
+
+  <!-- EN: Suppressed -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <BM_SpacerFertilityAdjusterUtilityModule.stages.Suppressed.label>supprimée</BM_SpacerFertilityAdjusterUtilityModule.stages.Suppressed.label>
+
+  <!-- EN: Baseline -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BM_SpacerFertilityAdjusterUtilityModule.stages.Baseline.label>normale</BM_SpacerFertilityAdjusterUtilityModule.stages.Baseline.label>
+
+  <!-- EN: Enhanced -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BM_SpacerFertilityAdjusterUtilityModule.stages.Enhanced.label>accrue</BM_SpacerFertilityAdjusterUtilityModule.stages.Enhanced.label>
+
+  <!-- EN: fertility adjuster module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BM_SpacerFertilityAdjusterUtilityModule.labelNoun>module régulateur de fertilité</BM_SpacerFertilityAdjusterUtilityModule.labelNoun>
+
+</LanguageData>

@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chimera betrayal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AnAl_ChimeraBetrayal_Slaughter_Temporary.label>trahison de chimère</AnAl_ChimeraBetrayal_Slaughter_Temporary.label>
+
+  <!-- EN: 
+    <li>image->[CHIMERA_nameFull] viciously attacking [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] mercilessly biting and clawing [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] attempting to tear down a door being held closed by [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] pouncing towards [PAWN_nameFull] with the intent to kill, [circumstance_group]</li>
+    <li>circumstance_phrase->as others watch in shock</li>
+    <li>circumstance_phrase->as others attempt to stop it</li>
+    <li>circumstance_phrase->as others shoot at it</li>
+    <li>desc_sentence->[CHIMERA_pronoun] is filled with unfathomable rage.</li>
+    <li>desc_sentence->[CHIMERA_possessive] expression is twisted with rage and unbearable to look at.</li>
+    <li>desc_sentence->Despite the static nature of the medium, it is clear that [PAWN_nameDef] is shaking in fear.</li>
+    <li>tale_noun->[CHIMERA_indefinite] fighting back after an attempted slaughter by [PAWN_nameDef]</li>
+    <li>circumstance_phrase->with a look of betrayal on [CHIMERA_possessive] face</li>
+    <li>desc_sentence->There is a knife on the ground nearby.</li>
+    <li>desc_sentence->[PAWN_nameDef] is tightly holding a knife in [PAWN_possesive] hands.</li>
+    <li>desc_sentence->There is a small cut on [CHIMERA_nameDef]'s neck.</li>
+    <li>desc_sentence->In the distance, a [Animal] is calling towards [CHIMERA_nameDef].</li>
+   -->
+  <!-- Conserver tels quels : [CHIMERA_nameFull] [PAWN_nameFull] [circumstance_group] [CHIMERA_pronoun] [CHIMERA_possessive] [PAWN_nameDef] [CHIMERA_indefinite] [PAWN_possesive] [CHIMERA_nameDef] [Animal] -->
+  <AnAl_ChimeraBetrayal_Slaughter_Temporary.rulePack.rulesStrings>
+    <li>image-&gt;[CHIMERA_nameFull] attaque sauvagement [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] mord et griffe sans pitié [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] tente d'abattre une porte que [PAWN_nameFull] maintient fermée [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] bondit sur [PAWN_nameFull] dans l'intention de tuer, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sous le regard choqué des autres</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres tentent de l'arrêter</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres lui tirent dessus</li>
+    <li>desc_sentence-&gt;Une rage insondable habite la créature.</li>
+    <li>desc_sentence-&gt;Son expression, déformée par la rage, est insoutenable.</li>
+    <li>desc_sentence-&gt;Même si l'œuvre est figée, on voit bien que [PAWN_nameDef] tremble de peur.</li>
+    <li>tale_noun-&gt;[CHIMERA_indefinite] se défend contre [PAWN_nameDef], qui tentait de l'abattre</li>
+    <li>circumstance_phrase-&gt;avec, sur le visage, l'expression d'une créature trahie</li>
+    <li>desc_sentence-&gt;Un couteau gît sur le sol à proximité.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] serre fermement un couteau entre ses mains.</li>
+    <li>desc_sentence-&gt;Une petite entaille marque le cou de la créature, [CHIMERA_nameDef].</li>
+    <li>desc_sentence-&gt;Au loin, un animal ([Animal]) appelle la créature, [CHIMERA_nameDef].</li>
+  </AnAl_ChimeraBetrayal_Slaughter_Temporary.rulePack.rulesStrings>
+
+  <!-- EN: chimera betrayal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AnAl_ChimeraBetrayal_Slaughter_Permanent.label>trahison de chimère</AnAl_ChimeraBetrayal_Slaughter_Permanent.label>
+
+  <!-- EN: 
+    <li>image->[CHIMERA_nameFull] viciously attacking [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] mercilessly biting and clawing [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] attempting to tear down a door being held closed by [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] pouncing towards [PAWN_nameFull] with the intent to kill, [circumstance_group]</li>
+    <li>circumstance_phrase->as others watch in shock</li>
+    <li>circumstance_phrase->as others attempt to stop it</li>
+    <li>circumstance_phrase->as others shoot at it</li>
+    <li>desc_sentence->[CHIMERA_pronoun] is filled with unfathomable rage.</li>
+    <li>desc_sentence->[CHIMERA_possessive] expression is twisted with rage and unbearable to look at.</li>
+    <li>desc_sentence->Despite the static nature of the medium, it is clear that [PAWN_nameDef] is shaking in fear.</li>
+    <li>tale_noun->[CHIMERA_indefinite] fighting back after an attempted slaughter by [PAWN_nameDef]</li>
+    <li>circumstance_phrase->with a look of betrayal on [CHIMERA_possessive] face</li>
+    <li>desc_sentence->There is a knife on the ground nearby.</li>
+    <li>desc_sentence->[PAWN_nameDef] is tightly holding a knife in [PAWN_possesive] hands.</li>
+    <li>desc_sentence->There is a small cut on [CHIMERA_nameDef]'s neck.</li>
+    <li>desc_sentence->In the distance, a tentacle is beckoning [CHIMERA_nameDef] towards it.</li>
+   -->
+  <!-- Conserver tels quels : [CHIMERA_nameFull] [PAWN_nameFull] [circumstance_group] [CHIMERA_pronoun] [CHIMERA_possessive] [PAWN_nameDef] [CHIMERA_indefinite] [PAWN_possesive] [CHIMERA_nameDef] -->
+  <AnAl_ChimeraBetrayal_Slaughter_Permanent.rulePack.rulesStrings>
+    <li>image-&gt;[CHIMERA_nameFull] attaque sauvagement [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] mord et griffe sans pitié [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] tente d'abattre une porte que [PAWN_nameFull] maintient fermée [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] bondit sur [PAWN_nameFull] dans l'intention de tuer, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sous le regard choqué des autres</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres tentent de l'arrêter</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres lui tirent dessus</li>
+    <li>desc_sentence-&gt;Une rage insondable habite la créature.</li>
+    <li>desc_sentence-&gt;Son expression, déformée par la rage, est insoutenable.</li>
+    <li>desc_sentence-&gt;Même si l'œuvre est figée, on voit bien que [PAWN_nameDef] tremble de peur.</li>
+    <li>tale_noun-&gt;[CHIMERA_indefinite] se défend contre [PAWN_nameDef], qui tentait de l'abattre</li>
+    <li>circumstance_phrase-&gt;avec, sur le visage, l'expression d'une créature trahie</li>
+    <li>desc_sentence-&gt;Un couteau gît sur le sol à proximité.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] serre fermement un couteau entre ses mains.</li>
+    <li>desc_sentence-&gt;Une petite entaille marque le cou de la créature, [CHIMERA_nameDef].</li>
+    <li>desc_sentence-&gt;Au loin, un tentacule fait signe à la créature, [CHIMERA_nameDef], de le rejoindre.</li>
+  </AnAl_ChimeraBetrayal_Slaughter_Permanent.rulePack.rulesStrings>
+
+  <!-- EN: chimera betrayal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AnAl_ChimeraBetrayal_Slaughter_Bonded_Temporary.label>trahison de chimère</AnAl_ChimeraBetrayal_Slaughter_Bonded_Temporary.label>
+
+  <!-- EN: 
+    <li>image->[CHIMERA_nameFull] viciously attacking [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] mercilessly biting and clawing [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] attempting to tear down a door being held closed by [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] pouncing towards [PAWN_nameFull] with the intent to kill, [circumstance_group]</li>
+    <li>circumstance_phrase->as others watch in shock</li>
+    <li>circumstance_phrase->as others attempt to stop it</li>
+    <li>circumstance_phrase->as others shoot at it</li>
+    <li>desc_sentence->[CHIMERA_pronoun] is filled with unfathomable rage.</li>
+    <li>desc_sentence->[CHIMERA_possessive] expression is twisted with rage and unbearable to look at.</li>
+    <li>desc_sentence->Despite the static nature of the medium, it is clear that [PAWN_nameDef] is shaking in fear.</li>
+    <li>tale_noun->[CHIMERA_indefinite] fighting back after an attempted slaughter by [PAWN_nameDef]</li>
+    <li>circumstance_phrase->with a look of betrayal on [CHIMERA_possessive] face</li>
+    <li>desc_sentence->There is a knife on the ground nearby.</li>
+    <li>desc_sentence->[PAWN_nameDef] is tightly holding a knife in [PAWN_possesive] hands.</li>
+    <li>desc_sentence->There is a small cut on [CHIMERA_nameDef]'s neck.</li>
+    <li>desc_sentence->In the distance, a [Animal] is calling towards [CHIMERA_nameDef].</li>
+    <li>tale_noun->[CHIMERA_indefinite] fighting back after an attempted slaughter by [CHIMERA_possessive] owner [PAWN_nameDef]</li>
+    <li>desc_sentence->[PAWN_nameDef] has a deeply regretful look on [PAWN_possesive] face.</li>
+    <li>desc_sentence->[PAWN_nameDef]'s face is anguished, with tears rolling down [PAWN_possesive] face.</li>
+    <li>desc_sentence->[PAWN_nameDef] is despondent and ready to accept [PAWN_possesive] fate.</li>
+    <li>desc_sentence->There is a single tear rolling down both [CHIMERA_nameDef]'s and [PAWN_nameDef]'s faces.</li>
+   -->
+  <!-- Conserver tels quels : [CHIMERA_nameFull] [PAWN_nameFull] [circumstance_group] [CHIMERA_pronoun] [CHIMERA_possessive] [PAWN_nameDef] [CHIMERA_indefinite] [PAWN_possesive] [CHIMERA_nameDef] [Animal] -->
+  <AnAl_ChimeraBetrayal_Slaughter_Bonded_Temporary.rulePack.rulesStrings>
+    <li>image-&gt;[CHIMERA_nameFull] attaque sauvagement [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] mord et griffe sans pitié [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] tente d'abattre une porte que [PAWN_nameFull] maintient fermée [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] bondit sur [PAWN_nameFull] dans l'intention de tuer, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sous le regard choqué des autres</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres tentent de l'arrêter</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres lui tirent dessus</li>
+    <li>desc_sentence-&gt;Une rage insondable habite la créature.</li>
+    <li>desc_sentence-&gt;Son expression, déformée par la rage, est insoutenable.</li>
+    <li>desc_sentence-&gt;Même si l'œuvre est figée, on voit bien que [PAWN_nameDef] tremble de peur.</li>
+    <li>tale_noun-&gt;[CHIMERA_indefinite] se défend contre [PAWN_nameDef], qui tentait de l'abattre</li>
+    <li>circumstance_phrase-&gt;avec, sur le visage, l'expression d'une créature trahie</li>
+    <li>desc_sentence-&gt;Un couteau gît sur le sol à proximité.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] serre fermement un couteau entre ses mains.</li>
+    <li>desc_sentence-&gt;Une petite entaille marque le cou de la créature, [CHIMERA_nameDef].</li>
+    <li>desc_sentence-&gt;Au loin, un animal ([Animal]) appelle la créature, [CHIMERA_nameDef].</li>
+    <li>tale_noun-&gt;[CHIMERA_indefinite] se défend contre [PAWN_nameDef], {PAWN_gender ? son propriétaire : sa propriétaire}, qui tentait de l'abattre</li>
+    <li>desc_sentence-&gt;Un profond regret se lit sur le visage de [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;Le visage de [PAWN_nameDef], baigné de larmes, exprime l'angoisse.</li>
+    <li>desc_sentence-&gt;Sans plus aucun espoir, [PAWN_nameDef] semble prêt{PAWN_gender ? : e} à accepter son sort.</li>
+    <li>desc_sentence-&gt;Une seule larme coule sur le visage de [PAWN_nameDef], et une autre sur celui de la créature, [CHIMERA_nameDef].</li>
+  </AnAl_ChimeraBetrayal_Slaughter_Bonded_Temporary.rulePack.rulesStrings>
+
+  <!-- EN: chimera betrayal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AnAl_ChimeraBetrayal_Slaughter_Bonded_Permanent.label>trahison de chimère</AnAl_ChimeraBetrayal_Slaughter_Bonded_Permanent.label>
+
+  <!-- EN: 
+    <li>image->[CHIMERA_nameFull] viciously attacking [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] mercilessly biting and clawing [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] attempting to tear down a door being held closed by [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] pouncing towards [PAWN_nameFull] with the intent to kill, [circumstance_group]</li>
+    <li>circumstance_phrase->as others watch in shock</li>
+    <li>circumstance_phrase->as others attempt to stop it</li>
+    <li>circumstance_phrase->as others shoot at it</li>
+    <li>desc_sentence->[CHIMERA_pronoun] is filled with unfathomable rage.</li>
+    <li>desc_sentence->[CHIMERA_possessive] expression is twisted with rage and unbearable to look at.</li>
+    <li>desc_sentence->Despite the static nature of the medium, it is clear that [PAWN_nameDef] is shaking in fear.</li>
+    <li>tale_noun->[CHIMERA_indefinite] fighting back after an attempted slaughter by [PAWN_nameDef]</li>
+    <li>circumstance_phrase->with a look of betrayal on [CHIMERA_possessive] face</li>
+    <li>desc_sentence->There is a knife on the ground nearby.</li>
+    <li>desc_sentence->[PAWN_nameDef] is tightly holding a knife in [PAWN_possesive] hands.</li>
+    <li>desc_sentence->There is a small cut on [CHIMERA_nameDef]'s neck.</li>
+    <li>desc_sentence->In the distance, a tentacle is beckoning [CHIMERA_nameDef] towards it.</li>
+    <li>tale_noun->[CHIMERA_indefinite] fighting back after an attempted slaughter by [CHIMERA_possessive] owner [PAWN_nameDef]</li>
+    <li>desc_sentence->[PAWN_nameDef] has a deeply regretful look on [PAWN_possesive] face.</li>
+    <li>desc_sentence->[PAWN_nameDef]'s face is anguished, with tears rolling down [PAWN_possesive] face.</li>
+    <li>desc_sentence->[PAWN_nameDef] is despondent and ready to accept [PAWN_possesive] fate.</li>
+    <li>desc_sentence->There is a single tear rolling down [PAWN_nameDef]'s face.</li>
+   -->
+  <!-- Conserver tels quels : [CHIMERA_nameFull] [PAWN_nameFull] [circumstance_group] [CHIMERA_pronoun] [CHIMERA_possessive] [PAWN_nameDef] [CHIMERA_indefinite] [PAWN_possesive] [CHIMERA_nameDef] -->
+  <AnAl_ChimeraBetrayal_Slaughter_Bonded_Permanent.rulePack.rulesStrings>
+    <li>image-&gt;[CHIMERA_nameFull] attaque sauvagement [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] mord et griffe sans pitié [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] tente d'abattre une porte que [PAWN_nameFull] maintient fermée [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] bondit sur [PAWN_nameFull] dans l'intention de tuer, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sous le regard choqué des autres</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres tentent de l'arrêter</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres lui tirent dessus</li>
+    <li>desc_sentence-&gt;Une rage insondable habite la créature.</li>
+    <li>desc_sentence-&gt;Son expression, déformée par la rage, est insoutenable.</li>
+    <li>desc_sentence-&gt;Même si l'œuvre est figée, on voit bien que [PAWN_nameDef] tremble de peur.</li>
+    <li>tale_noun-&gt;[CHIMERA_indefinite] se défend contre [PAWN_nameDef], qui tentait de l'abattre</li>
+    <li>circumstance_phrase-&gt;avec, sur le visage, l'expression d'une créature trahie</li>
+    <li>desc_sentence-&gt;Un couteau gît sur le sol à proximité.</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] serre fermement un couteau entre ses mains.</li>
+    <li>desc_sentence-&gt;Une petite entaille marque le cou de la créature, [CHIMERA_nameDef].</li>
+    <li>desc_sentence-&gt;Au loin, un tentacule fait signe à la créature, [CHIMERA_nameDef], de le rejoindre.</li>
+    <li>tale_noun-&gt;[CHIMERA_indefinite] se défend contre [PAWN_nameDef], {PAWN_gender ? son propriétaire : sa propriétaire}, qui tentait de l'abattre</li>
+    <li>desc_sentence-&gt;Un profond regret se lit sur le visage de [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;Le visage de [PAWN_nameDef], baigné de larmes, exprime l'angoisse.</li>
+    <li>desc_sentence-&gt;Sans plus aucun espoir, [PAWN_nameDef] semble prêt{PAWN_gender ? : e} à accepter son sort.</li>
+    <li>desc_sentence-&gt;Une seule larme coule sur le visage de [PAWN_nameDef].</li>
+  </AnAl_ChimeraBetrayal_Slaughter_Bonded_Permanent.rulePack.rulesStrings>
+
+  <!-- EN: chimera betrayal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AnAl_ChimeraBetrayal_Hunger_Bonded.label>trahison de chimère</AnAl_ChimeraBetrayal_Hunger_Bonded.label>
+
+  <!-- EN: 
+    <li>image->[CHIMERA_nameFull] viciously attacking [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] mercilessly biting and clawing [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] attempting to tear down a door being held closed by [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] pouncing towards [PAWN_nameFull] with the intent to kill, [circumstance_group]</li>
+    <li>circumstance_phrase->as others watch in shock</li>
+    <li>circumstance_phrase->as others attempt to stop it</li>
+    <li>circumstance_phrase->as others shoot at it</li>
+    <li>desc_sentence->[CHIMERA_pronoun] is filled with unfathomable rage.</li>
+    <li>desc_sentence->[CHIMERA_possessive] expression is twisted with rage and unbearable to look at.</li>
+    <li>desc_sentence->Despite the static nature of the medium, it is clear that [PAWN_nameDef] is shaking in fear.</li>
+    <li>tale_noun->[CHIMERA_indefinite] betraying the colony and [CHIMERA_possessive] owner, [PAWN_nameDef]</li>
+    <li>circumstance_phrase->as others cower in fear</li>
+    <li>circumstance_phrase->with intense hunger in [CHIMERA_possessive] eyes</li>
+    <li>desc_sentence->[CHIMERA_pronoun] is heavily salivating, almost as if [CHIMERA_pronoun] was affected by rabies, but there is no froth.</li>
+    <li>desc_sentence->[CHIMERA_possessive] body is skinny and [CHIMERA_possessive] ribs are showing.</li>
+    <li>desc_sentence->[CHIMERA_pronoun] looks almost skeletal in appearance; only a thin skin seems to surround [CHIMERA_possessive] skeleton.</li>
+    <li>desc_sentence->[PAWN_nameDef]'s face is anguished, with tears rolling down [PAWN_possesive] face.</li>
+    <li>desc_sentence->[PAWN_nameDef] is despondent and ready to accept [PAWN_possesive] fate.</li>
+    <li>desc_sentence->There is a single tear rolling down [PAWN_nameDef]'s face.</li>
+    <li>desc_sentence->[PAWN_nameDef] is looking towards the rest of the colony with anger and sadness in [PAWN_possesive] eyes.</li>
+   -->
+  <!-- Conserver tels quels : [CHIMERA_nameFull] [PAWN_nameFull] [circumstance_group] [CHIMERA_pronoun] [CHIMERA_possessive] [PAWN_nameDef] [CHIMERA_indefinite] [PAWN_possesive] -->
+  <AnAl_ChimeraBetrayal_Hunger_Bonded.rulePack.rulesStrings>
+    <li>image-&gt;[CHIMERA_nameFull] attaque sauvagement [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] mord et griffe sans pitié [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] tente d'abattre une porte que [PAWN_nameFull] maintient fermée [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] bondit sur [PAWN_nameFull] dans l'intention de tuer, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sous le regard choqué des autres</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres tentent de l'arrêter</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres lui tirent dessus</li>
+    <li>desc_sentence-&gt;Une rage insondable habite la créature.</li>
+    <li>desc_sentence-&gt;Son expression, déformée par la rage, est insoutenable.</li>
+    <li>desc_sentence-&gt;Même si l'œuvre est figée, on voit bien que [PAWN_nameDef] tremble de peur.</li>
+    <li>tale_noun-&gt;[CHIMERA_indefinite] trahit la colonie et [PAWN_nameDef], {PAWN_gender ? son propriétaire : sa propriétaire}</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres se recroquevillent de peur</li>
+    <li>circumstance_phrase-&gt;une faim intense dans les yeux</li>
+    <li>desc_sentence-&gt;La créature salive abondamment, presque comme si elle avait la rage, mais sans écume.</li>
+    <li>desc_sentence-&gt;Son corps est maigre et ses côtes sont apparentes.</li>
+    <li>desc_sentence-&gt;La créature a l'air presque squelettique ; seule une peau fine semble recouvrir ses os.</li>
+    <li>desc_sentence-&gt;Le visage de [PAWN_nameDef], baigné de larmes, exprime l'angoisse.</li>
+    <li>desc_sentence-&gt;Sans plus aucun espoir, [PAWN_nameDef] semble prêt{PAWN_gender ? : e} à accepter son sort.</li>
+    <li>desc_sentence-&gt;Une seule larme coule sur le visage de [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] regarde le reste de la colonie, les yeux pleins de colère et de tristesse.</li>
+  </AnAl_ChimeraBetrayal_Hunger_Bonded.rulePack.rulesStrings>
+
+  <!-- EN: chimeras betraying -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AnAl_ChimeraBetrayal_Hunger_Bonded_Multiple.label>trahison de chimères</AnAl_ChimeraBetrayal_Hunger_Bonded_Multiple.label>
+
+  <!-- EN: 
+    <li>tale_noun->[CHIMERA_indefinite] and other chimeras betraying the colony and [CHIMERA_possessive] owner, [PAWN_nameDef]</li>
+    <li>image->[CHIMERA_nameFull] and [CHIMERA_possessive] pack viciously attacking [PAWN_nameFull] [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] mercilessly shredding [PAWN_nameFull] to pieces with the help of {CHIMERA_possessive} pack mates, [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] and [CHIMERA_possessive] pack attempting to break into a building with [PAWN_nameFull] inside, [circumstance_group]</li>
+    <li>image->[CHIMERA_nameFull] and [CHIMERA_possessive] pack surrounding [PAWN_nameFull] with the intent to kill, [circumstance_group]</li>
+    <li>circumstance_phrase->as others watch in shock</li>
+    <li>circumstance_phrase->as others run away screaming</li>
+    <li>circumstance_phrase->as others desperately attempt to stop them</li>
+    <li>circumstance_phrase->as others futiley shoot at them</li>
+    <li>circumstance_phrase->with intense hunger in their eyes</li>
+    <li>desc_sentence->Every pack member is filled with rage, but [CHIMERA_nameDef]'s anger seems unfathomable in its intensity.</li>
+    <li>desc_sentence->[CHIMERA_nameDef]'s expression is twisted with rage and unbearable to look at, and the other chimeras' faces aren't much better.</li>
+    <li>desc_sentence->[CHIMERA_nameDef]'s eyes have a crazed expression and are filled with an unnatural, inky blackness. {CHIMERA_possessive} gaze seems to command the others.</li>
+    <li>desc_sentence->Tendrils are attached behind the pack members' necks. The source is a tentacle growing out of [CHIMERA_nameDef]'s head.</li>
+    <li>desc_sentence->All pack members are salivating heavily, desperate to consume [PAWN_nameDef]'s flesh.</li>
+    <li>desc_sentence->The pack members are emaciated, with [CHIMERA_nameDef] the skinniest.</li>
+    <li>desc_sentence->All pack members are skin and bone. [CHIMERA_nameDef], however, makes them look fat in comparison.</li>
+    <li>desc_sentence->[PAWN_nameDef]'s face is anguished, with tears rolling down [PAWN_possesive] face.</li>
+    <li>desc_sentence->[PAWN_nameDef] is despondent and ready to accept [PAWN_possesive] fate.</li>
+    <li>desc_sentence->There is a single tear rolling down [PAWN_nameDef]'s face.</li>
+    <li>desc_sentence->[PAWN_nameDef] is looking towards the rest of the colony with anger and sadness in [PAWN_possesive] eyes.</li>
+   -->
+  <!-- Conserver tels quels : [CHIMERA_indefinite] [CHIMERA_possessive] [PAWN_nameDef] [CHIMERA_nameFull] [PAWN_nameFull] [circumstance_group] {CHIMERA_possessive} [CHIMERA_nameDef] [PAWN_possesive] -->
+  <AnAl_ChimeraBetrayal_Hunger_Bonded_Multiple.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[CHIMERA_indefinite] et d'autres chimères trahissent la colonie et [PAWN_nameDef], {PAWN_gender ? son propriétaire : sa propriétaire}</li>
+    <li>image-&gt;[CHIMERA_nameFull] et sa meute attaquent sauvagement [PAWN_nameFull] [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] met [PAWN_nameFull] en pièces sans pitié avec l'aide de sa meute, [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] et sa meute tentent de forcer l'entrée d'un bâtiment où se trouve [PAWN_nameFull], [circumstance_group]</li>
+    <li>image-&gt;[CHIMERA_nameFull] et sa meute encerclent [PAWN_nameFull] dans l'intention de tuer, [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;sous le regard choqué des autres</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres s'enfuient en hurlant</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres tentent désespérément de les arrêter</li>
+    <li>circumstance_phrase-&gt;tandis que d'autres leur tirent dessus en vain</li>
+    <li>circumstance_phrase-&gt;une faim intense dans les yeux</li>
+    <li>desc_sentence-&gt;Toute la meute est remplie de rage, mais la colère de [CHIMERA_nameDef] semble d'une intensité insondable.</li>
+    <li>desc_sentence-&gt;L'expression de [CHIMERA_nameDef], déformée par la rage, est insoutenable, et celle des autres chimères ne vaut guère mieux.</li>
+    <li>desc_sentence-&gt;Les yeux de [CHIMERA_nameDef], au regard dément, sont emplis d'une noirceur d'encre surnaturelle. Son regard semble commander aux autres.</li>
+    <li>desc_sentence-&gt;Des vrilles s'attachent à la nuque des membres de la meute. Elles partent d'un tentacule qui pousse sur la tête de [CHIMERA_nameDef].</li>
+    <li>desc_sentence-&gt;Toute la meute salive abondamment, impatiente de dévorer la chair de [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;Toute la meute est décharnée, [CHIMERA_nameDef] plus que les autres.</li>
+    <li>desc_sentence-&gt;Les membres de la meute n'ont que la peau sur les os. À côté de [CHIMERA_nameDef], ils auraient pourtant l'air gras.</li>
+    <li>desc_sentence-&gt;Le visage de [PAWN_nameDef], baigné de larmes, exprime l'angoisse.</li>
+    <li>desc_sentence-&gt;Sans plus aucun espoir, [PAWN_nameDef] semble prêt{PAWN_gender ? : e} à accepter son sort.</li>
+    <li>desc_sentence-&gt;Une seule larme coule sur le visage de [PAWN_nameDef].</li>
+    <li>desc_sentence-&gt;[PAWN_nameDef] regarde le reste de la colonie, les yeux pleins de colère et de tristesse.</li>
+  </AnAl_ChimeraBetrayal_Hunger_Bonded_Multiple.rulePack.rulesStrings>
+
+</LanguageData>

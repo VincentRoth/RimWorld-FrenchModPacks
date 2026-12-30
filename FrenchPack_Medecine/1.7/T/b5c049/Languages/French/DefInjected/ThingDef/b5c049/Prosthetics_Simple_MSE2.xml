@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prosthetic animal forearm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SimpleProstheticForearmAnimal.label>prothèse d'avant-bras animale</SimpleProstheticForearmAnimal.label>
+
+  <!-- EN: An animal forearm prosthesis. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's forearm. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProstheticForearmAnimal.description>Une prothèse d'avant-bras animale. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à un vrai avant-bras animal. Convient à tous les animaux.</SimpleProstheticForearmAnimal.description>
+
+  <!-- EN: prosthetic animal foot claw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <SimpleProsthetic_RG_FootClaw.label>prothèse de griffe de pied animale</SimpleProsthetic_RG_FootClaw.label>
+
+  <!-- EN: An animal foot claw prosthesis. While it lacks a neural interface, its complex arrangement of internal joints allows it to mimic natural movement quite convincingly. Still, it is inferior to a real animal's foot claw. Fits all animals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SimpleProsthetic_RG_FootClaw.description>Une prothèse de griffe de pied animale. Son agencement complexe d'articulations internes compense l'absence d'interface neuronale et lui permet d'imiter assez fidèlement le mouvement naturel. Elle reste toutefois inférieure à une vraie griffe de pied animale. Convient à tous les animaux.</SimpleProsthetic_RG_FootClaw.description>
+
+</LanguageData>

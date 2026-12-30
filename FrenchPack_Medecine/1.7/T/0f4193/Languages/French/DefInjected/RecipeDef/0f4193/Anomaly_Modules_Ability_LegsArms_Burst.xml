@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install deadlife burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerDeadlifeBurstAbilityModule_InstallHuman.label>installer un module d'éruption de résurrection</BM_SpacerDeadlifeBurstAbilityModule_InstallHuman.label>
+
+  <!-- EN: Install a deadlife burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeBurstAbilityModule_InstallHuman.description>Installer un module d'éruption de résurrection dans l'emplacement de capacité de la partie du corps.</BM_SpacerDeadlifeBurstAbilityModule_InstallHuman.description>
+
+  <!-- EN: Installing deadlife burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeBurstAbilityModule_InstallHuman.jobString>Installe un module d'éruption de résurrection.</BM_SpacerDeadlifeBurstAbilityModule_InstallHuman.jobString>
+
+  <!-- EN: remove deadlife burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BM_SpacerDeadlifeBurstAbilityModule_RemoveFromReplacement.label>retirer un module d'éruption de résurrection</BM_SpacerDeadlifeBurstAbilityModule_RemoveFromReplacement.label>
+
+  <!-- EN: Remove deadlife burst module. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeBurstAbilityModule_RemoveFromReplacement.description>Retirer un module d'éruption de résurrection.</BM_SpacerDeadlifeBurstAbilityModule_RemoveFromReplacement.description>
+
+  <!-- EN: Removing deadlife burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeBurstAbilityModule_RemoveFromReplacement.jobString>Retire un module d'éruption de résurrection.</BM_SpacerDeadlifeBurstAbilityModule_RemoveFromReplacement.jobString>
+
+  <!-- EN: install deadlife burst module -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <BM_SpacerDeadlifeBurstAbilityModule_InstallAnimal.label>installer un module d'éruption de résurrection</BM_SpacerDeadlifeBurstAbilityModule_InstallAnimal.label>
+
+  <!-- EN: Install a deadlife burst module into the body part's ability module slot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <BM_SpacerDeadlifeBurstAbilityModule_InstallAnimal.description>Installer un module d'éruption de résurrection dans l'emplacement de capacité de la partie du corps.</BM_SpacerDeadlifeBurstAbilityModule_InstallAnimal.description>
+
+  <!-- EN: Installing deadlife burst module. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <BM_SpacerDeadlifeBurstAbilityModule_InstallAnimal.jobString>Installe un module d'éruption de résurrection.</BM_SpacerDeadlifeBurstAbilityModule_InstallAnimal.jobString>
+
+</LanguageData>

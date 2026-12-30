@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: absent study -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Learning_Absent.label>apprentissage nul</Learning_Absent.label>
+
+  <!-- EN: Carriers of this gene have learning of new memories disabled. They are unable to learn new skills and knowledge. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <Learning_Absent.description>Les porteurs de ce gène ne peuvent plus former de nouveaux souvenirs. Ils sont incapables d'acquérir de nouvelles compétences et connaissances.</Learning_Absent.description>
+
+  <!-- EN: thag -->
+  <!-- Auto (officiel) : à relire -->
+  <Learning_Absent.symbolPack.prefixSymbols.0.symbol>thug</Learning_Absent.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: grunt -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.insector) : à relire -->
+  <Learning_Absent.symbolPack.prefixSymbols.1.symbol>bourrin</Learning_Absent.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: slow -->
+  <!-- Auto (officiel) : à relire -->
+  <Learning_Absent.symbolPack.prefixSymbols.2.symbol>lent</Learning_Absent.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: dull -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <Learning_Absent.symbolPack.prefixSymbols.3.symbol>terne</Learning_Absent.symbolPack.prefixSymbols.3.symbol>
+
+  <!-- EN: dumb -->
+  <!-- Auto (officiel) : à relire -->
+  <Learning_Absent.symbolPack.prefixSymbols.4.symbol>stupide</Learning_Absent.symbolPack.prefixSymbols.4.symbol>
+
+  <!-- EN: grunt -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.insector) : à relire -->
+  <Learning_Absent.symbolPack.suffixSymbols.0.symbol>bourrin</Learning_Absent.symbolPack.suffixSymbols.0.symbol>
+
+  <!-- EN: no emotion -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Mood_Emotionless.label>aucune émotion</Mood_Emotionless.label>
+
+  <!-- EN: Carriers of this gene feels no remorse nor emotions. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <Mood_Emotionless.description>Les porteurs de ce gène n'éprouvent ni remords ni émotions.</Mood_Emotionless.description>
+
+  <!-- EN: archite muscle -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <ArchiteMuscle.label>muscles archites</ArchiteMuscle.label>
+
+  <!-- EN: Carriers of this gene have greatly improved muscle strength and durability. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <ArchiteMuscle.description>Les porteurs de ce gène ont une force musculaire et une résistance grandement améliorées.</ArchiteMuscle.description>
+
+  <!-- EN: absent social -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AbsentSocial.label>social nul</AbsentSocial.label>
+
+  <!-- EN: Carriers of this gene have lost ability to talk nor socialize. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AbsentSocial.description>Les porteurs de ce gène ont perdu la capacité de parler et de socialiser.</AbsentSocial.description>
+
+  <!-- EN: absent pain -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Pain_Absent.label>douleur nulle</Pain_Absent.label>
+
+  <!-- EN: pain-absent -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Pain_Absent.labelShortAdj>insensible</Pain_Absent.labelShortAdj>
+
+  <!-- EN: Carriers of this gene feel no pain compared to a baseliner. Disabled neuron activity in the brain's nociception centers makes pain non-existant. This can be advantageous sometimes, and dangerous other times. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <Pain_Absent.description>Les porteurs de ce gène ne ressentent aucune douleur, contrairement à un humain de base. L'activité neuronale désactivée dans les centres nociceptifs du cerveau rend la douleur inexistante. Cela peut être parfois avantageux et dangereux à d'autres moments.</Pain_Absent.description>
+
+  <!-- EN: dull -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <Pain_Absent.symbolPack.prefixSymbols.0.symbol>terne</Pain_Absent.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: daze -->
+  <!-- Auto (officiel) : à relire -->
+  <Pain_Absent.symbolPack.prefixSymbols.1.symbol>étourdi</Pain_Absent.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: tough -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <Pain_Absent.symbolPack.prefixSymbols.2.symbol>robuste</Pain_Absent.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: no libido -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.charmweavers) : à relire -->
+  <Libido_None.label>aucune libido</Libido_None.label>
+
+  <!-- EN: Carriers of this gene are less likely to engage in lovin' with their partner. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <!-- Auto (officiel) : à relire -->
+  <Libido_None.description>Les porteurs de ce gène sont moins susceptibles de s'engager dans l'amour avec leur partenaire.</Libido_None.description>
+
+  <!-- EN: No chance of lovin'. -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.charmweavers) : à relire -->
+  <Libido_None.customEffectDescriptions.0>Aucune chance d'ébats.</Libido_None.customEffectDescriptions.0>
+
+</LanguageData>
